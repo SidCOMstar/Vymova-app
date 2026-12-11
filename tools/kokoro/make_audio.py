@@ -62,23 +62,49 @@ def fix_espeak_path() -> None:
     espeakng_loader.get_data_path = lambda: str(dst)
 
 
-def trim(audio: np.ndarray, pad: float = 0.08) -> np.ndarray:
-    """Обрізає тишу на початку й в кінці, лишає маленький запас."""
+def trim_end(audio: np.ndarray, pad: float = 0.08) -> np.ndarray:
+    """Обрізає тишу в кінці, лишає маленький запас."""
     loud = np.nonzero(np.abs(audio) > 0.01)[0]
     if len(loud) == 0:
         return audio
-    p = int(pad * RATE)
-    return audio[max(loud[0] - p, 0):loud[-1] + p]
+    return audio[:loud[-1] + int(pad * RATE)]
+
+
+# Kokoro на самому початку запису додає коротке дзижчання (~70 мс, чути як
+# «в» перед словом). Тому кажемо «Say: <текст>» і вирізаємо все до першого
+# слова тексту за таймінгами, які повертає модель.
+CARRIER = 'Say: '
+
+
+def cut_point(audio: np.ndarray, start_ts: float) -> int:
+    """Найтихіше місце біля початку слова (вікно 5 мс)."""
+    win = int(0.005 * RATE)
+    lo = max(int((start_ts - 0.05) * RATE), 0)
+    hi = min(int((start_ts + 0.02) * RATE), len(audio) - win)
+    if hi <= lo:
+        return max(int(start_ts * RATE), 0)
+    energy = [float(np.square(audio[i:i + win]).sum())
+              for i in range(lo, hi, win // 2)]
+    return lo + int(np.argmin(energy)) * (win // 2)
 
 
 def speak(pipeline, text: str, voice: str, speed: float) -> np.ndarray:
-    parts = [np.asarray(audio, dtype=np.float32)
-             for _, _, audio in pipeline(text, voice=voice, speed=speed,
-                                         split_pattern=None)
-             if audio is not None]
-    if not parts:
+    results = list(pipeline(CARRIER + text, voice=voice, speed=speed,
+                            split_pattern=None))
+    if len(results) != 1 or results[0].audio is None:
         raise RuntimeError(f'Kokoro не повернув звук для: {text}')
-    return trim(np.concatenate(parts))
+    r = results[0]
+    audio = np.asarray(r.audio, dtype=np.float32)
+    tokens = list(r.tokens or [])
+    colon = next((i for i, t in enumerate(tokens) if t.text == ':'), None)
+    first = tokens[colon + 1] if colon is not None and colon + 1 < len(tokens) else None
+    if first is None or first.start_ts is None:
+        raise RuntimeError(f'Немає таймінгів для: {text}')
+    audio = audio[cut_point(audio, first.start_ts):].copy()
+    fade = int(0.005 * RATE)
+    audio[:fade] *= np.linspace(0, 1, fade, dtype=np.float32)
+    lead = np.zeros(int(0.05 * RATE), dtype=np.float32)
+    return np.concatenate([lead, trim_end(audio)])
 
 
 def save(path: Path, audio: np.ndarray) -> None:
