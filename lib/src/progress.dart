@@ -51,5 +51,6 @@ class Progress {
 
   /// Автоматичний запис через секунду після еталону.
   bool get autoRecord => _prefs.getBool('auto_record') ?? true;
-  Future<void> setAutoRecord(bool value) => _prefs.setBool('auto_record', value);
+  Future<void> setAutoRecord(bool value) =>
+      _prefs.setBool('auto_record', value);
 }

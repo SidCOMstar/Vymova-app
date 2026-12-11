@@ -43,7 +43,10 @@ class AudioService {
         '${_dir!.path}/rec_${DateTime.now().millisecondsSinceEpoch}.wav';
     await _recorder.start(
       const RecordConfig(
-          encoder: AudioEncoder.wav, sampleRate: 16000, numChannels: 1),
+        encoder: AudioEncoder.wav,
+        sampleRate: 16000,
+        numChannels: 1,
+      ),
       path: path,
     );
   }
@@ -70,7 +73,10 @@ class AudioService {
     await _player.setFilePath(path);
     final done = _player.playerStateStream
         .firstWhere((s) => s.processingState == ProcessingState.completed)
-        .timeout(const Duration(seconds: 20), onTimeout: () => _player.playerState);
+        .timeout(
+          const Duration(seconds: 20),
+          onTimeout: () => _player.playerState,
+        );
     _player.play();
     await done;
     await _player.stop();

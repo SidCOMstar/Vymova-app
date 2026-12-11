@@ -94,8 +94,11 @@ class _LessonScreenState extends State<LessonScreen> {
     if (!await widget.audio.hasMicPermission()) {
       if (!mounted) return;
       _setPhase(_Phase.idle);
-      ScaffoldMessenger.of(context).showSnackBar(const SnackBar(
-          content: Text('Дозвольте доступ до мікрофона в налаштуваннях.')));
+      ScaffoldMessenger.of(context).showSnackBar(
+        const SnackBar(
+          content: Text('Дозвольте доступ до мікрофона в налаштуваннях.'),
+        ),
+      );
       return;
     }
     await widget.audio.startRecording();
@@ -185,14 +188,17 @@ class _LessonScreenState extends State<LessonScreen> {
         context: context,
         builder: (context) => AlertDialog(
           title: const Text('Групу пройдено ↺'),
-          content: Text(_skipped.isEmpty
-              ? 'Усі слова вимовлені. Повторення завтра.'
-              : 'Без вимови лишилося: ${_skipped.map((w) => w.en).join(', ')}. '
-                  'Вони не зараховані — повернись до них, коли зможеш говорити.'),
+          content: Text(
+            _skipped.isEmpty
+                ? 'Усі слова вимовлені. Повторення завтра.'
+                : 'Без вимови лишилося: ${_skipped.map((w) => w.en).join(', ')}. '
+                      'Вони не зараховані — повернись до них, коли зможеш говорити.',
+          ),
           actions: [
             TextButton(
-                onPressed: () => Navigator.pop(context),
-                child: const Text('Добре')),
+              onPressed: () => Navigator.pop(context),
+              child: const Text('Добре'),
+            ),
           ],
         ),
       );
@@ -215,13 +221,13 @@ class _LessonScreenState extends State<LessonScreen> {
   }
 
   String get _status => switch (_phase) {
-        _Phase.reference => 'Слухай еталон…',
-        _Phase.getReady => 'Приготуйся…',
-        _Phase.recording => 'Говори! Запис зупиниться сам після паузи',
-        _Phase.playback => 'Твій запис, потім еталон',
-        _Phase.review => 'Звучить як еталон?',
-        _Phase.idle => 'Натисни мікрофон і говори',
-      };
+    _Phase.reference => 'Слухай еталон…',
+    _Phase.getReady => 'Приготуйся…',
+    _Phase.recording => 'Говори! Запис зупиниться сам після паузи',
+    _Phase.playback => 'Твій запис, потім еталон',
+    _Phase.review => 'Звучить як еталон?',
+    _Phase.idle => 'Натисни мікрофон і говори',
+  };
 
   @override
   Widget build(BuildContext context) {
@@ -244,33 +250,47 @@ class _LessonScreenState extends State<LessonScreen> {
             crossAxisAlignment: CrossAxisAlignment.stretch,
             children: [
               LinearProgressIndicator(
-                  value: (_index + (isSentence ? 0.75 : _repeats / 4)) /
-                      widget.words.length),
+                value:
+                    (_index + (isSentence ? 0.75 : _repeats / 4)) /
+                    widget.words.length,
+              ),
               const SizedBox(height: 32),
               if (!isSentence) ...[
-                Text(word.en,
-                    textAlign: TextAlign.center,
-                    style: theme.textTheme.displayMedium),
+                Text(
+                  word.en,
+                  textAlign: TextAlign.center,
+                  style: theme.textTheme.displayMedium,
+                ),
                 const SizedBox(height: 8),
-                Text(word.ipa,
-                    textAlign: TextAlign.center,
-                    style: theme.textTheme.titleLarge),
+                Text(
+                  word.ipa,
+                  textAlign: TextAlign.center,
+                  style: theme.textTheme.titleLarge,
+                ),
                 const SizedBox(height: 8),
-                Text(word.uk,
-                    textAlign: TextAlign.center,
-                    style: theme.textTheme.titleMedium),
+                Text(
+                  word.uk,
+                  textAlign: TextAlign.center,
+                  style: theme.textTheme.titleMedium,
+                ),
               ] else ...[
-                Text('Тепер у реченні',
-                    textAlign: TextAlign.center,
-                    style: theme.textTheme.labelLarge),
+                Text(
+                  'Тепер у реченні',
+                  textAlign: TextAlign.center,
+                  style: theme.textTheme.labelLarge,
+                ),
                 const SizedBox(height: 12),
-                Text(word.sentence,
-                    textAlign: TextAlign.center,
-                    style: theme.textTheme.headlineMedium),
+                Text(
+                  word.sentence,
+                  textAlign: TextAlign.center,
+                  style: theme.textTheme.headlineMedium,
+                ),
                 const SizedBox(height: 8),
-                Text(word.sentenceUk,
-                    textAlign: TextAlign.center,
-                    style: theme.textTheme.titleMedium),
+                Text(
+                  word.sentenceUk,
+                  textAlign: TextAlign.center,
+                  style: theme.textTheme.titleMedium,
+                ),
               ],
               if (word.tip != null) ...[
                 const SizedBox(height: 20),
@@ -283,13 +303,17 @@ class _LessonScreenState extends State<LessonScreen> {
               ],
               const Spacer(),
               if (!isSentence)
-                Text('Повтори: $_repeats з $requiredRepeats',
-                    textAlign: TextAlign.center,
-                    style: theme.textTheme.titleMedium),
-              const SizedBox(height: 8),
-              Text(_status,
+                Text(
+                  'Повтори: $_repeats з $requiredRepeats',
                   textAlign: TextAlign.center,
-                  style: theme.textTheme.bodyLarge),
+                  style: theme.textTheme.titleMedium,
+                ),
+              const SizedBox(height: 8),
+              Text(
+                _status,
+                textAlign: TextAlign.center,
+                style: theme.textTheme.bodyLarge,
+              ),
               const SizedBox(height: 16),
               Row(
                 mainAxisAlignment: MainAxisAlignment.spaceEvenly,
@@ -324,15 +348,16 @@ class _LessonScreenState extends State<LessonScreen> {
                 children: [
                   Expanded(
                     child: OutlinedButton(
-                        onPressed:
-                            _phase == _Phase.review ? _runCycle : null,
-                        child: const Text('Ще раз')),
+                      onPressed: _phase == _Phase.review ? _runCycle : null,
+                      child: const Text('Ще раз'),
+                    ),
                   ),
                   const SizedBox(width: 12),
                   Expanded(
                     child: FilledButton(
-                        onPressed: _phase == _Phase.review ? _accept : null,
-                        child: const Text('Так, звучить')),
+                      onPressed: _phase == _Phase.review ? _accept : null,
+                      child: const Text('Так, звучить'),
+                    ),
                   ),
                 ],
               ),

@@ -3,6 +3,7 @@ import 'package:material_ui/material_ui.dart';
 import 'audio.dart';
 import 'lesson.dart';
 import 'progress.dart';
+import 'quiet.dart';
 import 'words.dart';
 
 /// Світло-блакитна смуга вгорі та внизу, як на ескізі Ігоря.
@@ -46,7 +47,7 @@ class _HomeScreenState extends State<HomeScreen> {
     return null;
   }
 
-  Future<void> _start() async {
+  Future<void> _start({bool quiet = false}) async {
     final due = _due;
     late final String title;
     late final List<Word> words;
@@ -64,12 +65,14 @@ class _HomeScreenState extends State<HomeScreen> {
     await Navigator.push(
       context,
       MaterialPageRoute<void>(
-        builder: (_) => LessonScreen(
-          title: title,
-          words: words,
-          audio: widget.audio,
-          progress: widget.progress,
-        ),
+        builder: (_) => quiet
+            ? QuietLessonScreen(title: title, words: words)
+            : LessonScreen(
+                title: title,
+                words: words,
+                audio: widget.audio,
+                progress: widget.progress,
+              ),
       ),
     );
     setState(() {});
@@ -88,15 +91,12 @@ class _HomeScreenState extends State<HomeScreen> {
     final nextGroup = _firstUnfinished;
     final selected = _choice == null
         ? (due.isNotEmpty
-            ? 'Повторення · ${due.length} слів'
-            : 'Наступна група: ${nextGroup?.title ?? groups.first.title}')
+              ? 'Повторення · ${due.length} слів'
+              : 'Наступна група: ${nextGroup?.title ?? groups.first.title}')
         : groups.firstWhere((g) => g.id == _choice).title;
 
     return Scaffold(
-      appBar: AppBar(
-        backgroundColor: brandBlue,
-        title: const Text('Repeat ↺'),
-      ),
+      appBar: AppBar(backgroundColor: brandBlue, title: const Text('Repeat ↺')),
       drawer: _Menu(progress: p, onChanged: () => setState(() {})),
       body: ListView(
         padding: const EdgeInsets.all(16),
@@ -107,16 +107,22 @@ class _HomeScreenState extends State<HomeScreen> {
             child: Column(
               crossAxisAlignment: CrossAxisAlignment.start,
               children: [
-                Text('Вивчено $learned з ${all.length} слів',
-                    style: theme.textTheme.titleMedium),
+                Text(
+                  'Вивчено $learned з ${all.length} слів',
+                  style: theme.textTheme.titleMedium,
+                ),
                 const SizedBox(height: 8),
                 LinearProgressIndicator(
-                    value: learned / all.length, minHeight: 8),
+                  value: learned / all.length,
+                  minHeight: 8,
+                ),
                 const SizedBox(height: 8),
-                Text(due.isEmpty
-                    ? 'Сьогодні повторювати нічого.'
-                    : 'На повторення чекає ${due.length} слів. '
-                        'Без повторення 2–3 дні вони забудуться.'),
+                Text(
+                  due.isEmpty
+                      ? 'Сьогодні повторювати нічого.'
+                      : 'На повторення чекає ${due.length} слів. '
+                            'Без повторення 2–3 дні вони забудуться.',
+                ),
               ],
             ),
           ),
@@ -129,16 +135,19 @@ class _HomeScreenState extends State<HomeScreen> {
               runSpacing: 8,
               children: [
                 ChoiceChip(
-                  label: Text(due.isEmpty
-                      ? 'Далі за планом'
-                      : 'Повторення (${due.length})'),
+                  label: Text(
+                    due.isEmpty
+                        ? 'Далі за планом'
+                        : 'Повторення (${due.length})',
+                  ),
                   selected: _choice == null,
                   onSelected: (_) => setState(() => _choice = null),
                 ),
                 for (final g in groups)
                   ChoiceChip(
                     label: Text(
-                        '${g.title} ${p.learnedCount(g.words.map((w) => w.id))}/${g.words.length}'),
+                      '${g.title} ${p.learnedCount(g.words.map((w) => w.id))}/${g.words.length}',
+                    ),
                     selected: _choice == g.id,
                     onSelected: (_) => setState(() => _choice = g.id),
                   ),
@@ -155,17 +164,27 @@ class _HomeScreenState extends State<HomeScreen> {
                 Text(selected, style: theme.textTheme.titleMedium),
                 const SizedBox(height: 4),
                 const Text(
-                    'Обери час, коли можеш побути сам, щоб не зважати на інших.'),
+                  'Обери час, коли можеш побути сам, щоб не зважати на інших.',
+                ),
                 const SizedBox(height: 16),
                 SizedBox(
                   height: 72,
                   child: FilledButton.icon(
                     onPressed: _start,
                     icon: const Icon(Icons.play_arrow, size: 36),
-                    label: Text('Почати тренування',
-                        style: theme.textTheme.titleLarge
-                            ?.copyWith(color: theme.colorScheme.onPrimary)),
+                    label: Text(
+                      'Почати тренування',
+                      style: theme.textTheme.titleLarge?.copyWith(
+                        color: theme.colorScheme.onPrimary,
+                      ),
+                    ),
                   ),
+                ),
+                const SizedBox(height: 12),
+                OutlinedButton.icon(
+                  onPressed: () => _start(quiet: true),
+                  icon: const Icon(Icons.volume_off),
+                  label: const Text('Тихий режим: написання і граматика'),
                 ),
               ],
             ),
@@ -181,7 +200,9 @@ class _HomeScreenState extends State<HomeScreen> {
           child: _Block(
             title: 'Нагороди',
             child: finishedGroups.isEmpty
-                ? const Text('Пройди першу групу — і тут з\'явиться перша можливість.')
+                ? const Text(
+                    'Пройди першу групу — і тут з\'явиться перша можливість.',
+                  )
                 : Wrap(
                     spacing: 8,
                     runSpacing: 8,
@@ -220,11 +241,11 @@ class _Block extends StatelessWidget {
         mainAxisSize: MainAxisSize.min,
         crossAxisAlignment: CrossAxisAlignment.stretch,
         children: [
-          Text(title,
-              style: Theme.of(context)
-                  .textTheme
-                  .titleSmall
-                  ?.copyWith(color: scheme.primary)),
+          Text(
+            title,
+            style: Theme.of(context).textTheme.titleSmall
+                ?.copyWith(color: scheme.primary),
+          ),
           const SizedBox(height: 8),
           child,
         ],
@@ -264,12 +285,15 @@ class _Menu extends StatelessWidget {
             leading: Icon(Icons.lock_outline),
             title: Text('Приватність'),
             subtitle: Text(
-                'Записи голосу лишаються лише на телефоні і стираються після кожного слова.'),
+              'Записи голосу лишаються лише на телефоні і стираються після кожного слова.',
+            ),
           ),
           const ListTile(
             leading: Icon(Icons.info_outline),
             title: Text('Про застосунок'),
-            subtitle: Text('Прототип 0.2 · безкоштовно · відкритий код (GPL-3.0)'),
+            subtitle: Text(
+              'Прототип 0.2 · безкоштовно · відкритий код (GPL-3.0)',
+            ),
           ),
         ],
       ),
