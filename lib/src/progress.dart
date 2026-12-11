@@ -49,6 +49,12 @@ class Progress {
 
   int learnedCount(Iterable<String> ids) => ids.where(isLearned).length;
 
+  /// Нагороди, які користувач уже бачив (щоб нову показати першою).
+  Set<String> get seenRewards =>
+      (_prefs.getStringList('seen_rewards') ?? const []).toSet();
+  Future<void> markRewardsSeen(Iterable<String> ids) =>
+      _prefs.setStringList('seen_rewards', {...seenRewards, ...ids}.toList());
+
   /// Автоматичний запис через секунду після еталону.
   bool get autoRecord => _prefs.getBool('auto_record') ?? true;
   Future<void> setAutoRecord(bool value) =>
