@@ -1,3 +1,5 @@
+import 'dart:async';
+
 import 'package:material_ui/material_ui.dart';
 
 import 'audio.dart';
@@ -6,9 +8,15 @@ import 'words.dart';
 
 const requiredRepeats = 3;
 
-enum _Stage { word, sentence, done }
+enum _Stage { word, sentence }
+
+enum _Phase { idle, reference, getReady, recording, playback, review }
 
 /// Урок: кожне слово треба вимовити 3 рази, потім сказати його в реченні.
+///
+/// Цикл одного повтору: еталон → через 1 с сам вмикається запис →
+/// запис зупиняється після паузи в мовленні (або кнопкою «Готово») →
+/// одразу звучить мій запис і еталон → «Так, звучить» або «Ще раз».
 class LessonScreen extends StatefulWidget {
   const LessonScreen({
     super.key,
@@ -31,68 +39,140 @@ class _LessonScreenState extends State<LessonScreen> {
   int _index = 0;
   _Stage _stage = _Stage.word;
   int _repeats = 0;
-  bool _recording = false;
-  bool _hasRecording = false;
+  _Phase _phase = _Phase.idle;
   final List<Word> _skipped = [];
 
+  /// Кожен новий цикл збільшує лічильник; старий цикл бачить це і зупиняється.
+  int _cycle = 0;
+  Completer<void>? _stopRecording;
+  StreamSubscription<dynamic>? _amplitudeSub;
+
   Word get _word => widget.words[_index];
-  String get _target =>
-      _stage == _Stage.sentence ? _word.sentence : _word.en;
+  String get _target => _stage == _Stage.sentence ? _word.sentence : _word.en;
 
   @override
   void initState() {
     super.initState();
-    WidgetsBinding.instance.addPostFrameCallback((_) => _playReference());
+    WidgetsBinding.instance.addPostFrameCallback((_) => _runCycle());
   }
 
-  Future<void> _playReference() => widget.audio.speakReference(_target);
+  bool _alive(int cycle) => mounted && cycle == _cycle;
 
-  Future<void> _toggleRecording() async {
-    if (_recording) {
-      await widget.audio.stopRecording();
-      setState(() {
-        _recording = false;
-        _hasRecording = true;
-      });
-      await widget.audio.playBoth(_target);
+  void _setPhase(_Phase phase) {
+    if (mounted) setState(() => _phase = phase);
+  }
+
+  Future<void> _cancelCycle() async {
+    _cycle++;
+    _stopRecording?.complete();
+    _stopRecording = null;
+    await _amplitudeSub?.cancel();
+    _amplitudeSub = null;
+    await widget.audio.stopAll();
+    if (_phase == _Phase.recording) await widget.audio.stopRecording();
+  }
+
+  /// Еталон, потім (якщо ввімкнено) автоматичний запис.
+  Future<void> _runCycle() async {
+    await _cancelCycle();
+    final cycle = _cycle;
+    await widget.audio.deleteLast();
+    _setPhase(_Phase.reference);
+    await widget.audio.speakReference(_target);
+    if (!_alive(cycle)) return;
+    if (!widget.progress.autoRecord) {
+      _setPhase(_Phase.idle);
       return;
     }
+    _setPhase(_Phase.getReady);
+    await Future<void>.delayed(const Duration(seconds: 1));
+    if (!_alive(cycle)) return;
+    await _record(cycle);
+  }
+
+  Future<void> _record(int cycle) async {
     if (!await widget.audio.hasMicPermission()) {
       if (!mounted) return;
+      _setPhase(_Phase.idle);
       ScaffoldMessenger.of(context).showSnackBar(const SnackBar(
           content: Text('Дозвольте доступ до мікрофона в налаштуваннях.')));
       return;
     }
     await widget.audio.startRecording();
-    setState(() => _recording = true);
-  }
+    if (!_alive(cycle)) {
+      await widget.audio.stopRecording();
+      return;
+    }
+    _setPhase(_Phase.recording);
 
-  Future<void> _accept() async {
-    await widget.audio.deleteLast();
-    setState(() {
-      _hasRecording = false;
-      if (_stage == _Stage.word) {
-        _repeats++;
-        if (_repeats >= requiredRepeats) _stage = _Stage.sentence;
-      } else {
-        _stage = _Stage.done;
+    final stop = Completer<void>();
+    _stopRecording = stop;
+    final maxDuration = Duration(seconds: _stage == _Stage.sentence ? 8 : 4);
+    var heardSpeech = false;
+    var silentTicks = 0;
+    _amplitudeSub = widget.audio.amplitude().listen((a) {
+      if (a.current > -35) {
+        heardSpeech = true;
+        silentTicks = 0;
+      } else if (heardSpeech) {
+        silentTicks++;
+        // 1,2 с тиші після мовлення — запис закінчено.
+        if (silentTicks >= 12 && !stop.isCompleted) stop.complete();
       }
     });
-    if (_stage == _Stage.done) {
-      await widget.progress.markLearned(_word.id);
-      await _next();
-    } else if (_repeats == requiredRepeats && _stage == _Stage.sentence) {
-      await _playReference();
+    await Future.any([stop.future, Future<void>.delayed(maxDuration)]);
+    await _amplitudeSub?.cancel();
+    _amplitudeSub = null;
+    _stopRecording = null;
+    if (!_alive(cycle)) return;
+    await widget.audio.stopRecording();
+    await _playback(cycle);
+  }
+
+  Future<void> _playback(int cycle) async {
+    _setPhase(_Phase.playback);
+    await widget.audio.playMineThenReference(_target);
+    if (!_alive(cycle)) return;
+    _setPhase(_Phase.review);
+  }
+
+  /// Велика кнопка: почати запис, закінчити запис або послухати ще раз.
+  Future<void> _mainButton() async {
+    switch (_phase) {
+      case _Phase.recording:
+        final stop = _stopRecording;
+        if (stop != null && !stop.isCompleted) stop.complete();
+      case _Phase.idle:
+      case _Phase.reference:
+      case _Phase.getReady:
+        await _cancelCycle();
+        await _record(_cycle);
+      case _Phase.review:
+      case _Phase.playback:
+        await _cancelCycle();
+        await _playback(_cycle);
     }
   }
 
-  Future<void> _retry() async {
+  Future<void> _accept() async {
+    await _cancelCycle();
     await widget.audio.deleteLast();
-    setState(() => _hasRecording = false);
-    await _playReference();
+    if (_stage == _Stage.word) {
+      _repeats++;
+      if (_repeats >= requiredRepeats) {
+        setState(() => _stage = _Stage.sentence);
+      } else {
+        setState(() {});
+      }
+      await _runCycle();
+      return;
+    }
+    await widget.progress.markLearned(_word.id);
+    await _next();
   }
 
   Future<void> _cantSpeakNow() async {
+    await _cancelCycle();
     _skipped.add(_word);
     await _next();
   }
@@ -123,22 +203,36 @@ class _LessonScreenState extends State<LessonScreen> {
       _index++;
       _stage = _Stage.word;
       _repeats = 0;
-      _hasRecording = false;
     });
-    await _playReference();
+    await _runCycle();
   }
 
   @override
   void dispose() {
+    _cancelCycle();
     widget.audio.deleteLast();
     super.dispose();
   }
+
+  String get _status => switch (_phase) {
+        _Phase.reference => 'Слухай еталон…',
+        _Phase.getReady => 'Приготуйся…',
+        _Phase.recording => 'Говори! Запис зупиниться сам після паузи',
+        _Phase.playback => 'Твій запис, потім еталон',
+        _Phase.review => 'Звучить як еталон?',
+        _Phase.idle => 'Натисни мікрофон і говори',
+      };
 
   @override
   Widget build(BuildContext context) {
     final theme = Theme.of(context);
     final word = _word;
     final isSentence = _stage == _Stage.sentence;
+    final (IconData mainIcon, String mainLabel) = switch (_phase) {
+      _Phase.recording => (Icons.stop, 'Готово'),
+      _Phase.review || _Phase.playback => (Icons.replay, 'Послухати ще'),
+      _ => (Icons.mic, 'Говорити'),
+    };
     return Scaffold(
       appBar: AppBar(
         title: Text('${widget.title} · ${_index + 1}/${widget.words.length}'),
@@ -192,6 +286,10 @@ class _LessonScreenState extends State<LessonScreen> {
                 Text('Повтори: $_repeats з $requiredRepeats',
                     textAlign: TextAlign.center,
                     style: theme.textTheme.titleMedium),
+              const SizedBox(height: 8),
+              Text(_status,
+                  textAlign: TextAlign.center,
+                  style: theme.textTheme.bodyLarge),
               const SizedBox(height: 16),
               Row(
                 mainAxisAlignment: MainAxisAlignment.spaceEvenly,
@@ -199,48 +297,45 @@ class _LessonScreenState extends State<LessonScreen> {
                   _RoundButton(
                     icon: Icons.volume_up,
                     label: 'Еталон',
-                    onPressed: _recording ? null : _playReference,
+                    onPressed: _phase == _Phase.recording
+                        ? null
+                        : () async {
+                            await _cancelCycle();
+                            _setPhase(_Phase.idle);
+                            await widget.audio.speakReference(_target);
+                          },
                   ),
                   _RoundButton(
-                    icon: _recording ? Icons.stop : Icons.mic,
-                    label: _recording ? 'Стоп' : 'Говори',
+                    icon: mainIcon,
+                    label: mainLabel,
                     big: true,
-                    onPressed: _toggleRecording,
+                    active: _phase == _Phase.recording,
+                    onPressed: _mainButton,
                   ),
                   _RoundButton(
-                    icon: Icons.person,
-                    label: 'Мій запис',
-                    onPressed: _hasRecording && !_recording
-                        ? widget.audio.playLast
-                        : null,
+                    icon: Icons.skip_next,
+                    label: 'Не можу\nговорити',
+                    onPressed: _cantSpeakNow,
                   ),
                 ],
               ),
               const SizedBox(height: 24),
-              if (_hasRecording && !_recording) ...[
-                Text('Порівняй на слух: звучить як еталон?',
-                    textAlign: TextAlign.center,
-                    style: theme.textTheme.bodyLarge),
-                const SizedBox(height: 12),
-                Row(
-                  children: [
-                    Expanded(
-                      child: OutlinedButton(
-                          onPressed: _retry, child: const Text('Ще раз')),
-                    ),
-                    const SizedBox(width: 12),
-                    Expanded(
-                      child: FilledButton(
-                          onPressed: _accept,
-                          child: const Text('Так, звучить')),
-                    ),
-                  ],
-                ),
-              ] else
-                TextButton(
-                  onPressed: _recording ? null : _cantSpeakNow,
-                  child: const Text('Зараз не можу говорити'),
-                ),
+              Row(
+                children: [
+                  Expanded(
+                    child: OutlinedButton(
+                        onPressed:
+                            _phase == _Phase.review ? _runCycle : null,
+                        child: const Text('Ще раз')),
+                  ),
+                  const SizedBox(width: 12),
+                  Expanded(
+                    child: FilledButton(
+                        onPressed: _phase == _Phase.review ? _accept : null,
+                        child: const Text('Так, звучить')),
+                  ),
+                ],
+              ),
             ],
           ),
         ),
@@ -255,30 +350,40 @@ class _RoundButton extends StatelessWidget {
     required this.label,
     required this.onPressed,
     this.big = false,
+    this.active = false,
   });
 
   final IconData icon;
   final String label;
   final VoidCallback? onPressed;
   final bool big;
+  final bool active;
 
   @override
   Widget build(BuildContext context) {
     final size = big ? 88.0 : 60.0;
+    final scheme = Theme.of(context).colorScheme;
     return Column(
       mainAxisSize: MainAxisSize.min,
       children: [
         SizedBox(
           width: size,
           height: size,
-          child: IconButton.filledTonal(
-            onPressed: onPressed,
-            iconSize: big ? 44 : 28,
-            icon: Icon(icon),
-          ),
+          child: active
+              ? IconButton.filled(
+                  onPressed: onPressed,
+                  iconSize: 44,
+                  style: IconButton.styleFrom(backgroundColor: scheme.error),
+                  icon: Icon(icon),
+                )
+              : IconButton.filledTonal(
+                  onPressed: onPressed,
+                  iconSize: big ? 44 : 28,
+                  icon: Icon(icon),
+                ),
         ),
         const SizedBox(height: 6),
-        Text(label),
+        Text(label, textAlign: TextAlign.center),
       ],
     );
   }

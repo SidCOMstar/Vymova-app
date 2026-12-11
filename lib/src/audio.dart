@@ -53,19 +53,34 @@ class AudioService {
     return _lastRecording;
   }
 
+  /// Гучність мікрофона (dBFS) кожні 100 мс під час запису.
+  Stream<Amplitude> amplitude() =>
+      _recorder.onAmplitudeChanged(const Duration(milliseconds: 100));
+
+  Future<void> stopAll() async {
+    await _tts.stop();
+    await _player.stop();
+  }
+
+  /// Програє мій запис і чекає, поки він закінчиться.
   Future<void> playLast() async {
     final path = _lastRecording;
     if (path == null) return;
     await _tts.stop();
     await _player.setFilePath(path);
-    await _player.play();
+    final done = _player.playerStateStream
+        .firstWhere((s) => s.processingState == ProcessingState.completed)
+        .timeout(const Duration(seconds: 20), onTimeout: () => _player.playerState);
+    _player.play();
+    await done;
+    await _player.stop();
   }
 
-  /// Еталон, пауза, мій запис.
-  Future<void> playBoth(String text) async {
-    await speakReference(text);
-    await Future<void>.delayed(const Duration(milliseconds: 400));
+  /// Мій запис, пауза, еталон.
+  Future<void> playMineThenReference(String text) async {
     await playLast();
+    await Future<void>.delayed(const Duration(milliseconds: 500));
+    await speakReference(text);
   }
 
   Future<void> deleteLast() async {
