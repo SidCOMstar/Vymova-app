@@ -42,6 +42,26 @@ def load_words(dart_file: Path) -> list[tuple[str, str, str]]:
     return words
 
 
+def fix_espeak_path() -> None:
+    """espeak-ng на Windows не відкриває свої дані зі шляху з кирилицею
+    (наприклад C:\\Users\\Ігор\\...). Тоді копіюємо їх у шлях латиницею."""
+    import os
+    import shutil
+    import espeakng_loader
+
+    src = Path(espeakng_loader.get_data_path())
+    if str(src).isascii():
+        return
+    base = Path(os.environ.get('PUBLIC', r'C:\Users\Public'))
+    if not str(base).isascii():
+        base = Path(os.environ.get('SystemDrive', 'C:') + '\\')
+    dst = base / 'repeat-kokoro' / 'espeak-ng-data'
+    if not (dst / 'phontab').exists():
+        print(f'Копіюю дані espeak у {dst} (шлях без кирилиці)...')
+        shutil.copytree(src, dst, dirs_exist_ok=True)
+    espeakng_loader.get_data_path = lambda: str(dst)
+
+
 def trim(audio: np.ndarray, pad: float = 0.08) -> np.ndarray:
     """Обрізає тишу на початку й в кінці, лишає маленький запас."""
     loud = np.nonzero(np.abs(audio) > 0.01)[0]
@@ -89,6 +109,7 @@ def main() -> None:
     words = load_words(words_file)
 
     print('Завантажую Kokoro (перший раз качає модель ~330 МБ)...')
+    fix_espeak_path()
     from kokoro import KPipeline
     pipeline = KPipeline(lang_code='b', repo_id='hexgrad/Kokoro-82M')
 
