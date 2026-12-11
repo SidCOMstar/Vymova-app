@@ -1,0 +1,51 @@
+import 'package:shared_preferences/shared_preferences.dart';
+
+/// Прогрес зберігається лише на телефоні.
+/// Для кожного слова: коли вивчене і на якому кроці повторення воно зараз.
+class Progress {
+  Progress(this._prefs);
+
+  final SharedPreferences _prefs;
+
+  static Future<Progress> load() async =>
+      Progress(await SharedPreferences.getInstance());
+
+  /// Інтервали повторення в днях.
+  static const intervals = [1, 3, 7, 16, 35];
+
+  /// Скільки днів можна прострочити повторення, перш ніж слово
+  /// повернеться до невивчених.
+  static const graceDays = 3;
+
+  DateTime? _date(String key) {
+    final ms = _prefs.getInt(key);
+    return ms == null ? null : DateTime.fromMillisecondsSinceEpoch(ms);
+  }
+
+  bool isLearned(String wordId) {
+    final due = dueDate(wordId);
+    if (due == null) return false;
+    return DateTime.now().difference(due).inDays <= graceDays;
+  }
+
+  DateTime? dueDate(String wordId) => _date('due_$wordId');
+
+  bool isDue(String wordId) {
+    final due = dueDate(wordId);
+    return due != null && isLearned(wordId) && !due.isAfter(DateTime.now());
+  }
+
+  Future<void> markLearned(String wordId) async {
+    final step = isLearned(wordId) ? (_prefs.getInt('step_$wordId') ?? -1) : -1;
+    final next = (step + 1).clamp(0, intervals.length - 1);
+    await _prefs.setInt('step_$wordId', next);
+    await _prefs.setInt(
+      'due_$wordId',
+      DateTime.now()
+          .add(Duration(days: intervals[next]))
+          .millisecondsSinceEpoch,
+    );
+  }
+
+  int learnedCount(Iterable<String> ids) => ids.where(isLearned).length;
+}
