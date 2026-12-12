@@ -1,6 +1,7 @@
 import 'package:material_ui/material_ui.dart';
 
 import 'audio.dart';
+import 'lesson.dart' show requiredRepeats;
 import 'letters.dart';
 import 'progress.dart';
 import 'search.dart';
@@ -34,7 +35,7 @@ const rewards = {
   'things': ('📚', 'Попросиш ручку чи чашку'),
 };
 
-const appVersion = '0.7.1';
+const appVersion = '0.7.2';
 
 List<Word> get allWords => [for (final g in groups) ...g.words];
 
@@ -173,6 +174,8 @@ class _DictionaryScreenState extends State<DictionaryScreen> {
                               leading: Icon(
                                 progress.isLearned(w.id)
                                     ? Icons.check_circle
+                                    : progress.isStarted(w.id)
+                                    ? Icons.timelapse
                                     : Icons.circle_outlined,
                               ),
                               title: Text('${w.en}  ${w.ipa}'),
@@ -325,6 +328,80 @@ class StatsScreen extends StatelessWidget {
             trailing: Text(
               '${progress.lettersDone.length} / ${letters.length}',
             ),
+          ),
+        ],
+      ),
+    );
+  }
+}
+
+/// Як працює навчання: повтори, коли слово вивчене, як перейти на рівень.
+class RulesScreen extends StatelessWidget {
+  const RulesScreen({super.key});
+
+  @override
+  Widget build(BuildContext context) {
+    final theme = Theme.of(context);
+    Widget section(IconData icon, String title, String text) => ListTile(
+      leading: Icon(icon, color: theme.colorScheme.primary),
+      title: Text(title, style: theme.textTheme.titleSmall),
+      subtitle: Padding(
+        padding: const EdgeInsets.only(top: 4),
+        child: Text(text, style: theme.textTheme.bodyMedium),
+      ),
+    );
+    final later = Progress.intervals.skip(Progress.daysToLearn - 1).join(', ');
+    return Scaffold(
+      appBar: AppBar(title: const Text('Правила')),
+      body: ListView(
+        padding: const EdgeInsets.symmetric(vertical: 8),
+        children: [
+          section(
+            Icons.record_voice_over_outlined,
+            'Одне тренування слова',
+            'Слухаєш еталон і повторюєш слово $requiredRepeats рази. '
+                'Потім кажеш його в реченні. Після кожного запису ти сам '
+                'вирішуєш, чи звучить правильно: підказка розпізнавача '
+                'лише допомагає.',
+          ),
+          section(
+            Icons.event_repeat,
+            'Коли слово вивчене',
+            'Слово треба вимовити ${Progress.daysToLearn} різні дні '
+                'поспіль. Перші дні воно з\'являється щодня в «Повторенні». '
+                'На ${Progress.daysToLearn}-й день слово вивчене ✓. Повтор '
+                'того самого дня не рахується.',
+          ),
+          section(
+            Icons.schedule,
+            'Далі все рідше',
+            'Вивчене слово повертається через $later днів. '
+                'Якщо пропустити повторення більше ніж на '
+                '${Progress.graceDays} дні, слово знову стає невивченим.',
+          ),
+          section(
+            Icons.timelapse,
+            'Значки в словнику',
+            '○ ще не вчили, ◔ вчиш зараз, ✓ вивчене.',
+          ),
+          section(
+            Icons.flag_outlined,
+            'Перехід на наступний рівень',
+            'Рівень пройдено, коли вивчені всі слова всіх його груп. '
+                'Тоді «Далі за планом» веде до наступного рівня. Групи '
+                'будь-якого рівня можна обрати й раніше в меню вибору слів.',
+          ),
+          section(
+            Icons.emoji_events_outlined,
+            'Нагороди',
+            'За кожну повністю вивчену групу відкривається можливість, '
+                'наприклад «Замовиш каву й суп у кафе».',
+          ),
+          section(
+            Icons.spellcheck,
+            'Перевірка граматики',
+            'Набираєш слова й складаєш речення без мікрофона. '
+                'Він допомагає запам\'ятати, але не зараховує слова.',
           ),
         ],
       ),

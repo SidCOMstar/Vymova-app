@@ -31,9 +31,10 @@ class _HomeScreenState extends State<HomeScreen> {
 
   List<Word> get _due => allWords.where((w) => _p.isDue(w.id)).toList();
 
+  /// Перша група, у якій є слова, яких ще не почали вчити.
   WordGroup? get _firstUnfinished {
     for (final g in groups) {
-      if (!groupFinished(_p, g)) return g;
+      if (g.words.any((w) => !_p.isStarted(w.id))) return g;
     }
     return null;
   }
@@ -547,6 +548,11 @@ class _Menu extends StatelessWidget {
             leading: const Icon(Icons.abc),
             title: const Text('Букви'),
             onTap: () => go(LettersScreen(audio: audio, progress: progress)),
+          ),
+          ListTile(
+            leading: const Icon(Icons.rule),
+            title: const Text('Правила'),
+            onTap: () => go(const RulesScreen()),
           ),
           ListTile(
             leading: const Icon(Icons.settings_outlined),

@@ -66,9 +66,8 @@ class _LessonScreenState extends State<LessonScreen> {
     WidgetsBinding.instance.addPostFrameCallback((_) => _start());
   }
 
-  /// Вивчене слово, яке ще не пора повторювати.
-  bool _done(Word w) =>
-      widget.progress.isLearned(w.id) && !widget.progress.isDue(w.id);
+  /// Сьогодні слово вже пройдене, наступне повторення пізніше.
+  bool _done(Word w) => widget.progress.isDoneForNow(w.id);
 
   /// Якщо частину групи вже вивчено, питаємо: продовжити чи почати спочатку.
   Future<void> _start() async {
@@ -81,7 +80,7 @@ class _LessonScreenState extends State<LessonScreen> {
         builder: (context) => AlertDialog(
           title: const Text('Продовжимо?'),
           content: Text(
-            'Уже вивчено $done з ${widget.words.length} слів. '
+            'Сьогодні вже пройдено $done з ${widget.words.length} слів. '
             'Лишилося ${left.length}.',
           ),
           actions: [

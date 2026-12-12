@@ -10,8 +10,13 @@ class Progress {
   static Future<Progress> load() async =>
       Progress(await SharedPreferences.getInstance());
 
-  /// Інтервали повторення в днях.
-  static const intervals = [1, 3, 7, 16, 35];
+  /// Через скільки днів слово з'явиться знову після кожного вдалого дня.
+  /// Перші 3 дні поспіль слово вчимо щодня, на 3-й день воно вивчене,
+  /// далі повторюємо все рідше.
+  static const intervals = [1, 1, 4, 10, 21, 45];
+
+  /// Скільки днів поспіль треба вимовити слово, щоб воно стало вивченим.
+  static const daysToLearn = 3;
 
   /// Скільки днів можна прострочити повторення, перш ніж слово
   /// повернеться до невивчених.
@@ -22,28 +27,50 @@ class Progress {
     return ms == null ? null : DateTime.fromMillisecondsSinceEpoch(ms);
   }
 
-  bool isLearned(String wordId) {
+  static DateTime _today() {
+    final now = DateTime.now();
+    return DateTime(now.year, now.month, now.day);
+  }
+
+  /// Слово вже почали вчити і не закинули (повторення не прострочене).
+  bool isStarted(String wordId) {
     final due = dueDate(wordId);
     if (due == null) return false;
     return DateTime.now().difference(due).inDays <= graceDays;
   }
 
+  /// Скільки вдалих днів у слова (0, якщо ще не вчили або закинули).
+  int daysDone(String wordId) =>
+      isStarted(wordId) ? (_prefs.getInt('step_$wordId') ?? 0) + 1 : 0;
+
+  /// Вивчене: вимовлене щонайменше [daysToLearn] різні дні.
+  bool isLearned(String wordId) => daysDone(wordId) >= daysToLearn;
+
   DateTime? dueDate(String wordId) => _date('due_$wordId');
 
+  /// Слово сьогодні чекає на повторення.
   bool isDue(String wordId) {
     final due = dueDate(wordId);
-    return due != null && isLearned(wordId) && !due.isAfter(DateTime.now());
+    return due != null && isStarted(wordId) && !due.isAfter(DateTime.now());
   }
 
+  /// Сьогодні слово вже пройдене, наступний раз пізніше.
+  bool isDoneForNow(String wordId) => isStarted(wordId) && !isDue(wordId);
+
+  /// Слово вдало вимовлене сьогодні. Повтор того самого дня не рахується.
   Future<void> markLearned(String wordId) async {
-    final step = isLearned(wordId) ? (_prefs.getInt('step_$wordId') ?? -1) : -1;
+    if (isDoneForNow(wordId)) return;
+    final step = isStarted(wordId) ? (_prefs.getInt('step_$wordId') ?? -1) : -1;
     final next = (step + 1).clamp(0, intervals.length - 1);
     await _prefs.setInt('step_$wordId', next);
+    final day = _today();
     await _prefs.setInt(
       'due_$wordId',
-      DateTime.now()
-          .add(Duration(days: intervals[next]))
-          .millisecondsSinceEpoch,
+      DateTime(
+        day.year,
+        day.month,
+        day.day + intervals[next],
+      ).millisecondsSinceEpoch,
     );
   }
 
