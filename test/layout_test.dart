@@ -6,6 +6,7 @@ import 'package:repeat/src/letters.dart';
 import 'package:repeat/src/letters_screen.dart';
 import 'package:repeat/src/progress.dart';
 import 'package:repeat/src/select_screen.dart';
+import 'package:repeat/src/talk_screen.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
 Future<Progress> _progress() async {
@@ -28,6 +29,11 @@ void main() {
 
       await show(HomeScreen(audio: audio, progress: p));
       expect(find.text('Почати тренування'), findsOneWidget);
+      expect(find.text('Речення та діалоги'), findsOneWidget);
+      await show(TalkListScreen(audio: audio, progress: p));
+      await tester.tap(find.text('Діалоги'));
+      await tester.pumpAndSettle();
+      expect(find.text('У кафе'), findsOneWidget);
       await show(SelectScreen(audio: audio, progress: p));
       await show(LettersScreen(audio: audio, progress: p));
       for (var i = 0; i < letters.length; i++) {

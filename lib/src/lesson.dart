@@ -388,10 +388,7 @@ class _LessonScreenState extends State<LessonScreen> {
                               ],
                               if (_checking || _result != null) ...[
                                 const SizedBox(height: 16),
-                                _HeardLine(
-                                  checking: _checking,
-                                  result: _result,
-                                ),
+                                HeardLine(checking: _checking, result: _result),
                               ],
                               if (word.tip != null) ...[
                                 const SizedBox(height: 16),
@@ -448,7 +445,7 @@ class _LessonScreenState extends State<LessonScreen> {
               Row(
                 mainAxisAlignment: MainAxisAlignment.spaceEvenly,
                 children: [
-                  _RoundButton(
+                  RoundButton(
                     icon: Icons.volume_up,
                     label: 'Еталон',
                     onPressed: canListen
@@ -463,7 +460,7 @@ class _LessonScreenState extends State<LessonScreen> {
                           }
                         : null,
                   ),
-                  _RoundButton(
+                  RoundButton(
                     icon: _phase == _Phase.idle ? Icons.mic : Icons.replay,
                     label: _phase == _Phase.idle ? 'Говорити' : 'Щераз',
                     onPressed: switch (_phase) {
@@ -472,7 +469,7 @@ class _LessonScreenState extends State<LessonScreen> {
                       _ => null,
                     },
                   ),
-                  _RoundButton(
+                  RoundButton(
                     icon: Icons.check,
                     label: 'Правильно',
                     big: true,
@@ -488,8 +485,9 @@ class _LessonScreenState extends State<LessonScreen> {
   }
 }
 
-class _RoundButton extends StatelessWidget {
-  const _RoundButton({
+class RoundButton extends StatelessWidget {
+  const RoundButton({
+    super.key,
     required this.icon,
     required this.label,
     required this.onPressed,
@@ -524,8 +522,8 @@ class _RoundButton extends StatelessWidget {
 }
 
 /// «Почуто: …» з кольоровою позначкою. Це підказка, а не вирок.
-class _HeardLine extends StatelessWidget {
-  const _HeardLine({required this.checking, required this.result});
+class HeardLine extends StatelessWidget {
+  const HeardLine({super.key, required this.checking, required this.result});
 
   final bool checking;
   final PronResult? result;

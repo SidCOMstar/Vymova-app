@@ -88,6 +88,12 @@ class Progress {
   Future<void> markLetterDone(String char) =>
       _prefs.setStringList('letters_done', {...lettersDone, char}.toList());
 
+  /// Пройдені набори речень і діалоги (розділ «Речення та діалоги»).
+  Set<String> get talksDone =>
+      (_prefs.getStringList('talks_done') ?? const []).toSet();
+  Future<void> markTalkDone(String id) =>
+      _prefs.setStringList('talks_done', {...talksDone, id}.toList());
+
   /// Обрані групи слів (порожньо = далі за планом).
   Set<String> get selectedGroups =>
       (_prefs.getStringList('selected_groups') ?? const []).toSet();
