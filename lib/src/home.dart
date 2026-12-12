@@ -10,6 +10,7 @@ import 'menu_screens.dart';
 import 'progress.dart';
 import 'quiet.dart';
 import 'select_screen.dart';
+import 'talk_screen.dart';
 import 'words.dart';
 
 /// Світло-блакитний колір застосунку, як на ескізі Ігоря.
@@ -194,7 +195,7 @@ class _HomeScreenState extends State<HomeScreen> {
               ),
               const SizedBox(height: 12),
               SizedBox(
-                height: 52,
+                height: 48,
                 child: OutlinedButton(
                   onPressed: () =>
                       _push(SelectScreen(audio: widget.audio, progress: p)),
@@ -222,7 +223,17 @@ class _HomeScreenState extends State<HomeScreen> {
               ),
               const SizedBox(height: 8),
               SizedBox(
-                height: 52,
+                height: 48,
+                child: FilledButton.tonalIcon(
+                  onPressed: () =>
+                      _push(TalkListScreen(audio: widget.audio, progress: p)),
+                  icon: const Icon(Icons.forum_outlined),
+                  label: const Text('Речення та діалоги'),
+                ),
+              ),
+              const SizedBox(height: 8),
+              SizedBox(
+                height: 48,
                 child: OutlinedButton.icon(
                   onPressed: () => _start(quiet: true),
                   icon: const Icon(Icons.spellcheck),
@@ -350,36 +361,45 @@ class _InfoCard extends StatelessWidget {
       child: InkWell(
         borderRadius: BorderRadius.circular(12),
         onTap: onTap,
-        child: Padding(
-          padding: const EdgeInsets.all(12),
-          child: Column(
-            crossAxisAlignment: CrossAxisAlignment.start,
-            children: [
-              Row(
+        child: LayoutBuilder(
+          builder: (context, box) {
+            // Маленький екран: назва в один рядок, а на зовсім малому без деталей.
+            final compact = box.maxHeight < 150;
+            final tiny = box.maxHeight < 110;
+            return Padding(
+              padding: const EdgeInsets.all(12),
+              child: Column(
+                crossAxisAlignment: CrossAxisAlignment.start,
                 children: [
-                  Icon(icon, size: 20, color: scheme.primary),
-                  const SizedBox(width: 6),
-                  Text(title, style: theme.textTheme.labelLarge),
+                  Row(
+                    children: [
+                      Icon(icon, size: 20, color: scheme.primary),
+                      const SizedBox(width: 6),
+                      Text(title, style: theme.textTheme.labelLarge),
+                    ],
+                  ),
+                  const Spacer(),
+                  Text(
+                    value,
+                    maxLines: compact ? 1 : 2,
+                    overflow: TextOverflow.ellipsis,
+                    style: theme.textTheme.titleMedium,
+                  ),
+                  if (!tiny) ...[
+                    const SizedBox(height: 4),
+                    Text(
+                      detail,
+                      maxLines: 1,
+                      overflow: TextOverflow.ellipsis,
+                      style: theme.textTheme.bodySmall,
+                    ),
+                  ],
+                  const SizedBox(height: 8),
+                  LinearProgressIndicator(value: progress, minHeight: 6),
                 ],
               ),
-              const Spacer(),
-              Text(
-                value,
-                maxLines: 2,
-                overflow: TextOverflow.ellipsis,
-                style: theme.textTheme.titleMedium,
-              ),
-              const SizedBox(height: 4),
-              Text(
-                detail,
-                maxLines: 1,
-                overflow: TextOverflow.ellipsis,
-                style: theme.textTheme.bodySmall,
-              ),
-              const SizedBox(height: 8),
-              LinearProgressIndicator(value: progress, minHeight: 6),
-            ],
-          ),
+            );
+          },
         ),
       ),
     );

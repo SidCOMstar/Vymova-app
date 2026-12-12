@@ -5,7 +5,8 @@
          python make_audio.py --samples     -> приклади всіх британських голосів
          python make_audio.py --voice bm_george --speed 0.85
 
-Результат: папка audio/ з файлами w_<id>.ogg (слово) і s_<id>.ogg (речення).
+Результат: папка audio/ з файлами w_<id>.ogg (слово), s_<id>.ogg (речення)
+і p_<id>.ogg (фрази з розділу «Речення та діалоги», файл phrases.dart).
 """
 
 import argparse
@@ -52,6 +53,16 @@ def load_letter_words(dart_file: Path) -> list[str]:
     for m in _LETTER_WORD.finditer(text):
         seen.setdefault(m[1].replace("\\'", "'"), None)
     return list(seen)
+
+
+_SAY = re.compile(r"Say\(\s*" + r",\s*".join([_STR] * 3) + r"(\s*,\s*partner:\s*true)?")
+
+
+def load_phrases(dart_file: Path) -> list[tuple[str, str, bool]]:
+    """(id, фраза, чи це репліка співрозмовника) з lib/src/phrases.dart."""
+    text = dart_file.read_text(encoding='utf-8')
+    unescape = lambda s: s.replace("\\'", "'")
+    return [(m[1], unescape(m[2]), bool(m[4])) for m in _SAY.finditer(text)]
 
 
 def find_file(name: str, given: Path | None) -> Path | None:
@@ -143,6 +154,11 @@ def main() -> None:
                     help='1.0 звичайна швидкість, 0.8 повільніше')
     ap.add_argument('--letters', type=Path, default=None,
                     help='шлях до letters.dart (за замовчуванням шукає сам)')
+    ap.add_argument('--phrases', type=Path, default=None,
+                    help='шлях до phrases.dart (за замовчуванням шукає сам)')
+    ap.add_argument('--partner-voice', default='bm_george',
+                    choices=BRITISH_VOICES,
+                    help='голос співрозмовника в діалогах')
     ap.add_argument('--force', action='store_true',
                     help='перезаписати файли, які вже є (інакше пропускає їх)')
     ap.add_argument('--samples', action='store_true',
@@ -155,6 +171,10 @@ def main() -> None:
     words = load_words(words_file)
     letters_file = find_file('letters.dart', args.letters)
     letter_words = load_letter_words(letters_file) if letters_file else []
+    phrases_file = find_file('phrases.dart', args.phrases)
+    phrases = load_phrases(phrases_file) if phrases_file else []
+    if phrases_file is None:
+        print('Увага: не знайшов phrases.dart, фрази й діалоги пропускаю.')
 
     print('Завантажую Kokoro (перший раз качає модель ~330 МБ)...')
     fix_espeak_path()
@@ -175,15 +195,19 @@ def main() -> None:
 
     jobs = []
     for wid, word, sentence in words:
-        jobs.append((args.out / f'w_{wid}.ogg', OVERRIDES.get(wid, word + '.')))
-        jobs.append((args.out / f's_{wid}.ogg', sentence))
+        jobs.append((args.out / f'w_{wid}.ogg', OVERRIDES.get(wid, word + '.'),
+                     args.voice))
+        jobs.append((args.out / f's_{wid}.ogg', sentence, args.voice))
     for word in letter_words:
         jobs.append((args.out / f'x_{word.lower()}.ogg',
-                     OVERRIDES.get(word.lower(), word + '.')))
-    todo = [(path, text) for path, text in jobs if args.force or not path.exists()]
+                     OVERRIDES.get(word.lower(), word + '.'), args.voice))
+    for pid, text, partner in phrases:
+        jobs.append((args.out / f'p_{pid}.ogg', text,
+                     args.partner_voice if partner else args.voice))
+    todo = [job for job in jobs if args.force or not job[0].exists()]
     print(f'Файлів усього {len(jobs)}, треба озвучити {len(todo)}.')
-    for i, (path, text) in enumerate(todo, 1):
-        save(path, speak(pipeline, text, args.voice, args.speed))
+    for i, (path, text, voice) in enumerate(todo, 1):
+        save(path, speak(pipeline, text, voice, args.speed))
         print(f'[{i}/{len(todo)}] {path.name}')
     print(f'Готово: {len(todo)} нових файлів у {args.out}')
 
