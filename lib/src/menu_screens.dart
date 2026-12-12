@@ -3,6 +3,7 @@ import 'package:material_ui/material_ui.dart';
 import 'audio.dart';
 import 'letters.dart';
 import 'progress.dart';
+import 'search.dart';
 import 'words.dart';
 
 /// Нагорода-можливість за повністю вивчену групу.
@@ -17,7 +18,7 @@ const rewards = {
   'describe': ('✨', 'Опишеш, яке все навколо'),
 };
 
-const appVersion = '0.5';
+const appVersion = '0.6';
 
 List<Word> get allWords => [for (final g in groups) ...g.words];
 
@@ -66,7 +67,7 @@ class ProfileScreen extends StatelessWidget {
   }
 }
 
-class DictionaryScreen extends StatelessWidget {
+class DictionaryScreen extends StatefulWidget {
   const DictionaryScreen({
     super.key,
     required this.progress,
@@ -77,37 +78,90 @@ class DictionaryScreen extends StatelessWidget {
   final AudioService audio;
 
   @override
+  State<DictionaryScreen> createState() => _DictionaryScreenState();
+}
+
+class _DictionaryScreenState extends State<DictionaryScreen> {
+  final _search = TextEditingController();
+
+  @override
+  void dispose() {
+    _search.dispose();
+    super.dispose();
+  }
+
+  @override
   Widget build(BuildContext context) {
+    final progress = widget.progress;
+    final q = _search.text;
+    final shown = [
+      for (final g in groups)
+        (g, g.words.where((w) => wordMatches(w, q)).toList()),
+    ].where((e) => e.$2.isNotEmpty).toList();
     return Scaffold(
       appBar: AppBar(title: const Text('Словник')),
-      body: ListView(
-        children: [
-          for (final g in groups) ...[
-            ListTile(
-              title: Text(
-                g.title,
-                style: Theme.of(context).textTheme.titleSmall
-                    ?.copyWith(color: Theme.of(context).colorScheme.primary),
+      body: SafeArea(
+        child: Column(
+          children: [
+            Padding(
+              padding: const EdgeInsets.fromLTRB(16, 8, 16, 8),
+              child: TextField(
+                controller: _search,
+                onChanged: (_) => setState(() {}),
+                decoration: InputDecoration(
+                  prefixIcon: const Icon(Icons.search),
+                  hintText: 'Слово українською або англійською',
+                  border: const OutlineInputBorder(),
+                  isDense: true,
+                  suffixIcon: q.isEmpty
+                      ? null
+                      : IconButton(
+                          tooltip: 'Очистити',
+                          icon: const Icon(Icons.clear),
+                          onPressed: () => setState(_search.clear),
+                        ),
+                ),
               ),
-              dense: true,
             ),
-            for (final w in g.words)
-              ListTile(
-                leading: Icon(
-                  progress.isLearned(w.id)
-                      ? Icons.check_circle
-                      : Icons.circle_outlined,
-                ),
-                title: Text('${w.en}  ${w.ipa}'),
-                subtitle: Text(w.uk),
-                trailing: const Icon(Icons.volume_up),
-                onTap: () => audio.speakReference(
-                  w.en,
-                  asset: 'assets/audio/w_${w.id}.ogg',
-                ),
-              ),
+            Expanded(
+              child: shown.isEmpty
+                  ? const Center(child: Text('Нічого не знайдено'))
+                  : ListView(
+                      children: [
+                        for (final (g, words) in shown) ...[
+                          ListTile(
+                            title: Text(
+                              g.title,
+                              style: Theme.of(context).textTheme.titleSmall
+                                  ?.copyWith(
+                                    color: Theme.of(context)
+                                        .colorScheme
+                                        .primary,
+                                  ),
+                            ),
+                            dense: true,
+                          ),
+                          for (final w in words)
+                            ListTile(
+                              leading: Icon(
+                                progress.isLearned(w.id)
+                                    ? Icons.check_circle
+                                    : Icons.circle_outlined,
+                              ),
+                              title: Text('${w.en}  ${w.ipa}'),
+                              subtitle: Text(w.uk),
+                              trailing: const Icon(Icons.volume_up),
+                              onTap: () => widget.audio.speakReference(
+                                w.en,
+                                asset: 'assets/audio/w_${w.id}.ogg',
+                              ),
+                            ),
+                        ],
+                      ],
+                    ),
+            ),
           ],
-        ],
+        ),
       ),
     );
   }
