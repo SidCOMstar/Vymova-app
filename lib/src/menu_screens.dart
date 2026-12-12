@@ -16,14 +16,38 @@ const rewards = {
   'actions': ('🏃', 'Розкажеш, що робиш'),
   'city': ('🚌', 'Знайдеш дорогу в місті'),
   'describe': ('✨', 'Опишеш, яке все навколо'),
+  'numbers': ('🔢', 'Порахуєш до ста'),
+  'time': ('🕒', 'Домовишся на завтра'),
+  'body': ('🖐', 'Покажеш лікарю, що болить'),
+  'clothes': ('👕', 'Купиш одяг у магазині'),
+  'weather': ('☀️', 'Розкажеш про погоду'),
+  'cafe': ('☕', 'Замовиш каву й суп у кафе'),
+  'polite': ('🙂', 'Привітаєшся і подякуєш'),
+  'questions': ('❓', 'Спитаєш, де, коли і як'),
+  'verbs': ('🛒', 'Скажеш, чого хочеш'),
+  'verbs2': ('🗣', 'Попросиш відкрити чи сісти'),
+  'jobs': ('👩‍⚕️', 'Назвеш професії'),
+  'computer': ('💻', 'Назвеш речі на комп\'ютері'),
+  'travel': ('🚆', 'Купиш квиток на потяг'),
+  'describe2': ('👍', 'Скажеш, що добре, а що погано'),
+  'places': ('🏥', 'Знайдеш лікарню чи банк'),
+  'things': ('📚', 'Попросиш ручку чи чашку'),
 };
 
-const appVersion = '0.6';
+const appVersion = '0.7';
 
 List<Word> get allWords => [for (final g in groups) ...g.words];
 
 bool groupFinished(Progress p, WordGroup g) =>
     g.words.every((w) => p.isLearned(w.id));
+
+/// Поточний рівень: перший, у якому ще є невивчена група.
+Level currentLevel(Progress p) {
+  for (final g in groups) {
+    if (!groupFinished(p, g)) return levelById(g.level);
+  }
+  return levels.last;
+}
 
 class ProfileScreen extends StatelessWidget {
   const ProfileScreen({super.key, required this.progress});
@@ -33,14 +57,15 @@ class ProfileScreen extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final learned = progress.learnedCount(allWords.map((w) => w.id));
+    final level = currentLevel(progress);
     return Scaffold(
       appBar: AppBar(title: const Text('Профіль')),
       body: ListView(
         children: [
-          const ListTile(
-            leading: Icon(Icons.flag_outlined),
-            title: Text('Рівень'),
-            subtitle: Text('Початковий (0 → A1)'),
+          ListTile(
+            leading: const Icon(Icons.flag_outlined),
+            title: const Text('Рівень'),
+            subtitle: Text('${level.title} · ${level.about}'),
           ),
           ListTile(
             leading: const Icon(Icons.menu_book_outlined),
@@ -131,7 +156,9 @@ class _DictionaryScreenState extends State<DictionaryScreen> {
                         for (final (g, words) in shown) ...[
                           ListTile(
                             title: Text(
-                              g.title,
+                              g.level == '0'
+                                  ? g.title
+                                  : '${g.title} · ${g.level}',
                               style: Theme.of(context).textTheme.titleSmall
                                   ?.copyWith(
                                     color: Theme.of(context)

@@ -1,7 +1,7 @@
 name: repeat
 description: "Repeat ↺ — offline English learning with pronunciation practice."
 publish_to: 'none'
-version: 0.6.0+11
+version: 0.7.0+12
 
 environment:
   sdk: ^3.14.3

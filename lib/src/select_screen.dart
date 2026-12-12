@@ -101,7 +101,9 @@ class _SelectScreenState extends State<SelectScreen> {
                       ),
                     ),
                   const Divider(height: 1),
-                  for (final g in shown)
+                  for (final (i, g) in shown.indexed) ...[
+                    if (q.isEmpty && (i == 0 || shown[i - 1].level != g.level))
+                      _LevelHeader(level: levelById(g.level), progress: p),
                     CheckboxListTile(
                       value: _selected.contains(g.id),
                       onChanged: (v) => _toggle(g.id, v ?? false),
@@ -119,11 +121,42 @@ class _SelectScreenState extends State<SelectScreen> {
                                   .join(', '),
                       ),
                     ),
+                  ],
                 ],
               ),
             ),
           ],
         ),
+      ),
+    );
+  }
+}
+
+class _LevelHeader extends StatelessWidget {
+  const _LevelHeader({required this.level, required this.progress});
+
+  final Level level;
+  final Progress progress;
+
+  @override
+  Widget build(BuildContext context) {
+    final words = [for (final g in groupsOfLevel(level.id)) ...g.words];
+    final learned = progress.learnedCount(words.map((w) => w.id));
+    final theme = Theme.of(context);
+    return Padding(
+      padding: const EdgeInsets.fromLTRB(16, 16, 16, 4),
+      child: Row(
+        children: [
+          Expanded(
+            child: Text(
+              '${level.title} · ${level.about}',
+              style: theme.textTheme.titleSmall?.copyWith(
+                color: theme.colorScheme.primary,
+              ),
+            ),
+          ),
+          Text('$learned/${words.length}', style: theme.textTheme.bodySmall),
+        ],
       ),
     );
   }

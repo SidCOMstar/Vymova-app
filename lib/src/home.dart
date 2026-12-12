@@ -84,7 +84,10 @@ class _HomeScreenState extends State<HomeScreen> {
   Widget build(BuildContext context) {
     final p = _p;
     final theme = Theme.of(context);
-    final ids = allWords.map((w) => w.id).toList();
+    final level = currentLevel(p);
+    final ids = [
+      for (final g in groupsOfLevel(level.id)) ...g.words.map((w) => w.id),
+    ];
     final learned = p.learnedCount(ids);
     final due = _due;
     final (planTitle, planWords) = _plan;
@@ -111,7 +114,7 @@ class _HomeScreenState extends State<HomeScreen> {
                   crossAxisAlignment: CrossAxisAlignment.start,
                   children: [
                     Text(
-                      'Вивчено $learned/${ids.length}',
+                      '${level.title} · вивчено $learned/${ids.length}',
                       style: theme.textTheme.titleMedium,
                     ),
                     const SizedBox(height: 8),
