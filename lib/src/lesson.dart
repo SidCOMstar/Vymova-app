@@ -236,20 +236,24 @@ class _LessonScreenState extends State<LessonScreen> {
   @override
   Widget build(BuildContext context) {
     final theme = Theme.of(context);
+    final scheme = theme.colorScheme;
     final word = _word;
     final isSentence = _stage == _Stage.sentence;
-    final (IconData mainIcon, String mainLabel) = switch (_phase) {
-      _Phase.recording => (Icons.stop, 'Готово'),
-      _Phase.review || _Phase.playback => (Icons.replay, 'Послухати ще'),
-      _ => (Icons.mic, 'Говорити'),
-    };
+    final canListen = _phase == _Phase.idle || _phase == _Phase.review;
     return Scaffold(
       appBar: AppBar(
-        title: Text('${widget.title} · ${_index + 1}/${widget.words.length}'),
+        title: Text('${widget.title} ${_index + 1}/${widget.words.length}'),
+        actions: [
+          IconButton(
+            tooltip: 'Не можу зараз говорити',
+            onPressed: _cantSpeakNow,
+            icon: const Icon(Icons.skip_next),
+          ),
+        ],
       ),
       body: SafeArea(
         child: Padding(
-          padding: const EdgeInsets.all(24),
+          padding: const EdgeInsets.all(20),
           child: Column(
             crossAxisAlignment: CrossAxisAlignment.stretch,
             children: [
@@ -258,110 +262,148 @@ class _LessonScreenState extends State<LessonScreen> {
                     (_index + (isSentence ? 0.75 : _repeats / 4)) /
                     widget.words.length,
               ),
-              const SizedBox(height: 32),
-              if (!isSentence) ...[
-                Text(
-                  word.en,
-                  textAlign: TextAlign.center,
-                  style: theme.textTheme.displayMedium,
+              const SizedBox(height: 16),
+              // Картка слова (стопка карток, як на ескізі)
+              Expanded(
+                child: Stack(
+                  children: [
+                    Positioned.fill(
+                      top: 10,
+                      left: 8,
+                      right: 8,
+                      child: Card(color: scheme.surfaceContainerHigh),
+                    ),
+                    Positioned.fill(
+                      bottom: 10,
+                      child: Card(
+                        elevation: 2,
+                        child: Padding(
+                          padding: const EdgeInsets.all(20),
+                          child: Column(
+                            mainAxisAlignment: MainAxisAlignment.center,
+                            crossAxisAlignment: CrossAxisAlignment.stretch,
+                            children: [
+                              if (!isSentence) ...[
+                                Text(
+                                  word.en,
+                                  textAlign: TextAlign.center,
+                                  style: theme.textTheme.displayMedium,
+                                ),
+                                const SizedBox(height: 8),
+                                Text(
+                                  word.ipa,
+                                  textAlign: TextAlign.center,
+                                  style: theme.textTheme.titleLarge,
+                                ),
+                                const SizedBox(height: 8),
+                                Text(
+                                  word.uk,
+                                  textAlign: TextAlign.center,
+                                  style: theme.textTheme.titleMedium,
+                                ),
+                              ] else ...[
+                                Text(
+                                  'Тепер у реченні',
+                                  textAlign: TextAlign.center,
+                                  style: theme.textTheme.labelLarge,
+                                ),
+                                const SizedBox(height: 12),
+                                Text(
+                                  word.sentence,
+                                  textAlign: TextAlign.center,
+                                  style: theme.textTheme.headlineMedium,
+                                ),
+                                const SizedBox(height: 8),
+                                Text(
+                                  word.sentenceUk,
+                                  textAlign: TextAlign.center,
+                                  style: theme.textTheme.titleMedium,
+                                ),
+                              ],
+                              if (word.tip != null) ...[
+                                const SizedBox(height: 16),
+                                Text(
+                                  'Підказка: ${word.tip}',
+                                  textAlign: TextAlign.center,
+                                  style: theme.textTheme.bodyMedium,
+                                ),
+                              ],
+                            ],
+                          ),
+                        ),
+                      ),
+                    ),
+                  ],
                 ),
-                const SizedBox(height: 8),
-                Text(
-                  word.ipa,
-                  textAlign: TextAlign.center,
-                  style: theme.textTheme.titleLarge,
-                ),
-                const SizedBox(height: 8),
-                Text(
-                  word.uk,
-                  textAlign: TextAlign.center,
-                  style: theme.textTheme.titleMedium,
-                ),
-              ] else ...[
-                Text(
-                  'Тепер у реченні',
-                  textAlign: TextAlign.center,
-                  style: theme.textTheme.labelLarge,
-                ),
-                const SizedBox(height: 12),
-                Text(
-                  word.sentence,
-                  textAlign: TextAlign.center,
-                  style: theme.textTheme.headlineMedium,
-                ),
-                const SizedBox(height: 8),
-                Text(
-                  word.sentenceUk,
-                  textAlign: TextAlign.center,
-                  style: theme.textTheme.titleMedium,
-                ),
-              ],
-              if (word.tip != null) ...[
-                const SizedBox(height: 20),
-                Card(
-                  child: Padding(
-                    padding: const EdgeInsets.all(12),
-                    child: Text('Підказка: ${word.tip}'),
-                  ),
-                ),
-              ],
-              const Spacer(),
+              ),
+              const SizedBox(height: 12),
               if (!isSentence)
                 Text(
                   'Повтори: $_repeats з $requiredRepeats',
                   textAlign: TextAlign.center,
                   style: theme.textTheme.titleMedium,
                 ),
-              const SizedBox(height: 8),
-              Text(
-                _status,
-                textAlign: TextAlign.center,
-                style: theme.textTheme.bodyLarge,
+              const SizedBox(height: 4),
+              SizedBox(
+                height: 48,
+                child: _phase == _Phase.recording
+                    ? TextButton.icon(
+                        onPressed: _mainButton,
+                        style: TextButton.styleFrom(
+                          foregroundColor: scheme.error,
+                        ),
+                        icon: const Icon(Icons.fiber_manual_record),
+                        label: const Text('Говори! Торкнись, щоб закінчити'),
+                      )
+                    : _phase == _Phase.review
+                    ? TextButton.icon(
+                        onPressed: _mainButton,
+                        icon: const Icon(Icons.hearing),
+                        label: const Text(
+                          'Звучить як еталон? Послухати ще раз',
+                        ),
+                      )
+                    : Center(
+                        child: Text(
+                          _status,
+                          textAlign: TextAlign.center,
+                          style: theme.textTheme.bodyLarge,
+                        ),
+                      ),
               ),
-              const SizedBox(height: 16),
+              const SizedBox(height: 8),
               Row(
                 mainAxisAlignment: MainAxisAlignment.spaceEvenly,
                 children: [
                   _RoundButton(
                     icon: Icons.volume_up,
                     label: 'Еталон',
-                    onPressed: _phase == _Phase.recording
-                        ? null
-                        : () async {
+                    onPressed: canListen
+                        ? () async {
                             await _cancelCycle();
+                            _setPhase(_Phase.reference);
+                            await widget.audio.speakReference(
+                              _target,
+                              asset: _targetAsset,
+                            );
                             _setPhase(_Phase.idle);
-                            await widget.audio.speakReference(_target, asset: _targetAsset);
-                          },
+                          }
+                        : null,
                   ),
                   _RoundButton(
-                    icon: mainIcon,
-                    label: mainLabel,
+                    icon: _phase == _Phase.idle ? Icons.mic : Icons.replay,
+                    label: _phase == _Phase.idle ? 'Говорити' : 'Щераз',
+                    onPressed: switch (_phase) {
+                      _Phase.idle => _mainButton,
+                      _Phase.review => _runCycle,
+                      _ => null,
+                    },
+                  ),
+                  _RoundButton(
+                    icon: Icons.check,
+                    label: 'Правильно',
                     big: true,
-                    active: _phase == _Phase.recording,
-                    onPressed: _mainButton,
-                  ),
-                  _RoundButton(
-                    icon: Icons.skip_next,
-                    label: 'Не можу\nговорити',
-                    onPressed: _cantSpeakNow,
-                  ),
-                ],
-              ),
-              const SizedBox(height: 24),
-              Row(
-                children: [
-                  Expanded(
-                    child: OutlinedButton(
-                      onPressed: _phase == _Phase.review ? _runCycle : null,
-                      child: const Text('Ще раз'),
-                    ),
-                  ),
-                  const SizedBox(width: 12),
-                  Expanded(
-                    child: FilledButton(
-                      onPressed: _phase == _Phase.review ? _accept : null,
-                      child: const Text('Так, звучить'),
-                    ),
+                    onPressed: _phase == _Phase.review ? _accept : null,
                   ),
                 ],
               ),
@@ -379,37 +421,27 @@ class _RoundButton extends StatelessWidget {
     required this.label,
     required this.onPressed,
     this.big = false,
-    this.active = false,
   });
 
   final IconData icon;
   final String label;
   final VoidCallback? onPressed;
   final bool big;
-  final bool active;
 
   @override
   Widget build(BuildContext context) {
-    final size = big ? 88.0 : 60.0;
-    final scheme = Theme.of(context).colorScheme;
+    final size = big ? 72.0 : 64.0;
     return Column(
       mainAxisSize: MainAxisSize.min,
       children: [
         SizedBox(
           width: size,
           height: size,
-          child: active
-              ? IconButton.filled(
-                  onPressed: onPressed,
-                  iconSize: 44,
-                  style: IconButton.styleFrom(backgroundColor: scheme.error),
-                  icon: Icon(icon),
-                )
-              : IconButton.filledTonal(
-                  onPressed: onPressed,
-                  iconSize: big ? 44 : 28,
-                  icon: Icon(icon),
-                ),
+          child: IconButton.filledTonal(
+            onPressed: onPressed,
+            iconSize: big ? 40 : 28,
+            icon: Icon(icon),
+          ),
         ),
         const SizedBox(height: 6),
         Text(label, textAlign: TextAlign.center),

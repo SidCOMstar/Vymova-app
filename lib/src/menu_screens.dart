@@ -1,0 +1,248 @@
+import 'package:material_ui/material_ui.dart';
+
+import 'audio.dart';
+import 'letters.dart';
+import 'progress.dart';
+import 'words.dart';
+
+/// Нагорода-можливість за повністю вивчену групу.
+const rewards = {
+  'animals': ('🐾', 'Назвеш тварин у зоопарку'),
+  'food': ('🍞', 'Купиш хліб і молоко'),
+  'colours': ('🎨', 'Опишеш колір речі'),
+  'home': ('🏠', 'Покажеш свій дім'),
+  'family': ('👨‍👩‍👧', 'Познайомиш із сім\'єю'),
+  'actions': ('🏃', 'Розкажеш, що робиш'),
+  'city': ('🚌', 'Знайдеш дорогу в місті'),
+  'describe': ('✨', 'Опишеш, яке все навколо'),
+};
+
+const appVersion = '0.5';
+
+List<Word> get allWords => [for (final g in groups) ...g.words];
+
+bool groupFinished(Progress p, WordGroup g) =>
+    g.words.every((w) => p.isLearned(w.id));
+
+class ProfileScreen extends StatelessWidget {
+  const ProfileScreen({super.key, required this.progress});
+
+  final Progress progress;
+
+  @override
+  Widget build(BuildContext context) {
+    final learned = progress.learnedCount(allWords.map((w) => w.id));
+    return Scaffold(
+      appBar: AppBar(title: const Text('Профіль')),
+      body: ListView(
+        children: [
+          const ListTile(
+            leading: Icon(Icons.flag_outlined),
+            title: Text('Рівень'),
+            subtitle: Text('Початковий (0 → A1)'),
+          ),
+          ListTile(
+            leading: const Icon(Icons.menu_book_outlined),
+            title: const Text('Вивчено слів'),
+            subtitle: Text('$learned з ${allWords.length}'),
+          ),
+          ListTile(
+            leading: const Icon(Icons.abc),
+            title: const Text('Пройдено букв'),
+            subtitle: Text(
+              '${progress.lettersDone.length} з ${letters.length}',
+            ),
+          ),
+          const ListTile(
+            leading: Icon(Icons.construction_outlined),
+            title: Text('Скоро'),
+            subtitle: Text(
+              'Тест рівня, вибір професії-нагороди і британська/американська вимова.',
+            ),
+          ),
+        ],
+      ),
+    );
+  }
+}
+
+class DictionaryScreen extends StatelessWidget {
+  const DictionaryScreen({
+    super.key,
+    required this.progress,
+    required this.audio,
+  });
+
+  final Progress progress;
+  final AudioService audio;
+
+  @override
+  Widget build(BuildContext context) {
+    return Scaffold(
+      appBar: AppBar(title: const Text('Словник')),
+      body: ListView(
+        children: [
+          for (final g in groups) ...[
+            ListTile(
+              title: Text(
+                g.title,
+                style: Theme.of(context).textTheme.titleSmall
+                    ?.copyWith(color: Theme.of(context).colorScheme.primary),
+              ),
+              dense: true,
+            ),
+            for (final w in g.words)
+              ListTile(
+                leading: Icon(
+                  progress.isLearned(w.id)
+                      ? Icons.check_circle
+                      : Icons.circle_outlined,
+                ),
+                title: Text('${w.en}  ${w.ipa}'),
+                subtitle: Text(w.uk),
+                trailing: const Icon(Icons.volume_up),
+                onTap: () => audio.speakReference(
+                  w.en,
+                  asset: 'assets/audio/w_${w.id}.ogg',
+                ),
+              ),
+          ],
+        ],
+      ),
+    );
+  }
+}
+
+class SettingsScreen extends StatefulWidget {
+  const SettingsScreen({super.key, required this.progress});
+
+  final Progress progress;
+
+  @override
+  State<SettingsScreen> createState() => _SettingsScreenState();
+}
+
+class _SettingsScreenState extends State<SettingsScreen> {
+  @override
+  Widget build(BuildContext context) {
+    final p = widget.progress;
+    return Scaffold(
+      appBar: AppBar(title: const Text('Налаштування')),
+      body: ListView(
+        children: [
+          SwitchListTile(
+            title: const Text('Автозапис після еталону'),
+            subtitle: const Text('Запис вмикається сам через 1 секунду'),
+            value: p.autoRecord,
+            onChanged: (v) async {
+              await p.setAutoRecord(v);
+              setState(() {});
+            },
+          ),
+          const ListTile(
+            leading: Icon(Icons.lock_outline),
+            title: Text('Приватність'),
+            subtitle: Text(
+              'Записи голосу лишаються лише на телефоні і стираються після кожного слова.',
+            ),
+          ),
+        ],
+      ),
+    );
+  }
+}
+
+class AchievementsScreen extends StatelessWidget {
+  const AchievementsScreen({super.key, required this.progress});
+
+  final Progress progress;
+
+  @override
+  Widget build(BuildContext context) {
+    return Scaffold(
+      appBar: AppBar(title: const Text('Досягнення')),
+      body: ListView(
+        children: [
+          for (final g in groups)
+            ListTile(
+              leading: Text(
+                rewards[g.id]?.$1 ?? '⭐',
+                style: TextStyle(
+                  fontSize: 28,
+                  color: groupFinished(progress, g) ? null : Colors.grey,
+                ),
+              ),
+              title: Text(rewards[g.id]?.$2 ?? g.title),
+              subtitle: Text(
+                groupFinished(progress, g)
+                    ? 'Відкрито'
+                    : 'Вивчи групу «${g.title}»',
+              ),
+              trailing: Icon(
+                groupFinished(progress, g) ? Icons.lock_open : Icons.lock,
+              ),
+            ),
+        ],
+      ),
+    );
+  }
+}
+
+class StatsScreen extends StatelessWidget {
+  const StatsScreen({super.key, required this.progress});
+
+  final Progress progress;
+
+  @override
+  Widget build(BuildContext context) {
+    final ids = allWords.map((w) => w.id).toList();
+    final due = ids.where(progress.isDue).length;
+    final finished = groups.where((g) => groupFinished(progress, g)).length;
+    return Scaffold(
+      appBar: AppBar(title: const Text('Статистика')),
+      body: ListView(
+        children: [
+          ListTile(
+            title: const Text('Вивчено слів'),
+            trailing: Text('${progress.learnedCount(ids)} / ${ids.length}'),
+          ),
+          ListTile(
+            title: const Text('Чекають повторення'),
+            trailing: Text('$due'),
+          ),
+          ListTile(
+            title: const Text('Пройдено груп'),
+            trailing: Text('$finished / ${groups.length}'),
+          ),
+          ListTile(
+            title: const Text('Пройдено букв'),
+            trailing: Text(
+              '${progress.lettersDone.length} / ${letters.length}',
+            ),
+          ),
+        ],
+      ),
+    );
+  }
+}
+
+void showAbout(BuildContext context) {
+  showDialog<void>(
+    context: context,
+    builder: (context) => AlertDialog(
+      title: const Text('Repeat ↺'),
+      content: const Text(
+        'Версія $appVersion (прототип).\n\n'
+        'Безкоштовно, без реклами, працює без інтернету. '
+        'Відкритий код (GPL-3.0).\n\n'
+        'Еталонні голоси: Kokoro (британська вимова).',
+      ),
+      actions: [
+        TextButton(
+          onPressed: () => Navigator.pop(context),
+          child: const Text('Добре'),
+        ),
+      ],
+    ),
+  );
+}

@@ -55,6 +55,18 @@ class Progress {
   Future<void> markRewardsSeen(Iterable<String> ids) =>
       _prefs.setStringList('seen_rewards', {...seenRewards, ...ids}.toList());
 
+  /// Пройдені букви (розділ «Букви» необов'язковий).
+  Set<String> get lettersDone =>
+      (_prefs.getStringList('letters_done') ?? const []).toSet();
+  Future<void> markLetterDone(String char) =>
+      _prefs.setStringList('letters_done', {...lettersDone, char}.toList());
+
+  /// Обрані групи слів (порожньо = далі за планом).
+  Set<String> get selectedGroups =>
+      (_prefs.getStringList('selected_groups') ?? const []).toSet();
+  Future<void> setSelectedGroups(Set<String> ids) =>
+      _prefs.setStringList('selected_groups', ids.toList());
+
   /// Автоматичний запис через секунду після еталону.
   bool get autoRecord => _prefs.getBool('auto_record') ?? true;
   Future<void> setAutoRecord(bool value) =>

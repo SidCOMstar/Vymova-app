@@ -52,3 +52,4 @@ tools/kokoro/venv/
 tools/kokoro/samples/
 tools/kokoro/audio/
 tools/kokoro/words.dart
+tools/kokoro/letters.dart

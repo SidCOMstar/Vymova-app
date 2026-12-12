@@ -42,6 +42,27 @@ def load_words(dart_file: Path) -> list[tuple[str, str, str]]:
     return words
 
 
+_LETTER_WORD = re.compile(r"LetterWord\(\s*" + _STR)
+
+
+def load_letter_words(dart_file: Path) -> list[str]:
+    """Унікальні слова з розділу «Букви» (lib/src/letters.dart)."""
+    text = dart_file.read_text(encoding='utf-8')
+    seen: dict[str, None] = {}
+    for m in _LETTER_WORD.finditer(text):
+        seen.setdefault(m[1].replace("\\'", "'"), None)
+    return list(seen)
+
+
+def find_file(name: str, given: Path | None) -> Path | None:
+    if given is not None:
+        return given
+    for cand in (HERE / name, HERE.parent.parent / 'lib' / 'src' / name):
+        if cand.exists():
+            return cand
+    return None
+
+
 def fix_espeak_path() -> None:
     """espeak-ng на Windows не відкриває свої дані зі шляху з кирилицею
     (наприклад C:\\Users\\Ігор\\...). Тоді копіюємо їх у шлях латиницею."""
@@ -120,19 +141,20 @@ def main() -> None:
     ap.add_argument('--voice', default='bf_emma', choices=BRITISH_VOICES)
     ap.add_argument('--speed', type=float, default=0.9,
                     help='1.0 звичайна швидкість, 0.8 повільніше')
+    ap.add_argument('--letters', type=Path, default=None,
+                    help='шлях до letters.dart (за замовчуванням шукає сам)')
+    ap.add_argument('--force', action='store_true',
+                    help='перезаписати файли, які вже є (інакше пропускає їх)')
     ap.add_argument('--samples', action='store_true',
                     help='лише приклади всіх британських голосів')
     args = ap.parse_args()
 
-    words_file = args.words
+    words_file = find_file('words.dart', args.words)
     if words_file is None:
-        for cand in (HERE / 'words.dart', HERE.parent.parent / 'lib/src/words.dart'):
-            if cand.exists():
-                words_file = cand
-                break
-        else:
-            sys.exit('Не знайшов words.dart. Поклади його поруч зі скриптом.')
+        sys.exit('Не знайшов words.dart. Поклади його поруч зі скриптом.')
     words = load_words(words_file)
+    letters_file = find_file('letters.dart', args.letters)
+    letter_words = load_letter_words(letters_file) if letters_file else []
 
     print('Завантажую Kokoro (перший раз качає модель ~330 МБ)...')
     fix_espeak_path()
@@ -151,14 +173,19 @@ def main() -> None:
         print(f'Готово. Послухай файли в {out} і обери голос.')
         return
 
-    total = len(words)
-    for i, (wid, word, sentence) in enumerate(words, 1):
-        save(args.out / f'w_{wid}.ogg',
-             speak(pipeline, OVERRIDES.get(wid, word + '.'), args.voice, args.speed))
-        save(args.out / f's_{wid}.ogg',
-             speak(pipeline, sentence, args.voice, args.speed))
-        print(f'[{i}/{total}] {word}')
-    print(f'Готово: {total * 2} файлів у {args.out}')
+    jobs = []
+    for wid, word, sentence in words:
+        jobs.append((args.out / f'w_{wid}.ogg', OVERRIDES.get(wid, word + '.')))
+        jobs.append((args.out / f's_{wid}.ogg', sentence))
+    for word in letter_words:
+        jobs.append((args.out / f'x_{word.lower()}.ogg',
+                     OVERRIDES.get(word.lower(), word + '.')))
+    todo = [(path, text) for path, text in jobs if args.force or not path.exists()]
+    print(f'Файлів усього {len(jobs)}, треба озвучити {len(todo)}.')
+    for i, (path, text) in enumerate(todo, 1):
+        save(path, speak(pipeline, text, args.voice, args.speed))
+        print(f'[{i}/{len(todo)}] {path.name}')
+    print(f'Готово: {len(todo)} нових файлів у {args.out}')
 
 
 if __name__ == '__main__':
