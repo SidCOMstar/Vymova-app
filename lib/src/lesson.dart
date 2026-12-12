@@ -514,9 +514,12 @@ class _HeardLine extends StatelessWidget {
       PronVerdict.close => (Icons.help, Colors.orange.shade800, 'Майже'),
       PronVerdict.bad => (Icons.cancel, theme.colorScheme.error, 'Не схоже'),
     };
+    final heard = r.heard.toLowerCase();
     final text = r.heard.isEmpty
         ? 'Слів не почуто. Скажи голосніше'
-        : '$label ${r.score}%. Почуто: «${r.heard.toLowerCase()}»';
+        : r.withHint
+        ? '$label ${r.score}%: упізнав лише з підказкою. Почуто: «$heard»'
+        : '$label ${r.score}%. Почуто: «$heard»';
     return Row(
       mainAxisAlignment: MainAxisAlignment.center,
       children: [

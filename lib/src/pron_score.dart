@@ -8,7 +8,15 @@ library;
 enum PronVerdict { good, close, bad }
 
 class PronResult {
-  const PronResult({required this.heard, required this.score});
+  const PronResult({
+    required this.heard,
+    required this.score,
+    this.withHint = false,
+  });
+
+  /// Розпізнавач упізнав слово лише тоді, коли йому підказали, що чекати.
+  /// Звук схожий, але ще не зовсім чіткий.
+  final bool withHint;
 
   /// Що почув розпізнавач (порожньо, якщо нічого).
   final String heard;
@@ -77,6 +85,7 @@ PronResult scorePronunciation(String target, String heard) {
     for (var i = 0; i + 1 < h.length; i++) '${h[i]}${h[i + 1]}',
   ];
   var total = 0.0;
+  var missed = false;
   for (final tw in t) {
     var best = 0.0;
     for (final c in candidates) {
@@ -84,9 +93,40 @@ PronResult scorePronunciation(String target, String heard) {
       if (s > best) best = s;
     }
     total += best;
+    if (best < 0.6) missed = true;
   }
-  return PronResult(
-    heard: heard.trim(),
-    score: (total / t.length * 100).round(),
-  );
+  var score = (total / t.length * 100).round();
+  // У реченні хоч одне слово не почуто: не вище за «майже».
+  if (missed && score > 84) score = 84;
+  return PronResult(heard: heard.trim(), score: score);
+}
+
+/// Розбиває [text] на токени моделі (BPE, великі літери, «▁» на початку
+/// слова) жадібним пошуком найдовшого токена. Для підказки розпізнавачу.
+/// null, якщо якесь слово не вдалося розбити.
+String? toHotword(String text, Set<String> tokens) {
+  final out = <String>[];
+  for (final w in splitWords(text)) {
+    final word = '▁${w.toUpperCase()}';
+    var i = 0;
+    while (i < word.length) {
+      var j = word.length;
+      while (j > i && !tokens.contains(word.substring(i, j))) {
+        j--;
+      }
+      if (j == i) return null;
+      out.add(word.substring(i, j));
+      i = j;
+    }
+  }
+  return out.isEmpty ? null : out.join(' ');
+}
+
+/// Найкраще з двох проходів: без підказки і з підказкою очікуваного тексту.
+/// Якщо слово впізнано лише з підказкою, оцінка не вища за «майже».
+PronResult combineResults(PronResult plain, PronResult? hinted) {
+  if (hinted == null || hinted.score <= plain.score) return plain;
+  final capped = hinted.score > 84 ? 84 : hinted.score;
+  if (capped <= plain.score) return plain;
+  return PronResult(heard: plain.heard, score: capped, withHint: true);
 }

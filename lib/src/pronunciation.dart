@@ -3,6 +3,7 @@ import 'dart:io';
 import 'dart:isolate';
 import 'dart:typed_data';
 
+import 'package:ffi/ffi.dart';
 import 'package:flutter/services.dart';
 import 'package:path_provider/path_provider.dart';
 import 'package:sherpa_onnx/sherpa_onnx.dart' as so;
@@ -10,45 +11,61 @@ import 'package:sherpa_onnx/sherpa_onnx.dart' as so;
 import 'pron_score.dart';
 
 /// Офлайн-перевірка вимови: розпізнавач мовлення sherpa-onnx з моделлю
-/// NeMo Conformer-CTC small (англійська), яка лежить в assets/asr.
+/// Zipformer small (англійська, ~28 МБ), яка лежить в assets/asr.
 ///
-/// Усе працює на телефоні, без інтернету. Запис читається з тимчасової
-/// папки і нікуди не передається.
+/// Два проходи: спершу розпізнавач слухає без підказки (так, як почув би
+/// носій мови), а якщо не почув слово, то ще раз із підказкою очікуваного
+/// слова. Упізнав лише з підказкою = «майже».
+///
+/// Усе працює на телефоні, без інтернету. Запис нікуди не передається.
 class PronunciationChecker {
-  so.OfflineRecognizer? _recognizer;
-  Future<bool>? _loading;
-  bool _failed = false;
+  static const _files = [
+    'encoder.int8.onnx',
+    'decoder.int8.onnx',
+    'joiner.int8.onnx',
+    'tokens.txt',
+  ];
 
-  /// Чи вдалося завантажити модель (false, поки не завантажено).
-  bool get ready => _recognizer != null;
+  so.OfflineRecognizer? _recognizer;
+  Set<String> _tokens = const {};
+  Future<bool>? _loading;
 
   /// Завантажує модель у фоні. Безпечно викликати кілька разів.
   Future<bool> warmUp() => _loading ??= _load();
 
   Future<bool> _load() async {
-    if (_failed) return false;
     try {
       so.initBindings();
       final dir = Directory(
         '${(await getApplicationSupportDirectory()).path}/asr',
       );
       await dir.create(recursive: true);
-      final model = await _copyAsset('assets/asr/model.int8.onnx', dir);
-      final tokens = await _copyAsset('assets/asr/tokens.txt', dir);
+      final paths = <String, String>{
+        for (final f in _files) f: await _copyAsset('assets/asr/$f', dir),
+      };
+      _tokens = (await File(paths['tokens.txt']!).readAsLines())
+          .map((l) => l.split(' ').first)
+          .where((t) => t.isNotEmpty)
+          .toSet();
       final config = so.OfflineRecognizerConfig(
         model: so.OfflineModelConfig(
-          nemoCtc: so.OfflineNemoEncDecCtcModelConfig(model: model),
-          tokens: tokens,
+          transducer: so.OfflineTransducerModelConfig(
+            encoder: paths['encoder.int8.onnx']!,
+            decoder: paths['decoder.int8.onnx']!,
+            joiner: paths['joiner.int8.onnx']!,
+          ),
+          tokens: paths['tokens.txt']!,
           numThreads: 2,
           debug: false,
         ),
+        decodingMethod: 'modified_beam_search',
+        hotwordsScore: 4,
       );
       _recognizer = await so.OfflineRecognizer.createAsync(config);
       return true;
     } catch (_) {
       // Нема моделі (локальна збірка без tools/get_asr_model.sh) або
       // телефон її не потягнув: просто працюємо без підказки.
-      _failed = true;
       return false;
     }
   }
@@ -73,30 +90,87 @@ class PronunciationChecker {
     final recognizer = _recognizer!;
     final address = recognizer.ptr.address;
     final config = recognizer.config;
+    final hotword = toHotword(target, _tokens);
     try {
       // Розпізнавання займає частку секунди, але робимо його не в
       // головному потоці, щоб інтерфейс не підвисав.
-      final heard = await Isolate.run(() {
+      final (plain, hinted) = await Isolate.run(() {
         so.initBindings();
         final r = so.OfflineRecognizer.fromPtr(
           ptr: Pointer.fromAddress(address),
           config: config,
         );
-        final wave = so.readWave(wavPath);
-        if (wave.samples.isEmpty) return '';
-        // Тиша на краях допомагає розпізнавачу з короткими словами.
-        final padded = Float32List(wave.samples.length + 8000)
-          ..setRange(4000, 4000 + wave.samples.length, wave.samples);
-        final stream = r.createStream();
-        stream.acceptWaveform(samples: padded, sampleRate: wave.sampleRate);
-        r.decode(stream);
-        final text = r.getResult(stream).text;
-        stream.free();
-        return text;
+        final samples = loadSamples(wavPath);
+        if (samples == null) return ('', null);
+        final plain = decodeSamples(r, samples);
+        final hinted = hotword == null
+            ? null
+            : decodeSamples(r, samples, hotword: hotword);
+        return (plain, hinted);
       });
-      return scorePronunciation(target, heard);
+      final p = scorePronunciation(target, plain);
+      if (p.verdict == PronVerdict.good || hinted == null) return p;
+      return combineResults(p, scorePronunciation(target, hinted));
     } catch (_) {
       return null;
     }
   }
+}
+
+/// Читає wav і підсилює тихий запис до однакової гучності. null, якщо
+/// запис порожній.
+Float32List? loadSamples(String wavPath) {
+  final wave = so.readWave(wavPath);
+  final s = wave.samples;
+  if (s.isEmpty) return null;
+  var peak = 0.0;
+  for (final v in s) {
+    final a = v.abs();
+    if (a > peak) peak = a;
+  }
+  final gain = peak > 0.01 && peak < 0.5 ? 0.5 / peak : 1.0;
+  // Тиша на краях допомагає розпізнавачу з короткими словами.
+  final out = Float32List(s.length + 8000);
+  for (var i = 0; i < s.length; i++) {
+    out[4000 + i] = s[i] * gain;
+  }
+  return out;
+}
+
+typedef _WithHotwordsNative = Pointer<Void> Function(
+  Pointer<Void>,
+  Pointer<Utf8>,
+);
+typedef _WithHotwords = Pointer<Void> Function(Pointer<Void>, Pointer<Utf8>);
+
+_WithHotwords? _withHotwords;
+
+/// Потік з підказкою: у Dart-обгортці sherpa-onnx цієї функції нема,
+/// тому кличемо її з бібліотеки напряму.
+so.OfflineStream _streamWithHotwords(so.OfflineRecognizer r, String hotword) {
+  _withHotwords ??= DynamicLibrary.open('libsherpa-onnx-c-api.so')
+      .lookupFunction<_WithHotwordsNative, _WithHotwords>(
+        'SherpaOnnxCreateOfflineStreamWithHotwords',
+      );
+  final text = hotword.toNativeUtf8();
+  final p = _withHotwords!(Pointer.fromAddress(r.ptr.address), text);
+  calloc.free(text);
+  if (p == nullptr) throw Exception('Failed to create stream');
+  return so.OfflineStream(ptr: Pointer.fromAddress(p.address));
+}
+
+/// Розпізнає [samples] (16 кГц). З [hotword] розпізнавач чекає цей текст.
+String decodeSamples(
+  so.OfflineRecognizer r,
+  Float32List samples, {
+  String? hotword,
+}) {
+  final stream = hotword == null
+      ? r.createStream()
+      : _streamWithHotwords(r, hotword);
+  stream.acceptWaveform(samples: samples, sampleRate: 16000);
+  r.decode(stream);
+  final text = r.getResult(stream).text;
+  stream.free();
+  return text;
 }
