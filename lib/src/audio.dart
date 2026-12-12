@@ -5,6 +5,8 @@ import 'package:just_audio/just_audio.dart';
 import 'package:path_provider/path_provider.dart';
 import 'package:record/record.dart';
 
+import 'pronunciation.dart';
+
 /// Еталон (вбудований запис Kokoro, а якщо його нема, синтез мовлення
 /// телефону en-GB), запис голосу і програвання.
 ///
@@ -17,6 +19,9 @@ class AudioService {
   Directory? _dir;
   String? _lastRecording;
 
+  /// Офлайн-підказка: що почув розпізнавач мовлення.
+  final pronunciation = PronunciationChecker();
+
   String? get lastRecording => _lastRecording;
 
   Future<void> init() async {
@@ -26,6 +31,8 @@ class AudioService {
     await _tts.setLanguage('en-GB');
     await _tts.setSpeechRate(0.4);
     await _tts.awaitSpeakCompletion(true);
+    // Модель вантажиться у фоні, щоб перше слово не чекало.
+    pronunciation.warmUp();
   }
 
   Future<bool> hasMicPermission() => _recorder.hasPermission();
@@ -72,6 +79,11 @@ class AudioService {
         encoder: AudioEncoder.wav,
         sampleRate: 16000,
         numChannels: 1,
+        // Джерело для розпізнавання мовлення: телефон не «прикрашає»
+        // звук шумозаглушенням, яке заважає розпізнавачу (Samsung).
+        androidConfig: AndroidRecordConfig(
+          audioSource: AndroidAudioSource.voiceRecognition,
+        ),
       ),
       path: path,
     );

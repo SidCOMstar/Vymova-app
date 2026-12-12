@@ -477,7 +477,7 @@ class _Menu extends StatelessWidget {
           ListTile(
             leading: const Icon(Icons.settings_outlined),
             title: const Text('Налаштування'),
-            onTap: () => go(SettingsScreen(progress: progress)),
+            onTap: () => go(SettingsScreen(progress: progress, audio: audio)),
           ),
           ListTile(
             leading: const Icon(Icons.emoji_events_outlined),

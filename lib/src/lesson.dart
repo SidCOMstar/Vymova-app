@@ -3,6 +3,7 @@ import 'dart:async';
 import 'package:material_ui/material_ui.dart';
 
 import 'audio.dart';
+import 'pron_score.dart';
 import 'progress.dart';
 import 'words.dart';
 
@@ -47,6 +48,10 @@ class _LessonScreenState extends State<LessonScreen> {
   Completer<void>? _stopRecording;
   StreamSubscription<dynamic>? _amplitudeSub;
 
+  /// Підказка розпізнавача для останнього запису.
+  PronResult? _result;
+  bool _checking = false;
+
   Word get _word => widget.words[_index];
   String get _target => _stage == _Stage.sentence ? _word.sentence : _word.en;
 
@@ -81,6 +86,7 @@ class _LessonScreenState extends State<LessonScreen> {
     await _cancelCycle();
     final cycle = _cycle;
     await widget.audio.deleteLast();
+    _clearResult();
     _setPhase(_Phase.reference);
     await widget.audio.speakReference(_target, asset: _targetAsset);
     if (!_alive(cycle)) return;
@@ -105,6 +111,7 @@ class _LessonScreenState extends State<LessonScreen> {
       );
       return;
     }
+    _clearResult();
     await widget.audio.startRecording();
     if (!_alive(cycle)) {
       await widget.audio.stopRecording();
@@ -132,8 +139,31 @@ class _LessonScreenState extends State<LessonScreen> {
     _amplitudeSub = null;
     _stopRecording = null;
     if (!_alive(cycle)) return;
-    await widget.audio.stopRecording();
+    final path = await widget.audio.stopRecording();
+    if (path != null) _check(cycle, path);
     await _playback(cycle);
+  }
+
+  void _clearResult() {
+    if (_result == null && !_checking) return;
+    if (mounted) {
+      setState(() {
+        _result = null;
+        _checking = false;
+      });
+    }
+  }
+
+  /// Розпізнавання йде паралельно з програванням запису й еталону.
+  Future<void> _check(int cycle, String path) async {
+    if (!widget.progress.checkPronunciation) return;
+    setState(() => _checking = true);
+    final result = await widget.audio.pronunciation.check(path, _target);
+    if (!_alive(cycle)) return;
+    setState(() {
+      _checking = false;
+      _result = result;
+    });
   }
 
   Future<void> _playback(int cycle) async {
@@ -320,6 +350,13 @@ class _LessonScreenState extends State<LessonScreen> {
                                   style: theme.textTheme.titleMedium,
                                 ),
                               ],
+                              if (_checking || _result != null) ...[
+                                const SizedBox(height: 16),
+                                _HeardLine(
+                                  checking: _checking,
+                                  result: _result,
+                                ),
+                              ],
                               if (word.tip != null) ...[
                                 const SizedBox(height: 16),
                                 Text(
@@ -445,6 +482,57 @@ class _RoundButton extends StatelessWidget {
         ),
         const SizedBox(height: 6),
         Text(label, textAlign: TextAlign.center),
+      ],
+    );
+  }
+}
+
+/// «Почуто: …» з кольоровою позначкою. Це підказка, а не вирок.
+class _HeardLine extends StatelessWidget {
+  const _HeardLine({required this.checking, required this.result});
+
+  final bool checking;
+  final PronResult? result;
+
+  @override
+  Widget build(BuildContext context) {
+    final theme = Theme.of(context);
+    final r = result;
+    if (checking || r == null) {
+      return Text(
+        'Перевіряю вимову…',
+        textAlign: TextAlign.center,
+        style: theme.textTheme.bodyMedium,
+      );
+    }
+    final (icon, color, label) = switch (r.verdict) {
+      PronVerdict.good => (
+        Icons.check_circle,
+        Colors.green.shade700,
+        'Зрозуміло',
+      ),
+      PronVerdict.close => (Icons.help, Colors.orange.shade800, 'Майже'),
+      PronVerdict.bad => (Icons.cancel, theme.colorScheme.error, 'Не схоже'),
+    };
+    final heard = r.heard.toLowerCase();
+    final text = r.heard.isEmpty
+        ? 'Слів не почуто. Скажи голосніше'
+        : r.withHint
+        ? '$label ${r.score}%: упізнав лише з підказкою. Почуто: «$heard»'
+        : '$label ${r.score}%. Почуто: «$heard»';
+    return Row(
+      mainAxisAlignment: MainAxisAlignment.center,
+      children: [
+        Icon(icon, color: color, size: 22),
+        const SizedBox(width: 8),
+        Flexible(
+          child: Text(
+            text,
+            maxLines: 2,
+            overflow: TextOverflow.ellipsis,
+            style: theme.textTheme.bodyLarge?.copyWith(color: color),
+          ),
+        ),
       ],
     );
   }
