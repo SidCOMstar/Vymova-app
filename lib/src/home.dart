@@ -31,9 +31,10 @@ class _HomeScreenState extends State<HomeScreen> {
 
   List<Word> get _due => allWords.where((w) => _p.isDue(w.id)).toList();
 
+  /// Перша група, у якій є слова, яких ще не почали вчити.
   WordGroup? get _firstUnfinished {
     for (final g in groups) {
-      if (!groupFinished(_p, g)) return g;
+      if (g.words.any((w) => !_p.isStarted(w.id))) return g;
     }
     return null;
   }
@@ -41,6 +42,13 @@ class _HomeScreenState extends State<HomeScreen> {
   List<WordGroup> get _selectedGroups {
     final ids = _p.selectedGroups;
     return groups.where((g) => ids.contains(g.id)).toList();
+  }
+
+  /// Група, картинку якої показуємо на головній.
+  WordGroup get _pictureGroup {
+    final selected = _selectedGroups;
+    if (selected.isNotEmpty) return selected.first;
+    return _firstUnfinished ?? groups.last;
   }
 
   /// Що саме тренуємо: назва і слова.
@@ -84,7 +92,10 @@ class _HomeScreenState extends State<HomeScreen> {
   Widget build(BuildContext context) {
     final p = _p;
     final theme = Theme.of(context);
-    final ids = allWords.map((w) => w.id).toList();
+    final level = currentLevel(p);
+    final ids = [
+      for (final g in groupsOfLevel(level.id)) ...g.words.map((w) => w.id),
+    ];
     final learned = p.learnedCount(ids);
     final due = _due;
     final (planTitle, planWords) = _plan;
@@ -111,7 +122,7 @@ class _HomeScreenState extends State<HomeScreen> {
                   crossAxisAlignment: CrossAxisAlignment.start,
                   children: [
                     Text(
-                      'Вивчено $learned/${ids.length}',
+                      '${level.title} · вивчено $learned/${ids.length}',
                       style: theme.textTheme.titleMedium,
                     ),
                     const SizedBox(height: 8),
@@ -157,19 +168,26 @@ class _HomeScreenState extends State<HomeScreen> {
                     ),
                     const SizedBox(width: 12),
                     Expanded(
-                      child: _InfoCard(
-                        icon: Icons.abc,
-                        title: 'Букви',
-                        value: lettersDone.length == letters.length
-                            ? 'Усі пройдено'
-                            : 'Далі: ${nextLetter.char}',
-                        detail:
-                            'Необов\'язково · ${lettersDone.length}/${letters.length}',
-                        progress: lettersDone.length / letters.length,
-                        onTap: () => _push(
-                          LettersScreen(audio: widget.audio, progress: p),
-                        ),
-                      ),
+                      child: lettersDone.length == letters.length
+                          ? _PictureCard(
+                              group: _pictureGroup,
+                              onTap: () => _push(
+                                SelectScreen(audio: widget.audio, progress: p),
+                              ),
+                            )
+                          : _InfoCard(
+                              icon: Icons.abc,
+                              title: 'Букви',
+                              value: lettersDone.length == letters.length
+                                  ? 'Усі пройдено'
+                                  : 'Далі: ${nextLetter.char}',
+                              detail:
+                                  'Необов\'язково · ${lettersDone.length}/${letters.length}',
+                              progress: lettersDone.length / letters.length,
+                              onTap: () => _push(
+                                LettersScreen(audio: widget.audio, progress: p),
+                              ),
+                            ),
                     ),
                   ],
                 ),
@@ -239,6 +257,63 @@ class _HomeScreenState extends State<HomeScreen> {
               ),
             ],
           ),
+        ),
+      ),
+    );
+  }
+}
+
+/// Картинка до групи слів: assets/images/(id групи).png або .jpg.
+/// Поки картинки немає, показуємо значок нагороди групи.
+class _PictureCard extends StatelessWidget {
+  const _PictureCard({required this.group, required this.onTap});
+
+  final WordGroup group;
+  final VoidCallback onTap;
+
+  @override
+  Widget build(BuildContext context) {
+    final theme = Theme.of(context);
+    final scheme = theme.colorScheme;
+    final emoji = Center(
+      child: Text(
+        rewards[group.id]?.$1 ?? '⭐',
+        style: const TextStyle(fontSize: 56),
+      ),
+    );
+    return Material(
+      color: scheme.surface,
+      clipBehavior: Clip.antiAlias,
+      shape: RoundedRectangleBorder(
+        side: BorderSide(color: scheme.outlineVariant),
+        borderRadius: BorderRadius.circular(12),
+      ),
+      child: InkWell(
+        onTap: onTap,
+        child: Column(
+          crossAxisAlignment: CrossAxisAlignment.stretch,
+          children: [
+            Expanded(
+              child: Image.asset(
+                'assets/images/${group.id}.png',
+                fit: BoxFit.cover,
+                errorBuilder: (_, _, _) => Image.asset(
+                  'assets/images/${group.id}.jpg',
+                  fit: BoxFit.cover,
+                  errorBuilder: (_, _, _) => emoji,
+                ),
+              ),
+            ),
+            Padding(
+              padding: const EdgeInsets.fromLTRB(12, 6, 12, 8),
+              child: Text(
+                group.title,
+                maxLines: 1,
+                overflow: TextOverflow.ellipsis,
+                style: theme.textTheme.titleSmall,
+              ),
+            ),
+          ],
         ),
       ),
     );
@@ -473,6 +548,11 @@ class _Menu extends StatelessWidget {
             leading: const Icon(Icons.abc),
             title: const Text('Букви'),
             onTap: () => go(LettersScreen(audio: audio, progress: progress)),
+          ),
+          ListTile(
+            leading: const Icon(Icons.rule),
+            title: const Text('Правила'),
+            onTap: () => go(const RulesScreen()),
           ),
           ListTile(
             leading: const Icon(Icons.settings_outlined),

@@ -37,6 +37,7 @@ class LessonScreen extends StatefulWidget {
 }
 
 class _LessonScreenState extends State<LessonScreen> {
+  late List<Word> _words = widget.words;
   int _index = 0;
   _Stage _stage = _Stage.word;
   int _repeats = 0;
@@ -52,7 +53,7 @@ class _LessonScreenState extends State<LessonScreen> {
   PronResult? _result;
   bool _checking = false;
 
-  Word get _word => widget.words[_index];
+  Word get _word => _words[_index];
   String get _target => _stage == _Stage.sentence ? _word.sentence : _word.en;
 
   /// Вбудований запис Kokoro для поточного слова чи речення.
@@ -62,7 +63,42 @@ class _LessonScreenState extends State<LessonScreen> {
   @override
   void initState() {
     super.initState();
-    WidgetsBinding.instance.addPostFrameCallback((_) => _runCycle());
+    WidgetsBinding.instance.addPostFrameCallback((_) => _start());
+  }
+
+  /// Сьогодні слово вже пройдене, наступне повторення пізніше.
+  bool _done(Word w) => widget.progress.isDoneForNow(w.id);
+
+  /// Якщо частину групи вже вивчено, питаємо: продовжити чи почати спочатку.
+  Future<void> _start() async {
+    final left = widget.words.where((w) => !_done(w)).toList();
+    final done = widget.words.length - left.length;
+    if (done > 0 && left.isNotEmpty) {
+      final again = await showDialog<bool>(
+        context: context,
+        barrierDismissible: false,
+        builder: (context) => AlertDialog(
+          title: const Text('Продовжимо?'),
+          content: Text(
+            'Сьогодні вже пройдено $done з ${widget.words.length} слів. '
+            'Лишилося ${left.length}.',
+          ),
+          actions: [
+            TextButton(
+              onPressed: () => Navigator.pop(context, true),
+              child: const Text('Почати з початку'),
+            ),
+            FilledButton(
+              onPressed: () => Navigator.pop(context, false),
+              child: const Text('Продовжити далі'),
+            ),
+          ],
+        ),
+      );
+      if (!mounted) return;
+      if (again == false) setState(() => _words = left);
+    }
+    await _runCycle();
   }
 
   bool _alive(int cycle) => mounted && cycle == _cycle;
@@ -216,7 +252,7 @@ class _LessonScreenState extends State<LessonScreen> {
 
   Future<void> _next() async {
     await widget.audio.deleteLast();
-    if (_index + 1 >= widget.words.length) {
+    if (_index + 1 >= _words.length) {
       if (!mounted) return;
       await showDialog<void>(
         context: context,
@@ -272,7 +308,7 @@ class _LessonScreenState extends State<LessonScreen> {
     final canListen = _phase == _Phase.idle || _phase == _Phase.review;
     return Scaffold(
       appBar: AppBar(
-        title: Text('${widget.title} ${_index + 1}/${widget.words.length}'),
+        title: Text('${widget.title} ${_index + 1}/${_words.length}'),
         actions: [
           IconButton(
             tooltip: 'Не можу зараз говорити',
@@ -290,7 +326,7 @@ class _LessonScreenState extends State<LessonScreen> {
               LinearProgressIndicator(
                 value:
                     (_index + (isSentence ? 0.75 : _repeats / 4)) /
-                    widget.words.length,
+                    _words.length,
               ),
               const SizedBox(height: 16),
               // Картка слова (стопка карток, як на ескізі)
