@@ -71,4 +71,9 @@ class Progress {
   bool get autoRecord => _prefs.getBool('auto_record') ?? true;
   Future<void> setAutoRecord(bool value) =>
       _prefs.setBool('auto_record', value);
+
+  /// Підказка розпізнавача після запису («Почуто: …»).
+  bool get checkPronunciation => _prefs.getBool('check_pronunciation') ?? true;
+  Future<void> setCheckPronunciation(bool value) =>
+      _prefs.setBool('check_pronunciation', value);
 }

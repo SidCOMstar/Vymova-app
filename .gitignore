@@ -53,3 +53,6 @@ tools/kokoro/samples/
 tools/kokoro/audio/
 tools/kokoro/words.dart
 tools/kokoro/letters.dart
+
+# Модель розпізнавання (завантажує tools/get_asr_model.sh)
+assets/asr/model.int8.onnx

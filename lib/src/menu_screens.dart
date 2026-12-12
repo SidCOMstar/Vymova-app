@@ -139,6 +139,18 @@ class _SettingsScreenState extends State<SettingsScreen> {
               setState(() {});
             },
           ),
+          SwitchListTile(
+            title: const Text('Перевірка вимови'),
+            subtitle: const Text(
+              'Після запису показує, що почув розпізнавач (офлайн). '
+              'Це підказка: зараховуєш слово ти.',
+            ),
+            value: p.checkPronunciation,
+            onChanged: (v) async {
+              await p.setCheckPronunciation(v);
+              setState(() {});
+            },
+          ),
           const ListTile(
             leading: Icon(Icons.lock_outline),
             title: Text('Приватність'),
