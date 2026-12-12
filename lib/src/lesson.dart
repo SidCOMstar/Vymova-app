@@ -50,6 +50,10 @@ class _LessonScreenState extends State<LessonScreen> {
   Word get _word => widget.words[_index];
   String get _target => _stage == _Stage.sentence ? _word.sentence : _word.en;
 
+  /// Вбудований запис Kokoro для поточного слова чи речення.
+  String get _targetAsset =>
+      'assets/audio/${_stage == _Stage.sentence ? 's' : 'w'}_${_word.id}.ogg';
+
   @override
   void initState() {
     super.initState();
@@ -78,7 +82,7 @@ class _LessonScreenState extends State<LessonScreen> {
     final cycle = _cycle;
     await widget.audio.deleteLast();
     _setPhase(_Phase.reference);
-    await widget.audio.speakReference(_target);
+    await widget.audio.speakReference(_target, asset: _targetAsset);
     if (!_alive(cycle)) return;
     if (!widget.progress.autoRecord) {
       _setPhase(_Phase.idle);
@@ -134,7 +138,7 @@ class _LessonScreenState extends State<LessonScreen> {
 
   Future<void> _playback(int cycle) async {
     _setPhase(_Phase.playback);
-    await widget.audio.playMineThenReference(_target);
+    await widget.audio.playMineThenReference(_target, asset: _targetAsset);
     if (!_alive(cycle)) return;
     _setPhase(_Phase.review);
   }
@@ -326,7 +330,7 @@ class _LessonScreenState extends State<LessonScreen> {
                         : () async {
                             await _cancelCycle();
                             _setPhase(_Phase.idle);
-                            await widget.audio.speakReference(_target);
+                            await widget.audio.speakReference(_target, asset: _targetAsset);
                           },
                   ),
                   _RoundButton(

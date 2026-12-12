@@ -5,7 +5,8 @@ import 'package:just_audio/just_audio.dart';
 import 'package:path_provider/path_provider.dart';
 import 'package:record/record.dart';
 
-/// Еталон (поки синтез мовлення телефону, en-GB), запис голосу і програвання.
+/// Еталон (вбудований запис Kokoro, а якщо його нема, синтез мовлення
+/// телефону en-GB), запис голосу і програвання.
 ///
 /// Записи живуть лише в тимчасовій папці: файл стирається при переході
 /// до наступного слова, а вся папка очищується при старті й закритті.
@@ -29,10 +30,35 @@ class AudioService {
 
   Future<bool> hasMicPermission() => _recorder.hasPermission();
 
-  Future<void> speakReference(String text) async {
+  /// Програє еталон: файл [asset] з assets/audio, або TTS телефону,
+  /// якщо файлу нема чи він не відкрився.
+  Future<void> speakReference(String text, {String? asset}) async {
     await _player.stop();
     await _tts.stop();
+    if (asset != null && !_missingAssets.contains(asset)) {
+      try {
+        await _player.setAsset(asset);
+        await _playToEnd();
+        return;
+      } catch (_) {
+        _missingAssets.add(asset);
+      }
+    }
     await _tts.speak(text);
+  }
+
+  final _missingAssets = <String>{};
+
+  Future<void> _playToEnd() async {
+    final done = _player.playerStateStream
+        .firstWhere((s) => s.processingState == ProcessingState.completed)
+        .timeout(
+          const Duration(seconds: 20),
+          onTimeout: () => _player.playerState,
+        );
+    _player.play();
+    await done;
+    await _player.stop();
   }
 
   Future<void> startRecording() async {
@@ -71,22 +97,14 @@ class AudioService {
     if (path == null) return;
     await _tts.stop();
     await _player.setFilePath(path);
-    final done = _player.playerStateStream
-        .firstWhere((s) => s.processingState == ProcessingState.completed)
-        .timeout(
-          const Duration(seconds: 20),
-          onTimeout: () => _player.playerState,
-        );
-    _player.play();
-    await done;
-    await _player.stop();
+    await _playToEnd();
   }
 
   /// Мій запис, пауза, еталон.
-  Future<void> playMineThenReference(String text) async {
+  Future<void> playMineThenReference(String text, {String? asset}) async {
     await playLast();
     await Future<void>.delayed(const Duration(milliseconds: 500));
-    await speakReference(text);
+    await speakReference(text, asset: asset);
   }
 
   Future<void> deleteLast() async {

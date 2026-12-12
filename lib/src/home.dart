@@ -1,3 +1,5 @@
+import 'dart:async';
+
 import 'package:material_ui/material_ui.dart';
 
 import 'audio.dart';
@@ -200,20 +202,125 @@ class _HomeScreenState extends State<HomeScreen> {
           child: _Block(
             title: 'Нагороди',
             child: finishedGroups.isEmpty
-                ? const Text(
-                    'Пройди першу групу — і тут з\'явиться перша можливість.',
+                ? const SizedBox(
+                    height: 56,
+                    child: Align(
+                      alignment: Alignment.centerLeft,
+                      child: Text(
+                        'Пройди першу групу — і тут з\'явиться перша можливість.',
+                      ),
+                    ),
                   )
-                : Wrap(
-                    spacing: 8,
-                    runSpacing: 8,
-                    children: [
-                      for (final g in finishedGroups)
-                        Chip(
-                          avatar: Text(_rewards[g.id]?.$1 ?? '⭐'),
-                          label: Text(_rewards[g.id]?.$2 ?? g.title),
-                        ),
-                    ],
+                : _RewardCarousel(
+                    ids: [for (final g in finishedGroups) g.id],
+                    titles: {for (final g in finishedGroups) g.id: g.title},
+                    progress: p,
                   ),
+          ),
+        ),
+      ),
+    );
+  }
+}
+
+/// Одна нагорода за раз у блоці незмінної висоти. Нова нагорода тримається
+/// 3 хвилини, далі нагороди змінюються по колу щохвилини або від дотику.
+class _RewardCarousel extends StatefulWidget {
+  const _RewardCarousel({
+    required this.ids,
+    required this.titles,
+    required this.progress,
+  });
+
+  final List<String> ids;
+  final Map<String, String> titles;
+  final Progress progress;
+
+  @override
+  State<_RewardCarousel> createState() => _RewardCarouselState();
+}
+
+class _RewardCarouselState extends State<_RewardCarousel> {
+  static const _newHold = Duration(minutes: 3);
+  static const _step = Duration(minutes: 1);
+
+  int _index = 0;
+  Timer? _timer;
+
+  @override
+  void initState() {
+    super.initState();
+    _showNewOrRotate();
+  }
+
+  @override
+  void didUpdateWidget(covariant _RewardCarousel old) {
+    super.didUpdateWidget(old);
+    if (_index >= widget.ids.length) _index = 0;
+    _showNewOrRotate();
+  }
+
+  void _showNewOrRotate() {
+    final seen = widget.progress.seenRewards;
+    final fresh = widget.ids.lastIndexWhere((id) => !seen.contains(id));
+    if (fresh >= 0) {
+      _index = fresh;
+      widget.progress.markRewardsSeen(widget.ids);
+      _schedule(_newHold);
+    } else if (_timer == null) {
+      _schedule(_step);
+    }
+  }
+
+  void _schedule(Duration d) {
+    _timer?.cancel();
+    _timer = Timer(d, _next);
+  }
+
+  void _next() {
+    if (!mounted) return;
+    setState(() => _index = (_index + 1) % widget.ids.length);
+    _schedule(_step);
+  }
+
+  @override
+  void dispose() {
+    _timer?.cancel();
+    super.dispose();
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    if (widget.ids.isEmpty) return const SizedBox(height: 56);
+    final id = widget.ids[_index];
+    final reward = _rewards[id];
+    final count = widget.ids.length;
+    return InkWell(
+      onTap: count > 1 ? _next : null,
+      borderRadius: BorderRadius.circular(8),
+      child: SizedBox(
+        height: 56,
+        child: AnimatedSwitcher(
+          duration: const Duration(milliseconds: 300),
+          child: Row(
+            key: ValueKey(id),
+            children: [
+              Text(reward?.$1 ?? '⭐', style: const TextStyle(fontSize: 28)),
+              const SizedBox(width: 12),
+              Expanded(
+                child: Text(
+                  reward?.$2 ?? widget.titles[id] ?? id,
+                  maxLines: 2,
+                  overflow: TextOverflow.ellipsis,
+                  style: Theme.of(context).textTheme.titleMedium,
+                ),
+              ),
+              if (count > 1)
+                Text(
+                  '${_index + 1}/$count',
+                  style: Theme.of(context).textTheme.bodySmall,
+                ),
+            ],
           ),
         ),
       ),
