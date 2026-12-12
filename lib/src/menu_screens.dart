@@ -34,7 +34,7 @@ const rewards = {
   'things': ('📚', 'Попросиш ручку чи чашку'),
 };
 
-const appVersion = '0.7';
+const appVersion = '0.7.1';
 
 List<Word> get allWords => [for (final g in groups) ...g.words];
 

@@ -33,6 +33,12 @@ void main() {
       for (var i = 0; i < letters.length; i++) {
         await show(LetterScreen(index: i, audio: audio, progress: p));
       }
+      // Після всіх букв на головній замість букв картинка групи.
+      for (final l in letters) {
+        await p.markLetterDone(l.char);
+      }
+      await show(HomeScreen(audio: audio, progress: p));
+      expect(find.text('Тварини'), findsWidgets);
     });
   }
 }

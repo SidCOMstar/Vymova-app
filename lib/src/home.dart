@@ -43,6 +43,13 @@ class _HomeScreenState extends State<HomeScreen> {
     return groups.where((g) => ids.contains(g.id)).toList();
   }
 
+  /// Група, картинку якої показуємо на головній.
+  WordGroup get _pictureGroup {
+    final selected = _selectedGroups;
+    if (selected.isNotEmpty) return selected.first;
+    return _firstUnfinished ?? groups.last;
+  }
+
   /// Що саме тренуємо: назва і слова.
   (String, List<Word>) get _plan {
     final selected = _selectedGroups;
@@ -160,19 +167,26 @@ class _HomeScreenState extends State<HomeScreen> {
                     ),
                     const SizedBox(width: 12),
                     Expanded(
-                      child: _InfoCard(
-                        icon: Icons.abc,
-                        title: 'Букви',
-                        value: lettersDone.length == letters.length
-                            ? 'Усі пройдено'
-                            : 'Далі: ${nextLetter.char}',
-                        detail:
-                            'Необов\'язково · ${lettersDone.length}/${letters.length}',
-                        progress: lettersDone.length / letters.length,
-                        onTap: () => _push(
-                          LettersScreen(audio: widget.audio, progress: p),
-                        ),
-                      ),
+                      child: lettersDone.length == letters.length
+                          ? _PictureCard(
+                              group: _pictureGroup,
+                              onTap: () => _push(
+                                SelectScreen(audio: widget.audio, progress: p),
+                              ),
+                            )
+                          : _InfoCard(
+                              icon: Icons.abc,
+                              title: 'Букви',
+                              value: lettersDone.length == letters.length
+                                  ? 'Усі пройдено'
+                                  : 'Далі: ${nextLetter.char}',
+                              detail:
+                                  'Необов\'язково · ${lettersDone.length}/${letters.length}',
+                              progress: lettersDone.length / letters.length,
+                              onTap: () => _push(
+                                LettersScreen(audio: widget.audio, progress: p),
+                              ),
+                            ),
                     ),
                   ],
                 ),
@@ -242,6 +256,63 @@ class _HomeScreenState extends State<HomeScreen> {
               ),
             ],
           ),
+        ),
+      ),
+    );
+  }
+}
+
+/// Картинка до групи слів: assets/images/(id групи).png або .jpg.
+/// Поки картинки немає, показуємо значок нагороди групи.
+class _PictureCard extends StatelessWidget {
+  const _PictureCard({required this.group, required this.onTap});
+
+  final WordGroup group;
+  final VoidCallback onTap;
+
+  @override
+  Widget build(BuildContext context) {
+    final theme = Theme.of(context);
+    final scheme = theme.colorScheme;
+    final emoji = Center(
+      child: Text(
+        rewards[group.id]?.$1 ?? '⭐',
+        style: const TextStyle(fontSize: 56),
+      ),
+    );
+    return Material(
+      color: scheme.surface,
+      clipBehavior: Clip.antiAlias,
+      shape: RoundedRectangleBorder(
+        side: BorderSide(color: scheme.outlineVariant),
+        borderRadius: BorderRadius.circular(12),
+      ),
+      child: InkWell(
+        onTap: onTap,
+        child: Column(
+          crossAxisAlignment: CrossAxisAlignment.stretch,
+          children: [
+            Expanded(
+              child: Image.asset(
+                'assets/images/${group.id}.png',
+                fit: BoxFit.cover,
+                errorBuilder: (_, _, _) => Image.asset(
+                  'assets/images/${group.id}.jpg',
+                  fit: BoxFit.cover,
+                  errorBuilder: (_, _, _) => emoji,
+                ),
+              ),
+            ),
+            Padding(
+              padding: const EdgeInsets.fromLTRB(12, 6, 12, 8),
+              child: Text(
+                group.title,
+                maxLines: 1,
+                overflow: TextOverflow.ellipsis,
+                style: theme.textTheme.titleSmall,
+              ),
+            ),
+          ],
         ),
       ),
     );
