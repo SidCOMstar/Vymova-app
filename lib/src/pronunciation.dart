@@ -30,6 +30,9 @@ class PronunciationChecker {
   Set<String> _tokens = const {};
   Future<bool>? _loading;
 
+  /// Дані останнього запису для діагностики (Налаштування).
+  String lastInfo = 'Ще не було запису';
+
   /// Завантажує модель у фоні. Безпечно викликати кілька разів.
   Future<bool> warmUp() => _loading ??= _load();
 
@@ -94,20 +97,23 @@ class PronunciationChecker {
     try {
       // Розпізнавання займає частку секунди, але робимо його не в
       // головному потоці, щоб інтерфейс не підвисав.
-      final (plain, hinted) = await Isolate.run(() {
+      final (plain, hinted, info) = await Isolate.run(() {
         so.initBindings();
         final r = so.OfflineRecognizer.fromPtr(
           ptr: Pointer.fromAddress(address),
           config: config,
         );
-        final samples = loadSamples(wavPath);
-        if (samples == null) return ('', null);
-        final plain = decodeSamples(r, samples);
+        final audio = loadSamples(wavPath);
+        if (audio == null) return ('', null, 'Порожній запис');
+        final plain = decodeSamples(r, audio);
         final hinted = hotword == null
             ? null
-            : decodeSamples(r, samples, hotword: hotword);
-        return (plain, hinted);
+            : decodeSamples(r, audio, hotword: hotword);
+        return (plain, hinted, audio.info);
       });
+      lastInfo =
+          '$info. Почуто: «$plain»'
+          '${hinted == null ? '' : ', з підказкою: «$hinted»'}';
       final p = scorePronunciation(target, plain);
       if (p.verdict == PronVerdict.good || hinted == null) return p;
       return combineResults(p, scorePronunciation(target, hinted));
@@ -117,24 +123,41 @@ class PronunciationChecker {
   }
 }
 
+/// Запис, готовий для розпізнавача.
+class LoadedAudio {
+  LoadedAudio(this.samples, this.sampleRate, this.info);
+
+  final Float32List samples;
+  final int sampleRate;
+
+  /// «16000 Гц, 1.2 с, гучність 35%» для діагностики.
+  final String info;
+}
+
 /// Читає wav і підсилює тихий запис до однакової гучності. null, якщо
-/// запис порожній.
-Float32List? loadSamples(String wavPath) {
+/// запис порожній. Частоту беремо з файлу: деякі телефони (Samsung)
+/// можуть записати не 16 кГц, а розпізнавач сам перетворить частоту.
+LoadedAudio? loadSamples(String wavPath) {
   final wave = so.readWave(wavPath);
   final s = wave.samples;
-  if (s.isEmpty) return null;
+  final rate = wave.sampleRate;
+  if (s.isEmpty || rate <= 0) return null;
   var peak = 0.0;
   for (final v in s) {
     final a = v.abs();
     if (a > peak) peak = a;
   }
   final gain = peak > 0.01 && peak < 0.5 ? 0.5 / peak : 1.0;
-  // Тиша на краях допомагає розпізнавачу з короткими словами.
-  final out = Float32List(s.length + 8000);
+  // Тиша на краях (0,25 с і 0,5 с) допомагає з короткими словами.
+  final pre = rate ~/ 4;
+  final out = Float32List(s.length + pre * 3);
   for (var i = 0; i < s.length; i++) {
-    out[4000 + i] = s[i] * gain;
+    out[pre + i] = s[i] * gain;
   }
-  return out;
+  final info =
+      '$rate Гц, ${(s.length / rate).toStringAsFixed(1)} с, '
+      'гучність ${(peak * 100).round()}%';
+  return LoadedAudio(out, rate, info);
 }
 
 typedef _WithHotwordsNative = Pointer<Void> Function(
@@ -159,16 +182,16 @@ so.OfflineStream _streamWithHotwords(so.OfflineRecognizer r, String hotword) {
   return so.OfflineStream(ptr: Pointer.fromAddress(p.address));
 }
 
-/// Розпізнає [samples] (16 кГц). З [hotword] розпізнавач чекає цей текст.
+/// Розпізнає [audio]. З [hotword] розпізнавач чекає цей текст.
 String decodeSamples(
   so.OfflineRecognizer r,
-  Float32List samples, {
+  LoadedAudio audio, {
   String? hotword,
 }) {
   final stream = hotword == null
       ? r.createStream()
       : _streamWithHotwords(r, hotword);
-  stream.acceptWaveform(samples: samples, sampleRate: 16000);
+  stream.acceptWaveform(samples: audio.samples, sampleRate: audio.sampleRate);
   r.decode(stream);
   final text = r.getResult(stream).text;
   stream.free();

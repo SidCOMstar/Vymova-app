@@ -79,6 +79,11 @@ class AudioService {
         encoder: AudioEncoder.wav,
         sampleRate: 16000,
         numChannels: 1,
+        // Джерело для розпізнавання мовлення: телефон не «прикрашає»
+        // звук шумозаглушенням, яке заважає розпізнавачу (Samsung).
+        androidConfig: AndroidRecordConfig(
+          audioSource: AndroidAudioSource.voiceRecognition,
+        ),
       ),
       path: path,
     );

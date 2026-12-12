@@ -168,9 +168,14 @@ class _DictionaryScreenState extends State<DictionaryScreen> {
 }
 
 class SettingsScreen extends StatefulWidget {
-  const SettingsScreen({super.key, required this.progress});
+  const SettingsScreen({
+    super.key,
+    required this.progress,
+    required this.audio,
+  });
 
   final Progress progress;
+  final AudioService audio;
 
   @override
   State<SettingsScreen> createState() => _SettingsScreenState();
@@ -204,6 +209,11 @@ class _SettingsScreenState extends State<SettingsScreen> {
               await p.setCheckPronunciation(v);
               setState(() {});
             },
+          ),
+          ListTile(
+            leading: const Icon(Icons.graphic_eq),
+            title: const Text('Останній запис (діагностика)'),
+            subtitle: Text(widget.audio.pronunciation.lastInfo),
           ),
           const ListTile(
             leading: Icon(Icons.lock_outline),

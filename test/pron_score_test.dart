@@ -78,6 +78,8 @@ void main() {
         .toSet();
     for (final f in Directory(wavDir!).listSync().whereType<File>()) {
       final samples = loadSamples(f.path)!;
+      // ignore: avoid_print
+      print(samples.info);
       final name = f.uri.pathSegments.last.replaceAll('.wav', '');
       final target = name == 's_dog' ? 'The dog reads a book.' : name;
       final plain = decodeSamples(r, samples);
