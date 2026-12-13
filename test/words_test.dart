@@ -36,6 +36,10 @@ void main() {
     final a2p2 = groupsOfLevel('A2').where((g) => g.part == 2);
     expect(a2p2.length, 16);
     expect(a2p2.every((g) => g.words.length == 7), isTrue);
+    expect(partsOfLevel('B1'), [1, 2]);
+    final b1p2 = groupsOfLevel('B1').where((g) => g.part == 2);
+    expect(b1p2.length, 16);
+    expect(b1p2.every((g) => g.words.length == 7), isTrue);
   });
 
   test('words are filled in', () {
