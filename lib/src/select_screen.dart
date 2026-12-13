@@ -2,6 +2,7 @@ import 'package:material_ui/material_ui.dart';
 
 import 'audio.dart';
 import 'letters_screen.dart';
+import 'menu_screens.dart' show currentLevel;
 import 'progress.dart';
 import 'words.dart';
 
@@ -96,9 +97,25 @@ class _SelectScreenState extends State<SelectScreen> {
                         await p.setSelectedGroups({});
                       },
                       title: const Text('Далі за планом'),
-                      subtitle: const Text(
-                        'Спершу повторення, потім наступна невивчена група',
+                      subtitle: Text(
+                        'Спершу повторення, потім наступна невивчена група'
+                        '${p.startLevel == null ? '' : ' (зараз ${currentLevel(p).title})'}',
                       ),
+                    ),
+                  if (q.isEmpty && p.startLevel != null)
+                    ListTile(
+                      leading: const Icon(Icons.undo),
+                      title: Text(
+                        'Повернутися до плану з ${levels.first.title}',
+                      ),
+                      subtitle: const Text(
+                        'Ти перейшов на вищий рівень після тесту. '
+                        'Вивчене не зникне.',
+                      ),
+                      onTap: () async {
+                        await p.setStartLevel(null);
+                        if (mounted) setState(() {});
+                      },
                     ),
                   const Divider(height: 1),
                   for (final (i, g) in shown.indexed) ...[

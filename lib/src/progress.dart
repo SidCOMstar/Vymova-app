@@ -94,6 +94,21 @@ class Progress {
   Future<void> markTalkDone(String id) =>
       _prefs.setStringList('talks_done', {...talksDone, id}.toList());
 
+  /// Найкращий результат тесту вимови рівня (0–100), null = не проходив.
+  int? levelTestBest(String levelId) => _prefs.getInt('level_test_$levelId');
+  Future<void> saveLevelTest(String levelId, int score) async {
+    if (score > (levelTestBest(levelId) ?? -1)) {
+      await _prefs.setInt('level_test_$levelId', score);
+    }
+  }
+
+  /// Рівень, з якого йде план (після зданого тесту можна перейти далі).
+  /// null = за планом з рівня 0.
+  String? get startLevel => _prefs.getString('start_level');
+  Future<void> setStartLevel(String? id) => id == null
+      ? _prefs.remove('start_level')
+      : _prefs.setString('start_level', id);
+
   /// Обрані групи слів (порожньо = далі за планом).
   Set<String> get selectedGroups =>
       (_prefs.getStringList('selected_groups') ?? const []).toSet();

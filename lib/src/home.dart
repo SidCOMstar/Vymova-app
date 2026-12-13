@@ -4,6 +4,7 @@ import 'package:material_ui/material_ui.dart';
 
 import 'audio.dart';
 import 'lesson.dart';
+import 'level_test.dart';
 import 'letters.dart';
 import 'letters_screen.dart';
 import 'menu_screens.dart';
@@ -34,7 +35,7 @@ class _HomeScreenState extends State<HomeScreen> {
 
   /// Перша група, у якій є слова, яких ще не почали вчити.
   WordGroup? get _firstUnfinished {
-    for (final g in groups) {
+    for (final g in planGroups(_p)) {
       if (g.words.any((w) => !_p.isStarted(w.id))) return g;
     }
     return null;
@@ -49,7 +50,7 @@ class _HomeScreenState extends State<HomeScreen> {
   WordGroup get _pictureGroup {
     final selected = _selectedGroups;
     if (selected.isNotEmpty) return selected.first;
-    return _firstUnfinished ?? groups.last;
+    return _firstUnfinished ?? planGroups(_p).last;
   }
 
   /// Що саме тренуємо: назва і слова.
@@ -63,7 +64,7 @@ class _HomeScreenState extends State<HomeScreen> {
     }
     final due = _due;
     if (due.isNotEmpty) return ('Повторення', due);
-    final g = _firstUnfinished ?? groups.first;
+    final g = _firstUnfinished ?? planGroups(_p).first;
     return (g.title, g.words);
   }
 
@@ -107,6 +108,7 @@ class _HomeScreenState extends State<HomeScreen> {
       orElse: () => letters.first,
     );
     final finishedGroups = groups.where((g) => groupFinished(p, g)).toList();
+    final testLevel = levelWaitingForTest(p);
 
     return Scaffold(
       appBar: AppBar(backgroundColor: brandBlue, title: const Text('Repeat ↺')),
@@ -132,12 +134,30 @@ class _HomeScreenState extends State<HomeScreen> {
                       minHeight: 8,
                     ),
                     const SizedBox(height: 6),
-                    Text(
-                      due.isEmpty
-                          ? 'Прогрес рівня · сьогодні повторювати нічого'
-                          : 'Прогрес рівня · на повторення чекає ${due.length}',
-                      style: theme.textTheme.bodySmall,
-                    ),
+                    if (testLevel != null)
+                      InkWell(
+                        onTap: () => _push(
+                          LevelTestScreen(
+                            level: testLevel,
+                            audio: widget.audio,
+                            progress: p,
+                          ),
+                        ),
+                        child: Text(
+                          '${testLevel.title} вивчено! Пройди тест вимови →',
+                          style: theme.textTheme.bodySmall?.copyWith(
+                            color: theme.colorScheme.primary,
+                            fontWeight: FontWeight.bold,
+                          ),
+                        ),
+                      )
+                    else
+                      Text(
+                        due.isEmpty
+                            ? 'Прогрес рівня · сьогодні повторювати нічого'
+                            : 'Прогрес рівня · на повторення чекає ${due.length}',
+                        style: theme.textTheme.bodySmall,
+                      ),
                   ],
                 ),
               ),
@@ -568,6 +588,12 @@ class _Menu extends StatelessWidget {
             leading: const Icon(Icons.abc),
             title: const Text('Букви'),
             onTap: () => go(LettersScreen(audio: audio, progress: progress)),
+          ),
+          ListTile(
+            leading: const Icon(Icons.record_voice_over_outlined),
+            title: const Text('Тест вимови'),
+            onTap: () =>
+                go(LevelTestListScreen(audio: audio, progress: progress)),
           ),
           ListTile(
             leading: const Icon(Icons.rule),
