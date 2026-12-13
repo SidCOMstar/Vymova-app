@@ -1,3 +1,4 @@
+import 'dart:async';
 import 'dart:io';
 
 import 'package:flutter_tts/flutter_tts.dart';
@@ -37,17 +38,36 @@ class AudioService {
 
   Future<bool> hasMicPermission() => _recorder.hasPermission();
 
+  /// Номер поточного звуку. Кожна нова команда (стоп, еталон, запис)
+  /// збільшує його, і старий ланцюжок, що ще чекає (повільний телефон
+  /// вантажить файл), бачить це і більше нічого не грає.
+  int _gen = 0;
+  Completer<void> _interrupted = Completer<void>();
+
+  int _interrupt() {
+    _gen++;
+    if (!_interrupted.isCompleted) _interrupted.complete();
+    _interrupted = Completer<void>();
+    return _gen;
+  }
+
   /// Програє еталон: файл [asset] з assets/audio, або TTS телефону,
   /// якщо файлу нема чи він не відкрився.
-  Future<void> speakReference(String text, {String? asset}) async {
+  Future<void> speakReference(String text, {String? asset}) =>
+      _speak(_interrupt(), text, asset);
+
+  Future<void> _speak(int gen, String text, String? asset) async {
     await _player.stop();
     await _tts.stop();
+    if (gen != _gen) return;
     if (asset != null && !_missingAssets.contains(asset)) {
       try {
         await _player.setAsset(asset);
-        await _playToEnd();
+        if (gen != _gen) return;
+        await _playToEnd(gen);
         return;
       } catch (_) {
+        if (gen != _gen) return;
         _missingAssets.add(asset);
       }
     }
@@ -56,7 +76,7 @@ class AudioService {
 
   final _missingAssets = <String>{};
 
-  Future<void> _playToEnd() async {
+  Future<void> _playToEnd(int gen) async {
     final done = _player.playerStateStream
         .firstWhere((s) => s.processingState == ProcessingState.completed)
         .timeout(
@@ -64,11 +84,13 @@ class AudioService {
           onTimeout: () => _player.playerState,
         );
     _player.play();
-    await done;
-    await _player.stop();
+    await Future.any([done, _interrupted.future]);
+    // Якщо тим часом почався інший звук, його не чіпаємо.
+    if (gen == _gen) await _player.stop();
   }
 
   Future<void> startRecording() async {
+    _interrupt();
     await _player.stop();
     await _tts.stop();
     await deleteLast();
@@ -99,24 +121,31 @@ class AudioService {
       _recorder.onAmplitudeChanged(const Duration(milliseconds: 100));
 
   Future<void> stopAll() async {
+    _interrupt();
     await _tts.stop();
     await _player.stop();
   }
 
   /// Програє мій запис і чекає, поки він закінчиться.
-  Future<void> playLast() async {
+  Future<void> playLast() => _playLast(_interrupt());
+
+  Future<void> _playLast(int gen) async {
     final path = _lastRecording;
     if (path == null) return;
     await _tts.stop();
     await _player.setFilePath(path);
-    await _playToEnd();
+    if (gen != _gen) return;
+    await _playToEnd(gen);
   }
 
-  /// Мій запис, пауза, еталон.
+  /// Мій запис, пауза, еталон. Зупиняється, щойно почалося щось інше.
   Future<void> playMineThenReference(String text, {String? asset}) async {
-    await playLast();
+    final gen = _interrupt();
+    await _playLast(gen);
+    if (gen != _gen) return;
     await Future<void>.delayed(const Duration(milliseconds: 500));
-    await speakReference(text, asset: asset);
+    if (gen != _gen) return;
+    await _speak(gen, text, asset);
   }
 
   Future<void> deleteLast() async {
@@ -137,6 +166,7 @@ class AudioService {
   }
 
   Future<void> dispose() async {
+    _interrupt();
     await clearAll();
     await _recorder.dispose();
     await _player.dispose();
