@@ -17,6 +17,7 @@ void main() {
       for (final g in t.groups) {
         expect(groups.map((g) => g.id), contains(g), reason: t.id);
       }
+      expect(partsOfLevel(t.level), contains(t.part), reason: t.id);
       for (final s in t.lines) {
         expect(s.en.trim(), isNotEmpty, reason: s.id);
         expect(s.uk.trim(), isNotEmpty, reason: s.id);

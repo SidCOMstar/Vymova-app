@@ -22,10 +22,23 @@ void main() {
     expect(order.toList(), [...order]..sort());
   });
 
+  test('parts go in order inside a level', () {
+    for (final l in levels) {
+      final parts = groupsOfLevel(l.id).map((g) => g.part).toList();
+      expect(parts, [...parts]..sort(), reason: l.id);
+      expect(partsOfLevel(l.id).first, 1, reason: l.id);
+    }
+    expect(partsOfLevel('A1'), [1, 2]);
+    final a1p2 = groupsOfLevel('A1').where((g) => g.part == 2);
+    expect(a1p2.length, 16);
+    expect(a1p2.every((g) => g.words.length == 7), isTrue);
+  });
+
   test('words are filled in', () {
     for (final w in words) {
       expect(w.ipa, matches(RegExp(r'^/.+/$')), reason: w.id);
-      final stem = w.en.length > 3 ? w.en.substring(0, 3) : w.en;
+      final en = w.en.toLowerCase();
+      final stem = en.length > 3 ? en.substring(0, 3) : en;
       expect(w.sentence.toLowerCase(), contains(stem), reason: w.id);
       expect(w.uk.trim(), isNotEmpty);
       expect(w.sentenceUk.trim(), isNotEmpty);

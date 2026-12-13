@@ -2,7 +2,7 @@ import 'package:material_ui/material_ui.dart';
 
 import 'audio.dart';
 import 'letters_screen.dart';
-import 'menu_screens.dart' show currentLevel;
+import 'menu_screens.dart' show currentLevel, groupFinished, planGroups;
 import 'progress.dart';
 import 'words.dart';
 
@@ -36,6 +36,54 @@ class _SelectScreenState extends State<SelectScreen> {
       on ? _selected.add(id) : _selected.remove(id);
     });
     await widget.progress.setSelectedGroups(_selected);
+  }
+
+  Widget _tile(WordGroup g, String q) {
+    final p = widget.progress;
+    return CheckboxListTile(
+      value: _selected.contains(g.id),
+      onChanged: (v) => _toggle(g.id, v ?? false),
+      title: Text(g.title),
+      subtitle: Text(
+        q.isEmpty
+            ? 'Вивчено ${p.learnedCount(g.words.map((w) => w.id))} з ${g.words.length}'
+            : g.words
+                  .where(
+                    (w) =>
+                        w.en.toLowerCase().contains(q) ||
+                        w.uk.toLowerCase().contains(q),
+                  )
+                  .map((w) => '${w.en} — ${w.uk}')
+                  .join(', '),
+      ),
+    );
+  }
+
+  /// Частина рівня, яка згортається, щоб довгий список не заважав.
+  /// Розгорнута та, де вчишся зараз, і та, де є вибрані групи.
+  Widget _part(String levelId, int part) {
+    final p = widget.progress;
+    final gs = [
+      for (final g in groupsOfLevel(levelId))
+        if (g.part == part) g,
+    ];
+    final ids = [for (final g in gs) ...g.words.map((w) => w.id)];
+    final learned = p.learnedCount(ids);
+    final current = planGroups(p)
+        .firstWhere((g) => !groupFinished(p, g), orElse: () => groups.last);
+    final open =
+        (current.level == levelId && current.part == part) ||
+        gs.any((g) => _selected.contains(g.id));
+    return ExpansionTile(
+      key: PageStorageKey('part_${levelId}_$part'),
+      initiallyExpanded: open,
+      leading: learned == ids.length
+          ? Icon(Icons.check_circle, color: Colors.green.shade700)
+          : const Icon(Icons.layers_outlined),
+      title: Text('Частина $part'),
+      subtitle: Text('${gs.length} груп · вивчено $learned з ${ids.length}'),
+      children: [for (final g in gs) _tile(g, '')],
+    );
   }
 
   @override
@@ -118,27 +166,17 @@ class _SelectScreenState extends State<SelectScreen> {
                       },
                     ),
                   const Divider(height: 1),
-                  for (final (i, g) in shown.indexed) ...[
-                    if (q.isEmpty && (i == 0 || shown[i - 1].level != g.level))
-                      _LevelHeader(level: levelById(g.level), progress: p),
-                    CheckboxListTile(
-                      value: _selected.contains(g.id),
-                      onChanged: (v) => _toggle(g.id, v ?? false),
-                      title: Text(g.title),
-                      subtitle: Text(
-                        q.isEmpty
-                            ? 'Вивчено ${p.learnedCount(g.words.map((w) => w.id))} з ${g.words.length}'
-                            : g.words
-                                  .where(
-                                    (w) =>
-                                        w.en.toLowerCase().contains(q) ||
-                                        w.uk.toLowerCase().contains(q),
-                                  )
-                                  .map((w) => '${w.en} — ${w.uk}')
-                                  .join(', '),
-                      ),
-                    ),
-                  ],
+                  if (q.isNotEmpty)
+                    for (final g in shown) _tile(g, q)
+                  else
+                    for (final level in levels) ...[
+                      _LevelHeader(level: level, progress: p),
+                      if (partsOfLevel(level.id).length == 1)
+                        for (final g in groupsOfLevel(level.id)) _tile(g, q)
+                      else
+                        for (final part in partsOfLevel(level.id))
+                          _part(level.id, part),
+                    ],
                 ],
               ),
             ),

@@ -46,25 +46,30 @@ class _TalkListScreenState extends State<TalkListScreen> {
     return ListView(
       padding: const EdgeInsets.symmetric(vertical: 8),
       children: [
-        for (final level in levels) ...[
-          if (talks.any((t) => t.level == level.id))
-            Padding(
-              padding: const EdgeInsets.fromLTRB(16, 12, 16, 4),
-              child: Text(
-                level.title,
-                style: theme.textTheme.titleSmall?.copyWith(
-                  color: theme.colorScheme.primary,
+        for (final level in levels)
+          for (final part in partsOfLevel(level.id)) ...[
+            if (talks.any((t) => t.level == level.id && t.part == part))
+              Padding(
+                padding: const EdgeInsets.fromLTRB(16, 12, 16, 4),
+                child: Text(
+                  partsOfLevel(level.id).length > 1
+                      ? '${level.title} · частина $part'
+                      : level.title,
+                  style: theme.textTheme.titleSmall?.copyWith(
+                    color: theme.colorScheme.primary,
+                  ),
                 ),
               ),
-            ),
-          for (final t in talks.where((t) => t.level == level.id))
-            _TalkTile(
-              talk: t,
-              done: done.contains(t.id),
-              progress: p,
-              onTap: () => _open(t),
-            ),
-        ],
+            for (final t in talks.where(
+              (t) => t.level == level.id && t.part == part,
+            ))
+              _TalkTile(
+                talk: t,
+                done: done.contains(t.id),
+                progress: p,
+                onTap: () => _open(t),
+              ),
+          ],
       ],
     );
   }
