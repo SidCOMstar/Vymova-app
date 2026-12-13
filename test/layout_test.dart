@@ -4,6 +4,8 @@ import 'package:repeat/src/audio.dart';
 import 'package:repeat/src/home.dart';
 import 'package:repeat/src/letters.dart';
 import 'package:repeat/src/letters_screen.dart';
+import 'package:repeat/src/level_test.dart';
+import 'package:repeat/src/words.dart';
 import 'package:repeat/src/progress.dart';
 import 'package:repeat/src/select_screen.dart';
 import 'package:repeat/src/talk_screen.dart';
@@ -34,6 +36,11 @@ void main() {
       await tester.tap(find.text('Діалоги'));
       await tester.pumpAndSettle();
       expect(find.text('У кафе'), findsOneWidget);
+      await show(LevelTestListScreen(audio: audio, progress: p));
+      for (final l in levels) {
+        await show(LevelTestScreen(level: l, audio: audio, progress: p));
+        expect(find.text('Говорити'), findsOneWidget);
+      }
       await show(SelectScreen(audio: audio, progress: p));
       await show(LettersScreen(audio: audio, progress: p));
       for (var i = 0; i < letters.length; i++) {

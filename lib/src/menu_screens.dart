@@ -51,7 +51,7 @@ const rewards = {
   'ai_docs': ('🤖', 'Прочитаєш простий крок у документації'),
 };
 
-const appVersion = '0.9.1';
+const appVersion = '0.10';
 
 List<Word> get allWords => [for (final g in groups) ...g.words];
 
