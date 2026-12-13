@@ -111,7 +111,7 @@ class _HomeScreenState extends State<HomeScreen> {
     final testLevel = levelWaitingForTest(p);
 
     return Scaffold(
-      appBar: AppBar(backgroundColor: brandBlue, title: const Text('Repeat ↺')),
+      appBar: AppBar(backgroundColor: brandBlue, title: const Text('Vymova')),
       drawer: _Menu(progress: p, audio: widget.audio, open: _push),
       body: SafeArea(
         child: Padding(
@@ -572,7 +572,7 @@ class _Menu extends StatelessWidget {
         children: [
           const DrawerHeader(
             decoration: BoxDecoration(color: brandBlue),
-            child: Text('Меню Repeat ↺', style: TextStyle(fontSize: 26)),
+            child: Text('Меню Vymova', style: TextStyle(fontSize: 26)),
           ),
           ListTile(
             leading: const Icon(Icons.person_outline),
