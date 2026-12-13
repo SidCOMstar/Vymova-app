@@ -3352,7 +3352,7 @@ const groups = <WordGroup>[
       'feature',
       'feature',
       '/ˈfiːtʃə/',
-      'функція, можливість',
+      'можливість (фіча)',
       'It is not a bug, it is a feature.',
       'Це не баг, це фіча.',
       tip: _long,
