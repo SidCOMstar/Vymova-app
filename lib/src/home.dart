@@ -35,7 +35,7 @@ class _HomeScreenState extends State<HomeScreen> {
 
   /// Перша група, у якій є слова, яких ще не почали вчити.
   WordGroup? get _firstUnfinished {
-    for (final g in groups) {
+    for (final g in planGroups(_p)) {
       if (g.words.any((w) => !_p.isStarted(w.id))) return g;
     }
     return null;
@@ -50,7 +50,7 @@ class _HomeScreenState extends State<HomeScreen> {
   WordGroup get _pictureGroup {
     final selected = _selectedGroups;
     if (selected.isNotEmpty) return selected.first;
-    return _firstUnfinished ?? groups.last;
+    return _firstUnfinished ?? planGroups(_p).last;
   }
 
   /// Що саме тренуємо: назва і слова.
@@ -64,7 +64,7 @@ class _HomeScreenState extends State<HomeScreen> {
     }
     final due = _due;
     if (due.isNotEmpty) return ('Повторення', due);
-    final g = _firstUnfinished ?? groups.first;
+    final g = _firstUnfinished ?? planGroups(_p).first;
     return (g.title, g.words);
   }
 

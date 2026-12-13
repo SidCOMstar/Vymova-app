@@ -102,6 +102,13 @@ class Progress {
     }
   }
 
+  /// Рівень, з якого йде план (після зданого тесту можна перейти далі).
+  /// null = за планом з рівня 0.
+  String? get startLevel => _prefs.getString('start_level');
+  Future<void> setStartLevel(String? id) => id == null
+      ? _prefs.remove('start_level')
+      : _prefs.setString('start_level', id);
+
   /// Обрані групи слів (порожньо = далі за планом).
   Set<String> get selectedGroups =>
       (_prefs.getStringList('selected_groups') ?? const []).toSet();

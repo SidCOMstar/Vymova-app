@@ -2,6 +2,7 @@ import 'dart:math';
 
 import 'package:flutter_test/flutter_test.dart';
 import 'package:repeat/src/level_test.dart';
+import 'package:repeat/src/menu_screens.dart';
 import 'package:repeat/src/progress.dart';
 import 'package:repeat/src/words.dart';
 import 'package:shared_preferences/shared_preferences.dart';
@@ -29,5 +30,20 @@ void main() {
     await p.saveLevelTest('0', 40);
     expect(p.levelTestBest('0'), 60);
     expect(levelWaitingForTest(p), isNull); // нічого ще не вивчено
+  });
+
+  test('plan can start from a higher level and go back', () async {
+    SharedPreferences.setMockInitialValues({});
+    final p = Progress(await SharedPreferences.getInstance());
+    expect(currentLevel(p).id, '0');
+    expect(nextLevel('0')!.id, 'A1');
+    expect(nextLevel(levels.last.id), isNull);
+    await p.setStartLevel('A1');
+    expect(currentLevel(p).id, 'A1');
+    final plan = planGroups(p);
+    expect(plan.first.level, 'A1');
+    expect(plan.length, groups.length); // рівень 0 не зникає, він у кінці
+    await p.setStartLevel(null);
+    expect(currentLevel(p).id, '0');
   });
 }

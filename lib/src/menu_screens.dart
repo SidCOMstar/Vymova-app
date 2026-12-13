@@ -51,16 +51,25 @@ const rewards = {
   'ai_docs': ('🤖', 'Прочитаєш простий крок у документації'),
 };
 
-const appVersion = '0.10';
+const appVersion = '0.10.1';
 
 List<Word> get allWords => [for (final g in groups) ...g.words];
 
 bool groupFinished(Progress p, WordGroup g) =>
     g.words.every((w) => p.isLearned(w.id));
 
-/// Поточний рівень: перший, у якому ще є невивчена група.
+/// Групи в порядку плану: спершу від обраного рівня ([Progress.startLevel])
+/// і далі, потім пропущені рівні.
+List<WordGroup> planGroups(Progress p) {
+  final start = levels.indexWhere((l) => l.id == p.startLevel);
+  if (start <= 0) return groups;
+  bool after(WordGroup g) => levels.indexWhere((l) => l.id == g.level) >= start;
+  return [...groups.where(after), ...groups.where((g) => !after(g))];
+}
+
+/// Поточний рівень: перший за планом, у якому ще є невивчена група.
 Level currentLevel(Progress p) {
-  for (final g in groups) {
+  for (final g in planGroups(p)) {
     if (!groupFinished(p, g)) return levelById(g.level);
   }
   return levels.last;

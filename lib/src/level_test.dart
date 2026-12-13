@@ -5,7 +5,7 @@ import 'package:material_ui/material_ui.dart';
 
 import 'audio.dart';
 import 'lesson.dart' show HeardLine, RoundButton;
-import 'menu_screens.dart' show groupFinished;
+import 'menu_screens.dart' show groupFinished, planGroups;
 import 'phrases.dart';
 import 'pron_score.dart';
 import 'progress.dart';
@@ -64,6 +64,54 @@ Level? levelWaitingForTest(Progress p) {
     }
   }
   return null;
+}
+
+/// Рівень після [levelId], або null, якщо це останній.
+Level? nextLevel(String levelId) {
+  final i = levels.indexWhere((l) => l.id == levelId);
+  return i >= 0 && i + 1 < levels.length ? levels[i + 1] : null;
+}
+
+/// Тест здано: пропонуємо перейти на наступний рівень, але радимо
+/// спершу довчити цей. true, якщо перейшли.
+Future<bool> offerNextLevel(
+  BuildContext context,
+  Progress p,
+  Level passed,
+) async {
+  final next = nextLevel(passed.id);
+  if (next == null) return false;
+  final ids = [
+    for (final g in groupsOfLevel(passed.id)) ...g.words.map((w) => w.id),
+  ];
+  final learned = p.learnedCount(ids);
+  final ok = await showDialog<bool>(
+    context: context,
+    builder: (context) => AlertDialog(
+      title: Text('Перейти до ${next.title}?'),
+      content: Text(
+        'Тест ${passed.title} здано, тож можна вчити слова ${next.title}.\n\n'
+        'Але краще йти за планом: спершу вивчити всі слова ${passed.title} '
+        '(зараз вивчено $learned з ${ids.length}). Слова, які пропустиш, '
+        'не зникнуть: їх можна вибрати в меню вибору слів, а повернутися '
+        'до плану там же.',
+      ),
+      actions: [
+        TextButton(
+          onPressed: () => Navigator.pop(context, false),
+          child: const Text('Залишитись за планом'),
+        ),
+        FilledButton(
+          onPressed: () => Navigator.pop(context, true),
+          child: Text('Перейти до ${next.title}'),
+        ),
+      ],
+    ),
+  );
+  if (ok != true) return false;
+  await p.setStartLevel(next.id);
+  await p.setSelectedGroups({});
+  return true;
 }
 
 /// Список тестів за рівнями.
@@ -176,6 +224,16 @@ class _LevelTestScreenState extends State<LevelTestScreen> {
   StreamSubscription<dynamic>? _ampSub;
 
   TestItem get _item => _items[_index];
+
+  /// Є наступний рівень, і план ще не на ньому (чи далі).
+  bool get _canGoNext {
+    final next = nextLevel(widget.level.id);
+    if (next == null) return false;
+    final first = planGroups(widget.progress).first.level;
+    return levels.indexWhere((l) => l.id == first) <
+        levels.indexWhere((l) => l.id == next.id);
+  }
+
   bool get _done => _index >= _items.length;
 
   bool _alive(int c) => mounted && c == _cycle;
@@ -537,6 +595,23 @@ class _LevelTestScreenState extends State<LevelTestScreen> {
           ),
         ),
         const SizedBox(height: 8),
+        if (passed && _canGoNext) ...[
+          FilledButton.tonalIcon(
+            onPressed: () async {
+              if (await offerNextLevel(
+                    context,
+                    widget.progress,
+                    widget.level,
+                  ) &&
+                  context.mounted) {
+                Navigator.pop(context);
+              }
+            },
+            icon: const Icon(Icons.trending_up),
+            label: Text('Перейти до ${nextLevel(widget.level.id)!.title}'),
+          ),
+          const SizedBox(height: 8),
+        ],
         Row(
           children: [
             Expanded(
