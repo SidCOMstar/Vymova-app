@@ -42,7 +42,7 @@ class _RepeatAppState extends State<RepeatApp> {
   @override
   Widget build(BuildContext context) {
     return MaterialApp(
-      title: 'Repeat ↺',
+      title: 'Vymova',
       theme: ThemeData(colorSchemeSeed: const Color(0xFF3B44C8)),
       home: HomeScreen(audio: widget.audio, progress: widget.progress),
     );
