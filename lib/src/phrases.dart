@@ -471,6 +471,241 @@ const sentenceSets = <Talk>[
       ),
     ],
   ),
+  // ---------- Рівень B1 ----------
+  Talk(
+    's3_experience',
+    'Мій досвід',
+    'Що ти вже робив у житті (have done)',
+    level: 'B1',
+    groups: ['perfect', 'travel2'],
+    [
+      Say(
+        's3_experience1',
+        'I have never been abroad, but I have seen many films about Paris.',
+        'Я ніколи не був за кордоном, але бачив багато фільмів про Париж.',
+      ),
+      Say(
+        's3_experience2',
+        'Have you ever eaten a frog?',
+        'Ти коли-небудь їв жабу?',
+      ),
+      Say(
+        's3_experience3',
+        'I have just finished my first online course.',
+        'Я щойно закінчив свій перший онлайн-курс.',
+      ),
+      Say(
+        's3_experience4',
+        'I have not found my passport yet.',
+        'Я ще не знайшов свій паспорт.',
+      ),
+      Say(
+        's3_experience5',
+        'She has already visited ten countries this year.',
+        'Цього року вона вже побувала в десяти країнах.',
+      ),
+      Say(
+        's3_experience6',
+        'We have known each other since school.',
+        'Ми знайомі ще зі школи.',
+      ),
+    ],
+  ),
+  Talk(
+    's3_opinion',
+    'Моя думка',
+    'Кажемо, що думаємо, і погоджуємося чи ні',
+    level: 'B1',
+    groups: ['opinion', 'linkers2'],
+    [
+      Say(
+        's3_opinion1',
+        'In my opinion, working from home is better.',
+        'На мою думку, працювати з дому краще.',
+      ),
+      Say(
+        's3_opinion2',
+        'I agree with you, although it is not easy.',
+        'Я з тобою згоден, хоча це непросто.',
+      ),
+      Say(
+        's3_opinion3',
+        'I do not agree, because people need to talk face to face.',
+        'Я не згоден, бо людям треба говорити віч-на-віч.',
+      ),
+      Say(
+        's3_opinion4',
+        'Can you explain the main reason?',
+        'Можеш пояснити головну причину?',
+      ),
+      Say(
+        's3_opinion5',
+        'I suggest we discuss it after lunch.',
+        'Пропоную обговорити це після обіду.',
+      ),
+      Say(
+        's3_opinion6',
+        'If we can not decide, we will ask the cat.',
+        'Якщо ми не зможемо вирішити, спитаємо кота.',
+      ),
+    ],
+  ),
+  Talk(
+    's3_if',
+    'Якщо…',
+    'Умовні речення з if і unless',
+    level: 'B1',
+    groups: ['linkers2', 'environment', 'money'],
+    [
+      Say(
+        's3_if1',
+        'If I have time, I will learn ten new words.',
+        'Якщо матиму час, вивчу десять нових слів.',
+      ),
+      Say(
+        's3_if2',
+        'If you heat ice, it melts.',
+        'Якщо нагріти лід, він тане.',
+      ),
+      Say(
+        's3_if3',
+        'We will miss the train unless we leave now.',
+        'Ми спізнимося на потяг, якщо не вийдемо зараз.',
+      ),
+      Say(
+        's3_if4',
+        'If everyone recycles plastic, the sea will be cleaner.',
+        'Якщо всі перероблятимуть пластик, море буде чистішим.',
+      ),
+      Say(
+        's3_if5',
+        'If I earn more money, I will spend it on books. Probably.',
+        'Якщо я заробятиму більше, витрачу гроші на книжки. Мабуть.',
+      ),
+      Say(
+        's3_if6',
+        'However, if the price is too high, I will wait for a discount.',
+        'Однак, якщо ціна зависока, я почекаю знижки.',
+      ),
+    ],
+  ),
+  Talk(
+    's3_team',
+    'Нарада',
+    'Говоримо про завдання і терміни',
+    level: 'B1',
+    groups: ['work3', 'it_dev'],
+    [
+      Say(
+        's3_team1',
+        'Our goal for this week is to finish the new feature.',
+        'Наша мета на цей тиждень закінчити нову функцію.',
+      ),
+      Say(
+        's3_team2',
+        'I have already written the tests.',
+        'Я вже написав тести.',
+      ),
+      Say(
+        's3_team3',
+        'The deadline is on Friday, so we do not have much time.',
+        'Термін у п\'ятницю, тож часу небагато.',
+      ),
+      Say(
+        's3_team4',
+        'The client wants a short report every day.',
+        'Клієнт хоче короткий звіт щодня.',
+      ),
+      Say(
+        's3_team5',
+        'Let me check the schedule and come back to you.',
+        'Дайте я перевірю графік і повернуся до вас.',
+      ),
+      Say(
+        's3_team6',
+        'The manager has suggested a break. Best idea today.',
+        'Керівник запропонував перерву. Найкраща ідея за день.',
+      ),
+    ],
+  ),
+  Talk(
+    's3_ai',
+    'Як працює ШІ',
+    'Читаємо просте пояснення про моделі',
+    level: 'B1',
+    groups: ['ai_tech', 'it_systems'],
+    [
+      Say(
+        's3_ai1',
+        'A language model is trained on a very large dataset.',
+        'Мовну модель навчають на дуже великому наборі даних.',
+      ),
+      Say(
+        's3_ai2',
+        'The model reads your prompt as tokens.',
+        'Модель читає твій запит як токени.',
+      ),
+      Say(
+        's3_ai3',
+        'Then it generates the output one token at a time.',
+        'Потім вона генерує результат по одному токену.',
+      ),
+      Say(
+        's3_ai4',
+        'The accuracy is high, but the model can still make mistakes.',
+        'Точність висока, але модель усе одно може помилятися.',
+      ),
+      Say(
+        's3_ai5',
+        'An agent can run code and use tools on its own.',
+        'Агент може сам запускати код і користуватися інструментами.',
+      ),
+      Say(
+        's3_ai6',
+        'Always check the output before you trust it.',
+        'Завжди перевіряй результат, перш ніж йому довіряти.',
+      ),
+    ],
+  ),
+  Talk(
+    's3_docs',
+    'Документація',
+    'Типові речення з інструкцій',
+    level: 'B1',
+    groups: ['docs_read', 'it_dev', 'it_systems'],
+    [
+      Say(
+        's3_docs1',
+        'This library requires Python three point ten or newer.',
+        'Ця бібліотека вимагає Python 3.10 або новіший.',
+      ),
+      Say(
+        's3_docs2',
+        'By default, all options are turned off.',
+        'За замовчуванням усі параметри вимкнені.',
+      ),
+      Say(
+        's3_docs3',
+        'Note: you need access to the repository.',
+        'Примітка: вам потрібен доступ до репозиторію.',
+      ),
+      Say(
+        's3_docs4',
+        'This feature is not available in the free version.',
+        'Ця функція недоступна в безкоштовній версії.',
+      ),
+      Say(
+        's3_docs5',
+        'Warning: make a backup before you update the database.',
+        'Попередження: зробіть резервну копію, перш ніж оновлювати базу даних.',
+      ),
+      Say(
+        's3_docs6',
+        'The function returns an error if the variable is empty.',
+        'Функція повертає помилку, якщо змінна порожня.',
+      ),
+    ],
+  ),
 ];
 
 const dialogues = <Talk>[
@@ -1165,6 +1400,310 @@ const dialogues = <Talk>[
         'd2_bug6',
         'I did. The answer was: maybe the bug is you.',
         'Я спитав. Відповідь була: може, баг це ти.',
+      ),
+    ],
+  ),
+  // ---------- Рівень B1 ----------
+  Talk(
+    'd3_flat',
+    'Оренда квартири',
+    'Ти дзвониш власнику квартири',
+    level: 'B1',
+    groups: ['home2', 'money'],
+    isDialogue: true,
+    [
+      Say(
+        'd3_flat1',
+        'Hello, I am calling about the flat. Is it still available?',
+        'Добрий день, я дзвоню щодо квартири. Вона ще вільна?',
+      ),
+      Say(
+        'd3_flat2',
+        'Yes, it is. It has two rooms and new furniture.',
+        'Так. Там дві кімнати і нові меблі.',
+        partner: true,
+      ),
+      Say('d3_flat3', 'How much is the rent?', 'Яка оренда?'),
+      Say(
+        'd3_flat4',
+        'Five hundred pounds a month. The bills are not included.',
+        'П\'ятсот фунтів на місяць. Комунальні окремо.',
+        partner: true,
+      ),
+      Say('d3_flat5', 'And what are the neighbours like?', 'А які там сусіди?'),
+      Say(
+        'd3_flat6',
+        'They are very friendly. One of them plays the drums, but only on Sundays.',
+        'Дуже привітні. Один грає на барабанах, але тільки в неділю.',
+        partner: true,
+      ),
+      Say(
+        'd3_flat7',
+        'Hmm. Can I see the flat tomorrow?',
+        'Хм. Можна подивитися квартиру завтра?',
+      ),
+    ],
+  ),
+  Talk(
+    'd3_restaurant',
+    'У ресторані',
+    'Ти замовляєш вечерю',
+    level: 'B1',
+    groups: ['food2', 'money'],
+    isDialogue: true,
+    [
+      Say(
+        'd3_restaurant1',
+        'Good evening. Are you ready to order?',
+        'Добрий вечір. Ви готові замовити?',
+        partner: true,
+      ),
+      Say(
+        'd3_restaurant2',
+        'Not yet. What do you recommend?',
+        'Ще ні. Що ви порадите?',
+      ),
+      Say(
+        'd3_restaurant3',
+        'The fish is very fresh today. It is our most popular dish.',
+        'Риба сьогодні дуже свіжа. Це наша найпопулярніша страва.',
+        partner: true,
+      ),
+      Say('d3_restaurant4', 'Does it come with vegetables?', 'Вона з овочами?'),
+      Say(
+        'd3_restaurant5',
+        'Yes, and the recipe is a secret of our chef.',
+        'Так, а рецепт секрет нашого шеф-кухаря.',
+        partner: true,
+      ),
+      Say(
+        'd3_restaurant6',
+        'Great, I will have the fish. Can I pay by card?',
+        'Чудово, я візьму рибу. Можна заплатити карткою?',
+      ),
+      Say('d3_restaurant7', 'Of course.', 'Звичайно.', partner: true),
+    ],
+  ),
+  Talk(
+    'd3_hotel',
+    'Реєстрація в готелі',
+    'Ти приїхав у готель пізно ввечері',
+    level: 'B1',
+    groups: ['travel2', 'travel'],
+    isDialogue: true,
+    [
+      Say(
+        'd3_hotel1',
+        'Good evening. Do you have a booking?',
+        'Добрий вечір. У вас є бронювання?',
+        partner: true,
+      ),
+      Say(
+        'd3_hotel2',
+        'Yes, for three nights. Sorry, I am late. There was a long delay.',
+        'Так, на три ночі. Вибачте за запізнення, була довга затримка.',
+      ),
+      Say(
+        'd3_hotel3',
+        'No problem. Can I see your passport, please?',
+        'Нічого страшного. Можна ваш паспорт?',
+        partner: true,
+      ),
+      Say('d3_hotel4', 'Here you are.', 'Ось, будь ласка.'),
+      Say(
+        'd3_hotel5',
+        'Thank you. Your room is on the fourth floor. Do you need help with your suitcase?',
+        'Дякую. Ваша кімната на четвертому поверсі. Допомогти з валізою?',
+        partner: true,
+      ),
+      Say(
+        'd3_hotel6',
+        'No, thank you. Is breakfast included?',
+        'Ні, дякую. Сніданок входить?',
+      ),
+      Say(
+        'd3_hotel7',
+        'Yes, from seven to ten.',
+        'Так, із сьомої до десятої.',
+        partner: true,
+      ),
+    ],
+  ),
+  Talk(
+    'd3_meeting',
+    'На нараді',
+    'Керівник питає про проєкт',
+    level: 'B1',
+    groups: ['work3', 'it_dev'],
+    isDialogue: true,
+    [
+      Say(
+        'd3_meeting1',
+        'So, how is the new feature going?',
+        'Ну, як просувається нова функція?',
+        partner: true,
+      ),
+      Say(
+        'd3_meeting2',
+        'I have finished the main function, but I have not written all the tests yet.',
+        'Я закінчив головну функцію, але ще не написав усі тести.',
+      ),
+      Say(
+        'd3_meeting3',
+        'Will you be ready before the deadline?',
+        'Встигнете до терміну?',
+        partner: true,
+      ),
+      Say(
+        'd3_meeting4',
+        'I think so, unless the client changes his mind again.',
+        'Думаю, так, якщо клієнт знову не передумає.',
+      ),
+      Say(
+        'd3_meeting5',
+        'He has already changed it twice this week.',
+        'Він уже двічі передумав цього тижня.',
+        partner: true,
+      ),
+      Say(
+        'd3_meeting6',
+        'Then I suggest we freeze the plan until Friday.',
+        'Тоді пропоную заморозити план до п\'ятниці.',
+      ),
+      Say(
+        'd3_meeting7',
+        'Good idea. Send me a short report tomorrow.',
+        'Гарна ідея. Надішліть мені завтра короткий звіт.',
+        partner: true,
+      ),
+    ],
+  ),
+  Talk(
+    'd3_server',
+    'Сервер упав',
+    'Колега повідомляє про проблему',
+    level: 'B1',
+    groups: ['it_systems', 'it_code'],
+    isDialogue: true,
+    [
+      Say(
+        'd3_server1',
+        'The website is not working. Have you seen the error?',
+        'Сайт не працює. Ти бачив помилку?',
+        partner: true,
+      ),
+      Say(
+        'd3_server2',
+        'Yes, the server can not connect to the database.',
+        'Так, сервер не може підключитися до бази даних.',
+      ),
+      Say(
+        'd3_server3',
+        'Is it a network problem?',
+        'Це проблема з мережею?',
+        partner: true,
+      ),
+      Say(
+        'd3_server4',
+        'I do not think so. Somebody has changed the password of the database account.',
+        'Не думаю. Хтось змінив пароль облікового запису бази даних.',
+      ),
+      Say(
+        'd3_server5',
+        'Oh no. That was me. For security reasons.',
+        'Ой. Це був я. З міркувань безпеки.',
+        partner: true,
+      ),
+      Say(
+        'd3_server6',
+        'Then please give the server access again. And next time, tell me first.',
+        'Тоді, будь ласка, дай серверу доступ знову. І наступного разу скажи мені спочатку.',
+      ),
+    ],
+  ),
+  Talk(
+    'd3_ai_agent',
+    'Агент ШІ',
+    'Друг питає, як ти користуєшся ШІ',
+    level: 'B1',
+    groups: ['ai_tech', 'opinion'],
+    isDialogue: true,
+    [
+      Say(
+        'd3_ai_agent1',
+        'Do you really use an AI agent for your work?',
+        'Ти справді користуєшся агентом ШІ для роботи?',
+        partner: true,
+      ),
+      Say(
+        'd3_ai_agent2',
+        'Yes, it writes code, runs the tests and explains the errors.',
+        'Так, він пише код, запускає тести і пояснює помилки.',
+      ),
+      Say(
+        'd3_ai_agent3',
+        'Is the accuracy good?',
+        'А точність хороша?',
+        partner: true,
+      ),
+      Say(
+        'd3_ai_agent4',
+        'Usually, yes. However, I always check the output.',
+        'Зазвичай так. Однак я завжди перевіряю результат.',
+      ),
+      Say(
+        'd3_ai_agent5',
+        'In my opinion, people will forget how to program.',
+        'На мою думку, люди забудуть, як програмувати.',
+        partner: true,
+      ),
+      Say(
+        'd3_ai_agent6',
+        'I do not agree. I have learned more since I started using it.',
+        'Я не згоден. Відколи я ним користуюся, я навчився більшого.',
+      ),
+    ],
+  ),
+  Talk(
+    'd3_course',
+    'Курси англійської',
+    'Ти розповідаєш другові про навчання',
+    level: 'B1',
+    groups: ['education', 'perfect', 'character'],
+    isDialogue: true,
+    [
+      Say(
+        'd3_course1',
+        'You speak much better now. What has happened?',
+        'Ти тепер говориш набагато краще. Що сталося?',
+        partner: true,
+      ),
+      Say(
+        'd3_course2',
+        'I have taken an online course, and I practise every day.',
+        'Я пройшов онлайн-курс і практикуюся щодня.',
+      ),
+      Say(
+        'd3_course3',
+        'Was the exam difficult?',
+        'Іспит був складний?',
+        partner: true,
+      ),
+      Say(
+        'd3_course4',
+        'A bit. I made some mistakes, but I passed.',
+        'Трохи. Я зробив кілька помилок, але склав.',
+      ),
+      Say(
+        'd3_course5',
+        'I am too shy to speak English.',
+        'А я надто сором\'язливий, щоб говорити англійською.',
+        partner: true,
+      ),
+      Say(
+        'd3_course6',
+        'Be patient and confident. Practice is the only secret.',
+        'Будь терплячим і впевненим. Практика це єдиний секрет.',
       ),
     ],
   ),
