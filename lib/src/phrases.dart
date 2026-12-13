@@ -706,6 +706,241 @@ const sentenceSets = <Talk>[
       ),
     ],
   ),
+  // ---------- Рівень B2 ----------
+  Talk(
+    's4_wish',
+    'Якби ж то…',
+    'Мрії і жалі: would, wish, якби',
+    level: 'B2',
+    groups: ['conditionals', 'feelings2'],
+    [
+      Say(
+        's4_wish1',
+        'If I had more time, I would learn to play the piano.',
+        'Якби в мене було більше часу, я б навчився грати на піаніно.',
+      ),
+      Say(
+        's4_wish2',
+        'I wish I could speak English like a native.',
+        'Шкода, що я не можу говорити англійською як носій.',
+      ),
+      Say(
+        's4_wish3',
+        'If I were you, I would apologise to her.',
+        'На твоєму місці я б перепросив її.',
+      ),
+      Say(
+        's4_wish4',
+        'If we had left earlier, we would not have missed the train.',
+        'Якби ми вийшли раніше, то не запізнилися б на потяг.',
+      ),
+      Say(
+        's4_wish5',
+        'Imagine what would happen if cats could use the internet.',
+        'Уяви, що було б, якби коти вміли користуватися інтернетом.',
+      ),
+      Say(
+        's4_wish6',
+        'I regret saying that, but I was really annoyed.',
+        'Шкодую, що це сказав, але я був дуже роздратований.',
+      ),
+    ],
+  ),
+  Talk(
+    's4_idioms',
+    'Ідіоми щодня',
+    'Живі вирази, як у носіїв',
+    level: 'B2',
+    groups: ['idioms'],
+    [
+      Say(
+        's4_idioms1',
+        'Do not worry, this task is a piece of cake.',
+        'Не хвилюйся, це завдання дуже легке.',
+      ),
+      Say(
+        's4_idioms2',
+        'I am feeling a bit under the weather, so I will work from home.',
+        'Я трохи нездужаю, тож попрацюю з дому.',
+      ),
+      Say(
+        's4_idioms3',
+        'Let us start with a joke to break the ice.',
+        'Почнімо з жарту, щоб розрядити обстановку.',
+      ),
+      Say(
+        's4_idioms4',
+        'A new graphics card costs an arm and a leg.',
+        'Нова відеокарта коштує шалених грошей.',
+      ),
+      Say(
+        's4_idioms5',
+        'I eat fast food once in a blue moon.',
+        'Я їм фастфуд раз на сто років.',
+      ),
+      Say(
+        's4_idioms6',
+        'After a week with the new editor, I got the hang of it.',
+        'Після тижня з новим редактором я набив руку.',
+      ),
+    ],
+  ),
+  Talk(
+    's4_passive',
+    'Як це зроблено',
+    'Пасив: було зроблено, відкрито, винайдено',
+    level: 'B2',
+    groups: ['passive', 'science'],
+    [
+      Say(
+        's4_passive1',
+        'The first computer bug was found in nineteen forty-seven.',
+        'Перший комп\'ютерний баг знайшли в тисяча дев\'ятсот сорок сьомому.',
+      ),
+      Say(
+        's4_passive2',
+        'This experiment has been repeated many times.',
+        'Цей експеримент повторювали багато разів.',
+      ),
+      Say(
+        's4_passive3',
+        'The results will be published next month.',
+        'Результати опублікують наступного місяця.',
+      ),
+      Say(
+        's4_passive4',
+        'Linux was written by a student from Finland.',
+        'Linux написав студент із Фінляндії.',
+      ),
+      Say(
+        's4_passive5',
+        'The problem was caused by a single missing comma.',
+        'Проблему спричинила одна пропущена кома.',
+      ),
+      Say(
+        's4_passive6',
+        'Smoking is not allowed anywhere in the building.',
+        'Курити ніде в будівлі не дозволено.',
+      ),
+    ],
+  ),
+  Talk(
+    's4_email',
+    'Діловий лист',
+    'Пишемо і читаємо офіційний лист',
+    level: 'B2',
+    groups: ['formal', 'business'],
+    [
+      Say(
+        's4_email1',
+        'Dear Mr Smith, I am writing regarding the project budget.',
+        'Шановний пане Сміт, пишу щодо бюджету проєкту.',
+      ),
+      Say(
+        's4_email2',
+        'Please find attached our proposal for the next quarter.',
+        'До листа додаю нашу пропозицію на наступний квартал.',
+      ),
+      Say(
+        's4_email3',
+        'Could you please confirm the agenda for Monday?',
+        'Чи не могли б ви підтвердити порядок денний на понеділок?',
+      ),
+      Say(
+        's4_email4',
+        'We apologise for any inconvenience this may cause.',
+        'Перепрошуємо за можливі незручності.',
+      ),
+      Say(
+        's4_email5',
+        'I would appreciate it if you could reply by Friday.',
+        'Буду вдячний, якщо відповісте до п\'ятниці.',
+      ),
+      Say(
+        's4_email6',
+        'I look forward to hearing from you. Yours sincerely, Igor.',
+        'Чекаю на вашу відповідь. З повагою, Ігор.',
+      ),
+    ],
+  ),
+  Talk(
+    's4_debate',
+    'Дискусія',
+    'Сперечаємося ввічливо і з аргументами',
+    level: 'B2',
+    groups: ['discussion', 'linkers3', 'society'],
+    [
+      Say(
+        's4_debate1',
+        'I see your point, but I am not convinced.',
+        'Я розумію твою думку, але ти мене не переконав.',
+      ),
+      Say(
+        's4_debate2',
+        'Is there any evidence to support that claim?',
+        'Чи є докази на підтримку цього твердження?',
+      ),
+      Say(
+        's4_debate3',
+        'Despite the high cost, the new law will help the community.',
+        'Попри високу ціну, новий закон допоможе громаді.',
+      ),
+      Say(
+        's4_debate4',
+        'Young people use social media, whereas their parents watch TV.',
+        'Молодь сидить у соцмережах, тоді як їхні батьки дивляться телевізор.',
+      ),
+      Say(
+        's4_debate5',
+        'Nevertheless, we should find a compromise.',
+        'Проте нам варто знайти компроміс.',
+      ),
+      Say(
+        's4_debate6',
+        'To be honest, I have changed my mind.',
+        'Чесно кажучи, я передумав.',
+      ),
+    ],
+  ),
+  Talk(
+    's4_docs',
+    'Документація глибше',
+    'Речення з технічної документації',
+    level: 'B2',
+    groups: ['docs_deep', 'it_cloud', 'it_security'],
+    [
+      Say(
+        's4_docs1',
+        'This method is deprecated. Use the new one instead.',
+        'Цей метод застарів. Використовуйте натомість новий.',
+      ),
+      Say(
+        's4_docs2',
+        'Make sure that all dependencies are compatible with your version.',
+        'Переконайтеся, що всі залежності сумісні з вашою версією.',
+      ),
+      Say(
+        's4_docs3',
+        'You can specify the port in the configuration file.',
+        'Порт можна вказати у файлі налаштувань.',
+      ),
+      Say(
+        's4_docs4',
+        'The service is deployed in a container and scales automatically.',
+        'Сервіс розгорнуто в контейнері, і він масштабується автоматично.',
+      ),
+      Say(
+        's4_docs5',
+        'If the build fails, see the troubleshooting section below.',
+        'Якщо збірка не вдалася, дивіться розділ про усунення проблем нижче.',
+      ),
+      Say(
+        's4_docs6',
+        'All requests require authentication with a valid token.',
+        'Усі запити вимагають автентифікації з дійсним токеном.',
+      ),
+    ],
+  ),
 ];
 
 const dialogues = <Talk>[
@@ -1704,6 +1939,320 @@ const dialogues = <Talk>[
         'd3_course6',
         'Be patient and confident. Practice is the only secret.',
         'Будь терплячим і впевненим. Практика це єдиний секрет.',
+      ),
+    ],
+  ),
+  // ---------- Рівень B2 ----------
+  Talk(
+    'd4_interview',
+    'Співбесіда',
+    'Ти проходиш співбесіду на посаду в IT',
+    level: 'B2',
+    groups: ['career', 'discussion'],
+    isDialogue: true,
+    [
+      Say(
+        'd4_interview1',
+        'Thank you for coming. Could you tell me a bit about yourself?',
+        'Дякую, що прийшли. Розкажіть трохи про себе.',
+        partner: true,
+      ),
+      Say(
+        'd4_interview2',
+        'Of course. I have worked in support for five years, and now I want to build a career in testing.',
+        'Звісно. П\'ять років я працюю в підтримці, а тепер хочу будувати кар\'єру в тестуванні.',
+      ),
+      Say(
+        'd4_interview3',
+        'What would you say is your greatest strength?',
+        'Яку свою сильну сторону ви назвали б головною?',
+        partner: true,
+      ),
+      Say(
+        'd4_interview4',
+        'I am patient, and I always try to understand the problem before I fix it.',
+        'Я терплячий і завжди намагаюся зрозуміти проблему, перш ніж її виправляти.',
+      ),
+      Say('d4_interview5', 'And your weakness?', 'А слабку?', partner: true),
+      Say(
+        'd4_interview6',
+        'Sometimes I spend too much time on details. I am working on it.',
+        'Іноді я витрачаю забагато часу на деталі. Я над цим працюю.',
+      ),
+      Say(
+        'd4_interview7',
+        'Good answer. Do you have any questions for us?',
+        'Гарна відповідь. Маєте запитання до нас?',
+        partner: true,
+      ),
+      Say(
+        'd4_interview8',
+        'Yes. What would a typical day look like in this role?',
+        'Так. Який вигляд мав би звичайний день на цій посаді?',
+      ),
+    ],
+  ),
+  Talk(
+    'd4_meeting',
+    'Нарада про запуск',
+    'Команда обговорює терміни запуску',
+    level: 'B2',
+    groups: ['business', 'linkers3'],
+    isDialogue: true,
+    [
+      Say(
+        'd4_meeting1',
+        'Right, the first point on the agenda is the launch date.',
+        'Отже, перше питання в порядку денному це дата запуску.',
+        partner: true,
+      ),
+      Say(
+        'd4_meeting2',
+        'I am afraid we will not be ready by March. Several features are still not finished.',
+        'Боюся, до березня ми не встигнемо. Кілька функцій ще не готові.',
+      ),
+      Say(
+        'd4_meeting3',
+        'But the budget is already approved. Moreover, the client is waiting.',
+        'Але бюджет уже затверджено. Більше того, клієнт чекає.',
+        partner: true,
+      ),
+      Say(
+        'd4_meeting4',
+        'I understand. What if we launch the main features first and the rest later?',
+        'Розумію. А якщо спершу запустити основні функції, а решту пізніше?',
+      ),
+      Say(
+        'd4_meeting5',
+        'That could work. Can you send me a proposal by Friday?',
+        'Це може спрацювати. Надішлете мені пропозицію до п\'ятниці?',
+        partner: true,
+      ),
+      Say(
+        'd4_meeting6',
+        'Sure. Meanwhile, let us make security our top priority.',
+        'Звісно. А тим часом зробімо безпеку головним пріоритетом.',
+      ),
+    ],
+  ),
+  Talk(
+    'd4_incident',
+    'Сервер упав',
+    'Нічний дзвінок: щось зламалося',
+    level: 'B2',
+    groups: ['it_cloud', 'it_security'],
+    isDialogue: true,
+    [
+      Say(
+        'd4_incident1',
+        'Sorry to call so late. The website has been down for twenty minutes.',
+        'Вибач, що так пізно. Сайт не працює вже двадцять хвилин.',
+        partner: true,
+      ),
+      Say(
+        'd4_incident2',
+        'Did you check the monitoring? What does it say?',
+        'Ти дивився моніторинг? Що там?',
+      ),
+      Say(
+        'd4_incident3',
+        'Latency went up, and then all the containers stopped.',
+        'Затримка зросла, а потім усі контейнери зупинилися.',
+        partner: true,
+      ),
+      Say(
+        'd4_incident4',
+        'Was anything deployed this evening?',
+        'Сьогодні ввечері щось розгортали?',
+      ),
+      Say(
+        'd4_incident5',
+        'Yes, a security patch. Maybe the configuration was changed.',
+        'Так, латку безпеки. Можливо, змінили налаштування.',
+        partner: true,
+      ),
+      Say(
+        'd4_incident6',
+        'Then roll it back, and we will find the cause tomorrow. Do not panic, it is not a data breach.',
+        'Тоді відкоти її, а причину знайдемо завтра. Не панікуй, це не витік даних.',
+      ),
+    ],
+  ),
+  Talk(
+    'd4_doctor',
+    'У лікаря',
+    'Ти розповідаєш лікарю, що болить',
+    level: 'B2',
+    groups: ['health2'],
+    isDialogue: true,
+    [
+      Say(
+        'd4_doctor1',
+        'Good morning. What seems to be the problem?',
+        'Добрий ранок. Що вас турбує?',
+        partner: true,
+      ),
+      Say(
+        'd4_doctor2',
+        'I have been under the weather for a week. I have a headache and I cannot sleep.',
+        'Я нездужаю вже тиждень. Болить голова, і я не можу спати.',
+      ),
+      Say(
+        'd4_doctor3',
+        'Have you been under a lot of stress recently?',
+        'Останнім часом у вас було багато стресу?',
+        partner: true,
+      ),
+      Say(
+        'd4_doctor4',
+        'Yes, I have a big deadline at work, and I sit at the computer all day.',
+        'Так, на роботі великий дедлайн, і я цілий день сиджу за комп\'ютером.',
+      ),
+      Say(
+        'd4_doctor5',
+        'I will give you a prescription, but you also need some exercise and fresh air.',
+        'Я випишу рецепт, але вам ще потрібні фізичні вправи і свіже повітря.',
+        partner: true,
+      ),
+      Say(
+        'd4_doctor6',
+        'Thank you. How long will it take to recover?',
+        'Дякую. Скільки часу знадобиться, щоб одужати?',
+      ),
+      Say(
+        'd4_doctor7',
+        'If you follow my advice, about a week. And no laptop in bed!',
+        'Якщо дотримуватиметеся порад, десь тиждень. І ніякого ноутбука в ліжку!',
+        partner: true,
+      ),
+    ],
+  ),
+  Talk(
+    'd4_ai_review',
+    'ШІ вигадує',
+    'Ви з колегою перевіряєте модель ШІ',
+    level: 'B2',
+    groups: ['ai_models', 'science'],
+    isDialogue: true,
+    [
+      Say(
+        'd4_ai_review1',
+        'Have you seen the results of the new model?',
+        'Ти бачив результати нової моделі?',
+        partner: true,
+      ),
+      Say(
+        'd4_ai_review2',
+        'Yes. It is better on every benchmark, but it still hallucinates.',
+        'Так. Вона краща в кожному бенчмарку, але досі галюцинує.',
+      ),
+      Say(
+        'd4_ai_review3',
+        'What do you mean?',
+        'Що ти маєш на увазі?',
+        partner: true,
+      ),
+      Say(
+        'd4_ai_review4',
+        'I asked it about our library, and it invented a function that does not exist.',
+        'Я спитав її про нашу бібліотеку, і вона вигадала функцію, якої не існує.',
+      ),
+      Say(
+        'd4_ai_review5',
+        'That is why we need to evaluate it on our own data.',
+        'Саме тому треба оцінювати її на наших власних даних.',
+        partner: true,
+      ),
+      Say(
+        'd4_ai_review6',
+        'Agreed. We should also check the training data for bias.',
+        'Згоден. Ще варто перевірити навчальні дані на упередження.',
+      ),
+    ],
+  ),
+  Talk(
+    'd4_friends',
+    'Помирилися',
+    'Ти миришся з другом після сварки',
+    level: 'B2',
+    groups: ['feelings2', 'idioms'],
+    isDialogue: true,
+    [
+      Say(
+        'd4_friends1',
+        'Listen, I am sorry about yesterday. I should not have shouted at you.',
+        'Слухай, вибач за вчорашнє. Не треба було на тебе кричати.',
+      ),
+      Say(
+        'd4_friends2',
+        'To be honest, I was really disappointed.',
+        'Чесно кажучи, я був дуже розчарований.',
+        partner: true,
+      ),
+      Say(
+        'd4_friends3',
+        'I know. I was stressed, but that is not an excuse.',
+        'Знаю. Я був у стресі, але це не виправдання.',
+      ),
+      Say(
+        'd4_friends4',
+        'Thank you for saying that. I am grateful you called.',
+        'Дякую, що ти це сказав. Я вдячний, що ти подзвонив.',
+        partner: true,
+      ),
+      Say(
+        'd4_friends5',
+        'So are we on the same page again?',
+        'То ми знову на одній хвилі?',
+      ),
+      Say(
+        'd4_friends6',
+        'Of course. But next time, the pizza is on you.',
+        'Звісно. Але наступного разу піца за твій рахунок.',
+        partner: true,
+      ),
+    ],
+  ),
+  Talk(
+    'd4_debate',
+    'Суперечка про місто',
+    'Ви сперечаєтеся, чи закривати центр для машин',
+    level: 'B2',
+    groups: ['society', 'discussion', 'conditionals'],
+    isDialogue: true,
+    [
+      Say(
+        'd4_debate1',
+        'I think the government should close the city centre to cars.',
+        'Я вважаю, що уряд має закрити центр міста для машин.',
+        partner: true,
+      ),
+      Say(
+        'd4_debate2',
+        'I see your point, but what about people who work there?',
+        'Я розумію твою думку, але як щодо людей, які там працюють?',
+      ),
+      Say(
+        'd4_debate3',
+        'If there were more buses, they would not need cars.',
+        'Якби було більше автобусів, машини їм були б не потрібні.',
+        partner: true,
+      ),
+      Say(
+        'd4_debate4',
+        'Maybe. But is there any evidence that it works?',
+        'Можливо. Але чи є докази, що це працює?',
+      ),
+      Say(
+        'd4_debate5',
+        'Yes, it has already been done in many European cities.',
+        'Так, це вже зробили в багатьох європейських містах.',
+        partner: true,
+      ),
+      Say(
+        'd4_debate6',
+        'Fine, you have convinced me. Let us find a compromise: no cars at weekends.',
+        'Гаразд, ти мене переконав. Знайдімо компроміс: без машин на вихідних.',
       ),
     ],
   ),
