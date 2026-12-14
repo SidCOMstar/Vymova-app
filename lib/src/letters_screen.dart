@@ -5,6 +5,7 @@ import 'package:material_ui/material_ui.dart';
 import 'audio.dart';
 import 'letters.dart';
 import 'progress.dart';
+import 'study_time.dart';
 
 /// Необов'язковий розділ: як читаються букви. Від A до Z по черзі.
 class LettersScreen extends StatefulWidget {
@@ -151,7 +152,11 @@ class LetterScreen extends StatefulWidget {
 
 enum _RecState { idle, recording, playing }
 
-class _LetterScreenState extends State<LetterScreen> {
+class _LetterScreenState extends State<LetterScreen>
+    with StudyTime<LetterScreen> {
+  @override
+  Progress? get studyProgress => widget.progress;
+
   int _sound = 0;
   _RecState _rec = _RecState.idle;
   bool _hasRecording = false;

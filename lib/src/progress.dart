@@ -1,3 +1,5 @@
+import 'dart:convert';
+
 import 'package:shared_preferences/shared_preferences.dart';
 
 /// Прогрес зберігається лише на телефоні.
@@ -63,6 +65,7 @@ class Progress {
     final step = isStarted(wordId) ? (_prefs.getInt('step_$wordId') ?? -1) : -1;
     final next = (step + 1).clamp(0, intervals.length - 1);
     await _prefs.setInt('step_$wordId', next);
+    await _addToDay('study_words', 1);
     final day = _today();
     await _prefs.setInt(
       'due_$wordId',
@@ -124,4 +127,118 @@ class Progress {
   bool get checkPronunciation => _prefs.getBool('check_pronunciation') ?? true;
   Future<void> setCheckPronunciation(bool value) =>
       _prefs.setBool('check_pronunciation', value);
+
+  // ---------- Статистика ----------
+
+  /// Ключ дня: 2026-12-14.
+  static String dayKey(DateTime d) =>
+      '${d.year.toString().padLeft(4, '0')}-'
+      '${d.month.toString().padLeft(2, '0')}-'
+      '${d.day.toString().padLeft(2, '0')}';
+
+  Map<String, int> _dayMap(String key) {
+    final raw = _prefs.getString(key);
+    if (raw == null) return {};
+    try {
+      return (jsonDecode(raw) as Map<String, dynamic>).map(
+        (k, v) => MapEntry(k, (v as num).toInt()),
+      );
+    } on FormatException {
+      return {};
+    }
+  }
+
+  Future<void> _addToDay(String key, int amount, [DateTime? day]) async {
+    if (amount <= 0) return;
+    final map = _dayMap(key);
+    final k = dayKey(day ?? DateTime.now());
+    map[k] = (map[k] ?? 0) + amount;
+    // Зберігаємо лише останній рік.
+    if (map.length > 400) {
+      final keys = map.keys.toList()..sort();
+      for (final old in keys.take(map.length - 400)) {
+        map.remove(old);
+      }
+    }
+    await _prefs.setString(key, jsonEncode(map));
+  }
+
+  /// Секунди тренувань по днях.
+  Map<String, int> get studySeconds => _dayMap('study_secs');
+
+  /// Скільки слів вдало вимовлено по днях (повтор того самого дня не рахується).
+  Map<String, int> get studyWords => _dayMap('study_words');
+
+  /// Додати час тренування (секунди) до сьогоднішнього дня.
+  Future<void> addStudyTime(int seconds, [DateTime? day]) =>
+      _addToDay('study_secs', seconds, day);
+
+  /// Скільки хвилин тренувань було в цей день.
+  int minutesOn(DateTime day) =>
+      ((studySeconds[dayKey(day)] ?? 0) / 60).round();
+
+  int get totalMinutes =>
+      (studySeconds.values.fold(0, (a, b) => a + b) / 60).round();
+
+  /// День зараховується в серію, якщо тренувався хоча б хвилину
+  /// або вимовив хоч одне слово.
+  static const streakSeconds = 60;
+
+  Set<String> get activeDays => {
+    for (final e in studySeconds.entries)
+      if (e.value >= streakSeconds) e.key,
+    for (final e in studyWords.entries)
+      if (e.value > 0) e.key,
+  };
+
+  /// Скільки днів поспіль займаєшся. Якщо сьогодні ще не займався,
+  /// серія від учора ще жива.
+  int currentStreak([DateTime? now]) {
+    final days = activeDays;
+    final today = now ?? DateTime.now();
+    var d = DateTime(today.year, today.month, today.day);
+    if (!days.contains(dayKey(d))) {
+      d = DateTime(d.year, d.month, d.day - 1);
+    }
+    var n = 0;
+    while (days.contains(dayKey(d))) {
+      n++;
+      d = DateTime(d.year, d.month, d.day - 1);
+    }
+    return n;
+  }
+
+  /// Найдовша серія днів за весь час.
+  int get bestStreak {
+    final days = activeDays.toList()..sort();
+    var best = 0;
+    var run = 0;
+    DateTime? prev;
+    for (final k in days) {
+      final d = DateTime.parse(k);
+      run = prev != null && DateTime(prev.year, prev.month, prev.day + 1) == d
+          ? run + 1
+          : 1;
+      if (run > best) best = run;
+      prev = d;
+    }
+    return best;
+  }
+
+  // ---------- Кольори ----------
+
+  /// Відкриті кольорові теми (id рівнів). Раз відкрита тема не зникає.
+  Set<String> get unlockedThemes => {
+    '0',
+    ...?_prefs.getStringList('themes_unlocked'),
+  };
+  Future<void> unlockThemes(Iterable<String> ids) => _prefs.setStringList(
+    'themes_unlocked',
+    {...unlockedThemes, ...ids}.toList(),
+  );
+
+  /// Обрана тема. null = автоматично: колір найвищого відкритого рівня.
+  String? get chosenTheme => _prefs.getString('theme');
+  Future<void> setChosenTheme(String? id) =>
+      id == null ? _prefs.remove('theme') : _prefs.setString('theme', id);
 }
