@@ -164,6 +164,12 @@ class _SoundScreenState extends State<SoundScreen> {
           children: [
             Text(w, style: theme.textTheme.titleLarge),
             Text(
+              minPairTranscription(w),
+              style: theme.textTheme.bodyMedium?.copyWith(
+                color: theme.colorScheme.primary,
+              ),
+            ),
+            Text(
               uk,
               maxLines: 1,
               overflow: TextOverflow.ellipsis,
@@ -344,7 +350,10 @@ class _Summary extends StatelessWidget {
                     Icons.circle,
                     color: _scoreColor(context, scores[i]),
                   ),
-                  title: Text('${items[i].word} — ${items[i].other}'),
+                  title: Text(
+                    '${items[i].word} ${minPairTranscription(items[i].word)} — '
+                    '${items[i].other} ${minPairTranscription(items[i].other)}',
+                  ),
                   subtitle: Text('${items[i].uk} — ${items[i].otherUk}'),
                   trailing: Text('${scores[i]}%'),
                   onTap: () => onPlay(items[i].word),
@@ -524,6 +533,14 @@ class _ListenDrillScreenState extends State<ListenDrillScreen>
                   w,
                   style: theme.textTheme.headlineMedium?.copyWith(
                     color: bg == null ? null : Colors.black87,
+                  ),
+                ),
+                Text(
+                  minPairTranscription(w),
+                  style: theme.textTheme.bodyLarge?.copyWith(
+                    color: bg == null
+                        ? theme.colorScheme.primary
+                        : Colors.black87,
                   ),
                 ),
                 Text(
@@ -874,6 +891,13 @@ class _SayDrillScreenState extends State<SayDrillScreen>
                     style: theme.textTheme.displaySmall,
                   ),
                   Text(
+                    minPairTranscription(item.word),
+                    textAlign: TextAlign.center,
+                    style: theme.textTheme.headlineSmall?.copyWith(
+                      color: theme.colorScheme.primary,
+                    ),
+                  ),
+                  Text(
                     item.uk,
                     textAlign: TextAlign.center,
                     style: theme.textTheme.titleMedium,
@@ -884,7 +908,8 @@ class _SayDrillScreenState extends State<SayDrillScreen>
                       onPressed: () => _reference(item.other),
                       icon: const Icon(Icons.volume_up, size: 20),
                       label: Text(
-                        'Не сплутай з «${item.other}» (${item.otherUk})',
+                        'Не сплутай з «${item.other}» '
+                        '${minPairTranscription(item.other)} (${item.otherUk})',
                         textAlign: TextAlign.center,
                       ),
                     ),
