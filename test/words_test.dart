@@ -34,10 +34,12 @@ void main() {
       expect(a1.length, 16, reason: 'A1 part $part');
       expect(a1.every((g) => g.words.length == 7), isTrue);
     }
-    expect(partsOfLevel('A2'), [1, 2]);
-    final a2p2 = groupsOfLevel('A2').where((g) => g.part == 2);
-    expect(a2p2.length, 16);
-    expect(a2p2.every((g) => g.words.length == 7), isTrue);
+    expect(partsOfLevel('A2'), [1, 2, 3]);
+    for (final part in [2, 3]) {
+      final a2 = groupsOfLevel('A2').where((g) => g.part == part);
+      expect(a2.length, 16, reason: 'A2 part $part');
+      expect(a2.every((g) => g.words.length == 7), isTrue);
+    }
     expect(partsOfLevel('B1'), [1, 2]);
     final b1p2 = groupsOfLevel('B1').where((g) => g.part == 2);
     expect(b1p2.length, 16);
