@@ -7,7 +7,9 @@
 
 Результат: папка audio/ з файлами w_<id>.ogg (слово), s_<id>.ogg (речення)
 p_<id>.ogg (фрази з розділу «Речення та діалоги», файл phrases.dart)
-і m_<слово>.ogg (тренажер звуків, файл sounds.dart).
+m_<слово>.ogg (тренажер звуків, файл sounds.dart),
+r_<id>.ogg (речення текстів) і g_<слово>.ogg (словничок читання,
+файли reading_texts.dart і reading.dart).
 """
 
 import argparse
@@ -77,6 +79,27 @@ def load_min_pairs(dart_file: Path) -> list[str]:
         seen.setdefault(m[1].lower(), None)
         seen.setdefault(m[3].lower(), None)
     return list(seen)
+
+
+_READ_LINE = re.compile(r"ReadLine\(\s*" + r",\s*".join([_STR] * 2))
+_GLOSS = re.compile(r"Gloss\(\s*" + _STR)
+
+
+def load_read_lines(dart_file: Path) -> list[tuple[str, str]]:
+    """(id, речення) текстів для читання (lib/src/reading_texts.dart)."""
+    text = dart_file.read_text(encoding='utf-8')
+    return [(m[1], m[2].replace("\\'", "'")) for m in _READ_LINE.finditer(text)]
+
+
+def load_glossary(dart_file: Path) -> list[str]:
+    """Слова словничка читання (lib/src/reading.dart)."""
+    text = dart_file.read_text(encoding='utf-8')
+    return [m[1].replace("\\'", "'") for m in _GLOSS.finditer(text)]
+
+
+def gloss_file(word: str) -> str:
+    """Як glossAsset у reading.dart: g_wi-fi.ogg."""
+    return 'g_' + re.sub('[^a-z0-9-]', '_', word.lower()) + '.ogg'
 
 
 def find_file(name: str, given: Path | None) -> Path | None:
@@ -194,6 +217,13 @@ def main() -> None:
     if sounds_file is None:
         print('Увага: не знайшов sounds.dart, тренажер звуків пропускаю.')
 
+    read_file = find_file('reading_texts.dart', None)
+    read_lines = load_read_lines(read_file) if read_file else []
+    gloss_src = find_file('reading.dart', None)
+    gloss_words = load_glossary(gloss_src) if gloss_src else []
+    if read_file is None or gloss_src is None:
+        print('Увага: не знайшов reading_texts.dart / reading.dart, читання пропускаю.')
+
     print('Завантажую Kokoro (перший раз качає модель ~330 МБ)...')
     fix_espeak_path()
     from kokoro import KPipeline
@@ -225,6 +255,11 @@ def main() -> None:
     for word in pair_words:
         jobs.append((args.out / f'm_{word}.ogg',
                      OVERRIDES.get(word, word + '.'), args.voice))
+    for lid, text in read_lines:
+        jobs.append((args.out / f'r_{lid}.ogg', text, args.voice))
+    for word in gloss_words:
+        jobs.append((args.out / gloss_file(word),
+                     OVERRIDES.get(word.lower(), word + '.'), args.voice))
     todo = [job for job in jobs if args.force or not job[0].exists()]
     print(f'Файлів усього {len(jobs)}, треба озвучити {len(todo)}.')
     for i, (path, text, voice) in enumerate(todo, 1):

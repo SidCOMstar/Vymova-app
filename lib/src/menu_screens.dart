@@ -213,7 +213,7 @@ const rewards = {
   'docs_legal': ('⚖️', 'Зрозумієш ліцензію і умови використання програми'),
 };
 
-const appVersion = '0.22.1';
+const appVersion = '0.23';
 
 List<Word> get allWords => [for (final g in groups) ...g.words];
 

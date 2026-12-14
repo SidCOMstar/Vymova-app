@@ -107,6 +107,24 @@ class Progress {
 
   /// Найкращий результат тренажера звуків (0–100), null = ще не пробував.
   /// [mode]: 'listen' (на слух) або 'say' (вимова).
+  /// Найкращий результат питань до тексту (0–100) з розділу «Читання».
+  int? readBest(String textId) => _prefs.getInt('read_$textId');
+  Future<void> saveReadBest(String textId, int score) async {
+    if (score > (readBest(textId) ?? -1)) {
+      await _prefs.setInt('read_$textId', score);
+    }
+  }
+
+  /// Слова, які я зберіг під час читання (основна форма, англійською).
+  List<String> get savedWords =>
+      _prefs.getStringList('saved_words') ?? const [];
+  bool isWordSaved(String en) => savedWords.contains(en);
+  Future<void> toggleSavedWord(String en) {
+    final list = [...savedWords];
+    if (!list.remove(en)) list.insert(0, en);
+    return _prefs.setStringList('saved_words', list);
+  }
+
   int? soundBest(String mode, String contrastId) =>
       _prefs.getInt('sound_${mode}_$contrastId');
   Future<void> saveSoundBest(String mode, String contrastId, int score) async {
