@@ -10,6 +10,7 @@ import 'letters_screen.dart';
 import 'menu_screens.dart';
 import 'progress.dart';
 import 'quiet.dart';
+import 'reading_screen.dart';
 import 'select_screen.dart';
 import 'sound_screen.dart';
 import 'talk_screen.dart';
@@ -699,6 +700,12 @@ class _Menu extends StatelessWidget {
             leading: const Icon(Icons.graphic_eq),
             title: const Text('Тренажер звуків'),
             onTap: () => go(SoundListScreen(audio: audio, progress: progress)),
+          ),
+          ListTile(
+            leading: const Icon(Icons.chrome_reader_mode_outlined),
+            title: const Text('Читання'),
+            onTap: () =>
+                go(ReadingListScreen(audio: audio, progress: progress)),
           ),
           ListTile(
             leading: const Icon(Icons.record_voice_over_outlined),

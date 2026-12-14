@@ -8,6 +8,8 @@ import 'package:repeat/src/level_test.dart';
 import 'package:repeat/src/menu_screens.dart';
 import 'package:repeat/src/words.dart';
 import 'package:repeat/src/progress.dart';
+import 'package:repeat/src/reading.dart';
+import 'package:repeat/src/reading_screen.dart';
 import 'package:repeat/src/select_screen.dart';
 import 'package:repeat/src/sound_screen.dart';
 import 'package:repeat/src/sounds.dart';
@@ -50,6 +52,26 @@ void main() {
         await show(SayDrillScreen(contrast: c, audio: audio, progress: p));
         expect(find.text('Говорити'), findsOneWidget);
       }
+      await show(ReadingListScreen(audio: audio, progress: p));
+      expect(find.text('Рівень A1'), findsOneWidget);
+      for (final t in readTexts) {
+        await show(
+          ReadingScreen(
+            key: ValueKey(t.id),
+            text: t,
+            audio: audio,
+            progress: p,
+          ),
+        );
+        expect(find.text(t.title), findsOneWidget);
+        await tester.scrollUntilVisible(find.text('Перевір себе'), 300);
+        expect(find.text('Перевір себе'), findsOneWidget);
+      }
+      await show(SavedWordsScreen(audio: audio, progress: p));
+      await p.toggleSavedWord('Wi-Fi');
+      await p.toggleSavedWord('file');
+      await show(SavedWordsScreen(audio: audio, progress: p));
+      expect(find.textContaining('/ˈwaɪ faɪ/'), findsOneWidget);
       await show(SelectScreen(audio: audio, progress: p));
       await p.addStudyTime(600);
       await show(StatsScreen(progress: p));
