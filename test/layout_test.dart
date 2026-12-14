@@ -9,6 +9,8 @@ import 'package:repeat/src/menu_screens.dart';
 import 'package:repeat/src/words.dart';
 import 'package:repeat/src/progress.dart';
 import 'package:repeat/src/select_screen.dart';
+import 'package:repeat/src/sound_screen.dart';
+import 'package:repeat/src/sounds.dart';
 import 'package:repeat/src/talk_screen.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
@@ -40,6 +42,12 @@ void main() {
       await show(LevelTestListScreen(audio: audio, progress: p));
       for (final l in levels) {
         await show(LevelTestScreen(level: l, audio: audio, progress: p));
+        expect(find.text('Говорити'), findsOneWidget);
+      }
+      await show(SoundListScreen(audio: audio, progress: p));
+      for (final c in soundContrasts) {
+        await show(SoundScreen(contrast: c, audio: audio, progress: p));
+        await show(SayDrillScreen(contrast: c, audio: audio, progress: p));
         expect(find.text('Говорити'), findsOneWidget);
       }
       await show(SelectScreen(audio: audio, progress: p));

@@ -130,3 +130,46 @@ PronResult combineResults(PronResult plain, PronResult? hinted) {
   if (capped <= plain.score) return plain;
   return PronResult(heard: plain.heard, score: capped, withHint: true);
 }
+
+/// Що почув розпізнавач у тренажері звуків.
+enum PairHeard { target, other, unclear }
+
+/// Чи почуто в [heard] слово [target], чи його пару [other].
+/// Точний збіг важить найбільше; інакше переможець має бути
+/// схожим (≥ 0,75) і помітно ближчим за суперника.
+PairHeard classifyPair(String heard, String target, String other) {
+  final h = splitWords(heard);
+  final t = target.toLowerCase();
+  final o = other.toLowerCase();
+  if (h.contains(t)) return PairHeard.target;
+  if (h.contains(o)) return PairHeard.other;
+  var st = 0.0;
+  var so = 0.0;
+  for (final w in h) {
+    final a = wordSimilarity(t, w);
+    final b = wordSimilarity(o, w);
+    if (a > st) st = a;
+    if (b > so) so = b;
+  }
+  if (st >= 0.75 && st - so >= 0.1) return PairHeard.target;
+  if (so >= 0.75 && so - st >= 0.1) return PairHeard.other;
+  return PairHeard.unclear;
+}
+
+/// Результат вимови слова з пари.
+class PairResult {
+  const PairResult(this.heard, this.verdict, {this.withHint = false});
+
+  /// Що почув розпізнавач без підказки.
+  final String heard;
+  final PairHeard verdict;
+
+  /// Розпізнавач обирав лише між двома словами пари (без підказки
+  /// не почув жодного з них). Такий результат менш певний.
+  final bool withHint;
+
+  int get score => switch (verdict) {
+    PairHeard.target => withHint ? 70 : 100,
+    _ => 0,
+  };
+}

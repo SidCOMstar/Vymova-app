@@ -228,14 +228,17 @@ const _vague = 'vague: ue в кінці не читається, кажи /veɪ�
 const _guide = 'guide: u не читається, кажи /ɡaɪd/.';
 const _zh = 's тут звучить як «ж»: decision /dɪˈsɪʒn/, vision /ˈvɪʒn/.';
 const _responsibility = 'responsibility: наголос на BI, ri-spon-si-BI-li-ty.';
-const _modalHave = 'should/could/must have у розмові: have звучить коротко /əv/, «шуд ов», «маст ов».';
+const _modalHave =
+    'should/could/must have у розмові: have звучить коротко /əv/, «шуд ов», «маст ов».';
 const _coverage = 'coverage: o тут читається як «а», /ˈkʌvərɪdʒ/.';
 const _allegedly = 'allegedly: чотири склади, ə-LEDGE-id-li.';
 const _overwhelmed = 'overwhelmed: h не читається, кажи /ˌəʊvəˈwelmd/.';
-const _exhausted = 'exhausted: h не читається, x звучить як «гз», /ɪɡˈzɔːstɪd/.';
+const _exhausted =
+    'exhausted: h не читається, x звучить як «гз», /ɪɡˈzɔːstɪd/.';
 const _interest = 'interest: два склади, IN-trest. Середнє e не читається.';
 const _initiative = 'initiative: t тут звучить як «ш», /ɪˈnɪʃətɪv/.';
-const _morale = 'morale: наголос на другий склад, mə-RAAL. Не плутай з moral /ˈmɒrəl/.';
+const _morale =
+    'morale: наголос на другий склад, mə-RAAL. Не плутай з moral /ˈmɒrəl/.';
 const _resilience = 'resilience: s звучить як «з», /rɪˈzɪliəns/.';
 const _anxiety = 'anxiety: x звучить як «з», /æŋˈzaɪəti/. А в anxious як «кш».';
 const _cache = 'cache читається як cash: /kæʃ/. Не «кеше».';
