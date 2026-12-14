@@ -17,6 +17,8 @@ void main() {
           expect(w, matches(RegExp(r'^[a-z]+$')), reason: w);
           expect(words.add(w), isTrue, reason: '${c.id}: $w twice');
         }
+        expect(minPairIpa[p.a], isNotNull, reason: p.a);
+        expect(minPairIpa[p.b], isNotNull, reason: p.b);
         expect(p.aUk, isNotEmpty);
         expect(p.bUk, isNotEmpty);
       }
