@@ -28,10 +28,12 @@ void main() {
       expect(parts, [...parts]..sort(), reason: l.id);
       expect(partsOfLevel(l.id).first, 1, reason: l.id);
     }
-    expect(partsOfLevel('A1'), [1, 2]);
-    final a1p2 = groupsOfLevel('A1').where((g) => g.part == 2);
-    expect(a1p2.length, 16);
-    expect(a1p2.every((g) => g.words.length == 7), isTrue);
+    expect(partsOfLevel('A1'), [1, 2, 3]);
+    for (final part in [2, 3]) {
+      final a1 = groupsOfLevel('A1').where((g) => g.part == part);
+      expect(a1.length, 16, reason: 'A1 part $part');
+      expect(a1.every((g) => g.words.length == 7), isTrue);
+    }
     expect(partsOfLevel('A2'), [1, 2]);
     final a2p2 = groupsOfLevel('A2').where((g) => g.part == 2);
     expect(a2p2.length, 16);
