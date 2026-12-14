@@ -5,6 +5,7 @@ import 'package:repeat/src/home.dart';
 import 'package:repeat/src/letters.dart';
 import 'package:repeat/src/letters_screen.dart';
 import 'package:repeat/src/level_test.dart';
+import 'package:repeat/src/menu_screens.dart';
 import 'package:repeat/src/words.dart';
 import 'package:repeat/src/progress.dart';
 import 'package:repeat/src/select_screen.dart';
@@ -42,6 +43,11 @@ void main() {
         expect(find.text('Говорити'), findsOneWidget);
       }
       await show(SelectScreen(audio: audio, progress: p));
+      await p.addStudyTime(600);
+      await show(StatsScreen(progress: p));
+      expect(find.text('Сьогодні'), findsOneWidget);
+      await show(SettingsScreen(progress: p, audio: audio));
+      expect(find.text('Колір і значок'), findsOneWidget);
       await show(LettersScreen(audio: audio, progress: p));
       for (var i = 0; i < letters.length; i++) {
         await show(LetterScreen(index: i, audio: audio, progress: p));

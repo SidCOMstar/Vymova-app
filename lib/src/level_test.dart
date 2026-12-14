@@ -10,6 +10,7 @@ import 'phrases.dart';
 import 'pron_score.dart';
 import 'progress.dart';
 import 'words.dart';
+import 'study_time.dart';
 
 /// Короткий тест вимови після рівня: 7 слів і 3 речення цього рівня.
 /// Еталон перед записом не грає: читаєш сам. Підказка можлива,
@@ -210,7 +211,11 @@ class LevelTestScreen extends StatefulWidget {
   State<LevelTestScreen> createState() => _LevelTestScreenState();
 }
 
-class _LevelTestScreenState extends State<LevelTestScreen> {
+class _LevelTestScreenState extends State<LevelTestScreen>
+    with StudyTime<LevelTestScreen> {
+  @override
+  Progress? get studyProgress => widget.progress;
+
   late List<TestItem> _items = buildLevelTest(widget.level.id);
   final _scores = <int>[];
   int _index = 0;

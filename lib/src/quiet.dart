@@ -2,6 +2,8 @@ import 'dart:math';
 
 import 'package:material_ui/material_ui.dart';
 
+import 'progress.dart';
+import 'study_time.dart';
 import 'words.dart';
 
 enum _QuietStage { spell, order }
@@ -15,16 +17,24 @@ class QuietLessonScreen extends StatefulWidget {
     super.key,
     required this.title,
     required this.words,
+    this.progress,
   });
 
   final String title;
   final List<Word> words;
 
+  /// Для статистики хвилин (слова тут не зараховуються).
+  final Progress? progress;
+
   @override
   State<QuietLessonScreen> createState() => _QuietLessonScreenState();
 }
 
-class _QuietLessonScreenState extends State<QuietLessonScreen> {
+class _QuietLessonScreenState extends State<QuietLessonScreen>
+    with StudyTime<QuietLessonScreen> {
+  @override
+  Progress? get studyProgress => widget.progress;
+
   int _index = 0;
   _QuietStage _stage = _QuietStage.spell;
   int _mistakes = 0;

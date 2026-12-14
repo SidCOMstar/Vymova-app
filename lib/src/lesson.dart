@@ -6,6 +6,7 @@ import 'audio.dart';
 import 'pron_score.dart';
 import 'progress.dart';
 import 'words.dart';
+import 'study_time.dart';
 
 const requiredRepeats = 3;
 
@@ -36,7 +37,11 @@ class LessonScreen extends StatefulWidget {
   State<LessonScreen> createState() => _LessonScreenState();
 }
 
-class _LessonScreenState extends State<LessonScreen> {
+class _LessonScreenState extends State<LessonScreen>
+    with StudyTime<LessonScreen> {
+  @override
+  Progress? get studyProgress => widget.progress;
+
   late List<Word> _words = widget.words;
   int _index = 0;
   _Stage _stage = _Stage.word;

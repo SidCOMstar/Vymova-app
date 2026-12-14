@@ -12,10 +12,8 @@ import 'progress.dart';
 import 'quiet.dart';
 import 'select_screen.dart';
 import 'talk_screen.dart';
+import 'themes.dart';
 import 'words.dart';
-
-/// Світло-блакитний колір застосунку, як на ескізі Ігоря.
-const brandBlue = Color(0xFF9AD9EA);
 
 /// Головний екран: одна сторінка без прокрутки.
 class HomeScreen extends StatefulWidget {
@@ -30,6 +28,48 @@ class HomeScreen extends StatefulWidget {
 
 class _HomeScreenState extends State<HomeScreen> {
   Progress get _p => widget.progress;
+
+  @override
+  void initState() {
+    super.initState();
+    WidgetsBinding.instance.addPostFrameCallback((_) => _checkThemes());
+  }
+
+  /// Новий рівень відкриває новий колір і значок: показуємо це.
+  Future<void> _checkThemes() async {
+    final fresh = await refreshThemes(_p);
+    if (fresh == null || !mounted) return;
+    final level = levelById(fresh.levelId);
+    final manual = _p.chosenTheme != null;
+    final turnOn = await showDialog<bool>(
+      context: context,
+      builder: (context) => AlertDialog(
+        icon: Icon(fresh.icon, size: 48, color: fresh.seed),
+        title: const Text('Новий колір і значок!'),
+        content: Text(
+          'Ти дійшов до рівня ${level.id}. Нагорода: тема «${fresh.name}» '
+          'і значок «${fresh.badge}».'
+          '${manual ? '' : '\n\nКолір уже змінено.'} '
+          'Будь-який відкритий колір можна обрати в Налаштуваннях.',
+        ),
+        actions: [
+          if (manual)
+            TextButton(
+              onPressed: () => Navigator.pop(context, false),
+              child: const Text('Залишити старий'),
+            ),
+          FilledButton(
+            onPressed: () => Navigator.pop(context, manual),
+            child: Text(manual ? 'Увімкнути' : 'Чудово'),
+          ),
+        ],
+      ),
+    );
+    if (turnOn == true) {
+      await _p.setChosenTheme(fresh.levelId);
+      themeNotifier.value = activeTheme(_p);
+    }
+  }
 
   List<Word> get _due => allWords.where((w) => _p.isDue(w.id)).toList();
 
@@ -73,14 +113,16 @@ class _HomeScreenState extends State<HomeScreen> {
       context,
       MaterialPageRoute<void>(builder: (_) => screen),
     );
-    if (mounted) setState(() {});
+    if (!mounted) return;
+    setState(() {});
+    await _checkThemes();
   }
 
   Future<void> _start({bool quiet = false}) {
     final (title, words) = _plan;
     return _push(
       quiet
-          ? QuietLessonScreen(title: title, words: words)
+          ? QuietLessonScreen(title: title, words: words, progress: _p)
           : LessonScreen(
               title: title,
               words: words,
@@ -111,7 +153,23 @@ class _HomeScreenState extends State<HomeScreen> {
     final testLevel = levelWaitingForTest(p);
 
     return Scaffold(
-      appBar: AppBar(backgroundColor: brandBlue, title: const Text('Vymova')),
+      appBar: AppBar(
+        backgroundColor: brandLight(context),
+        title: Row(
+          children: [
+            Icon(brandIcon(context), color: theme.colorScheme.primary),
+            const SizedBox(width: 8),
+            const Text('Vymova'),
+          ],
+        ),
+        actions: [
+          _StreakChip(
+            days: p.currentStreak(),
+            onTap: () => _push(StatsScreen(progress: p)),
+          ),
+          const SizedBox(width: 8),
+        ],
+      ),
       drawer: _Menu(progress: p, audio: widget.audio, open: _push),
       body: SafeArea(
         child: Padding(
@@ -264,7 +322,7 @@ class _HomeScreenState extends State<HomeScreen> {
               // Нагороди
               Container(
                 decoration: BoxDecoration(
-                  color: brandBlue,
+                  color: brandLight(context),
                   borderRadius: BorderRadius.circular(12),
                 ),
                 padding: const EdgeInsets.symmetric(horizontal: 12),
@@ -529,6 +587,40 @@ class _RewardCarouselState extends State<_RewardCarousel> {
   }
 }
 
+/// Скільки днів поспіль займаєшся: вогник у верхній панелі.
+class _StreakChip extends StatelessWidget {
+  const _StreakChip({required this.days, required this.onTap});
+
+  final int days;
+  final VoidCallback onTap;
+
+  @override
+  Widget build(BuildContext context) {
+    final theme = Theme.of(context);
+    return Tooltip(
+      message: 'Днів поспіль: $days',
+      child: InkWell(
+        onTap: onTap,
+        borderRadius: BorderRadius.circular(20),
+        child: Padding(
+          padding: const EdgeInsets.symmetric(horizontal: 10, vertical: 6),
+          child: Row(
+            mainAxisSize: MainAxisSize.min,
+            children: [
+              Icon(
+                Icons.local_fire_department,
+                color: days > 0 ? Colors.deepOrange : theme.disabledColor,
+              ),
+              const SizedBox(width: 2),
+              Text('$days', style: theme.textTheme.titleMedium),
+            ],
+          ),
+        ),
+      ),
+    );
+  }
+}
+
 class _Block extends StatelessWidget {
   const _Block({required this.child});
 
@@ -570,9 +662,22 @@ class _Menu extends StatelessWidget {
     return Drawer(
       child: ListView(
         children: [
-          const DrawerHeader(
-            decoration: BoxDecoration(color: brandBlue),
-            child: Text('Меню Vymova', style: TextStyle(fontSize: 26)),
+          DrawerHeader(
+            decoration: BoxDecoration(color: brandLight(context)),
+            child: Row(
+              crossAxisAlignment: CrossAxisAlignment.start,
+              children: [
+                Icon(
+                  brandIcon(context),
+                  size: 32,
+                  color: Theme.of(context).colorScheme.primary,
+                ),
+                const SizedBox(width: 10),
+                const Expanded(
+                  child: Text('Меню Vymova', style: TextStyle(fontSize: 26)),
+                ),
+              ],
+            ),
           ),
           ListTile(
             leading: const Icon(Icons.person_outline),

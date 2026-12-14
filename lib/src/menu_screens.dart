@@ -4,7 +4,9 @@ import 'audio.dart';
 import 'lesson.dart' show requiredRepeats;
 import 'letters.dart';
 import 'progress.dart';
+import 'phrases.dart' show allTalks;
 import 'search.dart';
+import 'themes.dart';
 import 'words.dart';
 
 /// Нагорода-можливість за повністю вивчену групу.
@@ -147,7 +149,7 @@ const rewards = {
   'docs_spec': ('📐', 'Прочитаєш специфікацію і знайдеш обмеження'),
 };
 
-const appVersion = '0.16';
+const appVersion = '0.17';
 
 List<Word> get allWords => [for (final g in groups) ...g.words];
 
@@ -364,6 +366,58 @@ class _SettingsScreenState extends State<SettingsScreen> {
               setState(() {});
             },
           ),
+          const Divider(),
+          ListTile(
+            leading: Icon(brandIcon(context)),
+            title: const Text('Колір і значок'),
+            subtitle: const Text(
+              'Новий колір відкривається з кожним новим рівнем.',
+            ),
+          ),
+          RadioGroup<String>(
+            groupValue: p.chosenTheme ?? 'auto',
+            onChanged: (v) async {
+              await p.setChosenTheme(v == 'auto' ? null : v);
+              themeNotifier.value = activeTheme(p);
+              setState(() {});
+            },
+            child: Column(
+              children: [
+                const RadioListTile<String>(
+                  value: 'auto',
+                  title: Text('Автоматично'),
+                  subtitle: Text('Колір найвищого відкритого рівня'),
+                ),
+                for (final t in levelThemes)
+                  p.unlockedThemes.contains(t.levelId)
+                      ? RadioListTile<String>(
+                          value: t.levelId,
+                          title: Text(t.name),
+                          subtitle: Text(
+                            'Значок «${t.badge}» · рівень ${t.levelId}',
+                          ),
+                          secondary: CircleAvatar(
+                            backgroundColor: t.light,
+                            child: Icon(t.icon, color: t.seed),
+                          ),
+                        )
+                      : ListTile(
+                          enabled: false,
+                          leading: const SizedBox(
+                            width: 48,
+                            child: Icon(Icons.lock_outline),
+                          ),
+                          title: Text(t.name),
+                          subtitle: Text('Відкриється на рівні ${t.levelId}'),
+                          trailing: CircleAvatar(
+                            backgroundColor: t.light.withValues(alpha: 0.4),
+                            child: Icon(t.icon, color: Colors.grey),
+                          ),
+                        ),
+              ],
+            ),
+          ),
+          const Divider(),
           ListTile(
             leading: const Icon(Icons.graphic_eq),
             title: const Text('Останній запис (діагностика)'),
@@ -425,31 +479,240 @@ class StatsScreen extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
+    final p = progress;
+    final theme = Theme.of(context);
     final ids = allWords.map((w) => w.id).toList();
-    final due = ids.where(progress.isDue).length;
-    final finished = groups.where((g) => groupFinished(progress, g)).length;
+    final learned = p.learnedCount(ids);
+    final inWork = ids
+        .where((id) => p.isStarted(id) && !p.isLearned(id))
+        .length;
+    final due = ids.where(p.isDue).length;
+    final finished = groups.where((g) => groupFinished(p, g)).length;
+    final now = DateTime.now();
+    final today = DateTime(now.year, now.month, now.day);
+    final week = [
+      for (var i = 6; i >= 0; i--)
+        DateTime(today.year, today.month, today.day - i),
+    ];
+    final wordsToday = p.studyWords[Progress.dayKey(today)] ?? 0;
+    final weekMinutes = week.fold(0, (a, d) => a + p.minutesOn(d));
+    final passedTests = [
+      for (final l in levels)
+        if (p.levelTestBest(l.id) case final best?) '${l.id}: $best%',
+    ];
+
     return Scaffold(
       appBar: AppBar(title: const Text('Статистика')),
       body: ListView(
+        padding: const EdgeInsets.all(16),
         children: [
-          ListTile(
-            title: const Text('Вивчено слів'),
-            trailing: Text('${progress.learnedCount(ids)} / ${ids.length}'),
+          Row(
+            children: [
+              _StatTile(
+                icon: Icons.local_fire_department,
+                iconColor: Colors.deepOrange,
+                value: '${p.currentStreak()}',
+                label: 'днів поспіль',
+                detail: 'рекорд ${p.bestStreak}',
+              ),
+              const SizedBox(width: 8),
+              _StatTile(
+                icon: Icons.check_circle_outline,
+                iconColor: theme.colorScheme.primary,
+                value: '$learned',
+                label: 'слів вивчено',
+                detail: 'з ${ids.length}',
+              ),
+              const SizedBox(width: 8),
+              _StatTile(
+                icon: Icons.timer_outlined,
+                iconColor: theme.colorScheme.primary,
+                value: '${p.minutesOn(today)}',
+                label: 'хв сьогодні',
+                detail: 'слів сьогодні $wordsToday',
+              ),
+            ],
           ),
-          ListTile(
-            title: const Text('Чекають повторення'),
-            trailing: Text('$due'),
+          const SizedBox(height: 20),
+          Text(
+            'Хвилини за тиждень · разом $weekMinutes',
+            style: theme.textTheme.titleSmall,
           ),
-          ListTile(
-            title: const Text('Пройдено груп'),
-            trailing: Text('$finished / ${groups.length}'),
+          const SizedBox(height: 8),
+          _WeekChart(
+            days: week,
+            minutes: [for (final d in week) p.minutesOn(d)],
           ),
-          ListTile(
-            title: const Text('Пройдено букв'),
-            trailing: Text(
-              '${progress.lettersDone.length} / ${letters.length}',
+          const SizedBox(height: 8),
+          Text(
+            'Рахується час на екранах тренування, речень, букв, '
+            'граматики й тесту. День іде в серію, якщо тренувався '
+            'хоча б хвилину або вимовив хоч одне слово.',
+            style: theme.textTheme.bodySmall,
+          ),
+          const SizedBox(height: 12),
+          const Divider(),
+          _StatRow('Усього хвилин', '${p.totalMinutes}'),
+          _StatRow('Днів із заняттями', '${p.activeDays.length}'),
+          _StatRow('Слова, які вчиш зараз', '$inWork'),
+          _StatRow('Чекають повторення', '$due'),
+          _StatRow('Пройдено груп', '$finished / ${groups.length}'),
+          _StatRow(
+            'Речення та діалоги',
+            '${p.talksDone.length} / ${allTalks.length}',
+          ),
+          _StatRow(
+            'Пройдено букв',
+            '${p.lettersDone.length} / ${letters.length}',
+          ),
+          _StatRow(
+            'Тести вимови',
+            passedTests.isEmpty ? 'ще не було' : passedTests.join(', '),
+          ),
+        ],
+      ),
+    );
+  }
+}
+
+class _StatTile extends StatelessWidget {
+  const _StatTile({
+    required this.icon,
+    required this.iconColor,
+    required this.value,
+    required this.label,
+    required this.detail,
+  });
+
+  final IconData icon;
+  final Color iconColor;
+  final String value;
+  final String label;
+  final String detail;
+
+  @override
+  Widget build(BuildContext context) {
+    final theme = Theme.of(context);
+    return Expanded(
+      child: Container(
+        padding: const EdgeInsets.symmetric(vertical: 12, horizontal: 8),
+        decoration: BoxDecoration(
+          border: Border.all(color: theme.colorScheme.outlineVariant),
+          borderRadius: BorderRadius.circular(12),
+        ),
+        child: Column(
+          children: [
+            Icon(icon, color: iconColor),
+            const SizedBox(height: 4),
+            Text(
+              value,
+              style: theme.textTheme.headlineSmall?.copyWith(
+                fontWeight: FontWeight.bold,
+              ),
             ),
-          ),
+            Text(
+              label,
+              textAlign: TextAlign.center,
+              style: theme.textTheme.bodySmall,
+            ),
+            Text(
+              detail,
+              maxLines: 1,
+              overflow: TextOverflow.ellipsis,
+              style: theme.textTheme.labelSmall?.copyWith(
+                color: theme.colorScheme.onSurfaceVariant,
+              ),
+            ),
+          ],
+        ),
+      ),
+    );
+  }
+}
+
+class _StatRow extends StatelessWidget {
+  const _StatRow(this.title, this.value);
+
+  final String title;
+  final String value;
+
+  @override
+  Widget build(BuildContext context) => ListTile(
+    contentPadding: EdgeInsets.zero,
+    dense: true,
+    title: Text(title),
+    trailing: Text(value, style: Theme.of(context).textTheme.titleSmall),
+  );
+}
+
+/// Стовпчики хвилин за 7 днів; сьогодні справа і з підписом.
+class _WeekChart extends StatelessWidget {
+  const _WeekChart({required this.days, required this.minutes});
+
+  final List<DateTime> days;
+  final List<int> minutes;
+
+  static const _names = ['Пн', 'Вт', 'Ср', 'Чт', 'Пт', 'Сб', 'Нд'];
+
+  @override
+  Widget build(BuildContext context) {
+    final theme = Theme.of(context);
+    final scheme = theme.colorScheme;
+    final top = minutes.fold(0, (a, b) => b > a ? b : a);
+    const height = 110.0;
+    return SizedBox(
+      height: height + 44,
+      child: Row(
+        crossAxisAlignment: CrossAxisAlignment.end,
+        children: [
+          for (var i = 0; i < days.length; i++)
+            Expanded(
+              child: Tooltip(
+                message: '${minutes[i]} хв',
+                triggerMode: TooltipTriggerMode.tap,
+                child: Column(
+                  mainAxisAlignment: MainAxisAlignment.end,
+                  children: [
+                    SizedBox(
+                      height: 16,
+                      child: i == days.length - 1 || minutes[i] == top
+                          ? Text(
+                              '${minutes[i]}',
+                              style: theme.textTheme.labelSmall,
+                            )
+                          : null,
+                    ),
+                    Container(
+                      margin: const EdgeInsets.symmetric(horizontal: 6),
+                      height: top == 0
+                          ? 2
+                          : (minutes[i] / top * height).clamp(2, height),
+                      decoration: BoxDecoration(
+                        color: minutes[i] == 0
+                            ? scheme.outlineVariant
+                            : scheme.primary,
+                        borderRadius: const BorderRadius.vertical(
+                          top: Radius.circular(4),
+                        ),
+                      ),
+                    ),
+                    const SizedBox(height: 4),
+                    Text(
+                      i == days.length - 1
+                          ? 'Сьогодні'
+                          : _names[days[i].weekday - 1],
+                      maxLines: 1,
+                      overflow: TextOverflow.visible,
+                      style: theme.textTheme.labelSmall?.copyWith(
+                        fontWeight: i == days.length - 1
+                            ? FontWeight.bold
+                            : null,
+                      ),
+                    ),
+                  ],
+                ),
+              ),
+            ),
         ],
       ),
     );

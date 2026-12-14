@@ -8,6 +8,7 @@ import 'phrases.dart';
 import 'pron_score.dart';
 import 'progress.dart';
 import 'words.dart';
+import 'study_time.dart';
 
 /// Список: набори речень і діалоги за рівнями.
 class TalkListScreen extends StatefulWidget {
@@ -164,7 +165,10 @@ class TalkScreen extends StatefulWidget {
   State<TalkScreen> createState() => _TalkScreenState();
 }
 
-class _TalkScreenState extends State<TalkScreen> {
+class _TalkScreenState extends State<TalkScreen> with StudyTime<TalkScreen> {
+  @override
+  Progress? get studyProgress => widget.progress;
+
   int _index = 0;
   _Phase _phase = _Phase.idle;
   int _cycle = 0;
