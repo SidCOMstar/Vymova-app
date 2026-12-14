@@ -159,8 +159,22 @@ class _ReadingScreenState extends State<ReadingScreen>
   bool _playingAll = false;
   late final List<int?> _answers = List.filled(widget.text.quiz.length, null);
 
+  /// Застосунок згорнули: читання вголос зупиняємо.
+  late final AppLifecycleListener _lifecycle = AppLifecycleListener(
+    onHide: () {
+      if (_playing != null) _stop();
+    },
+  );
+
+  @override
+  void initState() {
+    super.initState();
+    _lifecycle;
+  }
+
   @override
   void dispose() {
+    _lifecycle.dispose();
     _playGen++;
     widget.audio.stopAll();
     super.dispose();
