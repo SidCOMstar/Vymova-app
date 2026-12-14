@@ -105,6 +105,16 @@ class Progress {
     }
   }
 
+  /// Найкращий результат тренажера звуків (0–100), null = ще не пробував.
+  /// [mode]: 'listen' (на слух) або 'say' (вимова).
+  int? soundBest(String mode, String contrastId) =>
+      _prefs.getInt('sound_${mode}_$contrastId');
+  Future<void> saveSoundBest(String mode, String contrastId, int score) async {
+    if (score > (soundBest(mode, contrastId) ?? -1)) {
+      await _prefs.setInt('sound_${mode}_$contrastId', score);
+    }
+  }
+
   /// Рівень, з якого йде план (після зданого тесту можна перейти далі).
   /// null = за планом з рівня 0.
   String? get startLevel => _prefs.getString('start_level');

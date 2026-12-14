@@ -121,6 +121,52 @@ class PronunciationChecker {
       return null;
     }
   }
+
+  /// Тренажер звуків: чи почув розпізнавач [target], чи його пару
+  /// [other]. Спершу слухає без підказки; якщо не почув жодного з двох,
+  /// то вдруге обирає між ними двома (підказка однакова для обох).
+  Future<PairResult?> checkPair(
+    String wavPath,
+    String target,
+    String other,
+  ) async {
+    if (!await warmUp()) return null;
+    final recognizer = _recognizer!;
+    final address = recognizer.ptr.address;
+    final config = recognizer.config;
+    final ht = toHotword(target, _tokens);
+    final ho = toHotword(other, _tokens);
+    final hotwords = ht == null || ho == null ? null : '$ht/$ho';
+    try {
+      final (plain, hinted, info) = await Isolate.run(() {
+        so.initBindings();
+        final r = so.OfflineRecognizer.fromPtr(
+          ptr: Pointer.fromAddress(address),
+          config: config,
+        );
+        final audio = loadSamples(wavPath);
+        if (audio == null) return ('', null, 'Порожній запис');
+        final plain = decodeSamples(r, audio);
+        final hinted =
+            hotwords == null ||
+                classifyPair(plain, target, other) != PairHeard.unclear
+            ? null
+            : decodeSamples(r, audio, hotword: hotwords);
+        return (plain, hinted, audio.info);
+      });
+      lastInfo =
+          '$info. Почуто: «$plain»'
+          '${hinted == null ? '' : ', з вибором із двох: «$hinted»'}';
+      final v = classifyPair(plain, target, other);
+      if (v != PairHeard.unclear || hinted == null) {
+        return PairResult(plain.trim(), v);
+      }
+      final hv = classifyPair(hinted, target, other);
+      return PairResult(plain.trim(), hv, withHint: hv != PairHeard.unclear);
+    } catch (_) {
+      return null;
+    }
+  }
 }
 
 /// Запис, готовий для розпізнавача.

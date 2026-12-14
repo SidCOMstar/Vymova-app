@@ -6,7 +6,8 @@
          python make_audio.py --voice bm_george --speed 0.85
 
 Результат: папка audio/ з файлами w_<id>.ogg (слово), s_<id>.ogg (речення)
-і p_<id>.ogg (фрази з розділу «Речення та діалоги», файл phrases.dart).
+p_<id>.ogg (фрази з розділу «Речення та діалоги», файл phrases.dart)
+і m_<слово>.ogg (тренажер звуків, файл sounds.dart).
 """
 
 import argparse
@@ -63,6 +64,19 @@ def load_phrases(dart_file: Path) -> list[tuple[str, str, bool]]:
     text = dart_file.read_text(encoding='utf-8')
     unescape = lambda s: s.replace("\\'", "'")
     return [(m[1], unescape(m[2]), bool(m[4])) for m in _SAY.finditer(text)]
+
+
+_MIN_PAIR = re.compile(r"MinPair\(\s*" + r",\s*".join([_STR] * 4))
+
+
+def load_min_pairs(dart_file: Path) -> list[str]:
+    """Унікальні слова мінімальних пар (lib/src/sounds.dart)."""
+    text = dart_file.read_text(encoding='utf-8')
+    seen: dict[str, None] = {}
+    for m in _MIN_PAIR.finditer(text):
+        seen.setdefault(m[1].lower(), None)
+        seen.setdefault(m[3].lower(), None)
+    return list(seen)
 
 
 def find_file(name: str, given: Path | None) -> Path | None:
@@ -175,6 +189,10 @@ def main() -> None:
     phrases = load_phrases(phrases_file) if phrases_file else []
     if phrases_file is None:
         print('Увага: не знайшов phrases.dart, фрази й діалоги пропускаю.')
+    sounds_file = find_file('sounds.dart', None)
+    pair_words = load_min_pairs(sounds_file) if sounds_file else []
+    if sounds_file is None:
+        print('Увага: не знайшов sounds.dart, тренажер звуків пропускаю.')
 
     print('Завантажую Kokoro (перший раз качає модель ~330 МБ)...')
     fix_espeak_path()
@@ -204,6 +222,9 @@ def main() -> None:
     for pid, text, partner in phrases:
         jobs.append((args.out / f'p_{pid}.ogg', text,
                      args.partner_voice if partner else args.voice))
+    for word in pair_words:
+        jobs.append((args.out / f'm_{word}.ogg',
+                     OVERRIDES.get(word, word + '.'), args.voice))
     todo = [job for job in jobs if args.force or not job[0].exists()]
     print(f'Файлів усього {len(jobs)}, треба озвучити {len(todo)}.')
     for i, (path, text, voice) in enumerate(todo, 1):

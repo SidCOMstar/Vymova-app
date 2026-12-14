@@ -7671,11 +7671,7 @@ const dialogues = <Talk>[
         'Ми можемо переселити вас завтра і запропонувати безкоштовну вечерю як компенсацію.',
         partner: true,
       ),
-      Say(
-        'd4c_hotel8',
-        'Thank you, that sounds fair.',
-        'Дякую, це чесно.',
-      ),
+      Say('d4c_hotel8', 'Thank you, that sounds fair.', 'Дякую, це чесно.'),
     ],
   ),
   Talk(
@@ -7848,11 +7844,7 @@ const dialogues = <Talk>[
         'Я залишив кілька коментарів до твого пул-реквесту.',
         partner: true,
       ),
-      Say(
-        'd4c_review2',
-        'Thanks. Is something wrong?',
-        'Дякую. Щось не так?',
-      ),
+      Say('d4c_review2', 'Thanks. Is something wrong?', 'Дякую. Щось не так?'),
       Say(
         'd4c_review3',
         'The logic is fine, but the names break our convention.',
@@ -7997,11 +7989,7 @@ const dialogues = <Talk>[
         'Ти читав, що вчені знайшли життя на Марсі?',
         partner: true,
       ),
-      Say(
-        'd4c_fake2',
-        'Where did you see it?',
-        'Де ти це бачив?',
-      ),
+      Say('d4c_fake2', 'Where did you see it?', 'Де ти це бачив?'),
       Say(
         'd4c_fake3',
         'On a website. The headline was huge.',

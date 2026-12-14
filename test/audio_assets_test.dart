@@ -2,6 +2,7 @@ import 'dart:io';
 
 import 'package:flutter_test/flutter_test.dart';
 import 'package:repeat/src/phrases.dart';
+import 'package:repeat/src/sounds.dart';
 import 'package:repeat/src/words.dart';
 
 /// Кожне слово, його речення і кожна фраза мають свій файл озвучки,
@@ -16,6 +17,7 @@ void main() {
         ],
       for (final t in allTalks)
         for (final s in t.lines) s.asset,
+      for (final w in minPairWords) minPairAsset(w),
     ].where((f) => !File(f).existsSync()).toList();
     expect(missing, isEmpty);
   });
