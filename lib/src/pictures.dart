@@ -232,6 +232,23 @@ const pictureOf = <String, String>{
   'feelings5': 'feelings',
   'places3': 'city',
   'ordinals': 'numbers',
+  // A2, частина 5
+  'shops2': 'shopping',
+  'cinema2': 'arts',
+  'phone2': 'phone',
+  'farm2': 'animals',
+  'tools': 'repairs',
+  'emergency2': 'health',
+  'movement': 'city2',
+  'house6': 'home',
+  'sightseeing': 'travel',
+  'character3': 'character',
+  'party2': 'events',
+  'past6': 'past2',
+  'language': 'education',
+  'it_settings': 'computer',
+  'it_video': 'it_basic',
+  'ai_learn': 'ai_docs',
 };
 
 /// Id картинок, які пробувати по черзі: своя, потім за [pictureOf].
