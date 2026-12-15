@@ -28,8 +28,8 @@ void main() {
       expect(parts, [...parts]..sort(), reason: l.id);
       expect(partsOfLevel(l.id).first, 1, reason: l.id);
     }
-    expect(partsOfLevel('A1'), [1, 2, 3, 4]);
-    for (final part in [2, 3, 4]) {
+    expect(partsOfLevel('A1'), [1, 2, 3, 4, 5]);
+    for (final part in [2, 3, 4, 5]) {
       final a1 = groupsOfLevel('A1').where((g) => g.part == part);
       expect(a1.length, 16, reason: 'A1 part $part');
       expect(a1.every((g) => g.words.length == 7), isTrue);

@@ -8,6 +8,7 @@ import 'level_test.dart';
 import 'letters.dart';
 import 'letters_screen.dart';
 import 'menu_screens.dart';
+import 'pictures.dart';
 import 'progress.dart';
 import 'quiet.dart';
 import 'reading_screen.dart';
@@ -354,8 +355,8 @@ class _HomeScreenState extends State<HomeScreen> {
   }
 }
 
-/// Картинка до групи слів: assets/images/(id групи).png або .jpg.
-/// Поки картинки немає, показуємо значок нагороди групи.
+/// Картинка до групи слів: своя або схожої групи (див. pictures.dart).
+/// Поки жодної картинки немає, показуємо значок нагороди групи.
 class _PictureCard extends StatelessWidget {
   const _PictureCard({required this.group, required this.onTap});
 
@@ -384,17 +385,7 @@ class _PictureCard extends StatelessWidget {
         child: Column(
           crossAxisAlignment: CrossAxisAlignment.stretch,
           children: [
-            Expanded(
-              child: Image.asset(
-                'assets/images/${group.id}.png',
-                fit: BoxFit.cover,
-                errorBuilder: (_, _, _) => Image.asset(
-                  'assets/images/${group.id}.jpg',
-                  fit: BoxFit.cover,
-                  errorBuilder: (_, _, _) => emoji,
-                ),
-              ),
-            ),
+            Expanded(child: _picture(pictureIds(group.id), emoji)),
             Padding(
               padding: const EdgeInsets.fromLTRB(12, 6, 12, 8),
               child: Text(
@@ -409,6 +400,22 @@ class _PictureCard extends StatelessWidget {
       ),
     );
   }
+}
+
+/// Пробує картинки [ids] по черзі (.png, потім .jpg), а якщо жодної немає,
+/// показує [fallback].
+Widget _picture(List<String> ids, Widget fallback) {
+  if (ids.isEmpty) return fallback;
+  final id = ids.first;
+  return Image.asset(
+    'assets/images/$id.png',
+    fit: BoxFit.cover,
+    errorBuilder: (_, _, _) => Image.asset(
+      'assets/images/$id.jpg',
+      fit: BoxFit.cover,
+      errorBuilder: (_, _, _) => _picture(ids.sublist(1), fallback),
+    ),
+  );
 }
 
 class _InfoCard extends StatelessWidget {
