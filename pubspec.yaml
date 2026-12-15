@@ -1,7 +1,7 @@
 name: repeat
 description: "Vymova — offline English learning with pronunciation practice."
 publish_to: 'none'
-version: 0.35.0+46
+version: 0.36.0+47
 
 environment:
   sdk: ^3.14.3
