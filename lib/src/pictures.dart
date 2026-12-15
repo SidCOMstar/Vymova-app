@@ -337,9 +337,7 @@ const pictureOf = <String, String>{
   // B1, частина 7
   'fashion': 'clothes2',
   'insurance': 'money',
-  'festival': 'events',
   'habits': 'health',
-  'wildlife': 'animals',
   'medicine': 'health2',
   'relative': 'linkers2',
   'phrasal7': 'verbs2',
