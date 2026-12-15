@@ -300,6 +300,23 @@ const pictureOf = <String, String>{
   'it_backup': 'computer',
   'it_help': 'it_basic',
   'ai_voice': 'ai_docs',
+  // B1, частина 5
+  'contest': 'sport',
+  'fault': 'disputes',
+  'ing_verbs': 'verbs2',
+  'generations': 'family',
+  'choices': 'opinion',
+  'energy': 'home2',
+  'inventions': 'science',
+  'traditions': 'events',
+  'injuries': 'health',
+  'paperwork': 'formal',
+  'friendship': 'feelings2',
+  'travel5': 'travel2',
+  'it_hardware': 'computer',
+  'it_terminal': 'it_code',
+  'ai_local': 'ai_models',
+  'docs_faq': 'docs_read',
 };
 
 /// Id картинок, які пробувати по черзі: своя, потім за [pictureOf].
