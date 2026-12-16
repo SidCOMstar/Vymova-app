@@ -442,6 +442,23 @@ const pictureOf = <String, String>{
   'it_smart': 'it_devices',
   'ai_health': 'health3',
   'docs_migration': 'docs_versions',
+  // B1, частина 14
+  'second_hand': 'market',
+  'podcasts': 'media',
+  'tennis': 'sport',
+  'retirement': 'generations',
+  'petrol_station': 'car',
+  'furniture': 'decorating',
+  'storytelling': 'books',
+  'vet': 'pet_care',
+  'olympics': 'sport',
+  'flatmates': 'housing',
+  'yoga': 'fitness',
+  'circus': 'party2',
+  'it_maps': 'directions',
+  'it_payments': 'shop_online',
+  'ai_music': 'music',
+  'docs_accessibility': 'docs_guide',
 };
 
 /// Id картинок, які пробувати по черзі: своя, потім за [pictureOf].
