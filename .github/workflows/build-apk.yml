@@ -6,6 +6,10 @@ on:
   pull_request:
   workflow_dispatch:
 
+permissions:
+  contents: write
+  actions: write
+
 jobs:
   build:
     runs-on: ubuntu-latest
@@ -27,7 +31,37 @@ jobs:
       - run: flutter analyze
       - run: flutter build apk --release --target-platform android-arm64
       - uses: actions/upload-artifact@v4
+        # Сховище артефактів обмежене, тож APK також кладемо в тестовий реліз нижче.
+        continue-on-error: true
         with:
           name: repeat-apk
           path: build/app/outputs/flutter-apk/app-release.apk
-          retention-days: 30
+          retention-days: 3
+      - name: Publish test APK as a pre-release
+        if: github.event_name != 'pull_request' || github.event.pull_request.head.repo.full_name == github.repository
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          v=$(grep '^version:' pubspec.yaml | awk '{print $2}' | cut -d+ -f1)
+          tag="test-$v"
+          cp build/app/outputs/flutter-apk/app-release.apk "vymova-$v.apk"
+          if gh release view "$tag" >/dev/null 2>&1; then
+            gh release upload "$tag" "vymova-$v.apk" --clobber
+          else
+            gh release create "$tag" "vymova-$v.apk" --prerelease \
+              --target "$GITHUB_SHA" --title "Vymova $v (тест)" \
+              --notes "Тестова збірка $v для перевірки на телефоні."
+          fi
+      - name: Keep only the 10 newest APKs
+        if: github.event_name != 'pull_request' || github.event.pull_request.head.repo.full_name == github.repository
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          # Тестові релізи: лишаємо 10 найновіших, решту видаляємо разом із тегами.
+          gh api "repos/${{ github.repository }}/releases?per_page=100" \
+            --jq '[.[] | select(.tag_name | startswith("test-"))] | sort_by(.created_at) | reverse | .[10:] | .[].tag_name' |
+          while read -r tag; do gh release delete "$tag" --yes --cleanup-tag; done
+          # Старі артефакти repeat-apk: теж лишаємо 10 найновіших.
+          gh api "repos/${{ github.repository }}/actions/artifacts?per_page=100" \
+            --jq '[.artifacts[] | select(.expired | not)] | sort_by(.created_at) | reverse | .[10:] | .[].id' |
+          while read -r id; do gh api -X DELETE "repos/${{ github.repository }}/actions/artifacts/$id"; done
