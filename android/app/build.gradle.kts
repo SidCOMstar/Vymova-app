@@ -50,6 +50,21 @@ android {
     }
 }
 
+android {
+    // Тестовий APK з GitHub збирається лише для 64-бітних ARM-телефонів
+    // (--target-platform android-arm64), тож бібліотеки розпізнавання для
+    // інших процесорів там зайві (~56 МБ). CI вмикає це через APK_ARM64_ONLY.
+    // Для Google Play (.aab) змінна не задається: там є всі процесори,
+    // і кожен телефон отримує тільки свою частину.
+    if (System.getenv("APK_ARM64_ONLY") == "true") {
+        packaging {
+            jniLibs {
+                excludes += listOf("lib/x86_64/**", "lib/armeabi-v7a/**", "lib/x86/**")
+            }
+        }
+    }
+}
+
 kotlin {
     compilerOptions {
         jvmTarget = org.jetbrains.kotlin.gradle.dsl.JvmTarget.JVM_17

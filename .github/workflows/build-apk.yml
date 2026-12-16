@@ -34,6 +34,8 @@ jobs:
       - run: flutter pub get
       - run: flutter analyze
       - run: flutter build apk --release --target-platform android-arm64
+        env:
+          APK_ARM64_ONLY: 'true'
       - uses: actions/upload-artifact@v4
         # Сховище артефактів обмежене, тож APK також кладемо в тестовий реліз нижче.
         continue-on-error: true
