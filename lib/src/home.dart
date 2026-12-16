@@ -402,20 +402,21 @@ class _PictureCard extends StatelessWidget {
   }
 }
 
-/// Пробує картинки [ids] по черзі (.png, потім .jpg), а якщо жодної немає,
-/// показує [fallback].
+/// Пробує картинки [ids] по черзі (.webp, потім .png і .jpg), а якщо жодної
+/// немає, показує [fallback].
 Widget _picture(List<String> ids, Widget fallback) {
   if (ids.isEmpty) return fallback;
   final id = ids.first;
-  return Image.asset(
-    'assets/images/$id.png',
-    fit: BoxFit.cover,
-    errorBuilder: (_, _, _) => Image.asset(
-      'assets/images/$id.jpg',
+  Widget tryExt(List<String> exts) {
+    if (exts.isEmpty) return _picture(ids.sublist(1), fallback);
+    return Image.asset(
+      'assets/images/$id.${exts.first}',
       fit: BoxFit.cover,
-      errorBuilder: (_, _, _) => _picture(ids.sublist(1), fallback),
-    ),
-  );
+      errorBuilder: (_, _, _) => tryExt(exts.sublist(1)),
+    );
+  }
+
+  return tryExt(const ['webp', 'png', 'jpg']);
 }
 
 class _InfoCard extends StatelessWidget {

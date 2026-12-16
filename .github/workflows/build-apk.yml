@@ -27,9 +27,15 @@ jobs:
           cache: true
       - name: Download speech recognition model
         run: bash tools/get_asr_model.sh
+      - name: Compress new audio (Opus) and pictures (WebP)
+        run: |
+          command -v ffmpeg >/dev/null || (sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg)
+          python3 tools/compress_assets.py
       - run: flutter pub get
       - run: flutter analyze
       - run: flutter build apk --release --target-platform android-arm64
+        env:
+          APK_ARM64_ONLY: 'true'
       - uses: actions/upload-artifact@v4
         # Сховище артефактів обмежене, тож APK також кладемо в тестовий реліз нижче.
         continue-on-error: true
