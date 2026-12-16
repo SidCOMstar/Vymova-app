@@ -27,13 +27,10 @@ android {
         // flag during build.
         versionCode = flutter.versionCode
         versionName = flutter.versionName
-    }
-
-    // Лише 64-бітні ARM-телефони (на них і збирається APK). Без цього
-    // бібліотеки розпізнавання для x86_64 і armeabi-v7a додають ~56 МБ.
-    packaging {
-        jniLibs {
-            excludes += listOf("lib/x86_64/**", "lib/armeabi-v7a/**", "lib/x86/**")
+        // Лише 64-бітні ARM-телефони (на них і збирається APK). Без цього
+        // бібліотеки розпізнавання для x86_64 і armeabi-v7a додають ~56 МБ.
+        ndk {
+            abiFilters += listOf("arm64-v8a")
         }
     }
 
