@@ -5,6 +5,7 @@ import 'package:repeat/src/pictures.dart';
 import 'package:repeat/src/words.dart';
 
 bool _hasFile(String id) =>
+    File('assets/images/$id.webp').existsSync() ||
     File('assets/images/$id.png').existsSync() ||
     File('assets/images/$id.jpg').existsSync();
 
