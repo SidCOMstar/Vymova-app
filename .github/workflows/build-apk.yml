@@ -41,13 +41,6 @@ jobs:
       - run: flutter build apk --release --target-platform android-arm64
         env:
           APK_ARM64_ONLY: 'true'
-      - uses: actions/upload-artifact@v4
-        # Сховище артефактів обмежене, тож APK також кладемо в тестовий реліз нижче.
-        continue-on-error: true
-        with:
-          name: repeat-apk
-          path: build/app/outputs/flutter-apk/app-release.apk
-          retention-days: 3
       - name: Publish test APK as a pre-release
         if: github.event_name != 'pull_request' || github.event.pull_request.head.repo.full_name == github.repository
         env:
@@ -76,7 +69,17 @@ jobs:
           fi
           # Ключ живе лише у тимчасовій папці раннера і видаляється наприкінці.
           export UPLOAD_KEYSTORE_PATH="$RUNNER_TEMP/upload.p12"
-          echo "$KEY_B64" | base64 -d > "$UPLOAD_KEYSTORE_PATH"
+          # Під час копіювання з Windows у секрет можуть потрапити пробіли
+          # чи \r (кінець рядка) — прибираємо їх перед розкодуванням.
+          if ! printf '%s' "$KEY_B64" | tr -d ' \r\n\t' | base64 -d > "$UPLOAD_KEYSTORE_PATH"; then
+            echo "::error::UPLOAD_KEYSTORE_BASE64 не схожий на правильний текст ключа. Скопіюйте весь довгий рядок із SEKRETY.txt ще раз."
+            exit 1
+          fi
+          export UPLOAD_KEYSTORE_PASSWORD="$(printf '%s' "$UPLOAD_KEYSTORE_PASSWORD" | tr -d ' \r\n\t')"
+          if ! keytool -list -storetype pkcs12 -keystore "$UPLOAD_KEYSTORE_PATH" -storepass "$UPLOAD_KEYSTORE_PASSWORD" >/dev/null; then
+            echo "::error::Ключ не відкривається цим паролем. Перевірте UPLOAD_KEYSTORE_PASSWORD (рядок після слова «Значення» у SEKRETY.txt)."
+            exit 1
+          fi
           trap 'rm -f "$UPLOAD_KEYSTORE_PATH"' EXIT
           flutter build appbundle --release
           v=$(grep '^version:' pubspec.yaml | awk '{print $2}' | cut -d+ -f1)
