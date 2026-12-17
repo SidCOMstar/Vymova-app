@@ -15,8 +15,9 @@ android {
     }
 
     defaultConfig {
-        // TODO: Specify your own unique Application ID (https://developer.android.com/studio/build/application-id.html).
-        applicationId = "ua.repeat.repeat"
+        // Ідентифікатор у Google Play (обрав Ігор 2026-12-16). Після публікації
+        // його змінити не можна. Видання USA/DE матимуть .usa / .de.
+        applicationId = "ua.vymova.uk"
         // You can update the following values to match your application needs.
         // For more information, see: https://flutter.dev/to/review-gradle-config.
         minSdk = flutter.minSdkVersion
@@ -39,13 +40,27 @@ android {
             keyAlias = "androiddebugkey"
             keyPassword = "android"
         }
+        // Ключ завантаження для Google Play (upload key). Сам ключ НЕ в
+        // репозиторії: CI бере його із секретів GitHub і передає шлях та
+        // пароль через змінні середовища (див. tools/play-key/).
+        val uploadStore = System.getenv("UPLOAD_KEYSTORE_PATH")
+        if (uploadStore != null) {
+            create("upload") {
+                storeFile = file(uploadStore)
+                storeType = "pkcs12"
+                storePassword = System.getenv("UPLOAD_KEYSTORE_PASSWORD")
+                keyAlias = "upload"
+                keyPassword = System.getenv("UPLOAD_KEYSTORE_PASSWORD")
+            }
+        }
     }
 
     buildTypes {
         release {
-            // TODO: Add your own signing config for the release build.
-            // Signing with the debug keys for now, so `flutter run --release` works.
-            signingConfig = signingConfigs.getByName("debug")
+            // Тестові APK — тестовим ключем (ставляться поверх старих),
+            // файл .aab для Google Play — ключем завантаження.
+            signingConfig = signingConfigs.findByName("upload")
+                ?: signingConfigs.getByName("debug")
         }
     }
 }

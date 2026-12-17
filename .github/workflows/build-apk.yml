@@ -5,6 +5,11 @@ on:
     branches: [main]
   pull_request:
   workflow_dispatch:
+    inputs:
+      aab:
+        description: 'Також зібрати .aab для Google Play (підписаний ключем завантаження)'
+        type: boolean
+        default: false
 
 permissions:
   contents: write
@@ -58,6 +63,25 @@ jobs:
               --target "$GITHUB_SHA" --title "Vymova $v (тест)" \
               --notes "Тестова збірка $v для перевірки на телефоні."
           fi
+      - name: Build signed .aab for Google Play
+        if: github.event_name == 'workflow_dispatch' && inputs.aab
+        env:
+          GH_TOKEN: ${{ github.token }}
+          KEY_B64: ${{ secrets.UPLOAD_KEYSTORE_BASE64 }}
+          UPLOAD_KEYSTORE_PASSWORD: ${{ secrets.UPLOAD_KEYSTORE_PASSWORD }}
+        run: |
+          if [ -z "$KEY_B64" ] || [ -z "$UPLOAD_KEYSTORE_PASSWORD" ]; then
+            echo "::error::Немає секретів UPLOAD_KEYSTORE_BASE64 / UPLOAD_KEYSTORE_PASSWORD (див. tools/play-key/INSTRUKCIYA.txt)"
+            exit 1
+          fi
+          # Ключ живе лише у тимчасовій папці раннера і видаляється наприкінці.
+          export UPLOAD_KEYSTORE_PATH="$RUNNER_TEMP/upload.p12"
+          echo "$KEY_B64" | base64 -d > "$UPLOAD_KEYSTORE_PATH"
+          trap 'rm -f "$UPLOAD_KEYSTORE_PATH"' EXIT
+          flutter build appbundle --release
+          v=$(grep '^version:' pubspec.yaml | awk '{print $2}' | cut -d+ -f1)
+          cp build/app/outputs/bundle/release/app-release.aab "vymova-$v.aab"
+          gh release upload "test-$v" "vymova-$v.aab" --clobber
       - name: Keep only the 10 newest APKs
         if: github.event_name != 'pull_request' || github.event.pull_request.head.repo.full_name == github.repository
         env:

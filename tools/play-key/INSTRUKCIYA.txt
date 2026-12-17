@@ -1,0 +1,24 @@
+КЛЮЧ ДЛЯ GOOGLE PLAY (один раз)
+
+1. Скопіюйте папку play-key на свій ПК (наприклад F:\Vymova\play-key)
+   і двічі клацніть make_key.bat. З'явиться папка kluch\ з двома файлами:
+   vymova-upload.p12 (сам ключ) і SEKRETY.txt (пароль і текст для GitHub).
+
+2. Зробіть ДВІ резервні копії папки kluch: на флешку і ще в одне місце
+   (наприклад, зашифрований архів у хмарі). Не кладіть її в репозиторій
+   і не надсилайте в чат.
+
+3. GitHub → репозиторій repeat → Settings → Secrets and variables → Actions
+   → New repository secret. Додайте два секрети (значення з SEKRETY.txt):
+     UPLOAD_KEYSTORE_BASE64   — довгий рядок
+     UPLOAD_KEYSTORE_PASSWORD — пароль
+
+4. Файл .aab збирається вручну: Actions → Build APK → Run workflow →
+   поставити галочку «Також зібрати .aab» → Run. Файл vymova-<версія>.aab
+   з'явиться в тому ж тестовому релізі, що й APK.
+
+5. У Google Play Console вмикається Play App Signing: Google зберігає
+   власний ключ підпису, а цей ключ лише «ключ завантаження». Якщо його
+   колись загубити, Google дозволяє замінити ключ завантаження.
+
+Тестові APK і далі підписуються тестовим ключем, щоб ставилися поверх.
