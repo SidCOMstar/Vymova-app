@@ -85,6 +85,11 @@ jobs:
             exit 1
           fi
           trap 'rm -f "$UPLOAD_KEYSTORE_PATH"' EXIT
+          # Місця на раннері мало (16 тис. звуків × проміжні файли збірки):
+          # прибираємо збірку APK і непотрібні раннеру інструменти.
+          rm -rf build/app/intermediates build/app/outputs/flutter-apk
+          sudo rm -rf /usr/share/dotnet /opt/ghc /usr/local/.ghcup /opt/hostedtoolcache/CodeQL /usr/local/share/boost /usr/share/swift || true
+          df -h / | tail -1
           flutter build appbundle --release
           v=$(grep '^version:' pubspec.yaml | awk '{print $2}' | cut -d+ -f1)
           cp build/app/outputs/bundle/release/app-release.aab "vymova-$v.aab"
