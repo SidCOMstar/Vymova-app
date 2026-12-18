@@ -4,6 +4,7 @@ import 'src/audio.dart';
 import 'src/home.dart';
 import 'src/progress.dart';
 import 'src/themes.dart';
+import 'src/edition.dart';
 
 Future<void> main() async {
   WidgetsFlutterBinding.ensureInitialized();
@@ -47,7 +48,7 @@ class _RepeatAppState extends State<RepeatApp> {
     return ValueListenableBuilder<LevelTheme>(
       valueListenable: themeNotifier,
       builder: (context, t, home) =>
-          MaterialApp(title: 'Vymova', theme: buildTheme(t), home: home),
+          MaterialApp(title: appName, theme: buildTheme(t), home: home),
       child: HomeScreen(audio: widget.audio, progress: widget.progress),
     );
   }

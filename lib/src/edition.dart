@@ -1,0 +1,20 @@
+import 'package:flutter/services.dart' show appFlavor;
+
+/// Видання застосунку. Обирається під час збірки:
+///   flutter build apk --flavor uk    → Vymova (британська вимова)
+///   flutter build apk --flavor usa   → Vymova USA (американська вимова)
+/// Код, слова й картинки спільні; різні лише звуки, назва, іконка
+/// та американські заміни слів.
+const bool isUsa = appFlavor == 'usa';
+
+/// Назва застосунку, як її бачить користувач.
+const String appName = isUsa ? 'Vymova USA' : 'Vymova';
+
+/// Мова синтезу мовлення телефону (запасний голос, якщо нема запису).
+const String ttsLanguage = isUsa ? 'en-US' : 'en-GB';
+
+/// Папка зі звуками Kokoro: британські в assets/audio,
+/// американські в assets/audio_us (кожна потрапляє лише у своє видання).
+String audioAsset(String asset) => isUsa && asset.startsWith('assets/audio/')
+    ? 'assets/audio_us/${asset.substring('assets/audio/'.length)}'
+    : asset;

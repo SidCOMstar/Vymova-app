@@ -17,6 +17,7 @@ import 'sound_screen.dart';
 import 'talk_screen.dart';
 import 'themes.dart';
 import 'words.dart';
+import 'edition.dart';
 
 /// Головний екран: одна сторінка без прокрутки.
 class HomeScreen extends StatefulWidget {
@@ -162,7 +163,7 @@ class _HomeScreenState extends State<HomeScreen> {
           children: [
             Icon(brandIcon(context), color: theme.colorScheme.primary),
             const SizedBox(width: 8),
-            const Text('Vymova'),
+            Text(appName),
           ],
         ),
         actions: [
@@ -684,7 +685,7 @@ class _Menu extends StatelessWidget {
                 ),
                 const SizedBox(width: 10),
                 const Expanded(
-                  child: Text('Меню Vymova', style: TextStyle(fontSize: 26)),
+                  child: Text('Меню $appName', style: TextStyle(fontSize: 26)),
                 ),
               ],
             ),

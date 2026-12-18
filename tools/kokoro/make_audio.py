@@ -4,6 +4,9 @@
 Вручну:  python make_audio.py               -> усі слова й речення
          python make_audio.py --samples     -> приклади всіх британських голосів
          python make_audio.py --voice bm_george --speed 0.85
+         python make_audio.py --usa             -> американські голоси (Vymova USA),
+                                                   файли в audio_us/
+         python make_audio.py --usa --samples   -> приклади американських голосів
 
 Результат: папка audio/ з файлами w_<id>.ogg (слово), s_<id>.ogg (речення)
 p_<id>.ogg (фрази з розділу «Речення та діалоги», файл phrases.dart)
@@ -26,6 +29,12 @@ BRITISH_VOICES = [
     'bf_emma', 'bf_isabella', 'bf_alice', 'bf_lily',
     'bm_george', 'bm_lewis', 'bm_daniel', 'bm_fable',
 ]
+# Американські голоси Kokoro (lang_code 'a') для Vymova USA.
+AMERICAN_VOICES = [
+    'af_heart', 'af_bella', 'af_nicole', 'af_aoede', 'af_kore', 'af_sarah',
+    'am_michael', 'am_fenrir', 'am_puck', 'am_echo',
+]
+ALL_VOICES = BRITISH_VOICES + AMERICAN_VOICES
 
 # Якщо Kokoro вимовляє слово неправильно, тут можна задати вимову вручну
 # (фонеми Kokoro/misaki), наприклад: 'read': '[read](/ɹˈiːd/)'.
@@ -185,22 +194,31 @@ def main() -> None:
     ap = argparse.ArgumentParser()
     ap.add_argument('--words', type=Path, default=None,
                     help='шлях до words.dart (за замовчуванням шукає сам)')
-    ap.add_argument('--out', type=Path, default=HERE / 'audio')
-    ap.add_argument('--voice', default='bf_emma', choices=BRITISH_VOICES)
+    ap.add_argument('--usa', action='store_true',
+                    help='американська вимова для Vymova USA (папка audio_us)')
+    ap.add_argument('--out', type=Path, default=None)
+    ap.add_argument('--voice', default=None, choices=ALL_VOICES)
     ap.add_argument('--speed', type=float, default=0.9,
                     help='1.0 звичайна швидкість, 0.8 повільніше')
     ap.add_argument('--letters', type=Path, default=None,
                     help='шлях до letters.dart (за замовчуванням шукає сам)')
     ap.add_argument('--phrases', type=Path, default=None,
                     help='шлях до phrases.dart (за замовчуванням шукає сам)')
-    ap.add_argument('--partner-voice', default='bm_george',
-                    choices=BRITISH_VOICES,
+    ap.add_argument('--partner-voice', default=None,
+                    choices=ALL_VOICES,
                     help='голос співрозмовника в діалогах')
     ap.add_argument('--force', action='store_true',
                     help='перезаписати файли, які вже є (інакше пропускає їх)')
     ap.add_argument('--samples', action='store_true',
                     help='лише приклади всіх британських голосів')
     args = ap.parse_args()
+    voices = AMERICAN_VOICES if args.usa else BRITISH_VOICES
+    if args.out is None:
+        args.out = HERE / ('audio_us' if args.usa else 'audio')
+    if args.voice is None:
+        args.voice = 'af_heart' if args.usa else 'bf_emma'
+    if args.partner_voice is None:
+        args.partner_voice = 'am_michael' if args.usa else 'bm_george'
 
     words_file = find_file('words.dart', args.words)
     if words_file is None:
@@ -227,12 +245,12 @@ def main() -> None:
     print('Завантажую Kokoro (перший раз качає модель ~330 МБ)...')
     fix_espeak_path()
     from kokoro import KPipeline
-    pipeline = KPipeline(lang_code='b', repo_id='hexgrad/Kokoro-82M')
+    pipeline = KPipeline(lang_code='a' if args.usa else 'b', repo_id='hexgrad/Kokoro-82M')
 
     if args.samples:
-        out = HERE / 'samples'
+        out = HERE / ('samples_us' if args.usa else 'samples')
         _, word, sentence = words[0]
-        for voice in BRITISH_VOICES:
+        for voice in voices:
             save(out / f'{voice}.ogg',
                  np.concatenate([speak(pipeline, word + '.', voice, args.speed),
                                  np.zeros(RATE // 2, dtype=np.float32),

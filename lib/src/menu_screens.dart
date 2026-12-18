@@ -8,6 +8,7 @@ import 'phrases.dart' show allTalks;
 import 'search.dart';
 import 'themes.dart';
 import 'words.dart';
+import 'edition.dart';
 
 /// Нагорода-можливість за повністю вивчену групу.
 const rewards = {
@@ -969,7 +970,7 @@ const rewards = {
   ),
 };
 
-const appVersion = '0.39';
+const appVersion = '0.45';
 
 List<Word> get allWords => [for (final g in groups) ...g.words];
 
@@ -1173,12 +1174,16 @@ class _SettingsScreenState extends State<SettingsScreen> {
           ),
           SwitchListTile(
             title: const Text('Перевірка вимови'),
-            subtitle: const Text(
-              'Після запису показує, що почув розпізнавач (офлайн). '
-              'Це підказка: зараховуєш слово ти. Еталони озвучені з '
-              'британським акцентом, а розпізнавач навчений на '
-              'американській англійській, тому британські голосні '
-              'інколи чує неточно.',
+            subtitle: Text(
+              isUsa
+                  ? 'Після запису показує, що почув розпізнавач (офлайн). '
+                      'Це підказка: зараховуєш слово ти. Еталони й '
+                      'розпізнавач — американська англійська.'
+                  : 'Після запису показує, що почув розпізнавач (офлайн). '
+                      'Це підказка: зараховуєш слово ти. Еталони озвучені з '
+                      'британським акцентом, а розпізнавач навчений на '
+                      'американській англійській, тому британські голосні '
+                      'інколи чує неточно.',
             ),
             value: p.checkPronunciation,
             onChanged: (v) async {
@@ -1625,12 +1630,13 @@ void showAbout(BuildContext context) {
   showDialog<void>(
     context: context,
     builder: (context) => AlertDialog(
-      title: const Text('Vymova'),
-      content: const Text(
+      title: Text(appName),
+      content: Text(
         'Версія $appVersion (прототип).\n\n'
         'Безкоштовно, без реклами, працює без інтернету. '
         'Відкритий код (GPL-3.0).\n\n'
-        'Еталонні голоси: Kokoro (британська вимова).',
+        'Еталонні голоси: Kokoro '
+        '(${isUsa ? 'американська' : 'британська'} вимова).',
       ),
       actions: [
         TextButton(

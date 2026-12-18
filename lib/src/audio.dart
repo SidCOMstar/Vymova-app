@@ -6,10 +6,11 @@ import 'package:just_audio/just_audio.dart';
 import 'package:path_provider/path_provider.dart';
 import 'package:record/record.dart';
 
+import 'edition.dart';
 import 'pronunciation.dart';
 
 /// Еталон (вбудований запис Kokoro, а якщо його нема, синтез мовлення
-/// телефону en-GB), запис голосу і програвання.
+/// телефону en-GB / en-US), запис голосу і програвання.
 ///
 /// Записи живуть лише в тимчасовій папці: файл стирається при переході
 /// до наступного слова, а вся папка очищується при старті й закритті.
@@ -29,7 +30,7 @@ class AudioService {
     _dir = Directory('${(await getTemporaryDirectory()).path}/recordings');
     await clearAll();
     await _dir!.create(recursive: true);
-    await _tts.setLanguage('en-GB');
+    await _tts.setLanguage(ttsLanguage);
     await _tts.setSpeechRate(0.4);
     await _tts.awaitSpeakCompletion(true);
     // Модель вантажиться у фоні, щоб перше слово не чекало.
@@ -57,6 +58,7 @@ class AudioService {
       _speak(_interrupt(), text, asset);
 
   Future<void> _speak(int gen, String text, String? asset) async {
+    if (asset != null) asset = audioAsset(asset);
     await _player.stop();
     await _tts.stop();
     if (gen != _gen) return;

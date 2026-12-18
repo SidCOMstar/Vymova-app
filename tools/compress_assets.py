@@ -18,6 +18,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 AUDIO = ROOT / 'assets' / 'audio'
+AUDIO_US = ROOT / 'assets' / 'audio_us'
 IMAGES = ROOT / 'assets' / 'images'
 BITRATE = '24k'
 WEBP_QUALITY = '80'
@@ -48,7 +49,8 @@ def to_webp(path: Path) -> None:
 
 
 def main() -> int:
-    audio = [p for p in sorted(AUDIO.glob('*.ogg')) if is_vorbis(p)]
+    audio = [p for p in sorted(AUDIO.glob('*.ogg')) + sorted(AUDIO_US.glob('*.ogg'))
+             if is_vorbis(p)]
     images = sorted(p for p in IMAGES.iterdir()
                     if p.suffix.lower() in ('.jpg', '.jpeg', '.png'))
     print(f'Звуків у Vorbis: {len(audio)}, картинок jpg/png: {len(images)}')
