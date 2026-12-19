@@ -163,7 +163,9 @@ class _HomeScreenState extends State<HomeScreen> {
           children: [
             Icon(brandIcon(context), color: theme.colorScheme.primary),
             const SizedBox(width: 8),
-            Text(appName),
+            Flexible(
+              child: FittedBox(fit: BoxFit.scaleDown, child: Text(appName)),
+            ),
           ],
         ),
         actions: [

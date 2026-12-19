@@ -7,13 +7,21 @@
 /// tools/kokoro/make_audio.py читає цей файл сам.
 library;
 
+import 'edition.dart';
+import 'us_english.dart';
+
 /// Одне речення тексту з перекладом.
 class ReadLine {
-  const ReadLine(this.id, this.en, this.uk);
+  const ReadLine(this.id, this._en, this._uk);
 
   final String id;
-  final String en;
-  final String uk;
+  final String _en;
+  final String _uk;
+
+  /// У Vymova USA — американський варіант, якщо він інший.
+  (String, String)? get _us => isUsa ? usReadLines[id] : null;
+  String get en => _us?.$1 ?? _en;
+  String get uk => _us?.$2 ?? _uk;
 }
 
 /// Питання на розуміння тексту.

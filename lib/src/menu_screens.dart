@@ -970,7 +970,7 @@ const rewards = {
   ),
 };
 
-const appVersion = '0.45.1';
+const appVersion = '0.46';
 
 List<Word> get allWords => [for (final g in groups) ...g.words];
 

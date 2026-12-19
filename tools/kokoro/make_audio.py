@@ -106,6 +106,35 @@ def load_glossary(dart_file: Path) -> list[str]:
     return [m[1].replace("\\'", "'") for m in _GLOSS.finditer(text)]
 
 
+_US_STR = r"(null|'(?:[^'\\]|\\.)*')"
+
+
+def load_us(dart_file: Path) -> dict[str, dict[str, str]]:
+    """Американські варіанти з lib/src/us_english.dart (для --usa):
+    {'w': {id: слово}, 's': {id: речення слова}, 'p': {id: репліка},
+     'r': {id: речення тексту}, 'g': {британське слово: американське}}."""
+    text = dart_file.read_text(encoding='utf-8')
+    val = lambda v: None if v == 'null' else v[1:-1].replace("\\'", "'").replace('\\$', '$')
+    out = {k: {} for k in 'wsprg'}
+    sections = re.split(r'^const (\w+) = ', text, flags=re.M)
+    for name, body in zip(sections[1::2], sections[2::2]):
+        for m in re.finditer(r"^  '((?:[^'\\]|\\.)*)': \((.*)\),$", body, re.M):
+            key = m[1].replace("\\'", "'")
+            vals = [val(v) for v in re.findall(_US_STR, m[2])]
+            if name == 'usWords':
+                if vals[0]:
+                    out['w'][key] = vals[0]
+                if vals[3]:
+                    out['s'][key] = vals[3]
+            elif name == 'usSays':
+                out['p'][key] = vals[0]
+            elif name == 'usReadLines':
+                out['r'][key] = vals[0]
+            elif name == 'usGloss' and vals[0]:
+                out['g'][key] = vals[0]
+    return out
+
+
 def gloss_file(word: str) -> str:
     """Як glossAsset у reading.dart: g_wi-fi.ogg."""
     return 'g_' + re.sub('[^a-z0-9-]', '_', word.lower()) + '.ogg'
@@ -209,6 +238,9 @@ def main() -> None:
                     help='голос співрозмовника в діалогах')
     ap.add_argument('--force', action='store_true',
                     help='перезаписати файли, які вже є (інакше пропускає їх)')
+    ap.add_argument('--redo', type=Path, default=None,
+                    help='файл зі списком звуків, які треба переозвучити, '
+                         'якщо вони старші за us_english.dart')
     ap.add_argument('--samples', action='store_true',
                     help='лише приклади всіх британських голосів')
     args = ap.parse_args()
@@ -241,6 +273,32 @@ def main() -> None:
     gloss_words = load_glossary(gloss_src) if gloss_src else []
     if read_file is None or gloss_src is None:
         print('Увага: не знайшов reading_texts.dart / reading.dart, читання пропускаю.')
+
+    if args.usa:
+        us_file = find_file('us_english.dart', None)
+        if us_file is None:
+            sys.exit('Не знайшов us_english.dart. Поклади його поруч зі скриптом.')
+        us = load_us(us_file)
+        words = [(wid, us['w'].get(wid, w), us['s'].get(wid, s))
+                 for wid, w, s in words]
+        phrases = [(pid, us['p'].get(pid, t), partner)
+                   for pid, t, partner in phrases]
+        read_lines = [(lid, us['r'].get(lid, t)) for lid, t in read_lines]
+        gloss_text = us['g']
+        redo = args.redo if args.redo is None or args.redo.is_absolute() else HERE / args.redo
+        if redo is not None and redo.exists():
+            fresh = us_file.stat().st_mtime
+            n = 0
+            for name in redo.read_text(encoding='utf-8').split():
+                f = args.out / name
+                if f.exists() and f.stat().st_mtime < fresh:
+                    f.unlink()
+                    n += 1
+            if n:
+                print(f'Переозвучу {n} файлів з американськими словами.')
+        print(f"Американські заміни: {sum(len(v) for v in us.values())}")
+    else:
+        gloss_text = {}
 
     print('Завантажую Kokoro (перший раз качає модель ~330 МБ)...')
     fix_espeak_path()
@@ -280,8 +338,9 @@ def main() -> None:
     for lid, text in read_lines:
         jobs.append((args.out / f'r_{lid}.ogg', text, args.voice))
     for word in gloss_words:
+        said = gloss_text.get(word, word)
         jobs.append((args.out / gloss_file(word),
-                     OVERRIDES.get(word.lower(), word + '.'), args.voice))
+                     OVERRIDES.get(said.lower(), said + '.'), args.voice))
     todo = [job for job in jobs if args.force or not job[0].exists()]
     print(f'Файлів усього {len(jobs)}, треба озвучити {len(todo)}.')
     for i, (path, text, voice) in enumerate(todo, 1):

@@ -21,7 +21,7 @@ void main() {
       for (final w in minPairWords) minPairAsset(w),
       for (final t in readTexts)
         for (final l in t.lines) readLineAsset(l.id),
-      for (final g in readingGlossary) glossAsset(g.en),
+      for (final g in readingGlossary) glossAsset(g.key),
     ].where((f) => !File(f).existsSync()).toList();
     expect(missing, isEmpty);
   });

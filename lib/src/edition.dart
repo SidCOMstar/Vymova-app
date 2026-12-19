@@ -5,7 +5,9 @@ import 'package:flutter/services.dart' show appFlavor;
 ///   flutter build apk --flavor usa   → Vymova USA (американська вимова)
 /// Код, слова й картинки спільні; різні лише звуки, назва, іконка
 /// та американські заміни слів.
-const bool isUsa = appFlavor == 'usa';
+/// VYMOVA_USA — щоб перевірити видання USA тестами:
+/// flutter test --dart-define=VYMOVA_USA=true
+const bool isUsa = appFlavor == 'usa' || bool.fromEnvironment('VYMOVA_USA');
 
 /// Назва застосунку, як її бачить користувач.
 const String appName = isUsa ? 'Vymova USA' : 'Vymova';

@@ -5,12 +5,20 @@
 /// (partner: true) озвучує чоловічий голос, усе інше голос bf_emma.
 library;
 
+import 'edition.dart';
+import 'us_english.dart';
+
 class Say {
-  const Say(this.id, this.en, this.uk, {this.partner = false});
+  const Say(this.id, this._en, this._uk, {this.partner = false});
 
   final String id;
-  final String en;
-  final String uk;
+  final String _en;
+  final String _uk;
+
+  /// У Vymova USA — американський варіант, якщо він інший.
+  (String, String)? get _us => isUsa ? usSays[id] : null;
+  String get en => _us?.$1 ?? _en;
+  String get uk => _us?.$2 ?? _uk;
 
   /// Репліка співрозмовника в діалозі (за замовчуванням говориш ти).
   final bool partner;
