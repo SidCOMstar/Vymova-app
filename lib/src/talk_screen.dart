@@ -193,10 +193,13 @@ class _TalkScreenState extends State<TalkScreen> with StudyTime<TalkScreen> {
     WidgetsBinding.instance.addPostFrameCallback((_) => _runLine());
   }
 
-  /// Застосунок згорнули: вправу зупиняємо, після повернення
-  /// користувач сам натисне кнопку.
+  /// Застосунок згорнули: вправу зупиняємо. Після повернення репліку
+  /// співрозмовника програємо знову, а свою користувач почне кнопкою.
   void _onHidden() {
-    if (!widget.audio.hidden.value) return;
+    if (!widget.audio.hidden.value) {
+      if (_phase == _Phase.idle && !_mine(_line)) _runLine();
+      return;
+    }
     if (_phase == _Phase.idle || _phase == _Phase.review) return;
     _cancelCycle();
     _setPhase(_Phase.idle);
@@ -346,6 +349,11 @@ class _TalkScreenState extends State<TalkScreen> with StudyTime<TalkScreen> {
       case _Phase.idle:
       case _Phase.reference:
       case _Phase.getReady:
+        // Репліку співрозмовника не записуємо: її програємо знову.
+        if (!_mine(_line)) {
+          await _runLine();
+          return;
+        }
         await _cancelCycle();
         await _record(_cycle);
       case _Phase.review:
