@@ -193,6 +193,34 @@ RULES = [
     (r"\bthe holiday\b(?! policy)", "the vacation"),
 ]
 
+# Британські міста → американські (англійською і в перекладі).
+PLACES = [
+    (r"\bLondon\b", "New York", [("Лондонський", "Нью-Йоркський"),
+        ("Лондоні", "Нью-Йорку"), ("Лондона", "Нью-Йорка"), ("Лондон", "Нью-Йорк")]),
+    (r"\bEdinburgh\b", "Austin", [("Единбурзі", "Остіні"), ("Единбург", "Остін")]),
+    (r"\bOxford\b", "Boston", [("Оксфорда", "Бостона"), ("Оксфорд", "Бостон")]),
+    (r"\bLiverpool\b", "Nashville", [("Ліверпуля", "Нешвілла")]),
+    (r"\bManchester\b", "Chicago", [("Манчестер", "Чикаго")]),
+    (r"\bBrighton\b", "San Diego", [("Брайтоні", "Сан-Дієго")]),
+    (r"\bBoxing Day sales\b", "Black Friday sales",
+     [("розпродажах 26 грудня", "розпродажах Чорної п'ятниці"),
+      ("розпродажів 26 грудня", "розпродажів Чорної п'ятниці"),
+      ("Розпродажі 26 грудня", "Розпродажі Чорної п'ятниці")]),
+    (r"\bonly the UK\b", "only the US", [("лише Велика Британія", "лише США")]),
+    (r"\btwo-nil\b", "two to nothing", []),
+    (r"\bwith a pinch of salt\b", "with a grain of salt", []),
+]
+
+
+def _places(en, uk):
+    for pat, rep, uks in PLACES:
+        if re.search(pat, en):
+            en = re.sub(pat, rep, en)
+            for a, b in uks:
+                uk = uk.replace(a, b)
+    return en, uk
+
+
 ILL = [(r"\bis ill\b", "is sick"), (r"\bfeel ill\b", "feel sick"),
 ]
 
@@ -249,6 +277,45 @@ def manual():
     return out
 
 
+def load_tips():
+    """Підказки з words.dart: назва константи → текст."""
+    t = (SRC / 'words.dart').read_text(encoding='utf-8')
+    out = {}
+    for m in re.finditer(r"^const (_\w+) =\s*((?:'(?:[^'\\]|\\.)*'\s*)+);", t, re.M):
+        out[m[1]] = _u(''.join(re.findall(r"'((?:[^'\\]|\\.)*)'", m[2])))
+    return out
+
+
+def _ipa_generic(seg):
+    seg = seg.replace('əʊ', 'oʊ').replace('ɒ', 'ɑː').replace('ɑːː', 'ɑː')
+    seg = seg.replace('eə', 'er').replace('ʊə', 'ʊr').replace('ɜː', 'ɝː')
+    return re.sub('(?<!a)ɪə', 'ɪr', seg)
+
+
+def us_tip(name, text, manual_tips, us_ipa):
+    if name in manual_tips:
+        return manual_tips[name]
+    text = fix_spelling(text)
+    head = re.match(r"[A-Za-z']+", text)
+    first = [True]
+
+    def sub(m):
+        seg = m.group(1)
+        between = text[head.end():m.start()] if head else 'x'
+        if first[0] and head and not re.search('[A-Za-z]', between):
+            first[0] = False
+            us = us_ipa._word(head.group(0))
+            if us and len(seg.split()) == 1:
+                return '/' + us + '/'
+        first[0] = False
+        return '/' + _ipa_generic(seg) + '/'
+    out = re.sub(r"(?<![A-Za-z])/([^/\s][^/]*)/", sub, text)
+    out = out.replace('у британській вимові', 'в американській вимові')
+    if re.search('британ|Британ', out):
+        print(f'УВАГА підказка {name}: {out}')
+    return out
+
+
 def dart(s):
     return "'" + s.replace('\\', '\\\\').replace("'", "\\'").replace('$', '\\$') + "'"
 
@@ -262,9 +329,11 @@ def main():
     changed_audio = []
     for w in words:
         en = man.get((w['id'], 'en'), to_us(w['en']))
-        s = man.get((w['id'], 's'), to_us(w['s']))
+        s0, suk0 = _places(to_us(w['s']), w['suk'])
+        en = _places(en, '')[0] if (w['id'], 'en') not in man else en
+        s = man.get((w['id'], 's'), s0)
         uk = man.get((w['id'], 'uk'), w['uk'])
-        suk = man.get((w['id'], 'suk'), uk_to_us(w['suk'], w['s'], s))
+        suk = man.get((w['id'], 'suk'), uk_to_us(suk0, w['s'], s))
         ipa = man.get((w['id'], 'ipa')) or us_ipa.ipa(en, w['ipa'])
         w_out.append((w['id'], en if en != w['en'] else None, ipa,
                       uk if uk != w['uk'] else None,
@@ -282,16 +351,18 @@ def main():
             if diff:
                 print(f"S {w['id']}: {w['s']}\n   -> {s}")
     for p in says:
-        en = man.get((p['id'], 'en'), to_us(p['en']))
-        uk = man.get((p['id'], 'uk'), uk_to_us(p['uk'], p['en'], en))
+        en0, uk0 = _places(to_us(p['en']), p['uk'])
+        en = man.get((p['id'], 'en'), en0)
+        uk = man.get((p['id'], 'uk'), uk_to_us(uk0, p['en'], en))
         if en != p['en'] or uk != p['uk']:
             s_out.append((p['id'], en, uk))
             changed_audio.append(f"p_{p['id']}.ogg")
             if diff:
                 print(f"P {p['id']}: {p['en']}\n   -> {en}")
     for l in lines:
-        en = man.get((l['id'], 'en'), to_us(l['en']))
-        uk = man.get((l['id'], 'uk'), uk_to_us(l['uk'], l['en'], en))
+        en0, uk0 = _places(to_us(l['en']), l['uk'])
+        en = man.get((l['id'], 'en'), en0)
+        uk = man.get((l['id'], 'uk'), uk_to_us(uk0, l['en'], en))
         if en != l['en'] or uk != l['uk']:
             l_out.append((l['id'], en, uk))
             changed_audio.append(f"r_{l['id']}.ogg")
@@ -304,6 +375,18 @@ def main():
     if diff:
         print(len(changed_audio), 'audio files change')
         return
+
+    manual_tips = {}
+    for line in (HERE / 'tips.tsv').read_text(encoding='utf-8').splitlines():
+        if line and not line.startswith('#'):
+            k, _, v = line.partition('\t')
+            manual_tips[k] = v
+    tips = load_tips()
+    t_out = []
+    for name, text in tips.items():
+        us = us_tip(name, text, manual_tips, us_ipa)
+        if us != text:
+            t_out.append((text, us))
 
     o = ['// Згенеровано tools/usa/build_us.py — вручну не редагувати.',
          '// Американські варіанти для Vymova USA (лише те, що відрізняється,',
@@ -324,6 +407,9 @@ def main():
           'const usGloss = <String, (String?, String)>{']
     o += [f"  {dart(k)}: ({'null' if e is None else dart(e)}, {dart(i)}),"
           for k, e, i in g_out]
+    o += ['};', '', '/// британська підказка вимови → американська ("" — не показувати).',
+          'const usTips = <String, String>{']
+    o += [f'  {dart(k)}: {dart(v)},' for k, v in t_out]
     o += ['};', '']
     (SRC / 'us_english.dart').write_text('\n'.join(o), encoding='utf-8')
     (HERE / 'changed_audio.txt').write_text('\n'.join(changed_audio) + '\n',

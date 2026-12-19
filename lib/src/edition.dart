@@ -20,3 +20,10 @@ const String ttsLanguage = isUsa ? 'en-US' : 'en-GB';
 String audioAsset(String asset) => isUsa && asset.startsWith('assets/audio/')
     ? 'assets/audio_us/${asset.substring('assets/audio/'.length)}'
     : asset;
+
+/// Текст українською для Vymova USA: «британські» → «американські».
+String usText(String uk) => uk
+    .replaceAll('по-британськи', 'по-американськи')
+    .replaceAll('британці', 'американці')
+    .replaceAll('британськ', 'американськ')
+    .replaceAll('Британ', 'Америк');

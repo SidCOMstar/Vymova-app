@@ -17,8 +17,10 @@ class Word {
     this._uk,
     this._sentence,
     this._sentenceUk, {
-    this.tip,
-  });
+    String? tip,
+    // Іменований параметр не може бути приватним (this._tip).
+    // ignore: prefer_initializing_formals
+  }) : _tip = tip;
 
   final String id;
   final String _en;
@@ -36,22 +38,33 @@ class Word {
   String get sentence => _us?.$4 ?? _sentence;
   String get sentenceUk => _us?.$5 ?? _sentenceUk;
 
+  final String? _tip;
+
   /// Підказка українською для звуку, з яким українці часто помиляються.
-  final String? tip;
+  /// У Vymova USA — американський варіант (порожній — підказки нема).
+  String? get tip {
+    final t = _tip;
+    if (!isUsa || t == null) return t;
+    final us = usTips[t];
+    if (us == null) return t;
+    return us.isEmpty ? null : us;
+  }
 }
 
 class WordGroup {
   const WordGroup(
     this.id,
-    this.title,
+    this._title,
     this.words, {
     this.level = '0',
     this.part = 1,
   });
 
   final String id;
-  final String title;
+  final String _title;
   final List<Word> words;
+
+  String get title => isUsa ? (_usGroupTitles[id] ?? _title) : _title;
 
   /// Id рівня з [levels].
   final String level;
@@ -59,6 +72,9 @@ class WordGroup {
   /// Частина рівня: рівень росте частинами по 16 груп (112 слів).
   final int part;
 }
+
+/// Назви груп, інші у Vymova USA.
+const _usGroupTitles = {'parliament': 'Конгрес'};
 
 class Level {
   const Level(this.id, this.title, this.about);
