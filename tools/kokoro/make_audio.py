@@ -4,6 +4,9 @@
 Вручну:  python make_audio.py               -> усі слова й речення
          python make_audio.py --samples     -> приклади всіх британських голосів
          python make_audio.py --voice bm_george --speed 0.85
+         python make_audio.py --usa             -> американські голоси (Vymova USA),
+                                                   файли в audio_us/
+         python make_audio.py --usa --samples   -> приклади американських голосів
 
 Результат: папка audio/ з файлами w_<id>.ogg (слово), s_<id>.ogg (речення)
 p_<id>.ogg (фрази з розділу «Речення та діалоги», файл phrases.dart)
@@ -26,6 +29,12 @@ BRITISH_VOICES = [
     'bf_emma', 'bf_isabella', 'bf_alice', 'bf_lily',
     'bm_george', 'bm_lewis', 'bm_daniel', 'bm_fable',
 ]
+# Американські голоси Kokoro (lang_code 'a') для Vymova USA.
+AMERICAN_VOICES = [
+    'af_heart', 'af_bella', 'af_nicole', 'af_aoede', 'af_kore', 'af_sarah',
+    'am_michael', 'am_fenrir', 'am_puck', 'am_echo',
+]
+ALL_VOICES = BRITISH_VOICES + AMERICAN_VOICES
 
 # Якщо Kokoro вимовляє слово неправильно, тут можна задати вимову вручну
 # (фонеми Kokoro/misaki), наприклад: 'read': '[read](/ɹˈiːd/)'.
@@ -95,6 +104,35 @@ def load_glossary(dart_file: Path) -> list[str]:
     """Слова словничка читання (lib/src/reading.dart)."""
     text = dart_file.read_text(encoding='utf-8')
     return [m[1].replace("\\'", "'") for m in _GLOSS.finditer(text)]
+
+
+_US_STR = r"(null|'(?:[^'\\]|\\.)*')"
+
+
+def load_us(dart_file: Path) -> dict[str, dict[str, str]]:
+    """Американські варіанти з lib/src/us_english.dart (для --usa):
+    {'w': {id: слово}, 's': {id: речення слова}, 'p': {id: репліка},
+     'r': {id: речення тексту}, 'g': {британське слово: американське}}."""
+    text = dart_file.read_text(encoding='utf-8')
+    val = lambda v: None if v == 'null' else v[1:-1].replace("\\'", "'").replace('\\$', '$')
+    out = {k: {} for k in 'wsprg'}
+    sections = re.split(r'^const (\w+) = ', text, flags=re.M)
+    for name, body in zip(sections[1::2], sections[2::2]):
+        for m in re.finditer(r"^  '((?:[^'\\]|\\.)*)': \((.*)\),$", body, re.M):
+            key = m[1].replace("\\'", "'")
+            vals = [val(v) for v in re.findall(_US_STR, m[2])]
+            if name == 'usWords':
+                if vals[0]:
+                    out['w'][key] = vals[0]
+                if vals[3]:
+                    out['s'][key] = vals[3]
+            elif name == 'usSays':
+                out['p'][key] = vals[0]
+            elif name == 'usReadLines':
+                out['r'][key] = vals[0]
+            elif name == 'usGloss' and vals[0]:
+                out['g'][key] = vals[0]
+    return out
 
 
 def gloss_file(word: str) -> str:
@@ -185,22 +223,34 @@ def main() -> None:
     ap = argparse.ArgumentParser()
     ap.add_argument('--words', type=Path, default=None,
                     help='шлях до words.dart (за замовчуванням шукає сам)')
-    ap.add_argument('--out', type=Path, default=HERE / 'audio')
-    ap.add_argument('--voice', default='bf_emma', choices=BRITISH_VOICES)
+    ap.add_argument('--usa', action='store_true',
+                    help='американська вимова для Vymova USA (папка audio_us)')
+    ap.add_argument('--out', type=Path, default=None)
+    ap.add_argument('--voice', default=None, choices=ALL_VOICES)
     ap.add_argument('--speed', type=float, default=0.9,
                     help='1.0 звичайна швидкість, 0.8 повільніше')
     ap.add_argument('--letters', type=Path, default=None,
                     help='шлях до letters.dart (за замовчуванням шукає сам)')
     ap.add_argument('--phrases', type=Path, default=None,
                     help='шлях до phrases.dart (за замовчуванням шукає сам)')
-    ap.add_argument('--partner-voice', default='bm_george',
-                    choices=BRITISH_VOICES,
+    ap.add_argument('--partner-voice', default=None,
+                    choices=ALL_VOICES,
                     help='голос співрозмовника в діалогах')
     ap.add_argument('--force', action='store_true',
                     help='перезаписати файли, які вже є (інакше пропускає їх)')
+    ap.add_argument('--redo', type=Path, default=None,
+                    help='файл зі списком звуків, які треба переозвучити, '
+                         'якщо вони старші за us_english.dart')
     ap.add_argument('--samples', action='store_true',
                     help='лише приклади всіх британських голосів')
     args = ap.parse_args()
+    voices = AMERICAN_VOICES if args.usa else BRITISH_VOICES
+    if args.out is None:
+        args.out = HERE / ('audio_us' if args.usa else 'audio')
+    if args.voice is None:
+        args.voice = 'af_heart' if args.usa else 'bf_emma'
+    if args.partner_voice is None:
+        args.partner_voice = 'am_michael' if args.usa else 'bm_george'
 
     words_file = find_file('words.dart', args.words)
     if words_file is None:
@@ -224,15 +274,45 @@ def main() -> None:
     if read_file is None or gloss_src is None:
         print('Увага: не знайшов reading_texts.dart / reading.dart, читання пропускаю.')
 
+    if args.usa:
+        us_file = find_file('us_english.dart', None)
+        if us_file is None:
+            sys.exit('Не знайшов us_english.dart. Поклади його поруч зі скриптом.')
+        us = load_us(us_file)
+        words = [(wid, us['w'].get(wid, w), us['s'].get(wid, s))
+                 for wid, w, s in words]
+        phrases = [(pid, us['p'].get(pid, t), partner)
+                   for pid, t, partner in phrases]
+        read_lines = [(lid, us['r'].get(lid, t)) for lid, t in read_lines]
+        gloss_text = us['g']
+        redo = args.redo if args.redo is None or args.redo.is_absolute() else HERE / args.redo
+        if redo is not None and redo.exists():
+            fresh = us_file.stat().st_mtime
+            n = 0
+            for name in redo.read_text(encoding='utf-8').split():
+                f = args.out / name
+                if f.exists() and f.stat().st_mtime < fresh:
+                    f.unlink()
+                    n += 1
+            if n:
+                print(f'Переозвучу {n} файлів з американськими словами.')
+        print(f"Американські заміни: {sum(len(v) for v in us.values())}")
+    else:
+        gloss_text = {}
+
     print('Завантажую Kokoro (перший раз качає модель ~330 МБ)...')
     fix_espeak_path()
     from kokoro import KPipeline
-    pipeline = KPipeline(lang_code='b', repo_id='hexgrad/Kokoro-82M')
+    import torch
+    device = 'cuda' if torch.cuda.is_available() else 'cpu'
+    print('Рахую на:', torch.cuda.get_device_name(0) if device == 'cuda'
+          else 'процесорі (для відеокарти запусти gpu.bat)')
+    pipeline = KPipeline(lang_code='a' if args.usa else 'b', device=device, repo_id='hexgrad/Kokoro-82M')
 
     if args.samples:
-        out = HERE / 'samples'
+        out = HERE / ('samples_us' if args.usa else 'samples')
         _, word, sentence = words[0]
-        for voice in BRITISH_VOICES:
+        for voice in voices:
             save(out / f'{voice}.ogg',
                  np.concatenate([speak(pipeline, word + '.', voice, args.speed),
                                  np.zeros(RATE // 2, dtype=np.float32),
@@ -258,8 +338,9 @@ def main() -> None:
     for lid, text in read_lines:
         jobs.append((args.out / f'r_{lid}.ogg', text, args.voice))
     for word in gloss_words:
+        said = gloss_text.get(word, word)
         jobs.append((args.out / gloss_file(word),
-                     OVERRIDES.get(word.lower(), word + '.'), args.voice))
+                     OVERRIDES.get(said.lower(), said + '.'), args.voice))
     todo = [job for job in jobs if args.force or not job[0].exists()]
     print(f'Файлів усього {len(jobs)}, треба озвучити {len(todo)}.')
     for i, (path, text, voice) in enumerate(todo, 1):

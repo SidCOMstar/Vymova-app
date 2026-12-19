@@ -1,7 +1,7 @@
 name: repeat
 description: "Vymova — offline English learning with pronunciation practice."
 publish_to: 'none'
-version: 0.44.0+57
+version: 0.48.1+63
 
 environment:
   sdk: ^3.14.3
@@ -26,6 +26,10 @@ dev_dependencies:
 flutter:
   uses-material-design: true
   assets:
-    - assets/audio/
+    # Британські звуки — лише у Vymova (uk), американські — лише у Vymova USA.
+    - path: assets/audio/
+      flavors: [uk]
+    - path: assets/audio_us/
+      flavors: [usa]
     - assets/images/
     - assets/asr/

@@ -260,11 +260,21 @@ class _LevelTestScreenState extends State<LevelTestScreen>
   @override
   void initState() {
     super.initState();
+    widget.audio.hidden.addListener(_onHidden);
     widget.audio.pronunciation.warmUp();
+  }
+
+  /// Застосунок згорнули: зупиняємо підказку чи запис.
+  void _onHidden() {
+    if (!widget.audio.hidden.value) return;
+    if (_phase != _Phase.hint && _phase != _Phase.recording) return;
+    _cancel();
+    _set(_Phase.idle);
   }
 
   @override
   void dispose() {
+    widget.audio.hidden.removeListener(_onHidden);
     _cancel();
     widget.audio.deleteLast();
     super.dispose();

@@ -1,40 +1,70 @@
 /// Слова Vymova за рівнями: 0 (перші слова), A1, A2, B1 і B2. Британська вимова (IPA).
 ///
 /// Озвучка: tools/kokoro/run.bat сам читає цей файл і озвучує нові слова.
+///
+/// У Vymova USA слово, речення й транскрипція беруться з us_english.dart
+/// (згенеровано tools/usa/build_us.py), якщо там вони інші.
+library;
+
+import 'edition.dart';
+import 'us_english.dart';
+
 class Word {
   const Word(
     this.id,
-    this.en,
-    this.ipa,
-    this.uk,
-    this.sentence,
-    this.sentenceUk, {
-    this.tip,
-  });
+    this._en,
+    this._ipa,
+    this._uk,
+    this._sentence,
+    this._sentenceUk, {
+    String? tip,
+    // Іменований параметр не може бути приватним (this._tip).
+    // ignore: prefer_initializing_formals
+  }) : _tip = tip;
 
   final String id;
-  final String en;
-  final String ipa;
-  final String uk;
-  final String sentence;
-  final String sentenceUk;
+  final String _en;
+  final String _ipa;
+  final String _uk;
+  final String _sentence;
+  final String _sentenceUk;
+
+  (String?, String, String?, String?, String?)? get _us =>
+      isUsa ? usWords[id] : null;
+
+  String get en => _us?.$1 ?? _en;
+  String get ipa => _us?.$2 ?? _ipa;
+  String get uk => _us?.$3 ?? _uk;
+  String get sentence => _us?.$4 ?? _sentence;
+  String get sentenceUk => _us?.$5 ?? _sentenceUk;
+
+  final String? _tip;
 
   /// Підказка українською для звуку, з яким українці часто помиляються.
-  final String? tip;
+  /// У Vymova USA — американський варіант (порожній — підказки нема).
+  String? get tip {
+    final t = _tip;
+    if (!isUsa || t == null) return t;
+    final us = usTips[t];
+    if (us == null) return t;
+    return us.isEmpty ? null : us;
+  }
 }
 
 class WordGroup {
   const WordGroup(
     this.id,
-    this.title,
+    this._title,
     this.words, {
     this.level = '0',
     this.part = 1,
   });
 
   final String id;
-  final String title;
+  final String _title;
   final List<Word> words;
+
+  String get title => isUsa ? (_usGroupTitles[id] ?? _title) : _title;
 
   /// Id рівня з [levels].
   final String level;
@@ -42,6 +72,9 @@ class WordGroup {
   /// Частина рівня: рівень росте частинами по 16 груп (112 слів).
   final int part;
 }
+
+/// Назви груп, інші у Vymova USA.
+const _usGroupTitles = {'parliament': 'Конгрес'};
 
 class Level {
   const Level(this.id, this.title, this.about);

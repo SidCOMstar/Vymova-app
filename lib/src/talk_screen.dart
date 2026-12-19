@@ -189,7 +189,20 @@ class _TalkScreenState extends State<TalkScreen> with StudyTime<TalkScreen> {
   @override
   void initState() {
     super.initState();
+    widget.audio.hidden.addListener(_onHidden);
     WidgetsBinding.instance.addPostFrameCallback((_) => _runLine());
+  }
+
+  /// Застосунок згорнули: вправу зупиняємо. Після повернення репліку
+  /// співрозмовника програємо знову, а свою користувач почне кнопкою.
+  void _onHidden() {
+    if (!widget.audio.hidden.value) {
+      if (_phase == _Phase.idle && !_mine(_line)) _runLine();
+      return;
+    }
+    if (_phase == _Phase.idle || _phase == _Phase.review) return;
+    _cancelCycle();
+    _setPhase(_Phase.idle);
   }
 
   bool _alive(int cycle) => mounted && cycle == _cycle;
@@ -336,6 +349,11 @@ class _TalkScreenState extends State<TalkScreen> with StudyTime<TalkScreen> {
       case _Phase.idle:
       case _Phase.reference:
       case _Phase.getReady:
+        // Репліку співрозмовника не записуємо: її програємо знову.
+        if (!_mine(_line)) {
+          await _runLine();
+          return;
+        }
         await _cancelCycle();
         await _record(_cycle);
       case _Phase.review:
@@ -406,6 +424,7 @@ class _TalkScreenState extends State<TalkScreen> with StudyTime<TalkScreen> {
 
   @override
   void dispose() {
+    widget.audio.hidden.removeListener(_onHidden);
     _cancelCycle();
     widget.audio.deleteLast();
     _scroll.dispose();

@@ -4,17 +4,25 @@
 /// files → file, added → add, using → use.
 library;
 
+import 'edition.dart';
+import 'us_english.dart';
 import 'words.dart';
 
 export 'reading_texts.dart';
 
 /// Слово словничка читання. Озвучка: assets/audio/g_СЛОВО.ogg.
 class Gloss {
-  const Gloss(this.en, this.ipa, this.uk);
+  const Gloss(this.key, this._ipa, this.uk);
 
-  final String en;
-  final String ipa;
+  /// Британське написання: за ним названо файл озвучки g_….ogg.
+  final String key;
+  final String _ipa;
   final String uk;
+
+  /// У Vymova USA — американське написання й транскрипція.
+  (String?, String)? get _us => isUsa ? usGloss[key] : null;
+  String get en => _us?.$1 ?? key;
+  String get ipa => _us?.$2 ?? _ipa;
 }
 
 /// Що показати, коли торкнулися слова.
@@ -142,7 +150,7 @@ ReadEntry? lookupWord(String raw) {
         word: g.en,
         ipa: g.ipa,
         uk: g.uk,
-        asset: glossAsset(g.en),
+        asset: glossAsset(g.key),
         form: form,
       );
     }

@@ -658,11 +658,21 @@ class _SayDrillScreenState extends State<SayDrillScreen>
   @override
   void initState() {
     super.initState();
+    widget.audio.hidden.addListener(_onHidden);
     widget.audio.pronunciation.warmUp();
+  }
+
+  /// Застосунок згорнули: зупиняємо еталон чи запис.
+  void _onHidden() {
+    if (!widget.audio.hidden.value) return;
+    if (_phase != _SayPhase.reference && _phase != _SayPhase.recording) return;
+    _cancel();
+    _set(_SayPhase.idle);
   }
 
   @override
   void dispose() {
+    widget.audio.hidden.removeListener(_onHidden);
     _cancel();
     widget.audio.deleteLast();
     super.dispose();
@@ -881,48 +891,52 @@ class _SayDrillScreenState extends State<SayDrillScreen>
             elevation: 2,
             child: Padding(
               padding: const EdgeInsets.all(16),
-              child: Column(
-                mainAxisAlignment: MainAxisAlignment.center,
-                crossAxisAlignment: CrossAxisAlignment.stretch,
-                children: [
-                  Text(
-                    item.word,
-                    textAlign: TextAlign.center,
-                    style: theme.textTheme.displaySmall,
-                  ),
-                  Text(
-                    minPairTranscription(item.word),
-                    textAlign: TextAlign.center,
-                    style: theme.textTheme.headlineSmall?.copyWith(
-                      color: theme.colorScheme.primary,
-                    ),
-                  ),
-                  Text(
-                    item.uk,
-                    textAlign: TextAlign.center,
-                    style: theme.textTheme.titleMedium,
-                  ),
-                  const SizedBox(height: 16),
-                  Center(
-                    child: TextButton.icon(
-                      onPressed: () => _reference(item.other),
-                      icon: const Icon(Icons.volume_up, size: 20),
-                      label: Text(
-                        'Не сплутай з «${item.other}» '
-                        '${minPairTranscription(item.other)} (${item.otherUk})',
+              child: Center(
+                child: SingleChildScrollView(
+                  child: Column(
+                    mainAxisSize: MainAxisSize.min,
+                    crossAxisAlignment: CrossAxisAlignment.stretch,
+                    children: [
+                      Text(
+                        item.word,
                         textAlign: TextAlign.center,
+                        style: theme.textTheme.displaySmall,
                       ),
-                    ),
+                      Text(
+                        minPairTranscription(item.word),
+                        textAlign: TextAlign.center,
+                        style: theme.textTheme.headlineSmall?.copyWith(
+                          color: theme.colorScheme.primary,
+                        ),
+                      ),
+                      Text(
+                        item.uk,
+                        textAlign: TextAlign.center,
+                        style: theme.textTheme.titleMedium,
+                      ),
+                      const SizedBox(height: 16),
+                      Center(
+                        child: TextButton.icon(
+                          onPressed: () => _reference(item.other),
+                          icon: const Icon(Icons.volume_up, size: 20),
+                          label: Text(
+                            'Не сплутай з «${item.other}» '
+                            '${minPairTranscription(item.other)} (${item.otherUk})',
+                            textAlign: TextAlign.center,
+                          ),
+                        ),
+                      ),
+                      if (_attempt == 0) ...[
+                        const SizedBox(height: 8),
+                        Text(
+                          micTip,
+                          textAlign: TextAlign.center,
+                          style: theme.textTheme.bodySmall,
+                        ),
+                      ],
+                    ],
                   ),
-                  if (_attempt == 0) ...[
-                    const SizedBox(height: 8),
-                    Text(
-                      micTip,
-                      textAlign: TextAlign.center,
-                      style: theme.textTheme.bodySmall,
-                    ),
-                  ],
-                ],
+                ),
               ),
             ),
           ),

@@ -24,11 +24,23 @@ def art(size, frac, bg=True):
             X,Y=P(cols[c],rows[r]); w=6*s; h=2.6*s
             d.rounded_rectangle([X-w,Y-h,X+w,Y+h],radius=0.8*s,fill=CMAP[k],outline=BG,width=max(1,int(0.5*s)))
     return im.resize((size,size),Image.LANCZOS)
+# Видання USA (python3 tools/icon/draw_icon.py usa): кольори прапора США.
+def use_usa_colours():
+    global BG,HL,HD,RED,BR,BY,BB,hexes,CMAP
+    BG=(10,35,80); W=(240,240,244); RD=(191,32,52); NB=(60,90,170)
+    BR=(214,40,62); BY=(250,250,252); BB=(92,140,224)
+    hexes=[((68,25),W),((26,48),RD),((110,48),RD),((26,100),NB),((110,100),NB),((68,123),RD)]
+    CMAP={'R':BR,'Y':BY,'B':BB}
+    # смужки на білому шестикутнику мають бути видні: червоні замість білих
+    return BG
 if __name__=='__main__':
     import sys,os
-    R=os.path.join(os.path.dirname(os.path.abspath(__file__)),'../../android/app/src/main/res')
+    usa = len(sys.argv)>1 and sys.argv[1]=='usa'
+    if usa: use_usa_colours()
+    R=os.path.join(os.path.dirname(os.path.abspath(__file__)),'../../android/app/src/'+('usa' if usa else 'main')+'/res')
+    for d in ['mdpi','hdpi','xhdpi','xxhdpi','xxxhdpi']: os.makedirs(f'{R}/mipmap-{d}',exist_ok=True)
     for d,n in [('mdpi',48),('hdpi',72),('xhdpi',96),('xxhdpi',144),('xxxhdpi',192)]:
         art(n,0.94).convert('RGB').save(f'{R}/mipmap-{d}/ic_launcher.png')
     for d,n in [('mdpi',108),('hdpi',162),('xhdpi',216),('xxhdpi',324),('xxxhdpi',432)]:
         art(n,0.62,bg=False).save(f'{R}/mipmap-{d}/ic_launcher_foreground.png')
-    art(512,0.94).convert('RGB').save(''+os.path.dirname(os.path.abspath(__file__))+'/play_512.png')
+    art(512,0.94).convert('RGB').save(''+os.path.dirname(os.path.abspath(__file__))+('/play_512_usa.png' if usa else '/play_512.png'))

@@ -1,0 +1,144 @@
+# id<TAB>поле (en, s, uk, suk, ipa)<TAB>текст — ручні правки для Vymova USA
+ill	en	ill
+chips	en	French fries
+chips	uk	картопля фрі
+chips	s	I'd like a burger with French fries.
+chips	suk	Мені бургер з картоплею фрі.
+chemist	en	drugstore
+chemist	uk	аптека-магазин (амер.)
+timetable	en	timetable
+timetable	s	The train timetable is on the wall.
+timetable	suk	Розклад потягів висить на стіні.
+queue	en	wait in line
+queue	uk	стояти в черзі
+queue	s	We had to wait in line at the post office.
+queue	suk	Нам довелося стояти в черзі на пошті.
+practise	en	practice
+practise	s	I practice English every day.
+sat_nav	en	GPS device
+draught	en	cold draft
+gp	en	family doctor
+gp	s	I need to book an appointment with my family doctor.
+wash up	en	do the dishes
+wash up	uk	мити посуд
+wash up	s	You cook, and I do the dishes.
+boot	uk	багажник (амер.)
+bonnet	uk	капот (амер.)
+cheers	uk	будьмо!
+cv	ipa	/ˈrezəmeɪ/
+garden	s	My grandma grows roses in her garden.
+garden	suk	Бабуся вирощує троянди у своєму саду.
+ill	s	My cat is ill, so I am his nurse today.
+bin_collection	s	Trash pickup is on Tuesdays on our street.
+draught	s	There is a cold draft coming from the old window.
+council_tax	s	Property tax went up again.
+council_tax	uk	податок на нерухомість
+council_tax	suk	Податок на нерухомість знову зріс.
+# --- Британські теми → американські (крок 3) ---
+accent	s	She speaks with an American accent.
+accent	suk	Вона говорить з американським акцентом.
+citizenship	s	She got American citizenship last year.
+citizenship	suk	Минулого року вона отримала американське громадянство.
+slang	s	American slang is hard to understand.
+slang	suk	Американський сленг важко зрозуміти.
+received_pronunciation	en	General American
+received_pronunciation	uk	стандартна американська вимова
+received_pronunciation	s	Many dictionaries use General American.
+received_pronunciation	suk	Багато словників використовують стандартну американську вимову.
+glottal_stop	s	In New York, "button" often has a glottal stop.
+glottal_stop	suk	У Нью-Йорку в слові «button» часто ковтають t.
+road_trip	s	Last summer we went on a road trip across Texas.
+road_trip	suk	Минулого літа ми поїхали в подорож машиною Техасом.
+online_tutor	s	My online tutor lives in Texas.
+online_tutor	suk	Мій онлайн-репетитор живе в Техасі.
+s4k_speak_english5	en	In Louisiana, I couldn't understand the dialect.
+s4k_speak_english5	uk	У Луїзіані я не міг зрозуміти діалект.
+steering_wheel	s	In the US the steering wheel is on the left.
+steering_wheel	suk	У США кермо ліворуч.
+s3l_manners2	en	In America people often say "Have a nice day" and always hold the door.
+s3l_manners2	uk	В Америці люди часто кажуть «Гарного дня» і завжди притримують двері.
+tuition_fees	s	Tuition fees in the US are very high.
+tuition_fees	suk	Плата за навчання в США дуже висока.
+coming_of_age	s	In the US, eighteen is the coming of age.
+coming_of_age	suk	У США повноліття — у вісімнадцять.
+s4j_abroad_year2	en	I went to Canada on an exchange program.
+s4j_abroad_year2	uk	Я поїхав до Канади за програмою обміну.
+d4k_accent_chat7	en	A regional one from Boston. We drop our r's after vowels.
+d4k_accent_chat7	uk	Регіональний, бостонський. Ми ковтаємо r після голосних.
+d4k_accent_chat8	en	That's why I didn't understand "car"!
+d4k_accent_chat8	uk	Тому я й не зрозумів «car»!
+boxing_day_sales	en	Black Friday sales
+boxing_day_sales	uk	розпродажі Чорної п'ятниці
+boxing_day_sales	s	The Black Friday sales start at six in the morning.
+boxing_day_sales	suk	Розпродажі Чорної п'ятниці починаються о шостій ранку.
+parliament	en	Congress
+parliament	uk	Конгрес
+parliament	s	Congress will discuss the new law.
+parliament	suk	Конгрес обговорюватиме новий закон.
+s4b_news1	en	Congress voted for a new tax reform.
+s4b_news1	uk	Конгрес проголосував за нову податкову реформу.
+hung_parliament	en	divided government
+hung_parliament	uk	розділений уряд (президент і Конгрес від різних партій)
+hung_parliament	s	The election ended in a divided government.
+hung_parliament	suk	Вибори закінчилися розділеним урядом.
+d4p_election_night2	en	Yes. It looks like a divided government.
+d4p_election_night2	uk	Так. Схоже на розділений уряд.
+cabinet_reshuffle	en	cabinet shake-up
+cabinet_reshuffle	s	After the scandal, there was a cabinet shake-up.
+opposition_leader	en	minority leader
+opposition_leader	uk	лідер меншості (у Конгресі)
+opposition_leader	s	The minority leader criticized the budget.
+opposition_leader	suk	Лідер меншості розкритикував бюджет.
+backbencher	en	rank-and-file member
+backbencher	uk	рядовий член (партії в Конгресі)
+backbencher	s	Several rank-and-file members voted against the bill.
+backbencher	suk	Кілька рядових членів проголосували проти законопроєкту.
+vote_of_no_confidence	en	impeachment
+vote_of_no_confidence	uk	імпічмент
+vote_of_no_confidence	s	The House voted for impeachment.
+vote_of_no_confidence	suk	Палата представників проголосувала за імпічмент.
+prime_minister_s_questions	en	press briefing
+prime_minister_s_questions	uk	брифінг для преси
+prime_minister_s_questions	s	The White House press briefing is every weekday.
+prime_minister_s_questions	suk	Брифінг для преси в Білому домі — щобудня.
+home_ground	en	home field
+home_ground	uk	домашнє поле
+home_ground	s	They never lose on their home field.
+home_ground	suk	Вони ніколи не програють на своєму полі.
+league_table	en	standings
+league_table	uk	турнірна таблиця
+league_table	s	We are fifth in the standings.
+relegation	en	playoffs
+relegation	uk	плей-оф
+relegation	s	The team is fighting for the playoffs.
+relegation	suk	Команда бореться за вихід у плей-оф.
+derby	en	rivalry game
+derby	uk	матч принципових суперників
+derby	s	The local rivalry game is on Sunday.
+derby	suk	Місцевий матч принципових суперників у неділю.
+fixture	en	game schedule
+fixture	uk	розклад матчів
+fixture	s	The game schedule for next season is out.
+kick_off	en	kickoff
+kick_off	s	Kickoff is at three o'clock.
+congestion_charge	en	toll road
+congestion_charge	uk	платна дорога
+congestion_charge	s	You pay a toll to drive on this toll road.
+congestion_charge	suk	За проїзд цією платною дорогою треба платити.
+dual_carriageway	en	divided highway
+dual_carriageway	s	The speed limit on a divided highway is sixty-five.
+dual_carriageway	suk	Обмеження швидкості на дорозі з розділювальною смугою — шістдесят п'ять.
+hen_party	en	bachelorette party
+hen_party	s	Her bachelorette party is in Las Vegas.
+hen_party	suk	Її дівич-вечір буде в Лас-Вегасі.
+stag_do	en	bachelor party
+stag_do	s	The bachelor party got a bit out of control.
+double_glazing	en	double-pane windows
+double_glazing	s	Double-pane windows keep the heat in.
+double_glazing	suk	Подвійні склопакети зберігають тепло.
+boiler_service	en	furnace tune-up
+boiler_service	uk	обслуговування печі опалення
+boiler_service	s	Book a furnace tune-up before winter.
+boiler_service	suk	Запишися на обслуговування печі опалення перед зимою.
+wood_burner	en	wood stove
+wood_burner	s	We sit by the wood stove in winter.
