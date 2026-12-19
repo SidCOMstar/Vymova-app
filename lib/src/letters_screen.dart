@@ -165,6 +165,18 @@ class _LetterScreenState extends State<LetterScreen>
 
   Letter get _letter => letters[widget.index];
 
+  @override
+  void initState() {
+    super.initState();
+    widget.audio.hidden.addListener(_onHidden);
+  }
+
+  /// Застосунок згорнули: запис закінчуємо (сервіс уже вимкнув мікрофон).
+  void _onHidden() {
+    final s = _stop;
+    if (widget.audio.hidden.value && s != null && !s.isCompleted) s.complete();
+  }
+
   Future<void> _play(LetterWord w) async {
     if (_rec == _RecState.recording) return;
     await widget.audio.speakReference(w.en, asset: w.asset);
@@ -214,8 +226,12 @@ class _LetterScreenState extends State<LetterScreen>
     await _amp?.cancel();
     _amp = null;
     _stop = null;
-    await widget.audio.stopRecording();
+    final path = await widget.audio.stopRecording();
     if (!mounted) return;
+    if (path == null) {
+      setState(() => _rec = _RecState.idle);
+      return;
+    }
     setState(() {
       _rec = _RecState.playing;
       _hasRecording = true;
@@ -261,6 +277,7 @@ class _LetterScreenState extends State<LetterScreen>
 
   @override
   void dispose() {
+    widget.audio.hidden.removeListener(_onHidden);
     _stop?.complete();
     _amp?.cancel();
     widget.audio.stopAll();

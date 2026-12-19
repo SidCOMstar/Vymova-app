@@ -1,6 +1,7 @@
 import 'dart:async';
 import 'dart:io';
 
+import 'package:flutter/widgets.dart';
 import 'package:flutter_tts/flutter_tts.dart';
 import 'package:just_audio/just_audio.dart';
 import 'package:path_provider/path_provider.dart';
@@ -26,6 +27,11 @@ class AudioService {
 
   String? get lastRecording => _lastRecording;
 
+  /// true, поки застосунок згорнутий (або екран вимкнено). Тоді жоден звук
+  /// не грає і мікрофон не пише; екрани слухають це й зупиняють вправу.
+  final hidden = ValueNotifier<bool>(false);
+  AppLifecycleListener? _lifecycle;
+
   Future<void> init() async {
     _dir = Directory('${(await getTemporaryDirectory()).path}/recordings');
     await clearAll();
@@ -33,6 +39,10 @@ class AudioService {
     await _tts.setLanguage(ttsLanguage);
     await _tts.setSpeechRate(0.4);
     await _tts.awaitSpeakCompletion(true);
+    _lifecycle ??= AppLifecycleListener(
+      onHide: _onHide,
+      onShow: () => hidden.value = false,
+    );
     // Модель вантажиться у фоні, щоб перше слово не чекало.
     pronunciation.warmUp();
   }
@@ -57,7 +67,21 @@ class AudioService {
   Future<void> speakReference(String text, {String? asset}) =>
       _speak(_interrupt(), text, asset);
 
+  /// Застосунок згорнули: усе зупиняємо одразу, навіть якщо екран
+  /// ще чекає кінця звуку чи тиші в записі.
+  Future<void> _onHide() async {
+    hidden.value = true;
+    _interrupt();
+    await _player.stop();
+    await _tts.stop();
+    if (await _recorder.isRecording()) {
+      await _recorder.stop();
+      await deleteLast();
+    }
+  }
+
   Future<void> _speak(int gen, String text, String? asset) async {
+    if (hidden.value) return;
     if (asset != null) asset = audioAsset(asset);
     await _player.stop();
     await _tts.stop();
@@ -96,6 +120,7 @@ class AudioService {
     await _player.stop();
     await _tts.stop();
     await deleteLast();
+    if (hidden.value) return;
     final path =
         '${_dir!.path}/rec_${DateTime.now().millisecondsSinceEpoch}.wav';
     await _recorder.start(
@@ -133,7 +158,7 @@ class AudioService {
 
   Future<void> _playLast(int gen) async {
     final path = _lastRecording;
-    if (path == null) return;
+    if (path == null || hidden.value) return;
     await _tts.stop();
     await _player.setFilePath(path);
     if (gen != _gen) return;
@@ -168,6 +193,7 @@ class AudioService {
   }
 
   Future<void> dispose() async {
+    _lifecycle?.dispose();
     _interrupt();
     await clearAll();
     await _recorder.dispose();

@@ -658,11 +658,21 @@ class _SayDrillScreenState extends State<SayDrillScreen>
   @override
   void initState() {
     super.initState();
+    widget.audio.hidden.addListener(_onHidden);
     widget.audio.pronunciation.warmUp();
+  }
+
+  /// Застосунок згорнули: зупиняємо еталон чи запис.
+  void _onHidden() {
+    if (!widget.audio.hidden.value) return;
+    if (_phase != _SayPhase.reference && _phase != _SayPhase.recording) return;
+    _cancel();
+    _set(_SayPhase.idle);
   }
 
   @override
   void dispose() {
+    widget.audio.hidden.removeListener(_onHidden);
     _cancel();
     widget.audio.deleteLast();
     super.dispose();
