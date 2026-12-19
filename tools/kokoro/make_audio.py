@@ -245,7 +245,11 @@ def main() -> None:
     print('Завантажую Kokoro (перший раз качає модель ~330 МБ)...')
     fix_espeak_path()
     from kokoro import KPipeline
-    pipeline = KPipeline(lang_code='a' if args.usa else 'b', repo_id='hexgrad/Kokoro-82M')
+    import torch
+    device = 'cuda' if torch.cuda.is_available() else 'cpu'
+    print('Рахую на:', torch.cuda.get_device_name(0) if device == 'cuda'
+          else 'процесорі (для відеокарти запусти gpu.bat)')
+    pipeline = KPipeline(lang_code='a' if args.usa else 'b', device=device, repo_id='hexgrad/Kokoro-82M')
 
     if args.samples:
         out = HERE / ('samples_us' if args.usa else 'samples')
