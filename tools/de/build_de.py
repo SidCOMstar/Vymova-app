@@ -114,9 +114,6 @@ def main():
     print(f'{OUT.relative_to(ROOT)}: {len(groups)} груп, {len(ids)} слів')
 
 
-if __name__ == '__main__':
-    main()
-
 
 LETTERS_OUT = ROOT / 'lib' / 'src' / 'de' / 'de_letters.dart'
 
@@ -155,4 +152,59 @@ def build_letters():
     print(f'{LETTERS_OUT.relative_to(ROOT)}: {len(blocks)} букв')
 
 
-build_letters()
+PHRASES_IN = ROOT / 'tools' / 'de' / 'content' / 'phrases_a1_2_5.txt'
+PHRASES_OUT = ROOT / 'lib' / 'src' / 'de' / 'de_phrases_more.dart'
+
+
+def build_phrases():
+    """content/phrases_*.txt → de_phrases_more.dart (речення й діалоги частин 2+)."""
+    talks = []
+    for raw in PHRASES_IN.read_text(encoding='utf-8').splitlines():
+        line = raw.strip()
+        if not line or (line.startswith('#') and not line.startswith('##')):
+            continue
+        if line.startswith('##'):
+            f = [x.strip() for x in line[2:].split('|')]
+            if len(f) != 6 or f[4] not in ('S', 'D'):
+                sys.exit(f'Поганий заголовок: {line}')
+            talks.append({'id': f[0], 'title': f[1], 'about': f[2], 'part': int(f[3]),
+                          'dialogue': f[4] == 'D', 'groups': [g.strip() for g in f[5].split(',')],
+                          'lines': []})
+            continue
+        kind, rest = line[0], line[1:].strip()
+        de, uk = [x.strip() for x in rest.split('|')]
+        t = talks[-1]
+        if kind == 'P' and not t['dialogue']:
+            sys.exit(f'Співрозмовник у реченнях: {line}')
+        t['lines'].append((de, uk, kind == 'P'))
+    ids = set()
+    out = ['// ЗГЕНЕРОВАНО tools/de/build_de.py з tools/de/content/phrases_*.txt — не редагуй вручну.',
+           '/// Речення й діалоги Vymova DE, A1 частини 2–5.', 'library;', '',
+           "import '../phrases.dart';", '']
+    for name, dia in (('deSentenceSetsMore', False), ('deDialoguesMore', True)):
+        out.append(f'const {name} = <Talk>[')
+        for t in talks:
+            if t['dialogue'] != dia:
+                continue
+            if t['id'] in ids:
+                sys.exit(f"Повтор id {t['id']}")
+            ids.add(t['id'])
+            gs = ', '.join(dart_str(g) for g in t['groups'])
+            out.append(f"  Talk({dart_str(t['id'])}, {dart_str(t['title'])}, {dart_str(t['about'])},"
+                       f" level: 'A1', part: {t['part']}, groups: [{gs}],"
+                       + (' isDialogue: true,' if dia else '') + ' [')
+            for i, (de, uk, partner) in enumerate(t['lines'], 1):
+                out.append(f"    Say({dart_str(t['id'] + str(i))}, {dart_str(de)}, {dart_str(uk)}"
+                           + (', partner: true' if partner else '') + '),')
+            out.append('  ]),')
+        out.append('];')
+        out.append('')
+    PHRASES_OUT.write_text('\n'.join(out), encoding='utf-8')
+    print(f'{PHRASES_OUT.relative_to(ROOT)}: {len(talks)} наборів/діалогів, '
+          f"{sum(len(t['lines']) for t in talks)} реплік")
+
+
+if __name__ == '__main__':
+    main()
+    build_letters()
+    build_phrases()

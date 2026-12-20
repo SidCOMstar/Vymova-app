@@ -1,0 +1,145 @@
+# A1 частина 2. Формат як у words_0_a1_1.txt.
+
+## numbers2 | Числа 2 | A1 | 2
+sechs | sechs | - | шість | Ich stehe um sechs Uhr auf. | Я встаю о шостій. | ach
+sieben | sieben | - | сім | Die Woche hat sieben Tage. | У тижні сім днів. | ie
+acht | acht | - | вісім | Der Film beginnt um acht. | Фільм починається о восьмій. | ach
+neun | neun | - | дев'ять | Mein Sohn ist neun Jahre alt. | Моєму синові дев'ять років. | eu
+elf | elf | - | одинадцять | Wir haben elf Katzen und einen Hund. | У нас одинадцять кішок і один собака. | -
+zwanzig | zwanzig | - | двадцять | Das kostet zwanzig Euro. | Це коштує двадцять євро. | ich
+hundert | hundert | - | сто | Mein Opa wird hundert Jahre alt. | Моєму дідусеві виповнюється сто років. | er
+
+## days | Дні тижня | A1 | 2
+montag | der Montag | die Montage | понеділок | Am Montag arbeite ich. | У понеділок я працюю. | final
+dienstag | der Dienstag | die Dienstage | вівторок | Am Dienstag gehe ich zum Arzt. | У вівторок я йду до лікаря. | final
+mittwoch | der Mittwoch | die Mittwoche | середа | Am Mittwoch habe ich Deutschkurs. | У середу в мене курс німецької. | ach
+donnerstag | der Donnerstag | die Donnerstage | четвер | Am Donnerstag kaufe ich ein. | У четвер я ходжу по покупки. | final
+freitag | der Freitag | die Freitage | п'ятниця | Am Freitag tanzt die Katze. | У п'ятницю кішка танцює. | ei
+samstag | der Samstag | die Samstage | субота | Am Samstag schlafe ich lange. | У суботу я довго сплю. | s
+sonntag | der Sonntag | die Sonntage | неділя | Am Sonntag sind die Läden zu. | У неділю крамниці зачинені. | s
+
+## seasons | Пори року і свята | A1 | 2
+fruehling | der Frühling | - | весна | Im Frühling blühen die Bäume. | Навесні цвітуть дерева. | ue
+sommer | der Sommer | - | літо | Im Sommer fahren wir ans Meer. | Влітку ми їдемо до моря. | er
+herbst | der Herbst | - | осінь | Im Herbst regnet es oft. | Восени часто йде дощ. | h_start
+winter | der Winter | - | зима | Der Winter in Berlin ist grau. | Зима в Берліні сіра. | w
+weihnachten | Weihnachten | - | Різдво | Frohe Weihnachten! | Веселого Різдва! | ach
+geburtstag | der Geburtstag | die Geburtstage | день народження | Alles Gute zum Geburtstag! | З днем народження! | final
+ferien | die Ferien | - | канікули | In den Ferien besuche ich meine Oma. | На канікулах я відвідую бабусю. | ie
+
+## time2 | Час 2 | A1 | 2
+stunde | die Stunde | die Stunden | година | Der Kurs dauert eine Stunde. | Курс триває годину. | sp
+minute | die Minute | die Minuten | хвилина | Warte eine Minute! | Зачекай хвилинку! | e_end
+monat | der Monat | die Monate | місяць | Ich wohne seit einem Monat hier. | Я живу тут уже місяць. | long
+morgen_n | der Morgen | die Morgen | ранок | Guten Morgen! | Доброго ранку! | r
+abend | der Abend | die Abende | вечір | Guten Abend, Frau Weber! | Добрий вечір, пані Вебер! | final
+nacht | die Nacht | die Nächte | ніч | Gute Nacht! | На добраніч! | ach
+jetzt | jetzt | - | зараз | Ich habe jetzt keine Zeit. | Зараз у мене немає часу. | j
+
+## fruit | Фрукти й овочі | A1 | 2
+banane | die Banane | die Bananen | банан | Der Affe isst eine Banane. | Мавпа їсть банан. | e_end
+orange | die Orange | die Orangen | апельсин | Ich trinke Saft aus Orangen. | Я п'ю сік з апельсинів. | -
+kartoffel | die Kartoffel | die Kartoffeln | картопля | Wir essen Kartoffeln mit Fisch. | Ми їмо картоплю з рибою. | -
+tomate | die Tomate | die Tomaten | помідор | Die Tomate ist rot. | Помідор червоний. | e_end
+gurke | die Gurke | die Gurken | огірок | Ich mag Salat mit Gurke. | Я люблю салат з огірком. | r
+zwiebel | die Zwiebel | die Zwiebeln | цибуля | Die Zwiebel macht mich traurig. | Від цибулі мені сумно. | z
+birne | die Birne | die Birnen | груша | Die Birne ist süß. | Груша солодка. | r
+
+## breakfast | Їжа вдень | A1 | 2
+fruehstueck | das Frühstück | die Frühstücke | сніданок | Das Frühstück ist um acht. | Сніданок о восьмій. | ue
+mittagessen | das Mittagessen | - | обід | Was gibt es zum Mittagessen? | Що на обід? | short
+abendessen | das Abendessen | - | вечеря | Das Abendessen ist fertig! | Вечеря готова! | final
+suppe | die Suppe | die Suppen | суп | Die Suppe ist zu heiß. | Суп надто гарячий. | s
+fleisch | das Fleisch | - | м'ясо | Ich esse kein Fleisch. | Я не їм м'яса. | ei
+reis | der Reis | - | рис | Es gibt Huhn mit Reis. | Є курка з рисом. | ei
+butter | die Butter | - | масло | Ich esse Brot mit Butter. | Я їм хліб з маслом. | er
+
+## kitchen | Посуд | A1 | 2
+teller | der Teller | die Teller | тарілка | Der Teller ist leer. | Тарілка порожня. | er
+tasse | die Tasse | die Tassen | чашка | Eine Tasse Tee, bitte. | Чашку чаю, будь ласка. | short
+glas | das Glas | die Gläser | склянка | Ein Glas Wasser, bitte. | Склянку води, будь ласка. | long
+gabel | die Gabel | die Gabeln | виделка | Ich brauche eine Gabel. | Мені потрібна виделка. | -
+messer | das Messer | die Messer | ніж | Das Messer ist scharf. | Ніж гострий. | er
+loeffel | der Löffel | die Löffel | ложка | Die Suppe isst man mit dem Löffel. | Суп їдять ложкою. | oe
+topf | der Topf | die Töpfe | каструля | Die Suppe ist im Topf. | Суп у каструлі. | pf
+
+## rooms | Кімнати | A1 | 2
+kueche | die Küche | die Küchen | кухня | Die Küche ist klein. | Кухня маленька. | ich
+bad | das Bad | die Bäder | ванна кімната | Das Bad ist oben. | Ванна кімната нагорі. | final
+schlafzimmer | das Schlafzimmer | die Schlafzimmer | спальня | Das Schlafzimmer ist ruhig. | Спальня тиха. | z
+wohnzimmer | das Wohnzimmer | die Wohnzimmer | вітальня | Wir sitzen im Wohnzimmer. | Ми сидимо у вітальні. | z
+zimmer | das Zimmer | die Zimmer | кімната | Mein Zimmer ist hell. | Моя кімната світла. | z
+wohnung | die Wohnung | die Wohnungen | квартира | Ich suche eine Wohnung. | Я шукаю квартиру. | ng
+garten | der Garten | die Gärten | сад | Die Kinder spielen im Garten. | Діти граються в саду. | r
+
+## family2 | Родина 2 | A1 | 2
+sohn | der Sohn | die Söhne | син | Mein Sohn ist drei. | Моєму синові три роки. | h
+tochter | die Tochter | die Töchter | донька | Meine Tochter malt gern. | Моя донька любить малювати. | ach
+eltern | die Eltern | - | батьки | Meine Eltern wohnen in Kyjiw. | Мої батьки живуть у Києві. | er
+mann | der Mann | die Männer | чоловік | Mein Mann kocht heute. | Мій чоловік сьогодні готує. | short
+frau | die Frau | die Frauen | жінка; дружина | Meine Frau arbeitet viel. | Моя дружина багато працює. | au_eu
+baby | das Baby | die Babys | немовля | Das Baby schläft endlich. | Немовля нарешті спить. | -
+familie | die Familie | die Familien | сім'я | Meine Familie ist groß. | Моя сім'я велика. | -
+
+## people | Люди | A1 | 2
+mensch | der Mensch | die Menschen | людина | Er ist ein guter Mensch. | Він хороша людина. | sch
+freund | der Freund | die Freunde | друг | Mein Freund heißt Max. | Мого друга звати Макс. | eu
+freundin | die Freundin | die Freundinnen | подруга | Meine Freundin kommt aus Polen. | Моя подруга з Польщі. | eu
+nachbar | der Nachbar | die Nachbarn | сусід | Der Nachbar hat einen Papagei. | У сусіда є папуга. | ach
+junge | der Junge | die Jungen | хлопчик | Der Junge spielt Fußball. | Хлопчик грає у футбол. | j
+maedchen | das Mädchen | die Mädchen | дівчинка | Das Mädchen liest ein Buch. | Дівчинка читає книжку. | ich
+leute | die Leute | - | люди | Hier sind viele Leute. | Тут багато людей. | eu
+
+## animals2 | Тварини 2 | A1 | 2
+kuh | die Kuh | die Kühe | корова | Die Kuh gibt Milch. | Корова дає молоко. | h
+schwein | das Schwein | die Schweine | свиня | Das Schwein ist rosa. | Свиня рожева. | ei
+huhn | das Huhn | die Hühner | курка | Das Huhn legt ein Ei. | Курка несе яйце. | h
+schaf | das Schaf | die Schafe | вівця | Das Schaf schläft auf der Wiese. | Вівця спить на лузі. | sch
+ente | die Ente | die Enten | качка | Die Ente schwimmt im See. | Качка плаває в озері. | e_end
+hase | der Hase | die Hasen | заєць | Der Hase ist schnell. | Заєць швидкий. | s
+ziege | die Ziege | die Ziegen | коза | Die Ziege frisst alles. | Коза їсть усе. | z
+
+## verbs3 | Дії 4 | A1 | 2
+nehmen | nehmen | - | брати | Ich nehme den Bus. | Я їду автобусом. | h
+geben | geben | - | давати | Ich gebe dir das Buch. | Я даю тобі книжку. | -
+finden | finden | - | знаходити | Ich finde meinen Schlüssel nicht. | Я не можу знайти ключ. | -
+brauchen | brauchen | - | потребувати | Ich brauche Hilfe. | Мені потрібна допомога. | ach
+suchen | suchen | - | шукати | Wir suchen eine Wohnung. | Ми шукаємо квартиру. | ach
+fragen | fragen | - | питати | Darf ich etwas fragen? | Можна щось запитати? | -
+antworten | antworten | - | відповідати | Bitte antworten Sie schnell. | Будь ласка, відповідайте швидко. | w
+
+## verbs4 | Дії 5 | A1 | 2
+kochen | kochen | - | варити, готувати | Ich koche heute Suppe. | Сьогодні я варю суп. | ach
+waschen | waschen | - | мити, прати | Ich wasche meine Hände. | Я мию руки. | sch
+oeffnen | öffnen | - | відчиняти | Bitte öffnen Sie das Fenster. | Відчиніть, будь ласка, вікно. | oe
+schliessen | schließen | - | зачиняти | Ich schließe die Tür. | Я зачиняю двері. | ss
+warten | warten | - | чекати | Ich warte auf den Bus. | Я чекаю на автобус. | w
+helfen | helfen | - | допомагати | Kann ich Ihnen helfen? | Можу вам допомогти? | h_start
+bezahlen | bezahlen | - | платити | Ich möchte bezahlen. | Я хочу розрахуватися. | z
+
+## describe4 | Опис 4 | A1 | 2
+lang | lang | - | довгий | Der Tag war lang. | День був довгий. | ng
+kurz | kurz | - | короткий | Die Pause ist kurz. | Перерва коротка. | z
+hoch | hoch | - | високий | Der Berg ist hoch. | Гора висока. | ach
+heiss | heiß | - | гарячий, спекотний | Der Kaffee ist heiß. | Кава гаряча. | ss
+voll | voll | - | повний | Der Bus ist voll. | Автобус повний. | v
+leer | leer | - | порожній | Der Kühlschrank ist leer. | Холодильник порожній. | long
+richtig | richtig | - | правильний | Die Antwort ist richtig. | Відповідь правильна. | ich
+
+## school | Школа і урок | A1 | 2
+lehrer | der Lehrer | die Lehrer | учитель | Der Lehrer erklärt die Regel. | Учитель пояснює правило. | h
+schueler | der Schüler | die Schüler | учень | Der Schüler hat eine Frage. | Учень має запитання. | ue
+heft | das Heft | die Hefte | зошит | Schreib das Wort ins Heft. | Запиши слово в зошит. | h_start
+kurs | der Kurs | die Kurse | курс | Der Kurs beginnt um neun. | Курс починається о дев'ятій. | -
+frage | die Frage | die Fragen | запитання | Ich habe eine Frage. | У мене є запитання. | e_end
+wort | das Wort | die Wörter | слово | Wie schreibt man dieses Wort? | Як пишеться це слово? | w
+hausaufgabe | die Hausaufgabe | die Hausaufgaben | домашнє завдання | Die Hausaufgabe ist leicht. | Домашнє завдання легке. | au_eu
+
+## body2 | Тіло 2 | A1 | 2
+nase | die Nase | die Nasen | ніс | Meine Nase ist kalt. | У мене холодний ніс. | s
+haar | das Haar | die Haare | волосся | Sie hat lange Haare. | У неї довге волосся. | long
+zahn | der Zahn | die Zähne | зуб | Mein Zahn tut weh. | У мене болить зуб. | z
+bauch | der Bauch | die Bäuche | живіт | Mein Bauch tut weh. | У мене болить живіт. | ach
+ruecken | der Rücken | die Rücken | спина | Mein Rücken tut weh. | У мене болить спина. | ue
+arm | der Arm | die Arme | рука (від плеча) | Mein Arm ist gebrochen. | У мене зламана рука. | r
+finger | der Finger | die Finger | палець | Ich habe zehn Finger. | У мене десять пальців. | ng

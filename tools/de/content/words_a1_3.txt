@@ -1,0 +1,145 @@
+# A1 частина 3.
+
+## colours2 | Кольори 2 | A1 | 3
+braun | braun | - | коричневий | Der Bär ist braun. | Ведмідь коричневий. | au_eu
+grau | grau | - | сірий | Der Himmel ist heute grau. | Небо сьогодні сіре. | au_eu
+rosa | rosa | - | рожевий | Das Schwein trägt eine rosa Brille. | Свиня носить рожеві окуляри. | s
+lila | lila | - | фіолетовий | Meine Oma hat lila Haare. | У моєї бабусі фіолетове волосся. | -
+bunt | bunt | - | різнокольоровий | Der Vogel ist bunt. | Птах різнокольоровий. | final
+hell | hell | - | світлий | Das Zimmer ist hell. | Кімната світла. | h_start
+dunkel | dunkel | - | темний | Im Winter ist es früh dunkel. | Узимку рано темніє. | ng
+
+## food3 | Продукти | A1 | 3
+nudeln | die Nudeln | - | макарони | Die Kinder essen gern Nudeln. | Діти люблять макарони. | -
+wurst | die Wurst | die Würste | ковбаса | Die Wurst ist aus Bayern. | Ковбаса з Баварії. | w
+salz | das Salz | - | сіль | Gib mir bitte das Salz. | Передай мені, будь ласка, сіль. | z
+pfeffer | der Pfeffer | - | перець | Die Suppe braucht Pfeffer. | Супу бракує перцю. | pf
+mehl | das Mehl | - | борошно | Für den Kuchen brauche ich Mehl. | Для пирога мені потрібне борошно. | h
+oel | das Öl | die Öle | олія | Ich koche mit Öl. | Я готую на олії. | oe
+saft | der Saft | die Säfte | сік | Ein Glas Saft, bitte. | Склянку соку, будь ласка. | -
+
+## transport2 | Транспорт 2 | A1 | 3
+fahrrad | das Fahrrad | die Fahrräder | велосипед | Ich fahre mit dem Fahrrad. | Я їжджу на велосипеді. | h
+taxi | das Taxi | die Taxis | таксі | Wir nehmen ein Taxi. | Ми беремо таксі. | -
+strassenbahn | die Straßenbahn | die Straßenbahnen | трамвай | Die Straßenbahn ist pünktlich. | Трамвай вчасно. | sp
+u_bahn | die U-Bahn | die U-Bahnen | метро | Ich fahre mit der U-Bahn. | Я їду метро. | h
+haltestelle | die Haltestelle | die Haltestellen | зупинка | Die Haltestelle ist dort. | Зупинка там. | sp
+ticket | das Ticket | die Tickets | квиток | Hast du ein Ticket? | У тебе є квиток? | -
+schiff | das Schiff | die Schiffe | корабель | Das Schiff fährt nach Hamburg. | Корабель пливе до Гамбурга. | sch
+
+## home3 | Дім 3 | A1 | 3
+schrank | der Schrank | die Schränke | шафа | Die Jacke ist im Schrank. | Куртка в шафі. | sch
+sofa | das Sofa | die Sofas | диван | Die Katze schläft auf dem Sofa. | Кішка спить на дивані. | s
+lampe | die Lampe | die Lampen | лампа | Die Lampe ist kaputt. | Лампа зламалася. | e_end
+regal | das Regal | die Regale | полиця | Die Bücher stehen im Regal. | Книжки стоять на полиці. | r
+teppich | der Teppich | die Teppiche | килим | Der Teppich ist weich. | Килим м'який. | ich
+spiegel | der Spiegel | die Spiegel | дзеркало | Der Hund sieht in den Spiegel. | Собака дивиться в дзеркало. | sp
+kuehlschrank | der Kühlschrank | die Kühlschränke | холодильник | Die Milch ist im Kühlschrank. | Молоко в холодильнику. | ue
+
+## city3 | Місто 3 | A1 | 3
+platz | der Platz | die Plätze | площа; місце | Der Platz ist voll mit Menschen. | Площа повна людей. | z
+bruecke | die Brücke | die Brücken | міст | Die Brücke ist alt. | Міст старий. | ue
+kirche | die Kirche | die Kirchen | церква | Die Kirche ist sehr schön. | Церква дуже гарна. | ich
+markt | der Markt | die Märkte | ринок | Am Samstag gehe ich auf den Markt. | У суботу я йду на ринок. | r
+ampel | die Ampel | die Ampeln | світлофор | Die Ampel ist rot. | На світлофорі червоне. | -
+ecke | die Ecke | die Ecken | ріг, кут | Der Laden ist an der Ecke. | Крамниця на розі. | e_end
+stadt | die Stadt | die Städte | місто | Die Stadt ist groß und laut. | Місто велике й гучне. | sp
+
+## outside | Природа навколо | A1 | 3
+baum | der Baum | die Bäume | дерево | Der Baum ist sehr alt. | Дерево дуже старе. | au_eu
+blume | die Blume | die Blumen | квітка | Die Blume riecht gut. | Квітка гарно пахне. | -
+wald | der Wald | die Wälder | ліс | Wir gehen im Wald spazieren. | Ми гуляємо в лісі. | final
+see | der See | die Seen | озеро | Der See ist kalt. | Озеро холодне. | long
+meer | das Meer | die Meere | море | Das Meer ist blau. | Море синє. | long
+berg | der Berg | die Berge | гора | Der Berg ist hoch. | Гора висока. | final
+fluss | der Fluss | die Flüsse | річка | Der Fluss heißt Rhein. | Річка називається Рейн. | short
+
+## clothes3 | Одяг 3 | A1 | 3
+mantel | der Mantel | die Mäntel | пальто | Der Mantel ist warm. | Пальто тепле. | -
+pullover | der Pullover | die Pullover | светр | Der Pullover ist zu groß. | Светр завеликий. | er
+socke | die Socke | die Socken | шкарпетка | Wo ist meine Socke? | Де моя шкарпетка? | s
+handschuh | der Handschuh | die Handschuhe | рукавичка | Ich habe einen Handschuh verloren. | Я загубив рукавичку. | h
+schal | der Schal | die Schals | шарф | Der Schal ist rot. | Шарф червоний. | sch
+stiefel | der Stiefel | die Stiefel | чобіт | Im Winter trage ich Stiefel. | Узимку я ношу чоботи. | sp
+t_shirt | das T-Shirt | die T-Shirts | футболка | Das T-Shirt ist weiß. | Футболка біла. | -
+
+## hobbies | Хобі | A1 | 3
+musik | die Musik | - | музика | Ich höre gern Musik. | Я люблю слухати музику. | -
+film | der Film | die Filme | фільм | Der Film ist lustig. | Фільм смішний. | -
+foto | das Foto | die Fotos | фото | Ich mache ein Foto. | Я фотографую. | -
+fussball | der Fußball | - | футбол | Wir spielen Fußball. | Ми граємо у футбол. | ss
+lied | das Lied | die Lieder | пісня | Das Lied ist schön. | Пісня гарна. | ie
+spiel | das Spiel | die Spiele | гра | Das Spiel beginnt um acht. | Гра починається о восьмій. | sp
+hobby | das Hobby | die Hobbys | хобі | Mein Hobby ist Kochen. | Моє хобі — готування. | h_start
+
+## verbs5 | Дії 6 | A1 | 3
+laufen | laufen | - | бігати; іти | Ich laufe jeden Morgen. | Я бігаю щоранку. | au_eu
+schwimmen | schwimmen | - | плавати | Ich schwimme im See. | Я плаваю в озері. | sch
+tanzen | tanzen | - | танцювати | Wir tanzen in der Küche. | Ми танцюємо на кухні. | z
+singen | singen | - | співати | Ich singe unter der Dusche. | Я співаю в душі. | ng
+malen | malen | - | малювати | Das Kind malt einen Hund. | Дитина малює собаку. | -
+lachen | lachen | - | сміятися | Wir lachen viel. | Ми багато сміємося. | ach
+reisen | reisen | - | подорожувати | Ich reise gern. | Я люблю подорожувати. | s
+
+## routine | Мій день | A1 | 3
+aufstehen | aufstehen | - | вставати | Ich stehe um sieben auf. Aufstehen ist schwer. | Я встаю о сьомій. Вставати важко. | sp
+duschen | duschen | - | приймати душ | Ich dusche am Morgen. | Я приймаю душ уранці. | sch
+fruehstuecken | frühstücken | - | снідати | Wir frühstücken zusammen. | Ми снідаємо разом. | ue
+anziehen | anziehen | - | одягатися | Ich ziehe mich an. Anziehen dauert lange. | Я одягаюся. Одягатися довго. | z
+einkaufen | einkaufen | - | робити покупки | Ich gehe einkaufen. | Я йду по покупки. | ei
+putzen | putzen | - | прибирати; чистити | Ich putze meine Zähne. | Я чищу зуби. | z
+fernsehen | fernsehen | - | дивитися телевізор | Am Abend sehe ich fern. Fernsehen macht müde. | Увечері я дивлюся телевізор. Від нього втомлюєшся. | h
+
+## likes | Що я люблю | A1 | 3
+moegen | mögen | - | любити, подобатися | Ich mag Schokolade. Mögen Sie Kaffee? | Я люблю шоколад. Ви любите каву? | oe
+lieben | lieben | - | кохати, дуже любити | Ich liebe meine Familie. | Я люблю свою сім'ю. | ie
+gern | gern | - | охоче | Ich lese gern. | Я люблю читати. | r
+lieblings | Lieblings- | - | улюблений | Rot ist meine Lieblingsfarbe. | Червоний — мій улюблений колір. | ie
+spass | der Spaß | - | задоволення, забава | Deutsch macht Spaß! | Німецька — це весело! | sp
+lecker | lecker | - | смачний | Der Kuchen ist lecker. | Пиріг смачний. | er
+toll | toll | - | чудовий | Das ist eine tolle Idee! | Це чудова ідея! | short
+
+## numbers3 | Числа 3 | A1 | 3
+dreizehn | dreizehn | - | тринадцять | Meine Tochter ist dreizehn. | Моїй доньці тринадцять. | z
+fuenfzehn | fünfzehn | - | п'ятнадцять | Der Bus kommt in fünfzehn Minuten. | Автобус прийде за п'ятнадцять хвилин. | ue
+dreissig | dreißig | - | тридцять | Ich bin dreißig Jahre alt. | Мені тридцять років. | ss
+fuenfzig | fünfzig | - | п'ятдесят | Das Ticket kostet fünfzig Euro. | Квиток коштує п'ятдесят євро. | ich
+tausend | tausend | - | тисяча | Die Stadt ist tausend Jahre alt. | Місту тисяча років. | au_eu
+euro | der Euro | die Euro | євро | Das kostet zehn Euro. | Це коштує десять євро. | eu
+cent | der Cent | die Cent | цент | Ich habe nur fünf Cent. | У мене лише п'ять центів. | z
+
+## calendar | Календар | A1 | 3
+januar | der Januar | - | січень | Im Januar ist es kalt. | У січні холодно. | j
+februar | der Februar | - | лютий | Der Februar ist kurz. | Лютий короткий. | -
+maerz | der März | - | березень | Im März kommt der Frühling. | У березні приходить весна. | z
+april | der April | - | квітень | Im April regnet es oft. | У квітні часто йде дощ. | -
+mai | der Mai | - | травень | Im Mai blühen die Blumen. | У травні цвітуть квіти. | ei
+termin | der Termin | die Termine | запис, зустріч | Ich habe morgen einen Termin. | Завтра в мене запис. | -
+datum | das Datum | die Daten | дата | Welches Datum ist heute? | Яке сьогодні число? | -
+
+## where | Де це? | A1 | 3
+hier | hier | - | тут | Ich wohne hier. | Я живу тут. | ie
+dort | dort | - | там | Der Bahnhof ist dort. | Вокзал там. | r
+links | links | - | ліворуч | Gehen Sie nach links. | Ідіть ліворуч. | -
+rechts | rechts | - | праворуч | Die Apotheke ist rechts. | Аптека праворуч. | ich
+geradeaus | geradeaus | - | прямо | Gehen Sie geradeaus. | Ідіть прямо. | au_eu
+oben | oben | - | нагорі | Das Bad ist oben. | Ванна нагорі. | -
+unten | unten | - | внизу | Die Küche ist unten. | Кухня внизу. | -
+
+## animals3 | Дикі тварини | A1 | 3
+baer | der Bär | die Bären | ведмідь | Der Bär liebt Honig. | Ведмідь любить мед. | ae
+wolf | der Wolf | die Wölfe | вовк | Der Wolf lebt im Wald. | Вовк живе в лісі. | w
+fuchs | der Fuchs | die Füchse | лисиця | Der Fuchs ist rot. | Лисиця руда. | -
+affe | der Affe | die Affen | мавпа | Der Affe isst eine Banane. | Мавпа їсть банан. | e_end
+loewe | der Löwe | die Löwen | лев | Der Löwe schläft. | Лев спить. | oe
+elefant | der Elefant | die Elefanten | слон | Der Elefant ist groß. | Слон великий. | -
+schlange | die Schlange | die Schlangen | змія; черга | Die Schlange ist lang. | Змія довга. | ng
+
+## describe5 | Опис 5 | A1 | 3
+jung | jung | - | молодий | Meine Mutter ist noch jung. | Моя мама ще молода. | j
+nett | nett | - | приємний, милий | Die Nachbarin ist nett. | Сусідка приємна. | short
+laut | laut | - | гучний | Die Musik ist zu laut. | Музика надто гучна. | au_eu
+leise | leise | - | тихий | Bitte sprich leise. | Говори, будь ласка, тихо. | s
+krank | krank | - | хворий | Ich bin heute krank. | Я сьогодні хворий. | -
+gesund | gesund | - | здоровий | Obst ist gesund. | Фрукти корисні. | s
+froh | froh | - | радий | Ich bin froh, dich zu sehen. | Я радий тебе бачити. | h

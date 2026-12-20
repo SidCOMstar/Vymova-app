@@ -1,0 +1,145 @@
+# A1 частина 4.
+
+## kitchen2 | Посуд 2 | A1 | 4
+pfanne | die Pfanne | die Pfannen | сковорідка | Das Ei ist in der Pfanne. | Яйце на сковорідці. | pf
+herd | der Herd | die Herde | плита | Der Topf steht auf dem Herd. | Каструля стоїть на плиті. | final
+ofen | der Ofen | die Öfen | духовка | Der Kuchen ist im Ofen. | Пиріг у духовці. | -
+schuessel | die Schüssel | die Schüsseln | миска | Die Katze trinkt aus der Schüssel. | Кішка п'є з миски. | ue
+kanne | die Kanne | die Kannen | чайник, глечик | Die Kanne ist voll Tee. | Чайник повний чаю. | short
+spuele | die Spüle | die Spülen | мийка | Die Teller sind in der Spüle. | Тарілки в мийці. | sp
+dose | die Dose | die Dosen | банка, бляшанка | Die Dose ist leer. | Банка порожня. | s
+
+## treats | Солодощі й напої | A1 | 4
+schokolade | die Schokolade | die Schokoladen | шоколад | Ich esse gern Schokolade. | Я люблю шоколад. | sch
+eis | das Eis | - | морозиво; лід | Im Sommer esse ich Eis. | Влітку я їм морозиво. | ei
+keks | der Keks | die Kekse | печиво | Der Hund hat den Keks gegessen. | Собака з'їв печиво. | -
+bonbon | das Bonbon | die Bonbons | цукерка | Das Kind will ein Bonbon. | Дитина хоче цукерку. | -
+honig | der Honig | - | мед | Ich trinke Tee mit Honig. | Я п'ю чай з медом. | ich
+bier | das Bier | die Biere | пиво | Ein Bier, bitte. | Одне пиво, будь ласка. | ie
+wein | der Wein | die Weine | вино | Der Wein ist aus Italien. | Вино з Італії. | ei
+
+## vegetables | Овочі | A1 | 4
+karotte | die Karotte | die Karotten | морква | Der Hase isst eine Karotte. | Заєць їсть моркву. | e_end
+kohl | der Kohl | - | капуста | Ich koche Suppe mit Kohl. | Я варю суп з капустою. | h
+paprika | die Paprika | die Paprikas | болгарський перець | Die Paprika ist gelb. | Перець жовтий. | -
+salat | der Salat | die Salate | салат | Ich mache einen Salat. | Я роблю салат. | -
+knoblauch | der Knoblauch | - | часник | Die Suppe riecht nach Knoblauch. | Суп пахне часником. | ach
+bohne | die Bohne | die Bohnen | квасоля, біб | Ich esse gern Bohnen. | Я люблю квасолю. | h
+pilz | der Pilz | die Pilze | гриб | Im Wald wächst ein Pilz. | У лісі росте гриб. | z
+
+## fruit2 | Фрукти 2 | A1 | 4
+erdbeere | die Erdbeere | die Erdbeeren | полуниця | Die Erdbeere ist süß. | Полуниця солодка. | long
+kirsche | die Kirsche | die Kirschen | вишня, черешня | Im Garten wächst eine Kirsche. | У саду росте вишня. | sch
+zitrone | die Zitrone | die Zitronen | лимон | Die Zitrone ist sauer. | Лимон кислий. | z
+traube | die Traube | die Trauben | виноград | Die Trauben sind grün. | Виноград зелений. | au_eu
+pflaume | die Pflaume | die Pflaumen | слива | Oma macht Kuchen mit Pflaumen. | Бабуся пече пиріг зі сливами. | pf
+melone | die Melone | die Melonen | диня, кавун | Die Melone ist groß. | Диня велика. | -
+obst | das Obst | - | фрукти | Obst ist gesund. | Фрукти корисні. | -
+
+## body3 | Тіло 3 | A1 | 4
+gesicht | das Gesicht | die Gesichter | обличчя | Wasch dein Gesicht! | Умий обличчя! | ich
+hals | der Hals | die Hälse | шия; горло | Mein Hals tut weh. | У мене болить горло. | h_start
+schulter | die Schulter | die Schultern | плече | Meine Schulter tut weh. | У мене болить плече. | sch
+knie | das Knie | die Knie | коліно | Mein Knie tut weh. | У мене болить коліно. | ie
+herz | das Herz | die Herzen | серце | Mein Herz schlägt schnell. | Моє серце швидко б'ється. | z
+blut | das Blut | - | кров | Hier ist Blut! | Тут кров! | -
+haut | die Haut | die Häute | шкіра | Die Sonne ist schlecht für die Haut. | Сонце шкодить шкірі. | au_eu
+
+## clothes4 | Одяг 4 | A1 | 4
+bluse | die Bluse | die Blusen | блузка | Die Bluse ist aus Seide. | Блузка з шовку. | s
+anzug | der Anzug | die Anzüge | костюм | Der Mann trägt einen Anzug. | Чоловік у костюмі. | z
+guertel | der Gürtel | die Gürtel | пасок | Der Gürtel ist zu kurz. | Пасок закороткий. | ue
+hut | der Hut | die Hüte | капелюх | Der Hut gehört dem Opa. | Капелюх належить дідусеві. | h_start
+handtasche | die Handtasche | die Handtaschen | сумочка | Die Handtasche ist teuer. | Сумочка дорога. | sch
+armbanduhr | die Armbanduhr | die Armbanduhren | наручний годинник | Meine Armbanduhr ist neu. | Мій наручний годинник новий. | h
+regenjacke | die Regenjacke | die Regenjacken | дощовик | Nimm die Regenjacke mit! | Візьми дощовик! | j
+
+## sport3 | Спорт 3 | A1 | 4
+sport | der Sport | - | спорт | Ich mache jeden Tag Sport. | Я щодня займаюся спортом. | sp
+ball | der Ball | die Bälle | м'яч | Der Hund spielt mit dem Ball. | Собака грається з м'ячем. | -
+mannschaft | die Mannschaft | die Mannschaften | команда | Unsere Mannschaft gewinnt. | Наша команда перемагає. | sch
+schwimmbad | das Schwimmbad | die Schwimmbäder | басейн | Das Schwimmbad ist im Winter offen. | Басейн працює взимку. | sch
+fitnessstudio | das Fitnessstudio | die Fitnessstudios | спортзал | Ich gehe ins Fitnessstudio. | Я йду в спортзал. | sp
+tennis | das Tennis | - | теніс | Spielst du Tennis? | Ти граєш у теніс? | -
+gewinnen | gewinnen | - | вигравати | Wir wollen gewinnen! | Ми хочемо виграти! | w
+
+## jobs3 | Професії 3 | A1 | 4
+polizist | der Polizist | die Polizisten | поліцейський | Der Polizist hilft uns. | Поліцейський нам допомагає. | z
+kellner | der Kellner | die Kellner | офіціант | Der Kellner bringt die Suppe. | Офіціант приносить суп. | er
+friseur | der Friseur | die Friseure | перукар | Der Friseur schneidet meine Haare. | Перукар підстригає мене. | eu
+baecker | der Bäcker | die Bäcker | пекар | Der Bäcker backt Brot. | Пекар пече хліб. | ae
+krankenpfleger | der Krankenpfleger | die Krankenpfleger | медбрат | Der Krankenpfleger ist freundlich. | Медбрат привітний. | pf
+ingenieur | der Ingenieur | die Ingenieure | інженер | Mein Bruder ist Ingenieur. | Мій брат інженер. | -
+student | der Student | die Studenten | студент | Der Student lernt viel. | Студент багато вчиться. | sp
+
+## state | Самопочуття | A1 | 4
+hunger | der Hunger | - | голод | Ich habe Hunger. | Я голодний. | h_start
+durst | der Durst | - | спрага | Ich habe Durst. | Я хочу пити. | -
+schlaefrig | schläfrig | - | сонний | Das Baby ist schläfrig. | Немовля сонне. | ich
+satt | satt | - | ситий | Danke, ich bin satt. | Дякую, я наївся. | s
+mir_ist_kalt | mir ist kalt | - | мені холодно | Mach das Fenster zu, mir ist kalt. | Зачини вікно, мені холодно. | -
+gluecklich | glücklich | - | щасливий | Ich bin heute glücklich. | Сьогодні я щасливий. | ue
+traurig | traurig | - | сумний | Warum bist du traurig? | Чому ти сумний? | ich
+
+## verbs6 | Рухи | A1 | 4
+sitzen | sitzen | - | сидіти | Ich sitze im Zug. | Я сиджу в потягу. | z
+stehen | stehen | - | стояти | Wir stehen an der Haltestelle. | Ми стоїмо на зупинці. | sp
+liegen | liegen | - | лежати | Die Katze liegt auf dem Sofa. | Кішка лежить на дивані. | ie
+springen | springen | - | стрибати | Der Hund springt ins Wasser. | Собака стрибає у воду. | sp
+fallen | fallen | - | падати | Pass auf, nicht fallen! | Обережно, не впади! | -
+fliegen | fliegen | - | літати | Der Vogel fliegt hoch. | Птах летить високо. | ie
+bringen | bringen | - | приносити | Ich bringe dir einen Tee. | Я приношу тобі чай. | ng
+
+## verbs7 | Дієслова 7 | A1 | 4
+kennen | kennen | - | знати (когось) | Ich kenne den Mann. | Я знаю цього чоловіка. | short
+wissen | wissen | - | знати (щось) | Ich weiß es nicht. Wissen Sie es? | Я не знаю. А ви знаєте? | w
+denken | denken | - | думати | Ich denke an dich. | Я думаю про тебе. | -
+glauben | glauben | - | вірити; думати | Ich glaube, das ist richtig. | Думаю, це правильно. | au_eu
+sagen | sagen | - | казати | Was sagst du? | Що ти кажеш? | -
+zeigen | zeigen | - | показувати | Zeig mir das Foto! | Покажи мені фото! | z
+erklaeren | erklären | - | пояснювати | Können Sie das erklären? | Можете це пояснити? | ae
+
+## verbs8 | Дієслова 8 | A1 | 4
+bleiben | bleiben | - | залишатися | Ich bleibe heute zu Hause. | Сьогодні я залишаюся вдома. | ei
+besuchen | besuchen | - | відвідувати | Wir besuchen die Oma. | Ми відвідуємо бабусю. | ach
+treffen | treffen | - | зустрічати | Ich treffe meine Freundin. | Я зустрічаюся з подругою. | short
+anrufen | anrufen | - | телефонувати | Ruf mich an! Ich muss dich anrufen. | Подзвони мені! Мені треба тобі подзвонити. | -
+schicken | schicken | - | надсилати | Ich schicke dir eine Nachricht. | Я надсилаю тобі повідомлення. | sch
+vergessen | vergessen | - | забувати | Ich vergesse immer den Namen. | Я завжди забуваю ім'я. | v
+beginnen | beginnen | - | починати | Der Kurs beginnt um neun. | Курс починається о дев'ятій. | short
+
+## house4 | Дім 4 | A1 | 4
+treppe | die Treppe | die Treppen | сходи | Die Treppe ist steil. | Сходи круті. | short
+dach | das Dach | die Dächer | дах | Die Katze sitzt auf dem Dach. | Кішка сидить на даху. | ach
+wand | die Wand | die Wände | стіна | Das Bild hängt an der Wand. | Картина висить на стіні. | w
+boden | der Boden | die Böden | підлога | Das Spielzeug liegt auf dem Boden. | Іграшка лежить на підлозі. | -
+balkon | der Balkon | die Balkone | балкон | Wir frühstücken auf dem Balkon. | Ми снідаємо на балконі. | -
+keller | der Keller | die Keller | підвал | Das Fahrrad ist im Keller. | Велосипед у підвалі. | er
+miete | die Miete | die Mieten | орендна плата | Die Miete ist hoch. | Орендна плата висока. | ie
+
+## places2 | Місця 2 | A1 | 4
+restaurant | das Restaurant | die Restaurants | ресторан | Das Restaurant ist voll. | Ресторан повний. | -
+kino | das Kino | die Kinos | кінотеатр | Gehen wir ins Kino? | Підемо в кіно? | ie
+museum | das Museum | die Museen | музей | Das Museum ist am Montag zu. | Музей у понеділок зачинений. | -
+baeckerei | die Bäckerei | die Bäckereien | пекарня | Ich kaufe Brötchen in der Bäckerei. | Я купую булочки в пекарні. | ae
+flughafen | der Flughafen | die Flughäfen | аеропорт | Der Flughafen ist weit. | Аеропорт далеко. | h
+polizei | die Polizei | - | поліція | Ruf die Polizei! | Виклич поліцію! | z
+kindergarten | der Kindergarten | die Kindergärten | дитячий садок | Mein Sohn geht in den Kindergarten. | Мій син ходить у дитячий садок. | -
+
+## school3 | Клас | A1 | 4
+tafel | die Tafel | die Tafeln | дошка | Der Lehrer schreibt an die Tafel. | Учитель пише на дошці. | -
+klasse | die Klasse | die Klassen | клас | Meine Klasse ist nett. | Мій клас приємний. | s
+pause | die Pause | die Pausen | перерва | Jetzt machen wir eine Pause. | Тепер зробимо перерву. | au_eu
+pruefung | die Prüfung | die Prüfungen | іспит | Morgen habe ich eine Prüfung. | Завтра в мене іспит. | ue
+fehler | der Fehler | die Fehler | помилка | Das ist kein Fehler. | Це не помилка. | h
+seite | die Seite | die Seiten | сторінка | Öffnen Sie das Buch auf Seite zehn. | Відкрийте книжку на десятій сторінці. | s
+papier | das Papier | - | папір | Hast du ein Blatt Papier? | У тебе є аркуш паперу? | ie
+
+## family3 | Сім'я 3 | A1 | 4
+grosseltern | die Großeltern | - | дідусь і бабуся | Meine Großeltern leben auf dem Land. | Мої дідусь і бабуся живуть у селі. | ss
+onkel | der Onkel | die Onkel | дядько | Mein Onkel wohnt in München. | Мій дядько живе в Мюнхені. | ng
+tante | die Tante | die Tanten | тітка | Meine Tante backt Kuchen. | Моя тітка пече пироги. | e_end
+cousin | der Cousin | die Cousins | двоюрідний брат | Mein Cousin spielt Gitarre. | Мій двоюрідний брат грає на гітарі. | -
+enkel | der Enkel | die Enkel | онук | Der Enkel besucht die Oma. | Онук відвідує бабусю. | ng
+geschwister | die Geschwister | - | брати й сестри | Hast du Geschwister? | У тебе є брати чи сестри? | sch
+verheiratet | verheiratet | - | одружений | Ich bin seit fünf Jahren verheiratet. | Я одружений п'ять років. | v
