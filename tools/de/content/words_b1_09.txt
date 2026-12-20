@@ -1,0 +1,145 @@
+# B1 частина 9.
+
+## time_mgmt | Керування часом | B1 | 9
+prioritaet | die Priorität | die Prioritäten | пріоритет | Was hat die höchste Priorität? | Що має найвищий пріоритет? | ae
+zeitdruck | der Zeitdruck | - | брак часу | Ich arbeite oft unter Zeitdruck. | Я часто працюю в умовах браку часу. | z
+kalender | der Kalender | die Kalender | календар | Ich schreibe den Termin in den Kalender. | Я записую зустріч у календар. | er
+planen | planen | - | планувати | Wir müssen die Woche gut planen. | Нам треба добре спланувати тиждень. | -
+ablenkung | die Ablenkung | die Ablenkungen | відволікання | Das Handy ist eine große Ablenkung. | Телефон дуже відволікає. | ng
+effizient | effizient | - | ефективний | Sie arbeitet sehr effizient. | Вона працює дуже ефективно. | z
+tagesplan | der Tagesplan | die Tagespläne | план на день | Mein Tagesplan ist voll. | Мій план на день заповнений. | ae
+
+## online_study | Онлайн-навчання | B1 | 9
+fernstudium | das Fernstudium | - | заочне навчання | Er macht ein Fernstudium. | Він навчається заочно. | sp
+onlinekurs | der Onlinekurs | die Onlinekurse | онлайн-курс | Der Onlinekurs beginnt am Montag. | Онлайн-курс починається в понеділок. | -
+webinar | das Webinar | die Webinare | вебінар | Das Webinar dauert eine Stunde. | Вебінар триває годину. | w
+lernplattform | die Lernplattform | die Lernplattformen | навчальна платформа | Die Aufgaben sind auf der Lernplattform. | Завдання на навчальній платформі. | pf
+modul | das Modul | die Module | модуль | Das erste Modul ist leicht. | Перший модуль легкий. | -
+abgabe | die Abgabe | die Abgaben | здача (роботи) | Die Abgabe ist am Freitag. | Здача в п'ятницю. | e_end
+selbststaendig | selbstständig | - | самостійно | Hier lernst du selbstständig. | Тут ти навчаєшся самостійно. | ae
+
+## travel_booking | Бронювання подорожі | B1 | 9
+stornieren | stornieren | - | скасувати (бронювання) | Ich möchte die Reise stornieren. | Я хочу скасувати подорож. | sp
+bestaetigung | die Bestätigung | die Bestätigungen | підтвердження | Die Bestätigung kommt per E-Mail. | Підтвердження прийде електронною поштою. | ae
+verfuegbarkeit | die Verfügbarkeit | - | наявність (місць) | Wir prüfen die Verfügbarkeit. | Ми перевіряємо наявність місць. | ue
+fruehbucher | der Frühbucherrabatt | die Frühbucherrabatte | знижка за раннє бронювання | Es gibt einen Frühbucherrabatt. | Є знижка за раннє бронювання. | ue
+reiseversicherung | die Reiseversicherung | die Reiseversicherungen | туристична страховка | Hast du eine Reiseversicherung? | У тебе є туристична страховка? | v
+stornogebuehr | die Stornogebühr | die Stornogebühren | штраф за скасування | Die Stornogebühr ist hoch. | Штраф за скасування високий. | ue
+reiseunterlagen | die Reiseunterlagen | - | документи на подорож | Die Reiseunterlagen sind in der Tasche. | Документи на подорож у сумці. | ei
+
+## sales | Продажі | B1 | 9
+reduziert | reduziert | - | знижений (у ціні) | Die Jacke ist stark reduziert. | Куртка сильно знижена в ціні. | z
+umsatz | der Umsatz | die Umsätze | обіг, виручка | Der Umsatz ist gestiegen. | Виручка зросла. | z
+preisnachlass | der Preisnachlass | die Preisnachlässe | знижка | Bekomme ich einen Preisnachlass? | Я отримаю знижку? | ss
+kassierer | der Kassierer | die Kassierer | касир | Der Kassierer ist sehr nett. | Касир дуже привітний. | ie
+schaufenster | das Schaufenster | die Schaufenster | вітрина | Im Schaufenster steht ein Fahrrad. | У вітрині стоїть велосипед. | sch
+verkauf | der Verkauf | die Verkäufe | продаж | Das Haus steht zum Verkauf. | Будинок виставлено на продаж. | v
+kundenservice | der Kundenservice | - | служба підтримки | Ruf den Kundenservice an. | Подзвони в службу підтримки. | -
+
+## hotel2 | Готель 2 | B1 | 9
+vollpension | die Vollpension | - | повний пансіон | Wir haben Vollpension gebucht. | Ми забронювали повний пансіон. | v
+zimmerservice | der Zimmerservice | - | обслуговування в номері | Ich rufe den Zimmerservice an. | Я дзвоню в обслуговування номерів. | z
+schluesselkarte | die Schlüsselkarte | die Schlüsselkarten | ключ-картка | Die Schlüsselkarte funktioniert nicht. | Ключ-картка не працює. | ue
+minibar | die Minibar | die Minibars | мінібар | Die Getränke aus der Minibar sind teuer. | Напої з мінібару дорогі. | -
+auschecken | auschecken | - | виселятися | Wir müssen um elf auschecken. | Нам треба виселитися об одинадцятій. | au_eu
+weckruf | der Weckruf | die Weckrufe | дзвінок-будильник | Ich hätte gern einen Weckruf um sechs. | Будь ласка, розбудіть мене о шостій. | w
+fruehstuecksraum | der Frühstücksraum | die Frühstücksräume | зала для сніданків | Der Frühstücksraum ist im Erdgeschoss. | Зала для сніданків на першому поверсі. | ue
+
+## car_rent | Оренда авто | B1 | 9
+mietwagen | der Mietwagen | die Mietwagen | орендоване авто | Wir nehmen einen Mietwagen. | Ми беремо авто в оренду. | ie
+vollkasko | die Vollkaskoversicherung | - | повне страхування авто | Ist die Vollkaskoversicherung dabei? | Повне страхування включене? | v
+tankfuellung | die Tankfüllung | die Tankfüllungen | повний бак | Eine Tankfüllung reicht für fünfhundert Kilometer. | Повного баку вистачає на п'ятсот кілометрів. | ue
+kilometer | der Kilometer | die Kilometer | кілометр | Es sind noch zehn Kilometer. | Залишилося ще десять кілометрів. | er
+automatik | die Automatik | - | автоматична коробка | Ich fahre nur Automatik. | Я їжджу тільки на автоматі. | au_eu
+schaltgetriebe | das Schaltgetriebe | die Schaltgetriebe | механічна коробка | Das Auto hat ein Schaltgetriebe. | В авто механічна коробка. | sch
+navi | das Navigationsgerät | die Navigationsgeräte | навігатор | Das Navigationsgerät zeigt den Weg. | Навігатор показує дорогу. | v
+
+## phrasal9 | Дієслова з префіксом 9 | B1 | 9
+aufschreiben | aufschreiben | - | записувати | Kannst du die Nummer aufschreiben? | Можеш записати номер? | sch
+abschliessen | abschließen | - | замикати | Du musst die Tür abschließen. | Тобі треба замкнути двері. | ss
+abwaschen | abwaschen | - | мити посуд | Wer muss heute abwaschen? | Хто сьогодні має мити посуд? | sch
+weglegen | weglegen | - | відкладати | Bitte das Handy weglegen. | Будь ласка, відкладіть телефон. | w
+aufheben | aufheben | - | піднімати; зберігати | Kannst du den Stift aufheben? | Можеш підняти ручку? | au_eu
+nachfragen | nachfragen | - | перепитати | Ich muss noch einmal nachfragen. | Мені треба ще раз перепитати. | ach
+abtrocknen | abtrocknen | - | витирати насухо | Ich helfe dir beim Abtrocknen. | Я допоможу тобі витерти посуд. | -
+
+## intensifiers | Підсилювальні слова | B1 | 9
+voellig | völlig | - | цілком, повністю | Das ist völlig normal. | Це цілком нормально. | oe
+echt | echt | - | справді | Das ist echt cool. | Це справді класно. | ich
+extrem | extrem | - | надзвичайно | Es ist extrem heiß. | Надзвичайно спекотно. | -
+besonders | besonders | - | особливо | Das Essen ist besonders gut. | Їжа особливо смачна. | s
+unglaublich | unglaublich | - | неймовірно | Der Film war unglaublich spannend. | Фільм був неймовірно захопливим. | ich
+wahnsinnig | wahnsinnig | - | шалено | Ich bin wahnsinnig müde. | Я шалено втомлений. | w
+aeusserst | äußerst | - | вкрай | Das ist äußerst wichtig. | Це вкрай важливо. | au_eu
+
+## first_day | Перший робочий день | B1 | 9
+arbeitstag | der Arbeitstag | die Arbeitstage | робочий день | Heute ist mein erster Arbeitstag. | Сьогодні мій перший робочий день. | ei
+einarbeitung | die Einarbeitung | - | введення в роботу | Die Einarbeitung dauert zwei Wochen. | Введення в роботу триває два тижні. | ei
+arbeitsplatz | der Arbeitsplatz | die Arbeitsplätze | робоче місце | Das ist dein Arbeitsplatz. | Це твоє робоче місце. | ae
+begruessung | die Begrüßung | die Begrüßungen | привітання | Danke für die nette Begrüßung. | Дякую за приємне привітання. | ue
+mitarbeiter | der Mitarbeiter | die Mitarbeiter | працівник | Wir haben zwanzig Mitarbeiter. | У нас двадцять працівників. | er
+rundgang | der Rundgang | die Rundgänge | екскурсія (приміщенням) | Wir machen einen Rundgang durch die Firma. | Ми робимо екскурсію фірмою. | ng
+ansprechpartner | der Ansprechpartner | die Ansprechpartner | контактна особа | Wer ist mein Ansprechpartner? | Хто моя контактна особа? | sp
+
+## bills | Рахунки | B1 | 9
+lastschrift | die Lastschrift | die Lastschriften | автосписання | Ich zahle per Lastschrift. | Я плачу автосписанням. | sch
+mahnung | die Mahnung | die Mahnungen | нагадування про борг | Wir haben eine Mahnung bekommen. | Ми отримали нагадування про борг. | ng
+dauerauftrag | der Dauerauftrag | die Daueraufträge | регулярний платіж | Die Miete zahle ich per Dauerauftrag. | Оренду я плачу регулярним платежем. | au_eu
+abrechnung | die Abrechnung | die Abrechnungen | розрахунок, звіт | Die Abrechnung kommt im März. | Розрахунок прийде в березні. | ng
+stromrechnung | die Stromrechnung | die Stromrechnungen | рахунок за світло | Die Stromrechnung ist zu hoch. | Рахунок за світло зависокий. | ng
+betrag | der Betrag | die Beträge | сума | Der Betrag ist schon bezahlt. | Сума вже сплачена. | -
+faellig | fällig | - | що підлягає оплаті | Die Zahlung ist am Ersten fällig. | Платіж треба внести першого числа. | ae
+
+## market | Ринок | B1 | 9
+wochenmarkt | der Wochenmarkt | die Wochenmärkte | щотижневий ринок | Am Samstag gehe ich auf den Wochenmarkt. | У суботу я йду на ринок. | ach
+marktstand | der Marktstand | die Marktstände | ринковий прилавок | Der Marktstand verkauft Käse. | На прилавку продають сир. | sp
+regional | regional | - | місцевий | Ich kaufe gern regionale Produkte. | Я люблю купувати місцеві продукти. | -
+haendler | der Händler | die Händler | торговець | Der Händler ist sehr freundlich. | Торговець дуже привітний. | ae
+handeln | handeln | - | торгуватися | Auf dem Flohmarkt kann man handeln. | На блошиному ринку можна торгуватися. | h_start
+kiste | die Kiste | die Kisten | ящик | Eine Kiste Äpfel, bitte. | Ящик яблук, будь ласка. | e_end
+bund | der Bund | die Bunde | пучок | Ich nehme einen Bund Radieschen. | Я візьму пучок редиски. | -
+
+## phone_plan | Мобільний тариф | B1 | 9
+tarif | der Tarif | die Tarife | тариф | Welcher Tarif ist am günstigsten? | Який тариф найдешевший? | -
+datenvolumen | das Datenvolumen | - | обсяг даних | Mein Datenvolumen ist aufgebraucht. | Мій пакет даних закінчився. | v
+flatrate | die Flatrate | die Flatrates | безлімітний тариф | Ich habe eine Flatrate. | У мене безлімітний тариф. | -
+prepaidkarte | die Prepaidkarte | die Prepaidkarten | передплачена картка | Ich lade meine Prepaidkarte auf. | Я поповнюю свою передплачену картку. | -
+simkarte | die SIM-Karte | die SIM-Karten | SIM-картка | Ich brauche eine neue SIM-Karte. | Мені потрібна нова SIM-картка. | -
+laufzeit | die Laufzeit | die Laufzeiten | термін дії договору | Die Laufzeit ist zwei Jahre. | Термін дії — два роки. | au_eu
+netz | das Netz | die Netze | мережа | Hier habe ich kein Netz. | Тут немає мережі. | z
+
+## it_browser | IT: браузер | B1 | 9
+lesezeichen | das Lesezeichen | die Lesezeichen | закладка | Ich setze ein Lesezeichen. | Я додаю закладку. | z
+tab | der Tab | die Tabs | вкладка | Öffne einen neuen Tab. | Відкрий нову вкладку. | -
+adressleiste | die Adressleiste | die Adressleisten | адресний рядок | Gib die Adresse in die Adressleiste ein. | Введи адресу в адресний рядок. | ei
+suchmaschine | die Suchmaschine | die Suchmaschinen | пошукова система | Welche Suchmaschine benutzt du? | Якою пошуковою системою ти користуєшся? | sch
+erweiterung | die Erweiterung | die Erweiterungen | розширення | Ich installiere eine Erweiterung. | Я встановлюю розширення. | ng
+inkognitomodus | der Inkognitomodus | - | режим інкогніто | Im Inkognitomodus wird nichts gespeichert. | У режимі інкогніто нічого не зберігається. | -
+werbeblocker | der Werbeblocker | die Werbeblocker | блокувальник реклами | Der Werbeblocker ist aktiv. | Блокувальник реклами увімкнений. | w
+
+## it_sheets | IT: таблиці | B1 | 9
+zelle | die Zelle | die Zellen | клітинка | Klick auf die Zelle A1. | Клацни на клітинку A1. | z
+formel | die Formel | die Formeln | формула | Die Formel ist falsch. | Формула неправильна. | -
+diagramm | das Diagramm | die Diagramme | діаграма | Das Diagramm zeigt die Kosten. | Діаграма показує витрати. | -
+summe | die Summe | die Summen | сума | Die Summe steht unten. | Сума внизу. | e_end
+tabellenkalkulation | die Tabellenkalkulation | die Tabellenkalkulationen | електронна таблиця | Ich arbeite oft mit einer Tabellenkalkulation. | Я часто працюю з електронними таблицями. | -
+durchschnitt | der Durchschnitt | die Durchschnitte | середнє значення | Der Durchschnitt ist zweiundzwanzig. | Середнє значення — двадцять два. | sch
+markieren | markieren | - | виділяти | Markiere die ganze Spalte. | Виділи весь стовпчик. | ie
+
+## ai_summary | ШІ: стислий виклад | B1 | 9
+zusammenfassen | zusammenfassen | - | підсумовувати | Kannst du den Text zusammenfassen? | Можеш коротко викласти текст? | z
+kernaussage | die Kernaussage | die Kernaussagen | головна думка | Was ist die Kernaussage? | Яка головна думка? | au_eu
+absatz | der Absatz | die Absätze | абзац | Lies den ersten Absatz. | Прочитай перший абзац. | z
+wesentlich | wesentlich | - | суттєвий | Das ist der wesentliche Punkt. | Це суттєвий момент. | ich
+ausfuehrlich | ausführlich | - | детально | Bitte erkläre es ausführlich. | Будь ласка, поясни це детально. | ue
+hauptpunkt | der Hauptpunkt | die Hauptpunkte | головний пункт | Nenne die drei Hauptpunkte. | Назви три головні пункти. | au_eu
+knapp | knapp | - | стисло | Die Antwort soll knapp sein. | Відповідь має бути стислою. | -
+
+## docs_license | Документація: ліцензія | B1 | 9
+urheberrecht | das Urheberrecht | - | авторське право | Der Text ist durch das Urheberrecht geschützt. | Текст захищений авторським правом. | ach
+nutzungsbedingungen | die Nutzungsbedingungen | - | умови використання | Lies die Nutzungsbedingungen. | Прочитай умови використання. | ng
+erlaubt | erlaubt | - | дозволено | Das Kopieren ist erlaubt. | Копіювання дозволене. | au_eu
+verboten | verboten | - | заборонено | Der Verkauf ist verboten. | Продаж заборонений. | v
+kommerziell | kommerziell | - | комерційний | Die kommerzielle Nutzung kostet Geld. | Комерційне використання платне. | -
+quellcode | der Quellcode | - | вихідний код | Der Quellcode ist öffentlich. | Вихідний код відкритий. | -
+namensnennung | die Namensnennung | - | зазначення авторства | Die Namensnennung ist Pflicht. | Зазначення авторства обов'язкове. | ng

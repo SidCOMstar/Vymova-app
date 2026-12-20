@@ -1,0 +1,145 @@
+# B1 частина 7.
+
+## fashion | Мода | B1 | 7
+mode | die Mode | - | мода | Sie interessiert sich für Mode. | Вона цікавиться модою. | e_end
+modisch | modisch | - | модний | Die Jacke ist sehr modisch. | Куртка дуже модна. | sch
+stil | der Stil | die Stile | стиль | Ich mag deinen Stil. | Мені подобається твій стиль. | sp
+altmodisch | altmodisch | - | старомодний | Das Kleid ist altmodisch. | Сукня старомодна. | sch
+gestreift | gestreift | - | смугастий | Er trägt ein gestreiftes Hemd. | Він у смугастій сорочці. | sp
+kariert | kariert | - | картатий | Der Rock ist kariert. | Спідниця картата. | ie
+designer | der Designer | die Designer | дизайнер | Der Designer kommt aus Italien. | Дизайнер з Італії. | er
+
+## insurance | Страхування | B1 | 7
+krankenversicherung | die Krankenversicherung | die Krankenversicherungen | медичне страхування | In Deutschland braucht man eine Krankenversicherung. | У Німеччині потрібне медичне страхування. | v
+haftpflicht | die Haftpflichtversicherung | - | страхування відповідальності | Die Haftpflichtversicherung zahlt den Schaden. | Страховка відповідальності покриває збитки. | pf
+versichert | versichert | - | застрахований | Bist du versichert? | Ти застрахований? | v
+beitrag_vers | der Versicherungsbeitrag | die Versicherungsbeiträge | страховий внесок | Der Versicherungsbeitrag ist monatlich. | Страховий внесок щомісячний. | ei
+schadensmeldung | die Schadensmeldung | die Schadensmeldungen | заява про шкоду | Ich schicke eine Schadensmeldung. | Я надсилаю заяву про шкоду. | ng
+police | die Versicherungspolice | die Versicherungspolicen | страховий поліс | Wo ist die Versicherungspolice? | Де страховий поліс? | ie
+selbstbeteiligung | die Selbstbeteiligung | - | франшиза | Die Selbstbeteiligung ist hundert Euro. | Франшиза — сто євро. | ng
+
+## festival | Фестиваль | B1 | 7
+buehne_fest | die Hauptbühne | die Hauptbühnen | головна сцена | Die Band spielt auf der Hauptbühne. | Гурт грає на головній сцені. | ue
+zeltplatz | der Zeltplatz | die Zeltplätze | наметове містечко | Der Zeltplatz ist voll. | Наметове містечко заповнене. | z
+armbaendchen | das Armbändchen | die Armbändchen | браслет учасника | Ohne Armbändchen kommst du nicht rein. | Без браслета тебе не пустять. | ae
+stimmung | die Stimmung | - | настрій, атмосфера | Die Stimmung ist super. | Атмосфера чудова. | sp
+menge | die Menschenmenge | die Menschenmengen | натовп | Die Menschenmenge tanzt. | Натовп танцює. | ng
+auftritt | der Auftritt | die Auftritte | виступ | Der Auftritt beginnt um neun. | Виступ починається о дев'ятій. | au_eu
+gummistiefel | die Gummistiefel | - | гумові чоботи | Nimm Gummistiefel mit, es regnet. | Візьми гумові чоботи, іде дощ. | ie
+
+## habits | Звички | B1 | 7
+angewohnheit | die Angewohnheit | die Angewohnheiten | звичка (часто погана) | Das ist eine schlechte Angewohnheit. | Це погана звичка. | ei
+regelmaessig | regelmäßig | - | регулярно | Ich treibe regelmäßig Sport. | Я регулярно займаюся спортом. | ss
+gewoehnt | gewöhnt sein an | - | звикнути до | Ich bin an das Wetter gewöhnt. | Я звик до погоди. | oe
+abgewoehnen | abgewöhnen | - | відучувати(ся) | Ich will mir das Rauchen abgewöhnen. | Я хочу кинути палити. | oe
+routine | die Routine | - | рутина, розпорядок | Ich brauche eine Routine. | Мені потрібен розпорядок. | -
+taeglich | täglich | - | щодня | Ich lerne täglich Deutsch. | Я щодня вчу німецьку. | ae
+ab_und_zu | ab und zu | - | час від часу | Ab und zu esse ich Fastfood. | Час від часу я їм фастфуд. | z
+
+## wildlife | Дика природа | B1 | 7
+wildtier | das Wildtier | die Wildtiere | дика тварина | Füttere keine Wildtiere! | Не годуй диких тварин! | ie
+lebensraum | der Lebensraum | die Lebensräume | середовище існування | Der Wald ist ihr Lebensraum. | Ліс — їхнє середовище існування. | au_eu
+aussterben | aussterben | - | вимирати | Viele Tiere sterben aus. | Багато тварин вимирає. | au_eu
+naturschutz | der Naturschutz | - | охорона природи | Naturschutz ist wichtig. | Охорона природи важлива. | z
+jagen | jagen | - | полювати | Der Wolf jagt in der Nacht. | Вовк полює вночі. | j
+nationalpark | der Nationalpark | die Nationalparks | національний парк | Wir besuchen einen Nationalpark. | Ми відвідуємо національний парк. | -
+selten_art | die seltene Art | die seltenen Arten | рідкісний вид | Das ist eine seltene Art. | Це рідкісний вид. | -
+
+## medicine | Ліки | B1 | 7
+beipackzettel | der Beipackzettel | die Beipackzettel | інструкція до ліків | Lies den Beipackzettel. | Прочитай інструкцію до ліків. | ei
+rezeptfrei | rezeptfrei | - | без рецепта | Das Mittel ist rezeptfrei. | Засіб продається без рецепта. | z
+antibiotikum | das Antibiotikum | die Antibiotika | антибіотик | Ich muss ein Antibiotikum nehmen. | Мені треба приймати антибіотик. | -
+einnehmen | einnehmen | - | приймати (ліки) | Nehmen Sie das vor dem Essen ein. | Приймайте це перед їжею. | ei
+wirken | wirken | - | діяти | Die Tablette wirkt schnell. | Таблетка діє швидко. | w
+verschreiben | verschreiben | - | виписувати (ліки) | Der Arzt hat mir Tabletten verschrieben. | Лікар виписав мені таблетки. | v
+apotheker | der Apotheker | die Apotheker | фармацевт | Frag den Apotheker. | Запитай фармацевта. | er
+
+## relative | Підрядні речення | B1 | 7
+welcher | welcher | - | який (котрий) | Welcher Bus fährt zum Bahnhof? | Який автобус їде до вокзалу? | -
+woraus | woraus | - | з чого | Woraus ist dieser Tisch gemacht? | З чого зроблений цей стіл? | -
+was_relativ | alles, was | - | усе, що | Alles, was du sagst, stimmt. | Усе, що ти кажеш, правда. | -
+dessen | dessen | - | чий | Der Mann, dessen Auto hier steht, ist mein Nachbar. | Чоловік, чия машина тут стоїть, — мій сусід. | ss
+wer_relativ | wer auch immer | - | хто б не | Wer auch immer kommt, ist willkommen. | Хто б не прийшов, ласкаво просимо. | -
+womit | womit | - | чим | Womit schreibst du? | Чим ти пишеш? | -
+worueber | worüber | - | про що | Worüber sprecht ihr? | Про що ви говорите? | ue
+
+## phrasal7 | Дієслова з префіксом 7 | B1 | 7
+anrufen_zur | zurückschreiben | - | відписати | Ich schreibe dir später zurück. | Я тобі пізніше відпишу. | ue
+herunterfahren | herunterfahren | - | вимикати (комп'ютер) | Bitte den Computer herunterfahren. | Будь ласка, вимкни комп'ютер. | er
+aufwachen | aufwachen | - | прокидатися | Ich wache um sechs Uhr auf. | Я прокидаюся о шостій. | au_eu
+einschlafen | einschlafen | - | засинати | Ich kann nicht einschlafen. | Я не можу заснути. | ei
+ankommen | ankommen | - | прибувати | Wann wird der Zug ankommen? | Коли прибуде потяг? | -
+abfahren | abfahren | - | відправлятися | Der Bus muss gleich abfahren. | Автобус має зараз відправитися. | -
+vorlesen | vorlesen | - | читати вголос | Papa liest eine Geschichte vor. | Тато читає вголос казку. | v
+
+## conflict | Конфлікт | B1 | 7
+streit | der Streit | die Streitigkeiten | сварка | Wir hatten einen Streit. | У нас була сварка. | sp
+sich_entschuldigen | sich entschuldigen | - | вибачатися | Er will sich bei dir entschuldigen. | Він хоче перед тобою вибачитися. | -
+versoehnen | sich versöhnen | - | миритися | Sie haben sich versöhnt. | Вони помирилися. | oe
+kompromiss | der Kompromiss | die Kompromisse | компроміс | Wir finden einen Kompromiss. | Ми знаходимо компроміс. | ss
+beleidigen | beleidigen | - | ображати | Ich wollte dich nicht beleidigen. | Я не хотів тебе образити. | ei
+loesung | die Lösung | die Lösungen | рішення, розв'язок | Wir brauchen eine Lösung. | Нам потрібне рішення. | oe
+missverstaendnis | das Missverständnis | die Missverständnisse | непорозуміння | Das war ein Missverständnis. | Це було непорозуміння. | ae
+
+## football | Футбол | B1 | 7
+elfmeter | der Elfmeter | die Elfmeter | пенальті | Der Schiedsrichter gibt einen Elfmeter. | Суддя призначає пенальті. | er
+torwart | der Torwart | die Torhüter | воротар | Der Torwart hält den Ball. | Воротар ловить м'яч. | -
+abseits | das Abseits | - | офсайд | Das war Abseits! | Це був офсайд! | ei
+halbzeit | die Halbzeit | die Halbzeiten | тайм; перерва | Nach der Halbzeit spielen sie besser. | Після перерви вони грають краще. | h_start
+unentschieden | unentschieden | - | нічия | Das Spiel endet unentschieden. | Гра закінчується внічию. | sch
+verlaengerung | die Verlängerung | die Verlängerungen | додатковий час | Es gibt eine Verlängerung. | Буде додатковий час. | ae
+rote_karte | die Rote Karte | die Roten Karten | червона картка | Er bekommt die Rote Karte. | Він отримує червону картку. | -
+
+## memories | Спогади | B1 | 7
+sich_erinnern | sich erinnern | - | пам'ятати, згадувати | Sie kann sich gut erinnern. | Вона добре пам'ятає. | -
+gedaechtnis | das Gedächtnis | - | пам'ять | Ich habe ein gutes Gedächtnis. | У мене хороша пам'ять. | ae
+vergangenheit | die Vergangenheit | - | минуле | Die Vergangenheit ist vorbei. | Минуле минуло. | v
+nostalgisch | nostalgisch | - | ностальгійний | Ich werde nostalgisch. | Мене охоплює ностальгія. | sch
+unvergesslich | unvergesslich | - | незабутній | Der Urlaub war unvergesslich. | Відпустка була незабутня. | ss
+andenken_mem | das Erinnerungsstück | die Erinnerungsstücke | пам'ятна річ | Das Foto ist ein Erinnerungsstück. | Це фото — пам'ятна річ. | ue
+erleben | erleben | - | переживати (досвід) | Wir haben viel erlebt. | Ми багато пережили. | long
+
+## parenting | Виховання дітей | B1 | 7
+erziehung | die Erziehung | - | виховання | Die Erziehung ist nicht leicht. | Виховання — непроста справа. | ie
+loben | loben | - | хвалити | Lob dein Kind oft. | Часто хвали свою дитину. | long
+bestrafen | bestrafen | - | карати | Man soll Kinder nicht hart bestrafen. | Дітей не слід суворо карати. | sp
+verbieten | verbieten | - | забороняти | Ich verbiete dir das nicht. | Я тобі цього не забороняю. | v
+erlauben | erlauben | - | дозволяти | Meine Eltern erlauben mir alles. | Батьки мені все дозволяють. | au_eu
+babysitter | der Babysitter | die Babysitter | няня | Heute kommt der Babysitter. | Сьогодні прийде няня. | er
+taschengeld | das Taschengeld | - | кишенькові гроші | Mein Sohn bekommt zehn Euro Taschengeld. | Мій син отримує десять євро кишенькових. | sch
+
+## it_files | IT: файли | B1 | 7
+dateiname | der Dateiname | die Dateinamen | назва файлу | Der Dateiname ist zu lang. | Назва файлу задовга. | ei
+verschieben_datei | die Datei verschieben | - | перемістити файл | Ich verschiebe die Datei in den Ordner. | Я переміщую файл у папку. | sch
+komprimieren | komprimieren | - | стиснути | Komprimiere die Fotos. | Стисни фото. | ie
+dateigroesse | die Dateigröße | die Dateigrößen | розмір файлу | Die Dateigröße ist zwei Megabyte. | Розмір файлу — два мегабайти. | oe
+freigeben | freigeben | - | надати спільний доступ | Ich gebe den Ordner frei. | Я відкриваю спільний доступ до папки. | ei
+schreibgeschuetzt | schreibgeschützt | - | лише для читання | Die Datei ist schreibgeschützt. | Файл лише для читання. | ue
+duplikat | das Duplikat | die Duplikate | дублікат | Lösch das Duplikat. | Видали дублікат. | -
+
+## it_accounts | IT: облікові записи | B1 | 7
+registrieren | registrieren | - | реєструватися | Registriere dich mit deiner E-Mail. | Зареєструйся через свою пошту. | ie
+passwort_vergessen | Passwort vergessen | - | забули пароль | Klick auf „Passwort vergessen“. | Натисни «Забули пароль». | -
+zwei_faktor | die Zwei-Faktor-Authentifizierung | - | двофакторна автентифікація | Aktiviere die Zwei-Faktor-Authentifizierung. | Увімкни двофакторну автентифікацію. | z
+bestaetigungscode | der Bestätigungscode | die Bestätigungscodes | код підтвердження | Gib den Bestätigungscode ein. | Введи код підтвердження. | ae
+gesperrt | gesperrt | - | заблокований | Mein Konto ist gesperrt. | Мій акаунт заблоковано. | sp
+berechtigung | die Berechtigung | die Berechtigungen | дозвіл | Die App braucht eine Berechtigung. | Застосунку потрібен дозвіл. | ng
+konto_loeschen | das Konto löschen | - | видалити акаунт | Ich will mein Konto löschen. | Я хочу видалити свій акаунт. | oe
+
+## ai_data | ШІ і дані | B1 | 7
+trainingsdaten | die Trainingsdaten | - | навчальні дані | Die Trainingsdaten sind öffentlich. | Навчальні дані відкриті. | ng
+voreingenommen | voreingenommen | - | упереджений | Das Modell ist voreingenommen. | Модель упереджена. | v
+anonymisieren | anonymisieren | - | анонімізувати | Wir anonymisieren die Daten. | Ми анонімізуємо дані. | ie
+kennzeichnen | kennzeichnen | - | позначати | Wir kennzeichnen die Bilder. | Ми позначаємо зображення. | ich
+muster | das Muster | die Muster | шаблон, закономірність | Die KI erkennt Muster. | ШІ розпізнає закономірності. | er
+statistik | die Statistik | die Statistiken | статистика | Die Statistik zeigt einen Trend. | Статистика показує тенденцію. | sp
+vorhersage | die Vorhersage | die Vorhersagen | прогноз | Die Vorhersage war richtig. | Прогноз був правильний. | v
+
+## docs_changelog | Документація: журнал змін | B1 | 7
+neu_hinzugefuegt | hinzugefügt | - | додано | Neue Funktion hinzugefügt. | Додано нову функцію. | ue
+entfernt | entfernt | - | вилучено | Die alte Option wurde entfernt. | Стару опцію вилучено. | -
+behoben | behoben | - | виправлено | Der Fehler ist behoben. | Помилку виправлено. | long
+geaendert | geändert | - | змінено | Das Design wurde geändert. | Дизайн змінено. | ae
+verbesserung | die Verbesserung | die Verbesserungen | покращення | Viele kleine Verbesserungen. | Багато дрібних покращень. | v
+veraltet_markiert | als veraltet markiert | - | позначено застарілим | Die Methode ist als veraltet markiert. | Метод позначено застарілим. | -
+versionsnummer | die Versionsnummer | die Versionsnummern | номер версії | Die Versionsnummer ist zwei Punkt null. | Номер версії — два нуль. | v

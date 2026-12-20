@@ -1,0 +1,145 @@
+# B1 частина 13.
+
+## library | Бібліотека | B1 | 13
+bibliotheksausweis | der Bibliotheksausweis | die Bibliotheksausweise | читацький квиток | Ohne Bibliotheksausweis geht es nicht. | Без читацького квитка не можна. | ei
+leihfrist | die Leihfrist | die Leihfristen | термін позики | Die Leihfrist ist vier Wochen. | Книжку дають на чотири тижні. | ei
+verlaengern | verlängern | - | продовжувати | Kann ich das Buch verlängern? | Можна продовжити книжку? | ae
+zurueckbringen | zurückbringen | - | повертати (приносити назад) | Ich muss die Bücher zurückbringen. | Мені треба повернути книжки. | ue
+lesesaal | der Lesesaal | die Lesesäle | читальна зала | Im Lesesaal ist es still. | У читальній залі тихо. | long
+sachbuch | das Sachbuch | die Sachbücher | науково-популярна книжка | Dieses Sachbuch ist sehr interessant. | Ця науково-популярна книжка дуже цікава. | ach
+mahngebuehr | die Mahngebühr | die Mahngebühren | штраф за прострочення | Die Mahngebühr ist ein Euro. | Штраф за прострочення — один євро. | ue
+
+## cruise | Круїз | B1 | 13
+kreuzfahrt | die Kreuzfahrt | die Kreuzfahrten | круїз | Meine Eltern machen eine Kreuzfahrt. | Мої батьки їдуть у круїз. | eu
+kabine | die Kabine | die Kabinen | каюта | Unsere Kabine hat ein Fenster. | У нашій каюті є вікно. | e_end
+deck | das Deck | die Decks | палуба | Wir sitzen auf dem Deck. | Ми сидимо на палубі. | -
+kapitaen | der Kapitän | die Kapitäne | капітан | Der Kapitän begrüßt die Gäste. | Капітан вітає гостей. | ae
+seekrank | seekrank | - | хворий на морську хворобу | Ich werde schnell seekrank. | Мене швидко заколисує на морі. | long
+rettungsweste | die Rettungsweste | die Rettungswesten | рятувальний жилет | Die Rettungsweste ist unter dem Sitz. | Рятувальний жилет під сидінням. | w
+passagier | der Passagier | die Passagiere | пасажир | Alle Passagiere sind an Bord. | Усі пасажири на борту. | ie
+
+## building | Будівництво | B1 | 13
+kran | der Kran | die Kräne | підйомний кран | Der Kran ist sehr hoch. | Кран дуже високий. | r
+bauarbeiter | der Bauarbeiter | die Bauarbeiter | будівельник | Die Bauarbeiter machen Pause. | Будівельники мають перерву. | au_eu
+gebaeude | das Gebäude | die Gebäude | будівля | Das Gebäude ist neu. | Будівля нова. | au_eu
+ziegel | der Ziegel | die Ziegel | цегла | Das Haus ist aus Ziegeln. | Будинок з цегли. | z
+beton | der Beton | - | бетон | Die Wand ist aus Beton. | Стіна з бетону. | -
+architekt | der Architekt | die Architekten | архітектор | Der Architekt zeigt uns den Plan. | Архітектор показує нам план. | ich
+geruest | das Gerüst | die Gerüste | риштування | Am Haus steht ein Gerüst. | Біля будинку стоїть риштування. | ue
+
+## voting | Вибори | B1 | 13
+waehlen | wählen | - | обирати, голосувати | Am Sonntag gehen wir wählen. | У неділю ми йдемо голосувати. | ae
+stimmzettel | der Stimmzettel | die Stimmzettel | виборчий бюлетень | Kreuzen Sie den Stimmzettel an. | Позначте хрестиком бюлетень. | sp
+wahllokal | das Wahllokal | die Wahllokale | виборча дільниця | Das Wahllokal ist in der Schule. | Виборча дільниця в школі. | h
+partei | die Partei | die Parteien | партія | Welche Partei wählst du? | За яку партію ти голосуєш? | ei
+kandidat | der Kandidat | die Kandidaten | кандидат | Der Kandidat hält eine Rede. | Кандидат виголошує промову. | -
+briefwahl | die Briefwahl | - | голосування поштою | Ich mache Briefwahl. | Я голосую поштою. | ie
+wahlkampf | der Wahlkampf | die Wahlkämpfe | виборча кампанія | Der Wahlkampf beginnt. | Виборча кампанія починається. | pf
+
+## park_day | День у парку | B1 | 13
+picknickdecke | die Picknickdecke | die Picknickdecken | ковдра для пікніка | Leg die Picknickdecke auf das Gras. | Постели ковдру для пікніка на траву. | e_end
+schaukel | die Schaukel | die Schaukeln | гойдалка | Das Kind sitzt auf der Schaukel. | Дитина сидить на гойдалці. | au_eu
+rutsche | die Rutsche | die Rutschen | гірка | Die Rutsche ist sehr lang. | Гірка дуже довга. | z
+teich | der Teich | die Teiche | ставок | Im Teich schwimmen Enten. | У ставку плавають качки. | ich
+sandkasten | der Sandkasten | die Sandkästen | пісочниця | Die Kinder spielen im Sandkasten. | Діти граються в пісочниці. | s
+grillplatz | der Grillplatz | die Grillplätze | місце для гриля | Der Grillplatz ist schon besetzt. | Місце для гриля вже зайняте. | z
+parkbank | die Parkbank | die Parkbänke | лавка в парку | Wir sitzen auf einer Parkbank. | Ми сидимо на лавці в парку. | -
+
+## amusement_park | Парк розваг | B1 | 13
+freizeitpark | der Freizeitpark | die Freizeitparks | парк розваг | Am Samstag fahren wir in den Freizeitpark. | У суботу ми їдемо в парк розваг. | z
+achterbahn | die Achterbahn | die Achterbahnen | американські гірки | Die Achterbahn ist sehr schnell. | Американські гірки дуже швидкі. | ach
+karussell | das Karussell | die Karussells | карусель | Die Kleinen fahren Karussell. | Малюки катаються на каруселі. | ss
+riesenrad | das Riesenrad | die Riesenräder | оглядове колесо | Vom Riesenrad sieht man die ganze Stadt. | З оглядового колеса видно все місто. | ie
+nervenkitzel | der Nervenkitzel | - | гострі відчуття | Ich liebe den Nervenkitzel. | Я люблю гострі відчуття. | v
+geisterbahn | die Geisterbahn | die Geisterbahnen | кімната жахів | Die Geisterbahn ist gruselig. | Кімната жахів моторошна. | ei
+zuckerwatte | die Zuckerwatte | - | цукрова вата | Ich kaufe Zuckerwatte. | Я купую цукрову вату. | z
+
+## food_review | Відгук про їжу | B1 | 13
+restaurantkritik | die Restaurantkritik | die Restaurantkritiken | рецензія на ресторан | Ich lese eine Restaurantkritik. | Я читаю рецензію на ресторан. | au_eu
+wuerzig | würzig | - | пряний | Die Suppe ist schön würzig. | Суп приємно пряний. | ich
+fade | fade | - | прісний | Das Essen war ziemlich fade. | Їжа була досить прісна. | e_end
+zaeh | zäh | - | жорсткий (м'ясо) | Das Fleisch ist zäh. | М'ясо жорстке. | ae
+saftig | saftig | - | соковитий | Der Braten ist sehr saftig. | Печеня дуже соковита. | ich
+versalzen | versalzen | - | пересолений | Die Suppe ist versalzen. | Суп пересолений. | v
+bedienung | die Bedienung | - | обслуговування | Die Bedienung war sehr freundlich. | Обслуговування було дуже привітним. | ng
+
+## fame | Слава | B1 | 13
+beruehmt | berühmt | - | відомий, знаменитий | Sie ist eine berühmte Sängerin. | Вона знаменита співачка. | ue
+ruhm | der Ruhm | - | слава | Ruhm ist ihm nicht wichtig. | Слава для нього не важлива. | h
+star | der Star | die Stars | зірка | Er ist ein großer Star. | Він велика зірка. | -
+promi | der Promi | die Promis | знаменитість | Im Restaurant sitzt ein Promi. | У ресторані сидить знаменитість. | -
+autogramm | das Autogramm | die Autogramme | автограф | Kann ich ein Autogramm haben? | Можна автограф? | au_eu
+paparazzi | die Paparazzi | - | папараці | Die Paparazzi warten vor dem Hotel. | Папараці чекають біля готелю. | z
+interview | das Interview | die Interviews | інтерв'ю | Sie gibt ein Interview. | Вона дає інтерв'ю. | v
+
+## fears | Страхи | B1 | 13
+hoehenangst | die Höhenangst | - | страх висоти | Ich habe Höhenangst. | Я боюся висоти. | oe
+panik | die Panik | - | паніка | Keine Panik! | Без паніки! | -
+fuerchten | fürchten | - | боятися | Ich fürchte, wir sind zu spät. | Боюся, ми запізнилися. | ue
+gruselig | gruselig | - | моторошний | Der Film war sehr gruselig. | Фільм був дуже моторошний. | ich
+phobie | die Phobie | die Phobien | фобія | Er hat eine Phobie vor Spinnen. | У нього фобія павуків. | ie
+platzangst | die Platzangst | - | клаустрофобія | Im Aufzug bekomme ich Platzangst. | У ліфті в мене клаустрофобія. | z
+gaensehaut | die Gänsehaut | - | гусяча шкіра | Ich bekomme Gänsehaut. | У мене мурашки по шкірі. | ae
+
+## university | Університет | B1 | 13
+hoersaal | der Hörsaal | die Hörsäle | лекційна аудиторія | Der Hörsaal ist voll. | Лекційна аудиторія повна. | oe
+vorlesung | die Vorlesung | die Vorlesungen | лекція | Die Vorlesung beginnt um neun. | Лекція починається о дев'ятій. | v
+seminar | das Seminar | die Seminare | семінар | Im Seminar diskutieren wir viel. | На семінарі ми багато дискутуємо. | -
+semester | das Semester | die Semester | семестр | Das Semester beginnt im Oktober. | Семестр починається в жовтні. | er
+studiengebuehr | die Studiengebühr | die Studiengebühren | плата за навчання | Hier gibt es keine Studiengebühr. | Тут немає плати за навчання. | ue
+mensa | die Mensa | die Mensen | студентська їдальня | Wir essen in der Mensa. | Ми їмо в студентській їдальні. | -
+professor | der Professor | die Professoren | професор | Der Professor erklärt sehr gut. | Професор дуже добре пояснює. | -
+
+## car_parts | Частини авто | B1 | 13
+scheibenwischer | der Scheibenwischer | die Scheibenwischer | склоочисник | Der Scheibenwischer quietscht. | Склоочисник скрипить. | sch
+scheinwerfer | der Scheinwerfer | die Scheinwerfer | фара | Ein Scheinwerfer ist kaputt. | Одна фара розбита. | ei
+kupplung | die Kupplung | die Kupplungen | зчеплення | Tritt die Kupplung! | Вичави зчеплення! | ng
+gaspedal | das Gaspedal | die Gaspedale | педаль газу | Drück nicht so fest aufs Gaspedal. | Не тисни так сильно на газ. | -
+auspuff | der Auspuff | die Auspuffe | вихлопна труба | Der Auspuff ist sehr laut. | Вихлопна труба дуже гучна. | pf
+motorhaube | die Motorhaube | die Motorhauben | капот | Öffne die Motorhaube. | Відкрий капот. | au_eu
+batterie | die Batterie | die Batterien | акумулятор | Die Batterie ist leer. | Акумулятор розрядився. | ie
+
+## house_problems | Проблеми в домі | B1 | 13
+wasserschaden | der Wasserschaden | die Wasserschäden | пошкодження водою | Wir haben einen Wasserschaden im Bad. | У ванній нас затопило. | sch
+schimmel | der Schimmel | - | цвіль | An der Wand ist Schimmel. | На стіні цвіль. | sch
+rohr | das Rohr | die Rohre | труба | Das Rohr ist geplatzt. | Трубу прорвало. | r
+heizungsausfall | der Heizungsausfall | die Heizungsausfälle | вимкнення опалення | Wegen Heizungsausfall ist es kalt. | Через вимкнення опалення холодно. | ei
+riss | der Riss | die Risse | тріщина | In der Decke ist ein Riss. | На стелі тріщина. | ss
+feuchtigkeit | die Feuchtigkeit | - | вологість | Die Feuchtigkeit ist zu hoch. | Вологість зависока. | eu
+ungeziefer | das Ungeziefer | - | шкідники (комахи) | In der Küche ist Ungeziefer. | На кухні завелися шкідники. | ie
+
+## it_forms | IT: онлайн-форми | B1 | 13
+pflichtfeld | das Pflichtfeld | die Pflichtfelder | обов'язкове поле | Das ist ein Pflichtfeld. | Це обов'язкове поле. | pf
+absenden | absenden | - | надсилати (форму) | Du kannst das Formular jetzt absenden. | Тепер можеш надіслати форму. | -
+dropdown | das Dropdown-Menü | die Dropdown-Menüs | спадне меню | Wähle das Land im Dropdown-Menü. | Вибери країну в спадному меню. | ue
+kontrollkaestchen | das Kontrollkästchen | die Kontrollkästchen | прапорець (галочка) | Setz ein Häkchen in das Kontrollkästchen. | Постав галочку в полі. | ae
+eingabefeld | das Eingabefeld | die Eingabefelder | поле введення | Das Eingabefeld ist leer. | Поле введення порожнє. | ei
+sternchen | das Sternchen | die Sternchen | зірочка | Felder mit Sternchen sind Pflicht. | Поля із зірочкою обов'язкові. | sp
+ungueltig | ungültig | - | недійсний | Die E-Mail-Adresse ist ungültig. | Адреса електронної пошти недійсна. | ue
+
+## it_smart | IT: розумні пристрої | B1 | 13
+smartwatch | die Smartwatch | die Smartwatches | розумний годинник | Meine Smartwatch zählt die Schritte. | Мій розумний годинник рахує кроки. | -
+saugroboter | der Saugroboter | die Saugroboter | робот-пилосос | Der Saugroboter putzt die Wohnung. | Робот-пилосос прибирає квартиру. | au_eu
+vernetzt | vernetzt | - | підключений до мережі | Alle Geräte sind vernetzt. | Усі пристрої з'єднані в мережу. | v
+smarthome | das Smart Home | - | розумний дім | Wir haben ein Smart Home. | У нас розумний дім. | -
+steuern | steuern | - | керувати | Ich kann das Licht mit dem Handy steuern. | Я можу керувати світлом з телефона. | eu
+fernbedienung | die Fernbedienung | die Fernbedienungen | пульт | Wo ist die Fernbedienung? | Де пульт? | ng
+sprachsteuerung | die Sprachsteuerung | - | голосове керування | Die Sprachsteuerung funktioniert gut. | Голосове керування працює добре. | eu
+
+## ai_health | ШІ і здоров'я | B1 | 13
+diagnose | die Diagnose | die Diagnosen | діагноз | Die Diagnose stellt der Arzt. | Діагноз ставить лікар. | e_end
+symptome | die Symptome | - | симптоми | Beschreib deine Symptome. | Опиши свої симптоми. | -
+gesundheitsdaten | die Gesundheitsdaten | - | дані про здоров'я | Gesundheitsdaten sind sehr sensibel. | Дані про здоров'я дуже чутливі. | ei
+fitnesstracker | der Fitnesstracker | die Fitnesstracker | фітнес-трекер | Mein Fitnesstracker misst den Puls. | Мій фітнес-трекер міряє пульс. | er
+schrittzaehler | der Schrittzähler | die Schrittzähler | крокомір | Der Schrittzähler zeigt zehntausend. | Крокомір показує десять тисяч. | ae
+vorsorge | die Vorsorge | - | профілактика | Vorsorge ist besser als Heilung. | Профілактика краща за лікування. | v
+frueherkennung | die Früherkennung | - | раннє виявлення | KI hilft bei der Früherkennung. | ШІ допомагає в ранньому виявленні. | ue
+
+## docs_migration | Документація: міграція | B1 | 13
+migration | die Migration | die Migrationen | міграція (перенесення) | Die Migration dauert eine Stunde. | Міграція триває годину. | -
+umstellen | umstellen | - | переходити (на нове) | Wir müssen auf Version drei umstellen. | Нам треба перейти на версію три. | sp
+datenuebernahme | die Datenübernahme | - | перенесення даних | Die Datenübernahme ist automatisch. | Перенесення даних автоматичне. | ue
+abloesen | ablösen | - | замінювати | Das neue System soll das alte ablösen. | Нова система має замінити стару. | oe
+altsystem | das Altsystem | die Altsysteme | стара система | Das Altsystem läuft noch bis Mai. | Стара система працює до травня. | -
+uebergangsphase | die Übergangsphase | die Übergangsphasen | перехідний період | In der Übergangsphase laufen beide Systeme. | У перехідний період працюють обидві системи. | ue
+zwischenschritt | der Zwischenschritt | die Zwischenschritte | проміжний крок | Dieser Zwischenschritt ist wichtig. | Цей проміжний крок важливий. | sch

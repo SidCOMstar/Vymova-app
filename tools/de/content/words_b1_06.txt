@@ -1,0 +1,145 @@
+# B1 частина 6.
+
+## history | Історія | B1 | 6
+krieg | der Krieg | die Kriege | війна | Der Krieg hat viel zerstört. | Війна багато зруйнувала. | ie
+frieden | der Frieden | - | мир | Alle wünschen sich Frieden. | Усі бажають миру. | ie
+koenig | der König | die Könige | король | Der König lebte im Schloss. | Король жив у замку. | oe
+mittelalter | das Mittelalter | - | середньовіччя | Die Burg stammt aus dem Mittelalter. | Фортеця з часів середньовіччя. | short
+burg | die Burg | die Burgen | фортеця | Die Burg steht auf einem Hügel. | Фортеця стоїть на пагорбі. | final
+jahrzehnt | das Jahrzehnt | die Jahrzehnte | десятиліття | Das war vor einem Jahrzehnt. | Це було десять років тому. | z
+revolution | die Revolution | die Revolutionen | революція | Die Revolution veränderte das Land. | Революція змінила країну. | v
+
+## photos | Фотографії | B1 | 6
+fotografieren | fotografieren | - | фотографувати | Darf ich Sie fotografieren? | Можна вас сфотографувати? | ie
+fotoapparat | der Fotoapparat | die Fotoapparate | фотоапарат | Mein Fotoapparat ist alt. | Мій фотоапарат старий. | -
+blitzlicht | das Blitzlicht | - | спалах | Bitte ohne Blitzlicht! | Будь ласка, без спалаху! | z
+hochformat | das Hochformat | - | вертикальний формат | Mach das Foto im Hochformat. | Зроби фото вертикально. | ach
+fotoalbum | das Fotoalbum | die Fotoalben | фотоальбом | Oma zeigt uns das Fotoalbum. | Бабуся показує нам фотоальбом. | -
+aufnahme | die Aufnahme | die Aufnahmen | знімок; запис | Die Aufnahme ist sehr scharf. | Знімок дуже чіткий. | au_eu
+hintergrund_foto | im Hintergrund | - | на задньому плані | Im Hintergrund sieht man die Berge. | На задньому плані видно гори. | final
+
+## pet_care | Догляд за тваринами | B1 | 6
+tierarzt | der Tierarzt | die Tierärzte | ветеринар | Der Hund muss zum Tierarzt. | Собаку треба до ветеринара. | ie
+leine | die Leine | die Leinen | повідець | Im Park muss der Hund an die Leine. | У парку собака має бути на повідці. | ei
+fuettern | füttern | - | годувати | Ich füttere die Katze zweimal am Tag. | Я годую кішку двічі на день. | ue
+gassi_gehen | Gassi gehen | - | вигулювати собаку | Ich gehe mit dem Hund Gassi. | Я йду вигулювати собаку. | short
+tierheim | das Tierheim | die Tierheime | притулок для тварин | Wir haben den Hund aus dem Tierheim. | Ми взяли собаку з притулку. | ie
+napf | der Napf | die Näpfe | миска (для тварини) | Der Napf ist leer. | Миска порожня. | pf
+katzenklo | das Katzenklo | die Katzenklos | котячий туалет | Das Katzenklo muss sauber sein. | Котячий лоток має бути чистим. | -
+
+## body_lang | Мова тіла | B1 | 6
+koerpersprache | die Körpersprache | - | мова тіла | Die Körpersprache sagt viel. | Мова тіла багато каже. | oe
+laecheln | lächeln | - | усміхатися | Sie lächelt immer. | Вона завжди усміхається. | ae
+blickkontakt | der Blickkontakt | - | зоровий контакт | Halte Blickkontakt beim Sprechen. | Тримай зоровий контакт під час розмови. | -
+stirnrunzeln | die Stirn runzeln | - | хмурити брови | Warum runzelst du die Stirn? | Чому ти хмуришся? | sp
+achselzucken | mit den Achseln zucken | - | знизувати плечима | Er zuckt nur mit den Achseln. | Він лише знизує плечима. | ach
+umarmen | umarmen | - | обіймати | Komm, lass dich umarmen! | Іди, я тебе обійму! | -
+haende_schuetteln | die Hand schütteln | - | потиснути руку | Wir schütteln uns die Hand. | Ми тиснемо одне одному руки. | ue
+
+## hiking | Піші походи | B1 | 6
+wanderweg | der Wanderweg | die Wanderwege | туристична стежка | Der Wanderweg ist gut markiert. | Стежка добре позначена. | final
+gipfel | der Gipfel | die Gipfel | вершина | Wir sind auf dem Gipfel! | Ми на вершині! | -
+wanderschuhe | die Wanderschuhe | - | туристичні черевики | Ich brauche neue Wanderschuhe. | Мені потрібні нові туристичні черевики. | sch
+aussicht | die Aussicht | die Aussichten | краєвид | Die Aussicht ist wunderschön. | Краєвид чудовий. | au_eu
+huegel | der Hügel | die Hügel | пагорб | Hinter dem Hügel ist ein See. | За пагорбом озеро. | ue
+pfad_wald | der Waldweg | die Waldwege | лісова стежка | Der Waldweg ist schmal. | Лісова стежка вузька. | w
+steil | steil | - | крутий | Der Weg ist sehr steil. | Дорога дуже крута. | sp
+
+## delays | Затримки | B1 | 6
+ausfallen | ausfallen | - | скасовуватися | Der Zug kann heute ausfallen. | Потяг сьогодні може бути скасований. | au_eu
+stau | der Stau | die Staus | затор | Wir stehen im Stau. | Ми стоїмо в заторі. | sp
+baustelle | die Baustelle | die Baustellen | будівельний майданчик, ремонт дороги | Wegen der Baustelle fahren wir langsam. | Через ремонт дороги ми їдемо повільно. | sp
+umleitung | die Umleitung | die Umleitungen | об'їзд | Es gibt eine Umleitung. | Є об'їзд. | ng
+streik | der Streik | die Streiks | страйк | Heute ist Streik bei der Bahn. | Сьогодні на залізниці страйк. | sp
+warten_lange | die Wartezeit | die Wartezeiten | час очікування | Die Wartezeit beträgt eine Stunde. | Час очікування — година. | w
+puenktlichkeit | die Pünktlichkeit | - | пунктуальність | Pünktlichkeit ist in Deutschland wichtig. | Пунктуальність у Німеччині важлива. | ue
+
+## diet | Харчування | B1 | 6
+ernaehrung | die Ernährung | - | харчування | Gesunde Ernährung ist wichtig. | Здорове харчування важливе. | ae
+vegan | vegan | - | веганський | Meine Freundin lebt vegan. | Моя подруга веганка. | v
+kalorie | die Kalorie | die Kalorien | калорія | Das hat viele Kalorien. | Тут багато калорій. | ie
+vitamin | das Vitamin | die Vitamine | вітамін | Obst hat viele Vitamine. | У фруктах багато вітамінів. | v
+eiweiss | das Eiweiß | - | білок | Fleisch enthält viel Eiweiß. | М'ясо містить багато білка. | ss
+zuckerfrei | zuckerfrei | - | без цукру | Das Getränk ist zuckerfrei. | Напій без цукру. | z
+abnehmen | abnehmen | - | худнути | Ich will fünf Kilo abnehmen. | Я хочу схуднути на п'ять кілограмів. | h
+
+## phrasal6 | Дієслова з префіксом 6 | B1 | 6
+vorbereiten | vorbereiten | - | готувати(ся) | Ich muss mich auf die Prüfung vorbereiten. | Мені треба підготуватися до іспиту. | v
+anbieten | anbieten | - | пропонувати | Darf ich Ihnen etwas anbieten? | Можна вам щось запропонувати? | ie
+absprechen | absprechen | - | домовлятися | Wir müssen das absprechen. | Нам треба це узгодити. | sp
+aufnehmen | aufnehmen | - | записувати; приймати | Ich will das Lied aufnehmen. | Я хочу записати пісню. | au_eu
+nachdenken | nachdenken | - | розмірковувати | Ich muss darüber nachdenken. | Мені треба про це подумати. | ach
+umsteigen_auf | umsteigen auf | - | переходити на | Wir wollen auf ein neues System umsteigen. | Ми хочемо перейти на нову систему. | sp
+mitmachen | mitmachen | - | брати участь | Willst du mitmachen? | Хочеш долучитися? | ach
+
+## if_would | Якби: Konjunktiv II | B1 | 6
+wuerde | würde | - | би (würde + інфінітив) | Ich würde gern nach Japan reisen. | Я б охоче поїхав до Японії. | ue
+waere | wäre | - | був би (sein) | Das wäre toll! | Це було б чудово! | ae
+haette | hätte | - | мав би (haben) | Wenn ich Zeit hätte, käme ich mit. | Якби я мав час, я б пішов з вами. | ae
+koennte | könnte | - | міг би | Könnten Sie mir helfen? | Ви не могли б мені допомогти? | oe
+sollte | sollte | - | слід було б | Du solltest mehr schlafen. | Тобі слід більше спати. | short
+falls | falls | - | у разі якщо | Falls es regnet, bleiben wir zu Hause. | Якщо раптом піде дощ, ми лишимося вдома. | -
+an_deiner_stelle | an deiner Stelle | - | на твоєму місці | An deiner Stelle würde ich das nicht tun. | На твоєму місці я б цього не робив. | sp
+
+## promises | Обіцянки | B1 | 6
+zusage | die Zusage | die Zusagen | згода, позитивна відповідь | Ich habe eine Zusage bekommen. | Я отримав позитивну відповідь. | z
+halten | halten | - | тримати; дотримуватися | Ich halte mein Wort. | Я тримаю слово. | h_start
+brechen | brechen | - | порушувати; ламати | Man darf ein Versprechen nicht brechen. | Не можна порушувати обіцянку. | ich
+vertrauen | vertrauen | - | довіряти | Ich vertraue dir. | Я тобі довіряю. | au_eu
+ehrenwort | das Ehrenwort | - | чесне слово | Ich gebe dir mein Ehrenwort. | Даю тобі чесне слово. | -
+garantieren | garantieren | - | гарантувати | Das kann ich nicht garantieren. | Цього я не можу гарантувати. | ie
+enttaeuschen | enttäuschen | - | розчаровувати | Ich will dich nicht enttäuschen. | Я не хочу тебе розчарувати. | ae
+
+## neighbours | Сусіди | B1 | 6
+nachbarschaft | die Nachbarschaft | - | сусідство | Die Nachbarschaft ist sehr freundlich. | Сусіди дуже привітні. | ach
+hausordnung | die Hausordnung | - | правила будинку | Lies die Hausordnung. | Прочитай правила будинку. | -
+ruhezeit | die Ruhezeit | die Ruhezeiten | години тиші | Ab zehn Uhr ist Ruhezeit. | Із десятої — години тиші. | z
+treppenhaus | das Treppenhaus | die Treppenhäuser | під'їзд, сходова клітка | Im Treppenhaus ist es dunkel. | У під'їзді темно. | au_eu
+briefkasten_haus | das Klingelschild | die Klingelschilder | табличка з прізвищем на дзвінку | Dein Name fehlt auf dem Klingelschild. | Твого прізвища немає на табличці дзвінка. | sch
+laut_sein | Lärm machen | - | шуміти | Bitte keinen Lärm nach zehn Uhr machen. | Будь ласка, не шуміть після десятої. | ae
+paket_annehmen | ein Paket annehmen | - | прийняти посилку | Kannst du mein Paket annehmen? | Можеш прийняти мою посилку? | -
+
+## space | Космос | B1 | 6
+weltraum | der Weltraum | - | космос | Ich möchte in den Weltraum fliegen. | Я хотів би полетіти в космос. | au_eu
+planet | der Planet | die Planeten | планета | Die Erde ist ein Planet. | Земля — планета. | long
+rakete | die Rakete | die Raketen | ракета | Die Rakete startet morgen. | Ракета стартує завтра. | long
+astronaut | der Astronaut | die Astronauten | астронавт | Sie will Astronautin werden. | Вона хоче стати астронавткою. | au_eu
+sonnensystem | das Sonnensystem | - | Сонячна система | Unser Sonnensystem hat acht Planeten. | У нашій Сонячній системі вісім планет. | -
+satellit | der Satellit | die Satelliten | супутник | Der Satellit kreist um die Erde. | Супутник обертається навколо Землі. | -
+weltall | das Weltall | - | всесвіт | Das Weltall ist unendlich. | Всесвіт нескінченний. | w
+
+## it_network | IT: мережа | B1 | 6
+router | der Router | die Router | роутер | Starte den Router neu. | Перезапусти роутер. | er
+wlan | das WLAN | - | Wi-Fi | Wie ist das WLAN-Passwort? | Який пароль від Wi-Fi? | -
+verbindung | die Verbindung | die Verbindungen | з'єднання | Die Verbindung ist instabil. | З'єднання нестабільне. | ng
+ip_adresse | die IP-Adresse | die IP-Adressen | IP-адреса | Wie ist deine IP-Adresse? | Яка твоя IP-адреса? | -
+bandbreite | die Bandbreite | - | пропускна здатність | Die Bandbreite ist zu gering. | Пропускна здатність замала. | ei
+firewall | die Firewall | die Firewalls | брандмауер | Die Firewall blockiert die App. | Брандмауер блокує застосунок. | -
+geschwindigkeit | die Geschwindigkeit | - | швидкість | Die Geschwindigkeit ist gut. | Швидкість хороша. | ich
+
+## it_release | IT: випуск версії | B1 | 6
+veroeffentlichung | die Veröffentlichung | die Veröffentlichungen | випуск, публікація | Die Veröffentlichung ist am Montag. | Випуск у понеділок. | oe
+bereitstellen | bereitstellen | - | розгортати | Wir stellen die neue Version bereit. | Ми розгортаємо нову версію. | ei
+fehlerfrei | fehlerfrei | - | без помилок | Die Version ist fast fehlerfrei. | Версія майже без помилок. | ei
+beta | die Beta-Version | die Beta-Versionen | бета-версія | Teste die Beta-Version. | Протестуй бета-версію. | -
+rueckmeldung_nutzer | das Nutzerfeedback | - | відгуки користувачів | Das Nutzerfeedback ist positiv. | Відгуки користувачів позитивні. | -
+zurueckrollen | zurückrollen | - | відкотити | Wir müssen das Update zurückrollen. | Нам треба відкотити оновлення. | ue
+stabil | stabil | - | стабільний | Die neue Version ist stabil. | Нова версія стабільна. | sp
+
+## ai_code | ШІ пише код | B1 | 6
+codevorschlag | der Codevorschlag | die Codevorschläge | пропозиція коду | Der Codevorschlag ist gut. | Пропозиція коду хороша. | -
+autovervollstaendigung | die Autovervollständigung | - | автодоповнення | Die Autovervollständigung spart Zeit. | Автодоповнення заощаджує час. | ae
+umgestalten | umgestalten | - | рефакторити, переробляти | Wir müssen den Code umgestalten. | Нам треба переробити код. | sp
+kommentieren | kommentieren | - | коментувати | Kommentiere deinen Code. | Коментуй свій код. | ie
+pruefung_code | die Codeprüfung | die Codeprüfungen | перевірка коду | Die Codeprüfung findet Fehler. | Перевірка коду знаходить помилки. | ue
+erklaeren_code | den Code erklären | - | пояснити код | Kannst du den Code erklären? | Можеш пояснити код? | ae
+generieren | generieren | - | генерувати | Die KI kann Tests generieren. | ШІ може генерувати тести. | ie
+
+## docs_tutorial | Документація: покрокові інструкції | B1 | 6
+anleitung_schritt | die Schritt-für-Schritt-Anleitung | die Schritt-für-Schritt-Anleitungen | покрокова інструкція | Folge der Schritt-für-Schritt-Anleitung. | Дотримуйся покрокової інструкції. | sch
+beispielcode | der Beispielcode | - | приклад коду | Kopiere den Beispielcode. | Скопіюй приклад коду. | ei
+uebung | die Übung | die Übungen | вправа | Mach die Übung am Ende. | Зроби вправу наприкінці. | ue
+screenshot | der Screenshot | die Screenshots | скриншот | Der Screenshot zeigt das Menü. | Скриншот показує меню. | -
+fortgeschritten | fortgeschritten | - | просунутий (рівень) | Das Kapitel ist für Fortgeschrittene. | Розділ для просунутих. | sch
+anfaenger | der Anfänger | die Anfänger | початківець | Das Tutorial ist für Anfänger. | Посібник для початківців. | ae
+naechster_schritt | der nächste Schritt | - | наступний крок | Was ist der nächste Schritt? | Який наступний крок? | ae

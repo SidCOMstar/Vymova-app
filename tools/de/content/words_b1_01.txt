@@ -1,0 +1,145 @@
+# B1 частина 1.
+
+## opinion | Думка і розмова | B1 | 1
+meinung | die Meinung | die Meinungen | думка | Was ist deine Meinung? | Яка твоя думка? | ng
+zustimmen | zustimmen | - | погоджуватися | Da muss ich dir zustimmen. | Тут я мушу з тобою погодитися. | z
+erklaeren_b | begründen | - | обґрунтовувати | Kannst du deine Antwort begründen? | Можеш обґрунтувати свою відповідь? | ue
+vorschlagen | vorschlagen | - | пропонувати | Ich möchte etwas vorschlagen. | Я хочу дещо запропонувати. | v
+diskutieren | diskutieren | - | обговорювати | Wir diskutieren über das Projekt. | Ми обговорюємо проєкт. | ie
+entscheiden | entscheiden | - | вирішувати | Du musst dich jetzt entscheiden. | Тобі треба зараз вирішити. | ei
+grund | der Grund | die Gründe | причина | Aus welchem Grund bist du hier? | З якої причини ти тут? | final
+
+## perfect | Минуле: Präteritum | B1 | 1
+war | war | - | був (sein) | Gestern war ich sehr müde. | Учора я був дуже втомлений. | -
+hatte | hatte | - | мав (haben) | Ich hatte keine Zeit. | У мене не було часу. | h_start
+konnte | konnte | - | міг (können) | Ich konnte nicht schlafen. | Я не міг заснути. | short
+musste | musste | - | мусив (müssen) | Er musste lange warten. | Йому довелося довго чекати. | short
+wollte | wollte | - | хотів (wollen) | Ich wollte dich anrufen. | Я хотів тобі подзвонити. | w
+schon | schon | - | вже | Ich war schon einmal in Paris. | Я вже був у Парижі. | sch
+noch_nie | noch nie | - | ще ніколи | Ich war noch nie in Japan. | Я ще ніколи не був у Японії. | ie
+
+## character | Характер | B1 | 1
+geduldig | geduldig | - | терплячий | Sei bitte geduldig mit ihm. | Будь, будь ласка, терплячим із ним. | ich
+ehrlich | ehrlich | - | чесний | Sie ist immer ehrlich. | Вона завжди чесна. | ich
+schuechtern | schüchtern | - | сором'язливий | Mein Sohn ist ein bisschen schüchtern. | Мій син трохи сором'язливий. | ue
+grosszuegig | großzügig | - | щедрий | Mein Onkel ist sehr großzügig. | Мій дядько дуже щедрий. | ss
+selbstbewusst | selbstbewusst | - | упевнений у собі | Sie wirkt sehr selbstbewusst. | Вона здається дуже впевненою в собі. | s
+zuverlaessig | zuverlässig | - | надійний | Mein Kollege ist zuverlässig. | Мій колега надійний. | ae
+neugierig | neugierig | - | допитливий | Kinder sind oft neugierig. | Діти часто допитливі. | eu
+
+## home2 | Дім і побут | B1 | 1
+nebenkosten | die Nebenkosten | - | комунальні платежі | Die Nebenkosten sind gestiegen. | Комунальні платежі зросли. | long
+moebel | die Möbel | - | меблі | Die Möbel sind ganz neu. | Меблі зовсім нові. | oe
+haushalt | der Haushalt | die Haushalte | хатнє господарство | Wir teilen die Arbeit im Haushalt. | Ми ділимо хатні справи. | h_start
+mieter | der Mieter | die Mieter | орендар | Der neue Mieter ist sehr ruhig. | Новий орендар дуже тихий. | er
+hausmeister | der Hausmeister | die Hausmeister | двірник, комендант | Der Hausmeister repariert die Heizung. | Комендант лагодить опалення. | ei
+heizung | die Heizung | die Heizungen | опалення | Die Heizung funktioniert nicht. | Опалення не працює. | eu
+mietvertrag | der Mietvertrag | die Mietverträge | договір оренди | Ich unterschreibe den Mietvertrag. | Я підписую договір оренди. | v
+
+## travel2 | Подорожі 2 | B1 | 1
+buchung | die Buchung | die Buchungen | бронювання | Die Buchung ist bestätigt. | Бронювання підтверджено. | ng
+reiseziel | das Reiseziel | die Reiseziele | місце призначення | Unser Reiseziel ist Italien. | Наше місце призначення — Італія. | ei
+verspaetet | verspätet | - | із запізненням | Der Zug kommt verspätet an. | Потяг прибуває із запізненням. | ae
+andenken | das Andenken | die Andenken | сувенір | Ich kaufe ein kleines Andenken. | Я купую маленький сувенір. | -
+unterwegs | unterwegs | - | у дорозі | Ich bin gerade unterwegs. | Я зараз у дорозі. | w
+erholen | erholen | - | відпочивати, відновлюватися | Im Urlaub will ich mich erholen. | У відпустці я хочу відпочити. | -
+aufenthalt | der Aufenthalt | die Aufenthalte | перебування | Wie war dein Aufenthalt in Wien? | Як минуло твоє перебування у Відні? | au_eu
+
+## food2 | Їжа і ресторан | B1 | 1
+gericht | das Gericht | die Gerichte | страва | Das ist mein Lieblingsgericht. | Це моя улюблена страва. | ich
+geschmack | der Geschmack | die Geschmäcker | смак | Der Geschmack ist sehr intensiv. | Смак дуже насичений. | sch
+probieren | probieren | - | куштувати | Möchtest du mal probieren? | Хочеш скуштувати? | ie
+zutat | die Zutat | die Zutaten | інгредієнт | Welche Zutaten brauchen wir? | Які інгредієнти нам потрібні? | z
+lecker_sehr | köstlich | - | дуже смачний | Das Essen war köstlich. | Їжа була дуже смачна. | oe
+hausgemacht | hausgemacht | - | домашній (зроблений удома) | Der Kuchen ist hausgemacht. | Пиріг домашній. | ach
+portion | die Portion | die Portionen | порція | Die Portion ist sehr groß. | Порція дуже велика. | -
+
+## media | Новини і соцмережі | B1 | 1
+nachrichten | die Nachrichten | - | новини | Ich sehe jeden Abend die Nachrichten. | Я щовечора дивлюся новини. | ach
+artikel | der Artikel | die Artikel | стаття | Ich habe einen interessanten Artikel gelesen. | Я прочитав цікаву статтю. | -
+kommentar | der Kommentar | die Kommentare | коментар | Schreib einen Kommentar unter das Video. | Напиши коментар під відео. | -
+beitrag | der Beitrag | die Beiträge | допис, внесок | Der Beitrag hat viele Likes. | Допис має багато вподобань. | ei
+kanal | der Kanal | die Kanäle | канал | Ich habe einen eigenen Kanal. | У мене є власний канал. | long
+zeitung | die Zeitung | die Zeitungen | газета | Mein Vater liest die Zeitung. | Мій тато читає газету. | z
+sendung | die Sendung | die Sendungen | передача | Die Sendung beginnt um acht. | Передача починається о восьмій. | ng
+
+## money | Гроші | B1 | 1
+verdienen | verdienen | - | заробляти | Wie viel verdienst du? | Скільки ти заробляєш? | v
+ausleihen_geld | Geld leihen | - | позичати гроші | Darf ich mir Geld leihen? | Можна мені позичити гроші? | ei
+kreditkarte | die Kreditkarte | die Kreditkarten | кредитна картка | Kann ich mit Kreditkarte zahlen? | Можна заплатити кредитною карткою? | ie
+bargeld | das Bargeld | - | готівка | Ich habe kein Bargeld dabei. | У мене немає з собою готівки. | final
+ermaessigung | die Ermäßigung | die Ermäßigungen | знижка (пільга) | Studenten bekommen eine Ermäßigung. | Студенти отримують знижку. | ss
+schulden | die Schulden | - | борги | Er hat viele Schulden. | У нього багато боргів. | sch
+kosten_aus | die Ausgaben | - | витрати | Unsere Ausgaben sind zu hoch. | Наші витрати занадто високі. | au_eu
+
+## environment | Довкілля | B1 | 1
+umwelt | die Umwelt | - | довкілля | Wir müssen die Umwelt schützen. | Ми мусимо захищати довкілля. | w
+klima | das Klima | - | клімат | Das Klima ändert sich. | Клімат змінюється. | -
+energie | die Energie | die Energien | енергія | Wir sparen Energie. | Ми заощаджуємо енергію. | ie
+recyceln | recyceln | - | переробляти | Wir recyceln Papier und Glas. | Ми переробляємо папір і скло. | -
+verschmutzung | die Verschmutzung | - | забруднення | Die Verschmutzung der Luft ist ein Problem. | Забруднення повітря — проблема. | ng
+muelltrennung | die Mülltrennung | - | сортування сміття | In Deutschland ist Mülltrennung wichtig. | У Німеччині важливо сортувати сміття. | ue
+zukunft | die Zukunft | - | майбутнє | Ich denke oft an die Zukunft. | Я часто думаю про майбутнє. | z
+
+## education | Навчання | B1 | 1
+kenntnisse | die Kenntnisse | - | знання | Ich habe gute Deutschkenntnisse. | Я маю добрі знання німецької. | -
+verbessern | verbessern | - | покращувати | Ich will mein Deutsch verbessern. | Я хочу покращити свою німецьку. | v
+faehigkeit | die Fähigkeit | die Fähigkeiten | уміння, здатність | Das ist eine wichtige Fähigkeit. | Це важливе вміння. | ae
+bildung | die Bildung | - | освіта | Bildung ist sehr wichtig. | Освіта дуже важлива. | ng
+ausbildung | die Ausbildung | die Ausbildungen | професійне навчання | Meine Tochter macht eine Ausbildung. | Моя донька здобуває професію. | ng
+kurs_teil | teilnehmen | - | брати участь | Ich möchte am Kurs teilnehmen. | Я хочу взяти участь у курсі. | ei
+zertifikat | das Zertifikat | die Zertifikate | сертифікат | Nach dem Kurs bekommst du ein Zertifikat. | Після курсу ти отримаєш сертифікат. | z
+
+## linkers2 | Слова-зв'язки 2 | B1 | 1
+wenn | wenn | - | якщо, коли | Wenn es regnet, bleibe ich zu Hause. | Якщо йде дощ, я лишаюся вдома. | -
+obwohl | obwohl | - | хоча | Obwohl ich müde bin, lerne ich. | Хоча я втомлений, я вчуся. | h
+trotzdem | trotzdem | - | все одно | Es regnet, trotzdem gehe ich spazieren. | Іде дощ, але я все одно йду гуляти. | z
+deshalb | deshalb | - | тому | Ich bin krank, deshalb bleibe ich zu Hause. | Я хворий, тому лишаюся вдома. | -
+statt | statt | - | замість | Ich trinke Tee statt Kaffee. | Я п'ю чай замість кави. | sp
+sobald | sobald | - | щойно | Ruf mich an, sobald du da bist. | Подзвони мені, щойно будеш на місці. | s
+dass | dass | - | що (сполучник) | Ich glaube, dass er recht hat. | Я думаю, що він має рацію. | ss
+
+## work3 | Робота в команді | B1 | 1
+termin_frist | die Abgabefrist | die Abgabefristen | крайній строк | Die Abgabefrist ist morgen. | Крайній строк — завтра. | -
+ziel | das Ziel | die Ziele | мета | Unser Ziel ist klar. | Наша мета ясна. | ie
+abteilungsleiter | der Abteilungsleiter | die Abteilungsleiter | керівник відділу | Der Abteilungsleiter ruft mich an. | Керівник відділу мені телефонує. | ei
+auftraggeber | der Auftraggeber | die Auftraggeber | замовник | Der Auftraggeber ist zufrieden. | Замовник задоволений. | er
+bericht | der Bericht | die Berichte | звіт | Ich schreibe einen Bericht. | Я пишу звіт. | ich
+zeitplan | der Zeitplan | die Zeitpläne | графік | Wir halten den Zeitplan ein. | Ми дотримуємося графіка. | z
+zusammenarbeit | die Zusammenarbeit | - | співпраця | Danke für die gute Zusammenarbeit. | Дякую за гарну співпрацю. | z
+
+## it_systems | IT: сервери і мережа | B1 | 1
+server | der Server | die Server | сервер | Der Server ist nicht erreichbar. | Сервер недоступний. | er
+netzwerk | das Netzwerk | die Netzwerke | мережа | Das Netzwerk ist langsam. | Мережа повільна. | eu
+datenbank | die Datenbank | die Datenbanken | база даних | Die Daten liegen in der Datenbank. | Дані лежать у базі даних. | -
+zugriff | der Zugriff | die Zugriffe | доступ | Ich habe keinen Zugriff auf die Datei. | У мене немає доступу до файлу. | z
+datensicherung | die Datensicherung | die Datensicherungen | резервне копіювання | Die Datensicherung läuft jede Nacht. | Резервне копіювання працює щоночі. | ng
+sicherheit | die Sicherheit | - | безпека | Sicherheit ist sehr wichtig. | Безпека дуже важлива. | ich
+benutzerkonto | das Benutzerkonto | die Benutzerkonten | обліковий запис | Erstelle ein neues Benutzerkonto. | Створи новий обліковий запис. | -
+
+## it_dev | IT: розробка | B1 | 1
+funktion | die Funktion | die Funktionen | функція | Die Funktion gibt eine Zahl zurück. | Функція повертає число. | -
+variable | die Variable | die Variablen | змінна | Die Variable hat einen Namen. | Змінна має назву. | v
+testen | testen | - | тестувати | Wir testen die neue Version. | Ми тестуємо нову версію. | -
+bibliothek_code | die Programmbibliothek | die Programmbibliotheken | бібліотека (коду) | Wir benutzen eine Programmbibliothek. | Ми використовуємо програмну бібліотеку. | ie
+repository | das Repository | die Repositorys | репозиторій | Der Code liegt im Repository. | Код лежить у репозиторії. | -
+entwickler | der Entwickler | die Entwickler | розробник | Ich arbeite als Entwickler. | Я працюю розробником. | er
+programmieren | programmieren | - | програмувати | Ich lerne programmieren. | Я вчуся програмувати. | ie
+
+## ai_tech | ШІ: як це працює | B1 | 1
+datensatz | der Datensatz | die Datensätze | набір даних | Der Datensatz ist sehr groß. | Набір даних дуже великий. | z
+genauigkeit | die Genauigkeit | - | точність | Die Genauigkeit ist hoch. | Точність висока. | ich
+agent | der Agent | die Agenten | агент | Der Agent erledigt Aufgaben allein. | Агент виконує завдання сам. | -
+erzeugen | erzeugen | - | генерувати, створювати | Die KI kann Bilder erzeugen. | ШІ може створювати зображення. | eu
+ausgabe | die Ausgabe | die Ausgaben | вивід, результат | Die Ausgabe ist zu lang. | Вивід задовгий. | au_eu
+sprachmodell | das Sprachmodell | die Sprachmodelle | мовна модель | Das Sprachmodell versteht Deutsch. | Мовна модель розуміє німецьку. | sp
+kuenstliche_intelligenz | die künstliche Intelligenz | - | штучний інтелект | Künstliche Intelligenz verändert die Welt. | Штучний інтелект змінює світ. | ue
+
+## docs_read | Читаємо документацію | B1 | 1
+voraussetzung | die Voraussetzung | die Voraussetzungen | вимога, передумова | Python ist eine Voraussetzung. | Python — це передумова. | ng
+standard | der Standard | die Standards | за замовчуванням, стандарт | Das ist der Standardwert. | Це значення за замовчуванням. | sp
+option | die Option | die Optionen | опція, параметр | Diese Option ist neu. | Ця опція нова. | -
+unterstuetzen | unterstützen | - | підтримувати | Das Programm unterstützt Deutsch. | Програма підтримує німецьку. | ue
+verfuegbar | verfügbar | - | доступний | Die Version ist jetzt verfügbar. | Версія тепер доступна. | ue
+warnung | die Warnung | die Warnungen | попередження | Lies die Warnung genau. | Уважно прочитай попередження. | w
+hinweis | der Hinweis | die Hinweise | примітка, вказівка | Beachte bitte den Hinweis. | Зверни, будь ласка, увагу на примітку. | ei

@@ -1,0 +1,145 @@
+# B1 частина 3.
+
+## health3 | Лікування | B1 | 3
+behandlung | die Behandlung | die Behandlungen | лікування | Die Behandlung dauert zwei Wochen. | Лікування триває два тижні. | ng
+operation | die Operation | die Operationen | операція | Die Operation ist gut gelaufen. | Операція пройшла добре. | -
+notaufnahme | die Notaufnahme | die Notaufnahmen | приймальне відділення | Wir fahren sofort in die Notaufnahme. | Ми негайно їдемо в приймальне відділення. | au_eu
+notfall | der Notfall | die Notfälle | надзвичайний випадок | Das ist ein Notfall! | Це надзвичайний випадок! | -
+heilen | heilen | - | загоюватися, лікувати | Die Wunde heilt schnell. | Рана швидко загоюється. | ei
+bluten | bluten | - | кровоточити | Mein Finger blutet. | У мене кровоточить палець. | long
+impfung | die Impfung | die Impfungen | щеплення | Die Impfung ist kostenlos. | Щеплення безкоштовне. | pf
+
+## driving | За кермом | B1 | 3
+benzin | das Benzin | - | бензин | Das Benzin ist teuer geworden. | Бензин подорожчав. | z
+unfall | der Unfall | die Unfälle | аварія | Auf der Autobahn gab es einen Unfall. | На автобані сталася аварія. | -
+bremse | die Bremse | die Bremsen | гальмо | Die Bremse funktioniert nicht richtig. | Гальмо працює погано. | e_end
+sicherheitsgurt | der Sicherheitsgurt | die Sicherheitsgurte | ремінь безпеки | Leg bitte den Sicherheitsgurt an. | Пристебни, будь ласка, ремінь безпеки. | ei
+parken | parken | - | паркувати | Hier darf man nicht parken. | Тут не можна паркуватися. | r
+ueberholen | überholen | - | обганяти | Hier darf man nicht überholen. | Тут не можна обганяти. | ue
+autobahn | die Autobahn | die Autobahnen | автобан | Auf der Autobahn fahre ich schnell. | На автобані я їду швидко. | h
+
+## weather3 | Прогноз і стихія | B1 | 3
+wettervorhersage | die Wettervorhersage | die Wettervorhersagen | прогноз погоди | Die Wettervorhersage sagt Regen. | Прогноз погоди обіцяє дощ. | v
+donner | der Donner | - | грім | Ich höre den Donner. | Я чую грім. | er
+blitz | der Blitz | die Blitze | блискавка | Der Blitz hat in den Baum eingeschlagen. | Блискавка влучила в дерево. | z
+hochwasser | das Hochwasser | - | повінь | Nach dem Regen kam das Hochwasser. | Після дощу прийшла повінь. | ach
+duerre | die Dürre | die Dürren | посуха | Die Dürre ist schlecht für die Bauern. | Посуха погана для фермерів. | ue
+hitzewelle | die Hitzewelle | die Hitzewellen | спека | Diese Woche gibt es eine Hitzewelle. | Цього тижня спека. | z
+frost | der Frost | - | мороз | In der Nacht gibt es Frost. | Уночі буде мороз. | -
+
+## shop_online | Покупки онлайн | B1 | 3
+lieferung | die Lieferung | die Lieferungen | доставка | Die Lieferung ist kostenlos. | Доставка безкоштовна. | ng
+warenkorb | der Warenkorb | die Warenkörbe | кошик (у магазині) | Ich lege die Schuhe in den Warenkorb. | Я кладу взуття в кошик. | w
+bestellung | die Bestellung | die Bestellungen | замовлення | Meine Bestellung ist angekommen. | Моє замовлення прийшло. | ng
+vorraetig | vorrätig | - | у наявності | Der Artikel ist nicht vorrätig. | Товару немає в наявності. | ae
+sendungsverfolgung | die Sendungsverfolgung | - | відстеження посилки | Mit der Sendungsverfolgung sehe ich, wo das Paket ist. | Через відстеження я бачу, де посилка. | ng
+gutschein | der Gutschein | die Gutscheine | ваучер, подарунковий сертифікат | Ich habe einen Gutschein über zwanzig Euro. | У мене ваучер на двадцять євро. | ei
+abonnement | das Abonnement | die Abonnements | підписка | Ich kündige mein Abonnement. | Я скасовую свою підписку. | -
+
+## character2 | Характер 2 | B1 | 3
+egoistisch | egoistisch | - | егоїстичний | Sei nicht so egoistisch! | Не будь таким егоїстом! | sch
+unhoeflich | unhöflich | - | неввічливий | Das war sehr unhöflich. | Це було дуже неввічливо. | oe
+mutig | mutig | - | сміливий | Das war sehr mutig von dir. | Це було дуже сміливо з твого боку. | ich
+stur | stur | - | упертий | Mein Bruder ist sehr stur. | Мій брат дуже впертий. | sp
+ehrgeizig | ehrgeizig | - | амбітний | Sie ist sehr ehrgeizig. | Вона дуже амбітна. | ei
+hilfsbereit | hilfsbereit | - | готовий допомогти | Die Nachbarn sind hilfsbereit. | Сусіди завжди готові допомогти. | ei
+witzig | witzig | - | дотепний | Dein Freund ist sehr witzig. | Твій друг дуже дотепний. | ich
+
+## moving | Переїзд | B1 | 3
+umzug | der Umzug | die Umzüge | переїзд | Der Umzug ist nächste Woche. | Переїзд наступного тижня. | z
+packen | packen | - | пакувати | Ich packe meine Sachen. | Я пакую свої речі. | short
+karton | der Karton | die Kartons | картонна коробка | Wir brauchen noch zehn Kartons. | Нам потрібно ще десять коробок. | -
+transporter | der Transporter | die Transporter | фургон | Wir mieten einen Transporter. | Ми орендуємо фургон. | sp
+zerbrechlich | zerbrechlich | - | крихкий | Vorsicht, das ist zerbrechlich! | Обережно, це крихке! | ich
+ummelden | ummelden | - | переоформити адресу | Nach dem Umzug muss ich mich ummelden. | Після переїзду мені треба зареєструвати нову адресу. | -
+etikett | das Etikett | die Etiketten | етикетка | Schreib den Namen auf das Etikett. | Напиши ім'я на етикетці. | short
+
+## jobhunt | Пошук роботи | B1 | 3
+lebenslauf | der Lebenslauf | die Lebensläufe | резюме | Ich schicke meinen Lebenslauf. | Я надсилаю своє резюме. | au_eu
+stellenanzeige | die Stellenanzeige | die Stellenanzeigen | оголошення про вакансію | Ich habe eine Stellenanzeige gefunden. | Я знайшов оголошення про вакансію. | sp
+einstellen | einstellen | - | наймати | Die Firma will neue Leute einstellen. | Фірма хоче найняти нових людей. | ei
+kuendigen | kündigen | - | звільнятися; розірвати договір | Ich will meinen Job kündigen. | Я хочу звільнитися з роботи. | ue
+arbeitsvertrag | der Arbeitsvertrag | die Arbeitsverträge | трудовий договір | Der Arbeitsvertrag ist unbefristet. | Трудовий договір безстроковий. | v
+vollzeit | die Vollzeit | - | повний робочий день | Ich arbeite in Vollzeit. | Я працюю повний день. | v
+teilzeit | die Teilzeit | - | неповний робочий день | Sie arbeitet in Teilzeit. | Вона працює неповний день. | ei
+
+## phrasal3 | Дієслова з префіксом 3 | B1 | 3
+aufpassen | aufpassen | - | доглядати, стежити | Kannst du auf das Kind aufpassen? | Можеш доглянути дитину? | au_eu
+abholen_z | mitbringen | - | приносити з собою | Kannst du Brot mitbringen? | Можеш принести хліб? | -
+ausziehen | ausziehen | - | знімати (одяг); виїжджати | Zieh bitte die Schuhe aus. | Зніми, будь ласка, взуття. | au_eu
+einsteigen_b | auskommen | - | ладнати | Ich will gut mit allen auskommen. | Я хочу ладнати з усіма. | au_eu
+ablehnen | ablehnen | - | відмовляти, відхиляти | Sie will das Angebot ablehnen. | Вона хоче відхилити пропозицію. | h
+treffen_zuf | begegnen | - | випадково зустріти | Gestern bin ich meinem Lehrer begegnet. | Учора я випадково зустрів свого вчителя. | long
+klappen | klappen | - | вдаватися | Hat alles geklappt? | Усе вдалося? | short
+
+## used_to | Раніше і тепер | B1 | 3
+frueher | früher | - | раніше | Früher habe ich in Kiew gewohnt. | Раніше я жив у Києві. | ue
+nicht_mehr | nicht mehr | - | більше не | Ich rauche nicht mehr. | Я більше не палю. | -
+heutzutage | heutzutage | - | нині | Heutzutage hat jeder ein Handy. | Нині в кожного є телефон. | eu
+kindheit | die Kindheit | - | дитинство | In meiner Kindheit war ich oft am Meer. | У дитинстві я часто бував на морі. | ei
+immer_noch | immer noch | - | досі | Er wohnt immer noch bei seinen Eltern. | Він досі живе в батьків. | -
+aufwachsen | aufwachsen | - | виростати | Ich bin auf dem Land aufgewachsen. | Я виріс у селі. | au_eu
+damals | damals | - | тоді (у минулому) | Damals gab es kein Internet. | Тоді не було інтернету. | -
+
+## flavour | Смак і продукти | B1 | 3
+roh | roh | - | сирий | Das Fleisch ist noch roh. | М'ясо ще сире. | h
+tiefgekuehlt | tiefgekühlt | - | заморожений | Das Gemüse ist tiefgekühlt. | Овочі заморожені. | ue
+mild | mild | - | м'який (на смак) | Die Soße ist mild. | Соус м'який. | final
+fettig | fettig | - | жирний | Das Essen ist zu fettig. | Їжа занадто жирна. | ich
+knusprig | knusprig | - | хрусткий | Die Pommes sind knusprig. | Картопля фрі хрустка. | ich
+zart | zart | - | ніжний | Das Fleisch ist sehr zart. | М'ясо дуже ніжне. | z
+gemuese | das Gemüse | - | овочі | Ich esse viel Gemüse. | Я їм багато овочів. | ue
+
+## series | Кіно і серіали | B1 | 3
+serie | die Serie | die Serien | серіал | Ich schaue eine neue Serie. | Я дивлюся новий серіал. | ie
+folge | die Folge | die Folgen | серія, епізод | Die letzte Folge war spannend. | Остання серія була захоплива. | -
+schauspieler | der Schauspieler | die Schauspieler | актор | Der Schauspieler ist sehr gut. | Актор дуже добрий. | sch
+handlung | die Handlung | die Handlungen | сюжет | Die Handlung ist kompliziert. | Сюжет складний. | ng
+szene | die Szene | die Szenen | сцена | Die letzte Szene ist traurig. | Остання сцена сумна. | long
+untertitel | die Untertitel | - | субтитри | Ich schaue Filme mit Untertiteln. | Я дивлюся фільми із субтитрами. | er
+regisseur | der Regisseur | die Regisseure | режисер | Der Regisseur kommt aus Polen. | Режисер із Польщі. | -
+
+## city4 | Життя в місті | B1 | 3
+ueberfuellt | überfüllt | - | переповнений | Die U-Bahn ist überfüllt. | Метро переповнене. | ue
+berufsverkehr | der Berufsverkehr | - | година пік | Im Berufsverkehr fahre ich mit dem Rad. | У годину пік я їжджу велосипедом. | v
+buergersteig | der Bürgersteig | die Bürgersteige | тротуар | Geh bitte auf dem Bürgersteig. | Іди, будь ласка, тротуаром. | ue
+zebrastreifen | der Zebrastreifen | die Zebrastreifen | пішохідний перехід | Geh über den Zebrastreifen. | Переходь по пішохідному переходу. | z
+stadtteil | der Stadtteil | die Stadtteile | район міста | In welchem Stadtteil wohnst du? | У якому районі ти живеш? | sp
+vorort | der Vorort | die Vororte | передмістя | Wir wohnen in einem Vorort. | Ми живемо в передмісті. | -
+einwohner | der Einwohner | die Einwohner | мешканець | Die Stadt hat eine Million Einwohner. | У місті мільйон мешканців. | ei
+
+## it_web2 | IT: сайти | B1 | 3
+domain | die Domain | die Domains | домен | Wir haben eine neue Domain gekauft. | Ми купили новий домен. | -
+hosting | das Hosting | - | хостинг | Das Hosting kostet fünf Euro im Monat. | Хостинг коштує п'ять євро на місяць. | ng
+frontend | das Frontend | - | фронтенд | Ich arbeite am Frontend. | Я працюю над фронтендом. | -
+backend | das Backend | - | бекенд | Das Backend ist in Python. | Бекенд написаний на Python. | -
+cookie | das Cookie | die Cookies | файл cookie | Die Seite benutzt Cookies. | Сайт використовує файли cookie. | -
+startseite | die Startseite | die Startseiten | головна сторінка | Geh zurück zur Startseite. | Повернися на головну сторінку. | sp
+layout | das Layout | die Layouts | макет | Das Layout ist modern. | Макет сучасний. | -
+
+## it_debug | IT: шукаємо помилку | B1 | 3
+debuggen | debuggen | - | налагоджувати | Ich muss den Code debuggen. | Мені треба налагодити код. | -
+haltepunkt | der Haltepunkt | die Haltepunkte | точка зупинки | Setz einen Haltepunkt in Zeile zehn. | Постав точку зупинки в десятому рядку. | -
+ausnahme | die Ausnahme | die Ausnahmen | виняток | Das Programm wirft eine Ausnahme. | Програма видає виняток. | au_eu
+reproduzieren | reproduzieren | - | відтворити | Kannst du den Fehler reproduzieren? | Можеш відтворити помилку? | ie
+beheben | beheben | - | виправляти | Wir haben den Fehler behoben. | Ми виправили помилку. | long
+zeitueberschreitung | die Zeitüberschreitung | die Zeitüberschreitungen | тайм-аут | Es gab eine Zeitüberschreitung. | Стався тайм-аут. | ue
+fehlerbericht | der Fehlerbericht | die Fehlerberichte | звіт про помилку | Schreib bitte einen Fehlerbericht. | Напиши, будь ласка, звіт про помилку. | ich
+
+## ai_check | ШІ: перевіряємо відповіді | B1 | 3
+ueberpruefen | überprüfen | - | перевіряти | Überprüfe die Fakten! | Перевір факти! | ue
+tatsache | die Tatsache | die Tatsachen | факт | Das ist eine Tatsache. | Це факт. | ach
+veraltet | veraltet | - | застарілий | Die Information ist veraltet. | Інформація застаріла. | -
+quellenangabe | die Quellenangabe | die Quellenangaben | посилання на джерело | Die Quellenangabe fehlt. | Бракує посилання на джерело. | -
+sicherheit_ki | die Zuverlässigkeit | - | надійність | Die Zuverlässigkeit der Antwort ist hoch. | Надійність відповіді висока. | ae
+konkret | konkret | - | конкретний | Bitte sei konkreter. | Будь ласка, будь конкретнішим. | -
+ungenau | ungenau | - | неточний | Die Antwort ist ungenau. | Відповідь неточна. | au_eu
+
+## docs_guide | Документація: посібники | B1 | 3
+tutorial | das Tutorial | die Tutorials | навчальний посібник | Das Tutorial ist sehr hilfreich. | Посібник дуже корисний. | -
+leitfaden | der Leitfaden | die Leitfäden | посібник, настанова | Folge dem Leitfaden. | Дотримуйся настанови. | ei
+aenderungsprotokoll | das Änderungsprotokoll | die Änderungsprotokolle | журнал змін | Lies das Änderungsprotokoll. | Прочитай журнал змін. | ae
+abschnitt | der Abschnitt | die Abschnitte | розділ | Lies den zweiten Abschnitt. | Прочитай другий розділ. | sch
+inhaltsverzeichnis | das Inhaltsverzeichnis | die Inhaltsverzeichnisse | зміст | Schau zuerst ins Inhaltsverzeichnis. | Спочатку зазирни у зміст. | ei
+glossar | das Glossar | die Glossare | глосарій | Das Glossar erklärt die Begriffe. | Глосарій пояснює терміни. | -
+begriff | der Begriff | die Begriffe | термін, поняття | Diesen Begriff kenne ich nicht. | Цього терміна я не знаю. | -

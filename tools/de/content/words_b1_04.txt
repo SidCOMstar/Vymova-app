@@ -1,0 +1,145 @@
+# B1 частина 4.
+
+## crime | Злочин | B1 | 4
+dieb | der Dieb | die Diebe | злодій | Der Dieb ist weggelaufen. | Злодій утік. | ie
+stehlen | stehlen | - | красти | Man darf nicht stehlen. | Красти не можна. | sp
+einbrecher | der Einbrecher | die Einbrecher | грабіжник (квартирний) | Ein Einbrecher war in der Wohnung. | У квартирі був грабіжник. | ei
+festnehmen | festnehmen | - | заарештувати | Die Polizei will den Mann festnehmen. | Поліція хоче затримати чоловіка. | h
+gefaengnis | das Gefängnis | die Gefängnisse | в'язниця | Er muss ins Gefängnis. | Він мусить сісти до в'язниці. | ae
+verdaechtige | der Verdächtige | die Verdächtigen | підозрюваний | Der Verdächtige schweigt. | Підозрюваний мовчить. | ae
+taschendieb | der Taschendieb | die Taschendiebe | кишеньковий злодій | Vorsicht vor Taschendieben! | Остерігайтеся кишенькових злодіїв! | ie
+
+## wedding | Весілля | B1 | 4
+trauung | die Trauung | die Trauungen | вінчання, церемонія | Die Trauung ist in der Kirche. | Вінчання в церкві. | au_eu
+braut | die Braut | die Bräute | наречена | Die Braut trägt ein weißes Kleid. | Наречена в білій сукні. | au_eu
+braeutigam | der Bräutigam | die Bräutigame | наречений | Der Bräutigam ist nervös. | Наречений хвилюється. | eu
+verlobt | verlobt | - | заручений | Wir sind seit einem Jahr verlobt. | Ми заручені вже рік. | v
+heiratsantrag | der Heiratsantrag | die Heiratsanträge | пропозиція руки | Er hat ihr einen Heiratsantrag gemacht. | Він зробив їй пропозицію. | ei
+flitterwochen | die Flitterwochen | - | медовий місяць | Die Flitterwochen verbringen wir in Spanien. | Медовий місяць ми проведемо в Іспанії. | short
+rede | die Rede | die Reden | промова | Der Vater hält eine Rede. | Тато виголошує промову. | e_end
+
+## garden | Сад і город | B1 | 4
+samen | der Samen | die Samen | насіння | Ich säe die Samen im Frühling. | Я сію насіння навесні. | s
+erde | die Erde | - | земля, ґрунт | Die Erde ist trocken. | Земля суха. | e_end
+unkraut | das Unkraut | - | бур'ян | Ich ziehe das Unkraut. | Я виполюю бур'ян. | au_eu
+gewaechshaus | das Gewächshaus | die Gewächshäuser | теплиця | Die Tomaten wachsen im Gewächshaus. | Помідори ростуть у теплиці. | ae
+rasen | der Rasen | - | газон | Am Samstag mähe ich den Rasen. | У суботу я кошу газон. | s
+kompost | der Kompost | - | компост | Die Schalen kommen auf den Kompost. | Лушпиння йде в компост. | -
+pflanzen | pflanzen | - | садити | Wir pflanzen einen Baum. | Ми садимо дерево. | pf
+
+## appointments | Запис на прийом | B1 | 4
+termin_neu | einen neuen Termin machen | - | перенести запис | Ich muss einen neuen Termin machen. | Мені треба записатися на інший час. | -
+erinnerung | die Erinnerung | die Erinnerungen | нагадування; спогад | Ich bekomme eine Erinnerung per SMS. | Я отримую нагадування в SMS. | ng
+ausgebucht | ausgebucht | - | усе зайнято | Leider sind wir heute ausgebucht. | На жаль, сьогодні все зайнято. | ach
+warteliste | die Warteliste | die Wartelisten | список очікування | Ich setze Sie auf die Warteliste. | Я внесу вас у список очікування. | w
+sprechstunde | die Sprechstunde | die Sprechstunden | приймальні години | Die Sprechstunde ist von acht bis zwölf. | Прийом із восьмої до дванадцятої. | sp
+dringend | dringend | - | терміново | Es ist dringend! | Це терміново! | ng
+vorsorgeuntersuchung | die Vorsorgeuntersuchung | die Vorsorgeuntersuchungen | профілактичний огляд | Einmal im Jahr mache ich eine Vorsorgeuntersuchung. | Раз на рік я проходжу профогляд. | v
+
+## talk2 | Як ми говоримо | B1 | 4
+fluestern | flüstern | - | шепотіти | Im Kino flüstern wir. | У кіно ми шепочемося. | ue
+schreien | schreien | - | кричати | Bitte schrei nicht so! | Будь ласка, не кричи так! | ei
+unterbrechen | unterbrechen | - | перебивати | Darf ich kurz unterbrechen? | Можна я на хвилинку перебʼю? | ich
+geste | die Geste | die Gesten | жест | Das war eine nette Geste. | Це був гарний жест. | e_end
+geruecht | das Gerücht | die Gerüchte | чутка | Das ist nur ein Gerücht. | Це лише чутка. | ue
+tratschen | tratschen | - | пліткувати | Die Nachbarn tratschen gern. | Сусіди люблять пліткувати. | sch
+murmeln | murmeln | - | бурмотіти | Er murmelt etwas. | Він щось бурмоче. | -
+
+## charity | Добрі справи | B1 | 4
+ehrenamtlich | ehrenamtlich | - | волонтерський | Ich arbeite ehrenamtlich im Tierheim. | Я волонтерю в притулку для тварин. | ich
+wohltaetigkeit | die Wohltätigkeit | - | благодійність | Das Geld geht an die Wohltätigkeit. | Гроші йдуть на благодійність. | ae
+spenden | spenden | - | жертвувати | Wir spenden Kleidung. | Ми жертвуємо одяг. | sp
+spendenaktion | die Spendenaktion | die Spendenaktionen | збір коштів | Die Schule macht eine Spendenaktion. | Школа влаштовує збір коштів. | sp
+obdachlos | obdachlos | - | безпритульний | Viele Menschen sind obdachlos. | Багато людей безпритульні. | ach
+aeltere_menschen | ältere Menschen | - | літні люди | Wir helfen älteren Menschen. | Ми допомагаємо літнім людям. | ae
+freiwillige | der Freiwillige | die Freiwilligen | волонтер | Wir suchen Freiwillige. | Ми шукаємо волонтерів. | ei
+
+## disasters | Стихійні лиха | B1 | 4
+waldbrand | der Waldbrand | die Waldbrände | лісова пожежа | Im Sommer gibt es oft Waldbrände. | Улітку часто бувають лісові пожежі. | final
+evakuieren | evakuieren | - | евакуювати | Das Dorf muss evakuiert werden. | Село треба евакуювати. | ie
+schaden | der Schaden | die Schäden | шкода, збитки | Der Schaden ist groß. | Збитки великі. | long
+rettung | die Rettung | - | порятунок | Die Rettung kam schnell. | Порятунок прийшов швидко. | ng
+sturm | der Sturm | die Stürme | шторм, буря | Der Sturm war sehr stark. | Буря була дуже сильна. | sp
+vulkan | der Vulkan | die Vulkane | вулкан | Der Vulkan ist aktiv. | Вулкан активний. | v
+ueberleben | überleben | - | вижити | Alle haben überlebt. | Усі вижили. | ue
+
+## sleep | Сон | B1 | 4
+traum | der Traum | die Träume | сон, мрія | Ich hatte einen schönen Traum. | Мені наснився гарний сон. | au_eu
+albtraum | der Albtraum | die Albträume | жахіття | Das Kind hatte einen Albtraum. | Дитині наснилося жахіття. | au_eu
+schlaflosigkeit | die Schlaflosigkeit | - | безсоння | Ich leide an Schlaflosigkeit. | Я страждаю від безсоння. | ich
+nickerchen | das Nickerchen | die Nickerchen | короткий сон | Nach dem Essen mache ich ein Nickerchen. | Після їжі я трохи дрімаю. | ich
+gaehnen | gähnen | - | позіхати | Warum gähnst du? | Чому ти позіхаєш? | ae
+schnarchen | schnarchen | - | хропіти | Mein Mann schnarcht laut. | Мій чоловік голосно хропе. | sch
+verschlafen | verschlafen | - | проспати | Heute habe ich verschlafen. | Сьогодні я проспав. | v
+
+## phrasal4 | Дієслова з префіксом 4 | B1 | 4
+stossen_auf | stoßen auf | - | натрапити на | Ich bin auf ein altes Foto gestoßen. | Я натрапив на старе фото. | ss
+nachschlagen | nachschlagen | - | шукати (у словнику) | Ich muss das Wort nachschlagen. | Мені треба знайти це слово в словнику. | ach
+ueberwinden | überwinden | - | подолати | Sie will ihre Angst überwinden. | Вона хоче подолати свій страх. | ue
+zusammenbrechen | zusammenbrechen | - | зламатися, звалитися | Das Netz kann zusammenbrechen. | Мережа може впасти. | z
+auftauchen | auftauchen | - | з'являтися | Er wird bestimmt bald auftauchen. | Він точно скоро з'явиться. | au_eu
+streiten | sich streiten | - | сваритися | Die Kinder streiten sich oft. | Діти часто сваряться. | sp
+aehneln | ähneln | - | бути схожим | Du ähnelst deiner Mutter. | Ти схожий на свою маму. | ae
+
+## sequence | Послідовність подій | B1 | 4
+zuerst | zuerst | - | спочатку | Zuerst trinke ich einen Kaffee. | Спочатку я п'ю каву. | z
+ploetzlich | plötzlich | - | раптом | Plötzlich ging das Licht aus. | Раптом згасло світло. | oe
+danach | danach | - | після цього | Danach gehen wir essen. | Після цього ми йдемо їсти. | ach
+schliesslich | schließlich | - | зрештою | Schließlich hat er ja gesagt. | Зрештою він погодився. | ss
+am_ende | am Ende | - | наприкінці | Am Ende war alles gut. | Наприкінці все було добре. | e_end
+nachdem | nachdem | - | після того як | Nachdem ich gegessen hatte, ging ich spazieren. | Поївши, я пішов гуляти. | ach
+bevor | bevor | - | перш ніж | Wasch dir die Hände, bevor du isst. | Помий руки, перш ніж їсти. | -
+
+## music | Музика | B1 | 4
+band | die Band | die Bands | гурт | Die Band spielt heute Abend. | Гурт грає сьогодні ввечері. | -
+songtext | der Songtext | die Songtexte | текст пісні | Ich kenne den Songtext auswendig. | Я знаю текст пісні напам'ять. | -
+rhythmus | der Rhythmus | die Rhythmen | ритм | Der Rhythmus ist schnell. | Ритм швидкий. | -
+instrument | das Instrument | die Instrumente | інструмент (музичний) | Spielst du ein Instrument? | Ти граєш на якомусь інструменті? | -
+chor | der Chor | die Chöre | хор | Meine Mutter singt im Chor. | Моя мама співає в хорі. | -
+schlagzeug | das Schlagzeug | die Schlagzeuge | ударна установка | Mein Sohn spielt Schlagzeug. | Мій син грає на ударних. | z
+playlist | die Playlist | die Playlists | плейлист | Ich mache eine neue Playlist. | Я складаю новий плейлист. | -
+
+## workday | Робочий графік | B1 | 4
+schicht | die Schicht | die Schichten | зміна | Heute habe ich Nachtschicht. | Сьогодні в мене нічна зміна. | sch
+ueberstunden | die Überstunden | - | понаднормові години | Ich mache oft Überstunden. | Я часто працюю понаднормово. | ue
+freier_tag | der freie Tag | die freien Tage | вихідний день | Morgen ist mein freier Tag. | Завтра в мене вихідний. | -
+krankschreibung | die Krankschreibung | die Krankschreibungen | лікарняний | Ich brauche eine Krankschreibung. | Мені потрібен лікарняний. | ng
+jahresurlaub | der Jahresurlaub | - | щорічна відпустка | Ich habe dreißig Tage Jahresurlaub. | У мене тридцять днів щорічної відпустки. | j
+gehaltsabrechnung | die Gehaltsabrechnung | die Gehaltsabrechnungen | розрахунковий лист | Die Gehaltsabrechnung kommt per E-Mail. | Розрахунковий лист приходить поштою. | ng
+besprechungsraum | der Besprechungsraum | die Besprechungsräume | переговорна | Wir treffen uns im Besprechungsraum. | Зустрічаємося в переговорній. | sp
+
+## it_git | Git і версії коду | B1 | 4
+versionskontrolle | die Versionskontrolle | - | контроль версій | Wir benutzen Git zur Versionskontrolle. | Ми використовуємо Git для контролю версій. | v
+pull_request | der Pull-Request | die Pull-Requests | пул-реквест | Ich habe einen Pull-Request erstellt. | Я створив пул-реквест. | -
+commit_nachricht | die Commit-Nachricht | die Commit-Nachrichten | опис коміту | Schreib eine klare Commit-Nachricht. | Напиши зрозумілий опис коміту. | ach
+unterschied | der Unterschied | die Unterschiede | відмінність | Zeig mir den Unterschied. | Покажи мені відмінність. | ie
+rueckgaengig_git | zurücknehmen | - | скасувати (зміну) | Ich will die Änderung zurücknehmen. | Я хочу скасувати зміну. | ue
+aenderung | die Änderung | die Änderungen | зміна | Die Änderung ist klein. | Зміна невелика. | ae
+konflikt | der Konflikt | die Konflikte | конфлікт | Es gibt einen Konflikt im Code. | У коді є конфлікт. | -
+
+## it_mobile | Мобільний застосунок | B1 | 4
+synchronisieren | synchronisieren | - | синхронізувати | Die App synchronisiert die Daten. | Застосунок синхронізує дані. | ie
+app_store | der App-Store | die App-Stores | магазин застосунків | Die App gibt es im App-Store. | Застосунок є в магазині застосунків. | sp
+bildschirmgroesse | die Bildschirmgröße | die Bildschirmgrößen | розмір екрана | Die Bildschirmgröße ist sechs Zoll. | Розмір екрана — шість дюймів. | oe
+dunkelmodus | der Dunkelmodus | - | темний режим | Ich benutze den Dunkelmodus. | Я користуюся темним режимом. | -
+widget | das Widget | die Widgets | віджет | Das Widget zeigt das Wetter. | Віджет показує погоду. | -
+wischen_handy | nach links wischen | - | провести пальцем ліворуч | Du musst nach links wischen. | Тобі треба провести пальцем ліворуч. | sch
+vibrieren | vibrieren | - | вібрувати | Das Handy vibriert. | Телефон вібрує. | v
+
+## ai_prompt | Як писати запит ШІ | B1 | 4
+rolle | die Rolle | die Rollen | роль | Gib der KI eine Rolle. | Дай ШІ роль. | short
+schritt_fuer_schritt | Schritt für Schritt | - | крок за кроком | Erkläre es Schritt für Schritt. | Поясни це крок за кроком. | sch
+stichpunkte | die Stichpunkte | - | пункти списку | Schreib die Antwort in Stichpunkten. | Напиши відповідь пунктами. | ich
+wortgrenze | die Wortgrenze | die Wortgrenzen | ліміт слів | Die Wortgrenze ist hundert Wörter. | Ліміт — сто слів. | z
+anders_formulieren | anders formulieren | - | сформулювати інакше | Kannst du das anders formulieren? | Можеш сформулювати це інакше? | -
+verfeinern | verfeinern | - | уточнювати, вдосконалювати | Wir verfeinern die Anfrage. | Ми уточнюємо запит. | ei
+wiederholen_ki | wiederholen | - | повторювати | Wiederhole den Versuch. | Повтори спробу. | ie
+
+## docs_setup | Документація: встановлення | B1 | 4
+schnellstart | der Schnellstart | - | швидкий старт | Lies zuerst den Schnellstart. | Спочатку прочитай швидкий старт. | sch
+readme | die README | - | файл README | In der README steht alles. | У README все написано. | -
+einrichtung | die Einrichtung | - | налаштування, встановлення | Die Einrichtung dauert fünf Minuten. | Налаштування займає п'ять хвилин. | ng
+konfiguration | die Konfiguration | die Konfigurationen | конфігурація | Die Konfiguration ist falsch. | Конфігурація неправильна. | -
+kommandozeile | die Kommandozeile | - | командний рядок | Öffne die Kommandozeile. | Відкрий командний рядок. | -
+pfad | der Pfad | die Pfade | шлях (до файлу) | Der Pfad ist falsch. | Шлях неправильний. | pf
+fehlerbehebung | die Fehlerbehebung | - | усунення несправностей | Lies den Abschnitt zur Fehlerbehebung. | Прочитай розділ про усунення несправностей. | ng

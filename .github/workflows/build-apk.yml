@@ -10,6 +10,10 @@ on:
         description: 'Також зібрати .aab для Google Play (підписаний ключем завантаження)'
         type: boolean
         default: false
+      editions:
+        description: 'Які видання збирати (через пробіл): uk usa de'
+        type: string
+        default: 'uk usa de'
 
 permissions:
   contents: write
@@ -28,6 +32,24 @@ jobs:
           sudo docker image prune -a -f >/dev/null 2>&1 || true
           echo "::notice::Диск після прибирання: $(df -h / | tail -1 | awk '{print $4}') вільно, пам'ять: $(free -g | awk '/Mem/{print $2}') ГБ"
       - uses: actions/checkout@v4
+      - name: Choose editions to build
+        # Змінено лише файли одного видання → збираємо тільки його
+        # (tools/ci/editions.sh). Спільний код → усі три.
+        env:
+          EVENT: ${{ github.event_name }}
+          INPUT_EDITIONS: ${{ inputs.editions }}
+          BASE: ${{ github.event.pull_request.base.sha || github.event.before }}
+        run: |
+          if [ "$EVENT" = workflow_dispatch ]; then
+            ed="${INPUT_EDITIONS:-uk usa de}"
+          else
+            if [ -n "$BASE" ] && [ "$BASE" != 0000000000000000000000000000000000000000 ]; then
+              git fetch -q --depth=1 origin "$BASE" || true
+            fi
+            ed=$(bash tools/ci/editions.sh "$BASE")
+          fi
+          echo "EDITIONS=$ed" >> "$GITHUB_ENV"
+          echo "::notice::Збираю видання: $ed"
       - uses: actions/setup-java@v4
         with:
           distribution: temurin
@@ -45,12 +67,12 @@ jobs:
           python3 tools/compress_assets.py
       - run: flutter pub get
       - run: flutter analyze
-      - name: Build test APKs (uk, usa, de)
+      - name: Build test APKs
         env:
           APK_ARM64_ONLY: 'true'
         run: |
           mkdir -p apks
-          for f in uk usa de; do
+          for f in $EDITIONS; do
             echo "::notice::Збираю $f: вільно $(df -h / | tail -1 | awk '{print $4}'), пам'ять вільна $(free -m | awk '/Mem/{print $7}') МБ"
             flutter build apk --release --flavor $f --target-platform android-arm64
             cp build/app/outputs/flutter-apk/app-$f-release.apk apks/
@@ -65,15 +87,18 @@ jobs:
         run: |
           v=$(grep '^version:' pubspec.yaml | awk '{print $2}' | cut -d+ -f1)
           tag="test-$v"
-          cp apks/app-uk-release.apk "vymova-$v.apk"
-          cp apks/app-usa-release.apk "vymova-usa-$v.apk"
-          cp apks/app-de-release.apk "vymova-de-$v.apk"
+          files=()
+          for f in $EDITIONS; do
+            case $f in uk) n="vymova-$v.apk";; *) n="vymova-$f-$v.apk";; esac
+            cp "apks/app-$f-release.apk" "$n"
+            files+=("$n")
+          done
           if gh release view "$tag" >/dev/null 2>&1; then
-            gh release upload "$tag" "vymova-$v.apk" "vymova-usa-$v.apk" "vymova-de-$v.apk" --clobber
+            gh release upload "$tag" "${files[@]}" --clobber
           else
-            gh release create "$tag" "vymova-$v.apk" "vymova-usa-$v.apk" "vymova-de-$v.apk" --prerelease \
+            gh release create "$tag" "${files[@]}" --prerelease \
               --target "$GITHUB_SHA" --title "Vymova $v (тест)" \
-              --notes "Тестова збірка $v для перевірки на телефоні: vymova-$v.apk — британська, vymova-usa-$v.apk — американська, vymova-de-$v.apk — німецька (Vymova DE)."
+              --notes "Тестова збірка $v для перевірки на телефоні: vymova-$v.apk — британська, vymova-usa-$v.apk — американська, vymova-de-$v.apk — німецька (Vymova DE). Збираються лише видання, які змінилися."
           fi
       - name: Build signed .aab for Google Play
         if: github.event_name == 'workflow_dispatch' && inputs.aab

@@ -1,0 +1,145 @@
+# B1 частина 11.
+
+## lost_found | Бюро знахідок | B1 | 11
+finderlohn | der Finderlohn | - | винагорода за знахідку | Sie bekommt zehn Euro Finderlohn. | Вона отримує десять євро за знахідку. | ie
+verlust | der Verlust | die Verluste | втрата | Melden Sie den Verlust sofort. | Негайно повідомте про втрату. | v
+fundsache | die Fundsache | die Fundsachen | знайдена річ | Alle Fundsachen sind im Keller. | Усі знайдені речі в підвалі. | e_end
+melden | melden | - | повідомляти | Du musst das bei der Polizei melden. | Ти маєш повідомити про це поліцію. | -
+portemonnaie | das Portemonnaie | die Portemonnaies | гаманець | Mein Portemonnaie ist weg. | Мій гаманець зник. | -
+abgeben | abgeben | - | здавати, віддавати | Ich will den Schirm im Büro abgeben. | Я хочу здати парасольку в офіс. | -
+schluesselbund | der Schlüsselbund | die Schlüsselbunde | зв'язка ключів | Hast du meinen Schlüsselbund gesehen? | Ти не бачив мою зв'язку ключів? | ue
+
+## swimming | Плавання | B1 | 11
+hallenbad | das Hallenbad | die Hallenbäder | критий басейн | Im Winter gehen wir ins Hallenbad. | Взимку ми ходимо в критий басейн. | h_start
+badehose | die Badehose | die Badehosen | плавки | Ich habe meine Badehose vergessen. | Я забув свої плавки. | h
+badeanzug | der Badeanzug | die Badeanzüge | купальник | Sie trägt einen roten Badeanzug. | Вона в червоному купальнику. | au_eu
+brustschwimmen | das Brustschwimmen | - | плавання брасом | Brustschwimmen ist mein Lieblingsstil. | Брас — мій улюблений стиль. | sch
+tauchen | tauchen | - | пірнати | Kannst du tauchen? | Ти вмієш пірнати? | au_eu
+bademeister | der Bademeister | die Bademeister | рятувальник у басейні | Der Bademeister pfeift. | Рятувальник свистить. | ei
+schwimmbrille | die Schwimmbrille | die Schwimmbrillen | окуляри для плавання | Meine Schwimmbrille ist undicht. | Мої окуляри для плавання протікають. | sch
+
+## dentist | Стоматолог | B1 | 11
+karies | die Karies | - | карієс | Sie haben leider Karies. | На жаль, у вас карієс. | ie
+bohren | bohren | - | свердлити | Der Zahnarzt muss bohren. | Стоматологу треба свердлити. | h
+betaeuben | betäuben | - | знеболювати | Ich werde den Zahn betäuben. | Я знеболю зуб. | au_eu
+zahnreinigung | die Zahnreinigung | die Zahnreinigungen | чистка зубів (у лікаря) | Ich mache zweimal im Jahr eine Zahnreinigung. | Я двічі на рік роблю чистку зубів. | z
+weisheitszahn | der Weisheitszahn | die Weisheitszähne | зуб мудрості | Mein Weisheitszahn tut weh. | У мене болить зуб мудрості. | ei
+krone | die Krone | die Kronen | коронка | Der Zahn bekommt eine Krone. | На зуб поставлять коронку. | e_end
+ziehen | ziehen | - | виривати (зуб) | Der Arzt muss den Zahn ziehen. | Лікарю треба вирвати зуб. | ie
+
+## mountains | Гори | B1 | 11
+huette | die Hütte | die Hütten | хатинка, притулок | Wir übernachten in einer Hütte. | Ми ночуємо в гірському притулку. | ue
+seilbahn | die Seilbahn | die Seilbahnen | канатна дорога | Wir fahren mit der Seilbahn nach oben. | Ми їдемо нагору канатною дорогою. | ei
+hoehenmeter | der Höhenmeter | die Höhenmeter | метр перепаду висоти | Heute sind es achthundert Höhenmeter. | Сьогодні вісімсот метрів підйому. | oe
+klettern | klettern | - | лазити, займатися скелелазінням | Am Wochenende gehen wir klettern. | На вихідних ми йдемо лазити по скелях. | er
+gletscher | der Gletscher | die Gletscher | льодовик | Der Gletscher wird kleiner. | Льодовик зменшується. | sch
+bergsteiger | der Bergsteiger | die Bergsteiger | альпініст | Der Bergsteiger erreicht den Gipfel. | Альпініст досягає вершини. | sp
+lawine | die Lawine | die Lawinen | лавина | Heute ist die Lawinengefahr hoch. | Сьогодні висока небезпека лавин. | e_end
+
+## feedback | Відгук | B1 | 11
+feedback | das Feedback | - | відгук | Danke für dein Feedback! | Дякую за твій відгук! | -
+kritik | die Kritik | die Kritiken | критика | Er kann gut mit Kritik umgehen. | Він добре сприймає критику. | -
+lob | das Lob | - | похвала | Ein Lob tut immer gut. | Похвала завжди приємна. | -
+konstruktiv | konstruktiv | - | конструктивний | Die Kritik war sehr konstruktiv. | Критика була дуже конструктивною. | -
+verbesserungsvorschlag | der Verbesserungsvorschlag | die Verbesserungsvorschläge | пропозиція щодо покращення | Hast du einen Verbesserungsvorschlag? | Маєш пропозицію щодо покращення? | v
+bewerten | bewerten | - | оцінювати | Bitte bewerten Sie unseren Service. | Будь ласка, оцініть наш сервіс. | v
+anregung | die Anregung | die Anregungen | ідея, порада | Danke für die Anregung. | Дякую за ідею. | ng
+
+## reactions | Реакції | B1 | 11
+erstaunt | erstaunt | - | здивований | Ich war sehr erstaunt. | Я був дуже здивований. | sp
+erschrocken | erschrocken | - | наляканий | Das Kind ist erschrocken. | Дитина злякалася. | sch
+enttaeuscht | enttäuscht | - | розчарований | Ich bin ein bisschen enttäuscht. | Я трохи розчарований. | au_eu
+wahnsinn | der Wahnsinn | - | божевілля, неймовірно | Das ist ja Wahnsinn! | Це ж неймовірно! | w
+schade | schade | - | шкода | Das ist aber schade! | Як шкода! | sch
+krass | krass | - | жесть, ого (розм.) | Das ist echt krass! | Оце жесть! | ss
+quatsch | der Quatsch | - | дурниці | Das ist doch Quatsch! | Та це ж дурниці! | sch
+
+## commute | Дорога на роботу | B1 | 11
+pendler | der Pendler | die Pendler | той, хто їздить на роботу | Im Zug sitzen viele Pendler. | У потязі багато людей, що їдуть на роботу. | er
+monatskarte | die Monatskarte | die Monatskarten | місячний проїзний | Ich kaufe eine Monatskarte. | Я купую місячний проїзний. | e_end
+fahrgemeinschaft | die Fahrgemeinschaft | die Fahrgemeinschaften | спільна поїздка авто | Wir bilden eine Fahrgemeinschaft. | Ми їздимо разом однією машиною. | ei
+fahrtzeit | die Fahrtzeit | die Fahrtzeiten | час у дорозі | Die Fahrtzeit ist vierzig Minuten. | Дорога займає сорок хвилин. | ei
+umweg | der Umweg | die Umwege | об'їзд | Wir müssen einen Umweg fahren. | Нам доведеться їхати в об'їзд. | w
+anschluss | der Anschluss | die Anschlüsse | пересадка (стиковка) | Ich habe meinen Anschluss verpasst. | Я пропустив свою пересадку. | ss
+hauptverkehrszeit | die Hauptverkehrszeit | - | година пік | In der Hauptverkehrszeit ist alles voll. | У годину пік усе переповнене. | au_eu
+
+## night_out | Вечір у місті | B1 | 11
+kneipe | die Kneipe | die Kneipen | пивна, паб | Wir treffen uns in der Kneipe. | Зустрічаємося в пабі. | ei
+club | der Club | die Clubs | клуб | Der Club öffnet um elf. | Клуб відчиняється об одинадцятій. | -
+tuersteher | der Türsteher | die Türsteher | охоронець на вході | Der Türsteher lässt uns nicht rein. | Охоронець нас не пускає. | ue
+cocktail | der Cocktail | die Cocktails | коктейль | Ich nehme einen Cocktail. | Я візьму коктейль. | -
+feierabend | der Feierabend | - | кінець робочого дня | Nach Feierabend gehen wir essen. | Після роботи ми йдемо поїсти. | ei
+nachtleben | das Nachtleben | - | нічне життя | Berlin hat ein tolles Nachtleben. | У Берліні чудове нічне життя. | ach
+tanzflaeche | die Tanzfläche | die Tanzflächen | танцпол | Alle sind auf der Tanzfläche. | Усі на танцполі. | ae
+
+## budget | Бюджет | B1 | 11
+budget | das Budget | die Budgets | бюджет | Unser Budget ist klein. | Наш бюджет невеликий. | -
+einnahmen | die Einnahmen | - | доходи | Die Einnahmen sind gestiegen. | Доходи зросли. | ei
+haushaltsbuch | das Haushaltsbuch | die Haushaltsbücher | книга витрат | Ich führe ein Haushaltsbuch. | Я веду книгу витрат. | ach
+ersparnisse | die Ersparnisse | - | заощадження | Wir haben kleine Ersparnisse. | У нас невеликі заощадження. | ss
+sparsam | sparsam | - | ощадливий | Meine Oma ist sehr sparsam. | Моя бабуся дуже ощадлива. | sp
+verschwenden | verschwenden | - | марнувати | Wir sollten kein Geld verschwenden. | Нам не варто марнувати гроші. | sch
+kostenvoranschlag | der Kostenvoranschlag | die Kostenvoranschläge | кошторис | Wir brauchen einen Kostenvoranschlag. | Нам потрібен кошторис. | ae
+
+## shopping_mall | Торговий центр | B1 | 11
+rolltreppe | die Rolltreppe | die Rolltreppen | ескалатор | Nimm die Rolltreppe nach oben. | Їдь ескалатором нагору. | e_end
+etage | die Etage | die Etagen | поверх | Die Schuhe sind in der zweiten Etage. | Взуття на третьому поверсі. | e_end
+parkhaus | das Parkhaus | die Parkhäuser | багатоповерховий паркінг | Wir parken im Parkhaus. | Ми паркуємося в паркінгу. | au_eu
+boutique | die Boutique | die Boutiquen | бутик | Die Boutique ist sehr teuer. | Бутик дуже дорогий. | -
+kaufhaus | das Kaufhaus | die Kaufhäuser | універмаг | Das Kaufhaus hat sechs Etagen. | В універмазі шість поверхів. | au_eu
+schaufensterbummel | der Schaufensterbummel | die Schaufensterbummel | прогулянка вітринами | Wir machen einen Schaufensterbummel. | Ми гуляємо, розглядаючи вітрини. | sch
+geschaeft | das Geschäft | die Geschäfte | магазин | Das Geschäft schließt um acht. | Магазин зачиняється о восьмій. | ae
+
+## hospital | Лікарня | B1 | 11
+station | die Station | die Stationen | відділення | Er liegt auf Station drei. | Він лежить у третьому відділенні. | sp
+patient | der Patient | die Patienten | пацієнт | Der Patient schläft. | Пацієнт спить. | -
+krankenschwester | die Krankenschwester | die Krankenschwestern | медсестра | Die Krankenschwester misst das Fieber. | Медсестра міряє температуру. | sch
+pfleger | der Pfleger | die Pfleger | медбрат, доглядальник | Der Pfleger bringt das Essen. | Медбрат приносить їжу. | pf
+besuchszeit | die Besuchszeit | die Besuchszeiten | години відвідування | Die Besuchszeit ist bis acht Uhr. | Відвідування до восьмої. | z
+roentgen_v | röntgen | - | робити рентген | Wir müssen den Arm röntgen. | Нам треба зробити рентген руки. | oe
+entlassen | entlassen | - | виписувати | Morgen wird sie entlassen. | Завтра її випишуть. | ss
+
+## laundry | Прання | B1 | 11
+trockner | der Trockner | die Trockner | сушильна машина | Der Trockner ist im Keller. | Сушильна машина в підвалі. | er
+waschmittel | das Waschmittel | die Waschmittel | пральний засіб | Das Waschmittel ist alle. | Пральний засіб закінчився. | sch
+waescheleine | die Wäscheleine | die Wäscheleinen | мотузка для білизни | Die Wäscheleine hängt im Garten. | Мотузка для білизни висить у саду. | ae
+weichspueler | der Weichspüler | die Weichspüler | ополіскувач | Der Weichspüler riecht gut. | Ополіскувач гарно пахне. | sp
+fleck | der Fleck | die Flecken | пляма | Auf dem Hemd ist ein Fleck. | На сорочці пляма. | -
+aufhaengen | aufhängen | - | розвішувати | Kannst du die Wäsche aufhängen? | Можеш розвісити білизну? | ae
+waeschekorb | der Wäschekorb | die Wäschekörbe | кошик для білизни | Der Wäschekorb ist voll. | Кошик для білизни повний. | ae
+
+## it_keyboard | IT: клавіатура | B1 | 11
+leertaste | die Leertaste | die Leertasten | пробіл | Drück die Leertaste. | Натисни пробіл. | e_end
+eingabetaste | die Eingabetaste | die Eingabetasten | клавіша Enter | Bestätige mit der Eingabetaste. | Підтверди клавішею Enter. | ei
+tastenkombination | die Tastenkombination | die Tastenkombinationen | комбінація клавіш | Welche Tastenkombination ist das? | Що це за комбінація клавіш? | -
+touchpad | das Touchpad | die Touchpads | тачпад | Das Touchpad reagiert nicht. | Тачпад не реагує. | -
+umschalttaste | die Umschalttaste | die Umschalttasten | клавіша Shift | Halte die Umschalttaste gedrückt. | Утримуй клавішу Shift. | sch
+feststelltaste | die Feststelltaste | die Feststelltasten | клавіша Caps Lock | Die Feststelltaste ist an. | Caps Lock увімкнений. | sp
+tastenkuerzel | das Tastenkürzel | die Tastenkürzel | гаряча клавіша | Dieses Tastenkürzel spart Zeit. | Ця гаряча клавіша економить час. | ue
+
+## it_ticket | IT: заявки | B1 | 11
+supportanfrage | die Supportanfrage | die Supportanfragen | запит до підтримки | Ich habe eine Supportanfrage geschickt. | Я надіслав запит до підтримки. | sp
+status | der Status | - | статус | Wie ist der Status? | Який статус? | sp
+erledigt | erledigt | - | виконано | Die Aufgabe ist erledigt. | Завдання виконане. | -
+eskalieren | eskalieren | - | передавати вище (ескалювати) | Wir müssen das Problem eskalieren. | Нам треба передати проблему вище. | ie
+bearbeitung | die Bearbeitung | - | опрацювання | Das Ticket ist in Bearbeitung. | Заявка в опрацюванні. | ei
+bearbeiter | der Bearbeiter | die Bearbeiter | виконавець | Wer ist der Bearbeiter? | Хто виконавець? | er
+ticketsystem | das Ticketsystem | die Ticketsysteme | система заявок | Alles läuft über das Ticketsystem. | Усе йде через систему заявок. | -
+
+## ai_privacy | ШІ і приватність | B1 | 11
+personenbezogen | personenbezogen | - | персональний (про дані) | Das sind personenbezogene Daten. | Це персональні дані. | z
+anonym | anonym | - | анонімний | Die Umfrage ist anonym. | Опитування анонімне. | -
+einwilligung | die Einwilligung | die Einwilligungen | згода | Wir brauchen Ihre Einwilligung. | Нам потрібна ваша згода. | ng
+vertraulich | vertraulich | - | конфіденційний | Die Daten sind vertraulich. | Дані конфіденційні. | au_eu
+sensibel | sensibel | - | чутливий | Gib keine sensiblen Daten ein. | Не вводь чутливих даних. | s
+datenleck | das Datenleck | die Datenlecks | витік даних | Es gab ein Datenleck. | Стався витік даних. | -
+zustimmung | die Zustimmung | - | дозвіл, згода | Ohne Zustimmung geht es nicht. | Без згоди не можна. | sp
+
+## docs_config | Документація: налаштування | B1 | 11
+konfigurieren | konfigurieren | - | налаштовувати | So kannst du den Server konfigurieren. | Ось як налаштувати сервер. | ie
+einstellung | die Einstellung | die Einstellungen | налаштування | Die Einstellung findest du im Menü. | Налаштування знайдеш у меню. | sp
+standardwert | der Standardwert | die Standardwerte | значення за замовчуванням | Der Standardwert ist zehn. | Значення за замовчуванням — десять. | sp
+konfigurationsdatei | die Konfigurationsdatei | die Konfigurationsdateien | файл налаштувань | Öffne die Konfigurationsdatei. | Відкрий файл налаштувань. | ei
+ueberschreiben | überschreiben | - | перезаписувати | Diese Option kann den Standardwert überschreiben. | Цей параметр може перезаписати значення за замовчуванням. | ue
+aktivieren | aktivieren | - | вмикати, активувати | Du musst die Funktion aktivieren. | Тобі треба увімкнути функцію. | v
+deaktivieren | deaktivieren | - | вимикати | Hier kannst du die Funktion deaktivieren. | Тут можна вимкнути функцію. | v
