@@ -1,0 +1,145 @@
+# B2 частина 1.
+
+## idioms | Ідіоми | B2 | 1
+daumen_druecken | die Daumen drücken | - | тримати кулаки | Ich drücke dir die Daumen für die Prüfung. | Я тримаю за тебе кулаки на іспиті. | ue
+fettnaepfchen | ins Fettnäpfchen treten | - | бовкнути щось недоречне | Mit dieser Frage bin ich ins Fettnäpfchen getreten. | Цим питанням я бовкнув щось недоречне. | ae
+nase_voll | die Nase voll haben | - | бути ситим по горло | Ich habe die Nase voll von dem Regen. | Я ситий по горло цим дощем. | -
+holzweg | auf dem Holzweg sein | - | помилятися | Mit dieser Idee bist du auf dem Holzweg. | З цією ідеєю ти помиляєшся. | h_start
+heisser_brei | um den heißen Brei reden | - | ходити околяса | Hör auf, um den heißen Brei zu reden! | Перестань ходити околяса! | ei
+tomaten_augen | Tomaten auf den Augen haben | - | нічого не бачити під носом | Hast du Tomaten auf den Augen? Der Schlüssel liegt hier! | Ти що, не бачиш? Ключ лежить тут! | au_eu
+hals_beinbruch | Hals- und Beinbruch | - | ні пуху ні пера | Hals- und Beinbruch für morgen! | Ні пуху ні пера на завтра! | ei
+
+## conditionals | Якби в минулому | B2 | 1
+gewusst_haette | wenn ich das gewusst hätte | - | якби я це знав | Wenn ich das gewusst hätte, wäre ich gekommen. | Якби я це знав, я б прийшов. | ae
+haette_koennen | hätte machen können | - | міг би зробити | Ich hätte es besser machen können. | Я міг би зробити це краще. | ae
+als_ob | als ob | - | ніби, наче | Er tut so, als ob er nichts wüsste. | Він поводиться так, наче нічого не знає. | -
+angenommen | angenommen | - | припустімо | Angenommen, du gewinnst im Lotto. | Припустімо, ти виграєш у лотерею. | ng
+sonst | sonst | - | інакше | Beeil dich, sonst verpasst du den Zug. | Поспіши, інакше пропустиш потяг. | -
+beinahe | beinahe | - | мало не | Ich wäre beinahe gefallen. | Я мало не впав. | ei
+an_sich | an sich | - | власне, саме по собі | An sich ist die Idee nicht schlecht. | Власне, ідея непогана. | ich
+
+## passive | Пасив | B2 | 1
+wird_gebaut | wird gebaut | - | будується | Hier wird eine neue Schule gebaut. | Тут будується нова школа. | au_eu
+wurde_erfunden | wurde erfunden | - | було винайдено | Das Telefon wurde im neunzehnten Jahrhundert erfunden. | Телефон було винайдено в дев'ятнадцятому столітті. | -
+muss_repariert | muss repariert werden | - | треба відремонтувати | Die Heizung muss repariert werden. | Опалення треба відремонтувати. | ie
+ist_geoeffnet | ist geöffnet | - | відчинено | Das Museum ist bis sechs Uhr geöffnet. | Музей відчинений до шостої. | oe
+von_jemandem | von wem | - | ким (у пасиві) | Von wem wurde das Bild gemalt? | Ким була намальована картина? | -
+wird_gesagt | es wird gesagt | - | кажуть | Es wird gesagt, dass er reich ist. | Кажуть, що він багатий. | final
+laesst_sich | lässt sich lösen | - | можна вирішити | Das Problem lässt sich leicht lösen. | Цю проблему легко вирішити. | short
+
+## discussion | Дискусія | B2 | 1
+argument | das Argument | die Argumente | аргумент | Das ist ein starkes Argument. | Це сильний аргумент. | -
+standpunkt | der Standpunkt | die Standpunkte | точка зору | Ich verstehe deinen Standpunkt. | Я розумію твою точку зору. | sp
+einwand | der Einwand | die Einwände | заперечення | Hat jemand einen Einwand? | Чи є в когось заперечення? | ei
+widersprechen | widersprechen | - | заперечувати, суперечити | Da muss ich dir widersprechen. | Тут я мушу тобі заперечити. | sp
+ueberzeugen | überzeugen | - | переконувати | Du kannst mich nicht überzeugen. | Ти не можеш мене переконати. | ue
+einerseits | einerseits | - | з одного боку | Einerseits ist es teuer, andererseits praktisch. | З одного боку, це дорого, з іншого — практично. | ei
+gegenargument | das Gegenargument | die Gegenargumente | контраргумент | Gibt es ein Gegenargument? | Чи є контраргумент? | -
+
+## feelings2 | Почуття і стосунки | B2 | 1
+eifersuechtig | eifersüchtig | - | ревнивий | Er ist schnell eifersüchtig. | Він швидко ревнує. | ue
+sehnsucht | die Sehnsucht | - | туга | Ich habe Sehnsucht nach meiner Heimat. | Я сумую за батьківщиною. | ach
+zuneigung | die Zuneigung | - | прихильність | Sie zeigt ihre Zuneigung offen. | Вона відкрито виявляє свою прихильність. | ei
+verliebt | verliebt | - | закоханий | Die beiden sind sehr verliebt. | Вони обоє дуже закохані. | ie
+treue | die Treue | - | вірність | Treue ist ihr sehr wichtig. | Вірність для неї дуже важлива. | eu
+gekraenkt | gekränkt | - | ображений | Sie war tief gekränkt. | Вона була глибоко ображена. | ae
+geborgen | geborgen | - | у безпеці, затишно | Bei dir fühle ich mich geborgen. | Поруч із тобою мені затишно й безпечно. | -
+
+## society | Суспільство | B2 | 1
+gesellschaft | die Gesellschaft | die Gesellschaften | суспільство | Unsere Gesellschaft verändert sich schnell. | Наше суспільство швидко змінюється. | sch
+gleichberechtigung | die Gleichberechtigung | - | рівноправність | Gleichberechtigung ist ein wichtiges Ziel. | Рівноправність — важлива мета. | ich
+armut | die Armut | - | бідність | Viele Menschen leben in Armut. | Багато людей живуть у бідності. | -
+wohlstand | der Wohlstand | - | добробут | Der Wohlstand ist ungleich verteilt. | Добробут розподілений нерівномірно. | sp
+minderheit | die Minderheit | die Minderheiten | меншина | Die Minderheit hat eigene Rechte. | Меншина має власні права. | ei
+vorurteil | das Vorurteil | die Vorurteile | упередження | Das ist nur ein Vorurteil. | Це лише упередження. | ei
+integration | die Integration | - | інтеграція | Sprache ist wichtig für die Integration. | Мова важлива для інтеграції. | -
+
+## health2 | Здоров'я і лікар | B2 | 1
+ueberweisung_arzt | die Überweisung zum Facharzt | - | направлення до фахівця | Ich brauche eine Überweisung zum Facharzt. | Мені потрібне направлення до фахівця. | ue
+facharzt | der Facharzt | die Fachärzte | лікар-фахівець | Der Facharzt hat erst im März Termine. | У фахівця вільні записи лише в березні. | ach
+chronisch | chronisch | - | хронічний | Sie hat eine chronische Krankheit. | У неї хронічна хвороба. | sch
+blutdruck | der Blutdruck | - | артеріальний тиск | Mein Blutdruck ist zu hoch. | У мене зависокий тиск. | -
+wechselwirkung | die Wechselwirkung | die Wechselwirkungen | взаємодія (ліків) | Gibt es eine Wechselwirkung mit anderen Medikamenten? | Чи є взаємодія з іншими ліками? | ng
+genesen | genesen | - | одужувати | Er ist schnell genesen. | Він швидко одужав. | -
+untersuchung | die Untersuchung | die Untersuchungen | обстеження | Die Untersuchung dauert eine Stunde. | Обстеження триває годину. | ng
+
+## science | Наука | B2 | 1
+forschung | die Forschung | - | дослідження (наука) | Die Forschung braucht viel Geld. | Дослідження потребують багато грошей. | ng
+wissenschaftler | der Wissenschaftler | die Wissenschaftler | науковець | Die Wissenschaftler veröffentlichen ihre Ergebnisse. | Науковці публікують свої результати. | short
+entdeckung | die Entdeckung | die Entdeckungen | відкриття | Das war eine wichtige Entdeckung. | Це було важливе відкриття. | ng
+theorie | die Theorie | die Theorien | теорія | Die Theorie ist noch nicht bewiesen. | Теорію ще не доведено. | ie
+beweisen | beweisen | - | доводити | Kannst du das beweisen? | Ти можеш це довести? | ei
+messung | die Messung | die Messungen | вимірювання | Die Messung war ungenau. | Вимірювання було неточним. | ng
+erkenntnis | die Erkenntnis | die Erkenntnisse | висновок, знання | Das ist eine neue Erkenntnis. | Це новий висновок. | short
+
+## career | Кар'єра і співбесіда | B2 | 1
+karriere | die Karriere | die Karrieren | кар'єра | Sie hat eine steile Karriere gemacht. | Вона зробила стрімку кар'єру. | e_end
+befoerderung | die Beförderung | die Beförderungen | підвищення (на посаді) | Er hofft auf eine Beförderung. | Він сподівається на підвищення. | oe
+gehaltsverhandlung | die Gehaltsverhandlung | die Gehaltsverhandlungen | переговори про зарплату | Die Gehaltsverhandlung war schwierig. | Переговори про зарплату були складними. | ng
+qualifikation | die Qualifikation | die Qualifikationen | кваліфікація | Welche Qualifikationen haben Sie? | Яка у вас кваліфікація? | -
+bewerbungsgespraech | das Bewerbungsgespräch | die Bewerbungsgespräche | співбесіда | Morgen habe ich ein Bewerbungsgespräch. | Завтра в мене співбесіда. | ae
+berufserfahrung | die Berufserfahrung | - | досвід роботи | Sie hat zehn Jahre Berufserfahrung. | У неї десять років досвіду роботи. | ng
+weiterbildung | die Weiterbildung | die Weiterbildungen | підвищення кваліфікації | Die Firma bezahlt die Weiterbildung. | Фірма оплачує підвищення кваліфікації. | ei
+
+## business | Бізнес і нарада | B2 | 1
+unternehmen | das Unternehmen | die Unternehmen | підприємство | Das Unternehmen hat fünfhundert Mitarbeiter. | На підприємстві п'ятсот працівників. | -
+gewinn | der Gewinn | die Gewinne | прибуток | Der Gewinn ist gestiegen. | Прибуток зріс. | -
+verlust_fin | der Verlust im Geschäft | - | збиток | Der Verlust im Geschäft war groß. | Збиток у справі був великим. | -
+strategie | die Strategie | die Strategien | стратегія | Wir brauchen eine neue Strategie. | Нам потрібна нова стратегія. | sp
+konkurrenz | die Konkurrenz | - | конкуренція | Die Konkurrenz ist sehr stark. | Конкуренція дуже сильна. | z
+geschaeftsfuehrer | der Geschäftsführer | die Geschäftsführer | директор | Der Geschäftsführer eröffnet die Sitzung. | Директор відкриває засідання. | ue
+umsetzen | umsetzen | - | втілювати | Wir müssen den Plan schnell umsetzen. | Нам треба швидко втілити план. | z
+
+## formal | Діловий лист | B2 | 1
+hiermit | hiermit | - | цим (листом) | Hiermit kündige ich meinen Vertrag. | Цим я розриваю свій договір. | h_start
+beigefuegt | beigefügt | - | доданий | Beigefügt finden Sie meinen Lebenslauf. | У додатку ви знайдете моє резюме. | ue
+umgehend | umgehend | - | невідкладно | Bitte antworten Sie umgehend. | Будь ласка, відповідайте невідкладно. | ng
+ruecksprache | die Rücksprache | - | узгодження, консультація | Nach Rücksprache mit dem Chef melde ich mich. | Після узгодження з начальником я зв'яжуся. | ue
+fristgerecht | fristgerecht | - | вчасно (у строк) | Die Zahlung ist fristgerecht eingegangen. | Платіж надійшов вчасно. | ich
+verbleiben | verbleiben | - | залишатися (в листі) | Mit freundlichen Grüßen verbleibe ich, Ihre Anna Berg. | З повагою, ваша Анна Берг. | ei
+unverbindlich | unverbindlich | - | без зобов'язань | Das Angebot ist unverbindlich. | Пропозиція без зобов'язань. | ich
+
+## linkers3 | Слова-зв'язки 3 | B2 | 1
+dennoch | dennoch | - | проте | Es regnete, dennoch gingen wir spazieren. | Йшов дощ, проте ми пішли гуляти. | ach
+folglich | folglich | - | отже | Folglich müssen wir sparen. | Отже, нам треба заощаджувати. | ich
+zudem | zudem | - | до того ж | Zudem ist das Hotel sehr günstig. | До того ж готель дуже дешевий. | z
+indem | indem | - | тим, що; шляхом | Man lernt, indem man übt. | Вчаться, практикуючись. | -
+waehrenddessen | währenddessen | - | тим часом | Währenddessen kochte er das Essen. | Тим часом він готував їжу. | ae
+sofern | sofern | - | якщо тільки | Ich komme, sofern ich Zeit habe. | Я прийду, якщо матиму час. | -
+infolgedessen | infolgedessen | - | внаслідок цього | Infolgedessen wurde der Flug gestrichen. | Внаслідок цього рейс скасували. | short
+
+## it_cloud | IT: хмара і DevOps | B2 | 1
+cloud_dienst | der Clouddienst | die Clouddienste | хмарний сервіс | Wir speichern alles bei einem Clouddienst. | Ми зберігаємо все в хмарному сервісі. | ie
+rechenzentrum | das Rechenzentrum | die Rechenzentren | дата-центр | Das Rechenzentrum steht in Frankfurt. | Дата-центр розташований у Франкфурті. | z
+skalierbar | skalierbar | - | масштабований | Die Lösung ist gut skalierbar. | Рішення добре масштабується. | -
+ausfallsicher | ausfallsicher | - | відмовостійкий | Das System muss ausfallsicher sein. | Система має бути відмовостійкою. | au_eu
+bereitstellung | die Bereitstellung | die Bereitstellungen | розгортання | Die Bereitstellung läuft automatisch. | Розгортання відбувається автоматично. | sp
+infrastruktur | die Infrastruktur | - | інфраструктура | Die Infrastruktur ist komplett in der Cloud. | Інфраструктура повністю в хмарі. | -
+virtuelle_maschine | die virtuelle Maschine | die virtuellen Maschinen | віртуальна машина | Wir starten eine virtuelle Maschine. | Ми запускаємо віртуальну машину. | sch
+
+## it_security | IT: безпека | B2 | 1
+sicherheitsluecke | die Sicherheitslücke | die Sicherheitslücken | вразливість | Die Sicherheitslücke wurde geschlossen. | Вразливість закрили. | ue
+verschluesselung | die Verschlüsselung | - | шифрування | Die Verschlüsselung schützt die Daten. | Шифрування захищає дані. | ue
+angriff | der Angriff | die Angriffe | атака | Der Angriff kam aus dem Ausland. | Атака була з-за кордону. | -
+schadsoftware | die Schadsoftware | - | шкідлива програма | Die Schadsoftware hat alle Dateien gesperrt. | Шкідлива програма заблокувала всі файли. | sch
+phishing | das Phishing | - | фішинг | Phishing ist sehr gefährlich. | Фішинг дуже небезпечний. | -
+zugangsdaten | die Zugangsdaten | - | дані для входу | Gib niemals deine Zugangsdaten weiter. | Ніколи не передавай свої дані для входу. | -
+sicherheitsupdate | das Sicherheitsupdate | die Sicherheitsupdates | оновлення безпеки | Installiere sofort das Sicherheitsupdate. | Негайно встанови оновлення безпеки. | ei
+
+## ai_models | ШІ: моделі і навчання | B2 | 1
+neuronales_netz | das neuronale Netz | die neuronalen Netze | нейронна мережа | Ein neuronales Netz lernt aus Beispielen. | Нейронна мережа вчиться на прикладах. | eu
+feinabstimmen | feinabstimmen | - | донавчати (тонко налаштовувати) | Wir wollen das Modell noch feinabstimmen. | Ми хочемо ще донавчити модель. | ei
+gewichtung | die Gewichtung | die Gewichtungen | вага (параметр) | Die Gewichtung wird beim Training angepasst. | Ваги підлаштовуються під час навчання. | ng
+ueberanpassung | die Überanpassung | - | перенавчання | Überanpassung ist ein typisches Problem. | Перенавчання — типова проблема. | ue
+trainingsdaten_b2 | der Trainingsdatensatz | die Trainingsdatensätze | набір даних для навчання | Der Trainingsdatensatz ist sehr groß. | Набір даних для навчання дуже великий. | z
+inferenz | die Inferenz | - | виведення (робота моделі) | Die Inferenz läuft auf der Grafikkarte. | Виведення працює на відеокарті. | z
+parameteranzahl | die Parameteranzahl | - | кількість параметрів | Die Parameteranzahl liegt bei sieben Milliarden. | Кількість параметрів — сім мільярдів. | z
+
+## docs_deep | Документація глибше | B2 | 1
+architekturuebersicht | die Architekturübersicht | die Architekturübersichten | огляд архітектури | Die Architekturübersicht zeigt alle Komponenten. | Огляд архітектури показує всі компоненти. | ue
+komponente | die Komponente | die Komponenten | компонент | Jede Komponente hat eine eigene Aufgabe. | Кожен компонент має своє завдання. | e_end
+schnittstellenbeschreibung | die Schnittstellenbeschreibung | die Schnittstellenbeschreibungen | опис інтерфейсу | Die Schnittstellenbeschreibung ist veraltet. | Опис інтерфейсу застарів. | sch
+randfall | der Randfall | die Randfälle | граничний випадок | Dieser Randfall wird nicht behandelt. | Цей граничний випадок не обробляється. | final
+einschraenkungen_doc | die bekannten Einschränkungen | - | відомі обмеження | Lies zuerst die bekannten Einschränkungen. | Спершу прочитай про відомі обмеження. | ae
+abwaertskompatibilitaet | die Abwärtskompatibilität | - | зворотна сумісність | Die Abwärtskompatibilität bleibt erhalten. | Зворотна сумісність зберігається. | ae
+fussnote | die Fußnote | die Fußnoten | виноска | Die Details stehen in der Fußnote. | Подробиці у виносці. | ss

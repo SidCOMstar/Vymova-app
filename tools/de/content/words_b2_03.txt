@@ -1,0 +1,145 @@
+# B2 частина 3.
+
+## idioms3 | Ідіоми 3 | B2 | 3
+haar_suppe | ein Haar in der Suppe finden | - | шукати до чого причепитися | Er findet immer ein Haar in der Suppe. | Він завжди знаходить, до чого причепитися. | -
+ohren_steifhalten | die Ohren steifhalten | - | не падати духом | Halt die Ohren steif, es wird besser! | Не падай духом, буде краще! | ei
+kater | einen Kater haben | - | мати похмілля | Nach der Party hatte er einen Kater. | Після вечірки в нього було похмілля. | er
+lampenfieber | das Lampenfieber | - | хвилювання перед виступом | Vor jedem Auftritt habe ich Lampenfieber. | Перед кожним виступом я хвилююся. | ie
+dreck_stecken | im Dreck stecken | - | бути в біді | Die Firma steckt tief im Dreck. | Фірма в глибокій біді. | -
+zeit_totschlagen | die Zeit totschlagen | - | вбивати час | Am Flughafen müssen wir die Zeit totschlagen. | В аеропорту нам доводиться вбивати час. | -
+blauer_brief | der blaue Brief | - | лист про звільнення | Er hat den blauen Brief bekommen. | Він отримав лист про звільнення. | au_eu
+
+## collocations | Сталі вирази | B2 | 3
+entscheidung_treffen | eine Entscheidung treffen | - | ухвалити рішення | Wir müssen heute eine Entscheidung treffen. | Нам треба сьогодні ухвалити рішення. | ei
+zur_verfuegung | zur Verfügung stehen | - | бути в розпорядженні | Ich stehe Ihnen gern zur Verfügung. | Я охоче до ваших послуг. | ue
+in_frage_kommen | in Frage kommen | - | підходити, розглядатися | Diese Wohnung kommt nicht in Frage. | Ця квартира не підходить. | -
+in_kraft | in Kraft treten | - | набирати чинності | Das Gesetz tritt im Januar in Kraft. | Закон набирає чинності в січні. | -
+bescheid_geben | Bescheid geben | - | повідомити | Gib mir bitte Bescheid, wenn du ankommst. | Повідом мені, будь ласка, коли приїдеш. | ei
+ruecksicht_nehmen | Rücksicht nehmen | - | зважати на когось | Wir sollten Rücksicht auf die Nachbarn nehmen. | Нам варто зважати на сусідів. | ue
+kritik_ueben | Kritik üben | - | критикувати | Die Zeitung übt oft Kritik an der Regierung. | Газета часто критикує уряд. | ue
+
+## modals2 | Шкода, що не… | B2 | 3
+haette_sollen | hätte sollen | - | слід було | Ich hätte früher anrufen sollen. | Мені слід було подзвонити раніше. | ae
+haette_nicht_muessen | hätte nicht müssen | - | не треба було | Das hättest du nicht sagen müssen. | Цього тобі не треба було казати. | ae
+schade_dass | schade, dass | - | шкода, що | Schade, dass du nicht da warst. | Шкода, що тебе не було. | sch
+bereuen_dass | ich bedauere | - | я шкодую | Ich bedauere, dass ich so wenig Zeit hatte. | Я шкодую, що мав так мало часу. | au_eu
+waere_besser | es wäre besser gewesen | - | краще було б | Es wäre besser gewesen, zu Hause zu bleiben. | Краще було б залишитися вдома. | ae
+haette_ich_doch | hätte ich doch | - | якби ж я | Hätte ich doch mehr gelernt! | Якби ж я більше вчився! | ach
+verpasste_chance | die verpasste Chance | - | втрачена нагода | Das war eine verpasste Chance. | Це була втрачена нагода. | short
+
+## news | Новини | B2 | 3
+schlagzeile | die Schlagzeile | die Schlagzeilen | заголовок | Die Schlagzeile ist sehr dramatisch. | Заголовок дуже драматичний. | sch
+berichterstattung | die Berichterstattung | - | висвітлення подій | Die Berichterstattung war einseitig. | Висвітлення подій було однобічним. | sch
+eilmeldung | die Eilmeldung | die Eilmeldungen | термінова новина | Gerade kam eine Eilmeldung. | Щойно надійшла термінова новина. | ei
+korrespondent | der Korrespondent | die Korrespondenten | кореспондент | Unser Korrespondent berichtet aus Kiew. | Наш кореспондент повідомляє з Києва. | -
+quelle_news | laut Quellen | - | за даними джерел | Laut Quellen ist der Minister zurückgetreten. | За даними джерел, міністр подав у відставку. | au_eu
+aktuell | aktuell | - | актуальний | Das ist ein aktuelles Thema. | Це актуальна тема. | -
+falschmeldung | die Falschmeldung | die Falschmeldungen | фейкова новина | Das war eine Falschmeldung. | Це була фейкова новина. | sch
+
+## feelings4 | Сильні емоції | B2 | 3
+wut | die Wut | - | лють | Er konnte seine Wut nicht kontrollieren. | Він не міг стримати лють. | -
+verzweifelt | verzweifelt | - | у розпачі | Sie war völlig verzweifelt. | Вона була в повному розпачі. | v
+empoert | empört | - | обурений | Die Bürger sind empört. | Громадяни обурені. | oe
+ueberwaeltigt | überwältigt | - | приголомшений, зворушений | Ich war von der Freude überwältigt. | Я був приголомшений від радості. | ue
+erschuettert | erschüttert | - | вражений, потрясений | Die Nachricht hat uns erschüttert. | Новина нас потрясла. | ue
+begeisterung | die Begeisterung | - | захват | Die Begeisterung war riesig. | Захват був величезний. | ng
+neid | der Neid | - | заздрість | Neid ist ein schlechtes Gefühl. | Заздрість — погане почуття. | ei
+
+## finance | Особисті фінанси | B2 | 3
+kredit | der Kredit | die Kredite | кредит | Wir haben einen Kredit aufgenommen. | Ми взяли кредит. | -
+sparkonto | das Sparkonto | die Sparkonten | ощадний рахунок | Das Geld liegt auf dem Sparkonto. | Гроші лежать на ощадному рахунку. | sp
+altersvorsorge | die Altersvorsorge | - | пенсійні заощадження | Man sollte früh an die Altersvorsorge denken. | Про пенсійні заощадження варто думати рано. | v
+ueberziehen | überziehen | - | перевищити ліміт рахунку | Ich will mein Konto nicht überziehen. | Я не хочу перевищувати ліміт рахунку. | ue
+rate | die Rate | die Raten | частковий платіж | Ich zahle den Fernseher in Raten. | Я плачу за телевізор частинами. | e_end
+anlegen | anlegen | - | вкладати (гроші) | Wie soll ich mein Geld anlegen? | Як мені вкласти гроші? | -
+finanzberater | der Finanzberater | die Finanzberater | фінансовий консультант | Der Finanzberater gibt mir Tipps. | Фінансовий консультант дає мені поради. | er
+
+## complaints | Скарги | B2 | 3
+beschwerde | die Beschwerde | die Beschwerden | скарга | Ich möchte eine Beschwerde einreichen. | Я хочу подати скаргу. | w
+mangelhaft | mangelhaft | - | неякісний | Die Ware war mangelhaft. | Товар був неякісним. | ng
+entschaedigung | die Entschädigung | die Entschädigungen | компенсація | Wir verlangen eine Entschädigung. | Ми вимагаємо компенсацію. | ae
+unzumutbar | unzumutbar | - | неприйнятний | Der Lärm ist unzumutbar. | Шум неприйнятний. | z
+kundenzufriedenheit | die Kundenzufriedenheit | - | задоволеність клієнтів | Die Kundenzufriedenheit ist gesunken. | Задоволеність клієнтів знизилася. | ue
+nachbesserung | die Nachbesserung | die Nachbesserungen | доопрацювання | Wir fordern eine Nachbesserung. | Ми вимагаємо доопрацювання. | ng
+kulanz | die Kulanz | - | поступливість (з боку фірми) | Aus Kulanz bekommen Sie das Geld zurück. | З поступливості ви отримаєте гроші назад. | z
+
+## sustainability | Сталий розвиток | B2 | 3
+nachhaltig | nachhaltig | - | сталий, екологічний | Wir kaufen nur nachhaltige Produkte. | Ми купуємо лише екологічні продукти. | ach
+ressourcen | die Ressourcen | - | ресурси | Wir müssen Ressourcen sparen. | Ми маємо економити ресурси. | -
+co2_ausstoss | der CO2-Ausstoß | - | викиди CO2 | Der CO2-Ausstoß muss sinken. | Викиди CO2 мають зменшитися. | ss
+erneuerbar | erneuerbar | - | відновлюваний | Erneuerbare Energie wird billiger. | Відновлювана енергія дешевшає. | eu
+mehrweg | die Mehrwegflasche | die Mehrwegflaschen | багаторазова пляшка | Ich kaufe Wasser nur in Mehrwegflaschen. | Я купую воду лише в багаторазових пляшках. | -
+wiederverwenden | wiederverwenden | - | використовувати повторно | Diese Tüte kann man wiederverwenden. | Цей пакет можна використовувати повторно. | ie
+klimaneutral | klimaneutral | - | кліматично нейтральний | Die Stadt will klimaneutral werden. | Місто хоче стати кліматично нейтральним. | eu
+
+## leadership | Лідерство | B2 | 3
+fuehrungskraft | die Führungskraft | die Führungskräfte | керівник | Eine gute Führungskraft hört zu. | Добрий керівник уміє слухати. | ue
+motivieren | motivieren | - | мотивувати | Sie kann ihr Team gut motivieren. | Вона вміє добре мотивувати команду. | ie
+delegieren | delegieren | - | делегувати | Ein Chef muss Aufgaben delegieren. | Начальник мусить делегувати завдання. | ie
+vorbild | das Vorbild | die Vorbilder | приклад для наслідування | Sie ist ein Vorbild für alle. | Вона приклад для всіх. | v
+entscheidungsfreudig | entscheidungsfreudig | - | рішучий | Er ist sehr entscheidungsfreudig. | Він дуже рішучий. | eu
+fuehrungsstil | der Führungsstil | die Führungsstile | стиль керівництва | Ihr Führungsstil ist modern. | Її стиль керівництва сучасний. | sp
+zielvereinbarung | die Zielvereinbarung | die Zielvereinbarungen | домовленість про цілі | Wir besprechen die Zielvereinbarung. | Ми обговорюємо домовленість про цілі. | ng
+
+## critical | Критичне мислення | B2 | 3
+hinterfragen | hinterfragen | - | ставити під сумнів | Man sollte alles hinterfragen. | Усе варто ставити під сумнів. | h_start
+schlussfolgerung | die Schlussfolgerung | die Schlussfolgerungen | висновок | Deine Schlussfolgerung ist falsch. | Твій висновок хибний. | sch
+glaubwuerdig | glaubwürdig | - | достовірний | Ist die Quelle glaubwürdig? | Чи джерело достовірне? | ue
+voreilig | voreilig | - | поспішний | Zieh keine voreiligen Schlüsse. | Не роби поспішних висновків. | ei
+beleg | der Beleg | die Belege | доказ, підтвердження | Gibt es einen Beleg dafür? | Чи є цьому підтвердження? | -
+objektiv | objektiv | - | об'єктивний | Versuch, objektiv zu bleiben. | Намагайся залишатися об'єктивним. | -
+zusammenhang | der Zusammenhang | die Zusammenhänge | зв'язок, контекст | Ich sehe keinen Zusammenhang. | Я не бачу зв'язку. | z
+
+## wellbeing | Психологічне здоров'я | B2 | 3
+wohlbefinden | das Wohlbefinden | - | добре самопочуття | Sport ist gut für das Wohlbefinden. | Спорт корисний для доброго самопочуття. | h
+achtsamkeit | die Achtsamkeit | - | усвідомленість | Achtsamkeit hilft gegen Stress. | Усвідомленість допомагає від стресу. | ach
+ausgeglichen | ausgeglichen | - | врівноважений | Seit dem Urlaub bin ich ausgeglichen. | Після відпустки я врівноважений. | ich
+psychotherapie | die Psychotherapie | - | психотерапія | Die Psychotherapie hat ihr geholfen. | Психотерапія їй допомогла. | ie
+selbstfuersorge | die Selbstfürsorge | - | турбота про себе | Selbstfürsorge ist kein Egoismus. | Турбота про себе — не егоїзм. | ue
+belastbar | belastbar | - | стресостійкий | Sie ist sehr belastbar. | Вона дуже стресостійка. | -
+grenzen_setzen | Grenzen setzen | - | встановлювати межі | Man muss lernen, Grenzen zu setzen. | Треба вчитися встановлювати межі. | z
+
+## arts | Мистецтво | B2 | 3
+kurator | der Kurator | die Kuratoren | куратор | Der Kurator erklärt die Ausstellung. | Куратор пояснює виставку. | -
+kuenstler | der Künstler | die Künstler | митець | Der Künstler malt Porträts. | Митець малює портрети. | ue
+leinwand | die Leinwand | die Leinwände | полотно | Die Leinwand ist zwei Meter breit. | Полотно завширшки два метри. | ei
+skulptur | die Skulptur | die Skulpturen | скульптура | Die Skulptur ist aus Marmor. | Скульптура з мармуру. | -
+abstrakt | abstrakt | - | абстрактний | Abstrakte Kunst verstehe ich nicht. | Абстрактного мистецтва я не розумію. | -
+meisterwerk | das Meisterwerk | die Meisterwerke | шедевр | Das ist ein echtes Meisterwerk. | Це справжній шедевр. | ei
+vernissage | die Vernissage | die Vernissagen | відкриття виставки | Zur Vernissage kommen viele Gäste. | На відкриття виставки приходить багато гостей. | -
+
+## it_perf | Швидкодія | B2 | 3
+leistung_it | die Leistung des Systems | - | продуктивність системи | Die Leistung des Systems ist schlecht. | Продуктивність системи погана. | ei
+latenz | die Latenz | - | затримка | Die Latenz liegt bei zwanzig Millisekunden. | Затримка — двадцять мілісекунд. | z
+engpass | der Engpass | die Engpässe | вузьке місце | Die Datenbank ist der Engpass. | База даних — вузьке місце. | short
+zwischenspeicher | der Zwischenspeicher | die Zwischenspeicher | кеш | Der Zwischenspeicher macht die Seite schneller. | Кеш робить сторінку швидшою. | sp
+optimieren | optimieren | - | оптимізувати | Wir müssen die Abfrage optimieren. | Нам треба оптимізувати запит. | ie
+ladezeit | die Ladezeit | die Ladezeiten | час завантаження | Die Ladezeit ist zu lang. | Час завантаження задовгий. | ei
+auslastung | die Auslastung | - | завантаженість | Die Auslastung des Prozessors ist hoch. | Завантаженість процесора висока. | au_eu
+
+## it_review | Код-рев'ю | B2 | 3
+code_review | das Code-Review | die Code-Reviews | перевірка коду | Das Code-Review dauert einen Tag. | Перевірка коду триває день. | -
+pruefer | der Prüfer | die Prüfer | рецензент | Der Prüfer hat drei Kommentare. | Рецензент має три коментарі. | ue
+anmerkung | die Anmerkung | die Anmerkungen | зауваження | Danke für deine Anmerkung. | Дякую за твоє зауваження. | ng
+lesbar | lesbar | - | читабельний | Der Code ist gut lesbar. | Код добре читається. | -
+genehmigt | genehmigt | - | схвалено | Der Pull-Request ist genehmigt. | Пул-реквест схвалено. | -
+nachbessern | nachbessern | - | доопрацювати | Ich muss noch etwas nachbessern. | Мені треба ще дещо доопрацювати. | short
+namensgebung | die Namensgebung | - | іменування | Die Namensgebung ist nicht einheitlich. | Іменування непослідовне. | ng
+
+## ai_train | Навчання моделей | B2 | 3
+vortraining | das Vortraining | - | попереднє навчання | Das Vortraining dauert Wochen. | Попереднє навчання триває тижнями. | v
+epoche | die Epoche | die Epochen | епоха (навчання) | Nach zehn Epochen stoppen wir. | Після десяти епох ми зупиняємося. | ach
+verlustfunktion | die Verlustfunktion | die Verlustfunktionen | функція втрат | Die Verlustfunktion sinkt langsam. | Функція втрат повільно знижується. | v
+lernrate | die Lernrate | die Lernraten | швидкість навчання | Die Lernrate ist zu hoch. | Швидкість навчання зависока. | e_end
+validierung | die Validierung | - | валідація | Wir testen das Modell bei der Validierung. | Ми перевіряємо модель під час валідації. | ie
+grafikprozessor | der Grafikprozessor | die Grafikprozessoren | графічний процесор | Das Training läuft auf acht Grafikprozessoren. | Навчання йде на восьми графічних процесорах. | -
+konvergieren | konvergieren | - | збігатися | Das Training will nicht konvergieren. | Навчання ніяк не збігається. | ie
+
+## docs_legal | Ліцензії та умови | B2 | 3
+haftungsausschluss | der Haftungsausschluss | die Haftungsausschlüsse | відмова від відповідальності | Lies den Haftungsausschluss genau. | Уважно прочитай відмову від відповідальності. | short
+gewaehrleistung | die Gewährleistung | - | гарантійні зобов'язання | Die Gewährleistung beträgt zwei Jahre. | Гарантійні зобов'язання — два роки. | ae
+nutzungsrecht | das Nutzungsrecht | die Nutzungsrechte | право використання | Wir haben das Nutzungsrecht gekauft. | Ми купили право використання. | -
+open_source_lizenz | die Open-Source-Lizenz | die Open-Source-Lizenzen | ліцензія відкритого коду | Das Projekt steht unter einer Open-Source-Lizenz. | Проєкт має ліцензію відкритого коду. | z
+datenschutzerklaerung | die Datenschutzerklärung | die Datenschutzerklärungen | політика конфіденційності | Die Datenschutzerklärung ist online. | Політика конфіденційності є онлайн. | ae
+zustimmen_agb | die AGB akzeptieren | - | прийняти умови | Sie müssen die AGB akzeptieren. | Ви маєте прийняти умови. | -
+widerrufsrecht | das Widerrufsrecht | - | право на відмову | Sie haben vierzehn Tage Widerrufsrecht. | У вас чотирнадцять днів на відмову від покупки. | -

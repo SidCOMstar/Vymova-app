@@ -1,0 +1,145 @@
+# B2 частина 11.
+
+## idioms10 | Ідіоми 10 | B2 | 11
+reinen_tisch | reinen Tisch machen | - | розставити все по місцях | Nach dem Streit wollen wir reinen Tisch machen. | Після сварки ми хочемо все з'ясувати. | ei
+aus_dem_staub | sich aus dem Staub machen | - | накивати п'ятами | Der Dieb hat sich schnell aus dem Staub gemacht. | Злодій швидко накивав п'ятами. | sp
+beine_hand | die Beine in die Hand nehmen | - | бігти щодуху | Wir müssen die Beine in die Hand nehmen, der Zug fährt gleich! | Треба бігти щодуху, потяг зараз рушить! | ei
+roehre_schauen | in die Röhre schauen | - | лишитися ні з чим | Wer zu spät kommt, schaut in die Röhre. | Хто спізниться, лишиться ні з чим. | oe
+suppe_ausloeffeln | die Suppe auslöffeln | - | розхльобувати наслідки | Du hast den Fehler gemacht, jetzt musst du die Suppe auslöffeln. | Ти помилився, тепер розхльобуй. | oe
+honig_bart | Honig um den Bart schmieren | - | підлещуватися | Er schmiert dem Chef Honig um den Bart. | Він підлещується до шефа. | h_start
+kurve_kriegen | die Kurve kriegen | - | встигнути виправитися | Zum Glück hat er noch die Kurve gekriegt. | На щастя, він ще встиг виправитися. | ie
+
+## deduction | Здогадки про минуле | B2 | 11
+muss_gewesen_sein | muss gewesen sein | - | мабуть, був | Er muss sehr müde gewesen sein. | Він, мабуть, був дуже втомлений. | -
+kann_nicht_gewesen | kann nicht gewesen sein | - | не міг бути | Das kann nicht mein Schlüssel gewesen sein. | Це не міг бути мій ключ. | -
+koennte_gewesen | könnte gewesen sein | - | міг бути | Es könnte ein Missverständnis gewesen sein. | Можливо, це було непорозуміння. | oe
+duerfte | dürfte | - | ймовірно | Das dürfte kein Problem sein. | Це, ймовірно, не проблема. | ue
+wird_wohl | wird wohl | - | мабуть, напевно | Er wird wohl im Stau stehen. | Він, напевно, стоїть у заторі. | h
+offenbar | offenbar | - | очевидно | Offenbar hat niemand die Mail gelesen. | Очевидно, ніхто не прочитав листа. | -
+allem_anschein | allem Anschein nach | - | судячи з усього | Allem Anschein nach ist er schon weg. | Судячи з усього, він уже пішов. | ei
+
+## tenancy | Оренда житла | B2 | 11
+untermieter | der Untermieter | - | суборендар | Wir haben einen Untermieter für den Sommer. | У нас є суборендар на літо. | ie
+mieterhoehung | die Mieterhöhung | -en | підвищення орендної плати | Der Vermieter hat eine Mieterhöhung angekündigt. | Орендодавець оголосив про підвищення плати. | oe
+eigenbedarf | der Eigenbedarf | - | власні потреби власника | Der Vermieter hat wegen Eigenbedarf gekündigt. | Орендодавець розірвав договір через власні потреби. | ei
+wohnungsuebergabe | die Wohnungsübergabe | -n | передача квартири | Die Wohnungsübergabe ist am Monatsende. | Передача квартири наприкінці місяця. | ue
+schoenheitsreparatur | die Schönheitsreparatur | -en | косметичний ремонт | Schönheitsreparaturen muss oft der Mieter machen. | Косметичний ремонт часто робить орендар. | oe
+uebergabeprotokoll | das Übergabeprotokoll | -e | акт передачі | Im Übergabeprotokoll stehen alle Schäden. | В акті передачі записані всі пошкодження. | ue
+staffelmiete | die Staffelmiete | -n | орендна плата зі сходинковим зростанням | Bei der Staffelmiete steigt die Miete jedes Jahr. | При сходинковій оренді плата зростає щороку. | sp
+
+## damp | Вологість у квартирі | B2 | 11
+lueften | lüften | - | провітрювати | Im Winter muss man trotzdem lüften. | Узимку все одно треба провітрювати. | ue
+stossluefen | das Stoßlüften | - | інтенсивне провітрювання | Stoßlüften heißt: Fenster fünf Minuten weit auf. | Інтенсивне провітрювання — вікна навстіж на п'ять хвилин. | ss
+luftentfeuchter | der Luftentfeuchter | - | осушувач повітря | Im Keller läuft ein Luftentfeuchter. | У підвалі працює осушувач повітря. | eu
+waermebruecke | die Wärmebrücke | -n | місток холоду | An der Wärmebrücke bildet sich Schimmel. | На містку холоду утворюється пліснява. | ae
+schimmelfleck | der Schimmelfleck | -e | пляма плісняви | Hinter dem Schrank ist ein Schimmelfleck. | За шафою пляма плісняви. | sch
+kondenswasser | das Kondenswasser | - | конденсат | Am Fenster sammelt sich Kondenswasser. | На вікні збирається конденсат. | short
+hygrometer | das Hygrometer | - | гігрометр | Das Hygrometer zeigt siebzig Prozent. | Гігрометр показує сімдесят відсотків. | er
+
+## complaints2 | Офіційна скарга | B2 | 11
+maengelruege | die Mängelrüge | -n | претензія щодо дефектів | Wir schicken dem Handwerker eine Mängelrüge. | Ми надсилаємо майстрові претензію щодо дефектів. | ae
+frist_setzen | eine Frist setzen | - | встановити строк | Wir setzen Ihnen eine Frist bis Freitag. | Ми встановлюємо вам строк до п'ятниці. | z
+anwalt_einschalten | einen Anwalt einschalten | - | залучити адвоката | Wenn nichts passiert, schalte ich einen Anwalt ein. | Якщо нічого не зміниться, я залучу адвоката. | ei
+schlichtungsstelle | die Schlichtungsstelle | -n | орган досудового врегулювання | Die Schlichtungsstelle ist kostenlos. | Орган досудового врегулювання безкоштовний. | ich
+beanstandung | die Beanstandung | -en | зауваження, рекламація | Ihre Beanstandung haben wir erhalten. | Ваше зауваження ми отримали. | ng
+beschwerdeschreiben | das Beschwerdeschreiben | - | лист-скарга | Das Beschwerdeschreiben ging an die Geschäftsführung. | Лист-скарга пішов до керівництва. | sch
+minderung | die Mietminderung | -en | зменшення орендної плати | Wegen des Lärms verlangen wir eine Mietminderung. | Через шум ми вимагаємо зменшити орендну плату. | ng
+
+## wellness | Відпочинок для тіла й душі | B2 | 11
+wellnesshotel | das Wellnesshotel | -s | спа-готель | Zum Geburtstag waren wir in einem Wellnesshotel. | На день народження ми були в спа-готелі. | w
+sauna | die Sauna | Saunen | сауна | Nach dem Sport gehe ich in die Sauna. | Після спорту я йду в сауну. | au_eu
+massage | die Massage | -n | масаж | Die Massage hat meinem Rücken gutgetan. | Масаж допоміг моїй спині. | -
+dampfbad | das Dampfbad | -bäder | парова лазня | Das Dampfbad ist sehr heiß. | Парова лазня дуже гаряча. | pf
+wellnessurlaub | der Wellnessurlaub | -e | спа-відпустка | Ein Wellnessurlaub ist genau das Richtige. | Спа-відпустка — саме те, що треба. | w
+whirlpool | der Whirlpool | -s | джакузі | Im Whirlpool kann man gut entspannen. | У джакузі добре розслаблятися. | -
+ruheraum | der Ruheraum | -räume | кімната відпочинку | Im Ruheraum ist Sprechen verboten. | У кімнаті відпочинку розмовляти заборонено. | au_eu
+
+## productivity | Продуктивність | B2 | 11
+prokrastination | die Prokrastination | - | прокрастинація | Gegen Prokrastination helfen kleine Ziele. | Проти прокрастинації допомагають маленькі цілі. | -
+to_do_liste | die To-do-Liste | -n | список справ | Meine To-do-Liste ist viel zu lang. | Мій список справ надто довгий. | e_end
+zeitmanagement | das Zeitmanagement | - | керування часом | Gutes Zeitmanagement spart Stress. | Добре керування часом зменшує стрес. | ei
+konzentriert | konzentriert | - | зосереджений | Morgens arbeite ich am konzentriertesten. | Зранку я працюю найзосередженіше. | ie
+arbeitsfluss | der Arbeitsfluss | -flüsse | робочий потік | Ständige Anrufe stören den Arbeitsfluss. | Постійні дзвінки порушують робочий потік. | short
+pomodoro | die Pomodoro-Technik | - | техніка «помодоро» | Mit der Pomodoro-Technik arbeite ich in Blöcken von fünfundzwanzig Minuten. | З технікою «помодоро» я працюю блоками по двадцять п'ять хвилин. | -
+multitasking | das Multitasking | - | багатозадачність | Multitasking macht uns langsamer. | Багатозадачність робить нас повільнішими. | -
+
+## green_travel | Екологічні подорожі | B2 | 11
+bahnreise | die Bahnreise | -n | подорож потягом | Die Bahnreise nach Wien dauert acht Stunden. | Подорож потягом до Відня триває вісім годин. | ei
+nachtzug | der Nachtzug | -züge | нічний потяг | Mit dem Nachtzug fahren wir nach Italien. | Нічним потягом ми їдемо до Італії. | ach
+co2_bilanz | die CO2-Bilanz | -en | вуглецевий слід | Die CO2-Bilanz eines Fluges ist schlecht. | Вуглецевий слід авіарейсу поганий. | -
+klimafreundlich | klimafreundlich | - | безпечний для клімату | Zug fahren ist klimafreundlich. | Їздити потягом — безпечно для клімату. | eu
+deutschlandticket | das Deutschlandticket | -s | квиток «Дойчланд» | Mit dem Deutschlandticket fährt man durch ganz Deutschland. | З квитком «Дойчланд» можна їздити всією Німеччиною. | eu
+mitfahrgelegenheit | die Mitfahrgelegenheit | -en | спільна поїздка авто | Ich suche eine Mitfahrgelegenheit nach Berlin. | Я шукаю попутку до Берліна. | ei
+radurlaub | der Radurlaub | -e | велосипедна відпустка | Unser Radurlaub ging an der Donau entlang. | Наша велопоїздка пролягала вздовж Дунаю. | au_eu
+
+## conservation | Охорона природи | B2 | 11
+artenschutz | der Artenschutz | - | захист видів | Der Artenschutz rettet seltene Vögel. | Захист видів рятує рідкісних птахів. | z
+naturschutzgebiet | das Naturschutzgebiet | -e | заповідник | Im Naturschutzgebiet darf man nicht campen. | У заповіднику не можна ставати табором. | z
+bedroht | bedroht | - | під загрозою | Der Eisbär ist vom Aussterben bedroht. | Білому ведмедю загрожує вимирання. | h
+wiederansiedlung | die Wiederansiedlung | -en | повернення виду в природу | Die Wiederansiedlung der Wölfe ist umstritten. | Повернення вовків у природу викликає суперечки. | ie
+artenvielfalt | die Artenvielfalt | - | біорізноманіття | Die Artenvielfalt nimmt ab. | Біорізноманіття зменшується. | ie
+wilderei | die Wilderei | -en | браконьєрство | Wilderei bedroht die Nashörner. | Браконьєрство загрожує носорогам. | ei
+rote_liste | die Rote Liste | - | Червона книга | Die Art steht auf der Roten Liste. | Цей вид занесено до Червоної книги. | ie
+
+## languages | Вивчення мов | B2 | 11
+muttersprache | die Muttersprache | -n | рідна мова | Meine Muttersprache ist Ukrainisch. | Моя рідна мова — українська. | sp
+fremdsprache | die Fremdsprache | -n | іноземна мова | Deutsch ist meine erste Fremdsprache. | Німецька — моя перша іноземна мова. | sp
+zweisprachig | zweisprachig | - | двомовний | Unsere Kinder wachsen zweisprachig auf. | Наші діти ростуть двомовними. | ich
+mehrsprachigkeit | die Mehrsprachigkeit | - | багатомовність | Mehrsprachigkeit ist ein Vorteil im Beruf. | Багатомовність — перевага в роботі. | ich
+amtssprache | die Amtssprache | -n | офіційна мова | Die Amtssprache in Österreich ist Deutsch. | Офіційна мова Австрії — німецька. | sp
+sprachniveau | das Sprachniveau | -s | рівень володіння мовою | Für die Uni brauchst du das Sprachniveau C1. | Для університету потрібен рівень C1. | sp
+sprachtandem | das Sprachtandem | -s | мовний тандем | Im Sprachtandem lerne ich Deutsch und sie Ukrainisch. | У мовному тандемі я вчу німецьку, а вона — українську. | sp
+
+## accents | Акценти й діалекти | B2 | 11
+betonung | die Betonung | -en | наголос | Die Betonung liegt auf der ersten Silbe. | Наголос падає на перший склад. | ng
+satzmelodie | die Satzmelodie | -n | інтонація речення | Bei Fragen steigt die Satzmelodie. | У питаннях інтонація підвищується. | ie
+tonfall | der Tonfall | -fälle | тон голосу | Sein Tonfall war sehr unfreundlich. | Його тон був дуже неприязний. | -
+nuscheln | nuscheln | - | бурмотіти | Bitte nuschel nicht so, ich verstehe nichts. | Не бурмочи так, я нічого не розумію. | sch
+deutlich_sprechen | deutlich sprechen | - | говорити чітко | Am Telefon sollte man deutlich sprechen. | По телефону варто говорити чітко. | eu
+hochdeutsch | das Hochdeutsch | - | літературна німецька | In der Schule lernt man Hochdeutsch. | У школі вивчають літературну німецьку. | h_start
+mundart | die Mundart | -en | говірка | Meine Oma spricht noch die alte Mundart. | Моя бабуся ще говорить старою говіркою. | -
+
+## insurance_claims | Страхові випадки | B2 | 11
+gutachter | der Gutachter | - | експерт-оцінювач | Der Gutachter schaut sich den Schaden an. | Оцінювач оглядає пошкодження. | ach
+versicherungsfall | der Versicherungsfall | -fälle | страховий випадок | Ist das ein Versicherungsfall? | Це страховий випадок? | ng
+versicherungspolice | die Police | -n | страховий поліс | Die Nummer steht auf der Police. | Номер вказаний у полісі. | e_end
+hausratversicherung | die Hausratversicherung | -en | страхування майна в квартирі | Die Hausratversicherung zahlt den gestohlenen Laptop. | Страховка майна оплачує вкрадений ноутбук. | au_eu
+schadenshoehe | die Schadenshöhe | -n | розмір збитку | Die Schadenshöhe beträgt zweitausend Euro. | Розмір збитку — дві тисячі євро. | oe
+neuwert | der Neuwert | - | вартість нової речі | Die Versicherung ersetzt den Neuwert. | Страховка відшкодовує вартість нової речі. | eu
+deckungssumme | die Deckungssumme | -n | страхова сума | Die Deckungssumme liegt bei zehn Millionen. | Страхова сума — десять мільйонів. | e_end
+
+## it_memory | Пам'ять програми | B2 | 11
+speicherleck | das Speicherleck | -s | витік пам'яті | Ein Speicherleck lässt die App abstürzen. | Через витік пам'яті застосунок падає. | sp
+stapel | der Stapel | - | стек | Lokale Variablen liegen auf dem Stapel. | Локальні змінні лежать у стеку. | sp
+heap | der Heap | -s | купа (пам'ять) | Objekte werden auf dem Heap angelegt. | Об'єкти створюються в купі. | h_start
+speicherfreigabe | die Speicherfreigabe | -n | звільнення пам'яті | Die Speicherfreigabe passiert automatisch. | Пам'ять звільняється автоматично. | sp
+zeiger | der Zeiger | - | вказівник | Der Zeiger zeigt auf eine falsche Adresse. | Вказівник вказує на неправильну адресу. | z
+speicherbereinigung | die Speicherbereinigung | -en | збирання сміття | Die Speicherbereinigung bremst das Programm kurz. | Збирання сміття ненадовго гальмує програму. | sp
+pufferueberlauf | der Pufferüberlauf | -läufe | переповнення буфера | Ein Pufferüberlauf ist eine Sicherheitslücke. | Переповнення буфера — це вразливість. | ue
+
+## it_ui | Елементи інтерфейсу | B2 | 11
+bedienelement | das Bedienelement | -e | елемент керування | Jedes Bedienelement braucht eine Beschriftung. | Кожен елемент керування потребує підпису. | ie
+schaltflaeche | die Schaltfläche | -n | кнопка | Klicke auf die blaue Schaltfläche. | Натисни синю кнопку. | ae
+animation | die Animation | -en | анімація | Die Animation ist zu langsam. | Анімація надто повільна. | -
+schieberegler | der Schieberegler | - | повзунок | Mit dem Schieberegler stellst du die Lautstärke ein. | Повзунком ти налаштовуєш гучність. | ie
+navigationsleiste | die Navigationsleiste | -n | панель навігації | Die Navigationsleiste ist unten. | Панель навігації внизу. | ei
+pop_up | das Pop-up | -s | спливне вікно | Das Pop-up nervt alle Nutzer. | Спливне вікно дратує всіх користувачів. | -
+ladeanzeige | die Ladeanzeige | -n | індикатор завантаження | Die Ladeanzeige dreht sich endlos. | Індикатор завантаження крутиться безкінечно. | ei
+
+## ai_params | Налаштування моделі | B2 | 11
+top_p | der Top-p-Wert | -e | параметр top-p | Der Top-p-Wert begrenzt die Auswahl der Wörter. | Параметр top-p обмежує вибір слів. | -
+max_tokens | die maximale Tokenzahl | -en | максимальна кількість токенів | Die maximale Tokenzahl ist zu niedrig. | Максимальна кількість токенів замала. | z
+seed | der Seed | -s | початкове число | Mit demselben Seed bekommst du dieselbe Antwort. | З тим самим початковим числом отримаєш ту саму відповідь. | -
+systemprompt | der Systemprompt | -s | системний промпт | Der Systemprompt legt die Rolle fest. | Системний промпт задає роль. | -
+stoppsequenz | die Stoppsequenz | -en | стоп-послідовність | Bei der Stoppsequenz hört das Modell auf zu schreiben. | На стоп-послідовності модель припиняє писати. | sp
+deterministisch | deterministisch | - | детермінований | Bei Temperatur null ist die Antwort fast deterministisch. | При температурі нуль відповідь майже детермінована. | sch
+zufaelligkeit | die Zufälligkeit | -en | випадковість | Mehr Zufälligkeit macht Texte kreativer. | Більше випадковості робить тексти креативнішими. | ae
+
+## docs_design | Проєктні документи | B2 | 11
+designdokument | das Designdokument | -e | проєктний документ | Vor dem Code schreiben wir ein Designdokument. | Перед кодом ми пишемо проєктний документ. | -
+entscheidungsvorlage | die Entscheidungsvorlage | -n | документ для ухвалення рішення | Die Entscheidungsvorlage geht an den Vorstand. | Документ для ухвалення рішення йде до правління. | ei
+alternative | die Alternative | -n | альтернатива | Welche Alternative haben wir geprüft? | Яку альтернативу ми розглянули? | e_end
+abwaegung | die Abwägung | -en | зважування за і проти | Nach sorgfältiger Abwägung nehmen wir Variante B. | Після ретельного зважування беремо варіант B. | ae
+offene_fragen | die offenen Fragen | - | відкриті питання | Am Ende stehen die offenen Fragen. | Наприкінці — відкриті питання. | -
+ausgangslage | die Ausgangslage | -n | вихідна ситуація | Zuerst beschreiben wir die Ausgangslage. | Спершу описуємо вихідну ситуацію. | au_eu
+loesungsansatz | der Lösungsansatz | -sätze | підхід до розв'язання | Der Lösungsansatz ist einfach und billig. | Підхід до розв'язання простий і дешевий. | oe

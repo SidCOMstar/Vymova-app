@@ -1,0 +1,145 @@
+# B2 частина 10.
+
+## idioms9 | Ідіоми 9 | B2 | 10
+wasser_reichen | das Wasser reichen können | - | бути рівнею комусь | Keiner kann ihr beim Schach das Wasser reichen. | У шахах їй ніхто не рівня. | ei
+kuerzeren_ziehen | den Kürzeren ziehen | - | програти, залишитися ні з чим | Im Streit mit der Bank zieht man oft den Kürzeren. | У суперечці з банком часто програєш. | ue
+teppich_bleiben | auf dem Teppich bleiben | - | не втрачати тверезості | Bleib auf dem Teppich, wir haben nur ein Spiel gewonnen. | Не захоплюйся, ми виграли лише одну гру. | ei
+ohne_wirt | die Rechnung ohne den Wirt machen | - | не врахувати головного | Da hast du die Rechnung ohne den Wirt gemacht. | Тут ти не врахував головного. | ich
+hebel_bewegung | alle Hebel in Bewegung setzen | - | використати всі можливості | Wir setzen alle Hebel in Bewegung, um zu helfen. | Ми робимо все можливе, щоб допомогти. | ng
+falsche_pferd | aufs falsche Pferd setzen | - | зробити хибну ставку | Mit dieser Aktie haben wir aufs falsche Pferd gesetzt. | З цією акцією ми зробили хибну ставку. | pf
+gruene_zweig | auf keinen grünen Zweig kommen | - | не досягти успіху | Mit dem Laden kommt er auf keinen grünen Zweig. | З цією крамницею він ніяк не досягне успіху. | ue
+
+## negative_inversion | Сильне заперечення | B2 | 10
+keinesfalls | keinesfalls | - | у жодному разі | Das darfst du keinesfalls vergessen. | Цього в жодному разі не можна забути. | ei
+auf_keinen_fall | auf keinen Fall | - | ні за що | Auf keinen Fall gehe ich da allein hin. | Ні за що не піду туди сам. | ei
+unter_keinen_umstaenden | unter keinen Umständen | - | за жодних обставин | Unter keinen Umständen darf das Fenster offen bleiben. | За жодних обставин вікно не можна лишати відчиненим. | ae
+im_geringsten | nicht im Geringsten | - | анітрохи | Das interessiert mich nicht im Geringsten. | Мене це анітрохи не цікавить. | ng
+kein_bisschen | kein bisschen | - | ні крихти | Ich bin kein bisschen müde. | Я ні крихти не втомився. | ei
+nicht_einmal | nicht einmal | - | навіть не | Er hat nicht einmal Danke gesagt. | Він навіть не подякував. | ei
+keine_spur | keine Spur | - | анітрохи, і близько ні | Angst? Keine Spur! | Страх? Анітрохи! | sp
+
+## diets | Особливі дієти | B2 | 10
+rohkost | die Rohkost | - | сироїдіння | Sie isst seit einem Jahr nur Rohkost. | Вона вже рік харчується лише сирою їжею. | -
+intervallfasten | das Intervallfasten | - | інтервальне голодування | Intervallfasten heißt: sechzehn Stunden nichts essen. | Інтервальне голодування — це шістнадцять годин без їжі. | v
+low_carb | die Low-Carb-Diät | -en | низьковуглеводна дієта | Mit der Low-Carb-Diät hat er abgenommen. | На низьковуглеводній дієті він схуд. | ae
+koscher | koscher | - | кошерний | Das Restaurant kocht koscher. | Ресторан готує кошерну їжу. | sch
+halal | halal | - | халяльний | Das Fleisch ist halal. | М'ясо халяльне. | h_start
+trennkost | die Trennkost | - | роздільне харчування | Bei Trennkost isst man Fleisch nicht mit Nudeln. | При роздільному харчуванні м'ясо не їдять із макаронами. | -
+reizdarmdiaet | die Reizdarmdiät | -en | дієта при подразненому кишечнику | Der Arzt empfiehlt eine Reizdarmdiät. | Лікар радить дієту для кишечника. | ei
+
+## recruitment | Пошук роботи 2 | B2 | 10
+headhunter | der Headhunter | - | хедхантер | Ein Headhunter hat mich auf LinkedIn angeschrieben. | Мені написав хедхантер у LinkedIn. | h_start
+anschreiben | das Anschreiben | - | супровідний лист | Das Anschreiben sollte eine Seite lang sein. | Супровідний лист має бути на одну сторінку. | ei
+initiativbewerbung | die Initiativbewerbung | -en | ініціативне резюме | Ich schicke eine Initiativbewerbung an die Firma. | Я надсилаю фірмі резюме без вакансії. | v
+arbeitszeugnis | das Arbeitszeugnis | -se | характеристика з роботи | Das Arbeitszeugnis war sehr gut. | Характеристика з роботи була дуже добра. | eu
+assessment_center | das Assessment-Center | - | центр оцінки кандидатів | Im Assessment-Center gab es Gruppenaufgaben. | У центрі оцінки були групові завдання. | -
+absage | die Absage | -n | відмова | Leider habe ich eine Absage bekommen. | На жаль, я отримав відмову. | e_end
+bewerbungsfrist | die Bewerbungsfrist | -en | кінцевий строк подання | Die Bewerbungsfrist endet am Freitag. | Строк подання закінчується в п'ятницю. | ng
+
+## startups | Стартапи | B2 | 10
+start_up | das Start-up | -s | стартап | Sie arbeitet in einem kleinen Start-up. | Вона працює в невеликому стартапі. | sp
+gruender | der Gründer | - | засновник | Die Gründer kennen sich seit der Uni. | Засновники знайомі з університету. | ue
+investor | der Investor | -en | інвестор | Ein Investor gibt zwei Millionen. | Інвестор дає два мільйони. | -
+finanzierungsrunde | die Finanzierungsrunde | -n | раунд фінансування | Die erste Finanzierungsrunde war erfolgreich. | Перший раунд фінансування пройшов успішно. | ng
+geschaeftsmodell | das Geschäftsmodell | -e | бізнес-модель | Das Geschäftsmodell basiert auf Abos. | Бізнес-модель ґрунтується на підписках. | ae
+pitch | der Pitch | -es | презентація для інвесторів | Der Pitch dauert genau fünf Minuten. | Презентація для інвесторів триває рівно п'ять хвилин. | -
+risikokapital | das Risikokapital | - | венчурний капітал | Ohne Risikokapital können wir nicht wachsen. | Без венчурного капіталу ми не зможемо зростати. | -
+
+## disability | Інвалідність і доступність | B2 | 10
+behinderung | die Behinderung | -en | інвалідність | Menschen mit Behinderung haben die gleichen Rechte. | Люди з інвалідністю мають рівні права. | ng
+rollstuhl | der Rollstuhl | -stühle | інвалідний візок | Er sitzt seit dem Unfall im Rollstuhl. | Після аварії він пересувається на візку. | sp
+rampe | die Rampe | -n | пандус | Am Eingang gibt es eine Rampe. | Біля входу є пандус. | e_end
+gehoerlos | gehörlos | - | глухий | Ihre Tochter ist gehörlos. | Її донька глуха. | oe
+gebaerdensprache | die Gebärdensprache | -n | мова жестів | Er spricht fließend Gebärdensprache. | Він вільно володіє мовою жестів. | ae
+inklusion | die Inklusion | - | інклюзія | Inklusion beginnt in der Schule. | Інклюзія починається зі школи. | -
+schwerbehindertenausweis | der Schwerbehindertenausweis | -e | посвідчення особи з інвалідністю | Mit dem Schwerbehindertenausweis fährt sie gratis Bus. | З посвідченням вона їздить автобусом безкоштовно. | sch
+
+## gap_year | Рік за кордоном | B2 | 10
+auslandsjahr | das Auslandsjahr | -e | рік за кордоном | Nach dem Abitur mache ich ein Auslandsjahr. | Після атестата я проведу рік за кордоном. | au_eu
+work_and_travel | Work and Travel | - | робота й подорожі | Mit Work and Travel war er in Australien. | За програмою «робота й подорожі» він був в Австралії. | -
+au_pair | das Au-pair | -s | ау-пер | Sie arbeitet als Au-pair in Frankreich. | Вона працює ау-пер у Франції. | -
+gastfamilie | die Gastfamilie | -n | приймаюча родина | Meine Gastfamilie war sehr nett. | Моя приймаюча родина була дуже мила. | ie
+schueleraustausch | der Schüleraustausch | -e | шкільний обмін | Beim Schüleraustausch war ich in Kanada. | У межах шкільного обміну я був у Канаді. | ue
+fsj | das Freiwillige Soziale Jahr | - | рік соціального волонтерства | Das Freiwillige Soziale Jahr mache ich im Krankenhaus. | Рік соціального волонтерства я проходжу в лікарні. | ie
+sprachreise | die Sprachreise | -n | мовна поїздка | Im Sommer mache ich eine Sprachreise nach Malta. | Улітку я їду на мовні курси на Мальту. | ei
+
+## airport_rules | Правила в аеропорту | B2 | 10
+sicherheitskontrolle | die Sicherheitskontrolle | -n | огляд безпеки | An der Sicherheitskontrolle war eine lange Schlange. | На огляді безпеки була довга черга. | ich
+fluessigkeiten | die Flüssigkeiten | - | рідини | Flüssigkeiten bis hundert Milliliter sind erlaubt. | Рідини до ста мілілітрів дозволені. | ue
+freigepaeck | das Freigepäck | - | безкоштовний багаж | Das Freigepäck beträgt dreiundzwanzig Kilo. | Безкоштовний багаж — двадцять три кілограми. | ae
+gepaeckaufkleber | der Gepäckaufkleber | - | багажна бирка | Der Gepäckaufkleber ist abgefallen. | Багажна бирка відпала. | ae
+gate | das Gate | -s | вихід на посадку | Das Gate schließt zwanzig Minuten vor Abflug. | Вихід на посадку закривається за двадцять хвилин до вильоту. | -
+uebergepaeck | das Übergepäck | - | надлишковий багаж | Für Übergepäck zahlt man extra. | За надлишковий багаж доплачують. | ue
+koerperscanner | der Körperscanner | - | сканер тіла | Bitte stellen Sie sich in den Körperscanner. | Станьте, будь ласка, у сканер. | oe
+
+## people_idioms | Ідіоми про людей | B2 | 10
+spiesser | der Spießer | - | обиватель, міщанин | Mein Nachbar ist ein echter Spießer. | Мій сусід — справжній міщанин. | sp
+glueckspilz | der Glückspilz | -e | щасливчик | Du Glückspilz, du hast schon wieder gewonnen! | Ти щасливчик, знову виграв! | ue
+pechvogel | der Pechvogel | -vögel | невдаха | Ich bin so ein Pechvogel, mein Handy ist kaputt. | Я такий невдаха, телефон зламався. | ich
+nervensaege | die Nervensäge | -n | зануда, що діє на нерви | Der kleine Bruder ist eine Nervensäge. | Молодший брат діє всім на нерви. | ae
+besserwisser | der Besserwisser | - | всезнайко | Niemand mag Besserwisser. | Ніхто не любить всезнайок. | short
+sorgenkind | das Sorgenkind | -er | проблемна дитина, слабке місце | Die Abteilung ist das Sorgenkind der Firma. | Цей відділ — слабке місце фірми. | final
+faulpelz | der Faulpelz | -e | ледар | Steh auf, du Faulpelz! | Вставай, ледарю! | au_eu
+
+## home_emergency | Аварії вдома | B2 | 10
+rohrbruch | der Rohrbruch | -brüche | прорив труби | Nach dem Rohrbruch stand die Küche unter Wasser. | Після прориву труби кухню затопило. | ach
+schluesseldienst | der Schlüsseldienst | -e | служба відкриття замків | Ich habe mich ausgesperrt und rufe den Schlüsseldienst. | Я зачинився зовні й викликаю майстра із замків. | ue
+hauptwasserhahn | der Hauptwasserhahn | -hähne | головний вентиль води | Dreh sofort den Hauptwasserhahn zu! | Негайно перекрий головний вентиль! | h_start
+sicherungskasten | der Sicherungskasten | -kästen | електрощиток | Der Sicherungskasten ist im Flur. | Електрощиток у коридорі. | ich
+verstopftes_rohr | das verstopfte Rohr | - | засмічена труба | Das verstopfte Rohr muss ein Klempner reinigen. | Засмічену трубу має прочистити сантехнік. | pf
+gasgeruch | der Gasgeruch | -gerüche | запах газу | Bei Gasgeruch sofort das Haus verlassen! | Якщо пахне газом, негайно залиште будинок! | ach
+notdienst | der Notdienst | -e | аварійна служба | Der Notdienst kommt auch am Sonntag. | Аварійна служба приїжджає і в неділю. | ie
+
+## cooking_skills | Кулінарні техніки | B2 | 10
+blanchieren | blanchieren | - | бланшувати | Den Spinat kurz blanchieren. | Шпинат коротко бланшувати. | sch
+duensten | dünsten | - | тушкувати на пару | Das Gemüse wird zehn Minuten gedünstet. | Овочі тушкують десять хвилин. | ue
+anbraten | anbraten | - | обсмажити | Zuerst das Fleisch scharf anbraten. | Спершу м'ясо добре обсмажити. | -
+schmoren | schmoren | - | тушкувати | Das Rindfleisch muss drei Stunden schmoren. | Яловичину треба тушкувати три години. | sch
+pochieren | pochieren | - | варити пашот | Ein Ei zu pochieren ist nicht leicht. | Зварити яйце пашот нелегко. | ie
+karamellisieren | karamellisieren | - | карамелізувати | Den Zucker in der Pfanne karamellisieren. | Карамелізувати цукор на сковороді. | ie
+marinieren | marinieren | - | маринувати | Das Fleisch über Nacht marinieren. | Маринувати м'ясо на ніч. | ie
+
+## legal_papers | Юридичні документи | B2 | 10
+vollmacht | die Vollmacht | -en | довіреність | Mit dieser Vollmacht darfst du für mich unterschreiben. | З цією довіреністю ти можеш підписувати за мене. | ach
+testament | das Testament | -e | заповіт | Er hat sein Testament geändert. | Він змінив свій заповіт. | -
+beglaubigung | die Beglaubigung | -en | нотаріальне засвідчення | Für die Beglaubigung brauche ich das Original. | Для засвідчення мені потрібен оригінал. | ng
+notar | der Notar | -e | нотаріус | Den Kaufvertrag unterschreiben wir beim Notar. | Договір купівлі ми підписуємо в нотаріуса. | -
+urkunde | die Urkunde | -n | документ, свідоцтво | Die Urkunde ist vom Standesamt. | Свідоцтво видав РАЦС. | e_end
+eidesstattlich | die eidesstattliche Erklärung | -en | заява під присягою | Unterschreiben Sie die eidesstattliche Erklärung. | Підпишіть заяву під присягою. | ei
+aktenzeichen | das Aktenzeichen | - | номер справи | Bitte geben Sie immer das Aktenzeichen an. | Завжди вказуйте номер справи. | ich
+
+## it_network2 | Мережа вдома й на роботі | B2 | 10
+vpn | das VPN | -s | VPN | Im Homeoffice nutze ich ein VPN. | Удома я користуюся VPN. | -
+switch | der Switch | -es | комутатор | Alle Rechner hängen an einem Switch. | Усі комп'ютери під'єднані до комутатора. | -
+subnetz | das Subnetz | -e | підмережа | Die Drucker liegen in einem eigenen Subnetz. | Принтери в окремій підмережі. | z
+zugangspunkt | der Zugangspunkt | -e | точка доступу | Im Büro gibt es fünf Zugangspunkte. | В офісі п'ять точок доступу. | ng
+portfreigabe | die Portfreigabe | -n | відкриття порту | Für den Server brauchen wir eine Portfreigabe. | Для сервера потрібно відкрити порт. | ei
+dns_server | der DNS-Server | - | DNS-сервер | Der DNS-Server antwortet nicht. | DNS-сервер не відповідає. | -
+gastnetz | das Gastnetz | -e | гостьова мережа | Besucher nutzen das Gastnetz. | Відвідувачі користуються гостьовою мережею. | z
+
+## it_opensource | Відкритий код | B2 | 10
+fork | der Fork | -s | форк | Wir haben einen Fork des Projekts erstellt. | Ми зробили форк проєкту. | -
+maintainer | der Maintainer | - | супровідник проєкту | Der Maintainer prüft jeden Beitrag. | Супровідник перевіряє кожен внесок. | -
+issue | das Issue | -s | задача, тікет | Ich habe ein Issue für den Fehler angelegt. | Я створив задачу щодо помилки. | -
+mitwirkende | der Mitwirkende | -n | учасник проєкту | Das Projekt hat über hundert Mitwirkende. | Проєкт має понад сто учасників. | e_end
+copyleft | das Copyleft | - | копілефт | Copyleft verlangt, dass Änderungen offen bleiben. | Копілефт вимагає, щоб зміни лишалися відкритими. | -
+gemeinschaftsprojekt | das Gemeinschaftsprojekt | -e | спільний проєкт | Linux ist ein riesiges Gemeinschaftsprojekt. | Linux — величезний спільний проєкт. | ei
+quelloffen | quelloffen | - | з відкритим кодом | Die Software ist quelloffen und kostenlos. | Програма з відкритим кодом і безкоштовна. | -
+
+## ai_safety | Безпека ШІ | B2 | 10
+ausrichtung | die Ausrichtung | -en | узгодження цінностей ШІ | Die Ausrichtung von KI auf menschliche Werte ist schwierig. | Узгодити ШІ з людськими цінностями складно. | ich
+schutzmassnahme | die Schutzmaßnahme | -n | захисний захід | Jede Schutzmaßnahme wird vorher getestet. | Кожен захисний захід заздалегідь тестують. | ss
+red_teaming | das Red Teaming | - | ред-тімінг | Beim Red Teaming versucht man, das Modell auszutricksen. | Під час ред-тімінгу модель намагаються обхитрити. | -
+verweigerung | die Verweigerung | -en | відмова відповідати | Die Verweigerung war in diesem Fall richtig. | Відмова в цьому випадку була правильною. | ng
+jailbreak | der Jailbreak | -s | джейлбрейк | Der Jailbreak funktioniert mit dem neuen Modell nicht mehr. | Джейлбрейк з новою моделлю більше не працює. | -
+sicherheitsrichtlinie | die Sicherheitsrichtlinie | -n | політика безпеки | Die Sicherheitsrichtlinie verbietet gefährliche Anleitungen. | Політика безпеки забороняє небезпечні інструкції. | ie
+fehlanwendung | die Fehlanwendung | -en | зловживання, неправильне застосування | Wir wollen die Fehlanwendung von KI verhindern. | Ми хочемо запобігти зловживанню ШІ. | ng
+
+## ai_media | Дипфейки | B2 | 10
+deepfake | der Deepfake | -s | дипфейк | Das Video war ein Deepfake. | Відео виявилося дипфейком. | -
+manipulation | die Manipulation | -en | маніпуляція | Die Manipulation war kaum zu erkennen. | Маніпуляцію було майже не помітно. | -
+echtheit | die Echtheit | - | справжність | Die Echtheit des Fotos ist unklar. | Справжність фото незрозуміла. | ich
+stimmklon | der Stimmklon | -e | клон голосу | Mit einem Stimmklon riefen Betrüger die Eltern an. | Із клоном голосу шахраї подзвонили батькам. | sp
+gefaelscht | gefälscht | - | підроблений | Das Dokument ist gefälscht. | Документ підроблений. | ae
+faktenpruefung | die Faktenprüfung | -en | перевірка фактів | Die Faktenprüfung dauerte nur Minuten. | Перевірка фактів забрала лише кілька хвилин. | ue
+kennzeichnungspflicht | die Kennzeichnungspflicht | -en | обов'язкове маркування | Für KI-Bilder gibt es bald eine Kennzeichnungspflicht. | Для ШІ-зображень скоро запровадять обов'язкове маркування. | pf

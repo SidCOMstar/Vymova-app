@@ -1,0 +1,145 @@
+# B2 частина 13.
+
+## idioms12 | Ідіоми про зміни | B2 | 13
+wind_segeln | den Wind aus den Segeln nehmen | - | вибити ґрунт з-під ніг | Mit dem Angebot nehmen wir der Konkurrenz den Wind aus den Segeln. | Цією пропозицією ми вибиваємо ґрунт з-під ніг конкурентів. | ei
+blatt_gewendet | das Blatt hat sich gewendet | - | ситуація змінилася | Nach der Pause hat sich das Blatt gewendet. | Після перерви ситуація змінилася. | -
+neues_kapitel | ein neues Kapitel aufschlagen | - | почати нову сторінку | Mit dem Umzug schlagen wir ein neues Kapitel auf. | З переїздом ми починаємо нову сторінку. | -
+frischer_wind | frischen Wind bringen | - | внести свіжий струмінь | Die neue Chefin bringt frischen Wind ins Team. | Нова керівниця вносить свіжий струмінь у команду. | sch
+ueber_bord | über Bord werfen | - | відкинути, відмовитися | Wir haben den alten Plan über Bord geworfen. | Ми відкинули старий план. | ue
+von_grund_auf | von Grund auf | - | докорінно | Das System wurde von Grund auf erneuert. | Систему докорінно оновили. | final
+alter_zopf | ein alter Zopf | - | застаріла традиція | Diese Regel ist ein alter Zopf. | Це правило — застаріла традиція. | pf
+
+## concession2 | Хай там що | B2 | 13
+wenngleich | wenngleich | - | хоча | Wenngleich es spät war, arbeitete er weiter. | Хоча було пізно, він працював далі. | ei
+selbst_wenn | selbst wenn | - | навіть якщо | Selbst wenn es regnet, gehen wir los. | Навіть якщо піде дощ, ми вирушимо. | -
+auch_wenn | auch wenn | - | хоч би й | Auch wenn du recht hast, sag es freundlich. | Хоч би ти й мав рацію, кажи це привітно. | ach
+wie_dem_auch_sei | wie dem auch sei | - | хай там як | Wie dem auch sei, wir müssen weitermachen. | Хай там як, треба продовжувати. | ei
+egal_was | egal, was | - | хай що | Egal, was passiert, ich bin für dich da. | Хай що станеться, я поруч. | -
+so_oder_so | so oder so | - | так чи інакше | So oder so müssen wir heute entscheiden. | Так чи інакше, нам треба вирішити сьогодні. | s
+trotz_allem | trotz allem | - | попри все | Trotz allem war es ein schöner Urlaub. | Попри все, це була гарна відпустка. | z
+
+## markets | Біржа | B2 | 13
+boersengang | der Börsengang | -gänge | вихід на біржу | Der Börsengang ist für Herbst geplant. | Вихід на біржу заплановано на осінь. | oe
+aktienkurs | der Aktienkurs | -e | курс акцій | Der Aktienkurs ist um zehn Prozent gestiegen. | Курс акцій зріс на десять відсотків. | -
+kurseinbruch | der Kurseinbruch | -brüche | обвал курсу | Nach dem Skandal kam ein Kurseinbruch. | Після скандалу стався обвал курсу. | ach
+anleger | der Anleger | - | інвестор, вкладник | Die Anleger sind nervös. | Вкладники нервують. | er
+boersenaufsicht | die Börsenaufsicht | -en | біржовий нагляд | Die Börsenaufsicht prüft den Fall. | Біржовий нагляд перевіряє цю справу. | oe
+handelstag | der Handelstag | -e | торговий день | Am letzten Handelstag fiel der Kurs. | Останнього торгового дня курс упав. | final
+leitindex | der Leitindex | -e | головний біржовий індекс | Der Leitindex schloss im Plus. | Головний індекс закрився в плюсі. | ei
+
+## crypto | Криптовалюти | B2 | 13
+kryptowaehrung | die Kryptowährung | -en | криптовалюта | Er investiert in eine Kryptowährung. | Він інвестує в криптовалюту. | ae
+blockchain | die Blockchain | -s | блокчейн | Die Blockchain speichert alle Transaktionen. | Блокчейн зберігає всі транзакції. | -
+wallet | das Wallet | -s | криптогаманець | Den Schlüssel zum Wallet darf man nicht verlieren. | Ключ від криптогаманця не можна загубити. | w
+bitcoin | der Bitcoin | -s | біткоїн | Ein Bitcoin kostet heute sehr viel. | Біткоїн сьогодні коштує дуже дорого. | -
+kursschwankung | die Kursschwankung | -en | коливання курсу | Die Kursschwankungen sind enorm. | Коливання курсу величезні. | ng
+spekulation | die Spekulation | -en | спекуляція | Das ist reine Spekulation. | Це чиста спекуляція. | sp
+mining | das Mining | - | майнінг | Mining verbraucht viel Strom. | Майнінг споживає багато електрики. | -
+
+## world_trade | Світова торгівля | B2 | 13
+freihandel | der Freihandel | - | вільна торгівля | Freihandel senkt die Preise. | Вільна торгівля знижує ціни. | ei
+handelsabkommen | das Handelsabkommen | - | торговельна угода | Das Handelsabkommen wurde unterzeichnet. | Торговельну угоду підписали. | h_start
+export | der Export | -e | експорт | Der Export nach China ist gesunken. | Експорт до Китаю знизився. | -
+import | der Import | -e | імпорт | Der Import von Gas wird teurer. | Імпорт газу дорожчає. | -
+lieferkette | die Lieferkette | -n | ланцюг постачання | Die Lieferkette ist unterbrochen. | Ланцюг постачання перервано. | ie
+embargo | das Embargo | -s | ембарго | Gegen das Land gilt ein Embargo. | Проти країни діє ембарго. | -
+strafzoll | der Strafzoll | -zölle | каральне мито | Die USA erheben einen Strafzoll auf Stahl. | США запроваджують каральне мито на сталь. | sp
+
+## grief | Втрата і співчуття | B2 | 13
+trauer | die Trauer | - | скорбота | Die Trauer um ihren Vater ist groß. | Скорбота за батьком велика. | au_eu
+trauern | trauern | - | сумувати за померлим | Die ganze Stadt trauert. | Усе місто сумує. | au_eu
+beerdigung | die Beerdigung | -en | похорон | Die Beerdigung ist am Freitag. | Похорон у п'ятницю. | ng
+beileid | das Beileid | - | співчуття | Mein herzliches Beileid! | Щирі співчуття! | ei
+trauerfeier | die Trauerfeier | -n | прощальна церемонія | Zur Trauerfeier kamen viele Freunde. | На прощання прийшло багато друзів. | ei
+friedhof | der Friedhof | -höfe | цвинтар | Der Friedhof liegt am Rand des Dorfes. | Цвинтар на краю села. | ie
+kondolenzkarte | die Kondolenzkarte | -n | листівка зі співчуттям | Wir haben eine Kondolenzkarte geschrieben. | Ми написали листівку зі співчуттям. | z
+
+## milestones | Важливі події | B2 | 13
+schulabschluss | der Schulabschluss | -schlüsse | закінчення школи | Nach dem Schulabschluss beginnt er eine Lehre. | Після школи він почне навчатися ремесла. | short
+volljaehrigkeit | die Volljährigkeit | - | повноліття | Mit der Volljährigkeit darf man wählen. | З повноліттям можна голосувати. | ae
+erste_wohnung | die erste Wohnung | -en | перша власна квартира | Meine erste Wohnung war winzig. | Моя перша квартира була крихітна. | ng
+runder_geburtstag | der runde Geburtstag | -e | круглий день народження | Zum runden Geburtstag gab es eine große Party. | На круглий день народження влаштували велику вечірку. | -
+elternhaus_verlassen | das Elternhaus verlassen | - | покинути батьківський дім | Mit neunzehn hat sie das Elternhaus verlassen. | У дев'ятнадцять вона покинула батьківський дім. | h_start
+verlobung | die Verlobung | -en | заручини | Die Verlobung feiern wir im kleinen Kreis. | Заручини ми святкуємо у вузькому колі. | ng
+berufseinstieg | der Berufseinstieg | -e | початок кар'єри | Der Berufseinstieg ist oft schwer. | Початок кар'єри часто важкий. | ie
+
+## rescue | Рятувальники | B2 | 13
+bergrettung | die Bergrettung | -en | гірська рятувальна служба | Die Bergrettung holte die Wanderer vom Gipfel. | Гірські рятувальники зняли туристів з вершини. | ng
+seenotrettung | die Seenotrettung | -en | порятунок на морі | Die Seenotrettung ist bei jedem Wetter im Einsatz. | Морські рятувальники працюють за будь-якої погоди. | ng
+suchaktion | die Suchaktion | -en | пошукова операція | Die Suchaktion dauerte zwei Tage. | Пошукова операція тривала два дні. | ach
+rettungshubschrauber | der Rettungshubschrauber | - | рятувальний гелікоптер | Der Rettungshubschrauber landete auf der Wiese. | Рятувальний гелікоптер приземлився на луці. | sch
+vermisstenanzeige | die Vermisstenanzeige | -n | заява про зникнення | Die Eltern haben eine Vermisstenanzeige aufgegeben. | Батьки подали заяву про зникнення. | ei
+bergen | bergen | - | дістати, врятувати з місця аварії | Die Feuerwehr konnte alle Verletzten bergen. | Пожежники змогли дістати всіх поранених. | -
+suchhund | der Suchhund | -e | пошуковий собака | Der Suchhund fand die Frau unter dem Schnee. | Пошуковий собака знайшов жінку під снігом. | final
+
+## writing_tools | Інструменти для письма | B2 | 13
+rechtschreibpruefung | die Rechtschreibprüfung | -en | перевірка правопису | Die Rechtschreibprüfung findet nicht alle Fehler. | Перевірка правопису знаходить не всі помилки. | ue
+textverarbeitung | das Textverarbeitungsprogramm | -e | текстовий редактор | Ich schreibe den Bericht im Textverarbeitungsprogramm. | Я пишу звіт у текстовому редакторі. | ng
+formatvorlage | die Formatvorlage | -n | стиль форматування | Mit einer Formatvorlage sehen alle Überschriften gleich aus. | Зі стилем форматування всі заголовки однакові. | e_end
+diktierfunktion | die Diktierfunktion | -en | функція диктування | Mit der Diktierfunktion schreibe ich schneller als mit der Hand. | З функцією диктування я пишу швидше, ніж рукою. | ie
+thesaurus | der Thesaurus | Thesauri | словник синонімів | Im Thesaurus finde ich ein besseres Wort. | У словнику синонімів я знайду краще слово. | au_eu
+silbentrennung | die Silbentrennung | -en | перенесення слів | Die automatische Silbentrennung ist ausgeschaltet. | Автоматичне перенесення слів вимкнене. | ng
+zeichenanzahl | die Zeichenanzahl | - | кількість символів | Die Zeichenanzahl ist auf tausend begrenzt. | Кількість символів обмежена тисячею. | ich
+
+## academic | Академічне письмо | B2 | 13
+hausarbeit | die Hausarbeit | -en | курсова робота | Die Hausarbeit muss zwanzig Seiten haben. | Курсова робота має бути на двадцять сторінок. | ei
+seminararbeit | die Seminararbeit | -en | семінарська робота | Für die Seminararbeit lese ich zehn Bücher. | Для семінарської роботи я читаю десять книжок. | ei
+abschlussarbeit | die Abschlussarbeit | -en | випускна робота | Meine Abschlussarbeit schreibe ich über KI. | Свою випускну роботу я пишу про ШІ. | short
+plagiat | das Plagiat | -e | плагіат | Die Arbeit war ein Plagiat. | Робота виявилася плагіатом. | -
+fliesstext | der Fließtext | -e | основний текст | Der Fließtext steht in Schriftgröße zwölf. | Основний текст набрано дванадцятим кеглем. | ie
+forschungsfrage | die Forschungsfrage | -n | дослідницьке питання | Die Forschungsfrage steht in der Einleitung. | Дослідницьке питання сформульоване у вступі. | e_end
+expose | das Exposé | -s | план дослідження | Vor der Arbeit schreibt man ein Exposé. | Перед роботою пишуть план дослідження. | -
+
+## sleep2 | Сон | B2 | 13
+schlafmangel | der Schlafmangel | - | недосипання | Schlafmangel macht unkonzentriert. | Недосипання розсіює увагу. | sch
+schlaflos | schlaflos | - | безсонний | Ich lag die ganze Nacht schlaflos im Bett. | Я всю ніч пролежав без сну. | sch
+mittagsschlaf | der Mittagsschlaf | - | денний сон | Nach dem Essen mache ich einen Mittagsschlaf. | Після обіду я сплю вдень. | sch
+schlafphase | die Schlafphase | -n | фаза сну | In der Tiefschlafphase erholt sich der Körper. | У фазі глибокого сну тіло відновлюється. | e_end
+schlafrhythmus | der Schlafrhythmus | -rhythmen | режим сну | Schichtarbeit stört den Schlafrhythmus. | Позмінна робота порушує режим сну. | sch
+schlafapnoe | die Schlafapnoe | - | апное сну | Bei Schlafapnoe setzt die Atmung kurz aus. | При апное дихання ненадовго зупиняється. | sch
+schlafwandler | der Schlafwandler | - | сновида | Der Schlafwandler lief durch die Küche. | Сновида ходив по кухні. | w
+
+## life_phrases | Життєві вирази | B2 | 13
+kein_ponyhof | das Leben ist kein Ponyhof | - | життя — не казка | Tja, das Leben ist kein Ponyhof. | Що ж, життя — не казка. | -
+so_ist_das_leben | so ist das Leben | - | таке життя | Man gewinnt, man verliert, so ist das Leben. | То виграєш, то програєш — таке життя. | s
+nur_einmal | man lebt nur einmal | - | живемо лише раз | Komm mit nach Island, man lebt nur einmal! | Їдьмо в Ісландію, живемо лише раз! | -
+das_beste_daraus | das Beste daraus machen | - | взяти від ситуації найкраще | Es regnet, aber wir machen das Beste daraus. | Іде дощ, але ми візьмемо від цього найкраще. | -
+kopf_hoch | Kopf hoch! | - | не вішай носа! | Kopf hoch, morgen wird es besser! | Не вішай носа, завтра буде краще! | h_start
+seine_zeit | alles hat seine Zeit | - | на все свій час | Keine Eile, alles hat seine Zeit. | Не поспішай, на все свій час. | z
+wie_es_kommt | es kommt, wie es kommt | - | що буде, те буде | Ich mache mir keine Sorgen, es kommt, wie es kommt. | Я не хвилююся: що буде, те буде. | -
+
+## it_media | Аудіо й відео файли | B2 | 13
+streaming | das Streaming | - | стримінг | Streaming braucht eine schnelle Verbindung. | Стримінг потребує швидкого з'єднання. | sp
+codec | der Codec | -s | кодек | Der Player kennt diesen Codec nicht. | Програвач не знає цього кодека. | -
+komprimierung | die Komprimierung | -en | стиснення | Die Komprimierung macht die Datei kleiner. | Стиснення робить файл меншим. | ng
+bildrate | die Bildrate | -n | частота кадрів | Die Bildrate liegt bei sechzig Bildern pro Sekunde. | Частота кадрів — шістдесят кадрів на секунду. | e_end
+seitenverhaeltnis | das Seitenverhältnis | -se | співвідношення сторін | Das Seitenverhältnis ist sechzehn zu neun. | Співвідношення сторін — шістнадцять до дев'яти. | ae
+mediathek | die Mediathek | -en | медіатека | In der Mediathek kann man Sendungen nachschauen. | У медіатеці можна передивитися передачі. | -
+tonspur | die Tonspur | -en | звукова доріжка | Die Tonspur ist nicht synchron. | Звукова доріжка не синхронізована. | sp
+
+## ai_costs | Швидкість і ціна ШІ | B2 | 13
+kosten_pro_token | die Kosten pro Token | - | ціна за токен | Die Kosten pro Token sind gesunken. | Ціна за токен знизилася. | -
+rechenkosten | die Rechenkosten | - | обчислювальні витрати | Große Modelle haben hohe Rechenkosten. | Великі моделі мають високі обчислювальні витрати. | ich
+kontingent | das Kontingent | -e | квота | Unser Kontingent ist für diesen Monat aufgebraucht. | Наша квота на цей місяць вичерпана. | -
+kostenlimit | das Kostenlimit | -s | ліміт витрат | Wir setzen ein Kostenlimit von hundert Euro. | Ми встановлюємо ліміт витрат у сто євро. | -
+rechenzeit | die Rechenzeit | -en | час обчислень | Die Rechenzeit hat sich halbiert. | Час обчислень скоротився вдвічі. | ei
+stapelverarbeitung | die Stapelverarbeitung | -en | пакетна обробка | Mit Stapelverarbeitung wird es billiger. | Пакетна обробка дешевша. | sp
+durchsatz | der Durchsatz | -sätze | пропускна здатність | Der Durchsatz liegt bei tausend Anfragen pro Sekunde. | Пропускна здатність — тисяча запитів на секунду. | z
+
+## ai_memory | Пам'ять чат-бота | B2 | 13
+erinnerungsfunktion | die Erinnerungsfunktion | -en | функція пам'яті | Mit der Erinnerungsfunktion merkt sich der Bot deinen Namen. | Завдяки функції пам'яті бот запам'ятовує твоє ім'я. | ng
+gespraechsverlauf | der Gesprächsverlauf | -läufe | історія розмови | Der Gesprächsverlauf wird nicht gespeichert. | Історія розмови не зберігається. | ae
+langzeitgedaechtnis | das Langzeitgedächtnis | -se | довготривала пам'ять | Das Langzeitgedächtnis hilft bei langen Projekten. | Довготривала пам'ять допомагає в довгих проєктах. | ae
+praeferenz | die Präferenz | -en | вподобання | Der Assistent kennt meine Präferenzen. | Помічник знає мої вподобання. | z
+kurzzeitgedaechtnis | das Kurzzeitgedächtnis | -se | короткочасна пам'ять | Das Kontextfenster ist wie ein Kurzzeitgedächtnis. | Контекстне вікно — як короткочасна пам'ять. | ae
+verlauf_loeschen | den Verlauf löschen | - | очистити історію | Du kannst jederzeit den Verlauf löschen. | Ти будь-коли можеш очистити історію. | oe
+personalisierung | die Personalisierung | -en | персоналізація | Die Personalisierung lässt sich ausschalten. | Персоналізацію можна вимкнути. | ng
+
+## docs_sla | Угоди про сервіс | B2 | 13
+reaktionszeit | die Reaktionszeit | -en | час реакції | Die Reaktionszeit beträgt maximal eine Stunde. | Час реакції — максимум година. | ei
+servicevereinbarung | die Servicevereinbarung | -en | угода про рівень сервісу | Die Servicevereinbarung garantiert neunundneunzig Prozent Verfügbarkeit. | Угода гарантує дев'яносто дев'ять відсотків доступності. | ei
+vertragsstrafe | die Vertragsstrafe | -n | договірний штраф | Bei Verzug droht eine Vertragsstrafe. | За прострочення загрожує договірний штраф. | sp
+wartungsfenster | das Wartungsfenster | - | вікно техобслуговування | Das Wartungsfenster ist sonntags von zwei bis vier. | Вікно техобслуговування — у неділю з другої до четвертої. | er
+verfuegbarkeitsgarantie | die Verfügbarkeitsgarantie | -n | гарантія доступності | Die Verfügbarkeitsgarantie gilt nicht bei Wartung. | Гарантія доступності не діє під час техобслуговування. | ue
+stoerungsmeldung | die Störungsmeldung | -en | повідомлення про збій | Die Störungsmeldung ging um drei Uhr ein. | Повідомлення про збій надійшло о третій. | oe
+loesungszeit | die Lösungszeit | -en | час усунення | Die Lösungszeit für kritische Fehler ist vier Stunden. | Час усунення критичних помилок — чотири години. | oe

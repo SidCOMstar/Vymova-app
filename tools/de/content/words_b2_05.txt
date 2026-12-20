@@ -1,0 +1,145 @@
+# B2 частина 5.
+
+## idioms5 | Ідіоми 5 | B2 | 5
+kuh_eis | die Kuh vom Eis holen | - | розв'язати складну ситуацію | Mit dem Kompromiss haben wir die Kuh vom Eis geholt. | Компромісом ми розв'язали складну ситуацію. | ei
+lange_bank | auf die lange Bank schieben | - | відкладати в довгу шухляду | Schieb die Steuererklärung nicht auf die lange Bank! | Не відкладай податкову декларацію в довгу шухляду! | sch
+teufel_wand | den Teufel an die Wand malen | - | накликати біду | Mal nicht den Teufel an die Wand! | Не накликай біду! | eu
+offene_karten | mit offenen Karten spielen | - | грати відкритими картами | Lass uns mit offenen Karten spielen. | Давай грати відкритими картами. | -
+auf_die_palme | auf die Palme bringen | - | вивести з себе | Sein Gerede bringt mich auf die Palme. | Його балачки виводять мене з себе. | -
+gras_wachsen | das Gras wachsen hören | - | бачити те, чого нема | Er hört immer das Gras wachsen. | Він завжди бачить проблеми, яких нема. | ach
+eulen_athen | Eulen nach Athen tragen | - | носити дрова в ліс | Ihm Bücher zu schenken heißt Eulen nach Athen tragen. | Дарувати йому книжки — те саме, що носити дрова в ліс. | eu
+
+## inversion | Інверсія для наголосу | B2 | 5
+nie_zuvor | nie zuvor | - | ніколи раніше | Nie zuvor habe ich so etwas gesehen. | Ніколи раніше я такого не бачив. | z
+kaum_hatte | kaum hatte | - | ледве встиг | Kaum hatte ich mich gesetzt, klingelte das Telefon. | Ледве я сів, як задзвонив телефон. | -
+erst_dann | erst dann | - | лише тоді | Erst dann habe ich den Fehler verstanden. | Лише тоді я зрозумів помилку. | -
+nicht_nur_sondern | nicht nur, sondern auch | - | не лише, а й | Er spricht nicht nur Deutsch, sondern auch Polnisch. | Він говорить не лише німецькою, а й польською. | -
+weder_noch | weder noch | - | ні … ні | Ich habe weder Zeit noch Lust. | У мене немає ні часу, ні бажання. | w
+zwar_aber | zwar, aber | - | хоча й … але | Das Hotel ist zwar teuer, aber sehr schön. | Готель хоч і дорогий, але дуже гарний. | z
+keineswegs | keineswegs | - | аж ніяк | Das ist keineswegs selbstverständlich. | Це аж ніяк не само собою зрозуміло. | ei
+
+## justice | Правосуддя | B2 | 5
+berufung | die Berufung | -en | апеляція | Der Anwalt legt Berufung ein. | Адвокат подає апеляцію. | ng
+angeklagte | der Angeklagte | -n | обвинувачений | Der Angeklagte schweigt. | Обвинувачений мовчить. | e_end
+strafmass | das Strafmaß | -e | міра покарання | Das Strafmaß war sehr hart. | Міра покарання була дуже суворою. | ss
+bewaehrung | die Bewährung | - | умовний строк | Er bekam zwei Jahre auf Bewährung. | Він отримав два роки умовно. | ae
+freispruch | der Freispruch | -sprüche | виправдувальний вирок | Das Gericht hat einen Freispruch verkündet. | Суд оголосив виправдувальний вирок. | ach
+schoeffe | der Schöffe | -n | присяжний засідатель | Ein Schöffe ist ein ehrenamtlicher Richter. | Шеффен — це суддя-доброволець. | oe
+unschuldsvermutung | die Unschuldsvermutung | - | презумпція невинуватості | Es gilt die Unschuldsvermutung. | Діє презумпція невинуватості. | ng
+
+## journalism | Журналістика | B2 | 5
+recherche | die Recherche | -n | журналістське розслідування | Die Recherche dauerte ein Jahr. | Розслідування тривало рік. | sch
+leitartikel | der Leitartikel | - | редакційна стаття | Der Leitartikel kritisiert die Regierung. | Редакційна стаття критикує уряд. | ei
+pressefreiheit | die Pressefreiheit | - | свобода преси | Die Pressefreiheit ist ein Grundrecht. | Свобода преси — основне право. | ei
+informant | der Informant | -en | інформатор | Der Informant bleibt anonym. | Інформатор лишається анонімним. | -
+enthuellung | die Enthüllung | -en | викриття | Die Enthüllung sorgte für einen Skandal. | Викриття спричинило скандал. | ue
+quellenschutz | der Quellenschutz | - | захист джерел | Der Quellenschutz ist für Journalisten wichtig. | Захист джерел важливий для журналістів. | sch
+redaktionsschluss | der Redaktionsschluss | - | дедлайн редакції | Um sechs ist Redaktionsschluss. | О шостій дедлайн редакції. | short
+
+## real_estate | Нерухомість | B2 | 5
+eigentumswohnung | die Eigentumswohnung | -en | власна квартира | Sie haben eine Eigentumswohnung gekauft. | Вони купили квартиру у власність. | ng
+makler | der Makler | - | рієлтор | Der Makler zeigt uns drei Wohnungen. | Рієлтор показує нам три квартири. | -
+maklergebuehr | die Maklergebühr | -en | комісія рієлтора | Die Maklergebühr zahlt der Verkäufer. | Комісію рієлтора платить продавець. | ue
+grundstueck | das Grundstück | -e | земельна ділянка | Das Grundstück liegt am Waldrand. | Ділянка лежить на узліссі. | ue
+hypothek | die Hypothek | -en | іпотека | Wir zahlen die Hypothek in zwanzig Jahren ab. | Ми виплатимо іпотеку за двадцять років. | -
+grundbuch | das Grundbuch | -bücher | земельний реєстр | Der neue Besitzer steht im Grundbuch. | Новий власник записаний у земельному реєстрі. | ach
+besichtigungstermin | der Besichtigungstermin | -e | огляд житла | Der Besichtigungstermin ist am Samstag. | Огляд житла в суботу. | ich
+
+## temperament | Темперамент | B2 | 5
+cholerisch | cholerisch | - | холеричний, запальний | Mein Chef ist ziemlich cholerisch. | Мій шеф досить запальний. | sch
+impulsiv | impulsiv | - | імпульсивний | Sie reagiert oft impulsiv. | Вона часто реагує імпульсивно. | v
+introvertiert | introvertiert | - | інтровертний | Introvertierte Menschen brauchen Ruhe. | Інтровертам потрібен спокій. | ie
+extrovertiert | extrovertiert | - | екстравертний | Er ist sehr extrovertiert und redet gern. | Він дуже екстравертний і любить говорити. | ie
+launisch | launisch | - | примхливий | Das Wetter ist heute launisch. | Погода сьогодні примхлива. | au_eu
+besonnen | besonnen | - | розважливий | Sie hat in der Krise besonnen gehandelt. | У кризі вона діяла розважливо. | -
+aufbrausend | aufbrausend | - | вибуховий | Er hat ein aufbrausendes Temperament. | У нього вибуховий темперамент. | au_eu
+
+## healthcare | Медична система | B2 | 5
+krankenkasse | die Krankenkasse | -n | лікарняна каса | Die Krankenkasse übernimmt die Kosten. | Лікарняна каса покриває витрати. | e_end
+hausarzt | der Hausarzt | -ärzte | сімейний лікар | Zuerst gehe ich zum Hausarzt. | Спершу я йду до сімейного лікаря. | au_eu
+zuzahlung | die Zuzahlung | -en | доплата | Für Medikamente gibt es eine Zuzahlung. | За ліки є доплата. | z
+versichertenkarte | die Versichertenkarte | -n | картка застрахованого | Bitte zeigen Sie Ihre Versichertenkarte. | Покажіть, будь ласка, картку застрахованого. | ich
+fallpauschale | die Fallpauschale | -n | фіксована оплата за випадок | Krankenhäuser bekommen eine Fallpauschale. | Лікарні отримують фіксовану оплату за випадок. | e_end
+pflegeversicherung | die Pflegeversicherung | -en | страхування догляду | Die Pflegeversicherung zahlt einen Teil der Pflege. | Страхування догляду оплачує частину догляду. | ng
+privatpatient | der Privatpatient | -en | приватний пацієнт | Privatpatienten bekommen schneller Termine. | Приватні пацієнти швидше отримують запис. | -
+
+## climate | Клімат | B2 | 5
+erderwaermung | die Erderwärmung | - | глобальне потепління | Die Erderwärmung beschleunigt sich. | Глобальне потепління прискорюється. | ae
+treibhauseffekt | der Treibhauseffekt | - | парниковий ефект | Der Treibhauseffekt hält Wärme in der Luft. | Парниковий ефект утримує тепло в повітрі. | ei
+meeresspiegel | der Meeresspiegel | - | рівень моря | Der Meeresspiegel steigt jedes Jahr. | Рівень моря підіймається щороку. | ie
+klimaziel | das Klimaziel | -e | кліматична мета | Das Land verfehlt sein Klimaziel. | Країна не досягає своєї кліматичної мети. | ie
+klimaanpassung | die Klimaanpassung | - | адаптація до клімату | Städte investieren in Klimaanpassung. | Міста інвестують в адаптацію до клімату. | ng
+kipppunkt | der Kipppunkt | -e | точка неповернення | Forscher warnen vor einem Kipppunkt. | Дослідники попереджають про точку неповернення. | -
+starkregen | der Starkregen | - | злива | Nach dem Starkregen standen Keller unter Wasser. | Після зливи підвали затопило. | sp
+
+## travel_trouble | Проблеми в подорожі | B2 | 5
+flugausfall | der Flugausfall | -fälle | скасування рейсу | Wegen eines Flugausfalls blieben wir in Rom. | Через скасування рейсу ми лишилися в Римі. | au_eu
+gepaeckverlust | der Gepäckverlust | -e | втрата багажу | Den Gepäckverlust muss man sofort melden. | Про втрату багажу треба одразу повідомити. | ae
+umbuchen | umbuchen | - | переоформити квиток | Ich möchte meinen Flug umbuchen. | Я хочу переоформити свій рейс. | ach
+reiseruecktritt | die Reiserücktrittsversicherung | -en | страховка від скасування поїздки | Zum Glück hatten wir eine Reiserücktrittsversicherung. | На щастя, у нас була страховка від скасування поїздки. | ue
+notunterkunft | die Notunterkunft | -künfte | тимчасовий притулок | Nach dem Sturm schliefen wir in einer Notunterkunft. | Після бурі ми ночували у тимчасовому притулку. | -
+reisewarnung | die Reisewarnung | -en | попередження про подорожі | Für das Land gilt eine Reisewarnung. | Для цієї країни діє попередження про подорожі. | ei
+botschaft_hilfe | die Botschaft | -en | посольство | Nach dem Passverlust ging ich zur Botschaft. | Після втрати паспорта я пішов у посольство. | sch
+
+## workplace | Права працівника | B2 | 5
+betriebsrat | der Betriebsrat | -räte | рада працівників | Der Betriebsrat vertritt die Mitarbeiter. | Рада працівників представляє співробітників. | ei
+tarifvertrag | der Tarifvertrag | -verträge | колективний договір | Der Tarifvertrag regelt die Löhne. | Колективний договір регулює зарплати. | -
+urlaubsanspruch | der Urlaubsanspruch | -sprüche | право на відпустку | Mein Urlaubsanspruch beträgt dreißig Tage. | Моє право на відпустку — тридцять днів. | ach
+gewerkschaft | die Gewerkschaft | -en | профспілка | Sie ist Mitglied der Gewerkschaft. | Вона членкиня профспілки. | sch
+mindestlohn | der Mindestlohn | -löhne | мінімальна зарплата | Der Mindestlohn wurde erhöht. | Мінімальну зарплату підвищили. | -
+abmahnung | die Abmahnung | -en | письмова догана | Nach der Verspätung bekam er eine Abmahnung. | Після запізнення він отримав догану. | ng
+kuendigungsschutz | der Kündigungsschutz | - | захист від звільнення | Schwangere haben besonderen Kündigungsschutz. | Вагітні мають особливий захист від звільнення. | ue
+
+## gastronomy | Гастрономія | B2 | 5
+spezialitaet | die Spezialität | -en | фірмова страва | Das ist eine Spezialität der Region. | Це фірмова страва регіону. | sp
+aroma | das Aroma | Aromen | аромат | Der Wein hat ein fruchtiges Aroma. | Вино має фруктовий аромат. | -
+gaumen | der Gaumen | - | піднебіння, смак | Das ist ein Genuss für den Gaumen. | Це насолода для смаку. | au_eu
+kochkunst | die Kochkunst | -künste | кулінарне мистецтво | Die französische Kochkunst ist berühmt. | Французька кухня славетна. | -
+sternekoch | der Sternekoch | -köche | шеф із зіркою Мішлен | Ein Sternekoch hat das Menü entworfen. | Меню створив шеф із зіркою Мішлен. | sp
+degustation | die Degustation | -en | дегустація | Heute Abend gibt es eine Degustation. | Сьогодні ввечері дегустація. | -
+zubereitung | die Zubereitung | -en | приготування | Die Zubereitung dauert eine Stunde. | Приготування триває годину. | ng
+
+## debate2 | Дебати | B2 | 5
+these | die These | -n | теза | Diese These ist gewagt. | Ця теза смілива. | e_end
+widerlegen | widerlegen | - | спростувати | Er konnte das Argument nicht widerlegen. | Він не зміг спростувати аргумент. | w
+gegenseite | die Gegenseite | -n | протилежна сторона | Hören wir auch die Gegenseite. | Вислухаймо й протилежну сторону. | ei
+gespraechsleitung | die Gesprächsleitung | -en | ведення дискусії | Wer übernimmt die Gesprächsleitung? | Хто веде дискусію? | ae
+redezeit | die Redezeit | -en | час на виступ | Ihre Redezeit ist abgelaufen. | Ваш час на виступ вичерпано. | ei
+schlusswort | das Schlusswort | -e | заключне слово | Zum Schluss hat jeder ein Schlusswort. | Наприкінці кожен має заключне слово. | sch
+stichhaltig | stichhaltig | - | обґрунтований | Ihre Begründung ist nicht stichhaltig. | Ваше обґрунтування непереконливе. | ich
+
+## it_api | API | B2 | 5
+endpunkt | der Endpunkt | -e | ендпоінт | Der Endpunkt liefert eine Liste von Nutzern. | Ендпоінт повертає список користувачів. | -
+statuscode | der Statuscode | -s | код стану | Der Statuscode vierhundertvier heißt: nicht gefunden. | Код стану чотириста чотири означає: не знайдено. | sp
+ratenbegrenzung | die Ratenbegrenzung | -en | обмеження частоти запитів | Die Ratenbegrenzung erlaubt hundert Anfragen pro Minute. | Обмеження дозволяє сто запитів на хвилину. | ng
+api_schluessel | der API-Schlüssel | - | ключ API | Bewahre deinen API-Schlüssel geheim auf. | Тримай свій ключ API в секреті. | ue
+authentifizierung | die Authentifizierung | -en | автентифікація | Die Authentifizierung ist fehlgeschlagen. | Автентифікація не вдалася. | ng
+nutzlast | die Nutzlast | -en | тіло запиту | Die Nutzlast ist im JSON-Format. | Тіло запиту у форматі JSON. | -
+paginierung | die Paginierung | -en | посторінкова видача | Die Paginierung liefert fünfzig Einträge pro Seite. | Посторінкова видача дає п'ятдесят записів на сторінку. | ng
+
+## it_logs | Логи і моніторинг | B2 | 5
+monitoring | das Monitoring | - | моніторинг | Das Monitoring zeigt alle Server in Echtzeit. | Моніторинг показує всі сервери в реальному часі. | ng
+protokolleintrag | der Protokolleintrag | -einträge | запис у журналі | Jeder Protokolleintrag hat einen Zeitstempel. | Кожен запис у журналі має мітку часу. | ei
+warnmeldung | die Warnmeldung | -en | попередження | Das System zeigt eine Warnmeldung. | Система показує попередження. | ng
+alarmierung | die Alarmierung | -en | сповіщення про збій | Die Alarmierung weckt den Admin nachts. | Сповіщення будить адміна вночі. | ng
+fehlerrate | die Fehlerrate | -n | частка помилок | Die Fehlerrate ist plötzlich gestiegen. | Частка помилок раптово зросла. | e_end
+zeitstempel | der Zeitstempel | - | мітка часу | Der Zeitstempel ist in UTC. | Мітка часу в UTC. | sp
+logrotation | die Logrotation | -en | ротація логів | Die Logrotation löscht alte Dateien jede Woche. | Ротація логів щотижня видаляє старі файли. | -
+
+## ai_rag | ШІ шукає у документах | B2 | 5
+einbettung | die Einbettung | -en | ембединг | Jeder Text bekommt eine Einbettung. | Кожен текст отримує ембединг. | ei
+vektor | der Vektor | -en | вектор | Ein Vektor hat viele Zahlen. | Вектор має багато чисел. | -
+vektordatenbank | die Vektordatenbank | -en | векторна база даних | Die Vektordatenbank speichert die Einbettungen. | Векторна база зберігає ембединги. | -
+aehnlichkeitssuche | die Ähnlichkeitssuche | -n | пошук за схожістю | Die Ähnlichkeitssuche findet passende Absätze. | Пошук за схожістю знаходить потрібні абзаци. | ae
+wissensbasis | die Wissensbasis | -basen | база знань | Die Wissensbasis enthält alle Handbücher. | База знань містить усі посібники. | -
+textabschnitt | der Textabschnitt | -e | фрагмент тексту | Jeder Textabschnitt hat dreihundert Wörter. | Кожен фрагмент має триста слів. | -
+quellenverweis | der Quellenverweis | -e | посилання на джерело | Die Antwort enthält einen Quellenverweis. | Відповідь містить посилання на джерело. | ei
+
+## docs_policy | Політики і правила | B2 | 5
+richtlinie | die Richtlinie | -n | політика, настанова | Bitte lies die Richtlinie zur Sicherheit. | Прочитай, будь ласка, політику безпеки. | ie
+verhaltenskodex | der Verhaltenskodex | -e | кодекс поведінки | Alle Mitarbeiter unterschreiben den Verhaltenskodex. | Усі працівники підписують кодекс поведінки. | ae
+aufbewahrungsfrist | die Aufbewahrungsfrist | -en | строк зберігання | Die Aufbewahrungsfrist beträgt zehn Jahre. | Строк зберігання — десять років. | au_eu
+verpflichtung | die Verpflichtung | -en | зобов'язання | Das ist eine gesetzliche Verpflichtung. | Це законне зобов'язання. | ng
+geltungsbereich | der Geltungsbereich | -e | сфера дії | Der Geltungsbereich umfasst alle Standorte. | Сфера дії охоплює всі філії. | ei
+zuwiderhandlung | die Zuwiderhandlung | -en | порушення | Bei Zuwiderhandlung droht eine Strafe. | За порушення загрожує штраф. | ng
+uebergangsfrist | die Übergangsfrist | -en | перехідний період | Es gibt eine Übergangsfrist von einem Jahr. | Є перехідний період в один рік. | ue
