@@ -1,3 +1,5 @@
+import 'edition.dart';
+
 import 'dart:math';
 
 import 'package:material_ui/material_ui.dart';
@@ -79,7 +81,17 @@ class _QuietLessonScreenState extends State<QuietLessonScreen>
     _orderOk = null;
   }
 
-  static String _norm(String s) => s.trim().toLowerCase();
+  /// У Vymova DE ä/ö/ü/ß можна набрати як ae/oe/ue/ss (якщо нема
+  /// німецької розкладки).
+  static String _norm(String s) {
+    final t = s.trim().toLowerCase();
+    if (!isDe) return t;
+    return t
+        .replaceAll('ä', 'ae')
+        .replaceAll('ö', 'oe')
+        .replaceAll('ü', 'ue')
+        .replaceAll('ß', 'ss');
+  }
 
   void _checkSpelling() {
     final answer = _norm(_controller.text);
@@ -184,9 +196,17 @@ class _QuietLessonScreenState extends State<QuietLessonScreen>
       children: [
         LinearProgressIndicator(value: _index / widget.words.length),
         const SizedBox(height: 32),
-        Text('Напиши англійською', style: theme.textTheme.labelLarge),
+        Text('Напиши $langInstr', style: theme.textTheme.labelLarge),
         const SizedBox(height: 8),
         Text(_word.uk, style: theme.textTheme.displaySmall),
+        if (isDe) ...[
+          const SizedBox(height: 8),
+          Text(
+            'Іменник пиши з артиклем (der, die, das). '
+            'Замість ä, ö, ü, ß можна ae, oe, ue, ss.',
+            style: theme.textTheme.bodySmall,
+          ),
+        ],
         const SizedBox(height: 24),
         TextField(
           controller: _controller,

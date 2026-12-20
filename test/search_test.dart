@@ -1,4 +1,5 @@
 import 'package:flutter_test/flutter_test.dart';
+import 'package:repeat/src/edition.dart';
 import 'package:repeat/src/search.dart';
 import 'package:repeat/src/words.dart';
 
@@ -6,6 +7,15 @@ Word _find(String en) =>
     [for (final g in groups) ...g.words].firstWhere((w) => w.en == en);
 
 void main() {
+  if (isDe) {
+    test('німецька: слово з артиклем і без, умлаути', () {
+      final katze = _find('die Katze');
+      expect(wordMatches(katze, 'Katze'), isTrue);
+      expect(wordMatches(katze, 'кішк'), isTrue);
+      expect(wordMatches(_find('schön'), 'schön'), isTrue);
+    });
+    return;
+  }
   final dog = _find('dog');
   test('english and ukrainian', () {
     expect(wordMatches(dog, 'Dog'), isTrue);

@@ -1,3 +1,5 @@
+import 'edition.dart';
+
 import 'dart:async';
 
 import 'package:material_ui/material_ui.dart';
@@ -382,7 +384,7 @@ class _TalkScreenState extends State<TalkScreen> with StudyTime<TalkScreen> {
           widget.talk.isDialogue ? 'Діалог пройдено ↺' : 'Речення пройдено ↺',
         ),
         content: const Text(
-          'Щоб закріпити, спробуй ще раз без англійського тексту: '
+          'Щоб закріпити, спробуй ще раз без тексту $langInstr: '
           'бачиш лише переклад і говориш з пам\'яті.',
         ),
         actions: [
@@ -435,7 +437,7 @@ class _TalkScreenState extends State<TalkScreen> with StudyTime<TalkScreen> {
     _Phase.partner => 'Слухай співрозмовника…',
     _Phase.reference => 'Слухай еталон…',
     _Phase.getReady =>
-      widget.hideText ? 'Скажи англійською з пам\'яті…' : 'Приготуйся…',
+      widget.hideText ? 'Скажи $langInstr з пам\'яті…' : 'Приготуйся…',
     _Phase.recording => 'Говори! Запис зупиниться сам після паузи',
     _Phase.playback => 'Твій запис, потім еталон',
     _Phase.review => 'Звучить як еталон?',

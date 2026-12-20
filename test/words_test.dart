@@ -1,4 +1,5 @@
 import 'package:flutter_test/flutter_test.dart';
+import 'package:repeat/src/edition.dart';
 import 'package:repeat/src/menu_screens.dart';
 import 'package:repeat/src/words.dart';
 
@@ -52,12 +53,14 @@ void main() {
       expect(b2.length, 16, reason: 'B2 part $part');
       expect(b2.every((g) => g.words.length == 7), isTrue);
     }
-  });
+  }, skip: isDe ? 'лише англійські видання' : null);
 
   test('words are filled in', () {
     for (final w in words) {
       expect(w.ipa, matches(RegExp(r'^/.+/$')), reason: w.id);
-      final en = w.en.toLowerCase();
+      // У німецькій артикль не обов'язково стоїть у реченні: die Katze →
+      // «Meine Katze…».
+      final en = w.en.toLowerCase().replaceFirst(RegExp('^(der|die|das) '), '');
       final stem = en.length > 3 ? en.substring(0, 3) : en;
       expect(w.sentence.toLowerCase(), contains(stem), reason: w.id);
       expect(w.uk.trim(), isNotEmpty);

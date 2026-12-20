@@ -5,6 +5,7 @@
 /// (partner: true) озвучує чоловічий голос, усе інше голос bf_emma.
 library;
 
+import 'de/de_phrases.dart';
 import 'edition.dart';
 import 'us_english.dart';
 
@@ -57,7 +58,9 @@ class Talk {
   final int part;
 }
 
-const sentenceSets = <Talk>[
+List<Talk> get sentenceSets => isDe ? deSentenceSets : _enSentenceSets;
+
+const _enSentenceSets = <Talk>[
   // ---------- Рівень 0 ----------
   Talk(
     's0_zoo',
@@ -10782,7 +10785,9 @@ const sentenceSets = <Talk>[
   ),
 ];
 
-const dialogues = <Talk>[
+List<Talk> get dialogues => isDe ? deDialogues : _enDialogues;
+
+const _enDialogues = <Talk>[
   // ---------- Рівень 0 ----------
   Talk(
     'd0_meet',

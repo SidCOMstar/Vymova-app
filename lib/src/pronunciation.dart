@@ -8,10 +8,13 @@ import 'package:flutter/services.dart';
 import 'package:path_provider/path_provider.dart';
 import 'package:sherpa_onnx/sherpa_onnx.dart' as so;
 
+import 'edition.dart';
 import 'pron_score.dart';
 
 /// Офлайн-перевірка вимови: розпізнавач мовлення sherpa-onnx з моделлю
 /// Zipformer small (англійська, ~28 МБ), яка лежить в assets/asr.
+/// У Vymova DE — німецька NeMo FastConformer (~136 МБ) в assets/asr_de;
+/// підказки (hotwords) вона не підтримує, тож там лише перший прохід.
 ///
 /// Два проходи: спершу розпізнавач слухає без підказки (так, як почув би
 /// носій мови), а якщо не почув слово, то ще раз із підказкою очікуваного
@@ -25,6 +28,8 @@ class PronunciationChecker {
     'joiner.int8.onnx',
     'tokens.txt',
   ];
+
+  static const _assetDir = isDe ? 'assets/asr_de' : 'assets/asr';
 
   so.OfflineRecognizer? _recognizer;
   Set<String> _tokens = const {};
@@ -44,7 +49,7 @@ class PronunciationChecker {
       );
       await dir.create(recursive: true);
       final paths = <String, String>{
-        for (final f in _files) f: await _copyAsset('assets/asr/$f', dir),
+        for (final f in _files) f: await _copyAsset('$_assetDir/$f', dir),
       };
       _tokens = (await File(paths['tokens.txt']!).readAsLines())
           .map((l) => l.split(' ').first)
@@ -58,6 +63,7 @@ class PronunciationChecker {
             joiner: paths['joiner.int8.onnx']!,
           ),
           tokens: paths['tokens.txt']!,
+          modelType: isDe ? 'nemo_transducer' : '',
           numThreads: 2,
           debug: false,
         ),
@@ -93,7 +99,7 @@ class PronunciationChecker {
     final recognizer = _recognizer!;
     final address = recognizer.ptr.address;
     final config = recognizer.config;
-    final hotword = toHotword(target, _tokens);
+    final hotword = isDe ? null : toHotword(target, _tokens);
     try {
       // Розпізнавання займає частку секунди, але робимо його не в
       // головному потоці, щоб інтерфейс не підвисав.

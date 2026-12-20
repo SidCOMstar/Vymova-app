@@ -1,6 +1,7 @@
 import 'package:flutter_test/flutter_test.dart';
 import 'package:material_ui/material_ui.dart';
 import 'package:repeat/src/audio.dart';
+import 'package:repeat/src/edition.dart';
 import 'package:repeat/src/home.dart';
 import 'package:repeat/src/letters.dart';
 import 'package:repeat/src/letters_screen.dart';
@@ -40,38 +41,41 @@ void main() {
       await show(TalkListScreen(audio: audio, progress: p));
       await tester.tap(find.text('Діалоги'));
       await tester.pumpAndSettle();
-      expect(find.text('У кафе'), findsOneWidget);
+      expect(find.text(isDe ? 'У пекарні' : 'У кафе'), findsOneWidget);
       await show(LevelTestListScreen(audio: audio, progress: p));
       for (final l in levels) {
         await show(LevelTestScreen(level: l, audio: audio, progress: p));
         expect(find.text('Говорити'), findsOneWidget);
       }
-      await show(SoundListScreen(audio: audio, progress: p));
-      for (final c in soundContrasts) {
-        await show(SoundScreen(contrast: c, audio: audio, progress: p));
-        await show(SayDrillScreen(contrast: c, audio: audio, progress: p));
-        expect(find.text('Говорити'), findsOneWidget);
+      // Тренажера звуків і читання у Vymova DE ще нема.
+      if (!isDe) {
+        await show(SoundListScreen(audio: audio, progress: p));
+        for (final c in soundContrasts) {
+          await show(SoundScreen(contrast: c, audio: audio, progress: p));
+          await show(SayDrillScreen(contrast: c, audio: audio, progress: p));
+          expect(find.text('Говорити'), findsOneWidget);
+        }
+        await show(ReadingListScreen(audio: audio, progress: p));
+        expect(find.text('Рівень A1'), findsOneWidget);
+        for (final t in readTexts) {
+          await show(
+            ReadingScreen(
+              key: ValueKey(t.id),
+              text: t,
+              audio: audio,
+              progress: p,
+            ),
+          );
+          expect(find.text(t.title), findsOneWidget);
+          await tester.scrollUntilVisible(find.text('Перевір себе'), 300);
+          expect(find.text('Перевір себе'), findsOneWidget);
+        }
+        await show(SavedWordsScreen(audio: audio, progress: p));
+        await p.toggleSavedWord('Wi-Fi');
+        await p.toggleSavedWord('file');
+        await show(SavedWordsScreen(audio: audio, progress: p));
+        expect(find.textContaining('/ˈwaɪ faɪ/'), findsOneWidget);
       }
-      await show(ReadingListScreen(audio: audio, progress: p));
-      expect(find.text('Рівень A1'), findsOneWidget);
-      for (final t in readTexts) {
-        await show(
-          ReadingScreen(
-            key: ValueKey(t.id),
-            text: t,
-            audio: audio,
-            progress: p,
-          ),
-        );
-        expect(find.text(t.title), findsOneWidget);
-        await tester.scrollUntilVisible(find.text('Перевір себе'), 300);
-        expect(find.text('Перевір себе'), findsOneWidget);
-      }
-      await show(SavedWordsScreen(audio: audio, progress: p));
-      await p.toggleSavedWord('Wi-Fi');
-      await p.toggleSavedWord('file');
-      await show(SavedWordsScreen(audio: audio, progress: p));
-      expect(find.textContaining('/ˈwaɪ faɪ/'), findsOneWidget);
       await show(SelectScreen(audio: audio, progress: p));
       await p.addStudyTime(600);
       await show(StatsScreen(progress: p));

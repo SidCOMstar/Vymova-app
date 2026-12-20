@@ -369,8 +369,22 @@ class _LessonScreenState extends State<LessonScreen>
                                 Text(
                                   word.en,
                                   textAlign: TextAlign.center,
-                                  style: theme.textTheme.displayMedium,
+                                  style: theme.textTheme.displayMedium
+                                      ?.copyWith(color: genderColor(word)),
                                 ),
+                                if (word.gender != null ||
+                                    word.plural != null) ...[
+                                  const SizedBox(height: 4),
+                                  Text(
+                                    [
+                                      ?genderName(word),
+                                      if (word.plural != null)
+                                        'множина: ${word.plural}',
+                                    ].join(' · '),
+                                    textAlign: TextAlign.center,
+                                    style: theme.textTheme.bodyMedium,
+                                  ),
+                                ],
                                 const SizedBox(height: 8),
                                 Text(
                                   word.ipa,
@@ -587,3 +601,19 @@ class HeardLine extends StatelessWidget {
     );
   }
 }
+
+/// Колір роду німецького іменника (Vymova DE): der — синій, die —
+/// червоний, das — зелений. Так рід запам'ятовується разом зі словом.
+Color? genderColor(Word w) => switch (w.gender) {
+  'm' => const Color(0xFF1E5BB8),
+  'f' => const Color(0xFFC62828),
+  'n' => const Color(0xFF2E7D32),
+  _ => null,
+};
+
+String? genderName(Word w) => switch (w.gender) {
+  'm' => 'der — чоловічий рід',
+  'f' => 'die — жіночий рід',
+  'n' => 'das — середній рід',
+  _ => null,
+};
