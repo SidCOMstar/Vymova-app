@@ -152,14 +152,18 @@ def build_letters():
     print(f'{LETTERS_OUT.relative_to(ROOT)}: {len(blocks)} букв')
 
 
-PHRASES_IN = ROOT / 'tools' / 'de' / 'content' / 'phrases_a1_2_5.txt'
+PHRASES_IN = sorted((ROOT / 'tools' / 'de' / 'content').glob('phrases_*.txt'))
 PHRASES_OUT = ROOT / 'lib' / 'src' / 'de' / 'de_phrases_more.dart'
 
 
 def build_phrases():
     """content/phrases_*.txt → de_phrases_more.dart (речення й діалоги частин 2+)."""
     talks = []
-    for raw in PHRASES_IN.read_text(encoding='utf-8').splitlines():
+    rows = []
+    for f in PHRASES_IN:
+        level = f.stem.split('_')[1].upper()
+        rows += [(level, r) for r in f.read_text(encoding='utf-8').splitlines()]
+    for level, raw in rows:
         line = raw.strip()
         if not line or (line.startswith('#') and not line.startswith('##')):
             continue
@@ -168,7 +172,7 @@ def build_phrases():
             if len(f) != 6 or f[4] not in ('S', 'D'):
                 sys.exit(f'Поганий заголовок: {line}')
             talks.append({'id': f[0], 'title': f[1], 'about': f[2], 'part': int(f[3]),
-                          'dialogue': f[4] == 'D', 'groups': [g.strip() for g in f[5].split(',')],
+                          'dialogue': f[4] == 'D', 'level': level, 'groups': [g.strip() for g in f[5].split(',')],
                           'lines': []})
             continue
         kind, rest = line[0], line[1:].strip()
@@ -179,7 +183,7 @@ def build_phrases():
         t['lines'].append((de, uk, kind == 'P'))
     ids = set()
     out = ['// ЗГЕНЕРОВАНО tools/de/build_de.py з tools/de/content/phrases_*.txt — не редагуй вручну.',
-           '/// Речення й діалоги Vymova DE, A1 частини 2–5.', 'library;', '',
+           '/// Речення й діалоги Vymova DE з tools/de/content/phrases_*.txt.', 'library;', '',
            "import '../phrases.dart';", '']
     for name, dia in (('deSentenceSetsMore', False), ('deDialoguesMore', True)):
         out.append(f'const {name} = <Talk>[')
@@ -191,7 +195,7 @@ def build_phrases():
             ids.add(t['id'])
             gs = ', '.join(dart_str(g) for g in t['groups'])
             out.append(f"  Talk({dart_str(t['id'])}, {dart_str(t['title'])}, {dart_str(t['about'])},"
-                       f" level: 'A1', part: {t['part']}, groups: [{gs}],"
+                       f" level: '{t['level']}', part: {t['part']}, groups: [{gs}],"
                        + (' isDialogue: true,' if dia else '') + ' [')
             for i, (de, uk, partner) in enumerate(t['lines'], 1):
                 out.append(f"    Say({dart_str(t['id'] + str(i))}, {dart_str(de)}, {dart_str(uk)}"

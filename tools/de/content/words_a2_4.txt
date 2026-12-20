@@ -1,0 +1,145 @@
+# A2 частина 4.
+
+## restaurant2 | Ресторан | A2 | 4
+reservierung | die Reservierung | die Reservierungen | бронювання | Ich habe eine Reservierung für zwei. | У мене бронювання на двох. | ng
+vorspeise | die Vorspeise | die Vorspeisen | закуска | Als Vorspeise nehme ich Suppe. | На закуску я візьму суп. | sp
+hauptgericht | das Hauptgericht | die Hauptgerichte | основна страва | Das Hauptgericht ist Fisch. | Основна страва — риба. | ich
+serviette | die Serviette | die Servietten | серветка | Kann ich eine Serviette haben? | Можна серветку? | v
+vegetarisch | vegetarisch | - | вегетаріанський | Haben Sie etwas Vegetarisches? | У вас є щось вегетаріанське? | sch
+mitnehmen | mitnehmen | - | взяти з собою | Zum Mitnehmen, bitte. | З собою, будь ласка. | h
+getraenkekarte | die Getränkekarte | die Getränkekarten | меню напоїв | Die Getränkekarte, bitte. | Меню напоїв, будь ласка. | ae
+
+## mail | Пошта | A2 | 4
+brief | der Brief | die Briefe | лист | Ich schreibe einen Brief. | Я пишу лист. | ie
+umschlag | der Umschlag | die Umschläge | конверт | Der Brief ist im Umschlag. | Лист у конверті. | sch
+briefmarke | die Briefmarke | die Briefmarken | поштова марка | Ich brauche eine Briefmarke. | Мені потрібна марка. | ie
+postkarte | die Postkarte | die Postkarten | листівка | Ich schicke dir eine Postkarte. | Я надішлю тобі листівку. | -
+briefkasten | der Briefkasten | die Briefkästen | поштова скринька | Der Briefkasten ist an der Ecke. | Поштова скринька на розі. | ie
+paket | das Paket | die Pakete | посилка | Das Paket ist angekommen. | Посилка прийшла. | long
+absender | der Absender | die Absender | відправник | Wer ist der Absender? | Хто відправник? | er
+
+## weekend2 | Відпочинок на природі | A2 | 4
+picknick | das Picknick | die Picknicks | пікнік | Wir machen ein Picknick im Park. | Ми влаштовуємо пікнік у парку. | short
+grillen | grillen | - | смажити на грилі | Am Samstag grillen wir. | У суботу ми робимо гриль. | short
+zelt | das Zelt | die Zelte | намет | Wir schlafen im Zelt. | Ми спимо в наметі. | z
+wanderung | die Wanderung | die Wanderungen | похід | Die Wanderung dauert drei Stunden. | Похід триває три години. | w
+angeln | angeln | - | рибалити | Mein Vater angelt gern. | Мій тато любить рибалити. | ng
+radfahren | Rad fahren | - | їздити на велосипеді | Wir fahren am Sonntag Rad. | У неділю ми катаємося на велосипедах. | h
+ausflug | der Ausflug | die Ausflüge | екскурсія, поїздка | Wir machen einen Ausflug. | Ми їдемо на прогулянку за місто. | au_eu
+
+## hygiene | Гігієна | A2 | 4
+shampoo | das Shampoo | die Shampoos | шампунь | Das Shampoo riecht gut. | Шампунь гарно пахне. | sch
+zahnpasta | die Zahnpasta | die Zahnpasten | зубна паста | Die Zahnpasta ist leer. | Зубна паста закінчилася. | z
+kamm | der Kamm | die Kämme | гребінець | Wo ist mein Kamm? | Де мій гребінець? | short
+rasierer | der Rasierer | die Rasierer | бритва | Mein Rasierer ist neu. | Моя бритва нова. | s
+deo | das Deo | die Deos | дезодорант | Ich brauche ein neues Deo. | Мені потрібен новий дезодорант. | -
+toilettenpapier | das Toilettenpapier | - | туалетний папір | Wir brauchen Toilettenpapier. | Нам потрібен туалетний папір. | ie
+zaehneputzen | Zähne putzen | - | чистити зуби | Vergiss nicht, Zähne zu putzen. | Не забудь почистити зуби. | ae
+
+## materials | Матеріали | A2 | 4
+holz | das Holz | - | деревина | Der Tisch ist aus Holz. | Стіл із дерева. | z
+metall | das Metall | die Metalle | метал | Die Tür ist aus Metall. | Двері з металу. | short
+baumwolle | die Baumwolle | - | бавовна | Das Hemd ist aus Baumwolle. | Сорочка з бавовни. | au_eu
+wolle | die Wolle | - | вовна | Der Pullover ist aus Wolle. | Светр із вовни. | short
+leder | das Leder | - | шкіра (матеріал) | Die Tasche ist aus Leder. | Сумка зі шкіри. | er
+gold | das Gold | - | золото | Der Ring ist aus Gold. | Каблучка із золота. | final
+plastik | das Plastik | - | пластик | Wir benutzen weniger Plastik. | Ми використовуємо менше пластику. | sp
+
+## shapes | Форми | A2 | 4
+kreis | der Kreis | die Kreise | коло | Mal einen Kreis. | Намалюй коло. | ei
+dreieck | das Dreieck | die Dreiecke | трикутник | Das Schild ist ein Dreieck. | Знак — трикутник. | ei
+viereck | das Viereck | die Vierecke | чотирикутник | Das Fenster ist ein Viereck. | Вікно — чотирикутник. | ie
+linie | die Linie | die Linien | лінія | Zieh eine gerade Linie. | Проведи пряму лінію. | ie
+rund | rund | - | круглий | Der Tisch ist rund. | Стіл круглий. | final
+breit | breit | - | широкий | Die Straße ist breit. | Вулиця широка. | ei
+eng | eng | - | вузький, тісний | Die Gasse ist sehr eng. | Провулок дуже вузький. | ng
+
+## insects | Комахи | A2 | 4
+insekt | das Insekt | die Insekten | комаха | Das Insekt ist klein. | Комаха маленька. | -
+biene | die Biene | die Bienen | бджола | Die Biene macht Honig. | Бджола робить мед. | ie
+schmetterling | der Schmetterling | die Schmetterlinge | метелик | Der Schmetterling ist bunt. | Метелик барвистий. | sch
+spinne | die Spinne | die Spinnen | павук | Ich habe Angst vor Spinnen. | Я боюся павуків. | sp
+ameise | die Ameise | die Ameisen | мураха | Die Ameise ist fleißig. | Мураха працьовита. | ei
+muecke | die Mücke | die Mücken | комар | Eine Mücke hat mich gestochen. | Мене вкусив комар. | ue
+fliege | die Fliege | die Fliegen | муха | Die Fliege sitzt auf dem Brot. | Муха сидить на хлібі. | ie
+
+## directions | Сторони світу і дорога | A2 | 4
+norden | der Norden | - | північ | Hamburg liegt im Norden. | Гамбург на півночі. | er
+sueden | der Süden | - | південь | München liegt im Süden. | Мюнхен на півдні. | ue
+osten | der Osten | - | схід | Die Sonne geht im Osten auf. | Сонце сходить на сході. | -
+westen | der Westen | - | захід | Köln liegt im Westen. | Кельн на заході. | w
+kreisverkehr | der Kreisverkehr | die Kreisverkehre | кільце (на дорозі) | Am Kreisverkehr fahren Sie rechts. | На кільці їдьте праворуч. | v
+abbiegen | abbiegen | - | повертати | Hier müssen Sie links abbiegen. | Тут вам треба повернути ліворуч. | ie
+richtung | die Richtung | die Richtungen | напрямок | In welche Richtung gehen wir? | У якому напрямку ми йдемо? | ng
+
+## past5 | Минулий час: Perfekt 5 | A2 | 4
+gelaufen | gelaufen | - | біг (laufen → ist gelaufen) | Ich bin schnell gelaufen. | Я швидко біг. | au_eu
+gesessen | gesessen | - | сидів (sitzen → hat gesessen) | Wir haben im Garten gesessen. | Ми сиділи в саду. | short
+gewusst | gewusst | - | знав (wissen → hat gewusst) | Das habe ich nicht gewusst. | Я цього не знав. | w
+gebracht | gebracht | - | приніс (bringen → hat gebracht) | Er hat Blumen gebracht. | Він приніс квіти. | ach
+gedacht | gedacht | - | думав (denken → hat gedacht) | Ich habe an dich gedacht. | Я думав про тебе. | ach
+geblieben | geblieben | - | залишився (bleiben → ist geblieben) | Ich bin zu Hause geblieben. | Я залишився вдома. | ie
+gestorben | gestorben | - | помер (sterben → ist gestorben) | Sein Hund ist gestorben. | Його собака помер. | sp
+
+## superlative | Найкращий і найгірший | A2 | 4
+am_besten | am besten | - | найкраще | Was schmeckt dir am besten? | Що тобі найбільше смакує? | sp
+beste | der beste | - | найкращий | Du bist mein bester Freund. | Ти мій найкращий друг. | e_end
+am_liebsten | am liebsten | - | найохочіше | Am liebsten esse ich Pizza. | Найбільше я люблю їсти піцу. | ie
+am_meisten | am meisten | - | найбільше | Wer hat am meisten gegessen? | Хто з'їв найбільше? | ei
+groesste | der größte | - | найбільший | Das ist der größte Park der Stadt. | Це найбільший парк міста. | oe
+kleinste | der kleinste | - | найменший | Das ist das kleinste Zimmer. | Це найменша кімната. | ei
+aelteste | der älteste | - | найстарший | Er ist mein ältester Bruder. | Він мій найстарший брат. | ae
+
+## life | Життєві події | A2 | 4
+geboren | geboren | - | народжений | Ich bin in Lwiw geboren. | Я народився у Львові. | long
+geschieden | geschieden | - | розлучений | Meine Eltern sind geschieden. | Мої батьки розлучені. | ie
+schwanger | schwanger | - | вагітна | Meine Schwester ist schwanger. | Моя сестра вагітна. | sch
+rente | die Rente | die Renten | пенсія | Opa ist in Rente. | Дідусь на пенсії. | e_end
+heiraten | heiraten | - | одружуватися | Wir heiraten im Sommer. | Ми одружуємося влітку. | ei
+umziehen | umziehen | - | переїжджати | Wir wollen nach Berlin umziehen. | Ми хочемо переїхати до Берліна. | ie
+sterben | sterben | - | помирати | Alle Menschen sterben einmal. | Усі люди колись помирають. | sp
+
+## amounts | Міри й упаковки | A2 | 4
+kilo | das Kilo | die Kilo | кілограм | Ein Kilo Äpfel, bitte. | Кілограм яблук, будь ласка. | -
+liter | der Liter | die Liter | літр | Ich kaufe einen Liter Milch. | Я купую літр молока. | er
+packung | die Packung | die Packungen | пачка, упаковка | Eine Packung Reis, bitte. | Пачку рису, будь ласка. | ng
+stueck | das Stück | die Stücke | шматок | Möchtest du ein Stück Kuchen? | Хочеш шматок пирога? | sp
+gramm | das Gramm | die Gramm | грам | Zweihundert Gramm Käse, bitte. | Двісті грамів сиру, будь ласка. | short
+haelfte | die Hälfte | die Hälften | половина | Ich esse nur die Hälfte. | Я їм лише половину. | ae
+tuete | die Tüte | die Tüten | пакет | Brauchen Sie eine Tüte? | Вам потрібен пакет? | ue
+
+## seaside | Біля моря | A2 | 4
+sand | der Sand | - | пісок | Der Sand ist warm. | Пісок теплий. | s
+muschel | die Muschel | die Muscheln | мушля | Das Kind sammelt Muscheln. | Дитина збирає мушлі. | sch
+sonnenbrille | die Sonnenbrille | die Sonnenbrillen | сонцезахисні окуляри | Wo ist meine Sonnenbrille? | Де мої сонцезахисні окуляри? | short
+sonnencreme | die Sonnencreme | die Sonnencremes | сонцезахисний крем | Vergiss die Sonnencreme nicht! | Не забудь сонцезахисний крем! | e_end
+baden | baden | - | купатися | Wir baden im Meer. | Ми купаємося в морі. | long
+hafen | der Hafen | die Häfen | порт, гавань | Das Schiff ist im Hafen. | Корабель у порту. | h_start
+rettungsschwimmer | der Rettungsschwimmer | die Rettungsschwimmer | рятувальник | Der Rettungsschwimmer passt auf. | Рятувальник пильнує. | er
+
+## it_safe | IT: безпека в мережі | A2 | 4
+virus | das Virus | die Viren | вірус | Der Computer hat ein Virus. | У комп'ютері вірус. | v
+spam | der Spam | - | спам | Diese E-Mail ist Spam. | Цей лист — спам. | sp
+hacker | der Hacker | die Hacker | хакер | Ein Hacker hat das Konto gestohlen. | Хакер викрав акаунт. | er
+betrug | der Betrug | - | шахрайство | Vorsicht, das ist Betrug! | Обережно, це шахрайство! | final
+sicher | sicher | - | безпечний | Ist das Passwort sicher? | Цей пароль надійний? | ich
+sperren | sperren | - | блокувати | Bitte sperren Sie meine Karte. | Будь ласка, заблокуйте мою картку. | sp
+schuetzen | schützen | - | захищати | Ein gutes Passwort schützt dich. | Хороший пароль тебе захищає. | ue
+
+## it_office | IT: документи й таблиці | A2 | 4
+dokument | das Dokument | die Dokumente | документ | Ich öffne das Dokument. | Я відкриваю документ. | -
+tabelle | die Tabelle | die Tabellen | таблиця | Die Tabelle hat zehn Zeilen. | У таблиці десять рядків. | short
+kopieren | kopieren | - | копіювати | Kopiere den Text. | Скопіюй текст. | ie
+einfuegen | einfügen | - | вставити | Füge den Text hier ein. | Встав текст сюди. | ue
+rueckgaengig | rückgängig machen | - | скасувати (дію) | Kann ich das rückgängig machen? | Можна це скасувати? | ue
+schrift | die Schrift | die Schriften | шрифт | Die Schrift ist zu klein. | Шрифт задрібний. | sch
+zeile | die Zeile | die Zeilen | рядок | Lies die erste Zeile. | Прочитай перший рядок. | z
+
+## ai_daily | ШІ навколо нас | A2 | 4
+roboter | der Roboter | die Roboter | робот | Der Roboter putzt die Wohnung. | Робот прибирає квартиру. | er
+intelligent | intelligent | - | розумний | Das Gerät ist sehr intelligent. | Пристрій дуже розумний. | -
+kamera | die Kamera | die Kameras | камера | Die Kamera erkennt Gesichter. | Камера розпізнає обличчя. | -
+erkennen | erkennen | - | розпізнавати | Das Handy erkennt meine Stimme. | Телефон розпізнає мій голос. | short
+lautsprecher | der Lautsprecher | die Lautsprecher | колонка, динамік | Der Lautsprecher ist zu laut. | Колонка занадто гучна. | sp
+sensor | der Sensor | die Sensoren | датчик | Der Sensor misst die Temperatur. | Датчик вимірює температуру. | s
+automatisch | automatisch | - | автоматичний | Die Tür öffnet automatisch. | Двері відчиняються автоматично. | sch
