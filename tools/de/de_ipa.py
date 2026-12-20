@@ -94,6 +94,11 @@ def ipa_word(text: str) -> str:
                 # ненаголошене -a/-o в кінці слова коротке: Oma, Auto, hallo
                 if len(re.findall(r'[aeiouyøœɛɪɔʊʏɐə]+', w)) > 1:
                     w = re.sub(r'([ao])ː$', r'\1', w)
+                    # багатоскладове слово без головного наголосу
+                    if 'ˈ' not in w:
+                        w = w.replace('ˌ', 'ˈ', 1) if 'ˌ' in w else 'ˈ' + w
+                # -tion: espeak дає «tsˈjoːn», правильно «ˈtsi̯oːn»
+                w = re.sub(r'ts([ˈˌ])j', r'\1tsi̯', w).replace('tsj', 'tsi̯')
                 parts.append(w)
     out = ' '.join(parts)
     # односкладові слова без наголосу: позначка не потрібна, лишаємо як є

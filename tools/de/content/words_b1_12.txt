@@ -1,0 +1,145 @@
+# B1 частина 12.
+
+## maths | Математика | B1 | 12
+mathematik | die Mathematik | - | математика | Mathematik war mein Lieblingsfach. | Математика була моїм улюбленим предметом. | -
+rechnen | rechnen | - | рахувати | Kannst du gut im Kopf rechnen? | Ти добре рахуєш у голові? | ich
+addieren | addieren | - | додавати (числа) | Wir addieren alle Zahlen. | Ми додаємо всі числа. | ie
+multiplizieren | multiplizieren | - | множити | Multipliziere drei mit vier. | Помнож три на чотири. | z
+bruch | der Bruch | die Brüche | дріб | Ein Viertel ist ein Bruch. | Чверть — це дріб. | ach
+prozent | das Prozent | die Prozente | відсоток | Zehn Prozent Rabatt, bitte. | Десять відсотків знижки, будь ласка. | z
+gleichung | die Gleichung | die Gleichungen | рівняння | Die Gleichung ist schwer. | Рівняння складне. | ng
+
+## manners | Манери | B1 | 12
+manieren | die Manieren | - | манери | Er hat gute Manieren. | У нього гарні манери. | ie
+benehmen | das Benehmen | - | поведінка | Sein Benehmen war schlecht. | Його поведінка була поганою. | h
+ruecksicht | die Rücksicht | - | повага, врахування інших | Nimm bitte Rücksicht auf die Nachbarn. | Будь ласка, зважай на сусідів. | ue
+gruessen | grüßen | - | вітатися | Man sollte die Nachbarn grüßen. | Варто вітатися із сусідами. | ue
+tischmanieren | die Tischmanieren | - | манери за столом | Kinder lernen Tischmanieren. | Діти вчаться поводитися за столом. | sch
+anstand | der Anstand | - | порядність | Er hat keinen Anstand. | У нього немає порядності. | sp
+respektvoll | respektvoll | - | шанобливий | Sei respektvoll zu allen. | Будь шанобливим до всіх. | sp
+
+## allergies | Алергії | B1 | 12
+allergisch | allergisch | - | алергічний | Ich bin allergisch gegen Katzen. | У мене алергія на котів. | sch
+heuschnupfen | der Heuschnupfen | - | сінна лихоманка | Im Frühling habe ich Heuschnupfen. | Навесні в мене сінна лихоманка. | au_eu
+pollen | die Pollen | - | пилок | Heute fliegen viele Pollen. | Сьогодні в повітрі багато пилку. | -
+laktosefrei | laktosefrei | - | без лактози | Haben Sie laktosefreie Milch? | У вас є молоко без лактози? | ei
+glutenfrei | glutenfrei | - | без глютену | Das Brot ist glutenfrei. | Хліб без глютену. | ei
+unvertraeglichkeit | die Unverträglichkeit | die Unverträglichkeiten | непереносимість | Ich habe eine Unverträglichkeit. | У мене непереносимість. | ae
+juckreiz | der Juckreiz | - | свербіж | Die Creme hilft gegen Juckreiz. | Крем допомагає від свербежу. | ei
+
+## road_trip | Подорож авто | B1 | 12
+raststaette | die Raststätte | die Raststätten | зупинка на трасі | Wir machen Pause an der Raststätte. | Ми зупиняємося на трасі. | ae
+landstrasse | die Landstraße | die Landstraßen | заміська дорога | Wir fahren lieber über die Landstraße. | Ми краще поїдемо заміською дорогою. | sp
+wohnmobil | das Wohnmobil | die Wohnmobile | будинок на колесах | Wir reisen mit dem Wohnmobil. | Ми подорожуємо будинком на колесах. | -
+reiseroute | die Reiseroute | die Reiserouten | маршрут подорожі | Die Reiseroute geht durch die Alpen. | Маршрут іде через Альпи. | ei
+proviant | der Proviant | - | харчі в дорогу | Hast du Proviant eingepackt? | Ти взяв харчі в дорогу? | v
+maut | die Maut | - | плата за дорогу | In Österreich zahlt man Maut. | В Австрії платять за дорогу. | au_eu
+pannendienst | der Pannendienst | die Pannendienste | техдопомога на дорозі | Ruf den Pannendienst an! | Виклич техдопомогу! | ie
+
+## salon | Салон краси | B1 | 12
+friseursalon | der Friseursalon | die Friseursalons | перукарня | Der Friseursalon ist um die Ecke. | Перукарня за рогом. | eu
+foehnen | föhnen | - | сушити феном | Soll ich die Haare föhnen? | Висушити волосся феном? | oe
+straehnchen | die Strähnchen | - | мелірування | Sie hat blonde Strähnchen. | У неї світле мелірування. | ae
+manikuere | die Maniküre | die Maniküren | манікюр | Ich gehe zur Maniküre. | Я йду на манікюр. | ue
+nagellack | der Nagellack | die Nagellacke | лак для нігтів | Der Nagellack ist rot. | Лак для нігтів червоний. | -
+locken | die Locken | - | кучері | Sie hat schöne Locken. | У неї гарні кучері. | -
+rasur | die Rasur | die Rasuren | гоління | Eine Rasur, bitte. | Поголіть, будь ласка. | s
+
+## lab | Лабораторія | B1 | 12
+labor | das Labor | die Labore | лабораторія | Sie arbeitet im Labor. | Вона працює в лабораторії. | -
+experiment | das Experiment | die Experimente | експеримент | Das Experiment war erfolgreich. | Експеримент був успішним. | -
+reagenzglas | das Reagenzglas | die Reagenzgläser | пробірка | Das Reagenzglas ist zerbrochen. | Пробірка розбилася. | z
+mikroskop | das Mikroskop | die Mikroskope | мікроскоп | Schau durch das Mikroskop. | Подивися в мікроскоп. | sp
+forscher | der Forscher | die Forscher | дослідник | Die Forscher haben etwas Neues entdeckt. | Дослідники відкрили щось нове. | sch
+hypothese | die Hypothese | die Hypothesen | гіпотеза | Die Hypothese war falsch. | Гіпотеза була хибною. | e_end
+schutzbrille | die Schutzbrille | die Schutzbrillen | захисні окуляри | Trag immer eine Schutzbrille. | Завжди вдягай захисні окуляри. | z
+
+## concert | Концерт | B1 | 12
+saenger | der Sänger | die Sänger | співак | Der Sänger hat eine tolle Stimme. | У співака чудовий голос. | ae
+zugabe | die Zugabe | die Zugaben | біс (на біс) | Das Publikum ruft nach einer Zugabe. | Публіка вимагає на біс. | z
+tournee | die Tournee | die Tourneen | гастролі | Die Band geht auf Tournee. | Гурт їде на гастролі. | -
+gitarrist | der Gitarrist | die Gitarristen | гітарист | Der Gitarrist spielt sehr gut. | Гітарист грає дуже добре. | -
+mitsingen | mitsingen | - | підспівувати | Alle wollen mitsingen. | Усі хочуть підспівувати. | ng
+vorband | die Vorband | die Vorbands | гурт на розігріві | Die Vorband war super. | Гурт на розігріві був чудовий. | v
+konzertkarte | die Konzertkarte | die Konzertkarten | квиток на концерт | Ich habe zwei Konzertkarten. | У мене два квитки на концерт. | z
+
+## compliments | Компліменти | B1 | 12
+kompliment | das Kompliment | die Komplimente | комплімент | Danke für das Kompliment! | Дякую за комплімент! | -
+schmeicheln | schmeicheln | - | лестити | Du willst mir nur schmeicheln. | Ти просто хочеш мені полестити. | sch
+elegant | elegant | - | елегантний | Du siehst sehr elegant aus. | Ти виглядаєш дуже елегантно. | -
+charmant | charmant | - | чарівний | Er ist sehr charmant. | Він дуже чарівний. | sch
+bewundern | bewundern | - | захоплюватися | Ich muss deine Geduld bewundern. | Я захоплююся твоїм терпінням. | v
+geschmackvoll | geschmackvoll | - | зі смаком | Die Wohnung ist geschmackvoll eingerichtet. | Квартира обставлена зі смаком. | sch
+beeindruckend | beeindruckend | - | вражаючий | Das ist wirklich beeindruckend. | Це справді вражає. | ei
+
+## sewing | Шиття | B1 | 12
+knopf | der Knopf | die Knöpfe | ґудзик | Mir fehlt ein Knopf. | У мене відірвався ґудзик. | pf
+naehmaschine | die Nähmaschine | die Nähmaschinen | швейна машинка | Meine Oma hat eine alte Nähmaschine. | У моєї бабусі стара швейна машинка. | ae
+stoff | der Stoff | die Stoffe | тканина | Der Stoff ist sehr weich. | Тканина дуже м'яка. | sp
+flicken | flicken | - | латати | Ich muss die Hose flicken. | Мені треба залатати штани. | -
+schere | die Schere | die Scheren | ножиці | Wo ist die Schere? | Де ножиці? | sch
+reissverschluss | der Reißverschluss | die Reißverschlüsse | блискавка (застібка) | Der Reißverschluss klemmt. | Блискавка заїдає. | ss
+saum | der Saum | die Säume | підгин | Der Saum ist zu lang. | Підгин задовгий. | au_eu
+
+## board_games | Настільні ігри | B1 | 12
+brettspiel | das Brettspiel | die Brettspiele | настільна гра | Wir spielen ein Brettspiel. | Ми граємо в настільну гру. | sp
+wuerfeln | würfeln | - | кидати кубик | Du musst zuerst würfeln. | Тобі треба спершу кинути кубик. | ue
+spielfigur | die Spielfigur | die Spielfiguren | фішка | Meine Spielfigur ist blau. | Моя фішка синя. | sp
+schach | das Schach | - | шахи | Spielst du Schach? | Ти граєш у шахи? | sch
+spielregel | die Spielregel | die Spielregeln | правило гри | Erklär mir die Spielregeln. | Поясни мені правила гри. | sp
+runde | die Runde | die Runden | раунд | Noch eine Runde? | Ще один раунд? | e_end
+dran | dran sein | - | бути на черзі | Du bist dran! | Твій хід! | -
+
+## winter_sports | Зимові види спорту | B1 | 12
+skifahren | das Skifahren | - | катання на лижах | Skifahren macht mir Spaß. | Мені подобається кататися на лижах. | sch
+snowboard | das Snowboard | die Snowboards | сноуборд | Er fährt Snowboard. | Він катається на сноуборді. | -
+schlittschuh | der Schlittschuh | die Schlittschuhe | ковзан | Wir laufen Schlittschuh. | Ми катаємося на ковзанах. | sch
+rodeln | rodeln | - | кататися на санках | Die Kinder wollen rodeln. | Діти хочуть кататися на санках. | -
+piste | die Piste | die Pisten | лижна траса | Die Piste ist heute perfekt. | Траса сьогодні ідеальна. | -
+skilift | der Skilift | die Skilifte | підйомник | Der Skilift ist geschlossen. | Підйомник зачинений. | sch
+langlauf | der Langlauf | - | бігові лижі | Langlauf ist gut für die Ausdauer. | Бігові лижі корисні для витривалості. | au_eu
+
+## fishing | Риболовля | B1 | 12
+angel | die Angel | die Angeln | вудка | Ich nehme meine Angel mit. | Я беру з собою вудку. | ng
+koeder | der Köder | die Köder | наживка | Welchen Köder benutzt du? | Яку наживку ти використовуєш? | oe
+haken | der Haken | die Haken | гачок | Der Fisch hängt am Haken. | Риба на гачку. | h_start
+anbeissen | anbeißen | - | клювати | Heute will kein Fisch anbeißen. | Сьогодні риба не клює. | ss
+angelschein | der Angelschein | die Angelscheine | дозвіл на риболовлю | In Deutschland braucht man einen Angelschein. | У Німеччині потрібен дозвіл на риболовлю. | ei
+ruderboot | das Ruderboot | die Ruderboote | човен на веслах | Wir mieten ein Ruderboot. | Ми беремо в оренду човен. | -
+fang | der Fang | die Fänge | улов | Das war ein guter Fang. | Це був гарний улов. | ng
+
+## it_edit | IT: редагування | B1 | 12
+bearbeiten | bearbeiten | - | редагувати | Ich muss das Foto bearbeiten. | Мені треба відредагувати фото. | ei
+ausschneiden | ausschneiden | - | вирізати | Du kannst den Text ausschneiden. | Можеш вирізати текст. | sch
+schriftart | die Schriftart | die Schriftarten | шрифт | Welche Schriftart gefällt dir? | Який шрифт тобі подобається? | sch
+zwischenablage | die Zwischenablage | - | буфер обміну | Der Text ist in der Zwischenablage. | Текст у буфері обміну. | z
+formatieren | formatieren | - | форматувати | Ich muss die Tabelle formatieren. | Мені треба відформатувати таблицю. | ie
+fett | fett | - | жирний (шрифт) | Schreib die Überschrift fett. | Напиши заголовок жирним. | -
+kursiv | kursiv | - | курсив | Das Zitat steht kursiv. | Цитата курсивом. | v
+
+## it_storage | IT: зберігання даних | B1 | 12
+speicherplatz | der Speicherplatz | - | місце в пам'яті | Ich habe keinen Speicherplatz mehr. | У мене закінчилося місце. | sp
+usbstick | der USB-Stick | die USB-Sticks | флешка | Ich speichere die Datei auf dem USB-Stick. | Я зберігаю файл на флешку. | -
+backup | das Backup | die Backups | резервна копія | Mach regelmäßig ein Backup. | Регулярно роби резервну копію. | -
+gigabyte | das Gigabyte | die Gigabytes | гігабайт | Die Datei ist zwei Gigabyte groß. | Файл важить два гігабайти. | -
+extern | extern | - | зовнішній | Ich habe eine externe Festplatte. | У мене зовнішній жорсткий диск. | -
+synchronisierung | die Synchronisierung | - | синхронізація | Die Synchronisierung läuft. | Синхронізація триває. | ng
+kapazitaet | die Kapazität | die Kapazitäten | місткість | Die Kapazität ist ein Terabyte. | Місткість — один терабайт. | ae
+
+## ai_work | ШІ на роботі | B1 | 12
+arbeitsablauf | der Arbeitsablauf | die Arbeitsabläufe | робочий процес | KI verändert den Arbeitsablauf. | ШІ змінює робочий процес. | au_eu
+automatisieren | automatisieren | - | автоматизувати | Wir können diese Aufgabe automatisieren. | Ми можемо автоматизувати це завдання. | au_eu
+produktivitaet | die Produktivität | - | продуктивність | Die Produktivität ist gestiegen. | Продуктивність зросла. | ae
+routineaufgabe | die Routineaufgabe | die Routineaufgaben | рутинне завдання | Die KI erledigt Routineaufgaben. | ШІ виконує рутинні завдання. | au_eu
+effizienz | die Effizienz | - | ефективність | Die Effizienz ist wichtig. | Ефективність важлива. | z
+entlasten | entlasten | - | розвантажувати | Die KI soll das Team entlasten. | ШІ має розвантажити команду. | -
+arbeitserleichterung | die Arbeitserleichterung | - | полегшення роботи | Das Tool ist eine große Arbeitserleichterung. | Цей інструмент дуже полегшує роботу. | ng
+
+## docs_versions | Документація: версії | B1 | 12
+neuerung | die Neuerung | die Neuerungen | нововведення | Hier sind die wichtigsten Neuerungen. | Ось головні нововведення. | eu
+abwaertskompatibel | abwärtskompatibel | - | зворотно сумісний | Die neue Version ist abwärtskompatibel. | Нова версія зворотно сумісна. | ae
+unterstuetzung | die Unterstützung | - | підтримка | Die Unterstützung für Version zwei endet. | Підтримка версії два припиняється. | ue
+hauptversion | die Hauptversion | die Hauptversionen | основна версія | Die nächste Hauptversion kommt im Mai. | Наступна основна версія вийде в травні. | au_eu
+vorabversion | die Vorabversion | die Vorabversionen | попередня версія | Das ist nur eine Vorabversion. | Це лише попередня версія. | v
+patch | der Patch | die Patches | патч | Der Patch behebt den Fehler. | Патч виправляє помилку. | -
+versionierung | die Versionierung | - | керування версіями | Wir nutzen semantische Versionierung. | Ми використовуємо семантичне версіонування. | v

@@ -1,0 +1,145 @@
+# B1 частина 8.
+
+## at_border | На кордоні | B1 | 8
+grenzuebergang | der Grenzübergang | die Grenzübergänge | пункт пропуску | Der Grenzübergang ist nachts offen. | Пункт пропуску працює вночі. | ue
+passkontrolle | die Passkontrolle | die Passkontrollen | паспортний контроль | Nach der Passkontrolle gehen wir zum Gate. | Після паспортного контролю йдемо до виходу. | ss
+reisepass | der Reisepass | die Reisepässe | закордонний паспорт | Zeigen Sie bitte Ihren Reisepass. | Покажіть, будь ласка, ваш паспорт. | ei
+visum | das Visum | die Visa | віза | Brauche ich ein Visum? | Мені потрібна віза? | v
+kontrolle | die Kontrolle | die Kontrollen | перевірка, контроль | Die Kontrolle dauert nur kurz. | Перевірка триває недовго. | e_end
+ausreise | die Ausreise | - | виїзд | Bei der Ausreise brauchst du den Pass. | При виїзді тобі потрібен паспорт. | ei
+einreise | die Einreise | - | в'їзд | Die Einreise war ganz einfach. | В'їзд був зовсім простим. | ei
+
+## stress2 | Стрес 2 | B1 | 8
+druck | der Druck | - | тиск | Ich stehe unter großem Druck. | Я під великим тиском. | r
+ueberfordert | überfordert | - | перевантажений | Er fühlt sich überfordert. | Він почувається перевантаженим. | ue
+erschoepft | erschöpft | - | виснажений | Nach der Woche bin ich erschöpft. | Після тижня я виснажений. | oe
+entspannung | die Entspannung | - | розслаблення | Ich brauche etwas Entspannung. | Мені потрібно трохи розслабитися. | ng
+burnout | das Burnout | - | вигорання | Er hatte ein Burnout. | У нього було вигорання. | -
+belastung | die Belastung | die Belastungen | навантаження | Die Belastung ist zu hoch. | Навантаження занадто високе. | ng
+abschalten | abschalten | - | відключитися, відпочити | Am Wochenende kann ich abschalten. | На вихідних я можу відключитися. | sch
+
+## advice | Порада | B1 | 8
+ratschlag | der Ratschlag | die Ratschläge | порада | Danke für den Ratschlag! | Дякую за пораду! | ae
+empfehlen | empfehlen | - | рекомендувати | Was können Sie mir empfehlen? | Що ви можете мені порадити? | pf
+vorschlag | der Vorschlag | die Vorschläge | пропозиція | Ich habe einen Vorschlag. | У мене є пропозиція. | v
+beratung | die Beratung | die Beratungen | консультація | Die Beratung ist kostenlos. | Консультація безкоштовна. | ng
+lieber | lieber | - | краще (охочіше) | Du solltest lieber zum Arzt gehen. | Тобі краще піти до лікаря. | ie
+empfehlung | die Empfehlung | die Empfehlungen | рекомендація | Das ist meine Empfehlung. | Це моя рекомендація. | ng
+abraten | abraten | - | відраджувати | Ich muss dir davon abraten. | Я мушу тебе від цього відрадити. | -
+
+## phrasal8 | Дієслова з префіксом 8 | B1 | 8
+weggehen | weggehen | - | іти геть | Ich will noch nicht weggehen. | Я ще не хочу йти. | w
+losfahren | losfahren | - | рушати (їхати) | Wir müssen jetzt losfahren. | Нам треба зараз рушати. | -
+aussteigen | aussteigen | - | виходити (з транспорту) | Wir müssen hier aussteigen. | Нам треба тут виходити. | ei
+mitkommen | mitkommen | - | іти разом | Willst du mitkommen? | Хочеш піти з нами? | -
+zuhoeren | zuhören | - | слухати (уважно) | Kannst du mir bitte zuhören? | Можеш мене вислухати? | oe
+hinfallen | hinfallen | - | падати | Pass auf, du kannst hinfallen! | Обережно, можеш упасти! | h_start
+zumachen | zumachen | - | зачиняти | Kannst du bitte das Fenster zumachen? | Можеш, будь ласка, зачинити вікно? | z
+
+## decorating | Ремонт і декор | B1 | 8
+tapete | die Tapete | die Tapeten | шпалери | Die Tapete ist sehr alt. | Шпалери дуже старі. | e_end
+streichen | streichen | - | фарбувати | Wir streichen die Wand weiß. | Ми фарбуємо стіну в білий. | sp
+pinsel | der Pinsel | die Pinsel | пензель | Gib mir bitte den Pinsel. | Дай мені, будь ласка, пензель. | s
+farbe_wand | die Wandfarbe | die Wandfarben | фарба для стін | Welche Wandfarbe gefällt dir? | Яка фарба для стін тобі подобається? | w
+dekoration | die Dekoration | die Dekorationen | декорація, прикраса | Die Dekoration ist sehr schön. | Прикраси дуже гарні. | -
+tapezieren | tapezieren | - | клеїти шпалери | Morgen wollen wir tapezieren. | Завтра ми хочемо клеїти шпалери. | z
+renovieren | renovieren | - | ремонтувати | Wir renovieren die Küche. | Ми ремонтуємо кухню. | v
+
+## teamwork | Командна робота | B1 | 8
+teamgeist | der Teamgeist | - | командний дух | Unser Teamgeist ist super. | Наш командний дух чудовий. | ei
+kollegin | die Kollegin | die Kolleginnen | колега (жінка) | Meine Kollegin hilft mir oft. | Моя колега часто мені допомагає. | -
+absprache | die Absprache | die Absprachen | домовленість | Wir halten uns an die Absprache. | Ми дотримуємося домовленості. | sp
+verantwortung | die Verantwortung | - | відповідальність | Wer trägt die Verantwortung? | Хто несе відповідальність? | v
+aufteilen | aufteilen | - | розподіляти | Wir müssen die Arbeit aufteilen. | Нам треба розподілити роботу. | au_eu
+gemeinsam | gemeinsam | - | спільно | Wir schaffen das gemeinsam. | Ми впораємося з цим разом. | ei
+abstimmen | abstimmen | - | узгоджувати | Wir müssen uns abstimmen. | Нам треба узгодити дії. | sp
+
+## formal_mail | Офіційний лист | B1 | 8
+sehr_geehrte | Sehr geehrte Damen und Herren | - | Шановні пані та панове | Sehr geehrte Damen und Herren, ich schreibe Ihnen heute. | Шановні пані та панове, пишу вам сьогодні. | h
+mit_freundlichen | Mit freundlichen Grüßen | - | З повагою | Mit freundlichen Grüßen, Anna Berg. | З повагою, Анна Берг. | ue
+anlage | die Anlage | die Anlagen | додаток (до листа) | Die Rechnung finden Sie in der Anlage. | Рахунок ви знайдете в додатку. | e_end
+bezueglich | bezüglich | - | щодо | Ich schreibe bezüglich Ihrer Anzeige. | Пишу щодо вашого оголошення. | ue
+anrede | die Anrede | die Anreden | звертання | Die Anrede im Brief ist wichtig. | Звертання в листі важливе. | e_end
+beilegen | beilegen | - | додавати (до листа) | Ich möchte meinen Lebenslauf beilegen. | Я хочу додати своє резюме. | ei
+empfaenger | der Empfänger | die Empfänger | одержувач | Wer ist der Empfänger? | Хто одержувач? | ae
+
+## bike | Велосипед | B1 | 8
+fahrradweg | der Fahrradweg | die Fahrradwege | велодоріжка | Der Fahrradweg ist neu. | Велодоріжка нова. | h
+helm | der Helm | die Helme | шолом | Trag immer einen Helm! | Завжди вдягай шолом! | h_start
+sattel | der Sattel | die Sättel | сідло | Der Sattel ist zu hoch. | Сідло зависоко. | s
+pedal | das Pedal | die Pedale | педаль | Ein Pedal ist locker. | Одна педаль хитається. | -
+luftpumpe | die Luftpumpe | die Luftpumpen | насос | Hast du eine Luftpumpe? | У тебе є насос? | pf
+fahrradschloss | das Fahrradschloss | die Fahrradschlösser | велозамок | Ich habe mein Fahrradschloss vergessen. | Я забув свій велозамок. | sch
+lenker | der Lenker | die Lenker | кермо (велосипеда) | Halte den Lenker fest! | Тримай кермо міцно! | er
+
+## returns | Повернення товару | B1 | 8
+kassenbon | der Kassenbon | die Kassenbons | касовий чек | Heben Sie den Kassenbon auf. | Збережіть касовий чек. | ss
+ruecksendung | die Rücksendung | die Rücksendungen | повернення (посилки) | Die Rücksendung ist kostenlos. | Повернення безкоштовне. | ue
+gutschrift | die Gutschrift | die Gutschriften | повернення коштів на рахунок | Sie bekommen eine Gutschrift. | Вам повернуть кошти на рахунок. | sch
+beschaedigt | beschädigt | - | пошкоджений | Das Paket war beschädigt. | Посилка була пошкоджена. | ae
+rueckgabefrist | die Rückgabefrist | die Rückgabefristen | термін повернення | Die Rückgabefrist ist dreißig Tage. | Термін повернення — тридцять днів. | ue
+erstatten | erstatten | - | відшкодувати | Wir erstatten Ihnen das Geld. | Ми повернемо вам гроші. | sp
+reklamation | die Reklamation | die Reklamationen | рекламація, скарга | Ich habe eine Reklamation. | У мене є скарга на товар. | -
+
+## community | Громада | B1 | 8
+buerger | der Bürger | die Bürger | громадянин, мешканець | Die Bürger sind zufrieden. | Мешканці задоволені. | ue
+mitglied | das Mitglied | die Mitglieder | член | Ich bin seit einem Jahr Mitglied. | Я член уже рік. | ie
+spende | die Spende | die Spenden | пожертва | Danke für Ihre Spende! | Дякуємо за вашу пожертву! | sp
+gemeinde | die Gemeinde | die Gemeinden | громада | Die Gemeinde baut einen Spielplatz. | Громада будує дитячий майданчик. | ei
+treffpunkt | der Treffpunkt | die Treffpunkte | місце зустрічі | Der Treffpunkt ist am Rathaus. | Місце зустрічі біля ратуші. | -
+nachbarin | die Nachbarin | die Nachbarinnen | сусідка | Meine Nachbarin gießt die Blumen. | Моя сусідка поливає квіти. | ach
+zusammenhalten | zusammenhalten | - | триматися разом | Wir müssen zusammenhalten. | Ми маємо триматися разом. | z
+
+## recipes | Рецепти | B1 | 8
+prise | die Prise | die Prisen | дрібка | Eine Prise Salz, bitte. | Дрібку солі, будь ласка. | ie
+essloeffel | der Esslöffel | die Esslöffel | столова ложка | Zwei Esslöffel Öl reichen. | Двох столових ложок олії досить. | oe
+umruehren | umrühren | - | помішувати | Du musst die Suppe umrühren. | Треба помішувати суп. | ue
+hinzufuegen | hinzufügen | - | додавати | Jetzt Salz hinzufügen. | Тепер додайте сіль. | ue
+wuerzen | würzen | - | приправляти | Du musst die Soße würzen. | Треба приправити соус. | ue
+teig | der Teig | die Teige | тісто | Der Teig muss eine Stunde ruhen. | Тісто має постояти годину. | ei
+teeloeffel | der Teelöffel | die Teelöffel | чайна ложка | Ein Teelöffel Zucker reicht. | Чайної ложки цукру досить. | oe
+
+## skills | Навички | B1 | 8
+staerke | die Stärke | die Stärken | сильна сторона | Was ist deine größte Stärke? | Яка твоя найбільша сильна сторона? | ae
+schwaeche | die Schwäche | die Schwächen | слабка сторона | Jeder hat eine Schwäche. | Кожен має слабку сторону. | ae
+erfahrung | die Erfahrung | die Erfahrungen | досвід | Er hat viel Erfahrung. | У нього багато досвіду. | ng
+begabt | begabt | - | обдарований | Das Kind ist sehr begabt. | Дитина дуже обдарована. | -
+beherrschen | beherrschen | - | володіти (вмінням) | Er will drei Sprachen beherrschen. | Він хоче володіти трьома мовами. | sch
+geschickt | geschickt | - | вправний, спритний | Er ist handwerklich sehr geschickt. | Він дуже вправний у ремеслі. | sch
+talent | das Talent | die Talente | талант | Sie hat Talent für Musik. | У неї талант до музики. | -
+
+## it_install | IT: встановлення | B1 | 8
+setup | das Setup | - | інсталятор, налаштування | Starte das Setup. | Запусти інсталятор. | -
+installation | die Installation | die Installationen | встановлення | Die Installation dauert fünf Minuten. | Встановлення триває п'ять хвилин. | -
+aktualisierung | die Aktualisierung | die Aktualisierungen | оновлення | Die Aktualisierung ist fertig. | Оновлення завершено. | ng
+neustart | der Neustart | die Neustarts | перезапуск | Nach dem Neustart geht alles. | Після перезапуску все працює. | sp
+lizenzschluessel | der Lizenzschlüssel | die Lizenzschlüssel | ліцензійний ключ | Gib den Lizenzschlüssel ein. | Введи ліцензійний ключ. | ue
+installationsdatei | die Installationsdatei | die Installationsdateien | файл встановлення | Wo ist die Installationsdatei? | Де файл встановлення? | -
+kompatibel | kompatibel | - | сумісний | Ist das Programm kompatibel? | Програма сумісна? | -
+
+## it_os | IT: операційна система | B1 | 8
+betriebssystem | das Betriebssystem | die Betriebssysteme | операційна система | Welches Betriebssystem hast du? | Яка в тебе операційна система? | ie
+benutzeroberflaeche | die Benutzeroberfläche | die Benutzeroberflächen | інтерфейс користувача | Die Benutzeroberfläche ist einfach. | Інтерфейс простий. | ae
+arbeitsspeicher | der Arbeitsspeicher | - | оперативна пам'ять | Der Arbeitsspeicher ist voll. | Оперативна пам'ять заповнена. | sp
+prozess | der Prozess | die Prozesse | процес | Der Prozess läuft im Hintergrund. | Процес працює у фоні. | ss
+systemsteuerung | die Systemsteuerung | - | панель керування | Öffne die Systemsteuerung. | Відкрий панель керування. | sp
+taskleiste | die Taskleiste | die Taskleisten | панель завдань | Das Symbol ist in der Taskleiste. | Значок на панелі завдань. | ei
+treiber | der Treiber | die Treiber | драйвер | Du brauchst einen neuen Treiber. | Тобі потрібен новий драйвер. | ei
+
+## ai_translate | ШІ: переклад | B1 | 8
+maschinelle_uebersetzung | die maschinelle Übersetzung | - | машинний переклад | Die maschinelle Übersetzung ist schnell. | Машинний переклад швидкий. | ue
+uebersetzer | der Übersetzer | die Übersetzer | перекладач | Der Übersetzer arbeitet schnell. | Перекладач працює швидко. | er
+ausgangssprache | die Ausgangssprache | die Ausgangssprachen | мова оригіналу | Die Ausgangssprache ist Englisch. | Мова оригіналу — англійська. | ng
+zielsprache | die Zielsprache | die Zielsprachen | мова перекладу | Die Zielsprache ist Deutsch. | Мова перекладу — німецька. | z
+woertlich | wörtlich | - | дослівно | Das ist zu wörtlich übersetzt. | Це перекладено надто дослівно. | oe
+bedeutung | die Bedeutung | die Bedeutungen | значення | Was ist die Bedeutung dieses Wortes? | Яке значення цього слова? | ng
+redewendung | die Redewendung | die Redewendungen | зворот, ідіома | Diese Redewendung kenne ich nicht. | Цього звороту я не знаю. | ng
+
+## docs_readme | Документація: README | B1 | 8
+einfuehrung | die Einführung | die Einführungen | вступ | Die Einführung ist sehr kurz. | Вступ дуже короткий. | ue
+ueberblick | der Überblick | - | огляд | Hier ist ein kurzer Überblick. | Ось короткий огляд. | ue
+kurzbeschreibung | die Kurzbeschreibung | die Kurzbeschreibungen | короткий опис | Oben steht eine Kurzbeschreibung. | Угорі є короткий опис. | sch
+abhaengigkeit | die Abhängigkeit | die Abhängigkeiten | залежність | Installiere zuerst die Abhängigkeiten. | Спочатку встанови залежності. | ae
+beitragen | beitragen | - | робити внесок | Jeder kann zum Projekt beitragen. | Кожен може зробити внесок у проєкт. | ei
+lizenz | die Lizenz | die Lizenzen | ліцензія | Die Lizenz ist GPL. | Ліцензія — GPL. | z
+verwendung | die Verwendung | - | використання | Die Verwendung ist ganz einfach. | Використання зовсім просте. | v

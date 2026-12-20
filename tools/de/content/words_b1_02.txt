@@ -1,0 +1,145 @@
+# B1 частина 2.
+
+## plans2 | Плани і ймовірність | B1 | 2
+wahrscheinlich | wahrscheinlich | - | мабуть, імовірно | Er kommt wahrscheinlich später. | Він, мабуть, прийде пізніше. | ich
+bestimmt | bestimmt | - | напевно, точно | Das klappt bestimmt. | Це точно вийде. | final
+erwarten | erwarten | - | очікувати | Ich erwarte einen Anruf. | Я чекаю на дзвінок. | v
+vorhaben_plan | beabsichtigen | - | мати намір | Ich beabsichtige, im Mai zu kommen. | Я маю намір приїхати в травні. | ich
+verabreden | verabreden | - | домовлятися (про зустріч) | Wir wollen uns verabreden. | Ми хочемо домовитися про зустріч. | v
+verschieben | verschieben | - | переносити | Wir müssen den Termin verschieben. | Нам треба перенести зустріч. | sch
+hoffentlich | hoffentlich | - | сподіваюся, що | Hoffentlich regnet es morgen nicht. | Сподіваюся, завтра не буде дощу. | ich
+
+## shopping2 | Покупки і повернення | B1 | 2
+rueckerstattung | die Rückerstattung | die Rückerstattungen | повернення грошей | Ich möchte eine Rückerstattung. | Я хочу повернення грошей. | ue
+umtausch | der Umtausch | - | обмін (товару) | Der Umtausch ist innerhalb von 14 Tagen möglich. | Обмін можливий протягом 14 днів. | au_eu
+schnaeppchen | das Schnäppchen | die Schnäppchen | вигідна покупка | Das war ein echtes Schnäppchen! | Це була справжня вигідна покупка! | ae
+ausverkauf | der Ausverkauf | - | розпродаж | Im Januar gibt es einen Ausverkauf. | У січні буває розпродаж. | au_eu
+marke | die Marke | die Marken | марка, бренд | Welche Marke ist das? | Яка це марка? | e_end
+defekt | defekt | - | несправний | Das Gerät ist defekt. | Пристрій несправний. | -
+garantie | die Garantie | die Garantien | гарантія | Das Handy hat zwei Jahre Garantie. | На телефон два роки гарантії. | ie
+
+## fitness | Спорт і форма | B1 | 2
+muskel | der Muskel | die Muskeln | м'яз | Nach dem Training tun mir die Muskeln weh. | Після тренування в мене болять м'язи. | -
+fitness_halle | die Turnhalle | die Turnhallen | спортзал | Die Kinder spielen in der Turnhalle. | Діти граються в спортзалі. | h_start
+diaet | die Diät | die Diäten | дієта | Ich mache gerade eine Diät. | Я зараз на дієті. | ae
+gewicht | das Gewicht | - | вага | Ich will mein Gewicht halten. | Я хочу втримати свою вагу. | ich
+dehnen | dehnen | - | розтягувати(ся) | Vor dem Laufen dehne ich mich. | Перед бігом я розтягуюся. | h
+atmen | atmen | - | дихати | Atme tief ein. | Глибоко вдихни. | -
+gewohnheit | die Gewohnheit | die Gewohnheiten | звичка | Sport ist eine gute Gewohnheit. | Спорт — добра звичка. | ei
+
+## housing | Оренда житла | B1 | 2
+vermieter | der Vermieter | die Vermieter | орендодавець | Der Vermieter wohnt im Erdgeschoss. | Орендодавець живе на першому поверсі. | v
+kaution | die Kaution | die Kautionen | застава, депозит | Die Kaution beträgt drei Monatsmieten. | Застава становить три місячні оренди. | au_eu
+vertrag | der Vertrag | die Verträge | договір | Lies den Vertrag genau. | Уважно прочитай договір. | v
+wohngegend | die Wohngegend | die Wohngegenden | район (для життя) | Die Wohngegend ist ruhig. | Район тихий. | final
+moebliert | möbliert | - | мебльований | Die Wohnung ist möbliert. | Квартира мебльована. | oe
+warmmiete | die Warmmiete | die Warmmieten | оренда з комунальними | Die Warmmiete ist neunhundert Euro. | Оренда з комунальними — дев'ятсот євро. | w
+erdgeschoss | das Erdgeschoss | die Erdgeschosse | перший поверх | Die Wohnung liegt im Erdgeschoss. | Квартира на першому поверсі. | ss
+
+## feelings3 | Емоції і стан | B1 | 2
+erleichtert | erleichtert | - | полегшений | Ich bin so erleichtert! | Мені так полегшало! | ich
+gespannt | gespannt | - | у нетерплячому очікуванні | Ich bin gespannt auf den Film. | Я з нетерпінням чекаю фільму. | sp
+veraergert | verärgert | - | роздратований | Der Kunde ist verärgert. | Клієнт роздратований. | ae
+aengstlich | ängstlich | - | тривожний, лякливий | Das Kind ist ängstlich. | Дитина тривожна. | ae
+gelassen | gelassen | - | спокійний, врівноважений | Bleib gelassen! | Не хвилюйся! | short
+frustriert | frustriert | - | розчарований, роздратований | Ich bin total frustriert. | Я зовсім розчарований. | ie
+begeistert | begeistert | - | у захваті | Die Kinder sind begeistert. | Діти в захваті. | ei
+
+## travel4 | Аеропорт | B1 | 2
+absagen | absagen | - | скасовувати | Wir müssen die Reise absagen. | Нам доводиться скасувати поїздку. | -
+flugsteig | der Flugsteig | die Flugsteige | вихід на посадку | Gehen Sie bitte zum Flugsteig zehn. | Пройдіть, будь ласка, до виходу десять. | sp
+bordkarte | die Bordkarte | die Bordkarten | посадковий талон | Ihre Bordkarte, bitte. | Ваш посадковий талон, будь ласка. | -
+anschlussflug | der Anschlussflug | die Anschlussflüge | пересадковий рейс | Ich verpasse meinen Anschlussflug! | Я запізнююся на пересадковий рейс! | ss
+zoll | der Zoll | - | митниця | Wir gehen durch den Zoll. | Ми проходимо митницю. | z
+anmelden_zoll | verzollen | - | декларувати на митниці | Haben Sie etwas zu verzollen? | У вас є щось для декларування? | z
+versicherung | die Versicherung | die Versicherungen | страховка | Hast du eine Reiseversicherung? | У тебе є туристична страховка? | v
+
+## phrasal | Дієслова з префіксом 2 | B1 | 2
+aufgeben | aufgeben | - | здаватися, кидати | Gib nicht auf! Du kannst das. | Не здавайся! Ти зможеш. | au_eu
+herausfinden | herausfinden | - | з'ясовувати | Ich will die Wahrheit herausfinden. | Я хочу з'ясувати правду. | h_start
+einrichten | einrichten | - | налаштовувати; облаштовувати | Ich richte das neue Handy ein. | Я налаштовую новий телефон. | ich
+weitermachen | weitermachen | - | продовжувати | Mach einfach weiter! | Просто продовжуй! | ach
+aufschieben | aufschieben | - | відкладати | Ich schiebe die Arbeit nicht auf. | Я не відкладаю роботу. | sch
+nachschauen | nachschauen | - | перевірити, подивитися | Ich schaue im Kalender nach. | Я подивлюся в календарі. | ach
+aufhoeren | aufhören | - | припиняти | Hör auf zu rauchen! | Кинь палити! | oe
+
+## modals | Модальні дієслова | B1 | 2
+muessen | müssen | - | мусити | Wir müssen heute lange arbeiten. | Сьогодні ми мусимо довго працювати. | ue
+sollen | sollen | - | бути повинним (за порадою) | Du sollst mehr Wasser trinken. | Тобі слід пити більше води. | short
+duerfen | dürfen | - | мати дозвіл | Hier dürfen Kinder spielen. | Тут дітям можна гратися. | ue
+koennen | können | - | могти, вміти | Wir können morgen kommen. | Ми можемо прийти завтра. | oe
+wollen | wollen | - | хотіти | Wir wollen Deutsch lernen. | Ми хочемо вчити німецьку. | w
+moechten | möchten | - | хотіти (ввічливо) | Ich möchte einen Kaffee. | Я хотів би каву. | oe
+nicht_brauchen | nicht brauchen zu | - | не треба | Du brauchst nicht zu warten. | Тобі не треба чекати. | -
+
+## reported | Хто що сказав | B1 | 2
+erwaehnen | erwähnen | - | згадувати | Er hat das nicht erwähnt. | Він про це не згадував. | ae
+zugeben | zugeben | - | визнавати | Er will seinen Fehler nicht zugeben. | Він не хоче визнавати свою помилку. | z
+bestreiten | bestreiten | - | заперечувати | Er bestreitet alles. | Він усе заперечує. | sp
+beschweren | sich beschweren | - | скаржитися | Die Nachbarn beschweren sich über den Lärm. | Сусіди скаржаться на шум. | sch
+warnen | warnen | - | попереджати | Ich habe dich gewarnt! | Я тебе попереджав! | w
+beschreiben | beschreiben | - | описувати | Beschreib bitte den Mann. | Опиши, будь ласка, чоловіка. | ei
+behaupten | behaupten | - | стверджувати | Sie behauptet, dass sie krank ist. | Вона стверджує, що хвора. | au_eu
+
+## culture | Культура і дозвілля | B1 | 2
+konzert | das Konzert | die Konzerte | концерт | Das Konzert war fantastisch. | Концерт був фантастичний. | z
+publikum | das Publikum | - | публіка | Das Publikum klatscht laut. | Публіка голосно аплодує. | -
+auffuehrung | die Aufführung | die Aufführungen | вистава | Die Aufführung dauert zwei Stunden. | Вистава триває дві години. | ue
+galerie | die Galerie | die Galerien | галерея | In der Galerie hängen moderne Bilder. | У галереї висять сучасні картини. | ie
+festival | das Festival | die Festivals | фестиваль | Im Sommer gehen wir auf ein Festival. | Улітку ми йдемо на фестиваль. | -
+kultur | die Kultur | die Kulturen | культура | Ich interessiere mich für Kultur. | Я цікавлюся культурою. | r
+veranstaltung | die Veranstaltung | die Veranstaltungen | захід, подія | Die Veranstaltung ist kostenlos. | Захід безкоштовний. | ng
+
+## services | Пошта і банк | B1 | 2
+liefern | liefern | - | доставляти | Wann liefern Sie das Paket? | Коли ви доставите посилку? | ie
+formular | das Formular | die Formulare | бланк, форма | Füllen Sie bitte das Formular aus. | Заповніть, будь ласка, бланк. | -
+unterschrift | die Unterschrift | die Unterschriften | підпис | Hier fehlt Ihre Unterschrift. | Тут бракує вашого підпису. | sch
+warteschlange | die Warteschlange | die Warteschlangen | черга | Die Warteschlange ist sehr lang. | Черга дуже довга. | sch
+abheben | abheben | - | знімати (гроші) | Ich will Geld abheben. | Я хочу зняти гроші. | h_start
+gebuehr | die Gebühr | die Gebühren | плата, комісія | Die Gebühr beträgt zwei Euro. | Комісія становить два євро. | ue
+schalter | der Schalter | die Schalter | віконце (каса) | Gehen Sie bitte zum Schalter drei. | Підійдіть, будь ласка, до віконця три. | sch
+
+## project | Проєкт і завдання | B1 | 2
+meilenstein | der Meilenstein | die Meilensteine | етап, віха | Wir haben den ersten Meilenstein erreicht. | Ми досягли першого етапу. | ei
+ueberpruefung | die Überprüfung | die Überprüfungen | перевірка | Die Überprüfung dauert eine Woche. | Перевірка триває тиждень. | ue
+genehmigen | genehmigen | - | затверджувати | Der Chef muss das genehmigen. | Начальник має це затвердити. | long
+zuweisen | zuweisen | - | призначати (завдання) | Der Chef will die Aufgaben zuweisen. | Начальник хоче розподілити завдання. | z
+umfang | der Umfang | - | обсяг | Der Umfang des Projekts ist groß. | Обсяг проєкту великий. | ng
+fortschritt | der Fortschritt | die Fortschritte | прогрес | Wir machen gute Fortschritte. | Ми добре просуваємося. | sch
+arbeitsaufwand | der Arbeitsaufwand | - | обсяг роботи | Der Arbeitsaufwand ist zu hoch. | Обсяг роботи завеликий. | au_eu
+
+## it_data | IT: дані і таблиці | B1 | 2
+abfrage | die Abfrage | die Abfragen | запит (до бази) | Die Abfrage dauert zu lange. | Запит виконується задовго. | e_end
+spalte | die Spalte | die Spalten | стовпець | Die Tabelle hat fünf Spalten. | Таблиця має п'ять стовпців. | sp
+datenfeld | das Datenfeld | die Datenfelder | поле (даних) | Dieses Datenfeld ist leer. | Це поле порожнє. | final
+filtern | filtern | - | фільтрувати | Filtere die Liste nach Datum. | Відфільтруй список за датою. | er
+sortieren | sortieren | - | сортувати | Sortiere die Namen alphabetisch. | Відсортуй імена за абеткою. | ie
+schema | das Schema | die Schemata | схема | Das Schema der Datenbank ist einfach. | Схема бази даних проста. | sch
+eintrag | der Eintrag | die Einträge | запис | Lösch bitte den alten Eintrag. | Видали, будь ласка, старий запис. | ei
+
+## it_tools | IT: термінал і Git | B1 | 2
+terminal | das Terminal | die Terminals | термінал | Öffne das Terminal. | Відкрий термінал. | r
+befehl_cmd | der Kommandozeilenbefehl | die Kommandozeilenbefehle | команда (термінала) | Tippe diesen Kommandozeilenbefehl ein. | Введи цю команду. | -
+commit | der Commit | die Commits | коміт | Mach einen Commit mit allen Änderungen. | Зроби коміт з усіма змінами. | -
+zweig | der Zweig | die Zweige | гілка (у Git) | Ich arbeite auf einem neuen Zweig. | Я працюю в новій гілці. | z
+zusammenfuehren | zusammenführen | - | злити (гілки) | Wir führen die Zweige zusammen. | Ми зливаємо гілки. | ue
+klonen | klonen | - | клонувати | Klone das Repository zuerst. | Спочатку клонуй репозиторій. | long
+skript | das Skript | die Skripte | скрипт | Das Skript läuft jede Nacht. | Скрипт запускається щоночі. | sp
+
+## ai_use | ШІ: як ставити завдання | B1 | 2
+kontext | der Kontext | - | контекст | Gib der KI mehr Kontext. | Дай ШІ більше контексту. | -
+antwort_ki | die Rückmeldung | die Rückmeldungen | відгук | Danke für deine Rückmeldung! | Дякую за твій відгук! | ue
+anweisung | die Anweisung | die Anweisungen | вказівка, інструкція | Die Anweisung muss klar sein. | Інструкція має бути чіткою. | ng
+praezise | präzise | - | точний | Schreib eine präzise Frage. | Напиши точне запитання. | ae
+grenze_ki | die Begrenzung | die Begrenzungen | обмеження | Es gibt eine Begrenzung für die Länge. | Є обмеження довжини. | ng
+datenschutz | der Datenschutz | - | захист даних | Datenschutz ist in Europa sehr wichtig. | Захист даних у Європі дуже важливий. | sch
+verlauf | der Verlauf | - | історія (розмови) | Lösch den Verlauf. | Видали історію. | v
+
+## docs_api | Документація: API | B1 | 2
+schnittstelle | die Schnittstelle | die Schnittstellen | інтерфейс (API) | Die Schnittstelle ist gut dokumentiert. | Інтерфейс добре задокументований. | sch
+parameter | der Parameter | die Parameter | параметр | Der Parameter ist optional. | Параметр необов'язковий. | er
+methode | die Methode | die Methoden | метод | Diese Methode ist veraltet. | Цей метод застарів. | long
+wert | der Wert | die Werte | значення | Der Wert ist zu groß. | Значення завелике. | final
+optional | optional | - | необов'язковий | Dieses Feld ist optional. | Це поле необов'язкове. | -
+syntax | die Syntax | - | синтаксис | Die Syntax ist falsch. | Синтаксис неправильний. | -
+dokumentation | die Dokumentation | die Dokumentationen | документація | Lies zuerst die Dokumentation. | Спочатку прочитай документацію. | -

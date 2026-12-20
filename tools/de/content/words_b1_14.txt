@@ -1,0 +1,145 @@
+# B1 частина 14.
+
+## second_hand | Вживані речі | B1 | 14
+gebraucht | gebraucht | - | вживаний | Ich kaufe das Fahrrad gebraucht. | Я куплю велосипед вживаним. | au_eu
+flohmarkt | der Flohmarkt | die Flohmärkte | блошиний ринок | Am Sonntag ist Flohmarkt. | У неділю блошиний ринок. | -
+secondhandladen | der Secondhandladen | die Secondhandläden | секонд-хенд | Die Jacke ist aus dem Secondhandladen. | Куртка із секонд-хенду. | -
+gebrauchtwagen | der Gebrauchtwagen | die Gebrauchtwagen | вживане авто | Wir suchen einen Gebrauchtwagen. | Ми шукаємо вживане авто. | au_eu
+kleinanzeige | die Kleinanzeige | die Kleinanzeigen | приватне оголошення | Ich verkaufe das Sofa über eine Kleinanzeige. | Я продаю диван через оголошення. | ei
+neuwertig | neuwertig | - | як новий | Der Kinderwagen ist neuwertig. | Дитячий візок як новий. | eu
+verschenken | verschenken | - | віддавати безкоштовно | Wir wollen die alten Möbel verschenken. | Ми хочемо віддати старі меблі безкоштовно. | sch
+
+## podcasts | Подкасти | B1 | 14
+podcast | der Podcast | die Podcasts | подкаст | Ich höre jeden Tag einen Podcast. | Я щодня слухаю подкаст. | -
+abonnieren | abonnieren | - | підписуватися | Du kannst den Kanal abonnieren. | Можеш підписатися на канал. | ie
+anhoeren | anhören | - | слухати (щось) | Willst du dir das anhören? | Хочеш це послухати? | oe
+hoerbuch | das Hörbuch | die Hörbücher | аудіокнига | Im Auto höre ich ein Hörbuch. | В авто я слухаю аудіокнигу. | oe
+episode | die Episode | die Episoden | епізод | Die neue Episode ist da. | Новий епізод уже вийшов. | e_end
+sprecher | der Sprecher | die Sprecher | диктор, ведучий | Der Sprecher hat eine angenehme Stimme. | У диктора приємний голос. | sp
+staffel | die Staffel | die Staffeln | сезон | Die zweite Staffel ist besser. | Другий сезон кращий. | sp
+
+## tennis | Теніс | B1 | 14
+schlaeger | der Schläger | die Schläger | ракетка | Mein Schläger ist neu. | Моя ракетка нова. | ae
+aufschlag | der Aufschlag | die Aufschläge | подача | Du hast Aufschlag. | Твоя подача. | au_eu
+satz | der Satz | die Sätze | сет | Sie gewinnt den ersten Satz. | Вона виграє перший сет. | z
+tennisplatz | der Tennisplatz | die Tennisplätze | тенісний корт | Der Tennisplatz ist reserviert. | Тенісний корт заброньований. | z
+punkt | der Punkt | die Punkte | очко | Wer bekommt den Punkt? | Хто отримує очко? | -
+doppel | das Doppel | die Doppel | парна гра | Wir spielen heute Doppel. | Сьогодні ми граємо в парі. | -
+einzel | das Einzel | die Einzel | одиночна гра | Im Einzel ist sie sehr stark. | В одиночній грі вона дуже сильна. | ei
+
+## retirement | Пенсія | B1 | 14
+rentner | der Rentner | die Rentner | пенсіонер | Mein Opa ist Rentner. | Мій дідусь пенсіонер. | er
+ruhestand | der Ruhestand | - | відставка, пенсія | Sie geht bald in den Ruhestand. | Вона скоро йде на пенсію. | sp
+pension | die Pension | die Pensionen | пенсія (державна) | Er bekommt eine gute Pension. | Він отримує хорошу пенсію. | -
+altersheim | das Altersheim | die Altersheime | будинок для літніх людей | Meine Oma wohnt im Altersheim. | Моя бабуся живе в будинку для літніх людей. | ei
+rentenalter | das Rentenalter | - | пенсійний вік | Das Rentenalter ist siebenundsechzig. | Пенсійний вік — шістдесят сім. | er
+lebensabend | der Lebensabend | - | старість | Er verbringt seinen Lebensabend am Meer. | Він проводить старість біля моря. | -
+pensioniert | pensioniert | - | на пенсії | Mein Vater ist seit einem Jahr pensioniert. | Мій тато на пенсії вже рік. | ie
+
+## petrol_station | Заправка | B1 | 14
+zapfsaeule | die Zapfsäule | die Zapfsäulen | паливна колонка | Fahr an Zapfsäule drei. | Під'їдь до третьої колонки. | pf
+tanken | tanken | - | заправляти | Ich muss noch tanken. | Мені ще треба заправитися. | ng
+diesel | der Diesel | - | дизель | Mein Auto fährt mit Diesel. | Моє авто їздить на дизелі. | ie
+volltanken | volltanken | - | заправити повний бак | Einmal volltanken, bitte. | Повний бак, будь ласка. | v
+reifendruck | der Reifendruck | - | тиск у шинах | Prüf bitte den Reifendruck. | Перевір, будь ласка, тиск у шинах. | ei
+waschanlage | die Waschanlage | die Waschanlagen | автомийка | Das Auto muss in die Waschanlage. | Авто треба на мийку. | sch
+oelwechsel | der Ölwechsel | die Ölwechsel | заміна мастила | Das Auto braucht einen Ölwechsel. | Авто потребує заміни мастила. | oe
+
+## furniture | Меблі | B1 | 14
+kommode | die Kommode | die Kommoden | комод | Die Socken liegen in der Kommode. | Шкарпетки лежать у комоді. | e_end
+sessel | der Sessel | die Sessel | крісло | Opa sitzt im Sessel. | Дідусь сидить у кріслі. | ss
+schreibtischstuhl | der Schreibtischstuhl | die Schreibtischstühle | офісний стілець | Mein Schreibtischstuhl ist bequem. | Мій офісний стілець зручний. | sch
+couchtisch | der Couchtisch | die Couchtische | журнальний столик | Die Fernbedienung liegt auf dem Couchtisch. | Пульт лежить на журнальному столику. | sch
+aufbauen | aufbauen | - | збирати (меблі) | Wir müssen das Bett aufbauen. | Нам треба зібрати ліжко. | au_eu
+buecherregal | das Bücherregal | die Bücherregale | книжкова полиця | Das Bücherregal ist voll. | Книжкова полиця повна. | ue
+moebelhaus | das Möbelhaus | die Möbelhäuser | меблевий магазин | Wir fahren ins Möbelhaus. | Ми їдемо в меблевий магазин. | oe
+
+## storytelling | Розповідь історій | B1 | 14
+erzaehlen | erzählen | - | розповідати | Kannst du mir eine Geschichte erzählen? | Можеш розповісти мені історію? | ae
+maerchen | das Märchen | die Märchen | казка | Kennst du dieses Märchen? | Ти знаєш цю казку? | ae
+erzaehler | der Erzähler | die Erzähler | оповідач | Der Erzähler spricht sehr ruhig. | Оповідач говорить дуже спокійно. | ae
+pointe | die Pointe | die Pointen | кульмінація жарту | Die Pointe war sehr lustig. | Кінцівка жарту була дуже смішна. | e_end
+fantasie | die Fantasie | die Fantasien | фантазія | Kinder haben viel Fantasie. | Діти мають багату фантазію. | ie
+held | der Held | die Helden | герой | Der Held rettet die Stadt. | Герой рятує місто. | h_start
+spannung | die Spannung | - | напруга, інтрига | Die Spannung steigt. | Напруга зростає. | sp
+
+## vet | Ветеринар | B1 | 14
+impfen | impfen | - | щеплювати | Wir müssen die Katze impfen. | Нам треба щепити кішку. | pf
+halsband | das Halsband | die Halsbänder | нашийник | Der Hund trägt ein rotes Halsband. | Пес у червоному нашийнику. | h
+kastrieren | kastrieren | - | стерилізувати | Wir wollen den Kater kastrieren. | Ми хочемо стерилізувати кота. | ie
+floh | der Floh | die Flöhe | блоха | Ein Floh ist sehr klein. | Блоха дуже маленька. | h
+tierklinik | die Tierklinik | die Tierkliniken | ветклініка | Die Tierklinik ist rund um die Uhr offen. | Ветклініка працює цілодобово. | ie
+wurmkur | die Wurmkur | die Wurmkuren | засіб від глистів | Die Katze braucht eine Wurmkur. | Кішці потрібен засіб від глистів. | w
+rasse | die Rasse | die Rassen | порода | Welche Rasse ist dein Hund? | Якої породи твій пес? | ss
+
+## olympics | Олімпійські ігри | B1 | 14
+olympia | die Olympischen Spiele | - | Олімпійські ігри | Die Olympischen Spiele sind alle vier Jahre. | Олімпійські ігри проводяться раз на чотири роки. | sp
+goldmedaille | die Goldmedaille | die Goldmedaillen | золота медаль | Sie hat die Goldmedaille gewonnen. | Вона виграла золоту медаль. | ei
+athlet | der Athlet | die Athleten | атлет | Der Athlet trainiert jeden Tag. | Атлет тренується щодня. | -
+weltrekord | der Weltrekord | die Weltrekorde | світовий рекорд | Das ist ein neuer Weltrekord! | Це новий світовий рекорд! | w
+wettkampf | der Wettkampf | die Wettkämpfe | змагання | Der Wettkampf beginnt um zehn. | Змагання починається о десятій. | pf
+siegerehrung | die Siegerehrung | die Siegerehrungen | нагородження переможців | Nach dem Rennen ist die Siegerehrung. | Після забігу нагородження переможців. | ie
+fackel | die Fackel | die Fackeln | смолоскип | Die olympische Fackel brennt. | Олімпійський вогонь горить. | -
+
+## flatmates | Сусіди по квартирі | B1 | 14
+mitbewohner | der Mitbewohner | die Mitbewohner | сусід по квартирі | Mein Mitbewohner kocht gern. | Мій сусід по квартирі любить готувати. | er
+wohngemeinschaft | die Wohngemeinschaft | die Wohngemeinschaften | спільна квартира | Ich wohne in einer Wohngemeinschaft. | Я живу у спільній квартирі. | ei
+putzplan | der Putzplan | die Putzpläne | графік прибирання | Wir haben einen Putzplan. | У нас є графік прибирання. | pf
+ordnung | die Ordnung | - | порядок | In der Küche muss Ordnung sein. | На кухні має бути порядок. | ng
+gemeinschaftskueche | die Gemeinschaftsküche | die Gemeinschaftsküchen | спільна кухня | Die Gemeinschaftsküche ist sauber. | Спільна кухня чиста. | ue
+abwechselnd | abwechselnd | - | по черзі | Wir kaufen abwechselnd ein. | Ми по черзі ходимо по продукти. | sch
+untermiete | die Untermiete | - | суборенда | Ich wohne zur Untermiete. | Я винаймаю кімнату в суборенду. | ie
+
+## yoga | Йога | B1 | 14
+yoga | das Yoga | - | йога | Ich mache zweimal pro Woche Yoga. | Я займаюся йогою двічі на тиждень. | j
+matte | die Matte | die Matten | килимок | Leg die Matte auf den Boden. | Поклади килимок на підлогу. | e_end
+atmung | die Atmung | - | дихання | Achte auf deine Atmung. | Стеж за диханням. | ng
+meditation | die Meditation | die Meditationen | медитація | Die Meditation dauert zehn Minuten. | Медитація триває десять хвилин. | -
+entspannen | entspannen | - | розслаблятися | Hier kann ich gut entspannen. | Тут я добре розслабляюся. | sp
+haltung | die Haltung | die Haltungen | постава, поза | Deine Haltung ist sehr gut. | Твоя постава дуже гарна. | h_start
+gleichgewicht | das Gleichgewicht | - | рівновага | Ich verliere das Gleichgewicht. | Я втрачаю рівновагу. | ich
+
+## circus | Цирк | B1 | 14
+zirkus | der Zirkus | die Zirkusse | цирк | Der Zirkus kommt in die Stadt. | Цирк приїжджає в місто. | z
+clown | der Clown | die Clowns | клоун | Der Clown ist sehr lustig. | Клоун дуже смішний. | -
+akrobat | der Akrobat | die Akrobaten | акробат | Die Akrobaten fliegen durch die Luft. | Акробати літають у повітрі. | -
+zauberer | der Zauberer | die Zauberer | фокусник | Der Zauberer zieht ein Kaninchen aus dem Hut. | Фокусник дістає кролика з капелюха. | au_eu
+jongleur | der Jongleur | die Jongleure | жонглер | Der Jongleur hat fünf Bälle. | У жонглера п'ять м'ячів. | -
+manege | die Manege | die Manegen | арена цирку | Die Pferde laufen in die Manege. | Коні вибігають на арену. | e_end
+trapez | das Trapez | die Trapeze | трапеція | Sie schwingt am Trapez. | Вона гойдається на трапеції. | z
+
+## it_maps | IT: карти | B1 | 14
+navigation | die Navigation | - | навігація | Die Navigation zeigt einen Stau. | Навігація показує затор. | v
+route | die Route | die Routen | маршрут | Die Route ist zwanzig Kilometer lang. | Маршрут завдовжки двадцять кілометрів. | au_eu
+standort | der Standort | die Standorte | місцезнаходження | Teile deinen Standort mit mir. | Поділися зі мною своїм місцезнаходженням. | sp
+kartendienst | der Kartendienst | die Kartendienste | картографічний сервіс | Ich benutze einen Kartendienst. | Я користуюся картографічним сервісом. | ie
+satellitenansicht | die Satellitenansicht | - | супутниковий вигляд | In der Satellitenansicht sieht man unser Haus. | На супутниковому вигляді видно наш будинок. | ich
+wegbeschreibung | die Wegbeschreibung | die Wegbeschreibungen | опис маршруту | Ich schicke dir die Wegbeschreibung. | Я надішлю тобі опис маршруту. | ei
+zoomen | zoomen | - | масштабувати | Du musst in die Karte zoomen. | Тобі треба збільшити карту. | -
+
+## it_payments | IT: онлайн-оплата | B1 | 14
+kontaktlos | kontaktlos | - | безконтактно | Ich zahle kontaktlos mit dem Handy. | Я плачу безконтактно телефоном. | s
+bezahldienst | der Bezahldienst | die Bezahldienste | платіжний сервіс | Welchen Bezahldienst nutzt du? | Яким платіжним сервісом ти користуєшся? | ie
+transaktion | die Transaktion | die Transaktionen | транзакція | Die Transaktion war erfolgreich. | Транзакція була успішною. | -
+zahlungsmethode | die Zahlungsmethode | die Zahlungsmethoden | спосіб оплати | Wähle eine Zahlungsmethode. | Вибери спосіб оплати. | z
+bezahlung | die Bezahlung | - | оплата | Die Bezahlung ist sicher. | Оплата безпечна. | ng
+zahlungsbestaetigung | die Zahlungsbestätigung | die Zahlungsbestätigungen | підтвердження оплати | Die Zahlungsbestätigung kommt per E-Mail. | Підтвердження оплати прийде на пошту. | ae
+pin | die PIN | die PINs | PIN-код | Gib deine PIN ein. | Введи свій PIN-код. | -
+
+## ai_music | ШІ і музика | B1 | 14
+komponieren | komponieren | - | складати музику | Die KI kann Musik komponieren. | ШІ може складати музику. | ie
+melodie | die Melodie | die Melodien | мелодія | Die Melodie ist sehr schön. | Мелодія дуже гарна. | ie
+liedtext | der Liedtext | die Liedtexte | текст пісні | Den Liedtext habe ich selbst geschrieben. | Текст пісні я написав сам. | ie
+komponist | der Komponist | die Komponisten | композитор | Mozart war ein großer Komponist. | Моцарт був великим композитором. | -
+klang | der Klang | die Klänge | звучання | Der Klang ist sehr klar. | Звучання дуже чисте. | ng
+song | der Song | die Songs | пісня | Der Song wurde von einer KI gemacht. | Пісню створив ШІ. | ng
+musikstueck | das Musikstück | die Musikstücke | музичний твір | Das Musikstück dauert drei Minuten. | Музичний твір триває три хвилини. | ue
+
+## docs_accessibility | Документація: доступність | B1 | 14
+barrierefreiheit | die Barrierefreiheit | - | доступність (без бар'єрів) | Barrierefreiheit ist uns wichtig. | Доступність для нас важлива. | ei
+bildschirmleser | der Bildschirmleser | die Bildschirmleser | програма читання екрана | Der Bildschirmleser liest den Text vor. | Програма читає текст з екрана вголос. | sch
+kontrast | der Kontrast | die Kontraste | контраст | Der Kontrast ist zu schwach. | Контраст надто слабкий. | -
+schriftgroesse | die Schriftgröße | die Schriftgrößen | розмір шрифту | Du kannst die Schriftgröße ändern. | Можеш змінити розмір шрифту. | oe
+alternativtext | der Alternativtext | die Alternativtexte | альтернативний текст | Jedes Bild braucht einen Alternativtext. | Кожне зображення потребує альтернативного тексту. | v
+sehbehinderung | die Sehbehinderung | die Sehbehinderungen | порушення зору | Für Menschen mit Sehbehinderung ist das wichtig. | Для людей з порушенням зору це важливо. | ng
+zugaenglich | zugänglich | - | доступний | Die Seite ist für alle zugänglich. | Сторінка доступна для всіх. | ae

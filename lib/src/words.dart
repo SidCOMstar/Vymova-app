@@ -6,6 +6,7 @@
 /// (згенеровано tools/usa/build_us.py), якщо там вони інші.
 library;
 
+import 'de/de_levels.dart';
 import 'de/de_words.dart';
 import 'edition.dart';
 import 'us_english.dart';
@@ -101,13 +102,7 @@ class Level {
 }
 
 /// Рівні по порядку. Новий рівень додавати в кінець.
-List<Level> get levels => isDe ? _deLevels : _enLevels;
-
-const _deLevels = <Level>[
-  Level('0', 'Рівень 0', 'Перші 50 слів'),
-  Level('A1', 'Рівень A1', 'Слова на кожен день'),
-  Level('A2', 'Рівень A2', 'Perfekt, плани, робота і IT'),
-];
+List<Level> get levels => isDe ? deLevels : _enLevels;
 
 const _enLevels = <Level>[
   Level('0', 'Рівень 0', 'Перші 50 слів'),

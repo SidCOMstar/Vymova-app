@@ -1,0 +1,145 @@
+# B1 частина 10.
+
+## meetings | Наради | B1 | 10
+tagesordnung | die Tagesordnung | die Tagesordnungen | порядок денний | Was steht auf der Tagesordnung? | Що в порядку денному? | ng
+protokoll | das Protokoll | die Protokolle | протокол | Wer schreibt heute das Protokoll? | Хто сьогодні веде протокол? | -
+sitzung | die Sitzung | die Sitzungen | засідання | Die Sitzung beginnt um zehn. | Засідання починається о десятій. | z
+vertagen | vertagen | - | переносити (засідання) | Wir müssen die Sitzung vertagen. | Нам треба перенести засідання. | v
+meeting | das Meeting | die Meetings | зустріч, мітинг | Das Meeting ist online. | Зустріч онлайн. | ng
+konferenzraum | der Konferenzraum | die Konferenzräume | конференц-зала | Wir treffen uns im Konferenzraum. | Зустрічаємося в конференц-залі. | z
+moderator | der Moderator | die Moderatoren | ведучий | Der Moderator stellt die Gäste vor. | Ведучий представляє гостей. | -
+
+## running | Біг | B1 | 10
+joggen | joggen | - | бігати підтюпцем | Ich gehe jeden Morgen joggen. | Я щоранку бігаю. | j
+marathon | der Marathon | die Marathons | марафон | Sie läuft einen Marathon. | Вона біжить марафон. | -
+laufschuhe | die Laufschuhe | - | кросівки для бігу | Ich brauche neue Laufschuhe. | Мені потрібні нові кросівки для бігу. | au_eu
+strecke | die Strecke | die Strecken | дистанція, маршрут | Die Strecke ist zehn Kilometer lang. | Дистанція завдовжки десять кілометрів. | sp
+ausdauer | die Ausdauer | - | витривалість | Laufen trainiert die Ausdauer. | Біг тренує витривалість. | au_eu
+tempo | das Tempo | - | темп | Das Tempo ist zu schnell. | Темп занадто швидкий. | -
+seitenstechen | das Seitenstechen | - | колька в боці | Ich habe Seitenstechen. | У мене коле в боці. | ich
+
+## apologies | Вибачення | B1 | 10
+verzeihung | die Verzeihung | - | вибачення | Verzeihung, ist der Platz frei? | Перепрошую, це місце вільне? | ei
+leidtun | leidtun | - | шкодувати | Das muss dir nicht leidtun. | Тобі не треба про це шкодувати. | ei
+versehen | das Versehen | - | помилка, недогляд | Das war ein Versehen. | Це був недогляд. | v
+bereuen | bereuen | - | каятися | Ich werde das nie bereuen. | Я ніколи не пошкодую про це. | au_eu
+vergeben | vergeben | - | пробачати | Kannst du mir vergeben? | Ти можеш мене пробачити? | v
+peinlich | peinlich | - | соромно, ніяково | Das ist mir sehr peinlich. | Мені дуже ніяково. | ei
+wiedergutmachen | wiedergutmachen | - | загладити провину | Wie kann ich das wiedergutmachen? | Як я можу це загладити? | ie
+
+## shipping | Доставка | B1 | 10
+versand | der Versand | - | відправлення, доставка | Der Versand ist kostenlos. | Доставка безкоштовна. | v
+versenden | versenden | - | надсилати | Wir versenden die Ware heute. | Ми надсилаємо товар сьогодні. | v
+zustellung | die Zustellung | die Zustellungen | доставка (вручення) | Die Zustellung erfolgt morgen. | Доставка відбудеться завтра. | sp
+paketdienst | der Paketdienst | die Paketdienste | служба доставки | Der Paketdienst kommt am Vormittag. | Служба доставки приїде до обіду. | ie
+lieferzeit | die Lieferzeit | die Lieferzeiten | термін доставки | Die Lieferzeit ist drei Tage. | Термін доставки — три дні. | ie
+versandkosten | die Versandkosten | - | вартість доставки | Wie hoch sind die Versandkosten? | Скільки коштує доставка? | v
+packstation | die Packstation | die Packstationen | поштомат | Ich hole das Paket an der Packstation ab. | Я заберу посилку з поштомата. | sp
+
+## eye_care | Догляд за очима | B1 | 10
+kontaktlinsen | die Kontaktlinsen | - | контактні лінзи | Ich trage Kontaktlinsen. | Я ношу контактні лінзи. | -
+augenarzt | der Augenarzt | die Augenärzte | окуліст | Ich habe einen Termin beim Augenarzt. | У мене запис до окуліста. | au_eu
+sehtest | der Sehtest | die Sehtests | перевірка зору | Der Sehtest ist kostenlos. | Перевірка зору безкоштовна. | h
+kurzsichtig | kurzsichtig | - | короткозорий | Ich bin kurzsichtig. | Я короткозорий. | ich
+weitsichtig | weitsichtig | - | далекозорий | Mein Vater ist weitsichtig. | Мій тато далекозорий. | ei
+lesebrille | die Lesebrille | die Lesebrillen | окуляри для читання | Wo ist meine Lesebrille? | Де мої окуляри для читання? | e_end
+augentropfen | die Augentropfen | - | очні краплі | Nimm zweimal am Tag Augentropfen. | Закапуй очні краплі двічі на день. | au_eu
+
+## remote_work | Віддалена робота | B1 | 10
+homeoffice | das Homeoffice | - | робота з дому | Heute arbeite ich im Homeoffice. | Сьогодні я працюю з дому. | h_start
+videokonferenz | die Videokonferenz | die Videokonferenzen | відеоконференція | Die Videokonferenz beginnt gleich. | Відеоконференція зараз почнеться. | z
+pendeln | pendeln | - | їздити на роботу | Ich muss nicht mehr pendeln. | Мені більше не треба їздити на роботу. | -
+flexibel | flexibel | - | гнучкий | Meine Arbeitszeit ist flexibel. | Мій робочий час гнучкий. | -
+arbeitszeit | die Arbeitszeit | die Arbeitszeiten | робочий час | Wie ist deine Arbeitszeit? | Який у тебе робочий час? | ei
+erreichbarkeit | die Erreichbarkeit | - | доступність (на зв'язку) | Die Erreichbarkeit ist bis fünf Uhr. | На зв'язку до п'ятої. | ei
+schreibtisch | der Schreibtisch | die Schreibtische | письмовий стіл | Mein Schreibtisch steht am Fenster. | Мій стіл стоїть біля вікна. | sch
+
+## phrasal10 | Дієслова з префіксом 10 | B1 | 10
+zusagen | zusagen | - | погоджуватися (прийти) | Ich kann leider nicht zusagen. | На жаль, я не можу погодитися. | z
+abbrechen | abbrechen | - | переривати | Wir müssen das Spiel abbrechen. | Нам треба перервати гру. | ich
+nachholen | nachholen | - | надолужувати | Ich muss den Kurs nachholen. | Мені треба надолужити курс. | ach
+ausprobieren | ausprobieren | - | випробовувати | Willst du das Rezept ausprobieren? | Хочеш спробувати рецепт? | ie
+durchhalten | durchhalten | - | витримати | Du musst nur noch eine Woche durchhalten. | Тобі треба витримати ще тиждень. | h
+zunehmen | zunehmen | - | набирати вагу | Im Winter kann man leicht zunehmen. | Взимку легко набрати вагу. | z
+aufladen | aufladen | - | заряджати | Ich muss mein Handy aufladen. | Мені треба зарядити телефон. | au_eu
+
+## sensations | Відчуття на дотик | B1 | 10
+glatt | glatt | - | гладкий; слизький | Die Straße ist glatt. | Дорога слизька. | -
+rau | rau | - | шорсткий | Das Papier ist rau. | Папір шорсткий. | au_eu
+weich | weich | - | м'який | Das Kissen ist weich. | Подушка м'яка. | ei
+hart | hart | - | твердий | Das Brot ist hart. | Хліб твердий. | h_start
+klebrig | klebrig | - | липкий | Meine Hände sind klebrig. | У мене липкі руки. | ich
+nass | nass | - | мокрий | Meine Schuhe sind nass. | Моє взуття мокре. | ss
+trocken | trocken | - | сухий | Die Wäsche ist schon trocken. | Білизна вже суха. | -
+
+## theatre | Театр | B1 | 10
+vorstellung | die Vorstellung | die Vorstellungen | вистава | Die Vorstellung beginnt um acht. | Вистава починається о восьмій. | sp
+premiere | die Premiere | die Premieren | прем'єра | Heute ist Premiere. | Сьогодні прем'єра. | e_end
+applaus | der Applaus | - | оплески | Der Applaus war laut. | Оплески були гучні. | au_eu
+theaterstueck | das Theaterstück | die Theaterstücke | п'єса | Das Theaterstück ist lustig. | П'єса смішна. | ue
+garderobe | die Garderobe | die Garderoben | гардероб | Gib die Jacke an der Garderobe ab. | Здай куртку в гардероб. | e_end
+zuschauer | der Zuschauer | die Zuschauer | глядач | Die Zuschauer lachen. | Глядачі сміються. | z
+probe | die Probe | die Proben | репетиція | Die Probe dauert drei Stunden. | Репетиція триває три години. | e_end
+
+## home_safety | Безпека вдома | B1 | 10
+rauchmelder | der Rauchmelder | die Rauchmelder | датчик диму | Der Rauchmelder piept. | Датчик диму пищить. | au_eu
+feuerloescher | der Feuerlöscher | die Feuerlöscher | вогнегасник | Wo ist der Feuerlöscher? | Де вогнегасник? | oe
+notausgang | der Notausgang | die Notausgänge | запасний вихід | Der Notausgang ist dort. | Запасний вихід там. | ng
+erstehilfe | der Erste-Hilfe-Kasten | die Erste-Hilfe-Kästen | аптечка | Im Auto ist ein Erste-Hilfe-Kasten. | В авто є аптечка. | h
+brandgefahr | die Brandgefahr | - | небезпека пожежі | Achtung, Brandgefahr! | Увага, небезпека пожежі! | -
+alarmanlage | die Alarmanlage | die Alarmanlagen | сигналізація | Die Alarmanlage ist an. | Сигналізація увімкнена. | e_end
+kurzschluss | der Kurzschluss | die Kurzschlüsse | коротке замикання | Es gab einen Kurzschluss. | Сталося коротке замикання. | ss
+
+## rumours | Чутки | B1 | 10
+klatsch | der Klatsch | - | плітки | Ich mag keinen Klatsch. | Я не люблю пліток. | sch
+geheimnis | das Geheimnis | die Geheimnisse | таємниця | Kannst du ein Geheimnis behalten? | Можеш зберегти таємницю? | ei
+angeblich | angeblich | - | нібито | Er ist angeblich krank. | Він нібито хворий. | ich
+verbreiten | verbreiten | - | поширювати | Man soll keine Gerüchte verbreiten. | Не варто поширювати чутки. | ei
+luege | die Lüge | die Lügen | брехня | Das ist eine Lüge! | Це брехня! | ue
+weitererzaehlen | weitererzählen | - | переказувати іншим | Du darfst das nicht weitererzählen. | Ти не маєш нікому це переказувати. | ae
+wahrheit | die Wahrheit | - | правда | Sag mir die Wahrheit. | Скажи мені правду. | h
+
+## exams | Іспити | B1 | 10
+klausur | die Klausur | die Klausuren | письмова контрольна | Morgen schreiben wir eine Klausur. | Завтра пишемо контрольну. | au_eu
+muendlich | mündlich | - | усний | Die mündliche Prüfung ist leicht. | Усний іспит легкий. | ue
+schriftlich | schriftlich | - | письмовий | Der schriftliche Teil dauert zwei Stunden. | Письмова частина триває дві години. | sch
+spicken | spicken | - | списувати | Man darf nicht spicken. | Списувати не можна. | sp
+pruefungsangst | die Prüfungsangst | - | страх перед іспитом | Sie hat große Prüfungsangst. | Вона дуже боїться іспитів. | ue
+aufsicht | die Aufsicht | - | нагляд | Die Lehrerin hat die Aufsicht. | Учителька наглядає. | au_eu
+bestanden | bestanden | - | складений (іспит) | Ich habe die Prüfung bestanden! | Я склав іспит! | sp
+
+## it_printer | IT: принтер | B1 | 10
+druckerpatrone | die Druckerpatrone | die Druckerpatronen | картридж | Die Druckerpatrone ist leer. | Картридж порожній. | e_end
+toner | der Toner | - | тонер | Wir brauchen neuen Toner. | Нам потрібен новий тонер. | er
+papierstau | der Papierstau | die Papierstaus | застрягання паперу | Der Drucker hat einen Papierstau. | У принтері застряг папір. | au_eu
+scannen | scannen | - | сканувати | Kannst du das Dokument scannen? | Можеш відсканувати документ? | -
+ausdruck | der Ausdruck | die Ausdrucke | роздруківка | Ich brauche einen Ausdruck. | Мені потрібна роздруківка. | au_eu
+doppelseitig | doppelseitig | - | двосторонній | Bitte doppelseitig drucken. | Будь ласка, друкуй з двох сторін. | ich
+druckauftrag | der Druckauftrag | die Druckaufträge | завдання друку | Der Druckauftrag wurde abgebrochen. | Завдання друку скасовано. | au_eu
+
+## it_chat | IT: чат | B1 | 10
+chat | der Chat | die Chats | чат | Schreib es in den Chat. | Напиши це в чат. | -
+gruppenchat | der Gruppenchat | die Gruppenchats | груповий чат | Der Gruppenchat ist sehr aktiv. | Груповий чат дуже активний. | -
+sprachnachricht | die Sprachnachricht | die Sprachnachrichten | голосове повідомлення | Ich schicke dir eine Sprachnachricht. | Я надішлю тобі голосове. | ach
+tippen | tippen | - | набирати текст | Ich kann sehr schnell tippen. | Я вмію дуже швидко набирати текст. | -
+online | online | - | онлайн | Bist du gerade online? | Ти зараз онлайн? | -
+offline | offline | - | офлайн | Die App funktioniert offline. | Застосунок працює офлайн. | -
+lesebestaetigung | die Lesebestätigung | die Lesebestätigungen | позначка «прочитано» | Ich habe die Lesebestätigung ausgeschaltet. | Я вимкнув позначку «прочитано». | ae
+
+## ai_limits | ШІ: обмеження | B1 | 10
+halluzinieren | halluzinieren | - | галюцинувати (вигадувати) | Ein Sprachmodell kann halluzinieren. | Мовна модель може вигадувати. | ie
+wissensstand | der Wissensstand | - | стан знань | Der Wissensstand ist von letztem Jahr. | Знання моделі — станом на минулий рік. | sp
+einschraenkung | die Einschränkung | die Einschränkungen | обмеження | Das Modell hat einige Einschränkungen. | Модель має деякі обмеження. | ae
+vorsicht | die Vorsicht | - | обережність | Bei Zahlen ist Vorsicht nötig. | З числами потрібна обережність. | ich
+voreingenommenheit | die Voreingenommenheit | - | упередженість | Voreingenommenheit ist ein Problem. | Упередженість — це проблема. | ei
+fehlerhaft | fehlerhaft | - | помилковий | Die Antwort war fehlerhaft. | Відповідь була помилкова. | h
+nachpruefen | nachprüfen | - | перевіряти (ще раз) | Du solltest die Fakten nachprüfen. | Тобі варто перевірити факти. | ue
+
+## docs_errors | Документація: помилки | B1 | 10
+ursache | die Ursache | die Ursachen | причина | Was ist die Ursache des Fehlers? | Яка причина помилки? | ach
+absturz | der Absturz | die Abstürze | збій, аварійне завершення | Nach dem Update gab es einen Absturz. | Після оновлення стався збій. | z
+workaround | der Workaround | die Workarounds | обхідний шлях | Es gibt einen Workaround. | Є обхідний шлях. | w
+bekannt | bekannt | - | відомий | Das Problem ist bekannt. | Проблема відома. | -
+problembehandlung | die Problembehandlung | - | усунення проблем | Lies den Abschnitt Problembehandlung. | Прочитай розділ про усунення проблем. | ng
+fehlercode | der Fehlercode | die Fehlercodes | код помилки | Notiere den Fehlercode. | Запиши код помилки. | h
+logdatei | die Logdatei | die Logdateien | файл журналу | Schau in die Logdatei. | Подивися у файл журналу. | ei

@@ -1,0 +1,145 @@
+# B1 частина 5.
+
+## contest | Змагання | B1 | 5
+wettbewerb | der Wettbewerb | die Wettbewerbe | конкурс, змагання | Sie hat den Wettbewerb gewonnen. | Вона виграла конкурс. | w
+turnier | das Turnier | die Turniere | турнір | Das Turnier beginnt am Samstag. | Турнір починається в суботу. | ie
+gegner | der Gegner | die Gegner | суперник | Der Gegner ist sehr stark. | Суперник дуже сильний. | er
+fan | der Fan | die Fans | уболівальник | Die Fans singen im Stadion. | Уболівальники співають на стадіоні. | -
+sieg | der Sieg | die Siege | перемога | Das war ein wichtiger Sieg. | Це була важлива перемога. | ie
+niederlage | die Niederlage | die Niederlagen | поразка | Nach der Niederlage sind alle traurig. | Після поразки всі сумні. | ie
+medaille | die Medaille | die Medaillen | медаль | Er hat eine goldene Medaille. | У нього золота медаль. | -
+
+## fault | Хто винен | B1 | 5
+schuld | die Schuld | - | провина | Das ist nicht meine Schuld. | Це не моя провина. | sch
+beschuldigen | beschuldigen | - | звинувачувати | Er will mich beschuldigen. | Він хоче мене звинуватити. | sch
+ausrede | die Ausrede | die Ausreden | відмовка | Das ist nur eine Ausrede. | Це лише відмовка. | au_eu
+missverstehen | missverstehen | - | неправильно зрозуміти | Bitte missverstehen Sie mich nicht. | Будь ласка, не зрозумійте мене неправильно. | sp
+absichtlich | absichtlich | - | навмисно | Das hat er absichtlich gemacht. | Він зробив це навмисно. | ich
+aus_versehen | aus Versehen | - | випадково, ненавмисно | Ich habe die Tasse aus Versehen zerbrochen. | Я ненавмисно розбив чашку. | v
+vermasseln | vermasseln | - | зіпсувати, провалити | Ich will die Prüfung nicht vermasseln. | Я не хочу провалити іспит. | v
+
+## ing_verbs | Дієслово + zu + інфінітив | B1 | 5
+vermeiden | vermeiden | - | уникати | Ich versuche, Zucker zu vermeiden. | Я намагаюся уникати цукру. | v
+versuchen | versuchen | - | намагатися | Ich versuche, früh aufzustehen. | Я намагаюся рано вставати. | v
+ueberlegen | überlegen | - | обмірковувати | Ich überlege, ein Auto zu kaufen. | Я думаю купити машину. | ue
+nicht_ausstehen | nicht ausstehen können | - | терпіти не могти | Ich kann Lärm nicht ausstehen. | Я терпіти не можу шуму. | sp
+lust_haben | Lust haben | - | мати бажання | Ich habe Lust, ins Kino zu gehen. | Мені хочеться піти в кіно. | -
+vergessen_zu | es vergessen | - | забувати (щось зробити) | Ich habe es vergessen, dich anzurufen. | Я забув тобі подзвонити. | v
+anfangen | anfangen | - | починати | Wann wollen wir anfangen? | Коли почнемо? | -
+
+## generations | Покоління | B1 | 5
+verwandte | der Verwandte | die Verwandten | родич | Alle Verwandten kommen zu Weihnachten. | Усі родичі приїжджають на Різдво. | v
+generation | die Generation | die Generationen | покоління | Drei Generationen wohnen in einem Haus. | Три покоління живуть в одному будинку. | -
+erziehen | erziehen | - | виховувати | Es ist nicht leicht, Kinder zu erziehen. | Виховувати дітей нелегко. | ie
+adoptieren | adoptieren | - | усиновлювати | Sie wollen ein Kind adoptieren. | Вони хочуть усиновити дитину. | ie
+scheidung | die Scheidung | die Scheidungen | розлучення | Nach der Scheidung zog sie um. | Після розлучення вона переїхала. | sch
+zwillinge | die Zwillinge | - | близнюки | Meine Schwester hat Zwillinge. | У моєї сестри близнюки. | z
+vorfahren | die Vorfahren | - | предки | Meine Vorfahren kamen aus Polen. | Мої предки були з Польщі. | v
+
+## choices | Вибір і рішення | B1 | 5
+wahl | die Wahl | die Wahlen | вибір; вибори | Du hast die Wahl. | Вибір за тобою. | h
+vorteil | der Vorteil | die Vorteile | перевага | Das hat viele Vorteile. | Це має багато переваг. | v
+nachteil | der Nachteil | die Nachteile | недолік | Was ist der Nachteil? | У чому недолік? | ach
+risiko | das Risiko | die Risiken | ризик | Das Risiko ist zu groß. | Ризик завеликий. | -
+vor_und_nachteile | die Vor- und Nachteile | - | плюси й мінуси | Wir sprechen über die Vor- und Nachteile. | Ми говоримо про плюси й мінуси. | v
+zoegern | zögern | - | вагатися | Zögere nicht, frag einfach! | Не вагайся, просто запитай! | oe
+entscheidung | die Entscheidung | die Entscheidungen | рішення | Das ist eine schwere Entscheidung. | Це важке рішення. | ng
+
+## energy | Світло і тепло вдома | B1 | 5
+strom | der Strom | - | електрика | Der Strom ist wieder da. | Світло знову є. | sp
+zaehler | der Zähler | die Zähler | лічильник | Ich lese den Zähler ab. | Я знімаю показання лічильника. | ae
+solaranlage | die Solaranlage | die Solaranlagen | сонячна електростанція | Wir haben eine Solaranlage auf dem Dach. | У нас на даху сонячна електростанція. | s
+daemmung | die Dämmung | - | утеплення | Die Dämmung spart Energie. | Утеплення заощаджує енергію. | ae
+thermostat | das Thermostat | die Thermostate | термостат | Stell das Thermostat auf zwanzig Grad. | Постав термостат на двадцять градусів. | -
+generator | der Generator | die Generatoren | генератор | Bei Stromausfall läuft der Generator. | Під час відключення працює генератор. | -
+powerbank | die Powerbank | die Powerbanks | павербанк | Meine Powerbank ist voll geladen. | Мій павербанк повністю заряджений. | -
+
+## inventions | Винаходи | B1 | 5
+erfinden | erfinden | - | винаходити | Wer hat das Telefon erfunden? | Хто винайшов телефон? | -
+erfindung | die Erfindung | die Erfindungen | винахід | Das Rad ist eine alte Erfindung. | Колесо — давній винахід. | ng
+erfinder | der Erfinder | die Erfinder | винахідник | Der Erfinder war sehr jung. | Винахідник був дуже молодий. | er
+entdecken | entdecken | - | відкривати (щось нове) | Wir wollen neue Länder entdecken. | Ми хочемо відкривати нові країни. | -
+herstellen | herstellen | - | виробляти | Die Firma stellt Autos her. | Фірма виробляє машини. | h_start
+entwerfen | entwerfen | - | проєктувати | Sie entwirft Kleider. | Вона створює дизайн суконь. | v
+veroeffentlichen | veröffentlichen | - | публікувати | Er will ein Buch veröffentlichen. | Він хоче видати книжку. | oe
+
+## traditions | Свята й традиції | B1 | 5
+tradition | die Tradition | die Traditionen | традиція | Das ist eine alte Tradition. | Це давня традиція. | -
+brauch | der Brauch | die Bräuche | звичай | Das ist ein alter Brauch. | Це давній звичай. | au_eu
+umzug_fest | der Festumzug | die Festumzüge | парад, хода | Der Festumzug geht durch die Stadt. | Святкова хода йде містом. | z
+laterne | die Laterne | die Laternen | ліхтарик | Die Kinder gehen mit Laternen. | Діти ходять з ліхтариками. | e_end
+feiertag | der Feiertag | die Feiertage | святковий день | Morgen ist ein Feiertag. | Завтра свято. | ei
+aberglaube | der Aberglaube | - | забобон | Das ist nur ein Aberglaube. | Це лише забобон. | au_eu
+karneval | der Karneval | - | карнавал | Im Februar ist in Köln Karneval. | У лютому в Кельні карнавал. | v
+
+## injuries | Травми | B1 | 5
+verstauchen | verstauchen | - | розтягнути (зв'язку) | Ich habe mir den Fuß verstaucht. | Я розтягнув ногу. | au_eu
+geschwollen | geschwollen | - | набряклий | Mein Knie ist geschwollen. | У мене набрякло коліно. | sch
+schmerzhaft | schmerzhaft | - | болісний | Die Verletzung ist schmerzhaft. | Травма болісна. | z
+kratzer | der Kratzer | die Kratzer | подряпина | Es ist nur ein Kratzer. | Це лише подряпина. | z
+kruecken | die Krücken | - | милиці | Er läuft an Krücken. | Він ходить на милицях. | ue
+roentgen | das Röntgenbild | die Röntgenbilder | рентгенівський знімок | Der Arzt schaut das Röntgenbild an. | Лікар дивиться на рентгенівський знімок. | oe
+naehen_wunde | die Wunde nähen | - | зашити рану | Der Arzt muss die Wunde nähen. | Лікар мусить зашити рану. | ae
+
+## paperwork | Довідки й документи | B1 | 5
+bescheinigung | die Bescheinigung | die Bescheinigungen | довідка | Ich brauche eine Bescheinigung vom Arzt. | Мені потрібна довідка від лікаря. | ng
+ausfuellen | ausfüllen | - | заповнювати | Bitte füllen Sie das aus. | Заповніть це, будь ласка. | ue
+aufenthaltstitel | der Aufenthaltstitel | die Aufenthaltstitel | дозвіл на проживання | Mein Aufenthaltstitel ist zwei Jahre gültig. | Мій дозвіл на проживання дійсний два роки. | au_eu
+behoerde | die Behörde | die Behörden | установа, відомство | Ich muss zur Behörde. | Мені треба в установу. | oe
+ablehnen_amt | der Ablehnungsbescheid | - | відмова (офіційна) | Ich habe einen Ablehnungsbescheid bekommen. | Я отримав офіційну відмову. | ei
+kopie | die Kopie | die Kopien | копія | Bringen Sie eine Kopie mit. | Принесіть копію. | ie
+meldebescheinigung | die Meldebescheinigung | die Meldebescheinigungen | довідка про реєстрацію | Für das Konto brauche ich eine Meldebescheinigung. | Для рахунку мені потрібна довідка про реєстрацію. | ng
+
+## friendship | Дружба | B1 | 5
+sich_verlassen | sich verlassen auf | - | покладатися на | Man kann sich auf ihn verlassen. | На нього можна покластися. | v
+verstehen_sich | sich gut verstehen | - | добре ладнати | Die beiden verstehen sich gut. | Вони обоє добре ладнають. | sp
+in_kontakt | in Kontakt bleiben | - | підтримувати зв'язок | Lass uns in Kontakt bleiben! | Давай підтримувати зв'язок! | -
+enger_freund | der enge Freund | die engen Freunde | близький друг | Er ist mein enger Freund. | Він мій близький друг. | ng
+freundschaft | die Freundschaft | die Freundschaften | дружба | Unsere Freundschaft ist sehr wichtig. | Наша дружба дуже важлива. | eu
+bekannte | der Bekannte | die Bekannten | знайомий | Er ist nur ein Bekannter. | Він лише знайомий. | -
+abhaengen | abhängen | - | тусуватися | Wir wollen am Wochenende abhängen. | Ми хочемо потусуватися на вихідних. | ae
+
+## travel5 | Проблеми в дорозі | B1 | 5
+umsteigeverbindung | die Umsteigeverbindung | die Umsteigeverbindungen | маршрут із пересадкою | Die Umsteigeverbindung ist sehr knapp. | Пересадка дуже щільна. | ng
+ueberbucht | überbucht | - | перепроданий (рейс) | Der Flug ist überbucht. | На рейс продано забагато квитків. | ue
+gestrandet | gestrandet | - | застряглий (у дорозі) | Wir sind am Flughafen gestrandet. | Ми застрягли в аеропорту. | sp
+gepaeckausgabe | die Gepäckausgabe | - | видача багажу | Wir warten an der Gepäckausgabe. | Ми чекаємо біля видачі багажу. | ae
+fundbuero | das Fundbüro | die Fundbüros | бюро знахідок | Frag im Fundbüro nach. | Запитай у бюро знахідок. | ue
+zwischenstopp | der Zwischenstopp | die Zwischenstopps | проміжна зупинка | Wir haben einen Zwischenstopp in Wien. | У нас проміжна зупинка у Відні. | sp
+check_in_schalter | der Check-in-Schalter | die Check-in-Schalter | стійка реєстрації | Der Check-in-Schalter ist geschlossen. | Стійка реєстрації зачинена. | sch
+
+## it_hardware | IT: залізо комп'ютера | B1 | 5
+prozessor | der Prozessor | die Prozessoren | процесор | Der Prozessor ist sehr schnell. | Процесор дуже швидкий. | -
+grafikkarte | die Grafikkarte | die Grafikkarten | відеокарта | Ich brauche eine neue Grafikkarte. | Мені потрібна нова відеокарта. | -
+hauptplatine | die Hauptplatine | die Hauptplatinen | материнська плата | Die Hauptplatine ist kaputt. | Материнська плата зламалася. | au_eu
+ueberhitzen | überhitzen | - | перегріватися | Der Laptop überhitzt. | Ноутбук перегрівається. | ue
+aufruesten | aufrüsten | - | модернізувати | Ich will meinen PC aufrüsten. | Я хочу модернізувати свій ПК. | ue
+luefter | der Lüfter | die Lüfter | вентилятор | Der Lüfter ist sehr laut. | Вентилятор дуже гучний. | ue
+netzteil | das Netzteil | die Netzteile | блок живлення | Das Netzteil ist zu schwach. | Блок живлення заслабкий. | ei
+
+## it_terminal | IT: термінал і команди | B1 | 5
+verzeichnis | das Verzeichnis | die Verzeichnisse | каталог | Wechsle in das Verzeichnis. | Перейди в каталог. | v
+eingabe | die Eingabe | die Eingaben | введення | Die Eingabe ist falsch. | Введення неправильне. | ei
+dateiendung | die Dateiendung | die Dateiendungen | розширення файлу | Die Dateiendung ist .txt. | Розширення файлу — .txt. | ng
+umgebungsvariable | die Umgebungsvariable | die Umgebungsvariablen | змінна середовища | Setz die Umgebungsvariable. | Встанови змінну середовища. | ng
+rueckgabewert | der Rückgabewert | die Rückgabewerte | код повернення | Der Rückgabewert ist null. | Код повернення — нуль. | ue
+eingabeaufforderung | die Eingabeaufforderung | - | командний рядок Windows | Öffne die Eingabeaufforderung. | Відкрий командний рядок. | ng
+adminrechte | die Adminrechte | - | права адміністратора | Dafür brauchst du Adminrechte. | Для цього потрібні права адміністратора. | ich
+
+## ai_local | ШІ на своєму комп'ютері | B1 | 5
+lokales_modell | das lokale Modell | die lokalen Modelle | локальна модель | Das lokale Modell läuft ohne Internet. | Локальна модель працює без інтернету. | short
+lokal | lokal | - | локально | Ich lasse das Modell lokal laufen. | Я запускаю модель локально. | long
+gpu | die GPU | die GPUs | відеопроцесор (GPU) | Die GPU macht alles schneller. | GPU робить усе швидшим. | -
+quantisierung | die Quantisierung | - | квантизація | Durch Quantisierung wird das Modell kleiner. | Завдяки квантизації модель менша. | ng
+kontextfenster | das Kontextfenster | die Kontextfenster | контекстне вікно | Das Kontextfenster ist groß. | Контекстне вікно велике. | er
+leichtgewichtig | leichtgewichtig | - | легкий (невимогливий) | Das Modell ist leichtgewichtig. | Модель легка. | ich
+grafikspeicher | der Grafikspeicher | - | відеопам'ять | Ich habe acht Gigabyte Grafikspeicher. | У мене вісім гігабайт відеопам'яті. | sp
+
+## docs_faq | Документація: FAQ і вимоги | B1 | 5
+haeufige_fragen | die häufigen Fragen | - | часті запитання | Lies zuerst die häufigen Fragen. | Спочатку прочитай часті запитання. | ae
+bekanntes_problem | das bekannte Problem | die bekannten Probleme | відома проблема | Das ist ein bekanntes Problem. | Це відома проблема. | long
+versionshinweise | die Versionshinweise | - | примітки до випуску | Die Versionshinweise sind auf Englisch. | Примітки до випуску англійською. | v
+kompatibilitaet | die Kompatibilität | - | сумісність | Prüf die Kompatibilität mit Windows. | Перевір сумісність із Windows. | ae
+unterstuetzt | unterstützt | - | підтримується | Linux wird auch unterstützt. | Linux теж підтримується. | ue
+mindestens | mindestens | - | щонайменше | Du brauchst mindestens acht Gigabyte. | Тобі потрібно щонайменше вісім гігабайт. | -
+empfohlen | empfohlen | - | рекомендований | Sechzehn Gigabyte sind empfohlen. | Рекомендовано шістнадцять гігабайт. | pf

@@ -1,0 +1,380 @@
+# Речення й діалоги B1 (частини 1–14). Формат як у phrases_a1_2_5.txt.
+
+## ds3a_past | Як це було раніше | Präteritum і думки | 1 | S | perfect,opinion,character
+- Als Kind war ich sehr schüchtern. | У дитинстві я був дуже сором'язливим.
+- Damals hatte ich nur wenige Freunde. | Тоді в мене було лише кілька друзів.
+- Ich konnte noch nicht gut schwimmen. | Я ще не вмів добре плавати.
+- Meiner Meinung nach war das eine schöne Zeit. | На мою думку, це був гарний час.
+- Heute bin ich viel selbstbewusster. | Сьогодні я набагато впевненіший.
+- Ich finde, man sollte immer ehrlich sein. | Я вважаю, що завжди треба бути чесним.
+## ds3a_money | Гроші й навчання | Гроші, навчання і зв'язки | 1 | S | money,education,linkers2
+- Obwohl ich wenig verdiene, spare ich jeden Monat. | Хоча я мало заробляю, щомісяця заощаджую.
+- Ich zahle lieber mit Karte als mit Bargeld. | Я краще плачу карткою, ніж готівкою.
+- Deshalb mache ich jetzt eine Ausbildung. | Тому я зараз навчаюся професії.
+- Am Ende bekomme ich ein Zertifikat. | Наприкінці я отримаю сертифікат.
+- Trotzdem habe ich noch Zeit für meine Familie. | Попри це в мене ще є час на родину.
+## dd3a_flat | Нова квартира | Розмова з домовласником | 1 | D | home2,money,opinion
+P Guten Tag! Sie interessieren sich für die Wohnung? | Добрий день! Вас цікавить квартира?
+- Ja, wie hoch sind die Nebenkosten? | Так, які комунальні платежі?
+P Ungefähr zweihundert Euro im Monat, mit Heizung. | Приблизно двісті євро на місяць, з опаленням.
+- Und wie hoch ist die Kaution? | А яка застава?
+P Drei Monatsmieten. Der Mietvertrag ist unbefristet. | Три місячні оплати. Договір безстроковий.
+- Gut, ich überlege es mir und rufe Sie morgen an. | Добре, я подумаю і зателефоную вам завтра.
+## dd3a_server | Сервер не працює | IT на роботі | 1 | D | it_systems,work3,it_dev
+P Hallo, der Server antwortet nicht mehr. | Привіт, сервер більше не відповідає.
+- Hast du schon die Datenbank getestet? | Ти вже перевірив базу даних?
+P Ja, aber ich habe keinen Zugriff. | Так, але в мене немає доступу.
+- Dann frage ich den Entwickler im Team. | Тоді я спитаю розробника в команді.
+P Danke! Wir müssen den Bericht bis zwölf fertig haben. | Дякую! Нам треба закінчити звіт до дванадцятої.
+- Kein Problem, ich kümmere mich sofort darum. | Без проблем, я зараз же цим займуся.
+
+## ds3b_plans | Мої плани | Плани, спорт і житло | 2 | S | plans2,fitness,housing
+- Ich habe vor, nächstes Jahr umzuziehen. | Я планую наступного року переїхати.
+- Hoffentlich finde ich bald eine möblierte Wohnung. | Сподіваюся, я скоро знайду мебльовану квартиру.
+- Jeden Morgen dehne ich mich zehn Minuten. | Щоранку я роблю розтяжку десять хвилин.
+- Ich gehe dreimal pro Woche in die Turnhalle. | Я ходжу в спортзал тричі на тиждень.
+- Mein Ziel ist, fünf Kilo abzunehmen. | Моя мета — схуднути на п'ять кілограмів.
+## ds3b_modal | Що можна і що треба | Модальні дієслова і переказ | 2 | S | modals,reported,feelings3
+- Hier darf man nicht rauchen. | Тут не можна палити.
+- Du musst morgen nicht so früh aufstehen. | Тобі не треба завтра так рано вставати.
+- Sie sagt, dass sie heute keine Zeit hat. | Вона каже, що сьогодні не має часу.
+- Er behauptet, er hat nichts gewusst. | Він стверджує, що нічого не знав.
+- Ich bin ein bisschen frustriert, aber gespannt. | Я трохи розчарований, але заінтригований.
+## dd3b_return | Повернення товару | Скарга в магазині | 2 | D | shopping2,services,feelings3
+- Guten Tag, ich möchte diesen Mixer umtauschen. | Добрий день, я хочу обміняти цей блендер.
+P Was ist denn das Problem? | А в чому проблема?
+- Er ist defekt. Er funktioniert seit gestern nicht mehr. | Він несправний. Від учора не працює.
+P Haben Sie den Kassenzettel dabei? | Чек у вас із собою?
+- Ja, hier. Das Gerät hat noch Garantie. | Так, ось. На пристрій ще є гарантія.
+P Dann bekommen Sie das Geld zurück. | Тоді ви отримаєте гроші назад.
+## dd3b_api | Нова функція | Проєкт і API | 2 | D | project,it_tools,docs_api
+P Wie ist der Fortschritt beim Projekt? | Як просувається проєкт?
+- Gut. Die neue Schnittstelle ist fast fertig. | Добре. Новий інтерфейс майже готовий.
+P Ist der Parameter optional? | Цей параметр необов'язковий?
+- Ja, der Standardwert ist null. | Так, значення за замовчуванням — нуль.
+P Super. Dann schreibe bitte noch die Dokumentation. | Чудово. Тоді напиши, будь ласка, ще документацію.
+- Mache ich. Den Meilenstein schaffen wir bis Freitag. | Зроблю. Етап ми встигнемо до п'ятниці.
+
+## ds3c_road | На дорозі | Водіння і погода | 3 | S | driving,weather3,moving
+- Wegen der Hitzewelle fahren wir früh am Morgen. | Через спеку ми їдемо рано-вранці.
+- Auf der Autobahn darf man hier schnell fahren. | На автобані тут можна їхати швидко.
+- Vergiss nicht den Sicherheitsgurt! | Не забудь пасок безпеки!
+- Der Transporter ist voll mit Kartons. | Фургон повний коробок.
+- Früher bin ich nie so weit gefahren. | Раніше я ніколи так далеко не їздив.
+## ds3c_series | Серіал увечері | Серіали та їжа | 3 | S | series,flavour,used_to
+- Die neue Folge ist unglaublich spannend. | Нова серія неймовірно захоплива.
+- Ich schaue Serien immer mit Untertiteln. | Я завжди дивлюся серіали з субтитрами.
+- Dazu esse ich knusprige Chips. | До цього я їм хрусткі чипси.
+- Früher habe ich nur Nachrichten geschaut. | Раніше я дивився лише новини.
+- Heutzutage gibt es zu viele Serien. | Сьогодні забагато серіалів.
+## dd3c_job | Співбесіда | Пошук роботи | 3 | D | jobhunt,character2,it_web2
+P Erzählen Sie etwas über Ihren Lebenslauf. | Розкажіть щось про своє резюме.
+- Ich habe drei Jahre als Webentwickler gearbeitet. | Я три роки працював веб-розробником.
+P Was ist Ihre größte Stärke? | Яка ваша найбільша сильна сторона?
+- Ich bin hilfsbereit und arbeite gern im Team. | Я охоче допомагаю і люблю працювати в команді.
+P Möchten Sie Vollzeit oder Teilzeit arbeiten? | Ви хочете працювати повний чи неповний день?
+- Am liebsten Vollzeit, gern auch im Homeoffice. | Найкраще повний день, охоче й віддалено.
+## dd3c_debug | Знайти помилку | Налагодження з ШІ | 3 | D | it_debug,ai_check,docs_guide
+- Das Programm stürzt immer an derselben Stelle ab. | Програма завжди падає в тому самому місці.
+P Kannst du den Fehler reproduzieren? | Ти можеш відтворити помилку?
+- Ja. Die KI hat mir eine Lösung vorgeschlagen. | Так. ШІ запропонував мені рішення.
+P Vorsicht, die Antwort kann veraltet sein. | Обережно, відповідь може бути застарілою.
+- Stimmt. Ich prüfe es lieber im Leitfaden. | Правда. Я краще перевірю в посібнику.
+P Gute Idee. Setz einen Haltepunkt und teste noch mal. | Гарна ідея. Постав точку зупинки і перевір ще раз.
+
+## ds3d_wedding | Весілля | Весілля і сад | 4 | S | wedding,garden,talk2
+- Meine Schwester ist seit Mai verlobt. | Моя сестра заручена з травня.
+- Die Hochzeit feiern wir im Garten. | Весілля ми святкуємо в саду.
+- Der Bräutigam hält eine lustige Rede. | Наречений виголошує смішну промову.
+- Die Gäste flüstern und lachen. | Гості перешіптуються і сміються.
+- Danach fahren die beiden in die Flitterwochen. | Потім вони обоє їдуть у медовий місяць.
+## ds3d_help | Допомога людям | Благодійність і стихії | 4 | S | charity,disasters,sequence
+- Nach dem Hochwasser brauchten viele Familien Hilfe. | Після повені багатьом родинам була потрібна допомога.
+- Zuerst haben wir Kleidung gesammelt. | Спочатку ми збирали одяг.
+- Danach haben wir Geld gespendet. | Потім ми пожертвували гроші.
+- Viele Freiwillige haben am Wochenende geholfen. | Багато волонтерів допомагали на вихідних.
+- Schließlich war alles wieder sauber. | Зрештою все знову було чистим.
+## dd3d_doctor | Запис до лікаря | Прийом у лікаря | 4 | D | appointments,sleep,crime
+P Praxis Doktor Weber, guten Morgen. | Практика доктора Вебера, доброго ранку.
+- Guten Morgen, ich brauche dringend einen Termin. | Доброго ранку, мені терміново потрібен запис.
+P Was haben Sie denn für Beschwerden? | А на що ви скаржитеся?
+- Ich leide seit Wochen an Schlaflosigkeit. | Я вже кілька тижнів страждаю на безсоння.
+P Heute sind wir leider ausgebucht. Morgen um neun? | Сьогодні, на жаль, усе зайнято. Завтра о дев'ятій?
+- Ja, das passt. Vielen Dank! | Так, підходить. Щиро дякую!
+## dd3d_git | Робота з git | Git і запити до ШІ | 4 | D | it_git,ai_prompt,docs_setup
+P Hast du deine Änderungen schon committet? | Ти вже закомітив свої зміни?
+- Ja, aber es gibt einen Konflikt im Zweig. | Так, але в гілці є конфлікт.
+P Dann frag die KI nach einer Lösung. Schritt für Schritt. | Тоді попроси ШІ про рішення. Крок за кроком.
+- Gute Idee. Ich gebe ihr mehr Kontext. | Гарна ідея. Я дам йому більше контексту.
+P Und danach machst du einen Pull-Request. | А потім зробиш пул-реквест.
+- Klar. Die Einrichtung steht in der README. | Звісно. Налаштування описане в README.
+
+## ds3e_energy | Енергія вдома | Енергія та винаходи | 5 | S | energy,inventions,traditions
+- Wir haben eine Solaranlage auf dem Dach. | У нас на даху сонячна електростанція.
+- Seitdem ist die Stromrechnung viel niedriger. | Відтоді рахунок за світло набагато менший.
+- Wer hat eigentlich die Glühbirne erfunden? | А хто, власне, винайшов лампочку?
+- Im Winter feiern wir viele alte Traditionen. | Взимку ми святкуємо багато давніх традицій.
+- Zum Karneval tragen alle lustige Kostüme. | На карнавал усі вдягають смішні костюми.
+## ds3e_office | Ходіння по установах | Документи і дружба | 5 | S | paperwork,friendship,injuries
+- Ich muss zur Behörde und ein Formular ausfüllen. | Мені треба в установу заповнити форму.
+- Ohne Meldebescheinigung geht leider nichts. | Без довідки про реєстрацію, на жаль, нічого не вийде.
+- Meine Freundin begleitet mich, auf sie kann ich mich verlassen. | Моя подруга йде зі мною, на неї я можу покластися.
+- Wir verstehen uns seit Jahren sehr gut. | Ми вже багато років добре ладнаємо.
+- Danach gehen wir zusammen einen Kaffee trinken. | Потім ми разом ідемо на каву.
+## dd3e_airport | Пропущений рейс | В аеропорту | 5 | D | travel5,friendship,ai_local
+- Entschuldigung, ich habe meinen Anschlussflug verpasst. | Перепрошую, я пропустив свій пересадковий рейс.
+P Zeigen Sie mir bitte Ihre Bordkarte. | Покажіть, будь ласка, ваш посадковий талон.
+- Hier. Gibt es heute noch einen Flug nach Wien? | Ось. Чи є сьогодні ще рейс до Відня?
+P Ja, um achtzehn Uhr, mit einem Zwischenstopp in München. | Так, о вісімнадцятій, з пересадкою в Мюнхені.
+- Und mein Koffer? | А моя валіза?
+P Der Koffer kommt direkt nach Wien. | Валіза полетить одразу до Відня.
+## dd3e_pc | Новий комп'ютер | Залізо і локальний ШІ | 5 | D | it_hardware,ai_local,docs_faq
+P Mein Laptop überhitzt ständig. | Мій ноутбук постійно перегрівається.
+- Vielleicht ist der Lüfter kaputt. | Можливо, зламався вентилятор.
+P Ich möchte auch ein lokales Modell ausprobieren. | Я ще хочу спробувати локальну модель.
+- Dafür brauchst du eine starke Grafikkarte. | Для цього тобі потрібна потужна відеокарта.
+P Wie viel Grafikspeicher ist mindestens nötig? | Скільки відеопам'яті потрібно щонайменше?
+- Schau in die häufigen Fragen, da steht alles. | Подивися в часті запитання, там усе написано.
+
+## ds3f_history | Історія і фото | Історія та фотографії | 6 | S | history,photos,body_lang
+- Im Mittelalter lebte der König in dieser Burg. | У середньовіччі в цьому замку жив король.
+- Nach dem Krieg kam endlich der Frieden. | Після війни нарешті настав мир.
+- Ich fotografiere gern alte Gebäude. | Я люблю фотографувати старі будівлі.
+- Auf diesem Foto lächelt meine Oma. | На цьому фото моя бабуся усміхається.
+- Im Hintergrund sieht man die Berge. | На задньому плані видно гори.
+## ds3f_wish | Якби я міг | Konjunktiv II і обіцянки | 6 | S | if_would,promises,diet
+- Wenn ich mehr Zeit hätte, würde ich jeden Tag wandern. | Якби я мав більше часу, я б щодня ходив у походи.
+- An deiner Stelle würde ich weniger Zucker essen. | На твоєму місці я б їв менше цукру.
+- Es wäre schön, wenn du mitkommen könntest. | Було б чудово, якби ти міг піти з нами.
+- Ich verspreche dir, ich halte mein Wort. | Обіцяю тобі, я дотримаю слова.
+- Ich will dich nicht enttäuschen. | Я не хочу тебе розчарувати.
+## dd3f_neighbour | Сусіди | Розмова із сусідкою | 6 | D | neighbours,pet_care,promises
+P Hallo! Könnten Sie morgen ein Paket für mich annehmen? | Привіт! Ви не могли б завтра прийняти для мене посилку?
+- Klar, kein Problem. Ich bin den ganzen Tag zu Hause. | Звісно, без проблем. Я весь день удома.
+P Danke! Und könnten Sie auch meine Katze füttern? | Дякую! А могли б ви також погодувати мою кішку?
+- Gern. Wo steht der Napf? | Охоче. Де стоїть миска?
+P In der Küche. Ich gebe Ihnen den Schlüssel. | На кухні. Я дам вам ключ.
+- Gut. Und ich verspreche, keinen Lärm zu machen. | Добре. І обіцяю не шуміти.
+## dd3f_release | Реліз | Випуск нової версії | 6 | D | it_release,ai_code,docs_tutorial
+P Wann ist die Veröffentlichung geplant? | Коли запланований реліз?
+- Nächste Woche. Die Beta-Version ist schon stabil. | Наступного тижня. Бета-версія вже стабільна.
+P Habt ihr das Nutzerfeedback gelesen? | Ви прочитали відгуки користувачів?
+- Ja, und die KI hat uns beim Umgestalten geholfen. | Так, а ШІ допоміг нам із рефакторингом.
+P Und wenn etwas schiefgeht? | А якщо щось піде не так?
+- Dann können wir sofort zurückrollen. | Тоді ми можемо одразу відкотитися.
+
+## ds3g_habits | Мої звички | Звички та спогади | 7 | S | habits,memories,parenting
+- Ich habe mir das Rauchen endlich abgewöhnt. | Я нарешті кинув палити.
+- Jeden Morgen gehe ich regelmäßig joggen. | Щоранку я регулярно бігаю.
+- Ich kann mich gut an meine Kindheit erinnern. | Я добре пам'ятаю своє дитинство.
+- Meine Eltern haben mich sehr streng erzogen. | Батьки виховували мене дуже суворо.
+- Taschengeld bekam ich nur am Wochenende. | Кишенькові гроші я отримував лише на вихідних.
+## ds3g_relative | Люди й речі | Підрядні речення | 7 | S | relative,fashion,medicine
+- Das ist die Jacke, die ich gestern gekauft habe. | Це куртка, яку я купив учора.
+- Der Mann, der dort steht, ist mein Nachbar. | Чоловік, який там стоїть, — мій сусід.
+- Das Medikament, das du brauchst, ist rezeptfrei. | Ліки, які тобі потрібні, продаються без рецепта.
+- Lies bitte den Beipackzettel, bevor du es nimmst. | Прочитай, будь ласка, інструкцію, перш ніж приймати.
+- Alles, was er trägt, ist sehr modisch. | Усе, що він носить, дуже модне.
+## dd3g_football | Футбол | Після матчу | 7 | D | football,conflict,festival
+P Hast du das Spiel gestern gesehen? | Ти бачив учорашню гру?
+- Ja! Unentschieden, und dann noch Verlängerung. | Так! Нічия, а потім ще й додатковий час.
+P Der Schiedsrichter hat einen Elfmeter gegeben. | Суддя призначив пенальті.
+- Ich glaube, das war ein Missverständnis. | Я думаю, це було непорозуміння.
+P Egal. Am Samstag gehen wir zum Festival, oder? | Неважливо. У суботу ми йдемо на фестиваль, так?
+- Ja, die Stimmung dort wird super sein. | Так, атмосфера там буде чудова.
+## dd3g_account | Обліковий запис | Пароль і дані | 7 | D | it_accounts,it_files,ai_data
+- Mein Konto ist gesperrt. Was soll ich tun? | Мій обліковий запис заблоковано. Що мені робити?
+P Klick auf Passwort vergessen. | Натисни «Забули пароль».
+- Jetzt will es einen Bestätigungscode. | Тепер вимагає код підтвердження.
+P Den bekommst du per SMS. Hast du die Zwei-Faktor-Authentifizierung aktiv? | Він прийде тобі в SMS. У тебе увімкнена двофакторна автентифікація?
+- Ja. Gut, es funktioniert wieder. | Так. Добре, усе знову працює.
+P Und mach bitte ein Duplikat der wichtigen Dateien. | І зроби, будь ласка, копію важливих файлів.
+
+## ds3h_border | На кордоні | Кордон і стрес | 8 | S | at_border,stress2,advice
+- An der Grenze gab es eine lange Passkontrolle. | На кордоні був довгий паспортний контроль.
+- Bei der Einreise war ich ziemlich nervös. | При в'їзді я дуже нервував.
+- Nach der langen Fahrt war ich völlig erschöpft. | Після довгої дороги я був зовсім виснажений.
+- Am Wochenende brauche ich etwas Entspannung. | На вихідних мені потрібно трохи розслабитися.
+- Mein Ratschlag: Mach öfter eine Pause. | Моя порада: частіше роби перерву.
+## ds3h_recipe | Мій рецепт | Кулінарія та вміння | 8 | S | recipes,skills,decorating
+- Zuerst musst du die Kartoffeln schälen. | Спочатку треба почистити картоплю.
+- Dann eine Prise Salz hinzufügen. | Потім додай дрібку солі.
+- Die Soße langsam umrühren und würzen. | Повільно помішуй соус і приправ.
+- Kochen ist eine meiner Stärken. | Кулінарія — одна з моїх сильних сторін.
+- Morgen streichen wir die Küche neu. | Завтра ми перефарбуємо кухню.
+## dd3h_bike | Велосипед | У веломайстерні | 8 | D | bike,returns,community
+- Guten Tag, an meinem Fahrrad ist der Reifen platt. | Добрий день, у мого велосипеда спущене колесо.
+P Brauchen Sie auch eine neue Kette? | Вам потрібен і новий ланцюг?
+- Nein, aber der Sattel ist zu hoch. | Ні, але сідло зависоко.
+P Das machen wir sofort. Haben Sie ein Fahrradschloss? | Це ми зробимо одразу. У вас є велозамок?
+- Ja. Was kostet die Reparatur? | Так. Скільки коштує ремонт?
+P Fünfzehn Euro. Hier ist Ihr Kassenbon. | П'ятнадцять євро. Ось ваш касовий чек.
+## dd3h_install | Встановлення програми | Встановлення і README | 8 | D | it_install,it_os,docs_readme
+P Die Installation bricht immer ab. | Встановлення постійно переривається.
+- Welches Betriebssystem hast du? | Яка в тебе операційна система?
+P Windows. Ist das Programm überhaupt kompatibel? | Windows. А програма взагалі сумісна?
+- Ja, aber du brauchst einen neuen Treiber. | Так, але тобі потрібен новий драйвер.
+P Wo finde ich die Anleitung? | Де знайти інструкцію?
+- In der README, gleich nach der Einführung. | У README, одразу після вступу.
+
+## ds3i_time | Мій день | Час і рахунки | 9 | S | time_mgmt,bills,first_day
+- Mein Tagesplan ist heute sehr voll. | Мій план на сьогодні дуже насичений.
+- Zuerst erledige ich die wichtigsten Aufgaben. | Спершу я виконую найважливіші завдання.
+- Das Handy ist die größte Ablenkung. | Телефон — найбільше відволікання.
+- Die Stromrechnung ist am Ersten fällig. | Рахунок за світло треба сплатити першого числа.
+- Die Miete zahle ich per Dauerauftrag. | Оренду я плачу регулярним платежем.
+## ds3j_market | На ринку | Ринок і підсилювачі | 9 | S | market,intensifiers,sales
+- Am Samstag gehe ich immer auf den Wochenmarkt. | У суботу я завжди ходжу на ринок.
+- Das Obst ist dort besonders frisch. | Фрукти там особливо свіжі.
+- Ich kaufe gern regionale Produkte. | Я люблю купувати місцеві продукти.
+- Die Erdbeeren sind heute stark reduziert. | Полуниця сьогодні сильно знижена в ціні.
+- Der Händler ist wahnsinnig nett. | Продавець шалено привітний.
+## dd3i_hotel | Готель | На рецепції | 9 | D | hotel2,travel_booking,car_rent
+- Guten Abend, ich habe ein Zimmer reserviert. | Добрий вечір, я забронював номер.
+P Willkommen! Hier ist Ihre Schlüsselkarte. | Ласкаво просимо! Ось ваша ключ-картка.
+- Danke. Wann muss ich morgen auschecken? | Дякую. О котрій мені завтра виселятися?
+P Um elf Uhr. Möchten Sie einen Weckruf? | Об одинадцятій. Хочете дзвінок-будильник?
+- Ja, bitte um sieben. Kann ich hier auch einen Mietwagen buchen? | Так, будь ласка, о сьомій. А можна тут замовити авто в оренду?
+P Natürlich, ich gebe Ihnen gleich ein Formular. | Звісно, я одразу дам вам бланк.
+## dd3i_phone | Мобільний тариф | Тариф і браузер | 9 | D | phone_plan,it_browser,it_sheets
+P Mein Datenvolumen ist schon wieder aufgebraucht. | Мій пакет даних знову закінчився.
+- Dann brauchst du einen anderen Tarif. | Тоді тобі потрібен інший тариф.
+P Welcher ist am günstigsten? | Який найдешевший?
+- Ich habe die Preise in einer Tabelle verglichen. | Я порівняв ціни в таблиці.
+P Und? Was ist der Durchschnitt? | І що? Яке середнє значення?
+- Etwa fünfzehn Euro. Ich schicke dir das Lesezeichen. | Близько п'ятнадцяти євро. Я надішлю тобі закладку.
+
+## ds3k_theatre | Вечір у театрі | Театр і відчуття | 10 | S | theatre,sensations,running
+- Die Vorstellung beginnt um acht Uhr. | Вистава починається о восьмій.
+- Die Jacke geben wir an der Garderobe ab. | Куртки ми здаємо в гардероб.
+- Am Ende gab es langen Applaus. | Наприкінці були довгі оплески.
+- Draußen war die Straße nass und glatt. | Надворі дорога була мокра і слизька.
+- Morgen gehe ich trotzdem joggen. | Завтра я все одно піду бігати.
+## ds3k_exam | Іспит | Іспити й чутки | 10 | S | exams,rumours,apologies
+- Morgen schreiben wir eine wichtige Klausur. | Завтра ми пишемо важливу контрольну.
+- Viele Studenten haben große Prüfungsangst. | Багато студентів дуже бояться іспитів.
+- Angeblich ist der mündliche Teil leicht. | Нібито усна частина легка.
+- Das ist doch nur ein Gerücht. | Та це лише чутка.
+- Verzeihung, ich habe dich falsch verstanden. | Перепрошую, я тебе неправильно зрозумів.
+## dd3k_meeting | Нарада онлайн | Віддалена робота | 10 | D | meetings,remote_work,it_chat
+P Seid ihr alle in der Videokonferenz? | Ви всі на відеоконференції?
+- Ja, aber dein Mikrofon ist sehr leise. | Так, але твій мікрофон дуже тихий.
+P Jetzt besser? Was steht heute auf der Tagesordnung? | Тепер краще? Що сьогодні в порядку денному?
+- Zuerst die Arbeitszeit im Homeoffice. | Спочатку робочий час на віддаленці.
+P Gut. Wer schreibt das Protokoll? | Добре. Хто веде протокол?
+- Ich. Ich schicke es danach in den Gruppenchat. | Я. Потім надішлю його в груповий чат.
+## dd3k_print | Принтер | Друк і помилки | 10 | D | it_printer,docs_errors,ai_limits
+- Der Drucker druckt nicht. Was ist die Ursache? | Принтер не друкує. Яка причина?
+P Vielleicht ein Papierstau. Schau mal nach. | Можливо, застряг папір. Подивися.
+- Nein, die Druckerpatrone ist leer. | Ні, картридж порожній.
+P Dann scanne das Dokument und schick es per E-Mail. | Тоді відскануй документ і надішли поштою.
+- Die KI sagt, ich soll den Treiber neu installieren. | ШІ каже, що треба перевстановити драйвер.
+P Vorsicht, die KI kann halluzinieren. Prüf das lieber nach. | Обережно, ШІ може вигадувати. Краще перевір.
+
+## ds3l_lost | Загублений гаманець | Бюро знахідок і реакції | 11 | S | lost_found,reactions,commute
+- Gestern habe ich mein Portemonnaie im Bus verloren. | Учора я загубив гаманець в автобусі.
+- Ich war total erschrocken. | Я страшенно злякався.
+- Zum Glück hat es jemand im Fundbüro abgegeben. | На щастя, хтось здав його в бюро знахідок.
+- Ich war sehr erleichtert. | Я дуже зрадів, що все обійшлося.
+- Der Finder bekommt natürlich einen Finderlohn. | Той, хто знайшов, звісно, отримає винагороду.
+## ds3l_budget | Наш бюджет | Бюджет і прання | 11 | S | budget,laundry,shopping_mall
+- Wir führen jetzt ein Haushaltsbuch. | Тепер ми ведемо книгу витрат.
+- So sehen wir, wo wir Geld verschwenden. | Так ми бачимо, де марнуємо гроші.
+- Unsere Ersparnisse wachsen langsam. | Наші заощадження потроху ростуть.
+- Statt eines Trockners haben wir eine Wäscheleine. | Замість сушильної машини в нас мотузка для білизни.
+- Im Kaufhaus kaufen wir nur im Ausverkauf. | В універмазі ми купуємо лише на розпродажі.
+## dd3l_dentist | У стоматолога | Зубний біль | 11 | D | dentist,hospital,feedback
+P Was führt Sie zu uns? | Що вас до нас привело?
+- Mein Weisheitszahn tut seit Tagen weh. | У мене вже кілька днів болить зуб мудрості.
+P Ich schaue mal. Ja, da ist Karies. | Я подивлюся. Так, тут карієс.
+- Müssen Sie bohren? | Вам треба свердлити?
+P Ja, aber ich betäube den Zahn vorher. | Так, але спершу я знеболю зуб.
+- Gut. Hoffentlich muss der Zahn nicht gezogen werden. | Добре. Сподіваюся, зуб не доведеться виривати.
+## dd3l_ticket | Заявка в підтримку | IT-підтримка і налаштування | 11 | D | it_ticket,docs_config,ai_privacy
+- Ich habe vor zwei Tagen eine Supportanfrage geschickt. | Я два дні тому надіслав запит до підтримки.
+P Moment, ich schaue im Ticketsystem nach. Der Status ist offen. | Хвилинку, я подивлюся в системі заявок. Статус — відкрито.
+- Mein Programm startet nach dem Update nicht mehr. | Моя програма після оновлення більше не запускається.
+P Öffne die Konfigurationsdatei und deaktiviere die neue Funktion. | Відкрий файл налаштувань і вимкни нову функцію.
+- Muss ich dafür personenbezogene Daten schicken? | Мені для цього треба надсилати персональні дані?
+P Nein, das ist nicht nötig. | Ні, це не потрібно.
+
+## ds3m_winter | Зима в горах | Зимовий спорт | 12 | S | winter_sports,allergies,road_trip
+- Im Winter fahren wir mit dem Wohnmobil in die Alpen. | Взимку ми їдемо будинком на колесах в Альпи.
+- An der Raststätte machen wir eine Pause. | На зупинці на трасі ми робимо перерву.
+- Die Piste ist heute perfekt zum Skifahren. | Траса сьогодні ідеальна для лиж.
+- Meine Schwester läuft lieber Schlittschuh. | Моя сестра краще катається на ковзанах.
+- Im Frühling bekomme ich leider Heuschnupfen. | Навесні в мене, на жаль, сінна лихоманка.
+## ds3m_hobby | Хобі | Шиття, ігри, риболовля | 12 | S | sewing,board_games,fishing
+- Mein Opa kann sehr gut nähen. | Мій дідусь дуже добре шиє.
+- Er flickt alte Hosen mit der Nähmaschine. | Він латає старі штани на швейній машинці.
+- Am Abend spielen wir ein Brettspiel. | Увечері ми граємо в настільну гру.
+- Du musst würfeln, du bist dran! | Кидай кубик, твій хід!
+- Am Sonntag gehen wir zusammen angeln. | У неділю ми разом ідемо на риболовлю.
+## dd3m_salon | У перукарні | Салон краси | 12 | D | salon,compliments,manners
+P Guten Tag! Was darf es sein? | Добрий день! Що бажаєте?
+- Bitte nur die Spitzen schneiden und föhnen. | Будь ласка, лише підрізати кінчики і висушити феном.
+P Möchten Sie auch Strähnchen? | Хочете ще й мелірування?
+- Nein, danke. Vielleicht nächstes Mal. | Ні, дякую. Можливо, наступного разу.
+P Fertig! Das sieht sehr elegant aus. | Готово! Виглядає дуже елегантно.
+- Danke für das Kompliment! | Дякую за комплімент!
+## dd3m_backup | Резервна копія | Зберігання даних | 12 | D | it_storage,it_edit,ai_work
+P Ich habe keinen Speicherplatz mehr. | У мене більше немає місця.
+- Mach ein Backup auf eine externe Festplatte. | Зроби резервну копію на зовнішній диск.
+P Und dann die alten Dateien löschen? | А потім видалити старі файли?
+- Ja. Die Synchronisierung mit der Cloud kannst du auch nutzen. | Так. Можеш також скористатися синхронізацією з хмарою.
+P Kann die KI das automatisieren? | А ШІ може це автоматизувати?
+- Ja, das spart viel Zeit bei Routineaufgaben. | Так, це економить багато часу на рутинних завданнях.
+
+## ds3n_uni | Університет | Навчання в університеті | 13 | S | university,library,fears
+- Das Semester beginnt im Oktober. | Семестр починається в жовтні.
+- Die erste Vorlesung ist um neun Uhr im Hörsaal. | Перша лекція о дев'ятій в аудиторії.
+- Mittags essen wir in der Mensa. | Удень ми їмо в студентській їдальні.
+- Ich muss die Bücher in der Bibliothek verlängern. | Мені треба продовжити книжки в бібліотеці.
+- Vor Prüfungen bekomme ich manchmal Panik. | Перед іспитами в мене іноді паніка.
+## ds3n_house | Проблеми в домі | Ремонт і будівництво | 13 | S | house_problems,building,car_parts
+- Im Bad haben wir einen Wasserschaden. | У ванній нас затопило.
+- An der Wand ist schon Schimmel. | На стіні вже цвіль.
+- Neben unserem Haus steht seit Monaten ein Gerüst. | Біля нашого будинку вже кілька місяців стоїть риштування.
+- Die Bauarbeiter beginnen sehr früh am Morgen. | Будівельники починають дуже рано вранці.
+- Und mein Auto braucht eine neue Batterie. | А моєму авто потрібен новий акумулятор.
+## dd3n_park | Парк розваг | Вихідний у парку | 13 | D | amusement_park,park_day,food_review
+P Wollen wir am Samstag in den Freizeitpark fahren? | Поїдемо в суботу в парк розваг?
+- Gern! Aber ich fahre nicht Achterbahn. | Охоче! Але на американських гірках я не катаюся.
+P Warum nicht? Hast du Höhenangst? | Чому? Боїшся висоти?
+- Ein bisschen. Ich nehme lieber das Riesenrad. | Трохи. Я краще на оглядове колесо.
+P Okay. Und danach essen wir Zuckerwatte. | Гаразд. А потім поїмо цукрової вати.
+- Oder lieber eine saftige Bratwurst! | Або краще соковиту ковбаску!
+## dd3n_form | Онлайн-форма | Форми і розумний дім | 13 | D | it_forms,it_smart,docs_migration
+- Das Formular lässt sich nicht absenden. | Форма не надсилається.
+P Hast du alle Pflichtfelder ausgefüllt? Sie haben ein Sternchen. | Ти заповнив усі обов'язкові поля? Вони із зірочкою.
+- Ja, aber die E-Mail-Adresse ist ungültig. | Так, але адреса пошти недійсна.
+P Ach so, du hast einen Punkt vergessen. | А, ти забув крапку.
+- Stimmt. Jetzt geht es. Danke! | Точно. Тепер працює. Дякую!
+P Gern. Nach der Migration ist das Formular neu. | Нема за що. Після міграції форма нова.
+
+## ds3o_retire | На пенсії | Пенсія і розповіді | 14 | S | retirement,storytelling,yoga
+- Mein Vater ist seit einem Jahr im Ruhestand. | Мій тато вже рік на пенсії.
+- Jetzt macht er jeden Morgen Yoga. | Тепер він щоранку займається йогою.
+- Abends erzählt er den Enkeln Märchen. | Увечері він розповідає онукам казки.
+- Seine Geschichten haben immer eine lustige Pointe. | Його історії завжди мають смішну кінцівку.
+- Er sagt, er war noch nie so entspannt. | Він каже, що ще ніколи не був таким спокійним.
+## ds3o_wg | Спільна квартира | Сусіди по квартирі і меблі | 14 | S | flatmates,furniture,second_hand
+- Ich wohne mit drei Mitbewohnern in einer Wohngemeinschaft. | Я живу з трьома сусідами у спільній квартирі.
+- Wir haben einen Putzplan für die Küche. | У нас є графік прибирання кухні.
+- Den Sessel haben wir auf dem Flohmarkt gekauft. | Крісло ми купили на блошиному ринку.
+- Das Bücherregal war fast neuwertig. | Книжкова полиця була майже як нова.
+- Am Wochenende bauen wir zusammen den Schrank auf. | На вихідних ми разом збираємо шафу.
+## dd3o_vet | У ветеринара | Ветклініка | 14 | D | vet,petrol_station,circus
+P Guten Tag! Was fehlt Ihrem Hund? | Добрий день! Що з вашим собакою?
+- Er kratzt sich ständig. Ich glaube, er hat Flöhe. | Він постійно чухається. Думаю, у нього блохи.
+P Ich schaue mal. Ja, leider. Er bekommt ein Mittel dagegen. | Я подивлюся. Так, на жаль. Він отримає засіб від них.
+- Muss er auch geimpft werden? | Його також треба щепити?
+P Ja, die nächste Impfung ist im Mai. | Так, наступне щеплення в травні.
+- Gut, dann mache ich gleich einen Termin. | Добре, тоді я одразу запишуся.
+## dd3o_pay | Оплата онлайн | Платежі й карти | 14 | D | it_payments,it_maps,docs_accessibility
+P Kann ich hier kontaktlos zahlen? | Тут можна платити безконтактно?
+- Ja, mit Karte oder mit dem Handy. | Так, карткою або телефоном.
+P Gut. Die Zahlungsbestätigung kommt per E-Mail? | Добре. Підтвердження оплати прийде на пошту?
+- Genau. Wohin fahren Sie jetzt? | Саме так. Куди ви зараз їдете?
+P Zum Museum. Mein Standort ist hier, oder? | До музею. Моє місцезнаходження ось тут, правильно?
+- Ja. Die Route zeigt Ihnen die Navigation. | Так. Маршрут вам покаже навігація.
