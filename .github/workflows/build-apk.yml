@@ -24,8 +24,9 @@ jobs:
         # Три видання × тисячі звуків не вміщаються на диск раннера разом
         # з непотрібними тут інструментами.
         run: |
-          sudo rm -rf /usr/share/dotnet /opt/ghc /usr/local/.ghcup /opt/hostedtoolcache/CodeQL /usr/local/share/boost /usr/share/swift /usr/local/lib/node_modules || true
-          df -h / | tail -1
+          sudo rm -rf /usr/share/dotnet /opt/ghc /usr/local/.ghcup /opt/hostedtoolcache/CodeQL /usr/local/share/boost /usr/share/swift /usr/local/lib/node_modules /opt/hostedtoolcache/go /opt/hostedtoolcache/PyPy /opt/microsoft /opt/google/chrome /usr/share/az_* || true
+          sudo docker image prune -a -f >/dev/null 2>&1 || true
+          echo "::notice::Диск після прибирання: $(df -h / | tail -1 | awk '{print $4}') вільно, пам'ять: $(free -g | awk '/Mem/{print $2}') ГБ"
       - uses: actions/checkout@v4
       - uses: actions/setup-java@v4
         with:
@@ -50,11 +51,12 @@ jobs:
         run: |
           mkdir -p apks
           for f in uk usa de; do
+            echo "::notice::Збираю $f: вільно $(df -h / | tail -1 | awk '{print $4}'), пам'ять вільна $(free -m | awk '/Mem/{print $7}') МБ"
             flutter build apk --release --flavor $f --target-platform android-arm64
             cp build/app/outputs/flutter-apk/app-$f-release.apk apks/
             # Проміжні файли збірки займають гігабайти: прибираємо перед наступним виданням.
             rm -rf build/app/intermediates build/app/outputs build/app/tmp
-            df -h / | tail -1
+            echo "::notice::$f готово ($(du -h apks/app-$f-release.apk | cut -f1))"
           done
       - name: Publish test APK as a pre-release
         if: github.event_name != 'pull_request' || github.event.pull_request.head.repo.full_name == github.repository
