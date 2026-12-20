@@ -1,0 +1,145 @@
+# A2 частина 5.
+
+## shops2 | Магазини 2 | A2 | 5
+metzgerei | die Metzgerei | die Metzgereien | м'ясна крамниця | In der Metzgerei kaufe ich Wurst. | У м'ясній крамниці я купую ковбасу. | z
+drogerie | die Drogerie | die Drogerien | магазин побутової хімії | Shampoo gibt es in der Drogerie. | Шампунь є в магазині побутової хімії. | ie
+blumenladen | der Blumenladen | die Blumenläden | квіткова крамниця | Ich kaufe Rosen im Blumenladen. | Я купую троянди в квітковій крамниці. | long
+juwelier | der Juwelier | die Juweliere | ювелір | Der Juwelier verkauft Ringe. | Ювелір продає каблучки. | j
+optiker | der Optiker | die Optiker | оптика, оптик | Ich brauche eine Brille vom Optiker. | Мені потрібні окуляри з оптики. | er
+kiosk | der Kiosk | die Kioske | кіоск | Am Kiosk kaufe ich eine Zeitung. | У кіоску я купую газету. | -
+waescherei | die Wäscherei | die Wäschereien | пральня | Ich bringe die Jacke in die Wäscherei. | Я несу куртку в пральню. | ae
+
+## cinema2 | Кіно і театр | A2 | 5
+schauspielerin | die Schauspielerin | die Schauspielerinnen | акторка | Die Schauspielerin ist berühmt. | Акторка відома. | sch
+buehne | die Bühne | die Bühnen | сцена | Der Sänger steht auf der Bühne. | Співак стоїть на сцені. | ue
+popcorn | das Popcorn | - | попкорн | Im Kino esse ich Popcorn. | У кіно я їм попкорн. | -
+komoedie | die Komödie | die Komödien | комедія | Die Komödie war sehr lustig. | Комедія була дуже смішна. | oe
+krimi | der Krimi | die Krimis | детектив | Am Abend sehe ich einen Krimi. | Увечері я дивлюся детектив. | -
+zeichentrickfilm | der Zeichentrickfilm | die Zeichentrickfilme | мультфільм | Die Kinder sehen einen Zeichentrickfilm. | Діти дивляться мультфільм. | z
+eintrittskarte | die Eintrittskarte | die Eintrittskarten | вхідний квиток | Ich habe zwei Eintrittskarten. | У мене два вхідні квитки. | ei
+
+## phone2 | Телефонна розмова | A2 | 5
+mailbox | die Mailbox | die Mailboxen | голосова пошта | Sprich auf die Mailbox. | Залиш повідомлення на голосовій пошті. | -
+waehlen_nummer | die Nummer wählen | - | набирати номер | Wähle bitte die Nummer noch einmal. | Набери, будь ласка, номер ще раз. | ae
+verpasster_anruf | der verpasste Anruf | die verpassten Anrufe | пропущений дзвінок | Ich habe einen verpassten Anruf. | У мене пропущений дзвінок. | v
+klingelton | der Klingelton | die Klingeltöne | мелодія дзвінка | Dein Klingelton ist laut. | Твоя мелодія дзвінка гучна. | ng
+auflegen | auflegen | - | покласти слухавку | Bitte nicht auflegen! | Будь ласка, не кладіть слухавку! | au_eu
+unbekannt | unbekannt | - | невідомий | Eine unbekannte Nummer ruft an. | Телефонує невідомий номер. | -
+zurueckrufen | zurückrufen | - | передзвонити | Ich kann später zurückrufen. | Я можу передзвонити пізніше. | ue
+
+## farm2 | Ферма | A2 | 5
+traktor | der Traktor | die Traktoren | трактор | Der Bauer fährt Traktor. | Фермер їде трактором. | r
+scheune | die Scheune | die Scheunen | стодола | Das Heu ist in der Scheune. | Сіно в стодолі. | eu
+bauer | der Bauer | die Bauern | фермер, селянин | Der Bauer hat viele Kühe. | У фермера багато корів. | au_eu
+esel | der Esel | die Esel | віслюк | Der Esel ist grau. | Віслюк сірий. | s
+lamm | das Lamm | die Lämmer | ягня | Das Lamm ist noch klein. | Ягня ще маленьке. | short
+ernte | die Ernte | die Ernten | урожай | Die Ernte ist im Herbst. | Урожай восени. | e_end
+bauernhof | der Bauernhof | die Bauernhöfe | ферма | Wir fahren auf einen Bauernhof. | Ми їдемо на ферму. | au_eu
+
+## tools | Інструменти | A2 | 5
+nagel | der Nagel | die Nägel | цвях; ніготь | Ich brauche einen Nagel. | Мені потрібен цвях. | long
+schraubenzieher | der Schraubenzieher | die Schraubenzieher | викрутка | Gib mir den Schraubenzieher. | Дай мені викрутку. | ie
+bohrmaschine | die Bohrmaschine | die Bohrmaschinen | дриль | Die Bohrmaschine ist laut. | Дриль гучний. | h
+klebeband | das Klebeband | die Klebebänder | скотч | Hast du Klebeband? | У тебе є скотч? | final
+schraube | die Schraube | die Schrauben | шуруп, гвинт | Die Schraube ist locker. | Шуруп хитається. | sch
+zange | die Zange | die Zangen | плоскогубці | Die Zange liegt im Kasten. | Плоскогубці лежать у ящику. | z
+werkzeug | das Werkzeug | die Werkzeuge | інструмент | Das Werkzeug ist im Keller. | Інструменти в підвалі. | eu
+
+## emergency2 | Небезпека і допомога | A2 | 5
+verletzt | verletzt | - | поранений, травмований | Der Mann ist verletzt. | Чоловік поранений. | v
+rauch | der Rauch | - | дим | Ich sehe Rauch! | Я бачу дим! | ach
+brand | der Brand | die Brände | пожежа | Im Haus ist ein Brand. | У будинку пожежа. | final
+erste_hilfe | die Erste Hilfe | - | перша допомога | Kannst du Erste Hilfe leisten? | Ти вмієш надавати першу допомогу? | h_start
+notruf | der Notruf | die Notrufe | екстрений виклик | Der Notruf ist eins eins zwei. | Номер екстреного виклику — сто дванадцять. | -
+feuerwehr | die Feuerwehr | die Feuerwehren | пожежна служба | Ruf die Feuerwehr! | Виклич пожежників! | eu
+gefahr | die Gefahr | die Gefahren | небезпека | Achtung, Gefahr! | Увага, небезпека! | h
+
+## movement | Куди: рух | A2 | 5
+ueber | über | - | через, над | Wir gehen über die Brücke. | Ми йдемо через міст. | ue
+durch | durch | - | крізь, через | Wir fahren durch den Wald. | Ми їдемо через ліс. | ach
+entlang | entlang | - | вздовж | Geh die Straße entlang. | Іди вздовж вулиці. | ng
+zum | zum | - | до | Wie komme ich zum Bahnhof? | Як мені дістатися до вокзалу? | z
+vorbei | vorbei | - | повз | Der Bus fährt am Haus vorbei. | Автобус проїжджає повз будинок. | v
+hinein | hinein | - | всередину | Geh bitte hinein. | Заходь, будь ласка, всередину. | ei
+heraus | heraus | - | назовні | Komm heraus! | Виходь! | au_eu
+
+## house6 | Будинок зсередини | A2 | 5
+oben_im_haus | nach oben | - | нагору | Ich gehe nach oben. | Я йду нагору. | long
+unten_im_haus | nach unten | - | вниз | Komm bitte nach unten. | Спустися, будь ласка, вниз. | -
+klingel | die Klingel | die Klingeln | дверний дзвінок | Die Klingel funktioniert nicht. | Дзвінок не працює. | ng
+flur | der Flur | die Flure | передпокій | Die Schuhe stehen im Flur. | Взуття стоїть у передпокої. | r
+dachboden | der Dachboden | die Dachböden | горище | Auf dem Dachboden ist es staubig. | На горищі пильно. | ach
+gang | der Gang | die Gänge | коридор | Das Bad ist am Ende vom Gang. | Ванна в кінці коридору. | ng
+stockwerk | das Stockwerk | die Stockwerke | поверх | Das Haus hat fünf Stockwerke. | У будинку п'ять поверхів. | sch
+
+## sightseeing | Екскурсія містом | A2 | 5
+fuehrung | die Führung | die Führungen | екскурсія з гідом | Die Führung beginnt um zehn. | Екскурсія починається о десятій. | ue
+statue | die Statue | die Statuen | статуя | Die Statue ist aus Stein. | Статуя з каменю. | sp
+sehenswuerdigkeit | die Sehenswürdigkeit | die Sehenswürdigkeiten | пам'ятка | Welche Sehenswürdigkeiten gibt es hier? | Які тут є пам'ятки? | ue
+palast | der Palast | die Paläste | палац | Der Palast ist sehr groß. | Палац дуже великий. | sp
+brunnen | der Brunnen | die Brunnen | фонтан; колодязь | Der Brunnen ist im Zentrum. | Фонтан у центрі. | short
+turm | der Turm | die Türme | вежа | Der Turm ist hundert Meter hoch. | Вежа заввишки сто метрів. | r
+stadtfuehrer | der Stadtführer | die Stadtführer | гід; путівник | Der Stadtführer erzählt viel. | Гід багато розповідає. | ue
+
+## character3 | Який він? | A2 | 5
+freundlich | freundlich | - | привітний | Die Verkäuferin ist freundlich. | Продавчиня привітна. | eu
+ernst | ernst | - | серйозний | Warum bist du so ernst? | Чому ти такий серйозний? | -
+frech | frech | - | зухвалий, неслухняний | Der Junge ist frech. | Хлопчик неслухняний. | ich
+streng | streng | - | суворий | Die Lehrerin ist streng. | Учителька сувора. | sp
+fleissig | fleißig | - | працьовитий | Sie ist sehr fleißig. | Вона дуже працьовита. | ss
+faul | faul | - | лінивий | Heute bin ich faul. | Сьогодні я лінивий. | au_eu
+hoeflich | höflich | - | ввічливий | Sei bitte höflich! | Будь, будь ласка, ввічливим! | oe
+
+## party2 | Вечірка | A2 | 5
+feier | die Feier | die Feiern | святкування | Die Feier beginnt um acht. | Святкування починається о восьмій. | ei
+kostuem | das Kostüm | die Kostüme | костюм (маскарадний) | Mein Kostüm ist ein Pirat. | Мій костюм — пірат. | ue
+deko | die Deko | - | прикраси (декор) | Die Deko ist sehr schön. | Прикраси дуже гарні. | -
+prost | Prost! | - | будьмо! | Prost, auf dich! | Будьмо, за тебе! | -
+gastgeber | der Gastgeber | die Gastgeber | господар (свята) | Der Gastgeber ist sehr nett. | Господар дуже приємний. | er
+ueberraschung | die Überraschung | die Überraschungen | сюрприз | Das ist eine Überraschung! | Це сюрприз! | ue
+luftballon | der Luftballon | die Luftballons | повітряна кулька | Der Luftballon ist rot. | Повітряна кулька червона. | -
+
+## past6 | Минулий час: Perfekt 6 | A2 | 5
+gefallen_p | hingefallen | - | впав (hinfallen → ist hingefallen) | Das Kind ist hingefallen. | Дитина впала. | h_start
+geritten | geritten | - | їхав верхи (reiten → ist geritten) | Ich bin auf einem Pferd geritten. | Я їхав верхи на коні. | short
+gemalt | gemalt | - | намалював (malen → hat gemalt) | Das Kind hat ein Bild gemalt. | Дитина намалювала картину. | long
+versteckt | versteckt | - | сховав (verstecken → hat versteckt) | Ich habe das Geschenk versteckt. | Я сховав подарунок. | v
+gefangen | gefangen | - | спіймав (fangen → hat gefangen) | Die Katze hat eine Maus gefangen. | Кішка спіймала мишу. | ng
+gewonnen | gewonnen | - | виграв (gewinnen → hat gewonnen) | Wir haben gewonnen! | Ми виграли! | short
+geworfen | geworfen | - | кинув (werfen → hat geworfen) | Er hat den Ball geworfen. | Він кинув м'яч. | w
+
+## language | Вчимо мову | A2 | 5
+ueben | üben | - | практикувати(ся) | Ich übe jeden Tag Deutsch. | Я щодня практикую німецьку. | ue
+grammatik | die Grammatik | - | граматика | Die Grammatik ist schwer. | Граматика складна. | short
+aussprechen | aussprechen | - | вимовляти | Wie spricht man das aus? | Як це вимовляється? | sp
+wortschatz | der Wortschatz | - | словниковий запас | Mein Wortschatz wird größer. | Мій словниковий запас росте. | z
+fliessend | fließend | - | вільно (про мову) | Sie spricht fließend Deutsch. | Вона вільно говорить німецькою. | ss
+akzent | der Akzent | die Akzente | акцент | Du hast einen kleinen Akzent. | У тебе невеликий акцент. | z
+korrigieren | korrigieren | - | виправляти | Bitte korrigiere meine Fehler. | Будь ласка, виправ мої помилки. | ie
+
+## it_settings | IT: налаштування | A2 | 5
+modus | der Modus | die Modi | режим | Der Modus ist dunkel. | Режим темний. | -
+lautstaerke | die Lautstärke | - | гучність | Mach die Lautstärke leiser. | Зроби гучність тихіше. | ae
+helligkeit | die Helligkeit | - | яскравість | Die Helligkeit ist zu hoch. | Яскравість занадто висока. | h_start
+zuruecksetzen | zurücksetzen | - | скинути (налаштування) | Ich will das Handy zurücksetzen. | Я хочу скинути налаштування телефону. | ue
+hintergrund | der Hintergrund | die Hintergründe | фон, шпалери | Der Hintergrund ist blau. | Фон синій. | final
+deinstallieren | deinstallieren | - | видалити (програму) | Ich will die App deinstallieren. | Я хочу видалити застосунок. | ie
+sprache_einst | die Systemsprache | die Systemsprachen | мова системи | Die Systemsprache ist Deutsch. | Мова системи — німецька. | sp
+
+## it_video | IT: відеодзвінок | A2 | 5
+mikrofon | das Mikrofon | die Mikrofone | мікрофон | Dein Mikrofon ist aus. | У тебе вимкнений мікрофон. | -
+stummschalten | stummschalten | - | вимкнути звук | Bitte das Mikrofon stummschalten. | Будь ласка, вимкни мікрофон. | sch
+kopfhoerer | der Kopfhörer | die Kopfhörer | навушники | Ich trage Kopfhörer. | Я в навушниках. | oe
+webcam | die Webcam | die Webcams | вебкамера | Die Webcam funktioniert nicht. | Вебкамера не працює. | w
+echo | das Echo | die Echos | відлуння | Ich höre ein Echo. | Я чую відлуння. | ach
+teilnehmer | der Teilnehmer | die Teilnehmer | учасник | Wir haben zehn Teilnehmer. | У нас десять учасників. | er
+videoanruf | der Videoanruf | die Videoanrufe | відеодзвінок | Machen wir einen Videoanruf? | Зробимо відеодзвінок? | v
+
+## ai_learn | ШІ: вчимося з ШІ | A2 | 5
+nachhilfe | die Nachhilfe | - | репетиторство | Die KI gibt mir Nachhilfe. | ШІ дає мені уроки. | ach
+quiz | das Quiz | - | вікторина, тест | Machen wir ein kurzes Quiz! | Давай пройдемо коротку вікторину! | -
+lernkarte | die Lernkarte | die Lernkarten | картка для запам'ятовування | Ich lerne mit Lernkarten. | Я вчуся з картками. | r
+erklaerung | die Erklärung | die Erklärungen | пояснення | Danke für die Erklärung. | Дякую за пояснення. | ae
+vereinfachen | vereinfachen | - | спростити | Kannst du den Text vereinfachen? | Можеш спростити текст? | v
+tipp | der Tipp | die Tipps | підказка, порада | Gib mir einen Tipp. | Дай мені підказку. | short
+niveau | das Niveau | die Niveaus | рівень | Mein Niveau ist A2. | Мій рівень — A2. | -

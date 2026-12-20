@@ -1,0 +1,145 @@
+# A2 частина 1.
+
+## health | Здоров'я | A2 | 1
+medikament | das Medikament | die Medikamente | ліки | Nimm das Medikament nach dem Essen. | Прийми ліки після їжі. | -
+schmerz | der Schmerz | die Schmerzen | біль | Ich habe Schmerzen im Bein. | У мене болить нога. | z
+kopfschmerzen | die Kopfschmerzen | - | головний біль | Ich habe heute Kopfschmerzen. | У мене сьогодні болить голова. | pf
+zahnarzt | der Zahnarzt | die Zahnärzte | стоматолог | Morgen gehe ich zum Zahnarzt. | Завтра я йду до стоматолога. | z
+fieber | das Fieber | - | температура, жар | Das Kind hat hohes Fieber. | У дитини висока температура. | ie
+tablette | die Tablette | die Tabletten | таблетка | Nimm eine Tablette mit Wasser. | Прийми таблетку з водою. | short
+erkaeltung | die Erkältung | die Erkältungen | застуда | Ich habe eine Erkältung. | Я застудився. | ae
+
+## feelings | Почуття | A2 | 1
+wuetend | wütend | - | злий, лютий | Warum bist du so wütend? | Чому ти такий злий? | ue
+gluecklich_nicht | unglücklich | - | нещасний | Er ist heute unglücklich. | Він сьогодні нещасний. | ue
+besorgt | besorgt | - | стурбований | Die Mutter ist besorgt. | Мама стурбована. | final
+ueberrascht | überrascht | - | здивований | Ich bin sehr überrascht! | Я дуже здивований! | ue
+stolz | stolz | - | гордий | Ich bin stolz auf dich. | Я пишаюся тобою. | z
+einsam | einsam | - | самотній | Ohne Freunde bin ich einsam. | Без друзів мені самотньо. | ei
+aufgeregt | aufgeregt | - | схвильований | Vor der Prüfung bin ich aufgeregt. | Перед іспитом я хвилююся. | au_eu
+
+## shopping | Покупки | A2 | 1
+preis | der Preis | die Preise | ціна | Der Preis ist gut. | Ціна хороша. | ei
+groesse | die Größe | die Größen | розмір | Welche Größe haben Sie? | Який у вас розмір? | oe
+kasse | die Kasse | die Kassen | каса | Bitte zahlen Sie an der Kasse. | Заплатіть, будь ласка, на касі. | short
+quittung | die Quittung | die Quittungen | чек, квитанція | Brauchen Sie eine Quittung? | Вам потрібен чек? | ng
+kunde | der Kunde | die Kunden | покупець, клієнт | Der Kunde wartet an der Kasse. | Покупець чекає на касі. | e_end
+angebot | das Angebot | die Angebote | пропозиція, акція | Heute gibt es ein gutes Angebot. | Сьогодні є хороша акція. | final
+rabatt | der Rabatt | die Rabatte | знижка | Gibt es einen Rabatt? | Є знижка? | short
+
+## nature | Природа | A2 | 1
+strand | der Strand | die Strände | пляж | Wir liegen am Strand. | Ми лежимо на пляжі. | sp
+insel | die Insel | die Inseln | острів | Die Insel ist sehr klein. | Острів дуже маленький. | s
+wiese | die Wiese | die Wiesen | луг | Die Kühe stehen auf der Wiese. | Корови стоять на лузі. | ie
+feld | das Feld | die Felder | поле | Auf dem Feld wächst Weizen. | На полі росте пшениця. | final
+natur | die Natur | - | природа | Ich liebe die Natur. | Я люблю природу. | r
+blatt | das Blatt | die Blätter | листок | Das Blatt ist gelb. | Листок жовтий. | short
+stein | der Stein | die Steine | камінь | Der Stein ist schwer. | Камінь важкий. | sp
+
+## sport | Спорт і хобі | A2 | 1
+gitarre | die Gitarre | die Gitarren | гітара | Ich spiele Gitarre. | Я граю на гітарі. | r
+training | das Training | die Trainings | тренування | Das Training beginnt um sechs. | Тренування починається о шостій. | ng
+verein | der Verein | die Vereine | клуб, спілка | Ich bin in einem Sportverein. | Я в спортивному клубі. | v
+spieler | der Spieler | die Spieler | гравець | Der Spieler ist schnell. | Гравець швидкий. | sp
+trainieren | trainieren | - | тренуватися | Ich trainiere dreimal pro Woche. | Я тренуюся тричі на тиждень. | ie
+verlieren | verlieren | - | програвати, губити | Wir wollen nicht verlieren. | Ми не хочемо програвати. | v
+wandern | wandern | - | ходити в походи | Am Sonntag wandern wir. | У неділю ми йдемо в похід. | w
+
+## past | Минулий час: Perfekt | A2 | 1
+gegangen | gegangen | - | пішов (gehen → ist gegangen) | Ich bin nach Hause gegangen. | Я пішов додому. | ng
+gefahren | gefahren | - | поїхав (fahren → ist gefahren) | Wir sind nach Berlin gefahren. | Ми поїхали до Берліна. | h
+gesehen | gesehen | - | побачив (sehen → hat gesehen) | Ich habe den Film gesehen. | Я подивився фільм. | h
+gemacht | gemacht | - | зробив (machen → hat gemacht) | Hast du die Hausaufgabe gemacht? | Ти зробив домашнє завдання? | ach
+gegessen | gegessen | - | з'їв (essen → hat gegessen) | Ich habe schon gegessen. | Я вже поїв. | short
+getrunken | getrunken | - | випив (trinken → hat getrunken) | Er hat Kaffee getrunken. | Він випив каву. | ng
+gekauft | gekauft | - | купив (kaufen → hat gekauft) | Sie hat Brot gekauft. | Вона купила хліб. | au_eu
+
+## past2 | Минулий час: Perfekt 2 | A2 | 1
+gekommen | gekommen | - | прийшов (kommen → ist gekommen) | Der Bus ist spät gekommen. | Автобус прийшов пізно. | short
+genommen | genommen | - | взяв (nehmen → hat genommen) | Ich habe ein Taxi genommen. | Я взяв таксі. | short
+gegeben | gegeben | - | дав (geben → hat gegeben) | Sie hat mir das Buch gegeben. | Вона дала мені книжку. | long
+gefunden | gefunden | - | знайшов (finden → hat gefunden) | Ich habe meinen Schlüssel gefunden. | Я знайшов свій ключ. | final
+geschrieben | geschrieben | - | написав (schreiben → hat geschrieben) | Ich habe eine E-Mail geschrieben. | Я написав лист. | ie
+gesprochen | gesprochen | - | говорив (sprechen → hat gesprochen) | Wir haben Deutsch gesprochen. | Ми говорили німецькою. | sp
+geschlafen | geschlafen | - | спав (schlafen → hat geschlafen) | Ich habe gut geschlafen. | Я добре спав. | sch
+
+## plans | Плани | A2 | 1
+plan | der Plan | die Pläne | план | Was ist dein Plan? | Який у тебе план? | long
+urlaub | der Urlaub | die Urlaube | відпустка | Im Sommer mache ich Urlaub. | Улітку я йду у відпустку. | au_eu
+wochenende | das Wochenende | die Wochenenden | вихідні | Schönes Wochenende! | Гарних вихідних! | e_end
+bald | bald | - | скоро | Bis bald! | До зустрічі! | final
+spaeter | später | - | пізніше | Ich rufe dich später an. | Я подзвоню тобі пізніше. | ae
+vielleicht | vielleicht | - | можливо | Vielleicht komme ich morgen. | Можливо, я прийду завтра. | ich
+fertig | fertig | - | готовий | Bist du fertig? | Ти готовий? | ich
+
+## work2 | Робота | A2 | 1
+chef | der Chef | die Chefs | начальник, шеф | Mein Chef ist sehr nett. | Мій начальник дуже приємний. | sch
+besprechung | die Besprechung | die Besprechungen | нарада | Die Besprechung beginnt um zehn. | Нарада починається о десятій. | sp
+kollege | der Kollege | die Kollegen | колега | Mein Kollege hilft mir. | Мій колега мені допомагає. | e_end
+vorstellungsgespraech | das Vorstellungsgespräch | die Vorstellungsgespräche | співбесіда | Morgen habe ich ein Vorstellungsgespräch. | Завтра в мене співбесіда. | v
+beschaeftigt | beschäftigt | - | зайнятий | Ich bin heute sehr beschäftigt. | Я сьогодні дуже зайнятий. | ae
+gehalt | das Gehalt | die Gehälter | зарплата | Das Gehalt kommt am Monatsende. | Зарплата приходить у кінці місяця. | h
+firma | die Firma | die Firmen | фірма, компанія | Ich arbeite in einer kleinen Firma. | Я працюю в маленькій фірмі. | r
+
+## transport | Транспорт | A2 | 1
+flug | der Flug | die Flüge | рейс, політ | Der Flug dauert zwei Stunden. | Політ триває дві години. | final
+gepaeck | das Gepäck | - | багаж | Wo ist mein Gepäck? | Де мій багаж? | ae
+fahrplan | der Fahrplan | die Fahrpläne | розклад руху | Schau mal auf den Fahrplan. | Поглянь на розклад. | h
+bahnsteig | der Bahnsteig | die Bahnsteige | платформа | Der Zug steht am Bahnsteig drei. | Потяг стоїть на третій платформі. | ei
+fahrer_bus | der Busfahrer | die Busfahrer | водій автобуса | Der Busfahrer ist freundlich. | Водій автобуса привітний. | er
+verpassen | verpassen | - | пропустити, запізнитися на | Ich habe den Bus verpasst. | Я запізнився на автобус. | v
+abfliegen | abfliegen | - | вилітати | Wir müssen um acht Uhr abfliegen. | Ми маємо вилетіти о восьмій. | ie
+
+## city2 | Дорога в місті | A2 | 1
+kreuzung | die Kreuzung | die Kreuzungen | перехрестя | An der Kreuzung gehen Sie links. | На перехресті поверніть ліворуч. | eu
+verkehr | der Verkehr | - | рух, затори | Heute ist viel Verkehr. | Сьогодні великий рух. | v
+weg | der Weg | die Wege | дорога, шлях | Kennen Sie den Weg zum Bahnhof? | Ви знаєте дорогу до вокзалу? | final
+stadtplan | der Stadtplan | die Stadtpläne | мапа міста | Ich brauche einen Stadtplan. | Мені потрібна мапа міста. | sp
+gegenueber | gegenüber | - | навпроти | Die Post ist gegenüber. | Пошта навпроти. | ue
+neben | neben | - | поруч, біля | Die Bank ist neben dem Kino. | Банк поруч із кінотеатром. | long
+hinter | hinter | - | за, позаду | Der Parkplatz ist hinter dem Haus. | Парковка за будинком. | er
+
+## describe3 | Опис 3 | A2 | 1
+einfach | einfach | - | простий | Die Aufgabe ist einfach. | Завдання просте. | ach
+schwierig | schwierig | - | складний | Deutsch ist manchmal schwierig. | Німецька іноді складна. | ich
+wichtig | wichtig | - | важливий | Das ist sehr wichtig. | Це дуже важливо. | ich
+anders | anders | - | інакший | Hier ist alles anders. | Тут усе інакше. | er
+gleich | gleich | - | однаковий; зараз | Wir haben das gleiche Auto. | У нас однакова машина. | ei
+interessant | interessant | - | цікавий | Das Buch ist sehr interessant. | Книжка дуже цікава. | short
+gefaehrlich | gefährlich | - | небезпечний | Die Straße ist gefährlich. | Вулиця небезпечна. | ae
+
+## linkers | Слова-зв'язки | A2 | 1
+weil | weil | - | бо, тому що | Ich bleibe zu Hause, weil ich krank bin. | Я лишаюся вдома, бо хворий. | ei
+aber | aber | - | але | Das Hotel ist klein, aber schön. | Готель маленький, але гарний. | er
+auch | auch | - | також | Ich komme auch mit. | Я теж піду. | ach
+immer | immer | - | завжди | Er ist immer pünktlich. | Він завжди пунктуальний. | short
+meistens | meistens | - | здебільшого | Meistens fahre ich mit dem Rad. | Здебільшого я їжджу на велосипеді. | ei
+oft | oft | - | часто | Wir gehen oft ins Kino. | Ми часто ходимо в кіно. | -
+nie | nie | - | ніколи | Ich trinke nie Kaffee. | Я ніколи не п'ю каву. | ie
+
+## it_basic | IT: основи | A2 | 1
+programm | das Programm | die Programme | програма | Das Programm ist kostenlos. | Програма безкоштовна. | short
+app | die App | die Apps | застосунок | Ich lerne mit einer App. | Я вчуся із застосунком. | -
+webseite | die Webseite | die Webseiten | сайт | Die Webseite ist neu. | Сайт новий. | w
+daten | die Daten | - | дані | Die Daten sind sicher. | Дані в безпеці. | long
+laptop | der Laptop | die Laptops | ноутбук | Mein Laptop ist alt. | Мій ноутбук старий. | -
+code | der Code | die Codes | код | Der Code funktioniert. | Код працює. | -
+tastatur | die Tastatur | die Tastaturen | клавіатура | Die Tastatur ist kaputt. | Клавіатура зламалася. | r
+
+## it_code | IT: код і помилки | A2 | 1
+fehlermeldung | die Fehlermeldung | die Fehlermeldungen | повідомлення про помилку | Ich sehe eine Fehlermeldung. | Я бачу повідомлення про помилку. | ng
+installieren | installieren | - | встановити | Installiere die App auf dem Handy. | Встанови застосунок на телефон. | ie
+herunterladen | herunterladen | - | завантажити | Ich lade die Datei herunter. | Я завантажую файл. | er
+loeschen | löschen | - | видалити | Bitte lösch das Foto. | Будь ласка, видали фото. | oe
+speichern | speichern | - | зберегти | Vergiss nicht zu speichern! | Не забудь зберегти! | sp
+version | die Version | die Versionen | версія | Die neue Version ist da. | Нова версія вже є. | v
+datei | die Datei | die Dateien | файл | Die Datei ist zu groß. | Файл завеликий. | ei
+
+## ai_docs | ШІ і документація | A2 | 1
+modell | das Modell | die Modelle | модель | Das Modell ist sehr klug. | Модель дуже розумна. | short
+anfrage | die Anfrage | die Anfragen | запит | Schreib eine kurze Anfrage. | Напиши короткий запит. | e_end
+beispiel | das Beispiel | die Beispiele | приклад | Hier ist ein Beispiel. | Ось приклад. | ei
+schritt | der Schritt | die Schritte | крок | Schritt für Schritt. | Крок за кроком. | sch
+nutzer | der Nutzer | die Nutzer | користувач | Der Nutzer stellt eine Frage. | Користувач ставить запитання. | er
+anleitung | die Anleitung | die Anleitungen | інструкція | Lies zuerst die Anleitung. | Спочатку прочитай інструкцію. | ng
+ergebnis | das Ergebnis | die Ergebnisse | результат | Das Ergebnis ist gut. | Результат хороший. | -

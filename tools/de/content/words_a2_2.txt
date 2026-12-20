@@ -1,0 +1,145 @@
+# A2 частина 2.
+
+## hotel | Готель | A2 | 2
+aufzug | der Aufzug | die Aufzüge | ліфт | Der Aufzug ist kaputt. | Ліфт зламаний. | z
+gast | der Gast | die Gäste | гість | Der Gast wartet an der Rezeption. | Гість чекає на рецепції. | final
+uebernachten | übernachten | - | ночувати | Wir übernachten im Hotel. | Ми ночуємо в готелі. | ach
+einzelzimmer | das Einzelzimmer | die Einzelzimmer | одномісний номер | Ich möchte ein Einzelzimmer. | Я хочу одномісний номер. | z
+doppelzimmer | das Doppelzimmer | die Doppelzimmer | двомісний номер | Das Doppelzimmer kostet neunzig Euro. | Двомісний номер коштує дев'яносто євро. | short
+reservieren | reservieren | - | бронювати | Ich möchte ein Zimmer reservieren. | Я хочу забронювати номер. | v
+halbpension | die Halbpension | - | напівпансіон | Das Zimmer ist mit Halbpension. | Номер із напівпансіоном. | h_start
+
+## cafe2 | У кафе 2 | A2 | 2
+scharf | scharf | - | гострий | Die Suppe ist sehr scharf. | Суп дуже гострий. | sch
+suess | süß | - | солодкий | Der Kuchen ist zu süß. | Пиріг занадто солодкий. | ss
+sauer | sauer | - | кислий; сердитий | Die Zitrone ist sauer. | Лимон кислий. | au_eu
+bitter | bitter | - | гіркий | Der Kaffee ist bitter. | Кава гірка. | er
+frisch | frisch | - | свіжий | Das Brot ist frisch. | Хліб свіжий. | sch
+salzig | salzig | - | солоний | Die Pommes sind zu salzig. | Картопля фрі занадто солона. | ich
+trinkgeld | das Trinkgeld | - | чайові | Wir geben dem Kellner Trinkgeld. | Ми даємо офіціантові чайові. | final
+
+## weather2 | Погода 2 | A2 | 2
+sonnig | sonnig | - | сонячний | Morgen wird es sonnig. | Завтра буде сонячно. | ich
+bewoelkt | bewölkt | - | хмарний | Heute ist es bewölkt. | Сьогодні хмарно. | oe
+windig | windig | - | вітряний | Am Meer ist es windig. | Біля моря вітряно. | ich
+neblig | neblig | - | туманний | Am Morgen ist es neblig. | Зранку туманно. | ich
+glatteis | das Glatteis | - | ожеледиця | Vorsicht, Glatteis! | Обережно, ожеледиця! | ei
+temperatur | die Temperatur | die Temperaturen | температура | Die Temperatur ist niedrig. | Температура низька. | r
+grad | der Grad | die Grade | градус | Heute sind es zwanzig Grad. | Сьогодні двадцять градусів. | final
+
+## phone | Телефон і зв'язок | A2 | 2
+anruf | der Anruf | die Anrufe | дзвінок | Danke für deinen Anruf. | Дякую за твій дзвінок. | -
+nachricht | die Nachricht | die Nachrichten | повідомлення | Ich schreibe dir eine Nachricht. | Я напишу тобі повідомлення. | ach
+akku | der Akku | die Akkus | акумулятор, батарея | Mein Akku ist leer. | У мене розрядилася батарея. | short
+ladegeraet | das Ladegerät | die Ladegeräte | зарядка | Hast du ein Ladegerät? | У тебе є зарядка? | ae
+empfang | der Empfang | - | сигнал, зв'язок | Hier gibt es keinen Empfang. | Тут немає зв'язку. | pf
+nummer | die Nummer | die Nummern | номер | Gib mir deine Nummer. | Дай мені свій номер. | er
+kontakt | der Kontakt | die Kontakte | контакт | Wir bleiben in Kontakt. | Ми будемо на зв'язку. | -
+
+## housework | Хатні справи | A2 | 2
+waesche | die Wäsche | - | прання, білизна | Ich wasche heute die Wäsche. | Я сьогодні перу білизну. | ae
+buegeleisen | das Bügeleisen | die Bügeleisen | праска | Das Bügeleisen ist heiß. | Праска гаряча. | ue
+staub | der Staub | - | пил | Auf dem Regal liegt Staub. | На полиці пил. | sp
+staubsaugen | staubsaugen | - | пилососити | Am Samstag sauge ich Staub. | У суботу я пилососю. | au_eu
+spuelmaschine | die Spülmaschine | die Spülmaschinen | посудомийка | Die Spülmaschine ist voll. | Посудомийка повна. | ue
+ordentlich | ordentlich | - | охайний | Dein Zimmer ist sehr ordentlich. | Твоя кімната дуже охайна. | ich
+wischen | wischen | - | витирати, мити (підлогу) | Ich wische den Boden. | Я мию підлогу. | sch
+
+## clothes2 | Одяг 2 | A2 | 2
+jeans | die Jeans | die Jeans | джинси | Meine Jeans sind blau. | Мої джинси сині. | -
+strumpfhose | die Strumpfhose | die Strumpfhosen | колготки | Die Strumpfhose ist schwarz. | Колготки чорні. | pf
+kleidung | die Kleidung | - | одяг | Ich brauche neue Kleidung. | Мені потрібен новий одяг. | ng
+unterhose | die Unterhose | die Unterhosen | труси | Die Unterhose ist im Schrank. | Труси в шафі. | h_start
+schlafanzug | der Schlafanzug | die Schlafanzüge | піжама | Mein Schlafanzug ist warm. | Моя піжама тепла. | z
+sandale | die Sandale | die Sandalen | сандалія | Im Sommer trage ich Sandalen. | Улітку я ношу сандалії. | s
+tragen | tragen | - | носити (одяг) | Ich trage gern bunte Sachen. | Я люблю носити яскраві речі. | final
+
+## looks | Зовнішність | A2 | 2
+lockig | lockig | - | кучерявий | Sie hat lockige Haare. | У неї кучеряве волосся. | ich
+blond | blond | - | світловолосий | Mein Bruder ist blond. | Мій брат світловолосий. | final
+schlank | schlank | - | стрункий | Sie ist groß und schlank. | Вона висока і струнка. | sch
+dick | dick | - | товстий | Die Katze ist zu dick. | Кіт занадто товстий. | -
+huebsch | hübsch | - | гарненький | Das Kleid ist hübsch. | Сукня гарненька. | ue
+glatze | die Glatze | die Glatzen | лисина | Mein Opa hat eine Glatze. | У мого дідуся лисина. | z
+aussehen | aussehen | - | виглядати | Du siehst heute gut aus. | Ти сьогодні гарно виглядаєш. | au_eu
+
+## town | Місто 2 | A2 | 2
+theater | das Theater | die Theater | театр | Heute gehen wir ins Theater. | Сьогодні ми йдемо до театру. | er
+dom | der Dom | die Dome | собор | Der Kölner Dom ist sehr alt. | Кельнський собор дуже старий. | long
+schloss | das Schloss | die Schlösser | замок, палац | Das Schloss liegt auf dem Berg. | Замок стоїть на горі. | ss
+denkmal | das Denkmal | die Denkmäler | пам'ятник | Das Denkmal steht im Park. | Пам'ятник стоїть у парку. | final
+altstadt | die Altstadt | die Altstädte | старе місто | Die Altstadt ist sehr schön. | Старе місто дуже гарне. | sp
+fussgaengerzone | die Fußgängerzone | die Fußgängerzonen | пішохідна зона | In der Fußgängerzone gibt es viele Läden. | У пішохідній зоні багато крамниць. | ss
+einkaufszentrum | das Einkaufszentrum | die Einkaufszentren | торговий центр | Das Einkaufszentrum ist groß. | Торговий центр великий. | z
+
+## travel3 | У дорозі | A2 | 2
+abflug | der Abflug | die Abflüge | виліт | Der Abflug ist um neun Uhr. | Виліт о дев'ятій. | final
+sitzplatz | der Sitzplatz | die Sitzplätze | місце (для сидіння) | Ist dieser Sitzplatz frei? | Це місце вільне? | z
+grenze | die Grenze | die Grenzen | кордон | Wir sind an der Grenze. | Ми на кордоні. | z
+rucksack | der Rucksack | die Rucksäcke | рюкзак | Mein Rucksack ist schwer. | Мій рюкзак важкий. | ach
+fahrgast | der Fahrgast | die Fahrgäste | пасажир | Alle Fahrgäste steigen aus. | Усі пасажири виходять. | final
+ausweis | der Ausweis | die Ausweise | посвідчення особи | Zeigen Sie bitte Ihren Ausweis. | Покажіть, будь ласка, ваше посвідчення. | ei
+einsteigen | einsteigen | - | сідати (в транспорт) | Bitte schnell einsteigen! | Будь ласка, швидко заходьте! | sp
+
+## past3 | Минулий час: Perfekt 3 | A2 | 2
+geschwommen | geschwommen | - | плавав (schwimmen → ist geschwommen) | Ich bin im See geschwommen. | Я плавав в озері. | sch
+gelesen | gelesen | - | прочитав (lesen → hat gelesen) | Ich habe das Buch gelesen. | Я прочитав книжку. | s
+geholfen | geholfen | - | допоміг (helfen → hat geholfen) | Er hat mir geholfen. | Він мені допоміг. | h
+gearbeitet | gearbeitet | - | працював (arbeiten → hat gearbeitet) | Ich habe lange gearbeitet. | Я довго працював. | ei
+gewohnt | gewohnt | - | жив (wohnen → hat gewohnt) | Wir haben in Kiew gewohnt. | Ми жили в Києві. | h
+gespielt | gespielt | - | грав (spielen → hat gespielt) | Die Kinder haben Fußball gespielt. | Діти грали у футбол. | sp
+verloren | verloren | - | загубив (verlieren → hat verloren) | Ich habe mein Handy verloren. | Я загубив телефон. | v
+
+## compare | Порівняння | A2 | 2
+besser | besser | - | кращий, краще | Heute geht es mir besser. | Сьогодні мені краще. | er
+schlechter | schlechter | - | гірший, гірше | Das Wetter wird schlechter. | Погода стає гіршою. | sch
+groesser | größer | - | більший | Berlin ist größer als München. | Берлін більший за Мюнхен. | oe
+billiger | billiger | - | дешевший | Das Brot ist hier billiger. | Хліб тут дешевший. | er
+mehr | mehr | - | більше | Ich brauche mehr Zeit. | Мені потрібно більше часу. | h
+weniger | weniger | - | менше | Ich esse weniger Zucker. | Я їм менше цукру. | er
+als | als | - | ніж | Tee ist besser als Kaffee. | Чай кращий за каву. | -
+
+## often | Як часто | A2 | 2
+manchmal | manchmal | - | іноді | Manchmal koche ich selbst. | Іноді я готую сам. | ach
+selten | selten | - | рідко | Ich fahre selten Auto. | Я рідко їжджу автомобілем. | s
+einmal | einmal | - | один раз | Ich war einmal in Wien. | Я був у Відні один раз. | ei
+zweimal | zweimal | - | двічі | Ich esse zweimal am Tag. | Я їм двічі на день. | z
+vor | vor | - | тому; перед | Ich bin vor zwei Jahren gekommen. | Я приїхав два роки тому. | v
+waehrend | während | - | під час | Während des Essens telefoniere ich nicht. | Під час їжі я не говорю по телефону. | ae
+bis | bis | - | до (часу) | Ich arbeite bis sechs Uhr. | Я працюю до шостої. | -
+
+## friends | Друзі і гості | A2 | 2
+einladen | einladen | - | запрошувати | Ich lade dich zum Essen ein. | Я запрошую тебе на обід. | ei
+feiern | feiern | - | святкувати | Wir feiern meinen Geburtstag. | Ми святкуємо мій день народження. | ei
+vorstellen | vorstellen | - | знайомити, представляти | Darf ich dir meine Frau vorstellen? | Можна познайомити тебе з моєю дружиною? | v
+plaudern | plaudern | - | балакати | Wir plaudern beim Kaffee. | Ми балакаємо за кавою. | au_eu
+versprechen | versprechen | - | обіцяти | Ich verspreche es dir. | Я тобі обіцяю. | v
+vermissen | vermissen | - | сумувати за | Ich vermisse meine Familie. | Я сумую за своєю родиною. | short
+einladung | die Einladung | die Einladungen | запрошення | Danke für die Einladung! | Дякую за запрошення! | ng
+
+## it_devices | IT: файли і пристрої | A2 | 2
+ordner | der Ordner | die Ordner | папка | Die Datei ist im Ordner. | Файл у папці. | er
+hochladen | hochladen | - | вивантажити (на сервер) | Ich lade das Foto hoch. | Я вивантажую фото. | ach
+drucker | der Drucker | die Drucker | принтер | Der Drucker hat kein Papier. | У принтері немає паперу. | er
+kabel | das Kabel | die Kabel | кабель | Das Kabel ist zu kurz. | Кабель закороткий. | long
+klicken | klicken | - | клацати | Klicken Sie auf den Knopf. | Натисніть на кнопку. | short
+link | der Link | die Links | посилання | Ich schicke dir den Link. | Я надішлю тобі посилання. | -
+einstellungen | die Einstellungen | - | налаштування | Öffne die Einstellungen. | Відкрий налаштування. | ng
+
+## it_web | IT: онлайн і акаунт | A2 | 2
+browser | der Browser | die Browser | браузер | Öffne den Browser. | Відкрий браузер. | er
+anmelden | anmelden | - | увійти (в акаунт) | Ich muss mich zuerst anmelden. | Мені треба спочатку увійти. | -
+benutzername | der Benutzername | die Benutzernamen | ім'я користувача | Wie ist dein Benutzername? | Яке в тебе ім'я користувача? | e_end
+aktualisieren | aktualisieren | - | оновлювати | Bitte aktualisiere die App. | Будь ласка, онови застосунок. | ie
+suche | die Suche | die Suchen | пошук | Die Suche dauert lange. | Пошук триває довго. | ach
+konto | das Konto | die Konten | акаунт; рахунок | Ich habe ein neues Konto. | У мене новий акаунт. | -
+abmelden | abmelden | - | вийти (з акаунта) | Ich möchte mich jetzt abmelden. | Я хочу зараз вийти з акаунта. | -
+
+## ai_basic | ШІ: перші кроки | A2 | 2
+chatbot | der Chatbot | die Chatbots | чат-бот | Der Chatbot antwortet schnell. | Чат-бот відповідає швидко. | -
+assistent | der Assistent | die Assistenten | помічник | Der Assistent hilft mir. | Помічник мені допомагає. | short
+uebersetzen | übersetzen | - | перекладати | Kannst du das übersetzen? | Можеш це перекласти? | ue
+zusammenfassung | die Zusammenfassung | die Zusammenfassungen | короткий зміст | Schreib eine kurze Zusammenfassung. | Напиши короткий зміст. | z
+bild | das Bild | die Bilder | зображення, картина | Das Bild ist sehr schön. | Зображення дуже гарне. | final
+stimme | die Stimme | die Stimmen | голос | Die Stimme klingt natürlich. | Голос звучить природно. | sp
+pruefen | prüfen | - | перевіряти | Bitte prüf die Antwort. | Будь ласка, перевір відповідь. | ue

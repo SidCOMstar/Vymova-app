@@ -1,0 +1,145 @@
+# A2 частина 8.
+
+## birds | Птахи | A2 | 8
+taube | die Taube | die Tauben | голуб | Auf dem Platz sitzen viele Tauben. | На площі сидить багато голубів. | au_eu
+eule | die Eule | die Eulen | сова | Die Eule schläft am Tag. | Сова спить удень. | eu
+adler | der Adler | die Adler | орел | Der Adler fliegt hoch. | Орел літає високо. | er
+schwan | der Schwan | die Schwäne | лебідь | Der Schwan schwimmt auf dem See. | Лебідь плаває на озері. | sch
+feder | die Feder | die Federn | перо | Die Feder ist weiß. | Перо біле. | er
+nest | das Nest | die Nester | гніздо | Im Baum ist ein Nest. | На дереві гніздо. | -
+fluegel | der Flügel | die Flügel | крило | Der Vogel hat einen kaputten Flügel. | У птаха пошкоджене крило. | ue
+
+## bake_shop | У пекарні | A2 | 8
+laib | der Laib | die Laibe | буханець | Ein Laib Brot, bitte. | Буханець хліба, будь ласка. | ei
+breze | die Brezel | die Brezeln | крендель | Ich esse eine Brezel. | Я їм крендель. | z
+croissant | das Croissant | die Croissants | круасан | Das Croissant ist noch warm. | Круасан ще теплий. | -
+berliner | der Berliner | die Berliner | пончик | Ein Berliner mit Marmelade, bitte. | Пончик із джемом, будь ласка. | er
+muffin | der Muffin | die Muffins | мафін | Der Muffin ist mit Schokolade. | Мафін із шоколадом. | -
+kruste | die Kruste | die Krusten | скоринка | Die Kruste ist knusprig. | Скоринка хрустка. | sp
+vollkorn | das Vollkornbrot | die Vollkornbrote | цільнозерновий хліб | Ich kaufe Vollkornbrot. | Я купую цільнозерновий хліб. | v
+
+## fitting | Примірка одягу | A2 | 8
+umkleidekabine | die Umkleidekabine | die Umkleidekabinen | примірочна | Wo ist die Umkleidekabine? | Де примірочна? | ei
+mittel | mittel | - | середній (розмір) | Ich brauche Größe mittel. | Мені потрібен середній розмір. | short
+eng_kleid | zu eng | - | затісний | Die Hose ist zu eng. | Штани затісні. | ng
+weit_kleid | zu weit | - | завеликий, широкий | Das Hemd ist zu weit. | Сорочка завелика. | ei
+passen | passen | - | пасувати за розміром | Die Schuhe passen gut. | Туфлі добре сидять. | short
+stehen_kleid | gut stehen | - | личити | Die Farbe steht dir gut. | Цей колір тобі личить. | sp
+umtauschen | umtauschen | - | обміняти (товар) | Kann ich die Jacke umtauschen? | Можна обміняти куртку? | au_eu
+
+## plants | Дерева й квіти | A2 | 8
+eiche | die Eiche | die Eichen | дуб | Die Eiche ist sehr alt. | Дуб дуже старий. | ich
+kiefer | die Kiefer | die Kiefern | сосна | Im Wald stehen viele Kiefern. | У лісі багато сосен. | ie
+birke | die Birke | die Birken | береза | Die Birke hat eine weiße Rinde. | У берези біла кора. | r
+rose | die Rose | die Rosen | троянда | Ich schenke dir eine Rose. | Я дарую тобі троянду. | s
+tulpe | die Tulpe | die Tulpen | тюльпан | Die Tulpe ist gelb. | Тюльпан жовтий. | e_end
+sonnenblume | die Sonnenblume | die Sonnenblumen | соняшник | Die Sonnenblume ist groß. | Соняшник великий. | s
+gras | das Gras | - | трава | Das Gras ist grün. | Трава зелена. | long
+
+## zoo2 | У зоопарку | A2 | 8
+giraffe | die Giraffe | die Giraffen | жирафа | Die Giraffe hat einen langen Hals. | У жирафи довга шия. | short
+zebra | das Zebra | die Zebras | зебра | Das Zebra ist schwarz und weiß. | Зебра чорно-біла. | z
+kaenguru | das Känguru | die Kängurus | кенгуру | Das Känguru springt hoch. | Кенгуру високо стрибає. | ae
+pinguin | der Pinguin | die Pinguine | пінгвін | Der Pinguin kann nicht fliegen. | Пінгвін не вміє літати. | ng
+kamel | das Kamel | die Kamele | верблюд | Das Kamel lebt in der Wüste. | Верблюд живе в пустелі. | long
+nilpferd | das Nilpferd | die Nilpferde | бегемот | Das Nilpferd ist im Wasser. | Бегемот у воді. | pf
+krokodil | das Krokodil | die Krokodile | крокодил | Das Krokodil hat große Zähne. | У крокодила великі зуби. | long
+
+## forest_animals | Лісові тварини | A2 | 8
+eichhoernchen | das Eichhörnchen | die Eichhörnchen | білка | Das Eichhörnchen sammelt Nüsse. | Білка збирає горіхи. | oe
+igel | der Igel | die Igel | їжак | Der Igel schläft im Winter. | Їжак спить узимку. | long
+hirsch | der Hirsch | die Hirsche | олень | Im Wald steht ein Hirsch. | У лісі стоїть олень. | sch
+reh | das Reh | die Rehe | косуля | Das Reh ist sehr scheu. | Косуля дуже полохлива. | h
+biber | der Biber | die Biber | бобер | Der Biber baut einen Damm. | Бобер будує греблю. | er
+dachs | der Dachs | die Dachse | борсук | Der Dachs lebt unter der Erde. | Борсук живе під землею. | ach
+eule_wald | der Specht | die Spechte | дятел | Der Specht klopft am Baum. | Дятел стукає по дереву. | sp
+
+## too_enough | Занадто й достатньо | A2 | 8
+zu_viel | zu viel | - | забагато | Das ist zu viel für mich. | Для мене це забагато. | v
+genug | genug | - | достатньо | Ich habe genug gegessen. | Я наївся. | -
+ziemlich | ziemlich | - | досить | Es ist ziemlich kalt. | Досить холодно. | ie
+bisschen | ein bisschen | - | трохи | Ich spreche ein bisschen Deutsch. | Я трохи говорю німецькою. | sch
+fast | fast | - | майже | Ich bin fast fertig. | Я майже готовий. | -
+sehr | sehr | - | дуже | Das ist sehr gut. | Це дуже добре. | h
+total | total | - | цілком, зовсім | Das ist total egal. | Це зовсім неважливо. | -
+
+## crafts | Рукоділля | A2 | 8
+stricken | stricken | - | в'язати | Oma strickt einen Schal. | Бабуся в'яже шарф. | sch
+naehen | nähen | - | шити | Ich nähe einen Knopf an. | Я пришиваю ґудзик. | ae
+nadel | die Nadel | die Nadeln | голка | Die Nadel ist spitz. | Голка гостра. | long
+faden | der Faden | die Fäden | нитка | Der Faden ist rot. | Нитка червона. | long
+toepfern | töpfern | - | ліпити з глини | Im Kurs töpfern wir Tassen. | На курсі ми ліпимо чашки з глини. | oe
+ton_erde | der Lehm | - | глина | Der Lehm ist nass. | Глина мокра. | h
+perle | die Perle | die Perlen | намистина; перлина | Die Kette hat blaue Perlen. | У намиста сині намистини. | r
+
+## breakdown | Щось зламалося | A2 | 8
+undicht | undicht | - | що протікає | Das Dach ist undicht. | Дах протікає. | ich
+kaputt | kaputt | - | зламаний | Meine Waschmaschine ist kaputt. | Моя пральна машина зламалася. | short
+stromausfall | der Stromausfall | die Stromausfälle | відключення світла | Wir haben einen Stromausfall. | У нас відключили світло. | sp
+verstopft | verstopft | - | забитий | Das Waschbecken ist verstopft. | Раковина забилася. | v
+klemmen | klemmen | - | заїдати | Die Tür klemmt. | Двері заїдають. | short
+tropfen_v | tropfen | - | капати | Das Wasser tropft von der Decke. | Вода капає зі стелі. | pf
+funktionieren | funktionieren | - | працювати (про техніку) | Die Heizung funktioniert nicht. | Опалення не працює. | ie
+
+## fast_food | Фастфуд | A2 | 8
+hotdog | der Hotdog | die Hotdogs | хот-дог | Ich nehme einen Hotdog. | Я візьму хот-дог. | -
+ketchup | der Ketchup | - | кетчуп | Mit Ketchup, bitte. | З кетчупом, будь ласка. | -
+senf | der Senf | - | гірчиця | Die Wurst mit Senf, bitte. | Сосиску з гірчицею, будь ласка. | s
+burger | der Burger | die Burger | бургер | Der Burger ist sehr groß. | Бургер дуже великий. | er
+currywurst | die Currywurst | die Currywürste | каррівурст | In Berlin essen alle Currywurst. | У Берліні всі їдять каррівурст. | -
+doener | der Döner | die Döner | шаурма (донер) | Einen Döner ohne Zwiebeln, bitte. | Донер без цибулі, будь ласка. | oe
+imbiss | der Imbiss | die Imbisse | закусочна | Der Imbiss ist an der Ecke. | Закусочна на розі. | short
+
+## holiday_plan | Плануємо відпустку | A2 | 8
+prospekt | der Prospekt | die Prospekte | буклет | Hier ist ein Prospekt über Berlin. | Ось буклет про Берлін. | sp
+jugendherberge | die Jugendherberge | die Jugendherbergen | хостел | Wir schlafen in der Jugendherberge. | Ми ночуємо в хостелі. | j
+reisebuero | das Reisebüro | die Reisebüros | турагенція | Ich buche die Reise im Reisebüro. | Я бронюю поїздку в турагенції. | ue
+pauschalreise | die Pauschalreise | die Pauschalreisen | пакетний тур | Die Pauschalreise ist günstig. | Пакетний тур недорогий. | au_eu
+reisefuehrer | der Reiseführer | die Reiseführer | путівник | Der Reiseführer ist auf Deutsch. | Путівник німецькою. | ue
+buchen | buchen | - | бронювати | Ich buche einen Flug. | Я бронюю квиток на літак. | ach
+unterkunft | die Unterkunft | die Unterkünfte | житло (на час поїздки) | Die Unterkunft ist sauber. | Житло чисте. | -
+
+## small_talk | Коротка розмова | A2 | 8
+wie_gehts | Wie geht's? | - | Як справи? | Hallo, wie geht's? | Привіт, як справи? | -
+nicht_schlecht | nicht schlecht | - | непогано | Danke, nicht schlecht. | Дякую, непогано. | ich
+uebrigens | übrigens | - | до речі | Übrigens, ich habe Neuigkeiten. | До речі, у мене новини. | ue
+egal | egal | - | неважливо, однаково | Das ist mir egal. | Мені однаково. | long
+bis_spaeter | bis später | - | до зустрічі | Tschüss, bis später! | Бувай, до зустрічі! | ae
+na_ja | na ja | - | ну що ж | Na ja, das ist nicht so schlimm. | Ну що ж, це не так погано. | -
+schoenen_tag | Schönen Tag! | - | Гарного дня! | Danke, schönen Tag noch! | Дякую, гарного дня! | oe
+
+## cleaning2 | Прибирання | A2 | 8
+wischmopp | der Wischmopp | die Wischmopps | швабра | Der Wischmopp ist nass. | Швабра мокра. | w
+eimer | der Eimer | die Eimer | відро | Der Eimer ist voll Wasser. | Відро повне води. | ei
+schwamm | der Schwamm | die Schwämme | губка | Nimm den Schwamm. | Візьми губку. | sch
+besen | der Besen | die Besen | мітла | Der Besen steht in der Ecke. | Мітла стоїть у кутку. | long
+kehrschaufel | die Kehrschaufel | die Kehrschaufeln | совок | Gib mir die Kehrschaufel. | Дай мені совок. | au_eu
+lappen | der Lappen | die Lappen | ганчірка | Ich putze mit einem Lappen. | Я прибираю ганчіркою. | short
+putzmittel | das Putzmittel | die Putzmittel | миючий засіб | Das Putzmittel riecht stark. | Миючий засіб сильно пахне. | z
+
+## it_backup | IT: резервні копії | A2 | 8
+wiederherstellen | wiederherstellen | - | відновити | Kann man die Datei wiederherstellen? | Можна відновити файл? | ie
+cloud | die Cloud | die Clouds | хмара (сховище) | Meine Fotos sind in der Cloud. | Мої фото в хмарі. | -
+zip_datei | die ZIP-Datei | die ZIP-Dateien | zip-архів | Ich schicke dir eine ZIP-Datei. | Я надішлю тобі zip-архів. | z
+papierkorb | der Papierkorb | die Papierkörbe | кошик | Die Datei ist im Papierkorb. | Файл у кошику. | ie
+festplatte | die Festplatte | die Festplatten | жорсткий диск | Die Festplatte ist voll. | Жорсткий диск заповнений. | sp
+speicherkarte | die Speicherkarte | die Speicherkarten | карта пам'яті | Die Speicherkarte ist in der Kamera. | Карта пам'яті в камері. | sp
+sicherung | die Sicherung | die Sicherungen | резервна копія | Mach jede Woche eine Sicherung. | Роби резервну копію щотижня. | ng
+
+## it_help | IT: техпідтримка | A2 | 8
+haengen | hängen | - | зависати | Der Computer hängt schon wieder. | Комп'ютер знову зависає. | ng
+neu_installieren | neu installieren | - | перевстановити | Du musst die App neu installieren. | Тобі треба перевстановити застосунок. | ie
+support | der Support | - | служба підтримки | Ruf den Support an. | Зателефонуй у службу підтримки. | -
+einstecken | einstecken | - | вставити (в розетку) | Steck das Kabel ein. | Встав кабель. | ich
+steckdose | die Steckdose | die Steckdosen | розетка | Die Steckdose ist hinter dem Sofa. | Розетка за диваном. | sch
+ausschalten | ausschalten | - | вимкнути | Schalte den Computer aus. | Вимкни комп'ютер. | sch
+einschalten | einschalten | - | увімкнути | Schalte das Gerät ein. | Увімкни пристрій. | ei
+
+## ai_voice | ШІ: голосові помічники | A2 | 8
+sprachassistent | der Sprachassistent | die Sprachassistenten | голосовий помічник | Der Sprachassistent versteht mich. | Голосовий помічник мене розуміє. | sp
+smarter_lautsprecher | der smarte Lautsprecher | die smarten Lautsprecher | розумна колонка | Der smarte Lautsprecher spielt Musik. | Розумна колонка грає музику. | sp
+aktivierungswort | das Aktivierungswort | die Aktivierungswörter | слово-активатор | Sag zuerst das Aktivierungswort. | Спочатку скажи слово-активатор. | v
+timer | der Timer | die Timer | таймер | Stell einen Timer auf zehn Minuten. | Постав таймер на десять хвилин. | er
+diktieren | diktieren | - | диктувати | Ich diktiere eine Nachricht. | Я диктую повідомлення. | ie
+befehl | der Befehl | die Befehle | команда | Der Befehl ist falsch. | Команда неправильна. | long
+wecker_stellen | den Wecker stellen | - | поставити будильник | Kannst du den Wecker stellen? | Можеш поставити будильник? | sp

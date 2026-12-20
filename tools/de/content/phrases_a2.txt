@@ -1,0 +1,386 @@
+# Речення й діалоги A2 (частини 1–8). Формат як у phrases_a1_2_5.txt.
+
+## ds2a_weekend | Мої вихідні | Що я робив (Perfekt) | 1 | S | past,past2,plans
+- Am Samstag bin ich in die Stadt gefahren. | У суботу я поїхав у місто.
+- Ich habe neue Schuhe gekauft. | Я купив нове взуття.
+- Am Abend haben wir Pizza gegessen. | Увечері ми їли піцу.
+- Am Sonntag habe ich lange geschlafen. | У неділю я довго спав.
+- Dann habe ich meine Oma angerufen. | Потім я подзвонив бабусі.
+- Vielleicht fahren wir bald ans Meer. | Можливо, ми скоро поїдемо на море.
+## ds2a_health | Я захворів | Здоров'я і почуття | 1 | S | health,feelings,linkers
+- Ich bleibe heute zu Hause, weil ich Fieber habe. | Я сьогодні вдома, бо в мене температура.
+- Ich habe starke Kopfschmerzen. | У мене сильно болить голова.
+- Der Arzt gibt mir ein Medikament. | Лікар дає мені ліки.
+- Meine Mutter ist sehr besorgt. | Моя мама дуже стурбована.
+- Ich bin nie gern krank. | Я ніколи не люблю хворіти.
+- Morgen geht es mir bestimmt besser. | Завтра мені точно буде краще.
+## ds2a_work | Нова робота | Робота і комп'ютер | 1 | S | work2,it_basic,it_code
+- Ich arbeite jetzt in einer kleinen Firma. | Тепер я працюю в маленькій фірмі.
+- Mein Chef ist streng, aber fair. | Мій начальник суворий, але справедливий.
+- Jeden Montag haben wir eine Besprechung. | Щопонеділка в нас нарада.
+- Ich speichere alle Dateien im Ordner. | Я зберігаю всі файли в папці.
+- Das neue Programm ist ziemlich einfach. | Нова програма досить проста.
+- Meine Kollegen sind sehr nett. | Мої колеги дуже приємні.
+## dd2a_shop | У магазині одягу | Шукаєш куртку | 1 | D | shopping,describe3,linkers
+P Guten Tag! Kann ich Ihnen helfen? | Добрий день! Можу вам допомогти?
+- Ja, ich suche eine Jacke. | Так, я шукаю куртку.
+P Welche Größe haben Sie? | Який у вас розмір?
+- Größe M, bitte. Was kostet diese hier? | Розмір M, будь ласка. Скільки коштує ось ця?
+P Sie kostet achtzig Euro. Heute gibt es zwanzig Prozent Rabatt. | Вона коштує вісімдесят євро. Сьогодні знижка двадцять відсотків.
+- Das ist ein gutes Angebot. Ich nehme sie. | Це хороша пропозиція. Я її беру.
+P Bitte zahlen Sie an der Kasse. | Заплатіть, будь ласка, на касі.
+- Danke! Kann ich eine Quittung bekommen? | Дякую! Можна отримати чек?
+## dd2a_trip | Як минула поїздка? | Розповідаєш про відпустку | 1 | D | past,past2,nature
+P Wo warst du im Urlaub? | Де ти був у відпустці?
+- Ich bin nach Italien gefahren. | Я їздив до Італії.
+P Toll! Was hast du gemacht? | Чудово! Що ти робив?
+- Ich habe jeden Tag am Strand gelegen. | Я щодня лежав на пляжі.
+P Bist du auch geschwommen? | А плавав теж?
+- Ja, das Meer war sehr warm. | Так, море було дуже тепле.
+P Hast du viele Fotos gemacht? | Ти зробив багато фото?
+- Ja, ich zeige sie dir später. | Так, я покажу їх тобі пізніше.
+## dd2a_interview | Співбесіда | Розмова з роботодавцем | 1 | D | work2,describe3,it_basic
+P Guten Tag! Bitte setzen Sie sich. | Добрий день! Сідайте, будь ласка.
+- Danke. Ich freue mich auf das Gespräch. | Дякую. Я радий цій розмові.
+P Was haben Sie früher gemacht? | Чим ви займалися раніше?
+- Ich habe drei Jahre als Programmierer gearbeitet. | Я три роки працював програмістом.
+P Warum möchten Sie bei uns arbeiten? | Чому ви хочете працювати в нас?
+- Weil die Arbeit interessant ist. | Бо ця робота цікава.
+P Gut. Wir rufen Sie nächste Woche an. | Добре. Ми зателефонуємо вам наступного тижня.
+- Vielen Dank! Auf Wiedersehen. | Щиро дякую! До побачення.
+## ds2b_hotel | У готелі | Номер, сніданок і погода | 2 | S | hotel,weather2,cafe2
+- Wir übernachten zwei Nächte im Hotel. | Ми ночуємо в готелі дві ночі.
+- Das Doppelzimmer hat einen Balkon. | У двомісному номері є балкон.
+- Der Aufzug ist leider kaputt. | Ліфт, на жаль, зламаний.
+- Heute ist es sonnig und warm. | Сьогодні сонячно і тепло.
+- Das Frühstück ist frisch und lecker. | Сніданок свіжий і смачний.
+- Wir geben dem Kellner Trinkgeld. | Ми даємо офіціантові чайові.
+## ds2b_home | Хатні справи | Прибирання і одяг | 2 | S | housework,clothes2,compare
+- Am Samstag mache ich die Wäsche. | У суботу я перу білизну.
+- Mein Mann wischt den Boden. | Мій чоловік миє підлогу.
+- Die Spülmaschine ist besser als Handarbeit. | Посудомийка краща за ручну роботу.
+- Meine Jeans sind zu alt. | Мої джинси застарі.
+- Ich brauche neue Kleidung. | Мені потрібен новий одяг.
+- Jetzt ist das Zimmer ordentlich. | Тепер кімната охайна.
+## ds2b_online | Онлайн | Телефон, акаунт і ШІ | 2 | S | phone,it_web,ai_basic
+- Mein Akku ist fast leer. | Моя батарея майже розряджена.
+- Hier gibt es keinen Empfang. | Тут немає зв'язку.
+- Ich melde mich mit meinem Passwort an. | Я входжу зі своїм паролем.
+- Die App muss ich aktualisieren. | Застосунок треба оновити.
+- Der Chatbot kann Texte übersetzen. | Чат-бот може перекладати тексти.
+- Bitte prüf die Antwort noch einmal. | Будь ласка, перевір відповідь ще раз.
+## dd2b_checkin | Заселення в готель | Ти на рецепції | 2 | D | hotel,travel3,often
+P Guten Abend! Willkommen im Hotel Sonne. | Добрий вечір! Ласкаво просимо до готелю «Зонне».
+- Guten Abend! Ich habe ein Einzelzimmer reserviert. | Добрий вечір! Я бронював одномісний номер.
+P Wie lange bleiben Sie? | Скільки ви пробудете?
+- Bis Freitag, also drei Nächte. | До п'ятниці, тобто три ночі.
+P Ihren Ausweis, bitte. | Ваше посвідчення, будь ласка.
+- Hier, bitte. Wann gibt es Frühstück? | Ось, будь ласка. О котрій сніданок?
+P Von sieben bis zehn Uhr. Der Aufzug ist links. | З сьомої до десятої. Ліфт ліворуч.
+- Vielen Dank! | Щиро дякую!
+## dd2b_party | Запрошення на свято | Друг кличе тебе в гості | 2 | D | friends,often,looks
+P Hallo! Ich feiere am Samstag meinen Geburtstag. | Привіт! У суботу я святкую день народження.
+- Super! Danke für die Einladung. | Чудово! Дякую за запрошення.
+P Kommst du? | Прийдеш?
+- Ja, ich komme gern. Wann beginnt die Party? | Так, із задоволенням. О котрій починається вечірка?
+P Um sieben Uhr. Bring doch deine Schwester mit! | О сьомій. Бери з собою сестру!
+- Gute Idee. Ich stelle sie dir vor. | Гарна ідея. Я вас познайомлю.
+P Ich freue mich! Bis Samstag! | Я радий! До суботи!
+- Ich verspreche, ich bin pünktlich. | Обіцяю, буду вчасно.
+## dd2b_phone | Телефон не працює | Розмова з другом | 2 | D | phone,it_devices,compare
+P Warum hast du nicht angerufen? | Чому ти не подзвонив?
+- Mein Akku war leer. | У мене сіла батарея.
+P Hast du kein Ladegerät? | У тебе немає зарядки?
+- Doch, aber das Kabel ist kaputt. | Є, але кабель зламався.
+P Ich kann dir ein Kabel geben. | Я можу дати тобі кабель.
+- Danke, das ist sehr nett. | Дякую, це дуже мило.
+P Und schick mir bitte die Fotos! | І надішли мені, будь ласка, фото!
+- Mach ich. Ich schicke dir einen Link. | Зроблю. Я надішлю тобі посилання.
+## ds2c_party | Свято | Весілля й Великдень | 3 | S | events,cooking,money2
+- Meine Schwester feiert im Juni Hochzeit. | Моя сестра справляє весілля в червні.
+- Wir backen einen großen Kuchen. | Ми печемо великий торт.
+- Auf dem Tisch stehen viele Kerzen. | На столі багато свічок.
+- Um Mitternacht gibt es ein Feuerwerk. | Опівночі буде феєрверк.
+- Ich gebe zu viel Geld für Geschenke aus. | Я витрачаю забагато грошей на подарунки.
+- Zu Ostern besuchen wir die Großeltern. | На Великдень ми відвідуємо бабусю й дідуся.
+## ds2c_school | Школа | Предмети й оцінки | 3 | S | school2,adverbs,countries
+- Mein Sohn hat eine gute Note in Mathe. | Мій син має хорошу оцінку з математики.
+- In Erdkunde lernen wir die Hauptstädte. | На географії ми вивчаємо столиці.
+- Er lernt das Gedicht auswendig. | Він учить вірш напам'ять.
+- Bitte sprich langsam und deutlich. | Будь ласка, говори повільно й чітко.
+- Wir machen die Hausaufgaben zusammen. | Ми робимо домашнє завдання разом.
+- Berlin ist die Hauptstadt von Deutschland. | Берлін — столиця Німеччини.
+## ds2c_repair | Ремонт | Зламалося вдома | 3 | S | repairs,jobs2,it_apps
+- Der Wasserhahn tropft schon wieder. | Кран знову капає.
+- Wir brauchen einen Klempner. | Нам потрібен сантехнік.
+- Die Glühbirne in der Küche ist kaputt. | Лампочка на кухні перегоріла.
+- Ich brauche eine Leiter. | Мені потрібна драбина.
+- Der Elektriker kommt am Montag. | Електрик прийде в понеділок.
+- Mein Laptop ist heute abgestürzt. | Мій ноутбук сьогодні завис і вимкнувся.
+## dd2c_doctor | У лікаря | Кашель і нежить | 3 | D | illness,health,time3
+P Guten Morgen! Was fehlt Ihnen? | Доброго ранку! Що вас турбує?
+- Ich habe seit drei Tagen Husten und Schnupfen. | У мене вже три дні кашель і нежить.
+P Haben Sie auch Fieber? | Температура теж є?
+- Ja, gestern Abend hatte ich Fieber. | Так, учора ввечері була температура.
+P Haben Sie Allergien? | У вас є алергія?
+- Nein, keine. | Ні, немає.
+P Hier ist ein Rezept. Trinken Sie viel Tee. | Ось рецепт. Пийте багато чаю.
+- Danke, Frau Doktor. | Дякую, пані лікарко.
+## dd2c_bank | Гроші в дорогу | Банкомат і готівка | 3 | D | money2,countries,adverbs
+P Entschuldigung, wo ist der nächste Geldautomat? | Перепрошую, де найближчий банкомат?
+- Gleich hier um die Ecke. | Зовсім поруч, за рогом.
+P Danke! Kann man hier bar bezahlen? | Дякую! Тут можна платити готівкою?
+- Ja, aber mit Karte geht es auch. | Так, але карткою теж можна.
+P Ich bin Tourist und habe nur Münzen. | Я турист, і в мене лише монети.
+- Kein Problem. Der Automat nimmt Münzen. | Без проблем. Автомат приймає монети.
+P Super, vielen Dank! | Чудово, щиро дякую!
+- Gern geschehen. Schönen Tag! | Нема за що. Гарного дня!
+## dd2c_match | Футбол | Дивимося матч | 3 | D | sport2,time3,adverbs
+P Kommst du heute Abend zum Spiel? | Прийдеш сьогодні ввечері на гру?
+- Ja, klar! Wer spielt? | Так, звісно! Хто грає?
+P Unsere Mannschaft gegen Hamburg. | Наша команда проти «Гамбурга».
+- Wie war das Spielergebnis letzte Woche? | Який був рахунок минулого тижня?
+P Zwei zu eins. Wir haben gewonnen! | Два — один. Ми виграли!
+- Toll! Ich bringe eine Flagge mit. | Чудово! Я принесу прапор.
+P Wir treffen uns um sieben am Stadion. | Зустрічаємося о сьомій біля стадіону.
+- Bis heute Abend! | До вечора!
+## ds2d_trip | На природі | Пікнік і похід | 4 | S | weekend2,insects,seaside
+- Am Sonntag machen wir ein Picknick. | У неділю ми влаштовуємо пікнік.
+- Mein Vater grillt Würstchen. | Мій тато смажить сосиски на грилі.
+- Wir schlafen im Zelt am See. | Ми спимо в наметі біля озера.
+- Überall sind Mücken! | Усюди комарі!
+- Vergiss die Sonnencreme nicht. | Не забудь сонцезахисний крем.
+- Die Kinder sammeln Muscheln am Strand. | Діти збирають мушлі на пляжі.
+## ds2d_best | Найкраще | Порівняння і життя | 4 | S | superlative,life,materials
+- Das ist das beste Restaurant der Stadt. | Це найкращий ресторан міста.
+- Am liebsten trinke ich Tee. | Найбільше я люблю пити чай.
+- Ich bin in Charkiw geboren. | Я народився в Харкові.
+- Mein Opa ist seit einem Jahr in Rente. | Мій дідусь уже рік на пенсії.
+- Der Tisch ist aus Holz. | Стіл із дерева.
+- Wir heiraten im nächsten Sommer. | Ми одружуємося наступного літа.
+## ds2d_office | Офіс | Документи й безпека | 4 | S | it_office,it_safe,mail
+- Ich kopiere den Text in das Dokument. | Я копіюю текст у документ.
+- Die Tabelle hat zu viele Zeilen. | У таблиці забагато рядків.
+- Diese E-Mail ist Spam. Lösch sie! | Цей лист — спам. Видали його!
+- Mein Passwort ist lang und sicher. | Мій пароль довгий і надійний.
+- Das Paket ist heute angekommen. | Посилка сьогодні прийшла.
+- Ich brauche eine Briefmarke für den Brief. | Мені потрібна марка для листа.
+## dd2d_restaurant | У ресторані | Бронювання і замовлення | 4 | D | restaurant2,amounts,superlative
+P Guten Abend! Haben Sie eine Reservierung? | Добрий вечір! Ви бронювали?
+- Ja, auf den Namen Schewtschenko, für zwei Personen. | Так, на прізвище Шевченко, на двох.
+P Bitte hier entlang. Was möchten Sie als Vorspeise? | Сюди, будь ласка. Що бажаєте на закуску?
+- Eine Tomatensuppe, bitte. | Томатний суп, будь ласка.
+P Und als Hauptgericht? | А на основну страву?
+- Was ist hier am besten? | Що тут найкраще?
+P Unser Schnitzel ist am beliebtesten. | Наш шніцель найпопулярніший.
+- Gut, dann nehme ich das Schnitzel. | Добре, тоді я візьму шніцель.
+## dd2d_post | На пошті | Надсилаєш посилку | 4 | D | mail,amounts,directions
+P Guten Tag! Was kann ich für Sie tun? | Добрий день! Чим можу допомогти?
+- Ich möchte dieses Paket in die Ukraine schicken. | Я хочу надіслати цю посилку в Україну.
+P Das Paket wiegt drei Kilo. | Посилка важить три кілограми.
+- Wie lange dauert es? | Скільки часу це займе?
+P Ungefähr eine Woche. | Приблизно тиждень.
+- Und was kostet das? | А скільки це коштує?
+P Zweiundzwanzig Euro. Brauchen Sie noch Briefmarken? | Двадцять два євро. Вам ще потрібні марки?
+- Ja, bitte zwei Stück. | Так, дві штуки, будь ласка.
+## dd2d_way | Дорога на машині | Питаєш шлях | 4 | D | directions,seaside,life
+P Entschuldigung, wie komme ich zum Hafen? | Перепрошую, як мені доїхати до порту?
+- Fahren Sie geradeaus bis zum Kreisverkehr. | Їдьте прямо до кільця.
+P Und dann? | А потім?
+- Am Kreisverkehr biegen Sie rechts ab. | На кільці поверніть праворуч.
+P Ist der Hafen im Norden oder im Süden? | Порт на півночі чи на півдні?
+- Im Norden, direkt am Meer. | На півночі, просто біля моря.
+P Vielen Dank für Ihre Hilfe! | Щиро дякую за допомогу!
+- Gern geschehen. Gute Fahrt! | Нема за що. Щасливої дороги!
+## ds2e_shop | Покупки в місті | Крамниці й театр | 5 | S | shops2,cinema2,sightseeing
+- In der Metzgerei kaufe ich frische Wurst. | У м'ясній крамниці я купую свіжу ковбасу.
+- Shampoo gibt es in der Drogerie. | Шампунь є в магазині побутової хімії.
+- Heute Abend sehen wir eine Komödie. | Сьогодні ввечері ми дивимося комедію.
+- Ich habe zwei Eintrittskarten für das Theater. | У мене два квитки до театру.
+- Der Turm ist eine Sehenswürdigkeit. | Вежа — це пам'ятка.
+- Die Führung beginnt am Brunnen. | Екскурсія починається біля фонтану.
+## ds2e_help | Небезпека | Пожежа і допомога | 5 | S | emergency2,tools,house6
+- Ich sehe Rauch auf dem Dachboden! | Я бачу дим на горищі!
+- Ruf sofort die Feuerwehr! | Негайно виклич пожежників!
+- Der Notruf ist eins eins zwei. | Екстрений номер — сто дванадцять.
+- Ein Mann ist verletzt. | Чоловік поранений.
+- Der Werkzeugkasten steht im Flur. | Ящик з інструментами стоїть у передпокої.
+- Die Klingel funktioniert nicht. | Дзвінок не працює.
+## ds2e_learn | Як я вчу мову | Мова і ШІ | 5 | S | language,ai_learn,character3
+- Ich übe jeden Tag zwanzig Minuten. | Я практикуюся щодня двадцять хвилин.
+- Die Grammatik ist manchmal schwer. | Граматика іноді складна.
+- Die KI erklärt mir die Regeln. | ШІ пояснює мені правила.
+- Ich lerne neue Wörter mit Lernkarten. | Я вчу нові слова з картками.
+- Mein Lehrer ist streng, aber freundlich. | Мій учитель суворий, але привітний.
+- Bald spreche ich fließend Deutsch. | Скоро я вільно говоритиму німецькою.
+## dd2e_call | Дзвінок | Пропущений дзвінок | 5 | D | phone2,party2,character3
+P Hallo, hier ist Marta. Du hast mich angerufen? | Привіт, це Марта. Ти мені дзвонив?
+- Ja! Ich habe einen verpassten Anruf von dir. | Так! У мене пропущений дзвінок від тебе.
+P Ich wollte dich zur Feier einladen. | Я хотіла запросити тебе на свято.
+- Was für eine Feier? | Що за свято?
+P Eine Kostümparty am Freitag. | Костюмована вечірка в п'ятницю.
+- Toll! Ich habe ein Piratenkostüm. | Чудово! У мене є костюм пірата.
+P Super. Ich muss jetzt auflegen. Tschüss! | Супер. Мушу класти слухавку. Бувай!
+- Tschüss, bis Freitag! | Бувай, до п'ятниці!
+## dd2e_tour | Екскурсія | Із гідом містом | 5 | D | sightseeing,movement,cinema2
+P Willkommen zur Stadtführung! | Ласкаво просимо на екскурсію містом!
+- Wie lange dauert die Führung? | Скільки триває екскурсія?
+P Zwei Stunden. Wir gehen zuerst über die Brücke. | Дві години. Спочатку ми йдемо через міст.
+- Und dann? | А потім?
+P Dann gehen wir durch die Altstadt zum Dom. | Потім ідемо через старе місто до собору.
+- Darf man im Dom fotografieren? | У соборі можна фотографувати?
+P Ja, aber ohne Blitz. | Так, але без спалаху.
+- Danke für die Informationen! | Дякую за інформацію!
+## dd2e_video | Відеодзвінок | Проблеми зі звуком | 5 | D | it_video,it_settings,phone2
+P Hallo, hörst du mich? | Привіт, ти мене чуєш?
+- Nein, dein Mikrofon ist stumm. | Ні, у тебе вимкнений мікрофон.
+P Und jetzt? | А тепер?
+- Jetzt höre ich dich, aber es gibt ein Echo. | Тепер я тебе чую, але є відлуння.
+P Ich setze meine Kopfhörer auf. | Я вдягну навушники.
+- Perfekt, jetzt ist es gut. | Ідеально, тепер добре.
+P Und die Webcam? Siehst du mich? | А вебкамера? Ти мене бачиш?
+- Ja, aber das Bild ist zu dunkel. | Так, але зображення затемне.
+## ds2f_trip | Перед польотом | Аеропорт і багаж | 6 | S | airport,camping,car
+- Wir müssen zwei Stunden vorher einchecken. | Нам треба зареєструватися за дві години.
+- Mein Handgepäck ist zu schwer. | Моя ручна поклажа заважка.
+- Ich möchte einen Fensterplatz. | Я хочу місце біля вікна.
+- Der Koffer ist schon im Kofferraum. | Валіза вже в багажнику.
+- Hast du deinen Führerschein dabei? | Ти взяв водійські права?
+- Im Sommer fahren wir mit dem Wohnwagen. | Улітку ми їдемо в будинку на колесах.
+## ds2f_salon | Догляд | Стоматолог і перукарня | 6 | S | teeth,hair,bedroom
+- Ich habe starke Zahnschmerzen. | У мене сильно болить зуб.
+- Der Zahnarzt macht eine neue Füllung. | Стоматолог ставить нову пломбу.
+- Nach der Spritze tut es nicht weh. | Після уколу не болить.
+- Beim Friseur lasse ich die Spitzen schneiden. | У перукарні я підрізаю кінчики.
+- Der Föhn ist im Kleiderschrank. | Фен у шафі для одягу.
+- Meine Hausschuhe liegen unter dem Bett. | Мої капці лежать під ліжком.
+## ds2f_music | Хобі | Книги й музика | 6 | S | books,instruments,ing_adj
+- Ich möchte diesen Roman ausleihen. | Я хочу взяти цей роман.
+- Das erste Kapitel ist spannend. | Перший розділ захопливий.
+- Meine Tochter lernt Klavier. | Моя донька вчиться грати на піаніно.
+- Das Orchester spielt wunderbar. | Оркестр грає чудово.
+- Die Arbeit heute war anstrengend. | Робота сьогодні була виснажлива.
+- Der Film war leider enttäuschend. | Фільм, на жаль, розчарував.
+## dd2f_checkin | Реєстрація на рейс | Ти в аеропорту | 6 | D | airport,travel3,car
+P Guten Morgen! Ihren Pass, bitte. | Доброго ранку! Ваш паспорт, будь ласка.
+- Hier, bitte. Ich fliege nach Kiew. | Ось, будь ласка. Я лечу до Києва.
+P Haben Sie Gepäck? | У вас є багаж?
+- Einen Koffer und Handgepäck. | Одна валіза і ручна поклажа.
+P Möchten Sie einen Gangplatz oder einen Fensterplatz? | Хочете місце біля проходу чи біля вікна?
+- Einen Fensterplatz, bitte. | Біля вікна, будь ласка.
+P Hier ist Ihre Bordkarte. Gute Reise! | Ось ваш посадковий талон. Гарної подорожі!
+- Danke schön! | Дуже дякую!
+## dd2f_gift | Подарунок | Вибираєте подарунок | 6 | D | gifts,instruments,verbs10
+P Was schenken wir Max zum Geburtstag? | Що подаруємо Максові на день народження?
+- Er hat eine Wunschliste geschrieben. | Він написав список бажань.
+P Was steht darauf? | Що там?
+- Eine Gitarre und ein Wörterbuch. | Гітара і словник.
+P Eine Gitarre ist zu teuer. | Гітара задорога.
+- Dann kaufen wir das Wörterbuch und eine Torte. | Тоді купимо словник і торт.
+P Gute Idee! Kannst du mir zwanzig Euro leihen? | Гарна ідея! Можеш позичити мені двадцять євро?
+- Klar, kein Problem. | Звісно, без проблем.
+## dd2f_cook | Готуємо разом | На кухні з другом | 6 | D | cooking2,subjects,ing_adj
+P Was kochen wir heute? | Що ми сьогодні готуємо?
+- Eine Gemüsesuppe. Kannst du die Kartoffeln schälen? | Овочевий суп. Можеш почистити картоплю?
+P Klar. Und was machst du? | Звісно. А ти що робиш?
+- Ich hacke die Zwiebeln. | Я січу цибулю.
+P Brauchen wir Gewürze? | Нам потрібні прянощі?
+- Ja, Salz und ein bisschen Pfeffer. | Так, сіль і трохи перцю.
+P Ich rühre die Suppe um. | Я помішаю суп.
+- Super. Kochen ist gar nicht anstrengend! | Супер. Готувати зовсім не важко!
+## ds2g_train | Потяг і покупки | Залізниця і супермаркет | 7 | S | train,supermarket,bank2
+- Eine Rückfahrkarte nach München, bitte. | Квиток до Мюнхена й назад, будь ласка.
+- Der Schaffner kontrolliert die Fahrkarten. | Контролер перевіряє квитки.
+- Mein Platz ist in Wagen sieben. | Моє місце в сьомому вагоні.
+- Ich nehme einen Einkaufswagen. | Я беру візок.
+- Kaffee ist heute im Sonderangebot. | Кава сьогодні за спецпропозицією.
+- Ich überweise die Miete jeden Monat. | Я переказую оренду щомісяця.
+## ds2g_sea | Море й музей | Тварини і виставка | 7 | S | sea_animals,museum2,future
+- Der Delfin springt aus dem Wasser. | Дельфін вистрибує з води.
+- Im Museum gibt es ein großes Skelett. | У музеї є великий скелет.
+- Die Kinder lieben Dinosaurier. | Діти люблять динозаврів.
+- Die neue Ausstellung ist sehr interessant. | Нова виставка дуже цікава.
+- Morgen wird es regnen. | Завтра буде дощ.
+- Ich hoffe, du kommst mit. | Сподіваюся, ти підеш з нами.
+## ds2g_home | Удома | Префікси і кухня | 7 | S | phrasal_a2,kitchen3,sounds2
+- Mach bitte das Licht aus. | Вимкни, будь ласка, світло.
+- Kannst du den Fernseher anmachen? | Можеш увімкнути телевізор?
+- Ich wärme die Suppe in der Mikrowelle. | Я грію суп у мікрохвильовці.
+- Mach den Deckel auf den Topf. | Накрий каструлю кришкою.
+- Jemand klopft an die Tür. | Хтось стукає у двері.
+- Der Lärm von der Straße ist nervig. | Шум з вулиці дратує.
+## dd2g_pharmacy | В аптеці | Купуєш ліки | 7 | D | pharmacy2,illness,future
+P Guten Tag! Was brauchen Sie? | Добрий день! Що вам потрібно?
+- Ich brauche etwas gegen Husten. | Мені потрібно щось від кашлю.
+P Hier ist ein Hustensaft. | Ось сироп від кашлю.
+- Wie oft muss ich ihn nehmen? | Як часто його треба приймати?
+P Dreimal am Tag, nach dem Essen. | Тричі на день, після їжі.
+- Gibt es Nebenwirkungen? | Є побічні дії?
+P Nein, er ist sehr mild. | Ні, він дуже м'який.
+- Und ich brauche noch Pflaster. | І мені ще потрібен пластир.
+## dd2g_fitting | Примірка | Приміряєш штани | 7 | D | phrasal_a2,accessories,supermarket
+P Möchten Sie die Hose anprobieren? | Хочете приміряти штани?
+- Ja, gern. Wo ist die Umkleidekabine? | Так, залюбки. Де примірочна?
+P Dort hinten links. | Он там позаду ліворуч.
+- Die Hose passt nicht. Sie ist zu eng. | Штани не підходять. Вони затісні.
+P Ich bringe Ihnen eine größere Größe. | Я принесу вам більший розмір.
+- Danke. Und haben Sie auch Gürtel? | Дякую. А пояси у вас теж є?
+P Ja, neben dem Schmuck. | Так, поруч із прикрасами.
+- Perfekt, ich nehme beides. | Ідеально, беру обидва.
+## dd2g_email | Робоча пошта | Колега питає про лист | 7 | D | it_email,stationery,it_games
+P Hast du meine E-Mail gelesen? | Ти прочитав мій лист?
+- Nein, mein Posteingang ist voll. | Ні, мої вхідні переповнені.
+P Der Betreff ist „Projekt Sommer“. | Тема листа — «Проєкт Літо».
+- Ah, jetzt sehe ich sie. Soll ich sie weiterleiten? | А, тепер бачу. Переслати його?
+P Ja, an das ganze Team, bitte. | Так, усій команді, будь ласка.
+- Mach ich. Hast du einen Textmarker? | Зроблю. У тебе є маркер?
+P Ja, hier. Und den Hefter brauchst du auch? | Так, ось. А степлер теж потрібен?
+- Nein, danke. | Ні, дякую.
+## ds2h_zoo | У зоопарку | Тварини і птахи | 8 | S | zoo2,birds,forest_animals
+- Die Giraffe hat einen langen Hals. | У жирафи довга шия.
+- Der Pinguin kann nicht fliegen. | Пінгвін не вміє літати.
+- Das Krokodil schläft im Wasser. | Крокодил спить у воді.
+- Auf dem Baum sitzt eine Eule. | На дереві сидить сова.
+- Das Eichhörnchen sammelt Nüsse. | Білка збирає горіхи.
+- Der Igel schläft im Winter. | Їжак спить узимку.
+## ds2h_bakery | Їжа на ходу | Пекарня і фастфуд | 8 | S | bake_shop,fast_food,too_enough
+- Ich kaufe eine Brezel und ein Croissant. | Я купую крендель і круасан.
+- Das Vollkornbrot ist noch warm. | Цільнозерновий хліб ще теплий.
+- Einen Döner ohne Zwiebeln, bitte. | Донер без цибулі, будь ласка.
+- Die Currywurst ist ziemlich scharf. | Каррівурст досить гострий.
+- Das ist zu viel Ketchup für mich. | Для мене це забагато кетчупу.
+- Danke, ich habe genug gegessen. | Дякую, я наївся.
+## ds2h_fix | Все зламалося | Поломки і техпідтримка | 8 | S | breakdown,it_help,cleaning2
+- Gestern hatten wir einen Stromausfall. | Учора в нас відключили світло.
+- Das Waschbecken ist verstopft. | Раковина забилася.
+- Die Tür klemmt schon wieder. | Двері знову заїдають.
+- Der Computer hängt, ich schalte ihn aus. | Комп'ютер завис, я його вимикаю.
+- Steck das Kabel in die Steckdose. | Встав кабель у розетку.
+- Ich putze den Boden mit Eimer und Wischmopp. | Я мию підлогу відром і шваброю.
+## dd2h_bakery | У пекарні | Купуєш хліб | 8 | D | bake_shop,too_enough,small_talk
+P Guten Morgen! Was darf es sein? | Доброго ранку! Що бажаєте?
+- Einen Laib Vollkornbrot, bitte. | Хлібину цільнозернового, будь ласка.
+P Geschnitten? | Нарізати?
+- Ja, bitte. Und zwei Berliner. | Так, будь ласка. І два пончики.
+P Sonst noch etwas? | Ще щось?
+- Nein, danke, das ist genug. | Ні, дякую, цього досить.
+P Das macht sechs Euro vierzig. | З вас шість сорок.
+- Bitte schön. Schönen Tag noch! | Будь ласка. Гарного дня!
+## dd2h_holiday | Плануємо відпустку | У турагенції | 8 | D | holiday_plan,plants,small_talk
+P Guten Tag! Wohin möchten Sie reisen? | Добрий день! Куди бажаєте поїхати?
+- Wir möchten im Mai nach Holland. | Ми хочемо в травні до Голландії.
+P Holland im Mai ist toll, die Tulpen blühen. | Голландія в травні — це чудово, цвітуть тюльпани.
+- Haben Sie eine günstige Pauschalreise? | У вас є недорогий пакетний тур?
+P Ja, eine Woche mit Hotel und Flug. | Так, тиждень із готелем і перельотом.
+- Was kostet das? | Скільки це коштує?
+P Fünfhundert Euro pro Person. | П'ятсот євро на особу.
+- Gut, wir buchen die Reise. | Добре, ми бронюємо поїздку.
+## dd2h_support | Техпідтримка | Комп'ютер зависає | 8 | D | it_help,it_backup,ai_voice
+P Support, guten Tag! Wie kann ich helfen? | Служба підтримки, добрий день! Чим можу допомогти?
+- Mein Computer hängt jeden Tag. | Мій комп'ютер щодня зависає.
+P Haben Sie ihn schon neu gestartet? | Ви вже його перезапускали?
+- Ja, aber das hilft nicht. | Так, але це не допомагає.
+P Machen Sie zuerst eine Sicherung Ihrer Daten. | Спочатку зробіть резервну копію даних.
+- Auf der Festplatte oder in der Cloud? | На жорсткому диску чи в хмарі?
+P Am besten in der Cloud. Dann installieren wir das System neu. | Найкраще в хмарі. Потім перевстановимо систему.
+- Alles klar, danke! | Усе зрозуміло, дякую!

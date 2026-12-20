@@ -1,0 +1,145 @@
+# A2 частина 3.
+
+## events | Свята і події | A2 | 3
+hochzeit | die Hochzeit | die Hochzeiten | весілля | Die Hochzeit ist im Juni. | Весілля в червні. | ach
+jahrestag | der Jahrestag | die Jahrestage | річниця | Heute ist unser Jahrestag. | Сьогодні наша річниця. | j
+fest | das Fest | die Feste | свято | Das Fest war wunderbar. | Свято було чудове. | sp
+kerze | die Kerze | die Kerzen | свічка | Auf dem Kuchen brennt eine Kerze. | На торті горить свічка. | z
+feuerwerk | das Feuerwerk | die Feuerwerke | феєрверк | Um Mitternacht gibt es ein Feuerwerk. | Опівночі буде феєрверк. | eu
+gratulieren | gratulieren | - | вітати | Ich gratuliere dir zum Geburtstag! | Вітаю тебе з днем народження! | ie
+ostern | Ostern | - | Великдень | Zu Ostern suchen die Kinder Eier. | На Великдень діти шукають яйця. | er
+
+## illness | У лікаря 2 | A2 | 3
+husten | der Husten | - | кашель | Ich habe starken Husten. | У мене сильний кашель. | h_start
+schnupfen | der Schnupfen | - | нежить | Das Kind hat Schnupfen. | У дитини нежить. | pf
+niesen | niesen | - | чхати | Ich muss oft niesen. | Мені часто хочеться чхати. | ie
+verband | der Verband | die Verbände | пов'язка | Die Ärztin macht einen Verband. | Лікарка робить пов'язку. | v
+allergie | die Allergie | die Allergien | алергія | Ich habe eine Allergie gegen Nüsse. | У мене алергія на горіхи. | ie
+rezept | das Rezept | die Rezepte | рецепт | Sie brauchen ein Rezept vom Arzt. | Вам потрібен рецепт від лікаря. | z
+krankenwagen | der Krankenwagen | die Krankenwagen | швидка допомога | Ruf schnell einen Krankenwagen! | Швидко виклич швидку! | w
+
+## cooking | Готуємо їжу | A2 | 3
+braten | braten | - | смажити | Ich brate das Fleisch in der Pfanne. | Я смажу м'ясо на сковорідці. | r
+backen | backen | - | пекти | Oma backt einen Kuchen. | Бабуся пече пиріг. | short
+schneiden | schneiden | - | різати | Schneide die Zwiebel klein. | Наріж цибулю дрібно. | sch
+mischen | mischen | - | змішувати | Mische Mehl und Zucker. | Змішай борошно і цукор. | sch
+giessen_ein | eingießen | - | наливати | Darf ich dir Tee eingießen? | Можна налити тобі чаю? | ss
+kochen_wasser | aufkochen | - | закип'ятити | Lass das Wasser aufkochen. | Закип'яти воду. | ach
+rezept_koch | das Kochbuch | die Kochbücher | кулінарна книга | Das Kochbuch hat tolle Rezepte. | У кулінарній книзі чудові рецепти. | ach
+
+## money2 | Гроші 2 | A2 | 3
+muenze | die Münze | die Münzen | монета | Hast du eine Münze für den Automaten? | У тебе є монета для автомата? | ue
+geldbeutel | der Geldbeutel | die Geldbeutel | гаманець | Mein Geldbeutel ist leer. | Мій гаманець порожній. | eu
+geldautomat | der Geldautomat | die Geldautomaten | банкомат | Wo ist der nächste Geldautomat? | Де найближчий банкомат? | au_eu
+schein | der Schein | die Scheine | банкнота | Ich habe nur einen Zehn-Euro-Schein. | У мене тільки банкнота в десять євро. | sch
+bar | bar | - | готівкою | Kann ich bar bezahlen? | Можна заплатити готівкою? | -
+sparen | sparen | - | заощаджувати | Ich spare für ein Auto. | Я відкладаю гроші на машину. | sp
+ausgeben | ausgeben | - | витрачати | Ich gebe zu viel Geld aus. | Я витрачаю забагато грошей. | au_eu
+
+## jobs2 | Професії 2 | A2 | 3
+klempner | der Klempner | die Klempner | сантехнік | Der Klempner repariert die Spüle. | Сантехнік лагодить мийку. | er
+elektriker | der Elektriker | die Elektriker | електрик | Wir brauchen einen Elektriker. | Нам потрібен електрик. | er
+pilot | der Pilot | die Piloten | пілот | Der Pilot fliegt nach Rom. | Пілот летить до Рима. | long
+feuerwehrmann | der Feuerwehrmann | die Feuerwehrleute | пожежник | Der Feuerwehrmann ist mutig. | Пожежник сміливий. | eu
+mechaniker | der Mechaniker | die Mechaniker | механік | Der Mechaniker repariert das Auto. | Механік лагодить машину. | ach
+anwalt | der Anwalt | die Anwälte | адвокат | Ich brauche einen Anwalt. | Мені потрібен адвокат. | w
+handwerker | der Handwerker | die Handwerker | майстер, ремісник | Der Handwerker kommt morgen. | Майстер прийде завтра. | er
+
+## school2 | Навчання 2 | A2 | 3
+fach | das Fach | die Fächer | предмет (у школі) | Mein Lieblingsfach ist Kunst. | Мій улюблений предмет — мистецтво. | ach
+mathe | Mathe | - | математика | Mathe ist mein Lieblingsfach. | Математика — мій улюблений предмет. | e_end
+geschichte | die Geschichte | die Geschichten | історія | Ich lese gern Geschichte. | Я люблю читати про історію. | ich
+erdkunde | die Erdkunde | - | географія | In Erdkunde lernen wir Länder. | На географії ми вивчаємо країни. | e_end
+note | die Note | die Noten | оцінка | Ich habe eine gute Note. | У мене хороша оцінка. | long
+zeugnis | das Zeugnis | die Zeugnisse | табель, свідоцтво | Im Juli gibt es Zeugnisse. | У липні видають табелі. | z
+lernen_aus | auswendig | - | напам'ять | Ich lerne das Gedicht auswendig. | Я вчу вірш напам'ять. | w
+
+## countries | Країни | A2 | 3
+ausland | das Ausland | - | закордон | Mein Bruder lebt im Ausland. | Мій брат живе за кордоном. | au_eu
+auslaendisch | ausländisch | - | іноземний | Hier gibt es ausländische Zeitungen. | Тут є іноземні газети. | ae
+staatsangehoerigkeit | die Staatsangehörigkeit | die Staatsangehörigkeiten | громадянство | Welche Staatsangehörigkeit haben Sie? | Яке у вас громадянство? | oe
+flagge | die Flagge | die Flaggen | прапор | Die Flagge ist blau und gelb. | Прапор синьо-жовтий. | short
+hauptstadt | die Hauptstadt | die Hauptstädte | столиця | Berlin ist die Hauptstadt. | Берлін — столиця. | au_eu
+tourist | der Tourist | die Touristen | турист | Viele Touristen besuchen Berlin. | Багато туристів відвідують Берлін. | -
+deutschland | Deutschland | - | Німеччина | Ich wohne seit einem Jahr in Deutschland. | Я живу в Німеччині вже рік. | eu
+
+## past4 | Минулий час: Perfekt 4 | A2 | 3
+angefangen | angefangen | - | почав (anfangen → hat angefangen) | Der Kurs hat angefangen. | Курс почався. | ng
+kaputtgemacht | kaputtgemacht | - | зламав (kaputtmachen) | Wer hat die Tasse kaputtgemacht? | Хто розбив чашку? | short
+gewaehlt | gewählt | - | вибрав (wählen → hat gewählt) | Ich habe das rote Kleid gewählt. | Я вибрала червону сукню. | ae
+geflogen | geflogen | - | полетів (fliegen → ist geflogen) | Wir sind nach Spanien geflogen. | Ми полетіли до Іспанії. | long
+geschlossen | geschlossen | - | зачинив (schließen → hat geschlossen) | Ich habe die Tür geschlossen. | Я зачинив двері. | ss
+gehoert | gehört | - | почув (hören → hat gehört) | Hast du die Nachricht gehört? | Ти чув новину? | oe
+verkauft | verkauft | - | продав (verkaufen → hat verkauft) | Er hat sein Auto verkauft. | Він продав свою машину. | au_eu
+
+## time3 | Час 3 | A2 | 3
+heute_abend | heute Abend | - | сьогодні ввечері | Heute Abend gehe ich ins Kino. | Сьогодні ввечері я йду в кіно. | eu
+werktag | der Werktag | die Werktage | робочий день | Am Werktag stehe ich früh auf. | У робочий день я встаю рано. | final
+jahrhundert | das Jahrhundert | die Jahrhunderte | століття | Das Haus ist aus dem letzten Jahrhundert. | Будинок з минулого століття. | j
+moment | der Moment | die Momente | момент, мить | Einen Moment, bitte! | Хвилинку, будь ласка! | -
+zurzeit | zurzeit | - | зараз, на цей час | Zurzeit arbeite ich viel. | Зараз я багато працюю. | z
+neulich | neulich | - | нещодавно | Neulich war ich in Hamburg. | Нещодавно я був у Гамбурзі. | eu
+vorgestern | vorgestern | - | позавчора | Vorgestern hat es geregnet. | Позавчора йшов дощ. | v
+
+## sport2 | Спорт 2 | A2 | 3
+spiel_match | das Spielergebnis | die Spielergebnisse | рахунок гри | Wie ist das Spielergebnis? | Який рахунок гри? | sp
+tor | das Tor | die Tore | гол; ворота | Er schießt ein Tor! | Він забиває гол! | long
+trainer | der Trainer | die Trainer | тренер | Unser Trainer ist streng. | Наш тренер суворий. | er
+schiedsrichter | der Schiedsrichter | die Schiedsrichter | суддя (у спорті) | Der Schiedsrichter pfeift. | Суддя свистить. | sch
+meister | der Meister | die Meister | чемпіон; майстер | Bayern ist wieder Meister. | «Баварія» знову чемпіон. | ei
+stadion | das Stadion | die Stadien | стадіон | Das Stadion ist voll. | Стадіон заповнений. | sp
+anfeuern | anfeuern | - | вболівати, підбадьорювати | Wir wollen unsere Mannschaft anfeuern. | Ми хочемо підбадьорити нашу команду. | eu
+
+## repairs | Ремонт удома | A2 | 3
+schublade | die Schublade | die Schubladen | шухляда | Der Löffel ist in der Schublade. | Ложка в шухляді. | sch
+leiter | die Leiter | die Leitern | драбина | Ich brauche eine Leiter. | Мені потрібна драбина. | ei
+hammer | der Hammer | die Hämmer | молоток | Wo ist der Hammer? | Де молоток? | short
+gluehbirne | die Glühbirne | die Glühbirnen | лампочка | Die Glühbirne ist kaputt. | Лампочка перегоріла. | ue
+wasserhahn | der Wasserhahn | die Wasserhähne | кран | Der Wasserhahn tropft. | Кран капає. | h
+waschbecken | das Waschbecken | die Waschbecken | раковина | Das Waschbecken ist sauber. | Раковина чиста. | short
+reparieren | reparieren | - | лагодити | Kannst du das reparieren? | Можеш це полагодити? | ie
+
+## nature2 | Природа 2 | A2 | 3
+ozean | der Ozean | die Ozeane | океан | Der Ozean ist tief. | Океан глибокий. | z
+wueste | die Wüste | die Wüsten | пустеля | In der Wüste ist es heiß. | У пустелі спекотно. | ue
+tal | das Tal | die Täler | долина | Das Dorf liegt im Tal. | Село лежить у долині. | long
+hoehle | die Höhle | die Höhlen | печера | Die Höhle ist dunkel. | Печера темна. | oe
+kueste | die Küste | die Küsten | узбережжя | Wir fahren an die Küste. | Ми їдемо на узбережжя. | ue
+welle | die Welle | die Wellen | хвиля | Die Wellen sind hoch. | Хвилі високі. | short
+erdbeben | das Erdbeben | die Erdbeben | землетрус | Das Erdbeben war stark. | Землетрус був сильний. | er
+
+## adverbs | Як саме? | A2 | 3
+vorsichtig | vorsichtig | - | обережно | Fahr bitte vorsichtig! | Їдь, будь ласка, обережно! | v
+gut_laut | deutlich | - | чітко | Sprich bitte deutlich. | Говори, будь ласка, чітко. | eu
+leicht_adv | problemlos | - | без проблем | Das geht problemlos. | Це можна без проблем. | long
+zusammen | zusammen | - | разом | Wir lernen zusammen. | Ми вчимося разом. | z
+allein | allein | - | сам, на самоті | Ich wohne allein. | Я живу сам. | ei
+sofort | sofort | - | негайно | Komm sofort nach Hause! | Негайно йди додому! | -
+genau | genau | - | точно | Das ist genau richtig. | Це точно правильно. | au_eu
+
+## it_apps | IT: програми | A2 | 3
+benachrichtigung | die Benachrichtigung | die Benachrichtigungen | сповіщення | Ich bekomme eine Benachrichtigung. | Я отримую сповіщення. | ng
+verknuepfung | die Verknüpfung | die Verknüpfungen | ярлик | Die Verknüpfung ist auf dem Desktop. | Ярлик на робочому столі. | ue
+bildschirmfoto | das Bildschirmfoto | die Bildschirmfotos | знімок екрана | Mach ein Bildschirmfoto. | Зроби знімок екрана. | sch
+abstuerzen | abstürzen | - | вилітати (про програму) | Das Programm kann abstürzen. | Програма може вилетіти. | ue
+neu_starten | neu starten | - | перезапустити | Bitte den Computer neu starten. | Будь ласка, перезапусти комп'ютер. | sp
+speicher | der Speicher | - | пам'ять | Der Speicher ist voll. | Пам'ять заповнена. | sp
+anhang | der Anhang | die Anhänge | вкладення | Die Rechnung ist im Anhang. | Рахунок у вкладенні. | ng
+
+## it_team | IT: робота в команді | A2 | 3
+aufgabe | die Aufgabe | die Aufgaben | завдання | Ich habe eine neue Aufgabe. | У мене нове завдання. | au_eu
+team | das Team | die Teams | команда | Unser Team ist klein. | Наша команда маленька. | -
+schaetzen | schätzen | - | оцінювати | Kannst du die Zeit schätzen? | Можеш оцінити час? | ae
+problem | das Problem | die Probleme | проблема | Wir haben ein Problem. | У нас проблема. | long
+praesentation | die Präsentation | die Präsentationen | презентація | Die Präsentation ist morgen. | Презентація завтра. | ae
+frist | die Frist | die Fristen | термін (дедлайн) | Die Frist ist am Freitag. | Термін — у п'ятницю. | -
+tester | der Tester | die Tester | тестувальник | Der Tester findet einen Fehler. | Тестувальник знаходить помилку. | er
+
+## ai_chat | ШІ: розмова з асистентом | A2 | 3
+gespraech | das Gespräch | die Gespräche | розмова | Das Gespräch war gut. | Розмова була хороша. | ae
+umschreiben | umschreiben | - | переписати | Kannst du den Text umschreiben? | Можеш переписати текст? | sch
+quelle | die Quelle | die Quellen | джерело | Nenne bitte die Quelle. | Назви, будь ласка, джерело. | short
+ton | der Ton | die Töne | тон | Der Ton ist zu formell. | Тон занадто офіційний. | long
+format | das Format | die Formate | формат | Das Format ist falsch. | Формат неправильний. | -
+laenge | die Länge | die Längen | довжина | Die Länge ist gut. | Довжина хороша. | ng
+neu_erstellen | neu erstellen | - | згенерувати заново | Bitte die Antwort neu erstellen. | Будь ласка, згенеруй відповідь заново. | sp

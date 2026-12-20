@@ -1,0 +1,145 @@
+# A2 частина 7.
+
+## train | Подорож потягом | A2 | 7
+wagen | der Wagen | die Wagen | вагон; машина | Mein Platz ist in Wagen fünf. | Моє місце у п'ятому вагоні. | w
+schaffner | der Schaffner | die Schaffner | контролер, провідник | Der Schaffner kontrolliert die Fahrkarten. | Контролер перевіряє квитки. | sch
+rueckfahrkarte | die Rückfahrkarte | die Rückfahrkarten | квиток туди й назад | Eine Rückfahrkarte nach Köln, bitte. | Квиток до Кельна й назад, будь ласка. | ue
+gepaeckablage | die Gepäckablage | die Gepäckablagen | полиця для багажу | Leg den Koffer in die Gepäckablage. | Поклади валізу на полицю для багажу. | ae
+bahn | die Bahn | die Bahnen | залізниця | Ich fahre gern mit der Bahn. | Я люблю їздити залізницею. | h
+anzeigetafel | die Anzeigetafel | die Anzeigetafeln | табло | Schau auf die Anzeigetafel. | Поглянь на табло. | z
+fahrkartenautomat | der Fahrkartenautomat | die Fahrkartenautomaten | автомат для квитків | Der Fahrkartenautomat nimmt keine Karten. | Автомат для квитків не приймає карток. | au_eu
+
+## supermarket | У супермаркеті | A2 | 7
+einkaufswagen | der Einkaufswagen | die Einkaufswagen | візок для покупок | Ich brauche einen Einkaufswagen. | Мені потрібен візок. | w
+kundenkarte | die Kundenkarte | die Kundenkarten | картка клієнта | Haben Sie eine Kundenkarte? | У вас є картка клієнта? | e_end
+selbstbedienungskasse | die Selbstbedienungskasse | die Selbstbedienungskassen | каса самообслуговування | Ich zahle an der Selbstbedienungskasse. | Я плачу на касі самообслуговування. | s
+preisschild | das Preisschild | die Preisschilder | цінник | Das Preisschild fehlt. | Цінника немає. | ei
+sonderangebot | das Sonderangebot | die Sonderangebote | спецпропозиція | Kaffee ist heute im Sonderangebot. | Кава сьогодні за спецпропозицією. | s
+haltbarkeitsdatum | das Haltbarkeitsdatum | die Haltbarkeitsdaten | термін придатності | Schau auf das Haltbarkeitsdatum. | Подивися на термін придатності. | h_start
+regal_markt | die Abteilung | die Abteilungen | відділ | Die Milch ist in der Abteilung links. | Молоко у відділі ліворуч. | ng
+
+## pharmacy2 | В аптеці | A2 | 7
+pflaster | das Pflaster | die Pflaster | пластир | Ich brauche ein Pflaster. | Мені потрібен пластир. | pf
+salbe | die Salbe | die Salben | мазь | Die Salbe hilft gegen Schmerzen. | Мазь допомагає від болю. | s
+tropfen | die Tropfen | - | краплі | Nimm zehn Tropfen am Tag. | Приймай десять крапель на день. | -
+dosis | die Dosis | die Dosen | доза | Die Dosis ist zwei Tabletten. | Доза — дві таблетки. | long
+nebenwirkung | die Nebenwirkung | die Nebenwirkungen | побічна дія | Gibt es Nebenwirkungen? | Є побічні дії? | ng
+hustensaft | der Hustensaft | die Hustensäfte | сироп від кашлю | Der Hustensaft schmeckt süß. | Сироп від кашлю солодкий. | h_start
+fieberthermometer | das Fieberthermometer | die Fieberthermometer | градусник | Wo ist das Fieberthermometer? | Де градусник? | ie
+
+## accessories | Прикраси й аксесуари | A2 | 7
+ring | der Ring | die Ringe | каблучка | Der Ring ist sehr schön. | Каблучка дуже гарна. | ng
+kette | die Kette | die Ketten | ланцюжок, намисто | Sie trägt eine goldene Kette. | Вона носить золотий ланцюжок. | short
+ohrring | der Ohrring | die Ohrringe | сережка | Ich habe einen Ohrring verloren. | Я загубила сережку. | ng
+armband | das Armband | die Armbänder | браслет | Das Armband ist aus Silber. | Браслет зі срібла. | final
+schmuck | der Schmuck | - | прикраси | Sie trägt viel Schmuck. | Вона носить багато прикрас. | sch
+haarspange | die Haarspange | die Haarspangen | заколка | Die Haarspange ist rosa. | Заколка рожева. | sp
+geldboerse | die Geldbörse | die Geldbörsen | гаманець | Die Geldbörse ist aus Leder. | Гаманець зі шкіри. | oe
+
+## sea_animals | Морські тварини | A2 | 7
+delfin | der Delfin | die Delfine | дельфін | Der Delfin springt aus dem Wasser. | Дельфін вистрибує з води. | -
+wal | der Wal | die Wale | кит | Der Wal ist riesig. | Кит величезний. | w
+hai | der Hai | die Haie | акула | Im Meer schwimmt ein Hai. | У морі плаває акула. | h_start
+krake | der Krake | die Kraken | восьминіг | Der Krake hat acht Arme. | У восьминога вісім щупалець. | e_end
+krebs | der Krebs | die Krebse | краб, рак | Am Strand läuft ein Krebs. | На пляжі біжить краб. | -
+qualle | die Qualle | die Quallen | медуза | Vorsicht, eine Qualle! | Обережно, медуза! | short
+robbe | die Robbe | die Robben | тюлень | Die Robbe liegt auf dem Stein. | Тюлень лежить на камені. | short
+
+## body_moves | Рухи тіла | A2 | 7
+knien | knien | - | стояти на колінах | Das Kind kniet auf dem Boden. | Дитина стоїть на колінах на підлозі. | ie
+lehnen | lehnen | - | спиратися | Er lehnt an der Wand. | Він спирається на стіну. | h
+buecken | bücken | - | нахилятися | Ich bücke mich nach dem Ball. | Я нахиляюся по м'яч. | ue
+krabbeln | krabbeln | - | повзати | Das Baby krabbelt schon. | Немовля вже повзає. | short
+nicken | nicken | - | кивати | Sie nickt mit dem Kopf. | Вона киває головою. | short
+blinzeln | blinzeln | - | кліпати | Die Sonne ist hell, ich blinzle. | Сонце яскраве, я кліпаю. | z
+klatschen | klatschen | - | плескати | Alle klatschen laut. | Усі голосно плескають. | sch
+
+## sounds2 | Звуки й тиша | A2 | 7
+stille | die Stille | - | тиша | Ich liebe die Stille am Morgen. | Я люблю тишу зранку. | sp
+klopfen | klopfen | - | стукати | Jemand klopft an die Tür. | Хтось стукає у двері. | pf
+piepen | piepen | - | пищати | Der Wecker piept. | Будильник пищить. | ie
+summen | summen | - | дзижчати; наспівувати | Die Biene summt. | Бджола дзижчить. | short
+laerm | der Lärm | - | шум | Der Lärm ist schrecklich. | Шум жахливий. | ae
+pfeifen | pfeifen | - | свистіти | Er pfeift ein Lied. | Він насвистує пісню. | pf
+knall | der Knall | die Knalle | гуркіт, вибух | Ich habe einen lauten Knall gehört. | Я почув гучний гуркіт. | short
+
+## museum2 | У музеї | A2 | 7
+ausstellung | die Ausstellung | die Ausstellungen | виставка | Die Ausstellung ist neu. | Виставка нова. | sp
+gemaelde | das Gemälde | die Gemälde | картина | Das Gemälde ist sehr alt. | Картина дуже стара. | ae
+antik | antik | - | старовинний | Die Vase ist antik. | Ваза старовинна. | -
+sammlung | die Sammlung | die Sammlungen | колекція | Das Museum hat eine große Sammlung. | Музей має велику колекцію. | ng
+audioguide | der Audioguide | die Audioguides | аудіогід | Ich nehme einen Audioguide. | Я беру аудіогід. | au_eu
+dinosaurier | der Dinosaurier | die Dinosaurier | динозавр | Die Kinder lieben Dinosaurier. | Діти люблять динозаврів. | er
+skelett | das Skelett | die Skelette | скелет | Das Skelett ist riesig. | Скелет величезний. | short
+
+## future | Майбутнє: werden | A2 | 7
+werden | werden | - | ставати; буде (майбутній час) | Ich will Ärztin werden. | Я хочу стати лікаркою. | w
+nicht_werden | wird nicht | - | не буде | Das wird nicht passieren. | Цього не станеться. | -
+vorhaben | vorhaben | - | планувати | Was hast du morgen vor? | Що ти плануєш на завтра? | v
+irgendwann | irgendwann | - | колись | Irgendwann fahre ich nach Japan. | Колись я поїду до Японії. | ng
+vorhersagen | vorhersagen | - | передбачати | Niemand kann das vorhersagen. | Ніхто не може цього передбачити. | v
+hoffen | hoffen | - | сподіватися | Ich hoffe, du kommst. | Я сподіваюся, ти прийдеш. | short
+chance | die Chance | die Chancen | шанс | Das ist deine Chance! | Це твій шанс! | -
+
+## stationery | Канцелярія | A2 | 7
+hefter | der Hefter | die Hefter | степлер | Gib mir bitte den Hefter. | Дай мені, будь ласка, степлер. | er
+klebezettel | der Klebezettel | die Klebezettel | стікер | Ich schreibe es auf einen Klebezettel. | Я запишу це на стікер. | z
+taschenrechner | der Taschenrechner | die Taschenrechner | калькулятор | Ich brauche einen Taschenrechner. | Мені потрібен калькулятор. | ich
+bueroklammer | die Büroklammer | die Büroklammern | скріпка | Die Büroklammer hält die Blätter. | Скріпка тримає аркуші. | ue
+textmarker | der Textmarker | die Textmarker | маркер | Der Textmarker ist gelb. | Маркер жовтий. | er
+radiergummi | der Radiergummi | die Radiergummis | гумка (для стирання) | Hast du einen Radiergummi? | У тебе є гумка? | -
+locher | der Locher | die Locher | дірокол | Der Locher ist auf dem Tisch. | Дірокол на столі. | ach
+
+## bank2 | У банку | A2 | 7
+onlinebanking | das Onlinebanking | - | онлайн-банкінг | Ich mache alles mit Onlinebanking. | Я все роблю через онлайн-банкінг. | ng
+bankkarte | die Bankkarte | die Bankkarten | банківська картка | Ich habe meine Bankkarte verloren. | Я загубив банківську картку. | -
+wechselkurs | der Wechselkurs | die Wechselkurse | курс валют | Wie ist der Wechselkurs heute? | Який сьогодні курс валют? | sch
+ueberweisung | die Überweisung | die Überweisungen | переказ | Die Überweisung dauert einen Tag. | Переказ триває один день. | ue
+kontoauszug | der Kontoauszug | die Kontoauszüge | банківська виписка | Ich brauche einen Kontoauszug. | Мені потрібна виписка з рахунку. | z
+waehrung | die Währung | die Währungen | валюта | Die Währung in Deutschland ist der Euro. | Валюта в Німеччині — євро. | ae
+ueberweisen | überweisen | - | переказати | Ich überweise dir das Geld. | Я перекажу тобі гроші. | ue
+
+## kitchen3 | Кухонне приладдя | A2 | 7
+kochtopf | der Kochtopf | die Kochtöpfe | каструля | Der Kochtopf ist groß. | Каструля велика. | pf
+pfannenwender | der Pfannenwender | die Pfannenwender | лопатка (кухонна) | Wo ist der Pfannenwender? | Де лопатка? | pf
+reibe | die Reibe | die Reiben | тертка | Ich reibe den Käse mit der Reibe. | Я тру сир на тертці. | ei
+tablett | das Tablett | die Tabletts | піднос | Sie bringt Tee auf dem Tablett. | Вона приносить чай на підносі. | short
+schneidebrett | das Schneidebrett | die Schneidebretter | обробна дошка | Leg das Brot auf das Schneidebrett. | Поклади хліб на дошку. | sch
+deckel | der Deckel | die Deckel | кришка | Mach den Deckel auf den Topf. | Накрий каструлю кришкою. | er
+mikrowelle | die Mikrowelle | die Mikrowellen | мікрохвильовка | Ich wärme die Suppe in der Mikrowelle. | Я грію суп у мікрохвильовці. | w
+
+## phrasal_a2 | Дієслова з префіксом | A2 | 7
+ausmachen | ausmachen | - | вимикати | Mach bitte das Licht aus. | Вимкни, будь ласка, світло. | au_eu
+anmachen | anmachen | - | вмикати | Kannst du den Fernseher anmachen? | Можеш увімкнути телевізор? | ach
+zurueckgeben | zurückgeben | - | повертати (річ) | Ich muss das Buch zurückgeben. | Мені треба повернути книжку. | ue
+anprobieren | anprobieren | - | приміряти | Darf ich die Hose anprobieren? | Можна приміряти штани? | ie
+hinsetzen | sich hinsetzen | - | сідати | Bitte setzen Sie sich hin. | Будь ласка, сідайте. | z
+ausgehen | ausgehen | - | виходити (розважитися) | Heute Abend gehen wir aus. | Сьогодні ввечері ми йдемо гуляти. | au_eu
+zurueckkommen | zurückkommen | - | повертатися | Wann kommst du zurück? | Коли ти повернешся? | ue
+
+## it_email | IT: електронна пошта | A2 | 7
+posteingang | der Posteingang | die Posteingänge | вхідні | Der Posteingang ist voll. | Вхідні переповнені. | ng
+weiterleiten | weiterleiten | - | переслати | Ich leite dir die E-Mail weiter. | Я перешлю тобі лист. | ei
+betreff | der Betreff | die Betreffe | тема листа | Der Betreff fehlt. | Немає теми листа. | short
+abbestellen | abbestellen | - | відписатися | Ich will den Newsletter abbestellen. | Я хочу відписатися від розсилки. | sp
+newsletter | der Newsletter | die Newsletter | розсилка | Der Newsletter kommt jeden Montag. | Розсилка приходить щопонеділка. | er
+antworten_alle | allen antworten | - | відповісти всім | Bitte allen antworten. | Будь ласка, відповідай усім. | -
+entwurf | der Entwurf | die Entwürfe | чернетка | Der Entwurf ist gespeichert. | Чернетку збережено. | -
+
+## it_games | IT: комп'ютерні ігри | A2 | 7
+controller | der Controller | die Controller | контролер | Der Controller hat keine Batterie. | У контролері немає батарейки. | er
+konsole | die Konsole | die Konsolen | ігрова приставка | Wir spielen auf der Konsole. | Ми граємо на приставці. | e_end
+mehrspieler | der Mehrspielermodus | - | гра з іншими | Das Spiel hat einen Mehrspielermodus. | У грі є режим для кількох гравців. | sp
+rekord | der Rekord | die Rekorde | рекорд | Ich habe einen neuen Rekord! | У мене новий рекорд! | final
+level | das Level | die Level | рівень (у грі) | Ich bin schon im Level zehn. | Я вже на десятому рівні. | -
+gamer | der Gamer | die Gamer | геймер | Mein Sohn ist ein echter Gamer. | Мій син — справжній геймер. | er
+speicherpunkt | der Speicherpunkt | die Speicherpunkte | контрольна точка | Wo ist der nächste Speicherpunkt? | Де наступна контрольна точка? | sp
+
+## ai_images | ШІ малює картинки | A2 | 7
+realistisch | realistisch | - | реалістичний | Das Bild sieht realistisch aus. | Зображення виглядає реалістично. | sch
+unscharf | unscharf | - | розмитий | Das Foto ist unscharf. | Фото розмите. | sch
+skizze | die Skizze | die Skizzen | ескіз | Mach zuerst eine Skizze. | Спочатку зроби ескіз. | z
+farbenfroh | farbenfroh | - | барвистий | Das Bild ist farbenfroh. | Зображення барвисте. | -
+generiert | KI-generiert | - | створений ШІ | Das Bild ist KI-generiert. | Зображення створене ШІ. | -
+wasserzeichen | das Wasserzeichen | die Wasserzeichen | водяний знак | Das Bild hat ein Wasserzeichen. | Зображення має водяний знак. | z
+aufloesung | die Auflösung | die Auflösungen | роздільна здатність | Die Auflösung ist hoch. | Роздільна здатність висока. | oe

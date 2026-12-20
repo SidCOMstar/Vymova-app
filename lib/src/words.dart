@@ -106,6 +106,7 @@ List<Level> get levels => isDe ? _deLevels : _enLevels;
 const _deLevels = <Level>[
   Level('0', 'Рівень 0', 'Перші 50 слів'),
   Level('A1', 'Рівень A1', 'Слова на кожен день'),
+  Level('A2', 'Рівень A2', 'Perfekt, плани, робота і IT'),
 ];
 
 const _enLevels = <Level>[
