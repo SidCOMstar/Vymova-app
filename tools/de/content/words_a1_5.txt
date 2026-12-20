@@ -1,0 +1,145 @@
+# A1 частина 5.
+
+## meet | Знайомство | A1 | 5
+name | der Name | die Namen | ім'я | Mein Name ist Anna. | Мене звати Анна. | e_end
+heissen | heißen | - | називатися | Wie heißen Sie? | Як вас звати? | ss
+alter | das Alter | - | вік | Alter ist nur eine Zahl. | Вік — це лише число. | er
+adresse | die Adresse | die Adressen | адреса | Wie ist Ihre Adresse? | Яка ваша адреса? | s
+telefonnummer | die Telefonnummer | die Telefonnummern | номер телефону | Wie ist deine Telefonnummer? | Який у тебе номер телефону? | -
+land | das Land | die Länder | країна | Aus welchem Land kommst du? | З якої ти країни? | final
+sprache | die Sprache | die Sprachen | мова | Deutsch ist eine schöne Sprache. | Німецька — гарна мова. | sp
+
+## opposites | Протилежності | A1 | 5
+offen | offen | - | відчинений | Der Laden ist offen. | Крамниця відчинена. | -
+zu | zu | - | зачинений | Die Tür ist zu. | Двері зачинені. | z
+nah | nah | - | близький | Die Schule ist nah. | Школа близько. | h
+weit | weit | - | далекий | Der Weg ist weit. | Дорога далека. | w
+frueh | früh | - | рано | Ich stehe früh auf. | Я встаю рано. | ue
+spaet | spät | - | пізно | Es ist schon spät. | Уже пізно. | sp
+sauber | sauber | - | чистий | Die Küche ist sauber. | Кухня чиста. | s
+
+## face | Обличчя | A1 | 5
+lippe | die Lippe | die Lippen | губа | Meine Lippen sind trocken. | У мене сухі губи. | short
+zunge | die Zunge | die Zungen | язик | Zeig mir deine Zunge. | Покажи мені язик. | ng
+stirn | die Stirn | die Stirnen | лоб | Die Stirn ist heiß. | Лоб гарячий. | sp
+wange | die Wange | die Wangen | щока | Das Baby hat rote Wangen. | У немовляти червоні щоки. | ng
+bart | der Bart | die Bärte | борода | Mein Opa hat einen Bart. | У мого дідуся борода. | r
+kinn | das Kinn | die Kinne | підборіддя | Er hat ein spitzes Kinn. | У нього гостре підборіддя. | short
+wimper | die Wimper | die Wimpern | вія | Sie hat lange Wimpern. | У неї довгі вії. | w
+
+## drinks2 | Напої 2 | A1 | 5
+kakao | der Kakao | - | какао | Die Kinder trinken Kakao. | Діти п'ють какао. | -
+limonade | die Limonade | die Limonaden | лимонад | Eine Limonade, bitte. | Лимонад, будь ласка. | e_end
+mineralwasser | das Mineralwasser | - | мінеральна вода | Ich nehme ein Mineralwasser. | Я візьму мінеральну воду. | w
+apfelsaft | der Apfelsaft | - | яблучний сік | Der Apfelsaft ist kalt. | Яблучний сік холодний. | pf
+sahne | die Sahne | - | вершки | Kaffee mit Sahne, bitte. | Каву з вершками, будь ласка. | h
+cola | die Cola | die Colas | кола | Eine Cola ohne Eis, bitte. | Колу без льоду, будь ласка. | -
+getraenk | das Getränk | die Getränke | напій | Welches Getränk möchten Sie? | Який напій бажаєте? | ae
+
+## pets | Домашні улюбленці | A1 | 5
+haustier | das Haustier | die Haustiere | домашня тварина | Hast du ein Haustier? | У тебе є домашня тварина? | ie
+papagei | der Papagei | die Papageien | папуга | Der Papagei spricht Deutsch. | Папуга говорить німецькою. | ei
+hamster | der Hamster | die Hamster | хом'як | Der Hamster schläft am Tag. | Хом'як спить удень. | er
+schildkroete | die Schildkröte | die Schildkröten | черепаха | Die Schildkröte ist langsam. | Черепаха повільна. | oe
+kaninchen | das Kaninchen | die Kaninchen | кролик | Das Kaninchen frisst Salat. | Кролик їсть салат. | ich
+futter | das Futter | - | корм | Der Hund braucht Futter. | Собаці потрібен корм. | er
+kaetzchen | das Kätzchen | die Kätzchen | кошеня | Das Kätzchen ist süß. | Кошеня миле. | ae
+
+## toys | Іграшки й ігри | A1 | 5
+puppe | die Puppe | die Puppen | лялька | Die Puppe hat blaue Augen. | У ляльки блакитні очі. | short
+spielzeug | das Spielzeug | die Spielzeuge | іграшка | Das Spielzeug ist kaputt. | Іграшка зламалася. | sp
+teddy | der Teddybär | die Teddybären | плюшевий ведмедик | Das Kind schläft mit dem Teddybär. | Дитина спить з ведмедиком. | ae
+puzzle | das Puzzle | die Puzzles | пазл | Das Puzzle hat tausend Teile. | У пазлі тисяча частин. | -
+karte | die Karte | die Karten | карта; листівка | Wir spielen Karten. | Ми граємо в карти. | r
+wuerfel | der Würfel | die Würfel | кубик | Wirf den Würfel! | Кидай кубик! | ue
+spielplatz | der Spielplatz | die Spielplätze | дитячий майданчик | Die Kinder sind auf dem Spielplatz. | Діти на майданчику. | sp
+
+## verbs9 | Дієслова 9 | A1 | 5
+bestellen | bestellen | - | замовляти | Ich bestelle eine Pizza. | Я замовляю піцу. | short
+kosten | kosten | - | коштувати | Was kostet das? | Скільки це коштує? | -
+zahlen | zahlen | - | платити | Ich zahle mit Karte. | Я плачу карткою. | z
+mieten | mieten | - | орендувати | Wir mieten eine Wohnung. | Ми орендуємо квартиру. | ie
+wechseln | wechseln | - | міняти | Ich muss Geld wechseln. | Мені треба обміняти гроші. | ach
+leben | leben | - | жити | Ich lebe seit einem Jahr in Deutschland. | Я живу в Німеччині вже рік. | -
+spazieren | spazieren | - | гуляти | Wir spazieren im Park. | Ми гуляємо в парку. | sp
+
+## chores | Справи вдома | A1 | 5
+aufraeumen | aufräumen | - | прибирати | Ich räume mein Zimmer auf. Aufräumen ist langweilig. | Я прибираю кімнату. Прибирати нудно. | au_eu
+spuelen | spülen | - | мити посуд | Wer spült heute? | Хто сьогодні миє посуд? | sp
+buegeln | bügeln | - | прасувати | Ich bügle das Hemd. Bügeln mag ich nicht. | Я прасую сорочку. Не люблю прасувати. | ue
+muell | der Müll | - | сміття | Bring bitte den Müll raus. | Винеси, будь ласка, сміття. | ue
+staubsauger | der Staubsauger | die Staubsauger | пилосос | Der Staubsauger ist laut. | Пилосос гучний. | sp
+waschmaschine | die Waschmaschine | die Waschmaschinen | пральна машина | Die Waschmaschine ist kaputt. | Пральна машина зламалася. | sch
+giessen | gießen | - | поливати | Ich gieße die Blumen. | Я поливаю квіти. | ss
+
+## clock | Котра година | A1 | 5
+halb | halb | - | пів | Es ist halb acht. | Зараз пів на восьму. | final
+viertel | das Viertel | die Viertel | чверть | Es ist Viertel nach drei. | Зараз чверть на четверту. | v
+wie_spaet | Wie spät ist es? | - | Котра година? | Entschuldigung, wie spät ist es? | Вибачте, котра година? | sp
+uhrzeit | die Uhrzeit | die Uhrzeiten | час (на годиннику) | Welche Uhrzeit passt Ihnen? | Котра година вам зручна? | z
+mittag | der Mittag | - | полудень | Am Mittag essen wir. | Опівдні ми обідаємо. | short
+mitternacht | die Mitternacht | - | північ | Um Mitternacht schlafen alle. | Опівночі всі сплять. | ach
+puenktlich | pünktlich | - | вчасно, пунктуально | Der Zug ist pünktlich. | Потяг прибуває вчасно. | ue
+
+## sky | Небо | A1 | 5
+himmel | der Himmel | - | небо | Der Himmel ist blau. | Небо синє. | h_start
+mond | der Mond | die Monde | місяць (на небі) | Der Mond ist hell. | Місяць яскравий. | final
+stern | der Stern | die Sterne | зірка | Ich sehe einen Stern. | Я бачу зірку. | sp
+wolke | die Wolke | die Wolken | хмара | Die Wolke sieht aus wie ein Hund. | Хмара схожа на собаку. | w
+gewitter | das Gewitter | die Gewitter | гроза | Heute gibt es ein Gewitter. | Сьогодні буде гроза. | w
+nebel | der Nebel | - | туман | Am Morgen ist Nebel. | Уранці туман. | -
+regenbogen | der Regenbogen | die Regenbögen | веселка | Schau, ein Regenbogen! | Дивись, веселка! | r
+
+## transport3 | Транспорт 3 | A1 | 5
+motorrad | das Motorrad | die Motorräder | мотоцикл | Der Opa fährt Motorrad. | Дідусь їздить на мотоциклі. | r
+lkw | der Lkw | die Lkws | вантажівка | Der Lkw ist sehr groß. | Вантажівка дуже велика. | -
+gleis | das Gleis | die Gleise | колія, платформа | Der Zug fährt von Gleis fünf. | Потяг відходить з п'ятої колії. | ei
+abfahrt | die Abfahrt | die Abfahrten | відправлення | Die Abfahrt ist um zehn Uhr. | Відправлення о десятій. | h
+ankunft | die Ankunft | die Ankünfte | прибуття | Die Ankunft ist um zwölf. | Прибуття о дванадцятій. | -
+verspaetung | die Verspätung | die Verspätungen | запізнення | Der Zug hat zehn Minuten Verspätung. | Потяг запізнюється на десять хвилин. | sp
+umsteigen | umsteigen | - | робити пересадку | In Köln müssen wir umsteigen. | У Кельні нам треба пересісти. | sp
+
+## food4 | Обід і вечеря | A1 | 5
+haehnchen | das Hähnchen | die Hähnchen | курча (страва) | Heute gibt es Hähnchen mit Reis. | Сьогодні курча з рисом. | ich
+pizza | die Pizza | die Pizzen | піца | Die Pizza ist zu groß für mich. | Піца для мене завелика. | z
+pommes | die Pommes | - | картопля фрі | Pommes mit Ketchup, bitte. | Картоплю фрі з кетчупом, будь ласка. | -
+sosse | die Soße | die Soßen | соус | Die Soße ist scharf. | Соус гострий. | ss
+nachtisch | der Nachtisch | die Nachtische | десерт | Was gibt es zum Nachtisch? | Що на десерт? | ach
+schnitzel | das Schnitzel | die Schnitzel | шніцель | Das Schnitzel ist sehr groß. | Шніцель дуже великий. | z
+spiegelei | das Spiegelei | die Spiegeleier | яєчня | Zum Frühstück mache ich ein Spiegelei. | На сніданок я роблю яєчню. | sp
+
+## house5 | Речі вдома | A1 | 5
+handtuch | das Handtuch | die Handtücher | рушник | Das Handtuch ist nass. | Рушник мокрий. | ach
+seife | die Seife | die Seifen | мило | Wasch die Hände mit Seife. | Мий руки з милом. | s
+kissen | das Kissen | die Kissen | подушка | Das Kissen ist weich. | Подушка м'яка. | short
+decke | die Decke | die Decken | ковдра; стеля | Mir ist kalt, gib mir die Decke. | Мені холодно, дай мені ковдру. | e_end
+zahnbuerste | die Zahnbürste | die Zahnbürsten | зубна щітка | Wo ist meine Zahnbürste? | Де моя зубна щітка? | z
+fernseher | der Fernseher | die Fernseher | телевізор | Der Fernseher ist zu laut. | Телевізор надто гучний. | er
+wecker | der Wecker | die Wecker | будильник | Der Wecker klingelt um sechs. | Будильник дзвонить о шостій. | w
+
+## feelings5 | Настрій | A1 | 5
+lustig | lustig | - | веселий, смішний | Der Film ist lustig. | Фільм смішний. | ich
+boese | böse | - | злий | Bist du böse auf mich? | Ти на мене злишся? | oe
+ruhig | ruhig | - | спокійний | Bleib ruhig! | Не хвилюйся! | ich
+nervoes | nervös | - | знервований | Vor der Prüfung bin ich nervös. | Перед іспитом я нервую. | v
+zufrieden | zufrieden | - | задоволений | Ich bin mit der Arbeit zufrieden. | Я задоволений роботою. | z
+langweilig | langweilig | - | нудний | Der Film ist langweilig. | Фільм нудний. | ich
+angst | die Angst | die Ängste | страх | Ich habe Angst vor Hunden. | Я боюся собак. | ng
+
+## places3 | Місця в місті | A1 | 5
+rathaus | das Rathaus | die Rathäuser | ратуша | Das Rathaus ist sehr alt. | Ратуша дуже стара. | au_eu
+bibliothek | die Bibliothek | die Bibliotheken | бібліотека | In der Bibliothek ist es leise. | У бібліотеці тихо. | ie
+rezeption | die Rezeption | die Rezeptionen | рецепція | Fragen Sie an der Rezeption. | Запитайте на рецепції. | z
+tankstelle | die Tankstelle | die Tankstellen | заправка | Die Tankstelle ist offen. | Заправка відчинена. | sp
+parkplatz | der Parkplatz | die Parkplätze | парковка | Ich suche einen Parkplatz. | Я шукаю парковку. | -
+zentrum | das Zentrum | die Zentren | центр | Das Hotel ist im Zentrum. | Готель у центрі. | z
+arztpraxis | die Arztpraxis | die Arztpraxen | лікарський кабінет | Die Arztpraxis ist im ersten Stock. | Кабінет лікаря на другому поверсі. | z
+
+## ordinals | Порядкові числа | A1 | 5
+erste | erste | - | перший | Das ist mein erster Tag hier. | Це мій перший день тут. | er
+zweite | zweite | - | другий | Nehmen Sie die zweite Straße links. | Поверніть на другу вулицю ліворуч. | z
+dritte | dritte | - | третій | Ich wohne im dritten Stock. | Я живу на четвертому поверсі. | short
+letzte | letzte | - | останній | Das ist der letzte Bus. | Це останній автобус. | z
+naechste | nächste | - | наступний | Wann kommt der nächste Zug? | Коли наступний потяг? | ich
+stock | der Stock | die Stockwerke | поверх | Die Wohnung ist im zweiten Stock. | Квартира на третьому поверсі. | sp
+mal | das Mal | die Male | раз | Das erste Mal in Berlin! | Уперше в Берліні! | -

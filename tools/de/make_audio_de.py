@@ -4,7 +4,7 @@
   окремі слова (w_, x_) і співрозмовник у діалогах — de_DE-thorsten-high;
   речення до слів (s_) і твої репліки (p_) — de_DE-eva_k-x_low.
 
-Читає de_words.dart, de_phrases.dart і de_letters.dart з цієї ж папки
+Читає de_words.dart, de_phrases.dart, de_phrases_more.dart і de_letters.dart з цієї ж папки
 (або з lib/src/de у репозиторії) і пише audio_de/*.ogg. Наявні файли
 пропускає, тож після нових слів досить запустити ще раз.
 
@@ -61,7 +61,8 @@ def jobs() -> list[tuple[str, str, str]]:
         wid, de, sent = m[1], unescape(m[2]), unescape(m[5])
         out.append((f'w_{wid}.ogg', de, WORD_VOICE))
         out.append((f's_{wid}.ogg', sent, SENT_VOICE))
-    phrases = find('de_phrases.dart').read_text(encoding='utf-8')
+    phrases = ''.join(find(n).read_text(encoding='utf-8')
+                      for n in ('de_phrases.dart', 'de_phrases_more.dart'))
     for m in _SAY.finditer(phrases):
         out.append((f'p_{m[1]}.ogg', unescape(m[2]), PARTNER_VOICE if m[4] else SENT_VOICE))
     letters = find('de_letters.dart').read_text(encoding='utf-8')
