@@ -33,7 +33,13 @@ class LevelTheme {
   final String badge;
 }
 
-const levelThemes = <LevelTheme>[
+/// Кольори рівнів, що є в цьому виданні (у Vymova DE поки 0 і A1).
+List<LevelTheme> get levelThemes => [
+  for (final t in _allLevelThemes)
+    if (levels.any((l) => l.id == t.levelId)) t,
+];
+
+const _allLevelThemes = <LevelTheme>[
   LevelTheme(
     levelId: '0',
     name: 'Блакитна',

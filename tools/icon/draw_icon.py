@@ -33,14 +33,24 @@ def use_usa_colours():
     CMAP={'R':BR,'Y':BY,'B':BB}
     # смужки на білому шестикутнику мають бути видні: червоні замість білих
     return BG
+# Видання DE (python3 tools/icon/draw_icon.py de): кольори прапора Німеччини.
+def use_de_colours():
+    global BG,HL,HD,RED,BR,BY,BB,hexes,CMAP
+    BG=(22,22,24); GOLD=(255,204,0); RD=(221,0,0); DK=(70,70,74)
+    BR=(230,30,30); BY=(255,206,0); BB=(150,150,156)
+    hexes=[((68,25),DK),((26,48),RD),((110,48),RD),((26,100),GOLD),((110,100),GOLD),((68,123),RD)]
+    CMAP={'R':BR,'Y':BY,'B':BB}
+    return BG
 if __name__=='__main__':
     import sys,os
-    usa = len(sys.argv)>1 and sys.argv[1]=='usa'
+    ed = sys.argv[1] if len(sys.argv)>1 else ''
+    usa = ed=='usa'
     if usa: use_usa_colours()
-    R=os.path.join(os.path.dirname(os.path.abspath(__file__)),'../../android/app/src/'+('usa' if usa else 'main')+'/res')
+    if ed=='de': use_de_colours()
+    R=os.path.join(os.path.dirname(os.path.abspath(__file__)),'../../android/app/src/'+(ed if ed in ('usa','de') else 'main')+'/res')
     for d in ['mdpi','hdpi','xhdpi','xxhdpi','xxxhdpi']: os.makedirs(f'{R}/mipmap-{d}',exist_ok=True)
     for d,n in [('mdpi',48),('hdpi',72),('xhdpi',96),('xxhdpi',144),('xxxhdpi',192)]:
         art(n,0.94).convert('RGB').save(f'{R}/mipmap-{d}/ic_launcher.png')
     for d,n in [('mdpi',108),('hdpi',162),('xhdpi',216),('xxhdpi',324),('xxxhdpi',432)]:
         art(n,0.62,bg=False).save(f'{R}/mipmap-{d}/ic_launcher_foreground.png')
-    art(512,0.94).convert('RGB').save(''+os.path.dirname(os.path.abspath(__file__))+('/play_512_usa.png' if usa else '/play_512.png'))
+    art(512,0.94).convert('RGB').save(''+os.path.dirname(os.path.abspath(__file__))+(f'/play_512_{ed}.png' if ed in ('usa','de') else '/play_512.png'))

@@ -34,7 +34,9 @@ class PronResult {
 List<String> splitWords(String text) => text
     .toLowerCase()
     .replaceAll('’', "'")
-    .replaceAll(RegExp(r"[^a-z' ]"), ' ')
+    // Німецька (Vymova DE): ß і ss пишуть по-різному, звучать однаково.
+    .replaceAll('ß', 'ss')
+    .replaceAll(RegExp(r"[^a-zäöü' ]"), ' ')
     .split(' ')
     .map((w) => w.replaceAll(RegExp(r"^'+|'+$"), ''))
     .where((w) => w.isNotEmpty)

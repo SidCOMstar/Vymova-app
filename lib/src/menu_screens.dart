@@ -11,11 +11,12 @@ import 'words.dart';
 import 'edition.dart';
 
 /// Нагорода-можливість за повністю вивчену групу.
-/// У Vymova USA «британські» стають «американськими».
-final Map<String, (String, String)> rewards = isUsa
+/// У Vymova USA «британські» стають «американськими», у Vymova DE
+/// «англійською» — «німецькою».
+final Map<String, (String, String)> rewards = isUsa || isDe
     ? {
         for (final e in _rewardsUk.entries)
-          e.key: (e.value.$1, usText(e.value.$2)),
+          e.key: (e.value.$1, edText(e.value.$2)),
       }
     : _rewardsUk;
 
@@ -978,7 +979,7 @@ const _rewardsUk = {
   ),
 };
 
-const appVersion = '0.48.1';
+const appVersion = '0.49.0';
 
 List<Word> get allWords => [for (final g in groups) ...g.words];
 
@@ -1036,7 +1037,7 @@ class ProfileScreen extends StatelessWidget {
             leading: Icon(Icons.construction_outlined),
             title: Text('Скоро'),
             subtitle: Text(
-              'Тест рівня, вибір професії-нагороди і британська/американська вимова.',
+              isDe ? 'Тест рівня, вибір професії-нагороди, нові рівні A1–B2.' : 'Тест рівня, вибір професії-нагороди і британська/американська вимова.',
             ),
           ),
         ],
@@ -1088,7 +1089,7 @@ class _DictionaryScreenState extends State<DictionaryScreen> {
                 onChanged: (_) => setState(() {}),
                 decoration: InputDecoration(
                   prefixIcon: const Icon(Icons.search),
-                  hintText: 'Слово українською або англійською',
+                  hintText: 'Слово українською або $langInstr',
                   border: const OutlineInputBorder(),
                   isDense: true,
                   suffixIcon: q.isEmpty
@@ -1183,7 +1184,11 @@ class _SettingsScreenState extends State<SettingsScreen> {
           SwitchListTile(
             title: const Text('Перевірка вимови'),
             subtitle: Text(
-              isUsa
+              isDe
+                  ? 'Після запису показує, що почув розпізнавач (офлайн). '
+                        'Це підказка: зараховуєш слово ти. Еталони й '
+                        'розпізнавач — німецька мова, як у Німеччині.'
+                  : isUsa
                   ? 'Після запису показує, що почув розпізнавач (офлайн). '
                         'Це підказка: зараховуєш слово ти. Еталони й '
                         'розпізнавач — американська англійська.'
@@ -1581,6 +1586,14 @@ class RulesScreen extends StatelessWidget {
                 'вирішуєш, чи звучить правильно: підказка розпізнавача '
                 'лише допомагає.',
           ),
+          if (isDe)
+            section(
+              Icons.palette_outlined,
+              'Рід іменника',
+              'Німецький іменник вчи разом з артиклем. Колір слова підказує '
+                  'рід: синій — der (чоловічий), червоний — die (жіночий), '
+                  'зелений — das (середній). Під словом показано множину.',
+            ),
           section(
             Icons.event_repeat,
             'Коли слово вивчене',
@@ -1619,7 +1632,7 @@ class RulesScreen extends StatelessWidget {
             'Речення та діалоги',
             'Говориш цілі фрази. У діалозі співрозмовник (чоловічий голос) '
                 'каже свою репліку, а ти свою. Після проходження можна '
-                'помінятися ролями або повторити без англійського тексту, '
+                'помінятися ролями або повторити без тексту, '
                 'з пам\'яті. Слова тут не зараховуються: це практика.',
           ),
           section(
@@ -1643,8 +1656,9 @@ void showAbout(BuildContext context) {
         'Версія $appVersion (прототип).\n\n'
         'Безкоштовно, без реклами, працює без інтернету. '
         'Відкритий код (GPL-3.0).\n\n'
-        'Еталонні голоси: Kokoro '
-        '(${isUsa ? 'американська' : 'британська'} вимова).',
+        '${isDe ? 'Еталонні голоси: Piper (Thorsten і Eva), розпізнавання '
+                  'мовлення: NVIDIA NeMo (CC-BY-4.0).' : 'Еталонні голоси: Kokoro '
+                  '(${isUsa ? 'американська' : 'британська'} вимова).'}',
       ),
       actions: [
         TextButton(

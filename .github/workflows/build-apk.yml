@@ -45,6 +45,10 @@ jobs:
         run: flutter build apk --release --flavor usa --target-platform android-arm64
         env:
           APK_ARM64_ONLY: 'true'
+      - name: Build Vymova DE test APK
+        run: flutter build apk --release --flavor de --target-platform android-arm64
+        env:
+          APK_ARM64_ONLY: 'true'
       - name: Publish test APK as a pre-release
         if: github.event_name != 'pull_request' || github.event.pull_request.head.repo.full_name == github.repository
         env:
@@ -54,12 +58,13 @@ jobs:
           tag="test-$v"
           cp build/app/outputs/flutter-apk/app-uk-release.apk "vymova-$v.apk"
           cp build/app/outputs/flutter-apk/app-usa-release.apk "vymova-usa-$v.apk"
+          cp build/app/outputs/flutter-apk/app-de-release.apk "vymova-de-$v.apk"
           if gh release view "$tag" >/dev/null 2>&1; then
-            gh release upload "$tag" "vymova-$v.apk" "vymova-usa-$v.apk" --clobber
+            gh release upload "$tag" "vymova-$v.apk" "vymova-usa-$v.apk" "vymova-de-$v.apk" --clobber
           else
-            gh release create "$tag" "vymova-$v.apk" "vymova-usa-$v.apk" --prerelease \
+            gh release create "$tag" "vymova-$v.apk" "vymova-usa-$v.apk" "vymova-de-$v.apk" --prerelease \
               --target "$GITHUB_SHA" --title "Vymova $v (тест)" \
-              --notes "Тестова збірка $v для перевірки на телефоні: vymova-$v.apk — британська, vymova-usa-$v.apk — американська."
+              --notes "Тестова збірка $v для перевірки на телефоні: vymova-$v.apk — британська, vymova-usa-$v.apk — американська, vymova-de-$v.apk — німецька (Vymova DE)."
           fi
       - name: Build signed .aab for Google Play
         if: github.event_name == 'workflow_dispatch' && inputs.aab

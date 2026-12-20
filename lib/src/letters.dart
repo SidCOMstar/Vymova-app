@@ -1,7 +1,12 @@
 /// Букви англійської абетки та їхні звуки (британська вимова).
+/// У Vymova DE — німецька абетка з lib/src/de/de_letters.dart.
 ///
 /// Для кожної букви: як вона називається і як читається в словах.
 /// Якщо буква читається по-різному, кожен звук іде окремою групою з правилом.
+library;
+import 'de/de_letters.dart';
+import 'edition.dart';
+
 class LetterWord {
   const LetterWord(this.en, this.ipa);
 
@@ -9,7 +14,7 @@ class LetterWord {
   final String ipa;
 
   /// Вбудований запис Kokoro (генерує tools/kokoro/make_audio.py).
-  String get asset => 'assets/audio/x_${en.toLowerCase()}.ogg';
+  String get asset => 'assets/audio/x_${isDe ? fileKey(en) : en.toLowerCase()}.ogg';
 }
 
 class LetterSound {
@@ -33,7 +38,9 @@ class Letter {
   final List<LetterSound> sounds;
 }
 
-const letters = <Letter>[
+List<Letter> get letters => isDe ? deLetters : _enLetters;
+
+const _enLetters = <Letter>[
   Letter('A', '/eɪ/', [
     LetterSound(
       '/æ/',

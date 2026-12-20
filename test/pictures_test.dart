@@ -1,6 +1,7 @@
 import 'dart:io';
 
 import 'package:flutter_test/flutter_test.dart';
+import 'package:repeat/src/edition.dart';
 import 'package:repeat/src/pictures.dart';
 import 'package:repeat/src/words.dart';
 
@@ -18,7 +19,7 @@ void main() {
       expect(ids, contains(e.value), reason: e.key);
       expect(e.key, isNot(e.value));
     }
-  });
+  }, skip: isDe ? 'лише англійські видання' : null);
 
   test('every group shows some picture', () {
     for (final g in groups) {

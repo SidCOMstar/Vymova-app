@@ -1,4 +1,5 @@
 import 'package:flutter_test/flutter_test.dart';
+import 'package:repeat/src/edition.dart';
 import 'package:repeat/src/reading.dart';
 import 'package:repeat/src/words.dart';
 
@@ -11,7 +12,7 @@ void main() {
             if (tok.isWord && lookupWord(tok.text) == null) tok.text,
     };
     expect(missing, isEmpty);
-  });
+  }, skip: isDe ? 'лише англійські видання' : null);
 
   test('ids are unique and levels exist', () {
     final ids = [
@@ -26,7 +27,7 @@ void main() {
     }
     final gloss = [for (final g in readingGlossary) g.en.toLowerCase()];
     expect(gloss.toSet().length, gloss.length);
-  });
+  }, skip: isDe ? 'лише англійські видання' : null);
 
   test('quiz answers point at an option', () {
     for (final t in readTexts) {
@@ -35,7 +36,7 @@ void main() {
         expect(q.answer, inInclusiveRange(0, q.options.length - 1));
       }
     }
-  });
+  }, skip: isDe ? 'лише англійські видання' : null);
 
   test('tokenize keeps punctuation apart', () {
     final t = tokenize('Oops! Something went wrong.');
@@ -48,7 +49,7 @@ void main() {
       '.',
     ]);
     expect(t.where((x) => x.isWord).length, 4);
-  });
+  }, skip: isDe ? 'лише англійські видання' : null);
 
   test('lookup finds base forms', () {
     expect(lookupWord('files')?.word, 'file');
@@ -56,5 +57,5 @@ void main() {
     expect(lookupWord('using')?.word, 'use');
     expect(lookupWord('Wi-Fi')?.word, 'Wi-Fi');
     expect(lookupWord('xyzzy'), isNull);
-  });
+  }, skip: isDe ? 'лише англійські видання' : null);
 }

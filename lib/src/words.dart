@@ -6,6 +6,7 @@
 /// (згенеровано tools/usa/build_us.py), якщо там вони інші.
 library;
 
+import 'de/de_words.dart';
 import 'edition.dart';
 import 'us_english.dart';
 
@@ -18,9 +19,24 @@ class Word {
     this._sentence,
     this._sentenceUk, {
     String? tip,
+    this.plural,
     // Іменований параметр не може бути приватним (this._tip).
     // ignore: prefer_initializing_formals
   }) : _tip = tip;
+
+  /// Множина іменника (Vymova DE): «die Katzen».
+  final String? plural;
+
+  /// Рід іменника за артиклем (Vymova DE): 'm', 'f', 'n' або null.
+  String? get gender => !isDe
+      ? null
+      : _en.startsWith('der ')
+      ? 'm'
+      : _en.startsWith('die ')
+      ? 'f'
+      : _en.startsWith('das ')
+      ? 'n'
+      : null;
 
   final String id;
   final String _en;
@@ -85,7 +101,14 @@ class Level {
 }
 
 /// Рівні по порядку. Новий рівень додавати в кінець.
-const levels = <Level>[
+List<Level> get levels => isDe ? _deLevels : _enLevels;
+
+const _deLevels = <Level>[
+  Level('0', 'Рівень 0', 'Перші 50 слів'),
+  Level('A1', 'Рівень A1', 'Слова на кожен день'),
+];
+
+const _enLevels = <Level>[
   Level('0', 'Рівень 0', 'Перші 50 слів'),
   Level('A1', 'Рівень A1', 'Слова на кожен день'),
   Level('A2', 'Рівень A2', 'Минулий час, плани, робота і IT'),
@@ -499,7 +522,10 @@ const _umpire = 'umpire: u тут як «а», /ˈʌmpaɪə/, «ампайе».'
 const _character = 'character: ch тут читається як «к», /ˈkærəktə/.';
 const _flatpack = 'flat-pack: обидва a короткі й широкі, /æ/, як у cat.';
 
-const groups = <WordGroup>[
+/// Усі групи слів поточного видання.
+List<WordGroup> get groups => isDe ? deGroups : _enGroups;
+
+const _enGroups = <WordGroup>[
   WordGroup('animals', 'Тварини', [
     Word(
       'cat',

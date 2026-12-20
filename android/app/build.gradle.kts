@@ -58,7 +58,7 @@ android {
     // Два видання з одного коду (Ігор, 2026-12-18):
     //   uk  — Vymova, британська вимова, ua.vymova.uk (як і раніше);
     //   usa — Vymova USA, американська вимова, ua.vymova.usa.
-    // Збірка: flutter build apk --flavor uk   або   --flavor usa
+    // Збірка: flutter build apk --flavor uk   або   --flavor usa   або   --flavor de
     flavorDimensions += "edition"
     productFlavors {
         create("uk") {
@@ -68,6 +68,10 @@ android {
         create("usa") {
             dimension = "edition"
             applicationId = "ua.vymova.usa"
+        }
+        create("de") {
+            dimension = "edition"
+            applicationId = "ua.vymova.de"
         }
     }
 

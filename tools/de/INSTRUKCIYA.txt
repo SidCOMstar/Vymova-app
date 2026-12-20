@@ -1,0 +1,19 @@
+Vymova DE: озвучка німецькою (Piper, офлайн)
+
+Голоси: окремі слова й співрозмовник у діалогах — de_DE-thorsten-high,
+речення до слів і твої репліки — de_DE-eva_k-x_low.
+
+1. Скопіюй у одну папку (наприклад F:\Vymova\vymova-de):
+   make_audio_de.py, pack_de.py, run_de.bat
+   і з lib\src\de: de_words.dart, de_phrases.dart, de_letters.dart.
+2. Запусти run_de.bat. Перший раз він поставить Piper (2-5 хвилин).
+   Нові звуки з'являться в audio_de\, а всі разом — в audio_de.zip.
+3. Звуки, що вже є, не переписуються. Щоб переписати якісь,
+   впиши їхні імена у файл (по одному в рядку) і запусти:
+   run_de.bat --redo spysok.txt
+
+samples_de.bat — приклади всіх німецьких голосів Piper (для вибору).
+
+Слова пишемо в tools/de/content/words_*.txt, букви — в letters.txt,
+потім: python3 tools/de/build_de.py (потрібен pip install piper-tts).
+Транскрипцію, яку правила дають неточно, виправляє content/ipa_fix.tsv.

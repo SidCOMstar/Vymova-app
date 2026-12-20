@@ -1,0 +1,215 @@
+# Слова Vymova DE: рівень 0 і A1 частина 1.
+# Група:  ## id | Назва | рівень | частина
+# Слово:  id | німецькою | множина (або -) | українською | речення | переклад речення | підказка (або -)
+# Ім'я групи збігається з англійською групою на ту саму тему: так група бере
+# ту саму картинку і нагороду.
+
+## animals | Тварини | 0 | 1
+katze | die Katze | die Katzen | кішка | Meine Katze fährt einen roten Bus. | Моя кішка водить червоний автобус. | e_end
+hund | der Hund | die Hunde | собака | Der Hund liest ein Buch. | Собака читає книжку. | final
+fisch | der Fisch | die Fische | риба | Ein Fisch kann nicht laufen. | Риба не вміє бігати. | sch
+vogel | der Vogel | die Vögel | птах | Der Vogel singt im Park. | Птах співає в парку. | v
+pferd | das Pferd | die Pferde | кінь | Ein Pferd schläft in meinem Bett. | Кінь спить у моєму ліжку. | pf
+maus | die Maus | die Mäuse | миша | Die Maus trinkt Tee. | Миша п'є чай. | au_eu
+
+## food | Їжа | 0 | 1
+brot | das Brot | die Brote | хліб | Ich kaufe Brot und Milch. | Я купую хліб і молоко. | long
+milch | die Milch | - | молоко | Die Katze trinkt kalte Milch. | Кішка п'є холодне молоко. | ich
+wasser | das Wasser | - | вода | Ein Glas Wasser, bitte. | Склянку води, будь ласка. | w
+apfel | der Apfel | die Äpfel | яблуко | Der Apfel ist rot. | Яблуко червоне. | pf
+kaese | der Käse | - | сир | Die Maus liebt Käse. | Миша любить сир. | ae
+ei | das Ei | die Eier | яйце | Zum Frühstück esse ich ein Ei. | На сніданок я їм яйце. | ei
+
+## colours | Кольори | 0 | 1
+rot | rot | - | червоний | Mein Auto ist rot. | Моя машина червона. | r
+blau | blau | - | синій | Der Himmel ist blau. | Небо синє. | -
+gruen | grün | - | зелений | Das Gras ist grün. | Трава зелена. | ue
+gelb | gelb | - | жовтий | Die Banane ist gelb. | Банан жовтий. | final
+schwarz | schwarz | - | чорний | Die Katze ist schwarz. | Кішка чорна. | z
+weiss | weiß | - | білий | Der Schnee ist weiß. | Сніг білий. | ss
+
+## home | Дім | 0 | 1
+haus | das Haus | die Häuser | будинок | Unser Haus ist klein. | Наш будинок маленький. | au_eu
+tuer | die Tür | die Türen | двері | Mach bitte die Tür zu. | Зачини, будь ласка, двері. | ue
+fenster | das Fenster | die Fenster | вікно | Das Fenster ist offen. | Вікно відчинене. | er
+bett | das Bett | die Betten | ліжко | Der Hund schläft im Bett. | Собака спить у ліжку. | short
+tisch | der Tisch | die Tische | стіл | Das Buch liegt auf dem Tisch. | Книжка лежить на столі. | sch
+stuhl | der Stuhl | die Stühle | стілець | Der Stuhl ist neu. | Стілець новий. | sp
+
+## family | Сім'я | 0 | 1
+mutter | die Mutter | die Mütter | мати | Meine Mutter tanzt in der Küche. | Моя мама танцює на кухні. | er
+vater | der Vater | die Väter | батько | Mein Vater kocht Suppe. | Мій тато варить суп. | v
+bruder | der Bruder | die Brüder | брат | Mein Bruder spielt Fußball. | Мій брат грає у футбол. | er
+schwester | die Schwester | die Schwestern | сестра | Meine Schwester wohnt in Berlin. | Моя сестра живе в Берліні. | sch
+kind | das Kind | die Kinder | дитина | Das Kind lacht. | Дитина сміється. | final
+oma | die Oma | die Omas | бабуся | Die Oma fährt Motorrad. | Бабуся їздить на мотоциклі. | -
+opa | der Opa | die Opas | дідусь | Der Opa liest die Zeitung. | Дідусь читає газету. | -
+
+## actions | Дії | 0 | 1
+gehen | gehen | - | іти | Ich gehe nach Hause. | Я йду додому. | h
+essen | essen | - | їсти | Wir essen um sieben Uhr. | Ми їмо о сьомій. | short
+trinken | trinken | - | пити | Ich trinke gern Tee. | Я люблю пити чай. | ng
+schlafen | schlafen | - | спати | Die Katze schläft den ganzen Tag. | Кішка спить цілий день. | sch
+lesen | lesen | - | читати | Ich lese ein Buch. | Я читаю книжку. | s
+spielen | spielen | - | грати | Die Kinder spielen im Park. | Діти граються в парку. | sp
+
+## city | Місто | 0 | 1
+strasse | die Straße | die Straßen | вулиця | Die Straße ist lang. | Вулиця довга. | sp
+bus | der Bus | die Busse | автобус | Der Bus kommt um acht. | Автобус приходить о восьмій. | -
+auto | das Auto | die Autos | машина | Das Auto ist schnell. | Машина швидка. | -
+bahnhof | der Bahnhof | die Bahnhöfe | вокзал | Wo ist der Bahnhof? | Де вокзал? | h
+laden | der Laden | die Läden | крамниця | Der Laden ist heute zu. | Крамниця сьогодні зачинена. | -
+park | der Park | die Parks | парк | Wir gehen in den Park. | Ми йдемо в парк. | r
+
+## describe | Опис | 0 | 1
+gross | groß | - | великий | Das Haus ist groß. | Будинок великий. | ss
+klein | klein | - | маленький | Die Maus ist klein. | Миша маленька. | ei
+gut | gut | - | добрий, добре | Das Essen ist gut. | Їжа добра. | -
+schlecht | schlecht | - | поганий | Das Wetter ist schlecht. | Погода погана. | ich
+alt | alt | - | старий | Mein Opa ist alt, aber schnell. | Мій дідусь старий, але швидкий. | -
+neu | neu | - | новий | Ich habe ein neues Handy. | У мене новий телефон. | eu
+schoen | schön | - | гарний | Berlin ist schön. | Берлін гарний. | oe
+
+## numbers | Числа | A1 | 1
+eins | eins | - | один | Ich habe eins, du hast zwei. | У мене один, у тебе два. | ei
+zwei | zwei | - | два | Zwei Kaffee, bitte. | Дві кави, будь ласка. | z
+drei | drei | - | три | Ich habe drei Katzen. | У мене три кішки. | ei
+vier | vier | - | чотири | Der Tisch hat vier Beine. | У стола чотири ніжки. | ie
+fuenf | fünf | - | п'ять | Der Bus kommt in fünf Minuten. | Автобус приїде за п'ять хвилин. | ue
+zehn | zehn | - | десять | Ich arbeite zehn Stunden. | Я працюю десять годин. | z
+zwoelf | zwölf | - | дванадцять | Wir essen um zwölf Uhr. | Ми обідаємо о дванадцятій. | oe
+
+## time | Час | A1 | 1
+tag | der Tag | die Tage | день | Guten Tag! | Добрий день! | final
+woche | die Woche | die Wochen | тиждень | Die Woche hat sieben Tage. | У тижні сім днів. | ach
+jahr | das Jahr | die Jahre | рік | Ich lerne seit einem Jahr Deutsch. | Я вчу німецьку вже рік. | j
+uhr | die Uhr | die Uhren | годинник; година | Es ist acht Uhr. | Зараз восьма година. | h
+heute | heute | - | сьогодні | Heute ist Montag. | Сьогодні понеділок. | eu
+morgen | morgen | - | завтра | Morgen habe ich frei. | Завтра в мене вихідний. | r
+gestern | gestern | - | учора | Gestern war ich im Kino. | Учора я був у кіно. | er
+
+## body | Тіло | A1 | 1
+kopf | der Kopf | die Köpfe | голова | Mein Kopf tut weh. | У мене болить голова. | pf
+hand | die Hand | die Hände | рука, кисть | Gib mir die Hand. | Дай мені руку. | final
+auge | das Auge | die Augen | око | Sie hat blaue Augen. | У неї блакитні очі. | e_end
+mund | der Mund | die Münder | рот | Mach den Mund auf. | Відкрий рот. | final
+bein | das Bein | die Beine | нога | Mein Bein tut weh. | У мене болить нога. | ei
+fuss | der Fuß | die Füße | стопа | Ich gehe zu Fuß. | Я йду пішки. | ss
+ohr | das Ohr | die Ohren | вухо | Der Hund hat lange Ohren. | У собаки довгі вуха. | h
+
+## clothes | Одяг | A1 | 1
+jacke | die Jacke | die Jacken | куртка | Nimm eine Jacke mit, es ist kalt. | Візьми куртку, холодно. | j
+hemd | das Hemd | die Hemden | сорочка | Das Hemd ist weiß. | Сорочка біла. | final
+hose | die Hose | die Hosen | штани | Die Hose ist zu lang. | Штани задовгі. | s
+schuh | der Schuh | die Schuhe | черевик | Wo ist mein Schuh? | Де мій черевик? | h
+kleid | das Kleid | die Kleider | сукня | Das Kleid ist schön. | Сукня гарна. | final
+muetze | die Mütze | die Mützen | шапка | Im Winter trage ich eine Mütze. | Узимку я ношу шапку. | ue
+rock | der Rock | die Röcke | спідниця | Der Rock ist kurz. | Спідниця коротка. | r
+
+## weather | Погода | A1 | 1
+wetter | das Wetter | - | погода | Wie ist das Wetter heute? | Яка сьогодні погода? | w
+sonne | die Sonne | - | сонце | Die Sonne scheint. | Світить сонце. | s
+regen | der Regen | - | дощ | Ich mag keinen Regen. | Я не люблю дощ. | r
+schnee | der Schnee | - | сніг | Im Januar liegt Schnee. | У січні лежить сніг. | long
+wind | der Wind | die Winde | вітер | Der Wind ist stark. | Вітер сильний. | final
+warm | warm | - | теплий | Heute ist es warm. | Сьогодні тепло. | w
+kalt | kalt | - | холодний | Das Wasser ist kalt. | Вода холодна. | -
+
+## cafe | Кафе | A1 | 1
+kaffee | der Kaffee | - | кава | Einen Kaffee mit Milch, bitte. | Каву з молоком, будь ласка. | long
+tee | der Tee | - | чай | Ich trinke Tee ohne Zucker. | Я п'ю чай без цукру. | long
+speisekarte | die Speisekarte | die Speisekarten | меню | Die Speisekarte, bitte. | Меню, будь ласка. | sp
+rechnung | die Rechnung | die Rechnungen | рахунок | Die Rechnung, bitte! | Рахунок, будь ласка! | ng
+broetchen | das Brötchen | die Brötchen | булочка | Zwei Brötchen, bitte. | Дві булочки, будь ласка. | oe
+kuchen | der Kuchen | die Kuchen | пиріг | Der Kuchen ist sehr lecker. | Пиріг дуже смачний. | ach
+zucker | der Zucker | - | цукор | Mit Zucker oder ohne? | З цукром чи без? | z
+
+## polite | Ввічливість | A1 | 1
+bitte | bitte | - | будь ласка; прошу | Bitte schön! | Будь ласка! | short
+danke | danke | - | дякую | Danke schön! | Щиро дякую! | -
+entschuldigung | Entschuldigung | - | вибачте | Entschuldigung, wie spät ist es? | Вибачте, котра година? | sch
+hallo | hallo | - | привіт | Hallo, ich bin Anna. | Привіт, я Анна. | h_start
+tschuess | tschüss | - | бувай | Tschüss, bis morgen! | Бувай, до завтра! | ue
+ja | ja | - | так | Ja, gern. | Так, охоче. | j
+nein | nein | - | ні | Nein, danke. | Ні, дякую. | ei
+
+## questions | Питання | A1 | 1
+wer | wer | - | хто | Wer ist das? | Хто це? | w
+was | was | - | що | Was ist das? | Що це? | w
+wo | wo | - | де | Wo wohnst du? | Де ти живеш? | w
+wann | wann | - | коли | Wann kommt der Zug? | Коли прибуває потяг? | short
+warum | warum | - | чому | Warum lachst du? | Чому ти смієшся? | w
+wie | wie | - | як | Wie heißt du? | Як тебе звати? | ie
+woher | woher | - | звідки | Woher kommst du? | Звідки ти? | w
+
+## verbs | Дієслова | A1 | 1
+haben | haben | - | мати | Ich habe einen Hund. | У мене є собака. | -
+sein | sein | - | бути | Ich möchte zu Hause sein. | Я хочу бути вдома. | s
+machen | machen | - | робити | Was machst du heute? | Що ти робиш сьогодні? | ach
+kommen | kommen | - | приходити | Ich komme aus der Ukraine. | Я з України. | short
+sprechen | sprechen | - | говорити | Ich spreche ein bisschen Deutsch. | Я трохи говорю німецькою. | sp
+wohnen | wohnen | - | жити, мешкати | Ich wohne in Hamburg. | Я живу в Гамбурзі. | h
+arbeiten | arbeiten | - | працювати | Ich arbeite in einem Café. | Я працюю в кафе. | ei
+
+## verbs2 | Дієслова 2 | A1 | 1
+kaufen | kaufen | - | купувати | Ich kaufe ein Ticket. | Я купую квиток. | -
+fahren | fahren | - | їхати | Wir fahren mit dem Zug. | Ми їдемо потягом. | h
+sehen | sehen | - | бачити | Ich sehe einen Elefanten im Bus. | Я бачу слона в автобусі. | h
+hoeren | hören | - | слухати, чути | Ich höre Musik. | Я слухаю музику. | oe
+schreiben | schreiben | - | писати | Ich schreibe eine E-Mail. | Я пишу електронний лист. | sch
+verstehen | verstehen | - | розуміти | Ich verstehe das nicht. | Я цього не розумію. | sp
+lernen | lernen | - | вчити | Ich lerne jeden Tag Deutsch. | Я щодня вчу німецьку. | r
+
+## jobs | Професії | A1 | 1
+arzt | der Arzt | die Ärzte | лікар | Ich muss zum Arzt. | Мені треба до лікаря. | z
+lehrerin | die Lehrerin | die Lehrerinnen | вчителька | Die Lehrerin ist nett. | Вчителька приємна. | h
+koch | der Koch | die Köche | кухар | Der Koch macht Pizza. | Кухар готує піцу. | ach
+verkaeufer | der Verkäufer | die Verkäufer | продавець | Der Verkäufer ist freundlich. | Продавець привітний. | eu
+fahrer | der Fahrer | die Fahrer | водій | Der Fahrer wartet. | Водій чекає. | er
+arbeit | die Arbeit | - | робота | Ich suche Arbeit. | Я шукаю роботу. | ei
+beruf | der Beruf | die Berufe | професія | Was ist Ihr Beruf? | Яка ваша професія? | -
+
+## computer | Комп'ютер | A1 | 1
+computer | der Computer | die Computer | комп'ютер | Der Computer ist langsam. | Комп'ютер повільний. | er
+handy | das Handy | die Handys | мобільний телефон | Mein Handy ist leer. | У мене розрядився телефон. | h_start
+taste | die Taste | die Tasten | клавіша | Drück die rote Taste. | Натисни червону клавішу. | e_end
+bildschirm | der Bildschirm | die Bildschirme | екран | Der Bildschirm ist kaputt. | Екран зламався. | sch
+passwort | das Passwort | die Passwörter | пароль | Ich habe mein Passwort vergessen. | Я забув пароль. | w
+email | die E-Mail | die E-Mails | електронний лист | Schreib mir eine E-Mail. | Напиши мені листа. | -
+internet | das Internet | - | інтернет | Das Internet funktioniert nicht. | Інтернет не працює. | -
+
+## travel | Подорожі | A1 | 1
+zug | der Zug | die Züge | потяг | Der Zug hat Verspätung. | Потяг запізнюється. | z
+flugzeug | das Flugzeug | die Flugzeuge | літак | Das Flugzeug fliegt nach Kyjiw. | Літак летить до Києва. | eu
+fahrkarte | die Fahrkarte | die Fahrkarten | квиток | Wo kann ich eine Fahrkarte kaufen? | Де можна купити квиток? | h
+koffer | der Koffer | die Koffer | валіза | Mein Koffer ist schwer. | Моя валіза важка. | er
+pass | der Pass | die Pässe | паспорт | Hier ist mein Pass. | Ось мій паспорт. | short
+hotel | das Hotel | die Hotels | готель | Das Hotel ist am Bahnhof. | Готель біля вокзалу. | -
+reise | die Reise | die Reisen | подорож | Gute Reise! | Щасливої дороги! | s
+
+## describe2 | Опис 2 | A1 | 1
+schnell | schnell | - | швидкий | Mein Opa fährt sehr schnell. | Мій дідусь їздить дуже швидко. | sch
+langsam | langsam | - | повільний | Bitte sprechen Sie langsam. | Говоріть, будь ласка, повільно. | ng
+teuer | teuer | - | дорогий | Das Hotel ist zu teuer. | Готель надто дорогий. | eu
+billig | billig | - | дешевий | Der Apfel ist billig. | Яблуко дешеве. | ich
+leicht | leicht | - | легкий | Deutsch ist nicht leicht. | Німецька не легка. | ich
+schwer | schwer | - | важкий | Der Koffer ist schwer. | Валіза важка. | er
+muede | müde | - | втомлений | Ich bin sehr müde. | Я дуже втомився. | ue
+
+## places | Місця | A1 | 1
+apotheke | die Apotheke | die Apotheken | аптека | Die Apotheke ist um die Ecke. | Аптека за рогом. | e_end
+bank | die Bank | die Banken | банк | Ich gehe zur Bank. | Я йду в банк. | -
+schule | die Schule | die Schulen | школа | Mein Sohn geht zur Schule. | Мій син ходить до школи. | sch
+krankenhaus | das Krankenhaus | die Krankenhäuser | лікарня | Das Krankenhaus ist groß. | Лікарня велика. | au_eu
+supermarkt | der Supermarkt | die Supermärkte | супермаркет | Ich kaufe Milch im Supermarkt. | Я купую молоко в супермаркеті. | s
+post | die Post | - | пошта | Die Post ist bis sechs Uhr offen. | Пошта відчинена до шостої. | -
+amt | das Amt | die Ämter | установа, відомство | Ich habe einen Termin beim Amt. | У мене запис в установі. | -
+
+## things | Речі | A1 | 1
+schluessel | der Schlüssel | die Schlüssel | ключ | Wo ist mein Schlüssel? | Де мій ключ? | ue
+tasche | die Tasche | die Taschen | сумка | Die Tasche ist leer. | Сумка порожня. | sch
+geld | das Geld | - | гроші | Ich habe kein Geld dabei. | У мене немає з собою грошей. | final
+brille | die Brille | die Brillen | окуляри | Ohne Brille sehe ich nichts. | Без окулярів я нічого не бачу. | short
+buch | das Buch | die Bücher | книжка | Das Buch ist spannend. | Книжка цікава. | ach
+stift | der Stift | die Stifte | ручка, олівець | Hast du einen Stift? | У тебе є ручка? | sp
+flasche | die Flasche | die Flaschen | пляшка | Eine Flasche Wasser, bitte. | Пляшку води, будь ласка. | sch
