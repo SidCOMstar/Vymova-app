@@ -1,0 +1,145 @@
+# B2 частина 17.
+
+## idioms14 | Ідіоми 14 | B2 | 17
+brett_vor_kopf | ein Brett vor dem Kopf haben | - | не розуміти очевидного | Heute habe ich echt ein Brett vor dem Kopf. | Сьогодні я ну зовсім нічого не тямлю. | -
+zaehne_zusammenbeissen | die Zähne zusammenbeißen | - | зціпити зуби | Beim Marathon musste ich die Zähne zusammenbeißen. | На марафоні мені довелося зціпити зуби. | ae
+kein_blatt | kein Blatt vor den Mund nehmen | - | говорити без манівців | Sie nimmt kein Blatt vor den Mund. | Вона говорить без манівців. | ei
+aufs_spiel | aufs Spiel setzen | - | ставити на карту | Du setzt deine Gesundheit aufs Spiel. | Ти ставиш на карту своє здоров'я. | sp
+guertel_enger | den Gürtel enger schnallen | - | затягнути пасок | Nach der Kündigung müssen wir den Gürtel enger schnallen. | Після звільнення доведеться затягнути пасок. | ue
+handtuch_werfen | das Handtuch werfen | - | здатися | Nach drei Monaten hat er das Handtuch geworfen. | За три місяці він здався. | h_start
+eigenen_schatten | über den eigenen Schatten springen | - | переступити через себе | Ich musste über meinen eigenen Schatten springen und mich entschuldigen. | Мені довелося переступити через себе й вибачитися. | ue
+
+## idioms15 | Ідіоми 15 | B2 | 17
+im_eimer | im Eimer sein | - | бути зіпсованим | Mein Handy ist im Eimer. | Мій телефон накрився. | ei
+tacheles_reden | Tacheles reden | - | говорити відверто | Jetzt reden wir mal Tacheles. | А тепер поговорімо відверто. | -
+um_jeden_preis | um jeden Preis | - | за будь-яку ціну | Er will um jeden Preis gewinnen. | Він хоче перемогти за будь-яку ціну. | ei
+daumen_drehen | Däumchen drehen | - | байдикувати | Im Büro drehe ich nur Däumchen. | В офісі я тільки байдикую. | au_eu
+mund_fusselig | den Mund fusselig reden | - | марно вмовляти | Ich habe mir den Mund fusselig geredet, aber er hört nicht. | Я марно його вмовляв, але він не слухає. | short
+strich_rechnung | einen Strich durch die Rechnung machen | - | зіпсувати плани | Der Regen hat uns einen Strich durch die Rechnung gemacht. | Дощ зіпсував нам плани. | ich
+auf_eis_legen | auf Eis legen | - | заморозити, відкласти | Das Projekt wurde auf Eis gelegt. | Проєкт заморозили. | ei
+
+## binomials | Парні вирази | B2 | 17
+hab_und_gut | Hab und Gut | - | усе майно | Bei dem Feuer haben sie Hab und Gut verloren. | У пожежі вони втратили все майно. | h_start
+kurz_und_buendig | kurz und bündig | - | коротко і ясно | Erklär es bitte kurz und bündig. | Поясни, будь ласка, коротко і ясно. | ue
+nach_und_nach | nach und nach | - | поступово | Nach und nach wird es besser. | Поступово стає краще. | ach
+hin_und_her | hin und her | - | туди-сюди | Er läuft nervös hin und her. | Він нервово ходить туди-сюди. | h_start
+fix_und_fertig | fix und fertig | - | знесилений | Nach dem Umzug bin ich fix und fertig. | Після переїзду я знесилений. | -
+klipp_und_klar | klipp und klar | - | чітко і ясно | Ich habe es ihm klipp und klar gesagt. | Я сказав йому чітко і ясно. | short
+ecken_kanten | Ecken und Kanten | - | гострі кути характеру | Jeder Mensch hat Ecken und Kanten. | У кожної людини є свої гострі кути. | -
+
+## binomials2 | Парні вирази 2 | B2 | 17
+sack_und_pack | mit Sack und Pack | - | з усіма пожитками | Sie sind mit Sack und Pack umgezogen. | Вони переїхали з усіма пожитками. | -
+rede_antwort | Rede und Antwort stehen | - | давати пояснення | Der Minister muss Rede und Antwort stehen. | Міністр мусить дати пояснення. | sp
+drunter_druber | drunter und drüber | - | шкереберть | Bei uns geht gerade alles drunter und drüber. | У нас зараз усе шкереберть. | ue
+gang_und_gaebe | gang und gäbe | - | звична річ | Homeoffice ist heute gang und gäbe. | Робота з дому сьогодні звична річ. | ae
+schritt_und_tritt | auf Schritt und Tritt | - | на кожному кроці | Der Bodyguard folgt ihm auf Schritt und Tritt. | Охоронець ходить за ним на кожному кроці. | sch
+leib_und_seele | mit Leib und Seele | - | душею й тілом | Sie ist mit Leib und Seele Lehrerin. | Вона вчителька душею й тілом. | ei
+kopf_an_kopf | Kopf an Kopf | - | ніздря в ніздрю | Die beiden Kandidaten liegen Kopf an Kopf. | Обидва кандидати йдуть ніздря в ніздрю. | pf
+
+## road_trip2 | Подорож автом | B2 | 17
+vignette | die Vignette | -n | віньєтка | Für Österreich braucht man eine Vignette. | Для Австрії потрібна віньєтка. | -
+navi_auto | das Navi | -s | навігатор | Das Navi schickt uns in die falsche Richtung. | Навігатор веде нас не туди. | -
+roadtrip | der Roadtrip | -s | автоподорож | Unser Roadtrip ging quer durch Europa. | Наша автоподорож пролягала через усю Європу. | -
+panoramastrasse | die Panoramastraße | -n | панорамна дорога | Die Panoramastraße führt über den Pass. | Панорамна дорога веде через перевал. | ss
+tankstopp | der Tankstopp | -s | зупинка на заправку | Nach drei Stunden machen wir einen Tankstopp. | Через три години зупинимося на заправку. | -
+rastplatz | der Rastplatz | -plätze | місце відпочинку біля траси | Am Rastplatz machen wir Picknick. | На місці відпочинку біля траси ми влаштовуємо пікнік. | -
+etappe | die Etappe | -n | етап, відрізок шляху | Die längste Etappe führt durch die Alpen. | Найдовший відрізок шляху пролягає через Альпи. | e_end
+
+## car_trouble | Проблеми з авто | B2 | 17
+panne | die Panne | -n | поломка в дорозі | Auf der Autobahn hatten wir eine Panne. | На автобані в нас зламалася машина. | e_end
+abschleppdienst | der Abschleppdienst | -e | евакуатор | Der Abschleppdienst kam nach einer Stunde. | Евакуатор приїхав за годину. | ie
+reifenwechsel | der Reifenwechsel | - | заміна шин | Im Oktober ist Reifenwechsel. | У жовтні — заміна шин. | ei
+starthilfe | die Starthilfe | -n | прикурювання авто | Kannst du mir Starthilfe geben? | Можеш дати мені прикурити авто? | sp
+werkstatt | die Werkstatt | -stätten | автомайстерня | Das Auto ist in der Werkstatt. | Машина в майстерні. | sp
+platten | der Platten | - | пробите колесо | Ich habe einen Platten am Vorderrad. | У мене пробите переднє колесо. | -
+warnleuchte | die Warnleuchte | -n | контрольна лампа | Eine rote Warnleuchte blinkt. | Блимає червона контрольна лампа. | eu
+
+## cycling | Велоспорт | B2 | 17
+fahrradhelm | der Fahrradhelm | -e | велошолом | Ohne Fahrradhelm fahre ich nicht los. | Без велошолома я не їду. | h_start
+lastenrad | das Lastenrad | -räder | вантажний велосипед | Die Kinder fahren im Lastenrad mit. | Діти їдуть у вантажному велосипеді. | final
+gangschaltung | die Gangschaltung | -en | перемикач передач | Die Gangschaltung klemmt. | Перемикач передач заїдає. | ng
+e_bike | das E-Bike | -s | електровелосипед | Mit dem E-Bike komme ich ohne Schweiß ins Büro. | На електровелосипеді я доїжджаю в офіс не спітнівши. | -
+radtour | die Radtour | -en | велопрогулянка | Am Sonntag machen wir eine Radtour. | У неділю ми їдемо на велопрогулянку. | au_eu
+fahrradschlauch | der Fahrradschlauch | -schläuche | велокамера | Der Fahrradschlauch hat ein Loch. | У велокамері дірка. | au_eu
+radweg | der Radweg | -e | велодоріжка | Der neue Radweg ist breit und sicher. | Нова велодоріжка широка й безпечна. | final
+
+## fashion_industry | Індустрія моди | B2 | 17
+modebranche | die Modebranche | -n | модна індустрія | Die Modebranche verbraucht viel Wasser. | Модна індустрія споживає багато води. | e_end
+kollektion | die Kollektion | -en | колекція | Die neue Kollektion kommt im März. | Нова колекція з'явиться в березні. | -
+laufsteg | der Laufsteg | -e | подіум | Das Model läuft über den Laufsteg. | Модель іде подіумом. | au_eu
+model | das Model | -s | модель | Sie arbeitet als Model in Mailand. | Вона працює моделлю в Мілані. | -
+modenschau | die Modenschau | -en | показ мод | Zur Modenschau kamen viele Stars. | На показ мод прийшло багато зірок. | sch
+trend | der Trend | -s | тренд | Weite Hosen sind gerade im Trend. | Широкі штани зараз у тренді. | -
+textilfabrik | die Textilfabrik | -en | текстильна фабрика | In der Textilfabrik arbeiten viele Frauen. | На текстильній фабриці працює багато жінок. | -
+
+## dress_codes | Дрес-код | B2 | 17
+kleiderordnung | die Kleiderordnung | -en | дрес-код | Die Kleiderordnung ist streng. | Дрес-код суворий. | ng
+festlich | festlich | - | святковий | Zur Hochzeit kommen alle festlich gekleidet. | На весілля всі приходять у святковому вбранні. | ich
+sportlich_elegant | sportlich-elegant | - | у стилі смарт-кежуал | Für das Treffen reicht sportlich-elegant. | Для зустрічі вистачить стилю смарт-кежуал. | sp
+abendgarderobe | die Abendgarderobe | -n | вечірнє вбрання | Auf der Einladung steht: Abendgarderobe. | У запрошенні написано: вечірнє вбрання. | e_end
+krawatte | die Krawatte | -n | краватка | Muss ich eine Krawatte tragen? | Мені треба вдягати краватку? | e_end
+leger | leger | - | невимушений | Freitags ist die Kleidung im Büro leger. | По п'ятницях одяг в офісі невимушений. | -
+businessoutfit | das Businessoutfit | -s | діловий одяг | Zum Vorstellungsgespräch trage ich ein Businessoutfit. | На співбесіду я вдягаю діловий одяг. | -
+
+## medical_tests | Медичні обстеження | B2 | 17
+blutabnahme | die Blutabnahme | -n | забір крові | Zur Blutabnahme müssen Sie nüchtern kommen. | На забір крові треба прийти натщесерце. | e_end
+blutbild | das Blutbild | -er | аналіз крові | Das Blutbild ist in Ordnung. | Аналіз крові в нормі. | final
+mrt | das MRT | -s | МРТ | Nächste Woche habe ich ein MRT vom Knie. | Наступного тижня в мене МРТ коліна. | -
+befund | der Befund | -e | результат обстеження | Der Befund kommt in drei Tagen. | Результат обстеження буде за три дні. | final
+biopsie | die Biopsie | -n | біопсія | Die Biopsie war zum Glück harmlos. | Біопсія, на щастя, показала, що все гаразд. | ie
+ekg | das EKG | -s | ЕКГ | Beim EKG sieht man den Herzschlag. | На ЕКГ видно серцебиття. | -
+nuechtern | nüchtern | - | натщесерце | Bitte kommen Sie morgen nüchtern. | Будь ласка, прийдіть завтра натщесерце. | ue
+
+## sales_events | Виставки і продажі | B2 | 17
+messe | die Messe | -n | виставка, ярмарок | Auf der Messe stellen wir unser Produkt vor. | На виставці ми представляємо наш продукт. | e_end
+messestand | der Messestand | -stände | виставковий стенд | Unser Messestand ist in Halle drei. | Наш стенд у залі три. | sp
+aussteller | der Aussteller | - | учасник виставки | Über tausend Aussteller kommen nach Köln. | Понад тисяча учасників приїде до Кельна. | sp
+kundentermin | der Kundentermin | -e | зустріч з клієнтом | Morgen habe ich zwei Kundentermine. | Завтра в мене дві зустрічі з клієнтами. | -
+kaltakquise | die Kaltakquise | -n | холодні дзвінки | Kaltakquise am Telefon ist harte Arbeit. | Холодні дзвінки — важка робота. | e_end
+geschaeftsabschluss | der Geschäftsabschluss | -schlüsse | укладення угоди | Nach dem Geschäftsabschluss feiern wir. | Після укладення угоди ми святкуємо. | short
+provision | die Provision | -en | комісійні | Er bekommt fünf Prozent Provision. | Він отримує п'ять відсотків комісійних. | -
+
+## virtual_reality | Віртуальна реальність | B2 | 17
+virtuelle_realitaet | die virtuelle Realität | -en | віртуальна реальність | In der virtuellen Realität kann man fliegen. | У віртуальній реальності можна літати. | -
+vr_brille | die VR-Brille | -n | VR-окуляри | Mit der VR-Brille wird mir schnell schlecht. | У VR-окулярах мене швидко нудить. | e_end
+erweiterte_realitaet | die erweiterte Realität | -en | доповнена реальність | Erweiterte Realität zeigt Möbel in deiner Wohnung. | Доповнена реальність показує меблі у твоїй квартирі. | ei
+avatar | der Avatar | -e | аватар | Mein Avatar trägt eine rote Jacke. | Мій аватар у червоній куртці. | -
+metaverse | das Metaverse | - | метавсесвіт | Viele Firmen haben das Metaverse aufgegeben. | Багато фірм відмовилися від метавсесвіту. | -
+immersiv | immersiv | - | ефект занурення | Das Spiel ist sehr immersiv. | Гра дає сильний ефект занурення. | short
+bewegungskrankheit | die Bewegungskrankheit | - | заколисування | Viele bekommen in VR eine Bewegungskrankheit. | Багатьох у VR заколисує. | ng
+
+## it_gpu | Залізо для ШІ | B2 | 17
+rechenleistung | die Rechenleistung | -en | обчислювальна потужність | Für das Training braucht man viel Rechenleistung. | Для навчання потрібно багато обчислювальної потужності. | ei
+parallel_rechnen | parallel rechnen | - | рахувати паралельно | Eine GPU kann tausende Aufgaben parallel rechnen. | Відеокарта може паралельно обробляти тисячі задач. | -
+kuehlung | die Kühlung | -en | охолодження | Ohne gute Kühlung wird die GPU zu heiß. | Без доброго охолодження відеокарта перегрівається. | ue
+tensor | der Tensor | -en | тензор | Ein Tensor ist eine Tabelle mit vielen Dimensionen. | Тензор — це таблиця з багатьма вимірами. | -
+videospeicher | der Videospeicher | - | відеопам'ять | Das Modell passt nicht in den Videospeicher. | Модель не вміщається у відеопам'ять. | sp
+rechencluster | der Rechencluster | - | обчислювальний кластер | Der Rechencluster hat tausend GPUs. | Обчислювальний кластер має тисячу відеокарт. | ich
+stromhunger | der Stromhunger | - | ненажерливість до енергії | Der Stromhunger der Rechenzentren wächst. | Апетит дата-центрів до енергії зростає. | sp
+
+## ai_edge | ШІ на пристрої | B2 | 17
+edge_geraet | das Edge-Gerät | -e | пристрій на периферії мережі | Das Modell läuft direkt auf dem Edge-Gerät. | Модель працює прямо на пристрої. | ae
+lokal_ausfuehren | lokal ausführen | - | запускати локально | Das kleine Modell kann man lokal ausführen. | Невелику модель можна запустити локально. | ue
+mikrocontroller | der Mikrocontroller | - | мікроконтролер | Sogar ein Mikrocontroller erkennt einfache Wörter. | Навіть мікроконтролер розпізнає прості слова. | er
+stromverbrauch | der Stromverbrauch | - | споживання енергії | Der Stromverbrauch ist auf dem Handy wichtig. | На телефоні важливе споживання енергії. | ach
+kleines_modell | das kleine Modell | -e | мала модель | Das kleine Modell antwortet schneller. | Мала модель відповідає швидше. | -
+datenschutz_lokal | auf dem Gerät bleiben | - | залишатися на пристрої | Die Aufnahmen bleiben auf dem Gerät. | Записи залишаються на пристрої. | ae
+modellgroesse | die Modellgröße | -n | розмір моделі | Die Modellgröße liegt bei hundert Megabyte. | Розмір моделі — сто мегабайт. | oe
+
+## docs_diagrams | Діаграми | B2 | 17
+flussdiagramm | das Flussdiagramm | -e | блок-схема | Das Flussdiagramm zeigt den Ablauf. | Блок-схема показує послідовність. | short
+sequenzdiagramm | das Sequenzdiagramm | -e | діаграма послідовності | Im Sequenzdiagramm sieht man jede Nachricht. | На діаграмі послідовності видно кожне повідомлення. | z
+klassendiagramm | das Klassendiagramm | -e | діаграма класів | Das Klassendiagramm ist veraltet. | Діаграма класів застаріла. | -
+pfeil | der Pfeil | -e | стрілка | Der Pfeil zeigt die Richtung der Daten. | Стрілка показує напрямок даних. | pf
+kaestchen | das Kästchen | - | прямокутник, блок | Jedes Kästchen ist ein Dienst. | Кожен прямокутник — це сервіс. | ae
+architekturskizze | die Architekturskizze | -n | ескіз архітектури | Die Architekturskizze passt auf eine Seite. | Ескіз архітектури вміщається на одній сторінці. | ich
+beschriftung_diagramm | die Diagrammbeschriftung | -en | підпис на схемі | Die Diagrammbeschriftung ist zu klein. | Підписи на схемі задрібні. | ng
+
+## docs_help | Довідковий центр | B2 | 17
+hilfeseite | die Hilfeseite | -n | сторінка довідки | Auf der Hilfeseite steht die Antwort. | Відповідь є на сторінці довідки. | e_end
+haeufig_gestellte | die häufig gestellten Fragen | - | часті запитання | Schau zuerst in die häufig gestellten Fragen. | Спершу заглянь у часті запитання. | ae
+suchfunktion | die Suchfunktion | -en | пошук | Die Suchfunktion findet nichts. | Пошук нічого не знаходить. | ach
+tooltip | der Tooltip | -s | підказка | Der Tooltip erscheint, wenn man darüberfährt. | Підказка з'являється, коли навести курсор. | -
+hilfeartikel | der Hilfeartikel | - | стаття довідки | Der Hilfeartikel ist veraltet. | Стаття довідки застаріла. | h_start
+kontexthilfe | die Kontexthilfe | -n | контекстна довідка | Die Kontexthilfe erklärt jedes Feld. | Контекстна довідка пояснює кожне поле. | e_end
+supportformular | das Supportformular | -e | форма звернення | Wenn nichts hilft, nutze das Supportformular. | Якщо нічого не допомагає, скористайся формою звернення. | -

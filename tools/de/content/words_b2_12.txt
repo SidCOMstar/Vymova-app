@@ -50,7 +50,7 @@ schienenersatzverkehr | der Schienenersatzverkehr | - | автобуси зам�
 e_scooter | der E-Scooter | - | електросамокат | E-Scooter liegen überall auf dem Gehweg. | Електросамокати валяються скрізь на тротуарі. | er
 verkehrsverbund | der Verkehrsverbund | -bünde | транспортне об'єднання | Ein Ticket gilt im ganzen Verkehrsverbund. | Один квиток діє в усьому транспортному об'єднанні. | final
 tarifzone | die Tarifzone | -n | тарифна зона | Der Flughafen liegt in Tarifzone C. | Аеропорт розташований у тарифній зоні C. | z
-jobticket | das Jobticket | -s | проїзний від роботодавця | Mein Arbeitgeber zahlt das Jobticket. | Мій роботодавець оплачує проїзний. | j
+jobticket | das Jobticket | -s | проїзний від роботодавця | Mein Arbeitgeber zahlt das Jobticket. | Мій роботодавець оплачує проїзний. | -
 fahrschein_entwerten | den Fahrschein entwerten | - | прокомпостувати квиток | Vergiss nicht, den Fahrschein zu entwerten! | Не забудь прокомпостувати квиток! | sch
 nachtbus | der Nachtbus | -se | нічний автобус | Nach der Party nehmen wir den Nachtbus. | Після вечірки ми сідаємо на нічний автобус. | ach
 
@@ -94,7 +94,7 @@ schwerelosigkeit | die Schwerelosigkeit | - | невагомість | In der Sc
 betriebsausflug | der Betriebsausflug | -flüge | корпоративна поїздка | Der Betriebsausflug geht dieses Jahr an den See. | Корпоративна поїздка цього року — на озеро. | au_eu
 weihnachtsfeier | die Weihnachtsfeier | -n | різдвяний корпоратив | Bei der Weihnachtsfeier gab es Karaoke. | На різдвяному корпоративі було караоке. | ei
 teambuilding | das Teambuilding | - | тимбілдинг | Zum Teambuilding gehen wir klettern. | На тимбілдинг ми йдемо лазити по скелях. | -
-workshop | der Workshop | -s | воркшоп | Der Workshop dauert den ganzen Tag. | Воркшоп триває весь день. | w
+workshop | der Workshop | -s | воркшоп | Der Workshop dauert den ganzen Tag. | Воркшоп триває весь день. | -
 sommerfest | das Sommerfest | -e | літнє свято | Beim Sommerfest grillen wir im Hof. | На літньому святі ми смажимо гриль у дворі. | -
 kick_off | das Kick-off | -s | стартова зустріч | Das Kick-off für das Projekt ist am Montag. | Стартова зустріч проєкту в понеділок. | -
 firmenjubilaeum | das Firmenjubiläum | -jubiläen | ювілей компанії | Zum Firmenjubiläum gab es ein großes Fest. | На ювілей компанії влаштували велике свято. | j

@@ -20,7 +20,7 @@ keine_spur | keine Spur | - | анітрохи, і близько ні | Angst? 
 
 ## diets | Особливі дієти | B2 | 10
 rohkost | die Rohkost | - | сироїдіння | Sie isst seit einem Jahr nur Rohkost. | Вона вже рік харчується лише сирою їжею. | -
-intervallfasten | das Intervallfasten | - | інтервальне голодування | Intervallfasten heißt: sechzehn Stunden nichts essen. | Інтервальне голодування — це шістнадцять годин без їжі. | v
+intervallfasten | das Intervallfasten | - | інтервальне голодування | Intervallfasten heißt: sechzehn Stunden nichts essen. | Інтервальне голодування — це шістнадцять годин без їжі. | -
 low_carb | die Low-Carb-Diät | -en | низьковуглеводна дієта | Mit der Low-Carb-Diät hat er abgenommen. | На низьковуглеводній дієті він схуд. | ae
 koscher | koscher | - | кошерний | Das Restaurant kocht koscher. | Ресторан готує кошерну їжу. | sch
 halal | halal | - | халяльний | Das Fleisch ist halal. | М'ясо халяльне. | h_start

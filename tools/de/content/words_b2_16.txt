@@ -1,0 +1,145 @@
+# B2 частина 16.
+
+## idioms13 | Ідіоми 13 | B2 | 16
+finger_verbrennen | sich die Finger verbrennen | - | обпектися | Mit dieser Aktie hat er sich die Finger verbrannt. | На цій акції він обпікся. | -
+uebers_knie | übers Knie brechen | - | робити похапцем | Wir sollten die Entscheidung nicht übers Knie brechen. | Не варто ухвалювати рішення похапцем. | ue
+ins_auge_fallen | ins Auge fallen | - | впадати в око | Der Fehler fällt sofort ins Auge. | Помилка одразу впадає в око. | au_eu
+messers_schneide | auf Messers Schneide stehen | - | висіти на волосині | Das Spiel steht auf Messers Schneide. | Гра висить на волосині. | sch
+kanonen_spatzen | mit Kanonen auf Spatzen schießen | - | стріляти з гармати по горобцях | Für so ein kleines Problem schießt du mit Kanonen auf Spatzen. | Через таку дрібницю ти стріляєш з гармати по горобцях. | sp
+alles_in_butter | alles in Butter | - | усе гаразд | Keine Sorge, alles in Butter! | Не хвилюйся, усе гаразд! | -
+stein_brett | einen Stein im Brett haben | - | бути в когось у фаворі | Bei der Lehrerin hat er einen Stein im Brett. | Він у вчительки в фаворі. | sp
+
+## media_spin | Медіа і репутація | B2 | 16
+image_ruf | das Image | -s | імідж | Der Skandal hat dem Image geschadet. | Скандал зашкодив іміджу. | -
+ruf | der Ruf | - | репутація | Die Firma hat einen guten Ruf. | Фірма має добру репутацію. | -
+imagekampagne | die Imagekampagne | -n | іміджева кампанія | Mit einer Imagekampagne will die Bahn Vertrauen zurückgewinnen. | Іміджевою кампанією залізниця хоче повернути довіру. | e_end
+krisenmanagement | das Krisenmanagement | - | кризовий менеджмент | Das Krisenmanagement war schlecht. | Кризовий менеджмент був поганий. | ie
+skandal | der Skandal | -e | скандал | Der Skandal beherrscht die Schlagzeilen. | Скандал не сходить із перших шпальт. | sp
+in_die_schlagzeilen | in die Schlagzeilen geraten | - | потрапити в заголовки | Der Minister ist negativ in die Schlagzeilen geraten. | Міністр потрапив у заголовки з поганого боку. | ei
+glaubwuerdigkeit | die Glaubwürdigkeit | - | довіра, достовірність | Die Partei hat an Glaubwürdigkeit verloren. | Партія втратила довіру. | ue
+
+## press | Прес-служба | B2 | 16
+pressemitteilung | die Pressemitteilung | -en | пресреліз | Die Pressemitteilung erscheint um zehn Uhr. | Пресреліз вийде о десятій. | ng
+pressekonferenz | die Pressekonferenz | -en | пресконференція | Auf der Pressekonferenz gab es viele Fragen. | На пресконференції було багато питань. | z
+pressesprecher | der Pressesprecher | - | речник | Der Pressesprecher wollte nichts sagen. | Речник не захотів нічого казати. | sp
+dementi | das Dementi | -s | спростування | Die Regierung veröffentlichte ein Dementi. | Уряд опублікував спростування. | -
+sperrfrist | die Sperrfrist | -en | ембарго на публікацію | Die Meldung hat eine Sperrfrist bis Mittag. | Повідомлення під ембарго до полудня. | sp
+pressespiegel | der Pressespiegel | - | огляд преси | Jeden Morgen lese ich den Pressespiegel. | Щоранку я читаю огляд преси. | sp
+stellungnahme | die Stellungnahme | -n | офіційна заява | Die Firma gab eine kurze Stellungnahme ab. | Фірма зробила коротку заяву. | sp
+
+## elections | Вибори | B2 | 16
+wahlbeteiligung | die Wahlbeteiligung | -en | явка виборців | Die Wahlbeteiligung lag bei siebzig Prozent. | Явка виборців становила сімдесят відсотків. | h
+hochrechnung | die Hochrechnung | -en | попередній прогноз результатів | Laut Hochrechnung gewinnt die Opposition. | За попереднім прогнозом перемагає опозиція. | h_start
+umfrage | die Umfrage | -n | опитування | In der Umfrage liegt die Partei vorn. | В опитуванні партія лідирує. | e_end
+stichwahl | die Stichwahl | -en | другий тур | In zwei Wochen gibt es eine Stichwahl. | За два тижні буде другий тур. | ich
+wahlkreis | der Wahlkreis | -e | виборчий округ | Sie hat ihren Wahlkreis direkt gewonnen. | Вона виграла свій округ напряму. | ei
+wahlergebnis | das Wahlergebnis | -se | результат виборів | Das Wahlergebnis kommt am Abend. | Результат виборів буде ввечері. | h
+erststimme | die Erststimme | -n | перший голос | Mit der Erststimme wählt man eine Person. | Першим голосом обирають особу. | sp
+
+## parliament | Парламент | B2 | 16
+bundestag | der Bundestag | -e | Бундестаг | Der Bundestag hat das Gesetz beschlossen. | Бундестаг ухвалив закон. | final
+fraktion | die Fraktion | -en | фракція | Die Fraktion stimmt geschlossen dagegen. | Фракція одностайно голосує проти. | -
+lesung | die Lesung | -en | читання законопроєкту | Das Gesetz ist in zweiter Lesung. | Закон розглядають у другому читанні. | ng
+ausschuss | der Ausschuss | -schüsse | комітет | Der Ausschuss berät morgen. | Комітет засідає завтра. | short
+misstrauensvotum | das Misstrauensvotum | -voten | вотум недовіри | Das Misstrauensvotum ist gescheitert. | Вотум недовіри провалився. | short
+plenarsitzung | die Plenarsitzung | -en | пленарне засідання | Die Plenarsitzung beginnt um neun. | Пленарне засідання починається о дев'ятій. | ng
+bundesrat | der Bundesrat | -räte | Бундесрат | Der Bundesrat muss noch zustimmen. | Бундесрат ще має погодити. | -
+
+## diplomacy | Дипломатія | B2 | 16
+botschafter | der Botschafter | - | посол | Der Botschafter wurde einbestellt. | Посла викликали для пояснень. | er
+verhandlung | die Verhandlung | -en | переговори | Die Verhandlungen dauern schon Monate. | Переговори тривають уже кілька місяців. | ng
+abkommen | das Abkommen | - | угода | Die beiden Länder haben ein Abkommen geschlossen. | Дві країни уклали угоду. | -
+sanktion | die Sanktion | -en | санкція | Die EU verhängt neue Sanktionen. | ЄС запроваджує нові санкції. | -
+vermittlung | die Vermittlung | -en | посередництво | Dank der Vermittlung gab es eine Waffenruhe. | Завдяки посередництву настало перемир'я. | ng
+staatsbesuch | der Staatsbesuch | -e | державний візит | Der Präsident ist auf Staatsbesuch in Kyjiw. | Президент перебуває з державним візитом у Києві. | sp
+waffenruhe | die Waffenruhe | - | перемир'я | Die Waffenruhe hält seit einer Woche. | Перемир'я триває вже тиждень. | h
+
+## archaeology | Археологія | B2 | 16
+ausgrabung | die Ausgrabung | -en | розкопки | Bei der Ausgrabung fand man römische Münzen. | Під час розкопок знайшли римські монети. | ng
+fund | der Fund | -e | знахідка | Der Fund ist zweitausend Jahre alt. | Знахідці дві тисячі років. | final
+ruine | die Ruine | -n | руїна | Von der Burg ist nur eine Ruine übrig. | Від замку лишилися лише руїни. | e_end
+fossil | das Fossil | -ien | скам'янілість | Das Fossil stammt von einem Dinosaurier. | Скам'янілість належить динозаврові. | -
+steinzeit | die Steinzeit | - | кам'яна доба | In der Steinzeit lebten Menschen in Höhlen. | У кам'яну добу люди жили в печерах. | sp
+archaeologe | der Archäologe | -n | археолог | Die Archäologin leitet die Ausgrabung. | Археологиня керує розкопками. | ae
+grabstaette | die Grabstätte | -n | місце поховання | Die Grabstätte eines Königs wurde entdeckt. | Знайшли місце поховання короля. | ae
+
+## performing_arts | Театр, опера, балет | B2 | 16
+oper | die Oper | -n | опера | Am Samstag gehen wir in die Oper. | У суботу ми йдемо в оперу. | -
+ballett | das Ballett | -e | балет | Das Ballett war wunderschön. | Балет був чудовий. | short
+ensemble | das Ensemble | -s | трупа | Das ganze Ensemble verbeugt sich. | Уся трупа вклоняється. | e_end
+inszenierung | die Inszenierung | -en | постановка | Die Inszenierung ist sehr modern. | Постановка дуже сучасна. | ng
+dirigent | der Dirigent | -en | диригент | Der Dirigent hebt den Taktstock. | Диригент піднімає паличку. | ie
+buehnenbild | das Bühnenbild | -er | сценографія | Das Bühnenbild hat ein Künstler entworfen. | Сценографію створив художник. | ue
+arie | die Arie | -n | арія | Die Sängerin singt eine berühmte Arie. | Співачка виконує відому арію. | -
+
+## visual_art | Образотворче мистецтво | B2 | 16
+oelgemaelde | das Ölgemälde | - | картина олією | Das Ölgemälde hängt im Museum. | Картина олією висить у музеї. | ae
+aquarell | das Aquarell | -e | акварель | Sie malt Landschaften in Aquarell. | Вона малює пейзажі аквареллю. | short
+pinselstrich | der Pinselstrich | -e | мазок пензля | Jeder Pinselstrich ist sichtbar. | Видно кожен мазок пензля. | sch
+stillleben | das Stillleben | - | натюрморт | Auf dem Stillleben sieht man Obst und Wein. | На натюрморті фрукти й вино. | sp
+portraet | das Porträt | -s | портрет | Der Maler malt ein Porträt der Königin. | Художник малює портрет королеви. | ae
+perspektive | die Perspektive | -n | перспектива | Die Perspektive im Bild stimmt nicht. | Перспектива на картині неправильна. | sp
+holzschnitt | der Holzschnitt | -e | гравюра на дереві | Der Holzschnitt ist von Albrecht Dürer. | Гравюра на дереві — роботи Альбрехта Дюрера. | sch
+
+## auctions | Аукціони | B2 | 16
+versteigerung | die Versteigerung | -en | аукціон, торги | Die Versteigerung beginnt um zwölf. | Торги починаються о дванадцятій. | ng
+gebot | das Gebot | -e | ставка | Das höchste Gebot liegt bei tausend Euro. | Найвища ставка — тисяча євро. | -
+zuschlag | der Zuschlag | -schläge | продаж з молотка | Den Zuschlag bekam ein Sammler aus Paris. | Лот дістався колекціонерові з Парижа. | z
+auktionator | der Auktionator | -en | аукціоніст | Der Auktionator schlägt mit dem Hammer. | Аукціоніст стукає молотком. | au_eu
+schaetzwert | der Schätzwert | -e | оціночна вартість | Der Schätzwert war viel niedriger. | Оціночна вартість була значно нижчою. | ae
+mindestgebot | das Mindestgebot | -e | мінімальна ставка | Das Mindestgebot beträgt hundert Euro. | Мінімальна ставка — сто євро. | -
+bieter | der Bieter | - | учасник торгів | Zwei Bieter kämpfen um das Bild. | Двоє учасників торгів борються за картину. | ie
+
+## collecting | Колекціонування | B2 | 16
+sammler | der Sammler | - | колекціонер | Der Sammler besitzt tausend Platten. | Колекціонер має тисячу платівок. | er
+seltenheitswert | der Seltenheitswert | - | цінність через рідкісність | Die Münze hat einen hohen Seltenheitswert. | Монета цінна своєю рідкісністю. | ei
+sammlerstueck | das Sammlerstück | -e | колекційна річ | Diese Uhr ist ein echtes Sammlerstück. | Цей годинник — справжня колекційна річ. | ue
+raritaet | die Rarität | -en | рідкість | Die Schallplatte ist eine Rarität. | Ця платівка — рідкість. | -
+fehldruck | der Fehldruck | -e | брак друку | Ein Fehldruck kann sehr wertvoll sein. | Брак друку може бути дуже цінним. | h
+erstausgabe | die Erstausgabe | -n | перше видання | Er hat eine Erstausgabe von Kafka. | У нього є перше видання Кафки. | e_end
+sammelleidenschaft | die Sammelleidenschaft | - | пристрасть до колекціонування | Seine Sammelleidenschaft kostet viel Geld. | Його пристрасть до колекціонування коштує багато грошей. | ei
+
+## work_contracts | Види зайнятості | B2 | 16
+minijob | der Minijob | -s | міні-робота | Neben dem Studium hat sie einen Minijob. | Поруч із навчанням вона має міні-роботу. | -
+festanstellung | die Festanstellung | -en | постійна посада | Nach dem Praktikum bekam er eine Festanstellung. | Після практики він отримав постійну посаду. | ng
+befristet | befristet | - | строковий | Mein Vertrag ist auf zwei Jahre befristet. | Мій договір строковий, на два роки. | -
+unbefristet | unbefristet | - | безстроковий | Endlich habe ich einen unbefristeten Vertrag. | Нарешті в мене безстроковий договір. | -
+leiharbeit | die Leiharbeit | - | заємна праця | In der Fabrik gibt es viel Leiharbeit. | На заводі багато заємної праці. | ei
+werkvertrag | der Werkvertrag | -verträge | договір підряду | Er arbeitet mit einem Werkvertrag. | Він працює за договором підряду. | -
+selbststaendigkeit | die Selbstständigkeit | - | самозайнятість | Der Schritt in die Selbstständigkeit war mutig. | Перехід до самозайнятості був сміливим. | ae
+
+## it_ux | Дизайн досвіду користувача | B2 | 16
+nutzerfuehrung | die Nutzerführung | -en | навігація користувача | Die Nutzerführung ist verwirrend. | Навігація для користувача заплутана. | ue
+nutzererlebnis | das Nutzererlebnis | -se | досвід користувача | Ein gutes Nutzererlebnis bindet Kunden. | Добрий користувацький досвід утримує клієнтів. | er
+benutzerfreundlichkeit | die Benutzerfreundlichkeit | - | зручність використання | Die Benutzerfreundlichkeit wurde stark verbessert. | Зручність використання значно покращили. | eu
+klickpfad | der Klickpfad | -e | шлях кліків | Der Klickpfad zum Kauf ist zu lang. | Шлях кліків до покупки задовгий. | pf
+nutzertest | der Nutzertest | -s | тестування з користувачами | Beim Nutzertest scheiterten vier von fünf Personen. | Під час тестування четверо з п'яти людей не впоралися. | -
+persona | die Persona | -s | персона | Unsere Persona heißt Anna und ist dreißig. | Нашу персону звуть Анна, їй тридцять. | -
+wireframe | das Wireframe | -s | вайрфрейм | Das Wireframe zeigt nur graue Kästen. | Вайрфрейм показує лише сірі блоки. | -
+
+## it_analytics | Аналітика продукту | B2 | 16
+kennzahl | die Kennzahl | -en | ключовий показник | Die wichtigste Kennzahl sind aktive Nutzer. | Найважливіший показник — активні користувачі. | h
+trichter | der Trichter | - | воронка | Im Trichter verlieren wir viele Kunden. | У воронці ми втрачаємо багато клієнтів. | ich
+konversionsrate | die Konversionsrate | -n | конверсія | Die Konversionsrate liegt bei zwei Prozent. | Конверсія — два відсотки. | e_end
+absprungrate | die Absprungrate | -n | показник відмов | Die Absprungrate auf der Startseite ist hoch. | Показник відмов на головній сторінці високий. | sp
+kohorte | die Kohorte | -n | когорта | Wir vergleichen jede Kohorte nach dreißig Tagen. | Ми порівнюємо кожну когорту через тридцять днів. | e_end
+sitzungsdauer | die Sitzungsdauer | - | тривалість сесії | Die Sitzungsdauer ist auf vier Minuten gestiegen. | Тривалість сесії зросла до чотирьох хвилин. | z
+ereignisverfolgung | die Ereignisverfolgung | -en | відстеження подій | Die Ereignisverfolgung zählt jeden Klick. | Відстеження подій рахує кожен клік. | ng
+
+## ai_attacks | Атаки на ШІ | B2 | 16
+prompt_injektion | die Prompt-Injektion | -en | ін'єкція промпту | Eine Prompt-Injektion versteckt Befehle in einer Webseite. | Ін'єкція промпту ховає команди на вебсторінці. | -
+datenvergiftung | die Datenvergiftung | -en | отруєння даних | Durch Datenvergiftung lernt das Modell Falsches. | Через отруєння даних модель вчиться хибного. | ng
+adversarial_example | das Adversarial Example | -s | змагальний приклад | Ein Adversarial Example täuscht die Bilderkennung. | Змагальний приклад обманює розпізнавання зображень. | -
+modellextraktion | die Modellextraktion | -en | крадіжка моделі | Modellextraktion kopiert ein Modell über viele Anfragen. | Крадіжка моделі копіює її через безліч запитів. | -
+umgehung | die Umgehung | -en | обхід | Die Umgehung der Filter war einfach. | Обійти фільтри було легко. | ng
+taeuschung | die Täuschung | -en | обман | Die Täuschung fiel niemandem auf. | Обману ніхто не помітив. | au_eu
+schutzfilter | der Schutzfilter | - | захисний фільтр | Der Schutzfilter blockiert gefährliche Antworten. | Захисний фільтр блокує небезпечні відповіді. | z
+
+## docs_api_ref | Документація API | B2 | 16
+referenz | die API-Referenz | -en | довідник API | In der API-Referenz steht jeder Endpunkt. | У довіднику API описано кожен ендпоінт. | z
+codebeispiel | das Codebeispiel | -e | приклад коду | Jedes Kapitel hat ein Codebeispiel. | Кожен розділ має приклад коду. | ei
+pflichtparameter | der Pflichtparameter | - | обов'язковий параметр | Der Name ist ein Pflichtparameter. | Ім'я — обов'язковий параметр. | pf
+antwortstruktur | die Antwortstruktur | -en | структура відповіді | Die Antwortstruktur ist im JSON-Schema beschrieben. | Структура відповіді описана в JSON-схемі. | sp
+header | der Header | - | заголовок запиту | Den Schlüssel schickst du im Header. | Ключ ти надсилаєш у заголовку запиту. | h_start
+beispielanfrage | die Beispielanfrage | -n | приклад запиту | Kopiere die Beispielanfrage und probiere sie aus. | Скопіюй приклад запиту й спробуй його. | ei
+abfrageparameter | der Abfrageparameter | - | параметр запиту в URL | Mit dem Abfrageparameter limit begrenzt du die Ergebnisse. | Параметром запиту limit ти обмежуєш результати. | er

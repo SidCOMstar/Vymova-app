@@ -3,7 +3,7 @@
 ## proverbs | Прислів'я | B2 | 9
 uebung_meister | Übung macht den Meister | - | повторення — мати навчання | Gib nicht auf, Übung macht den Meister! | Не здавайся, повторення — мати навчання! | ue
 morgenstund | Morgenstund hat Gold im Mund | - | хто рано встає, тому Бог дає | Steh früh auf, Morgenstund hat Gold im Mund. | Вставай рано: хто рано встає, тому Бог дає. | final
-a_sagen_b_sagen | Wer A sagt, muss auch B sagen | - | взявся за гуж — не кажи, що не дуж | Wer A sagt, muss auch B sagen: Jetzt machen wir weiter. | Взявся за гуж — не кажи, що не дуж: тепер продовжуємо. | v
+a_sagen_b_sagen | Wer A sagt, muss auch B sagen | - | взявся за гуж — не кажи, що не дуж | Wer A sagt, muss auch B sagen: Jetzt machen wir weiter. | Взявся за гуж — не кажи, що не дуж: тепер продовжуємо. | w
 aller_anfang | Aller Anfang ist schwer | - | важко лише спочатку | Keine Sorge, aller Anfang ist schwer. | Не хвилюйся, важко лише спочатку. | sch
 ende_gut | Ende gut, alles gut | - | все добре, що добре закінчується | Wir haben den Zug noch erreicht. Ende gut, alles gut! | Ми встигли на потяг. Все добре, що добре закінчується! | e_end
 luegen_beine | Lügen haben kurze Beine | - | брехня має короткі ноги | Lügen haben kurze Beine, das wirst du sehen. | Брехня має короткі ноги, побачиш. | ue
@@ -83,7 +83,7 @@ monatsrate | die Monatsrate | -n | щомісячний платіж | Die Monat
 
 ## disasters2 | Стихійні лиха | B2 | 9
 tsunami | der Tsunami | -s | цунамі | Nach dem Beben kam ein Tsunami. | Після землетрусу прийшло цунамі. | z
-vulkanausbruch | der Vulkanausbruch | -brüche | виверження вулкана | Der Vulkanausbruch stoppte alle Flüge. | Виверження вулкана зупинило всі рейси. | v
+vulkanausbruch | der Vulkanausbruch | -brüche | виверження вулкана | Der Vulkanausbruch stoppte alle Flüge. | Виверження вулкана зупинило всі рейси. | -
 erdrutsch | der Erdrutsch | -e | зсув ґрунту | Ein Erdrutsch hat die Straße zerstört. | Зсув ґрунту зруйнував дорогу. | sch
 sturmflut | die Sturmflut | -en | штормовий нагін води | Die Sturmflut überschwemmte die Küste. | Штормовий нагін затопив узбережжя. | sp
 wirbelsturm | der Wirbelsturm | -stürme | ураган | Der Wirbelsturm erreicht morgen Florida. | Ураган завтра досягне Флориди. | w

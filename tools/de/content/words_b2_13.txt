@@ -30,7 +30,7 @@ leitindex | der Leitindex | -e | головний біржовий індекс 
 ## crypto | Криптовалюти | B2 | 13
 kryptowaehrung | die Kryptowährung | -en | криптовалюта | Er investiert in eine Kryptowährung. | Він інвестує в криптовалюту. | ae
 blockchain | die Blockchain | -s | блокчейн | Die Blockchain speichert alle Transaktionen. | Блокчейн зберігає всі транзакції. | -
-wallet | das Wallet | -s | криптогаманець | Den Schlüssel zum Wallet darf man nicht verlieren. | Ключ від криптогаманця не можна загубити. | w
+wallet | das Wallet | -s | криптогаманець | Den Schlüssel zum Wallet darf man nicht verlieren. | Ключ від криптогаманця не можна загубити. | -
 bitcoin | der Bitcoin | -s | біткоїн | Ein Bitcoin kostet heute sehr viel. | Біткоїн сьогодні коштує дуже дорого. | -
 kursschwankung | die Kursschwankung | -en | коливання курсу | Die Kursschwankungen sind enorm. | Коливання курсу величезні. | ng
 spekulation | die Spekulation | -en | спекуляція | Das ist reine Spekulation. | Це чиста спекуляція. | sp

@@ -1,0 +1,145 @@
+# B2 частина 15.
+
+## animal_idioms | Ідіоми з тваринами | B2 | 15
+hund_begraben | da liegt der Hund begraben | - | ось де собака заритий | Ach, da liegt also der Hund begraben! | А, то ось де собака заритий! | -
+katze_aus_sack | die Katze aus dem Sack lassen | - | розкрити секрет | Endlich hat er die Katze aus dem Sack gelassen. | Нарешті він розкрив секрет. | -
+vogel_haben | einen Vogel haben | - | мати не всі вдома | Du hast wohl einen Vogel! | Ти що, з глузду з'їхав? | v
+begossener_pudel | wie ein begossener Pudel | - | як мокра курка | Nach der Kritik stand er da wie ein begossener Pudel. | Після критики він стояв як мокра курка. | short
+mit_den_huehnern | mit den Hühnern ins Bett gehen | - | лягати спати з курми | Auf dem Land geht man mit den Hühnern ins Bett. | У селі лягають спати з курми. | h
+perlen_saeue | Perlen vor die Säue werfen | - | метати бісер перед свиньми | Ihm Wein zu geben heißt Perlen vor die Säue werfen. | Давати йому вино — метати бісер перед свиньми. | au_eu
+bock_gaertner | den Bock zum Gärtner machen | - | пустити козла в город | Ihn zum Kassenwart zu machen heißt, den Bock zum Gärtner zu machen. | Зробити його скарбником — пустити козла в город. | ae
+
+## mood_idioms | Ідіоми про настрій | B2 | 15
+schlecht_gelaunt | schlecht gelaunt | - | у поганому настрої | Morgens ist er oft schlecht gelaunt. | Зранку він часто в поганому настрої. | au_eu
+gut_drauf | gut drauf sein | - | бути в доброму гуморі | Heute bin ich richtig gut drauf. | Сьогодні я в чудовому гуморі. | au_eu
+falscher_fuss | mit dem falschen Fuß aufgestanden | - | встав не з тієї ноги | Bist du heute mit dem falschen Fuß aufgestanden? | Ти сьогодні встав не з тієї ноги? | ss
+siebten_himmel | im siebten Himmel | - | на сьомому небі | Seit der Hochzeit ist sie im siebten Himmel. | Після весілля вона на сьомому небі. | ie
+am_boden_zerstoert | am Boden zerstört | - | убитий горем | Nach der Absage war er am Boden zerstört. | Після відмови він був зовсім розчавлений. | oe
+feuer_flamme | Feuer und Flamme | - | у захваті, загорівся ідеєю | Die Kinder sind Feuer und Flamme für das Projekt. | Діти в захваті від проєкту. | eu
+hundertachtzig | auf hundertachtzig sein | - | бути розлюченим | Wegen der Verspätung bin ich auf hundertachtzig. | Через запізнення я просто розлючений. | ach
+
+## life_goals | Цілі в житті | B2 | 15
+lebensziel | das Lebensziel | -e | життєва мета | Mein Lebensziel ist eine eigene Firma. | Моя життєва мета — власна фірма. | ie
+bucket_list | die Bucket List | -s | список мрій | Polarlichter stehen auf meiner Bucket List. | Полярне сяйво є в моєму списку мрій. | -
+traumberuf | der Traumberuf | -e | робота мрії | Pilotin ist ihr Traumberuf. | Пілот — робота її мрії. | au_eu
+selbstverwirklichung | die Selbstverwirklichung | - | самореалізація | Für viele ist Arbeit auch Selbstverwirklichung. | Для багатьох робота — це також самореалізація. | ich
+sinn_des_lebens | der Sinn des Lebens | - | сенс життя | Philosophen fragen nach dem Sinn des Lebens. | Філософи питають про сенс життя. | -
+ehrgeiz | der Ehrgeiz | - | амбітність | Ihr Ehrgeiz hat sie weit gebracht. | Амбітність привела її далеко. | ei
+lebensentwurf | der Lebensentwurf | -würfe | життєвий план | Jeder hat seinen eigenen Lebensentwurf. | У кожного свій життєвий план. | -
+
+## inner_critic | Внутрішній критик | B2 | 15
+innerer_kritiker | der innere Kritiker | - | внутрішній критик | Mein innerer Kritiker sagt, ich bin nicht gut genug. | Мій внутрішній критик каже, що я недостатньо добрий. | er
+selbstzweifel | der Selbstzweifel | - | сумнів у собі | Vor Prüfungen habe ich oft Selbstzweifel. | Перед іспитами я часто сумніваюся в собі. | ei
+perfektionismus | der Perfektionismus | - | перфекціонізм | Perfektionismus kann lähmen. | Перфекціонізм може паралізувати. | -
+hochstapler_syndrom | das Hochstapler-Syndrom | -e | синдром самозванця | Trotz Erfolg leidet sie am Hochstapler-Syndrom. | Попри успіх, вона страждає на синдром самозванця. | sp
+selbstsabotage | die Selbstsabotage | - | самосаботаж | Aufschieben ist oft Selbstsabotage. | Відкладання часто є самосаботажем. | -
+selbstakzeptanz | die Selbstakzeptanz | - | прийняття себе | Selbstakzeptanz braucht Zeit. | Прийняття себе потребує часу. | z
+selbstmitgefuehl | das Selbstmitgefühl | - | співчуття до себе | Mit Selbstmitgefühl lernt man aus Fehlern. | Зі співчуттям до себе вчишся на помилках. | ue
+
+## communication | Спілкування | B2 | 15
+ich_botschaft | die Ich-Botschaft | -en | я-повідомлення | Mit einer Ich-Botschaft klingt Kritik weicher. | З я-повідомленням критика звучить м'якше. | ich
+aktiv_zuhoeren | aktiv zuhören | - | активно слухати | Aktiv zuhören heißt, auch nachzufragen. | Активно слухати — означає ще й перепитувати. | oe
+vorwurf | der Vorwurf | -würfe | докір | Das ist kein Vorwurf, nur eine Frage. | Це не докір, лише питання. | v
+auf_den_punkt | auf den Punkt kommen | - | говорити по суті | Komm bitte auf den Punkt! | Кажи, будь ласка, по суті! | -
+gespraechsklima | das Gesprächsklima | - | атмосфера розмови | Das Gesprächsklima war sehr offen. | Атмосфера розмови була дуже відкрита. | ae
+missverstaendnis_ausraeumen | ein Missverständnis ausräumen | - | розвіяти непорозуміння | Ich möchte ein Missverständnis ausräumen. | Я хочу розвіяти непорозуміння. | au_eu
+kommunikationsfaehigkeit | die Kommunikationsfähigkeit | -en | комунікабельність | Kommunikationsfähigkeit ist im Job wichtig. | Комунікабельність важлива в роботі. | ae
+
+## divorce | Розлучення | B2 | 15
+sorgerecht | das Sorgerecht | - | право опіки | Beide Eltern haben das Sorgerecht. | Обоє батьків мають право опіки. | ich
+unterhalt | der Unterhalt | - | аліменти | Er zahlt jeden Monat Unterhalt. | Він щомісяця платить аліменти. | h_start
+getrennt_leben | getrennt leben | - | жити окремо | Sie leben seit einem Jahr getrennt. | Вони живуть окремо вже рік. | -
+rosenkrieg | der Rosenkrieg | -e | війна при розлученні | Die Scheidung wurde zum Rosenkrieg. | Розлучення перетворилося на війну. | ie
+ex_partner | der Ex-Partner | - | колишній партнер | Mit meinem Ex-Partner verstehe ich mich gut. | З колишнім партнером я добре ладнаю. | er
+trennungsjahr | das Trennungsjahr | -e | рік окремого проживання | Vor der Scheidung kommt das Trennungsjahr. | Перед розлученням іде рік окремого проживання. | ng
+ehevertrag | der Ehevertrag | -verträge | шлюбний договір | Sie haben einen Ehevertrag unterschrieben. | Вони підписали шлюбний договір. | h
+
+## household_money | Сімейний бюджет | B2 | 15
+familienbudget | das Familienbudget | -s | сімейний бюджет | Das Familienbudget ist diesen Monat knapp. | Сімейний бюджет цього місяця обмежений. | -
+fixkosten | die Fixkosten | - | постійні витрати | Miete und Strom sind Fixkosten. | Оренда й електрика — постійні витрати. | -
+haushaltskasse | die Haushaltskasse | -n | гроші на господарство | Das Geld kommt aus der Haushaltskasse. | Гроші беремо з коштів на господарство. | au_eu
+ruecklage | die Rücklage | -n | заощадження, резерв | Wir haben eine Rücklage für Reparaturen. | У нас є резерв на ремонт. | ue
+haushaltsgeld | das Haushaltsgeld | -er | гроші на хатні витрати | Das Haushaltsgeld reicht bis Monatsende. | Грошей на хатні витрати вистачає до кінця місяця. | h_start
+notgroschen | der Notgroschen | - | гроші на чорний день | Drei Monatsgehälter als Notgroschen sind gut. | Три зарплати на чорний день — це добре. | sch
+ausgabenliste | die Ausgabenliste | -n | список витрат | Auf der Ausgabenliste steht jeder Kaffee. | У списку витрат записана кожна кава. | e_end
+
+## debt | Борги | B2 | 15
+dispokredit | der Dispokredit | -e | овердрафт | Der Dispokredit ist sehr teuer. | Овердрафт дуже дорогий. | -
+schuldnerberatung | die Schuldnerberatung | -en | консультація для боржників | Die Schuldnerberatung hilft kostenlos. | Консультація для боржників безкоштовна. | ng
+ratenzahlung | die Ratenzahlung | -en | оплата частинами | Das Sofa kaufen wir auf Ratenzahlung. | Диван ми купуємо в розстрочку. | ng
+inkasso | das Inkasso | -s | стягнення боргу | Die Rechnung ging ans Inkasso. | Рахунок передали колекторам. | short
+privatinsolvenz | die Privatinsolvenz | -en | особисте банкрутство | Nach der Privatinsolvenz kann man neu anfangen. | Після особистого банкрутства можна почати знову. | z
+zahlungsverzug | der Zahlungsverzug | -züge | прострочення платежу | Bei Zahlungsverzug kommen Gebühren dazu. | За прострочення платежу додаються збори. | z
+ueberschuldet | überschuldet | - | у боргах понад силу | Viele junge Leute sind überschuldet. | Багато молодих людей у непосильних боргах. | ue
+
+## online_shopping2 | Знижки й акції | B2 | 15
+rabattcode | der Rabattcode | -s | промокод | Mit dem Rabattcode spare ich zehn Prozent. | З промокодом я економлю десять відсотків. | -
+schlussverkauf | der Schlussverkauf | -käufe | сезонний розпродаж | Im Schlussverkauf ist alles reduziert. | На сезонному розпродажі все знижене. | au_eu
+rabattaktion | die Rabattaktion | -en | акція зі знижками | Die Rabattaktion endet heute um Mitternacht. | Акція закінчується сьогодні опівночі. | -
+lockangebot | das Lockangebot | -e | приманка, заманлива пропозиція | Der billige Preis ist nur ein Lockangebot. | Низька ціна — лише приманка. | -
+preisvergleich | der Preisvergleich | -e | порівняння цін | Ein Preisvergleich lohnt sich immer. | Порівнювати ціни завжди варто. | ei
+kostenloser_versand | der kostenlose Versand | - | безкоштовна доставка | Ab fünfzig Euro gibt es kostenlosen Versand. | Від п'ятдесяти євро доставка безкоштовна. | v
+black_friday | der Black Friday | -s | «чорна п'ятниця» | Am Black Friday sind die Server überlastet. | У «чорну п'ятницю» сервери перевантажені. | -
+
+## delivery | Доставка | B2 | 15
+paketbote | der Paketbote | -n | кур'єр | Der Paketbote hat das Paket beim Nachbarn abgegeben. | Кур'єр залишив посилку в сусіда. | e_end
+abholstation | die Abholstation | -en | пункт видачі | Das Paket liegt an der Abholstation. | Посилка лежить у пункті видачі. | -
+lieferschein | der Lieferschein | -e | накладна | Der Lieferschein liegt im Karton. | Накладна лежить у коробці. | ie
+expresslieferung | die Expresslieferung | -en | термінова доставка | Die Expresslieferung kostet zehn Euro extra. | Термінова доставка коштує на десять євро більше. | ng
+lieferstatus | der Lieferstatus | - | статус доставки | Den Lieferstatus kann man online prüfen. | Статус доставки можна перевірити онлайн. | ie
+lieferfenster | das Lieferfenster | - | інтервал доставки | Das Lieferfenster ist von zehn bis zwölf. | Інтервал доставки — з десятої до дванадцятої. | ie
+zustellversuch | der Zustellversuch | -e | спроба доставки | Nach drei Zustellversuchen geht das Paket zurück. | Після трьох спроб доставки посилка повертається. | z
+
+## gym2 | У спортзалі | B2 | 15
+krafttraining | das Krafttraining | - | силові тренування | Zweimal pro Woche mache ich Krafttraining. | Двічі на тиждень я роблю силові тренування. | -
+hantel | die Hantel | -n | гантеля | Die Hantel wiegt zehn Kilo. | Гантеля важить десять кілограмів. | h_start
+laufband | das Laufband | -bänder | бігова доріжка | Im Winter laufe ich auf dem Laufband. | Узимку я бігаю на біговій доріжці. | au_eu
+muskelkater | der Muskelkater | - | біль у м'язах після тренування | Nach dem Training habe ich Muskelkater. | Після тренування в мене болять м'язи. | er
+personal_trainer | der Personal Trainer | - | персональний тренер | Mein Personal Trainer zeigt mir die Übungen. | Мій персональний тренер показує мені вправи. | er
+aufwaermen | das Aufwärmen | - | розминка | Ohne Aufwärmen verletzt man sich leicht. | Без розминки легко травмуватися. | ae
+trainingsplan | der Trainingsplan | -pläne | план тренувань | Der Trainingsplan hat vier Einheiten pro Woche. | План тренувань має чотири заняття на тиждень. | ei
+
+## sports_injury | Спортивні травми | B2 | 15
+zerrung | die Zerrung | -en | розтягнення м'яза | Beim Sprint habe ich mir eine Zerrung geholt. | Під час спринту я розтягнув м'яз. | z
+baenderriss | der Bänderriss | -e | розрив зв'язок | Ein Bänderriss heilt langsam. | Розрив зв'язок гоїться повільно. | ae
+verstauchung | die Verstauchung | -en | вивих, розтягнення | Die Verstauchung am Knöchel ist nicht schlimm. | Розтягнення на щиколотці не серйозне. | ach
+prellung | die Prellung | -en | забій | Nach dem Sturz hatte ich eine Prellung. | Після падіння в мене був забій. | ng
+kreuzbandriss | der Kreuzbandriss | -e | розрив хрестоподібної зв'язки | Mit dem Kreuzbandriss fällt er die Saison aus. | Із розривом хрестоподібної зв'язки він пропустить сезон. | eu
+reha | die Reha | -s | реабілітація | Nach der Operation geht er drei Wochen in die Reha. | Після операції він іде на три тижні на реабілітацію. | h_start
+physiotherapie | die Physiotherapie | -n | фізіотерапія | Die Physiotherapie hilft meinem Knie. | Фізіотерапія допомагає моєму коліну. | ie
+
+## it_deploy2 | Безпечні релізи | B2 | 15
+blue_green | das Blue-Green-Deployment | -s | синьо-зелене розгортання | Mit Blue-Green-Deployment gibt es keine Ausfallzeit. | Із синьо-зеленим розгортанням немає простою. | -
+canary_release | das Canary-Release | -s | канарковий реліз | Beim Canary-Release bekommen erst fünf Prozent die neue Version. | При канарковому релізі нову версію спершу отримують п'ять відсотків. | -
+produktionsumgebung | die Produktionsumgebung | -en | продакшн-середовище | Teste nie direkt in der Produktionsumgebung. | Ніколи не тестуй прямо на продакшні. | ng
+staging | das Staging | - | тестове середовище | Zuerst kommt die Version ins Staging. | Спершу версія потрапляє в тестове середовище. | -
+smoke_test | der Smoke-Test | -s | димовий тест | Nach dem Deployment läuft ein Smoke-Test. | Після розгортання запускається димовий тест. | -
+zero_downtime | das Zero-Downtime-Deployment | -s | розгортання без простою | Zero-Downtime-Deployment ist unser Standard. | Розгортання без простою — наш стандарт. | -
+versionsstand | der Versionsstand | -stände | поточна версія | Welcher Versionsstand läuft gerade? | Яка версія зараз працює? | sp
+
+## it_seo | Пошукова оптимізація | B2 | 15
+suchmaschinenoptimierung | die Suchmaschinenoptimierung | -en | пошукова оптимізація | Suchmaschinenoptimierung bringt mehr Besucher. | Пошукова оптимізація приводить більше відвідувачів. | ng
+ranking | das Ranking | -s | позиція в пошуку | Unser Ranking bei Google ist gestiegen. | Наша позиція в Google зросла. | -
+schluesselwort | das Schlüsselwort | -wörter | ключове слово | Das Schlüsselwort steht im Titel. | Ключове слово стоїть у заголовку. | ue
+backlink | der Backlink | -s | зворотне посилання | Backlinks von großen Seiten helfen viel. | Зворотні посилання з великих сайтів дуже допомагають. | -
+sichtbarkeit | die Sichtbarkeit | - | видимість | Die Sichtbarkeit in der Suche ist gering. | Видимість у пошуку низька. | ich
+metabeschreibung | die Metabeschreibung | -en | метаопис | Die Metabeschreibung erscheint unter dem Link. | Метаопис з'являється під посиланням. | ei
+klickrate | die Klickrate | -n | клікабельність | Die Klickrate liegt bei drei Prozent. | Клікабельність — три відсотки. | e_end
+
+## ai_data_rights | Дані для навчання ШІ | B2 | 15
+opt_out | das Opt-out | -s | відмова від участі | Autoren können ein Opt-out erklären. | Автори можуть відмовитися від участі. | -
+lizenzierung | die Lizenzierung | -en | ліцензування | Die Lizenzierung der Texte ist teuer. | Ліцензування текстів дороге. | ng
+crawling | das Crawling | - | сканування сайтів | Das Crawling von Webseiten ist umstritten. | Сканування сайтів викликає суперечки. | -
+verguetung | die Vergütung | -en | винагорода | Künstler fordern eine Vergütung für ihre Werke. | Митці вимагають винагороди за свої твори. | ue
+datenherkunft | die Datenherkunft | - | походження даних | Die Datenherkunft muss dokumentiert werden. | Походження даних треба документувати. | h_start
+webcrawler | der Webcrawler | - | вебкраулер | Der Webcrawler sammelt öffentliche Texte. | Вебкраулер збирає відкриті тексти. | er
+urheber | der Urheber | - | автор твору | Der Urheber hat dem Training nicht zugestimmt. | Автор твору не погодився на навчання. | er
+
+## docs_metadata | Метадані й класифікація | B2 | 15
+metadaten | die Metadaten | - | метадані | Die Metadaten zeigen, wer die Datei erstellt hat. | Метадані показують, хто створив файл. | -
+erstellungsdatum | das Erstellungsdatum | -daten | дата створення | Das Erstellungsdatum steht oben rechts. | Дата створення вказана вгорі праворуч. | ng
+schlagwoerter | die Schlagwörter | - | ключові слова, теги | Mit Schlagwörtern findet man Dokumente schneller. | За ключовими словами документи знаходять швидше. | oe
+kategorie | die Kategorie | -n | категорія | Ordne die Datei einer Kategorie zu. | Віднеси файл до певної категорії. | ie
+aenderungsdatum | das Änderungsdatum | -daten | дата зміни | Sortiere die Dateien nach Änderungsdatum. | Відсортуй файли за датою зміни. | ae
+vertraulichkeitsstufe | die Vertraulichkeitsstufe | -n | рівень конфіденційності | Das Dokument hat die Vertraulichkeitsstufe intern. | Документ має рівень конфіденційності «внутрішній». | au_eu
+klassifizierung | die Klassifizierung | -en | класифікація | Die Klassifizierung erfolgt automatisch. | Класифікація відбувається автоматично. | ng

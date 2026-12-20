@@ -115,7 +115,7 @@ hybridantrieb | der Hybridantrieb | -e | гібридний привід | Das T
 schnellladung | die Schnellladung | -en | швидка зарядка | Mit Schnellladung ist der Akku in zwanzig Minuten voll. | Зі швидкою зарядкою акумулятор повний за двадцять хвилин. | ng
 reichweitenangst | die Reichweitenangst | - | страх не доїхати | Reichweitenangst ist bei neuen Fahrern häufig. | Страх не доїхати часто буває в нових водіїв. | ei
 verbrenner | der Verbrenner | - | авто з ДВЗ | Ab wann dürfen keine Verbrenner mehr verkauft werden? | З якого часу не можна буде продавати авто з ДВЗ? | er
-wallbox | die Wallbox | -en | домашня зарядка | Wir laden das Auto an der Wallbox in der Garage. | Ми заряджаємо авто від домашньої зарядки в гаражі. | w
+wallbox | die Wallbox | -en | домашня зарядка | Wir laden das Auto an der Wallbox in der Garage. | Ми заряджаємо авто від домашньої зарядки в гаражі. | -
 
 ## it_containers | Контейнери | B2 | 6
 container_it | der Container | - | контейнер | Jeder Dienst läuft in einem eigenen Container. | Кожен сервіс працює у власному контейнері. | -

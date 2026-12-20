@@ -1,0 +1,145 @@
+# B2 частина 14.
+
+## work_idioms2 | Ділові ідіоми 2 | B2 | 14
+trockenen_tuechern | in trockenen Tüchern | - | остаточно вирішено | Der Deal ist endlich in trockenen Tüchern. | Угоду нарешті остаточно укладено. | ue
+laden_schmeissen | den Laden schmeißen | - | тримати все на собі | Ohne sie geht nichts, sie schmeißt den Laden. | Без неї нічого не працює, усе тримається на ній. | ss
+augenhoehe | auf Augenhöhe | - | на рівних | Wir verhandeln auf Augenhöhe. | Ми ведемо переговори на рівних. | oe
+auf_dem_schirm | auf dem Schirm haben | - | тримати в полі зору | Den Termin habe ich auf dem Schirm. | Цю дату я тримаю в полі зору. | sch
+heisses_eisen | ein heißes Eisen | - | гостра тема | Das Gehalt ist bei uns ein heißes Eisen. | Зарплата в нас — гостра тема. | ss
+naegel_koepfen | Nägel mit Köpfen machen | - | робити як слід, до кінця | Wenn wir das machen, dann machen wir Nägel mit Köpfen. | Якщо вже робимо, то робимо як слід. | ae
+a_und_o | das A und O | - | найголовніше | Gute Planung ist das A und O. | Добре планування — найголовніше. | -
+
+## friendship_idioms | Ідіоми про стосунки | B2 | 14
+dick_und_duenn | durch dick und dünn gehen | - | бути разом і в горі, і в радості | Wir gehen seit der Schule durch dick und dünn. | Ми зі школи разом і в горі, і в радості. | ue
+herz_und_seele | ein Herz und eine Seele | - | нерозлийвода | Die beiden sind ein Herz und eine Seele. | Ці двоє — нерозлийвода. | ei
+wellenlaenge | auf einer Wellenlänge sein | - | бути на одній хвилі | Mit ihr bin ich sofort auf einer Wellenlänge. | З нею я одразу на одній хвилі. | ae
+kalte_schulter | die kalte Schulter zeigen | - | ігнорувати когось | Seit dem Streit zeigt er mir die kalte Schulter. | Після сварки він мене ігнорує. | sch
+pferde_stehlen | Pferde stehlen können | - | можна піти з ним у розвідку | Mit ihm kann man Pferde stehlen. | З ним можна піти в розвідку. | pf
+ersten_schritt | den ersten Schritt machen | - | зробити перший крок | Einer muss den ersten Schritt machen. | Хтось мусить зробити перший крок. | sch
+in_die_haare | sich in die Haare kriegen | - | посваритися | Die Geschwister kriegen sich ständig in die Haare. | Брат і сестра постійно сваряться. | ie
+
+## contrast_linkers | Порівняння і протиставлення | B2 | 14
+im_gegensatz | im Gegensatz zu | - | на відміну від | Im Gegensatz zu dir mag ich Regen. | На відміну від тебе, я люблю дощ. | z
+hingegen | hingegen | - | натомість | Er ist laut, sie hingegen ist ruhig. | Він гучний, вона натомість спокійна. | h_start
+dagegen | dagegen | - | натомість, проти цього | Berlin ist groß, Weimar dagegen klein. | Берлін великий, а Веймар натомість малий. | -
+im_vergleich | im Vergleich zu | - | у порівнянні з | Im Vergleich zu gestern ist es warm. | Порівняно з учорашнім днем тепло. | ei
+vielmehr | vielmehr | - | радше | Es ist kein Problem, vielmehr eine Chance. | Це не проблема, радше шанс. | ie
+anstatt_dessen | stattdessen | - | натомість, замість цього | Ich trinke keinen Kaffee, stattdessen Tee. | Я не п'ю каву, натомість чай. | sp
+verglichen_mit | verglichen mit | - | порівняно з | Verglichen mit Berlin ist München teuer. | Порівняно з Берліном Мюнхен дорогий. | ie
+
+## cyber_threats | Кіберзагрози | B2 | 14
+erpressersoftware | die Erpressersoftware | - | програма-вимагач | Die Erpressersoftware hat alle Dateien verschlüsselt. | Програма-вимагач зашифрувала всі файли. | sch
+hackerangriff | der Hackerangriff | -e | хакерська атака | Nach dem Hackerangriff war die Webseite offline. | Після хакерської атаки сайт не працював. | h_start
+botnetz | das Botnetz | -e | ботнет | Das Botnetz besteht aus tausenden Geräten. | Ботнет складається з тисяч пристроїв. | z
+trojaner | der Trojaner | - | троян | Im Anhang war ein Trojaner versteckt. | У вкладенні ховався троян. | j
+ddos_angriff | der DDoS-Angriff | -e | DDoS-атака | Ein DDoS-Angriff legte den Shop lahm. | DDoS-атака паралізувала магазин. | -
+cyberkriminelle | der Cyberkriminelle | -n | кіберзлочинець | Cyberkriminelle verkaufen gestohlene Daten. | Кіберзлочинці продають викрадені дані. | e_end
+datenklau | der Datenklau | - | крадіжка даних | Beim Datenklau wurden Millionen Passwörter gestohlen. | Під час крадіжки даних викрали мільйони паролів. | au_eu
+
+## local_food | Місцева їжа | B2 | 14
+saisonal | saisonal | - | сезонний | Wir kochen saisonal und regional. | Ми готуємо сезонне й місцеве. | s
+hofladen | der Hofladen | -läden | фермерська крамниця | Eier kaufen wir im Hofladen. | Яйця ми купуємо у фермерській крамниці. | -
+direktvermarktung | die Direktvermarktung | -en | продаж напряму від виробника | Durch Direktvermarktung verdienen Bauern mehr. | Продаючи напряму, фермери заробляють більше. | ng
+streuobstwiese | die Streuobstwiese | -n | старий фруктовий сад на луці | Der Apfelsaft kommt von der Streuobstwiese. | Яблучний сік — зі старого саду на луці. | sp
+bauernbrot | das Bauernbrot | -e | селянський хліб | Zum Frühstück gibt es frisches Bauernbrot. | На сніданок свіжий селянський хліб. | au_eu
+erzeuger | der Erzeuger | - | виробник | Wir kaufen direkt beim Erzeuger. | Ми купуємо безпосередньо у виробника. | eu
+gemuesekiste | die Gemüsekiste | -n | ящик овочів з доставкою | Jeden Freitag kommt unsere Gemüsekiste. | Щоп'ятниці приходить наш ящик овочів. | ue
+
+## waste | Відходи | B2 | 14
+restmuell | der Restmüll | - | змішані відходи | Windeln gehören in den Restmüll. | Підгузки викидають у змішані відходи. | ue
+biomuell | der Biomüll | - | органічні відходи | Kartoffelschalen kommen in den Biomüll. | Картопляне лушпиння — в органічні відходи. | ue
+gelber_sack | der gelbe Sack | - | жовтий мішок для пластику | Plastik kommt in den gelben Sack. | Пластик кладуть у жовтий мішок. | -
+pfand | das Pfand | - | застава за тару | Auf die Flasche gibt es fünfundzwanzig Cent Pfand. | За пляшку повертають двадцять п'ять центів застави. | pf
+sperrmuell | der Sperrmüll | - | великогабаритне сміття | Das alte Sofa kommt zum Sperrmüll. | Старий диван здамо як великогабаритне сміття. | sp
+wertstoffhof | der Wertstoffhof | -höfe | пункт прийому вторсировини | Alte Elektrogeräte bringen wir zum Wertstoffhof. | Старі електроприлади ми везимо в пункт прийому. | sp
+altglascontainer | der Altglascontainer | - | контейнер для скла | Der Altglascontainer steht an der Ecke. | Контейнер для скла стоїть на розі. | -
+
+## energy_transition | Енергетичний перехід | B2 | 14
+energiewende | die Energiewende | -n | енергетичний перехід | Die Energiewende kostet viel Geld. | Енергетичний перехід коштує багато грошей. | e_end
+kohleausstieg | der Kohleausstieg | -e | відмова від вугілля | Der Kohleausstieg ist für zweitausendachtunddreißig geplant. | Відмову від вугілля заплановано на дві тисячі тридцять восьмий рік. | sp
+windkraft | die Windkraft | - | вітроенергетика | Im Norden gibt es viel Windkraft. | На півночі багато вітроенергетики. | w
+stromnetz | das Stromnetz | -e | електромережа | Das Stromnetz muss modernisiert werden. | Електромережу треба модернізувати. | sp
+netzausbau | der Netzausbau | - | розбудова мереж | Der Netzausbau geht zu langsam voran. | Розбудова мереж іде надто повільно. | au_eu
+wasserstoffwirtschaft | die Wasserstoffwirtschaft | - | воднева економіка | Die Wasserstoffwirtschaft steht noch am Anfang. | Воднева економіка лише на початку. | sch
+stromspeicher | der Stromspeicher | - | накопичувач енергії | Ein Stromspeicher speichert Solarstrom für die Nacht. | Накопичувач зберігає сонячну енергію на ніч. | sp
+
+## public_speaking | Публічні виступи | B2 | 14
+rednerpult | das Rednerpult | -e | трибуна | Er stellt sich ans Rednerpult. | Він стає за трибуну. | -
+spickzettel | der Spickzettel | - | шпаргалка | Ohne Spickzettel bin ich nervös. | Без шпаргалки я нервую. | sp
+frei_sprechen | frei sprechen | - | говорити без папірця | Versuch, frei zu sprechen. | Спробуй говорити без папірця. | ei
+generalprobe | die Generalprobe | -n | генеральна репетиція | Die Generalprobe ist am Vorabend. | Генеральна репетиція напередодні ввечері. | e_end
+redner | der Redner | - | промовець | Der Redner hat das Publikum begeistert. | Промовець захопив публіку. | er
+fragerunde | die Fragerunde | -n | сесія запитань | Nach dem Vortrag gibt es eine Fragerunde. | Після доповіді буде сесія запитань. | e_end
+vortragsfolien | die Vortragsfolien | - | слайди доповіді | Die Vortragsfolien schicke ich danach. | Слайди доповіді надішлю потім. | ie
+
+## speech_tricks | Прийоми промовця | B2 | 14
+rhetorische_frage | die rhetorische Frage | -n | риторичне запитання | Mit einer rhetorischen Frage weckt er Interesse. | Риторичним запитанням він пробуджує інтерес. | -
+wiederholung | die Wiederholung | -en | повтор | Die Wiederholung macht die Botschaft stärker. | Повтор робить послання сильнішим. | ie
+anekdote | die Anekdote | -n | кумедна історія | Sie beginnt mit einer persönlichen Anekdote. | Вона починає з особистої історії. | e_end
+spannungsbogen | der Spannungsbogen | -bögen | наростання напруги | Die Rede hat einen guten Spannungsbogen. | Промова має добре наростання напруги. | sp
+aufzaehlung | die Aufzählung | -en | перелік | Eine Aufzählung mit drei Punkten bleibt im Kopf. | Перелік із трьох пунктів запам'ятовується. | ae
+dreierregel | die Dreierregel | -n | правило трьох | Nach der Dreierregel nennt man drei Beispiele. | За правилом трьох наводять три приклади. | ei
+metapher | die Metapher | -n | метафора | Er erklärt das Internet mit einer Metapher. | Він пояснює інтернет за допомогою метафори. | er
+
+## work_life | Робота і життя | B2 | 14
+work_life_balance | die Work-Life-Balance | - | баланс роботи й життя | Eine gute Work-Life-Balance ist mir wichtig. | Добрий баланс роботи й життя для мене важливий. | -
+sabbatical | das Sabbatical | -s | тривала відпустка | Nach zehn Jahren nimmt sie ein Sabbatical. | Через десять років вона бере тривалу відпустку. | -
+vier_tage_woche | die Vier-Tage-Woche | -n | чотириденний робочий тиждень | Die Firma testet die Vier-Tage-Woche. | Фірма тестує чотириденний тиждень. | v
+gleitzeit | die Gleitzeit | - | гнучкий графік | Mit Gleitzeit kann ich um zehn anfangen. | З гнучким графіком я можу починати о десятій. | ei
+kernarbeitszeit | die Kernarbeitszeit | -en | обов'язкові робочі години | Die Kernarbeitszeit ist von zehn bis drei. | Обов'язкові години — з десятої до п'ятнадцятої. | ei
+auszeit | die Auszeit | -en | перерва, пауза | Ich brauche dringend eine Auszeit. | Мені терміново потрібна перерва. | au_eu
+erreichbar_bleiben | ständig erreichbar | - | постійно на зв'язку | Niemand muss im Urlaub ständig erreichbar sein. | Ніхто не мусить у відпустці бути постійно на зв'язку. | sp
+
+## green_policy | Зелена політика | B2 | 14
+co2_steuer | die CO2-Steuer | -n | податок на CO2 | Die CO2-Steuer macht Benzin teurer. | Податок на CO2 робить бензин дорожчим. | eu
+emissionshandel | der Emissionshandel | - | торгівля викидами | Der Emissionshandel setzt einen Preis für CO2. | Торгівля викидами встановлює ціну на CO2. | h_start
+subvention | die Subvention | -en | субсидія | Für Wärmepumpen gibt es eine Subvention. | На теплові насоси є субсидія. | -
+klimaschutzgesetz | das Klimaschutzgesetz | -e | закон про захист клімату | Das Klimaschutzgesetz wurde verschärft. | Закон про захист клімату посилили. | z
+foerderung | die Förderung | -en | державна підтримка | Die Förderung für E-Autos ist ausgelaufen. | Підтримку для електромобілів припинили. | oe
+klimaneutralitaet | die Klimaneutralität | - | кліматична нейтральність | Klimaneutralität bis zweitausendfünfundvierzig ist das Ziel. | Мета — кліматична нейтральність до дві тисячі сорок п'ятого року. | eu
+heizungsgesetz | das Heizungsgesetz | -e | закон про опалення | Das Heizungsgesetz sorgte für viel Streit. | Закон про опалення викликав багато суперечок. | ei
+
+## thinking_skills | Ідеї та рішення | B2 | 14
+brainstorming | das Brainstorming | -s | мозковий штурм | Beim Brainstorming ist jede Idee erlaubt. | Під час мозкового штурму дозволена будь-яка ідея. | -
+mindmap | die Mindmap | -s | ментальна карта | Ich mache mir eine Mindmap zum Thema. | Я складаю ментальну карту теми. | -
+denkanstoss | der Denkanstoß | -stöße | поштовх до роздумів | Danke für den Denkanstoß! | Дякую за поштовх до роздумів! | ss
+loesungsweg | der Lösungsweg | -e | шлях розв'язання | Es gibt mehr als einen Lösungsweg. | Існує не один шлях розв'язання. | oe
+kreativitaet | die Kreativität | - | креативність | Langeweile fördert die Kreativität. | Нудьга сприяє креативності. | -
+um_die_ecke | um die Ecke denken | - | мислити нестандартно | Für dieses Rätsel musst du um die Ecke denken. | Для цієї загадки треба мислити нестандартно. | -
+geistesblitz | der Geistesblitz | -e | осяяння | Unter der Dusche hatte ich einen Geistesblitz. | Під душем мене осяяло. | ei
+
+## it_security2 | Захист від атак | B2 | 14
+penetrationstest | der Penetrationstest | -s | тест на проникнення | Der Penetrationstest fand drei Lücken. | Тест на проникнення знайшов три вразливості. | -
+haertung | die Härtung | -en | посилення захисту системи | Nach der Härtung sind nur nötige Dienste aktiv. | Після посилення захисту активні лише потрібні сервіси. | ae
+angriffsvektor | der Angriffsvektor | -en | вектор атаки | E-Mails sind der häufigste Angriffsvektor. | Електронна пошта — найчастіший вектор атаки. | -
+zugriffskontrolle | die Zugriffskontrolle | -n | контроль доступу | Die Zugriffskontrolle prüft jede Anfrage. | Контроль доступу перевіряє кожен запит. | e_end
+minimale_rechte | die minimalen Rechte | - | мінімальні права | Jeder Dienst bekommt nur die minimalen Rechte. | Кожен сервіс отримує лише мінімальні права. | ich
+netzwerksegmentierung | die Netzwerksegmentierung | -en | сегментація мережі | Die Netzwerksegmentierung trennt Büro und Server. | Сегментація мережі відокремлює офіс від серверів. | ng
+honeypot | der Honeypot | -s | пастка для хакерів | Der Honeypot lockt Angreifer an. | Пастка приваблює нападників. | h_start
+
+## it_mobile2 | Мобільні застосунки | B2 | 14
+app_berechtigung | die App-Berechtigung | -en | дозвіл застосунку | Diese App-Berechtigung braucht die Kamera. | Цей дозвіл застосунку потрібен для камери. | ich
+offlinemodus | der Offlinemodus | -modi | офлайн-режим | Im Offlinemodus funktioniert alles ohne Internet. | В офлайн-режимі все працює без інтернету. | -
+native_app | die native App | -s | нативний застосунок | Eine native App ist schneller als eine Webseite. | Нативний застосунок швидший за вебсайт. | -
+akkulaufzeit | die Akkulaufzeit | -en | час роботи від батареї | Die neue Version verbessert die Akkulaufzeit. | Нова версія покращує час роботи від батареї. | au_eu
+wischgeste | die Wischgeste | -n | жест гортання | Mit einer Wischgeste geht man zurück. | Жестом гортання повертаються назад. | e_end
+querformat | das Querformat | -e | альбомна орієнтація | Videos schaut man im Querformat. | Відео дивляться в альбомній орієнтації. | -
+app_update | das App-Update | -s | оновлення застосунку | Das App-Update ist nur zehn Megabyte groß. | Оновлення застосунку важить лише десять мегабайт. | -
+
+## ai_reasoning | ШІ, що міркує | B2 | 14
+gedankenkette | die Gedankenkette | -n | ланцюжок міркувань | Die Gedankenkette zeigt, wie das Modell rechnet. | Ланцюжок міркувань показує, як модель рахує. | e_end
+schrittweises_denken | das schrittweise Denken | - | покрокове мислення | Schrittweises Denken verbessert Matheaufgaben. | Покрокове мислення покращує розв'язання задач. | sch
+begruendung | die Begründung | -en | обґрунтування | Gib bitte eine Begründung für deine Antwort. | Обґрунтуй, будь ласка, свою відповідь. | ue
+logische_luecke | die logische Lücke | -n | логічна прогалина | In dem Argument gibt es eine logische Lücke. | В аргументі є логічна прогалина. | ue
+denkzeit | die Denkzeit | -en | час на роздуми | Mit mehr Denkzeit werden die Antworten besser. | Що більше часу на роздуми, то кращі відповіді. | ei
+plausibilitaetspruefung | die Plausibilitätsprüfung | -en | перевірка на правдоподібність | Eine Plausibilitätsprüfung fängt grobe Fehler ab. | Перевірка на правдоподібність ловить грубі помилки. | ue
+denkfehler | der Denkfehler | - | помилка мислення | Das Modell hat einen Denkfehler gemacht. | Модель припустилася помилки в міркуванні. | er
+
+## docs_contrib | Правила для учасників | B2 | 14
+beitragsleitfaden | der Beitragsleitfaden | -leitfäden | посібник для учасників | Lies bitte zuerst den Beitragsleitfaden. | Спершу прочитай посібник для учасників. | ei
+lizenzvereinbarung | die Lizenzvereinbarung | -en | ліцензійна угода | Vor dem ersten Beitrag unterschreibst du die Lizenzvereinbarung. | Перед першим внеском ти підписуєш ліцензійну угоду. | ei
+issue_vorlage | die Issue-Vorlage | -n | шаблон задачі | Nutze die Issue-Vorlage für Fehlerberichte. | Для звітів про помилки використовуй шаблон задачі. | e_end
+stilleitfaden | der Stilleitfaden | -leitfäden | посібник зі стилю | Der Stilleitfaden regelt die Einrückung. | Посібник зі стилю визначає відступи. | sp
+erster_beitrag | der erste Beitrag | -träge | перший внесок | Für deinen ersten Beitrag gibt es einfache Aufgaben. | Для першого внеску є прості задачі. | ei
+commit_signatur | die Commit-Signatur | -en | підпис коміту | Jede Commit-Signatur wird geprüft. | Кожен підпис коміту перевіряють. | -
+changelog | das Changelog | -s | журнал змін | Neue Funktionen stehen im Changelog. | Нові функції описано в журналі змін. | -
