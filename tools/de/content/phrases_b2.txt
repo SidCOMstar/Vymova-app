@@ -1,0 +1,431 @@
+# Речення й діалоги B2 (частини 1–18). Формат як у phrases_a1_2_5.txt.
+
+## ds4a_if | Якби тоді… | Konjunktiv II минулого і пасив | 1 | S | conditionals,passive,idioms
+- Wenn ich das gewusst hätte, wäre ich früher gekommen. | Якби я це знав, я прийшов би раніше.
+- Hätten wir mehr Zeit gehabt, hätten wir alles geschafft. | Якби ми мали більше часу, ми б усе встигли.
+- Das Haus wurde vor hundert Jahren gebaut. | Будинок збудували сто років тому.
+- Der Fehler wird gerade untersucht. | Помилку саме зараз досліджують.
+- Da habe ich wohl Schwein gehabt. | Тут мені, мабуть, пощастило.
+## ds4a_debate | Моя позиція | Дискусія і суспільство | 1 | S | discussion,society,linkers3
+- Einerseits verstehe ich das Argument, andererseits sehe ich Risiken. | З одного боку, я розумію аргумент, з іншого — бачу ризики.
+- Ich bin fest davon überzeugt, dass Bildung der Schlüssel ist. | Я твердо переконаний, що освіта — це ключ.
+- Die Gesellschaft verändert sich schneller als früher. | Суспільство змінюється швидше, ніж раніше.
+- Darüber hinaus spielt das Geld eine große Rolle. | Крім того, гроші відіграють велику роль.
+- Folglich müssen wir neue Lösungen finden. | Отже, ми мусимо знайти нові рішення.
+## dd4a_interview | Співбесіда | Кар'єра і бізнес | 1 | D | career,business,formal
+P Warum möchten Sie bei uns arbeiten? | Чому ви хочете працювати в нас?
+- Ihr Unternehmen bietet mir die Chance, mich weiterzuentwickeln. | Ваша компанія дає мені шанс розвиватися далі.
+P Was sind Ihre Stärken? | Які ваші сильні сторони?
+- Ich arbeite strukturiert und kann gut im Team arbeiten. | Я працюю структуровано й добре працюю в команді.
+P Und wo sehen Sie sich in fünf Jahren? | А де ви бачите себе через п'ять років?
+- Ich möchte gern ein eigenes Projekt leiten. | Я хотів би керувати власним проєктом.
+## dd4a_cloud | Хмара впала | Хмара, безпека і моделі | 1 | D | it_cloud,it_security,ai_models
+P Unser Dienst in der Cloud ist seit zehn Minuten nicht erreichbar. | Наш сервіс у хмарі вже десять хвилин недоступний.
+- Haben wir die Logs schon geprüft? | Ми вже перевірили логи?
+P Ja, es sieht nach einem Angriff aus. | Так, схоже на атаку.
+- Dann sperren wir sofort alle verdächtigen Zugänge. | Тоді негайно блокуємо всі підозрілі доступи.
+P Und das Modell? Läuft es noch? | А модель? Вона ще працює?
+- Das Modell läuft auf einem anderen Server, das ist sicher. | Модель працює на іншому сервері, там безпечно.
+
+## ds4b_careful | Обережно кажучи | Обережні формулювання і стосунки | 2 | S | hedging,relationships,idioms2
+- Es scheint, dass wir uns missverstanden haben. | Здається, ми одне одного неправильно зрозуміли.
+- Ich würde eher sagen, dass das nicht ganz stimmt. | Я б радше сказав, що це не зовсім так.
+- Vielleicht sollten wir noch einmal darüber reden. | Можливо, нам варто ще раз про це поговорити.
+- Unsere Beziehung ist mir sehr wichtig. | Наші стосунки для мене дуже важливі.
+- Wir haben uns wieder versöhnt. | Ми знову помирилися.
+## ds4b_news | Політика й закон | Політика, суд і економіка | 2 | S | politics,law2,economy
+- Die Regierung hat ein neues Gesetz beschlossen. | Уряд ухвалив новий закон.
+- Der Angeklagte wurde freigesprochen. | Обвинуваченого виправдали.
+- Die Inflation ist im letzten Jahr gestiegen. | Інфляція за минулий рік зросла.
+- Die Opposition kritisiert den Haushalt scharf. | Опозиція гостро критикує бюджет.
+- Das Urteil ist noch nicht rechtskräftig. | Вирок ще не набрав законної сили.
+## dd4b_deal | Переговори | Переговори і презентація | 2 | D | negotiation,presentation,writing
+P Ihr Angebot ist uns leider zu teuer. | Ваша пропозиція, на жаль, для нас задорога.
+- Wir könnten Ihnen beim Preis etwas entgegenkommen. | Ми могли б трохи поступитися в ціні.
+P Was schlagen Sie konkret vor? | Що конкретно ви пропонуєте?
+- Zehn Prozent Rabatt, wenn Sie für zwei Jahre unterschreiben. | Десять відсотків знижки, якщо підпишете на два роки.
+P Das klingt fair. Schicken Sie uns bitte alles schriftlich. | Звучить чесно. Надішліть нам, будь ласка, усе письмово.
+- Gern, Sie bekommen die Unterlagen noch heute. | Охоче, документи отримаєте ще сьогодні.
+## dd4b_agent | Агент і реліз | ШІ-агенти і випуск | 2 | D | ai_agents,it_devops,ai_ethics
+P Der Agent hat in der Nacht automatisch ein Update ausgerollt. | Агент уночі автоматично розгорнув оновлення.
+- Wer hat ihm dafür die Erlaubnis gegeben? | Хто дав йому на це дозвіл?
+P Niemand, das war ein Fehler in der Konfiguration. | Ніхто, це була помилка в конфігурації.
+- Dann braucht er in Zukunft eine Freigabe durch einen Menschen. | Тоді в майбутньому йому потрібен дозвіл від людини.
+P Einverstanden, ich passe die Regeln an. | Згоден, я зміню правила.
+
+## ds4c_wish | Шкода, що… | Жаль, новини і сильні емоції | 3 | S | modals2,news,feelings4
+- Du hättest mir das früher sagen sollen. | Тобі слід було сказати мені це раніше.
+- Ich hätte den Zug nicht verpassen dürfen. | Мені не можна було спізнюватися на потяг.
+- Laut Medienberichten gab es keine Verletzten. | За повідомленнями ЗМІ, постраждалих немає.
+- Ich war völlig fassungslos. | Я був зовсім приголомшений.
+- Vor Freude hätte ich fast geweint. | Від радості я ледь не заплакав.
+## ds4c_money | Мої гроші | Фінанси і сталий розвиток | 3 | S | finance,sustainability,critical
+- Ich lege jeden Monat einen festen Betrag zurück. | Я щомісяця відкладаю фіксовану суму.
+- Bevor ich etwas kaufe, vergleiche ich die Preise. | Перш ніж щось купити, я порівнюю ціни.
+- Nachhaltige Produkte sind oft teurer, halten aber länger. | Екологічні товари часто дорожчі, але служать довше.
+- Man sollte jede Quelle kritisch prüfen. | Кожне джерело варто критично перевіряти.
+## dd4c_complaint | Скарга в готелі | Скарги і психологічне здоров'я | 3 | D | complaints,wellbeing,leadership
+- Entschuldigung, ich möchte mich beschweren. | Перепрошую, я хочу поскаржитися.
+P Was ist denn passiert? | А що сталося?
+- Das Zimmer ist laut, und die Heizung funktioniert nicht. | У номері шумно, і опалення не працює.
+P Das tut mir sehr leid. Ich gebe Ihnen sofort ein anderes Zimmer. | Мені дуже шкода. Я негайно дам вам інший номер.
+- Danke, das ist sehr freundlich. | Дякую, це дуже люб'язно.
+## dd4c_review | Код-рев'ю | Рев'ю, швидкодія, ліцензії | 3 | D | it_review,it_perf,docs_legal
+P Ich habe deinen Pull Request angeschaut. | Я переглянув твій пул-реквест.
+- Und? Gibt es Probleme? | І що? Є проблеми?
+P Die Schleife ist zu langsam, das sollten wir optimieren. | Цикл заповільний, його варто оптимізувати.
+- Stimmt, ich speichere die Ergebnisse zwischen. | Правда, я кешуватиму результати.
+P Und bitte prüf die Lizenz der neuen Bibliothek. | І, будь ласка, перевір ліцензію нової бібліотеки.
+- Mache ich, bevor ich alles zusammenführe. | Зроблю, перш ніж усе злити.
+
+## ds4d_dream | Мрії і переконання | Жаль, мрії і переконання | 4 | S | wishes,persuasion,psychology
+- Wenn ich doch nur mehr Zeit hätte! | Якби ж то в мене було більше часу!
+- Ich wünschte, ich könnte fließend Deutsch sprechen. | Шкода, що я не можу вільно говорити німецькою.
+- Stell dir vor, wie viel Geld wir sparen könnten. | Уяви, скільки грошей ми могли б заощадити.
+- Das ist ein gutes Argument, aber es überzeugt mich nicht. | Це добрий аргумент, але він мене не переконує.
+- Unsere Gewohnheiten bestimmen einen großen Teil unseres Lebens. | Наші звички визначають велику частину нашого життя.
+## ds4d_city | Місто майбутнього | Інновації і місто | 4 | S | urban,innovation,media2
+- In der Stadt der Zukunft fahren weniger Autos. | У місті майбутнього їздить менше машин.
+- Viele Dächer werden begrünt. | Багато дахів озеленюють.
+- Die Idee ist neu, aber sie muss noch getestet werden. | Ідея нова, але її ще треба протестувати.
+- Das Video ging in den sozialen Medien viral. | Відео стало вірусним у соцмережах.
+## dd4d_conflict | Суперечка в команді | Суперечки і маркетинг | 4 | D | disputes,marketing,interview2
+P Ich finde die neue Werbekampagne zu aggressiv. | Я вважаю нову рекламну кампанію надто агресивною.
+- Da muss ich dir widersprechen, sie spricht junge Leute an. | Тут я мушу заперечити, вона приваблює молодь.
+P Mag sein, aber unsere Stammkunden sind älter. | Можливо, але наші постійні клієнти старші.
+- Dann machen wir zwei Versionen und vergleichen die Ergebnisse. | Тоді зробимо дві версії й порівняємо результати.
+P Gute Idee, darauf können wir uns einigen. | Добра ідея, на цьому ми можемо зійтися.
+## dd4d_test | Тести не проходять | Тести і бази даних | 4 | D | it_testing,it_db,ai_vision
+P Seit heute Morgen schlagen drei Tests fehl. | Від сьогоднішнього ранку три тести падають.
+- Liegt es an der Datenbank? | Це через базу даних?
+P Ja, die Tabelle hat eine neue Spalte bekommen. | Так, у таблицю додали новий стовпець.
+- Dann müssen wir die Migration und die Tests anpassen. | Тоді треба оновити міграцію і тести.
+P Ich kümmere mich um die Migration. | Я займуся міграцією.
+
+## ds4e_court | Суд і журналістика | Правосуддя і журналістика | 5 | S | justice,journalism,inversion
+- Der Zeuge hat vor Gericht die Wahrheit gesagt. | Свідок сказав у суді правду.
+- Kaum war das Urteil verkündet, begannen die Proteste. | Щойно оголосили вирок, почалися протести.
+- Die Journalistin hat monatelang recherchiert. | Журналістка місяцями збирала матеріал.
+- Ihre Quellen bleiben anonym. | Її джерела залишаються анонімними.
+## ds4e_flat | Квартира і клімат | Нерухомість і клімат | 5 | S | real_estate,climate,temperament
+- Die Immobilienpreise sind stark gestiegen. | Ціни на нерухомість сильно зросли.
+- Wir suchen eine Eigentumswohnung am Stadtrand. | Ми шукаємо власну квартиру на околиці міста.
+- Der Klimawandel macht die Sommer immer heißer. | Зміна клімату робить літо дедалі спекотнішим.
+- Mein Bruder ist ruhig, ich bin eher temperamentvoll. | Мій брат спокійний, а я радше запальний.
+## dd4e_trip | Рейс скасували | Проблеми в подорожі | 5 | D | travel_trouble,workplace,healthcare
+- Mein Flug wurde gestrichen. Was kann ich jetzt tun? | Мій рейс скасували. Що мені тепер робити?
+P Wir buchen Sie auf den nächsten Flug morgen früh um. | Ми переоформимо вас на наступний рейс завтра зранку.
+- Und wo soll ich heute übernachten? | А де мені сьогодні ночувати?
+P Sie bekommen einen Gutschein für ein Hotel am Flughafen. | Ви отримаєте ваучер на готель в аеропорту.
+- Gut, und ich möchte eine Entschädigung beantragen. | Добре, і я хочу подати заяву на компенсацію.
+## dd4e_api | Ліміт запитів | API, логи і пошук у документах | 5 | D | it_api,it_logs,ai_rag
+P Die API antwortet ständig mit Fehler 429. | API постійно відповідає помилкою 429.
+- Dann haben wir das Limit für Anfragen überschritten. | Тоді ми перевищили ліміт запитів.
+P Was machen wir jetzt? | Що нам тепер робити?
+- Wir senden die Anfragen langsamer und protokollieren jeden Versuch. | Будемо надсилати запити повільніше й записувати в лог кожну спробу.
+P Und der Chatbot findet trotzdem die richtigen Dokumente? | А чат-бот однаково знайде потрібні документи?
+- Ja, die Suche läuft lokal. | Так, пошук працює локально.
+
+## ds4f_move | Переїзд в іншу країну | Еміграція і споживання | 6 | S | immigration,consumerism,ageing
+- Vor drei Jahren bin ich nach Deutschland eingewandert. | Три роки тому я переїхав до Німеччини.
+- Am Anfang war die Bürokratie das Schwierigste. | Спочатку найважчою була бюрократія.
+- Inzwischen habe ich eine unbefristete Aufenthaltserlaubnis. | Тепер у мене є безстроковий дозвіл на проживання.
+- Ich kaufe weniger, aber dafür bessere Sachen. | Я купую менше, але кращі речі.
+## ds4f_film | Кіно й харчування | Кіно, харчування, шахрайство | 6 | S | filmmaking,nutrition,fraud
+- Der Film wurde in nur dreißig Tagen gedreht. | Фільм зняли лише за тридцять днів.
+- Was ich wirklich brauche, ist mehr Gemüse auf dem Teller. | Що мені справді потрібно, то це більше овочів на тарілці.
+- Vorsicht, diese E-Mail ist ein Betrugsversuch! | Обережно, цей лист — спроба шахрайства!
+- Klicken Sie niemals auf solche Links. | Ніколи не натискайте на такі посилання.
+## dd4f_invest | Інвестиції | Інвестиції і волонтерство | 6 | D | investing,volunteering,architecture
+P Legst du dein Geld eigentlich an? | А ти взагалі вкладаєш свої гроші?
+- Ja, ich spare jeden Monat in einen ETF. | Так, я щомісяця відкладаю в ETF.
+P Ist das nicht riskant? | Хіба це не ризиковано?
+- Langfristig ist das Risiko eher gering. | У довгостроковій перспективі ризик радше невеликий.
+P Ich spende lieber und helfe als Freiwilliger. | Я краще жертвую і допомагаю як волонтер.
+- Das ist auch eine gute Investition, nur anders. | Це теж добра інвестиція, тільки інша.
+## dd4f_container | Контейнер не стартує | Контейнери і донавчання | 6 | D | it_containers,ai_finetune,docs_rfc
+P Der Container startet nicht mehr. | Контейнер більше не запускається.
+- Was steht in der Fehlermeldung? | Що написано в повідомленні про помилку?
+P Der Port ist schon belegt. | Порт уже зайнятий.
+- Dann läuft wohl noch die alte Version. Stopp sie zuerst. | Тоді, мабуть, ще працює стара версія. Спершу зупини її.
+P Erledigt. Jetzt kann das Fine-Tuning weiterlaufen. | Готово. Тепер донавчання може продовжуватися.
+
+## ds4g_travel | Туризм і генетика | Туризм, наука, ціни | 7 | S | tourism,genetics,inflation
+- Die von uns gebuchte Reise wurde kurzfristig abgesagt. | Подорож, яку ми забронювали, скасували в останню мить.
+- Der Massentourismus belastet viele Städte. | Масовий туризм перевантажує багато міст.
+- Die Augenfarbe wird vererbt. | Колір очей передається у спадок.
+- Wegen der Inflation ist alles teurer geworden. | Через інфляцію все подорожчало.
+- Die Mieten steigen schneller als die Löhne. | Оренда зростає швидше, ніж зарплати.
+## ds4g_mind | Психічне здоров'я | Психічне здоров'я і соцмережі | 7 | S | mental_health,influencers,participles
+- Es ist keine Schwäche, sich Hilfe zu holen. | Звернутися по допомогу — не слабкість.
+- Ich habe einen Termin bei einer Psychotherapeutin. | У мене прийом у психотерапевтки.
+- Viele Influencer zeigen nur ein perfektes Leben. | Багато інфлюенсерів показують лише ідеальне життя.
+- Ich verbringe jetzt bewusst weniger Zeit am Handy. | Тепер я свідомо проводжу менше часу в телефоні.
+## dd4g_return | Права покупця | Повернення товару | 7 | D | consumer_rights,office_politics,football_fan
+- Die Kopfhörer sind nach einer Woche kaputtgegangen. | Навушники зламалися через тиждень.
+P Haben Sie den Kassenbon dabei? | У вас є з собою чек?
+- Ja, hier. Ich möchte mein Geld zurück. | Так, ось. Я хочу повернути гроші.
+P Wir können sie reparieren oder umtauschen. | Ми можемо їх відремонтувати або обміняти.
+- Dann nehme ich bitte ein neues Paar. | Тоді я візьму нову пару, будь ласка.
+## dd4g_build | Збірка впала | Конвеєр збірки і доступність | 7 | D | it_pipeline,it_accessibility,ai_speech
+P Die Pipeline ist schon wieder rot. | Конвеєр знову червоний.
+- Welcher Schritt schlägt fehl? | Який крок падає?
+P Der Test für die Barrierefreiheit. Ein Button hat keine Beschriftung. | Тест доступності. У кнопки немає підпису.
+- Stimmt, Screenreader können ihn nicht vorlesen. | Справді, програми зчитування екрана не можуть його озвучити.
+P Ich füge die Beschriftung hinzu und starte den Build neu. | Я додам підпис і перезапущу збірку.
+
+## ds4h_try | Що я намагаюся | Дієслово + zu і пригоди | 8 | S | verb_patterns,adventure,dating
+- Ich habe beschlossen, mehr Sport zu treiben. | Я вирішив більше займатися спортом.
+- Es scheint zu regnen. | Здається, іде дощ.
+- Statt zu warten, sind wir losgefahren. | Замість того щоб чекати, ми вирушили.
+- Letzten Sommer bin ich zum ersten Mal Fallschirm gesprungen. | Минулого літа я вперше стрибнув з парашутом.
+- Beim ersten Date war ich ziemlich nervös. | На першому побаченні я дуже нервував.
+## ds4h_school | Освіта і суспільство | Освітня система і соціальні проблеми | 8 | S | schooling,social_issues,local_council
+- In Deutschland gehen Kinder mit sechs Jahren in die Grundschule. | У Німеччині діти йдуть до початкової школи в шість років.
+- Nach der vierten Klasse wählt man eine weiterführende Schule. | Після четвертого класу обирають наступну школу.
+- Die Armut in großen Städten nimmt zu. | Бідність у великих містах зростає.
+- Der Stadtrat hat einen neuen Spielplatz genehmigt. | Міська рада погодила новий дитячий майданчик.
+## dd4h_112 | Виклик швидкої | Невідкладна допомога | 8 | D | emergency_care,pet_care2,expressions
+P Notruf, wo ist der Notfallort? | Служба порятунку, де сталася подія?
+- In der Bahnhofstraße zwölf. Ein Mann ist plötzlich umgefallen. | На Банхофштрасе, дванадцять. Чоловік раптово впав.
+P Atmet er noch? | Він ще дихає?
+- Ja, aber er reagiert nicht. | Так, але не реагує.
+P Bringen Sie ihn in die stabile Seitenlage. Der Rettungswagen ist unterwegs. | Покладіть його в стабільне бокове положення. Швидка вже їде.
+## dd4h_pay | Оплата не проходить | Платежі і служба підтримки | 8 | D | it_checkout,customer_service,it_scaling
+- Hallo, meine Zahlung im Onlineshop wird immer abgelehnt. | Добрий день, мій платіж в інтернет-магазині постійно відхиляють.
+P Welche Zahlungsart verwenden Sie? | Яким способом оплати ви користуєтеся?
+- Meine Kreditkarte. Die Bank sagt, alles ist in Ordnung. | Кредитною карткою. Банк каже, що все гаразд.
+P Wir hatten heute zu viele Anfragen. Bitte versuchen Sie es in zehn Minuten erneut. | У нас сьогодні було забагато запитів. Спробуйте, будь ласка, ще раз за десять хвилин.
+- Gut, danke für die Auskunft. | Добре, дякую за інформацію.
+
+## ds4i_saying | Прислів'я і мова | Прислів'я і книжні сполучники | 9 | S | proverbs,formal_linkers,spoken_grammar
+- Übung macht den Meister. | Повторення — мати навчання.
+- Morgenstund hat Gold im Mund. | Хто рано встає, тому Бог дає.
+- Sofern Sie einverstanden sind, beginnen wir morgen. | Якщо ви згодні, почнемо завтра.
+- Den Film, den hab ich schon gesehen. | Цей фільм, я його вже бачив.
+## ds4i_party | Свято і фото | Свята, фото, енергія вдома | 9 | S | celebrations,photography2,home_energy
+- Zu meinem Geburtstag lade ich alle Freunde ein. | На свій день народження я запрошую всіх друзів.
+- Auf dem Foto ist der Hintergrund unscharf. | На фото фон розмитий.
+- Wir haben Solarzellen auf dem Dach installiert. | Ми встановили сонячні панелі на даху.
+- Seitdem ist unsere Stromrechnung viel niedriger. | Відтоді наш рахунок за світло набагато менший.
+## dd4i_bank | Іпотека | Кредит на квартиру | 9 | D | mortgage,road_rules,disasters2
+- Wir möchten eine Wohnung kaufen und brauchen einen Kredit. | Ми хочемо купити квартиру, і нам потрібен кредит.
+P Wie viel Eigenkapital haben Sie? | Скільки у вас власних коштів?
+- Ungefähr zwanzig Prozent des Kaufpreises. | Приблизно двадцять відсотків від ціни.
+P Gut. Der Zinssatz ist zehn Jahre lang fest. | Добре. Відсоткова ставка фіксована на десять років.
+- Und wie hoch wäre die monatliche Rate? | А який був би щомісячний платіж?
+P Etwa tausend Euro. Ich rechne es Ihnen genau aus. | Приблизно тисяча євро. Я точно вам розрахую.
+## dd4i_login | Не можу увійти | Вхід, пошта, прапорці | 9 | D | it_login,it_mail,docs_flags
+- Ich kann mich nicht mehr anmelden. | Я більше не можу увійти.
+P Haben Sie die Zwei-Faktor-Authentifizierung aktiviert? | Ви ввімкнули двофакторну автентифікацію?
+- Ja, aber ich habe ein neues Handy. | Так, але в мене новий телефон.
+P Dann nutzen Sie bitte einen Ihrer Wiederherstellungscodes. | Тоді, будь ласка, скористайтеся одним із кодів відновлення.
+- Ah, die habe ich ausgedruckt. Moment! | А, я їх роздрукував. Хвилинку!
+
+## ds4j_never | Ніколи раніше | Сильне заперечення і дієти | 10 | S | negative_inversion,diets,cooking_skills
+- Nie zuvor habe ich so etwas Schönes gesehen. | Ніколи раніше я не бачив нічого такого гарного.
+- Auf keinen Fall gebe ich jetzt auf. | У жодному разі я зараз не здамся.
+- Seit einem Jahr ernähre ich mich vegan. | Уже рік я харчуюся веганською їжею.
+- Die Zwiebeln werden zuerst glasig gedünstet. | Цибулю спершу тушкують до прозорості.
+## ds4j_start | Стартап | Стартапи і пошук роботи | 10 | S | startups,recruitment,gap_year
+- Wir haben unser Start-up vor zwei Jahren gegründet. | Ми заснували наш стартап два роки тому.
+- Ein Investor hat uns eine Million Euro gegeben. | Інвестор дав нам мільйон євро.
+- Jetzt suchen wir drei neue Entwickler. | Тепер ми шукаємо трьох нових розробників.
+- Nach dem Abitur habe ich ein Jahr im Ausland verbracht. | Після школи я провів рік за кордоном.
+## dd4j_water | Прорвало трубу | Аварія вдома | 10 | D | home_emergency,legal_papers,airport_rules
+- Hilfe, in der Küche steht alles unter Wasser! | Допоможіть, у кухні все залито водою!
+P Drehen Sie sofort den Haupthahn zu. | Негайно перекрийте головний кран.
+- Erledigt. Und was mache ich jetzt? | Готово. А що мені тепер робити?
+P Ich schicke Ihnen einen Installateur. Machen Sie Fotos für die Versicherung. | Я пришлю вам сантехніка. Зробіть фото для страхової.
+- Danke, ich mache das sofort. | Дякую, я зроблю це негайно.
+## dd4j_fake | Це дипфейк? | Дипфейки і відкритий код | 10 | D | ai_media,ai_safety,it_opensource
+P Hast du das Video vom Bürgermeister gesehen? | Ти бачив відео з мером?
+- Ja, aber ich glaube, das ist ein Deepfake. | Так, але я думаю, що це дипфейк.
+P Woran erkennst du das? | Як ти це розпізнав?
+- Die Lippen passen nicht zum Ton, und das Licht wirkt seltsam. | Губи не збігаються зі звуком, а світло виглядає дивно.
+P Stimmt. Es gibt ein Open-Source-Tool, das so etwas prüft. | Правда. Є інструмент з відкритим кодом, який таке перевіряє.
+
+## ds4k_guess | Мабуть, так було | Здогадки про минуле і мови | 11 | S | deduction,languages,accents
+- Er muss den Termin vergessen haben. | Він, мабуть, забув про зустріч.
+- Sie kann das nicht allein geschafft haben. | Вона не могла впоратися з цим сама.
+- Ich lerne jeden Tag zwanzig Minuten Deutsch. | Я щодня вчу німецьку двадцять хвилин.
+- In Bayern klingt der Dialekt ganz anders. | У Баварії діалект звучить зовсім інакше.
+## ds4k_eco | Екологічні подорожі | Подорожі і природа | 11 | S | green_travel,conservation,wellness
+- Wir fahren lieber mit dem Zug als mit dem Flugzeug. | Ми краще їдемо потягом, ніж летимо літаком.
+- In diesem Naturschutzgebiet darf man nicht campen. | У цьому заповіднику не можна ставити намет.
+- Viele Tierarten sind vom Aussterben bedroht. | Багатьом видам тварин загрожує вимирання.
+- Am Wochenende gönne ich mir einen Tag in der Sauna. | На вихідних я дозволяю собі день у сауні.
+## dd4k_mould | Пліснява в квартирі | Оренда і вологість | 11 | D | damp,tenancy,complaints2
+- Im Schlafzimmer ist Schimmel an der Wand. | У спальні на стіні пліснява.
+P Lüften Sie denn regelmäßig? | А ви регулярно провітрюєте?
+- Ja, dreimal am Tag. Das Problem ist die alte Fassade. | Так, тричі на день. Проблема в старому фасаді.
+P Gut, ich schicke nächste Woche einen Gutachter. | Добре, наступного тижня я пришлю експерта.
+- Bitte bestätigen Sie das schriftlich. | Будь ласка, підтвердьте це письмово.
+## dd4k_memory | Програма їсть пам'ять | Пам'ять програми і налаштування моделі | 11 | D | it_memory,ai_params,it_ui
+P Die App braucht nach einer Stunde zwei Gigabyte Speicher. | Через годину застосунок займає два гігабайти пам'яті.
+- Das klingt nach einem Speicherleck. | Схоже на витік пам'яті.
+P Und das Modell antwortet auch immer kreativer. | І модель теж відповідає дедалі вигадливіше.
+- Dann senk die Temperatur auf null Komma zwei. | Тоді знизь температуру до нуля цілих двох десятих.
+P Okay, ich teste beides heute Nachmittag. | Гаразд, я перевірю обидва сьогодні після обіду.
+
+## ds4l_rights | Свободи і весілля | Громадянські свободи і весілля | 12 | S | civil_liberties,wedding_plan,purpose
+- Die Meinungsfreiheit ist im Grundgesetz geschützt. | Свобода слова захищена Основним законом.
+- Wir heiraten im Mai auf dem Standesamt. | Ми одружуємося в травні в РАЦСі.
+- Damit nichts schiefgeht, planen wir alles früh. | Щоб нічого не пішло не так, ми плануємо все заздалегідь.
+- Die Gästeliste ist schon viel zu lang. | Список гостей уже задовгий.
+## ds4l_baby | Малюк | Вагітність і догляд за немовлям | 12 | S | pregnancy,baby_care,city_transport
+- Der Geburtstermin ist Anfang März. | Термін пологів на початку березня.
+- Meine Hebamme kommt einmal pro Woche. | Моя акушерка приходить раз на тиждень.
+- Mit dem Kinderwagen ist der Bus manchmal schwierig. | З дитячим візком в автобусі іноді важко.
+- Nach der Geburt nehme ich ein Jahr Elternzeit. | Після пологів я візьму рік декретної відпустки.
+## dd4l_space | Космос | Астрономія і космос | 12 | D | astronomy,space_exploration,team_events
+P Heute Nacht kann man einen Kometen sehen. | Сьогодні вночі можна побачити комету.
+- Wirklich? Brauche ich dafür ein Teleskop? | Справді? Мені для цього потрібен телескоп?
+P Nein, ein Fernglas reicht. | Ні, вистачить бінокля.
+- Toll! Ich nehme meine Kinder mit. | Чудово! Я візьму з собою дітей.
+P Und nächste Woche fliegt eine neue Raumsonde zum Mars. | А наступного тижня до Марса летить новий космічний зонд.
+## dd4l_sprint | Ретроспектива | Agile і приватність даних | 12 | D | agile,it_privacy,it_charts
+P Was lief in diesem Sprint gut? | Що пішло добре в цьому спринті?
+- Wir haben alle User Storys geschafft. | Ми виконали всі користувацькі історії.
+P Und was können wir verbessern? | А що можемо покращити?
+- Die Daten der Nutzer sollten wir früher anonymisieren. | Дані користувачів слід анонімізувати раніше.
+P Gut, das kommt ins Backlog. | Добре, це піде в беклог.
+
+## ds4m_market | Біржа і криптовалюти | Біржа і торгівля | 13 | S | markets,crypto,world_trade
+- Der Aktienkurs ist heute um fünf Prozent gefallen. | Курс акцій сьогодні впав на п'ять відсотків.
+- Wie dem auch sei, ich verkaufe meine Aktien nicht. | Хай там як, я не продаю свої акції.
+- Kryptowährungen sind mir zu riskant. | Криптовалюти для мене надто ризиковані.
+- Die neuen Strafzölle treffen vor allem kleine Firmen. | Нові мита б'ють передусім по малих фірмах.
+## ds4m_life | Важливі події | Важливі події і втрата | 13 | S | milestones,grief,life_phrases
+- Letztes Jahr habe ich mein Elternhaus verlassen. | Минулого року я покинув батьківський дім.
+- Bald feiern wir den runden Geburtstag meiner Mutter. | Скоро ми святкуємо ювілей моєї мами.
+- Mein herzliches Beileid. | Мої щирі співчуття.
+- So ist das Leben, man muss das Beste daraus machen. | Таке життя, треба брати з нього найкраще.
+## dd4m_thesis | Курсова робота | Академічне письмо і сон | 13 | D | academic,writing_tools,sleep2
+P Wie läuft deine Hausarbeit? | Як просувається твоя курсова?
+- Ehrlich gesagt schlecht. Ich leide unter Schlafmangel. | Чесно кажучи, погано. Я страждаю від недосипання.
+P Hast du schon eine Forschungsfrage? | У тебе вже є дослідницьке питання?
+- Ja, aber mir fehlen noch Quellen. | Так, але мені ще бракує джерел.
+P Geh früher ins Bett, dann schreibst du morgen besser. | Лягай спати раніше, тоді завтра писатимеш краще.
+## dd4m_cost | Скільки коштує ШІ | Швидкість і ціна ШІ | 13 | D | ai_costs,ai_memory,docs_sla
+P Unsere Kosten für die KI haben sich verdoppelt. | Наші витрати на ШІ подвоїлися.
+- Woran liegt das? | Через що це?
+P Der Chatbot speichert den ganzen Gesprächsverlauf und schickt ihn jedes Mal mit. | Чат-бот зберігає всю історію розмови й щоразу надсилає її.
+- Dann fassen wir alte Nachrichten zusammen. | Тоді підсумовуватимемо старі повідомлення.
+P Gute Idee, das spart viele Token. | Добра ідея, це заощадить багато токенів.
+
+## ds4n_talk | Виступ | Публічні виступи і прийоми промовця | 14 | S | public_speaking,speech_tricks,contrast_linkers
+- Vor dem Vortrag mache ich immer eine Generalprobe. | Перед доповіддю я завжди роблю генеральну репетицію.
+- Ich versuche, frei zu sprechen. | Я намагаюся говорити без папірця.
+- Im Gegensatz zu früher bin ich kaum noch nervös. | На відміну від минулого, я майже не нервую.
+- Eine kurze Anekdote macht den Anfang leichter. | Короткий анекдот полегшує початок.
+## ds4n_green | Енергетичний перехід | Енергія і відходи | 14 | S | energy_transition,waste,green_policy
+- Die Windkraft liefert immer mehr Strom. | Вітрова енергія дає дедалі більше електрики.
+- Das Stromnetz muss schneller ausgebaut werden. | Електромережу треба розбудовувати швидше.
+- Den Biomüll bringen wir in die braune Tonne. | Органічні відходи ми виносимо в коричневий контейнер.
+- Für Flaschen bekommt man Pfand zurück. | За пляшки повертають заставу.
+## dd4n_balance | Робота і життя | Баланс роботи й життя | 14 | D | work_life,friendship_idioms,work_idioms2
+P Du arbeitest schon wieder am Wochenende? | Ти знову працюєш на вихідних?
+- Ja, ich muss ständig erreichbar sein. | Так, я мушу бути постійно на зв'язку.
+P Das ist doch keine Work-Life-Balance! | Це ж ніякий баланс між роботою і життям!
+- Du hast recht. Ich frage nach Gleitzeit. | Ти маєш рацію. Я попрошу гнучкий графік.
+P Und mach mal eine Auszeit, wir zwei gehen wandern. | І зроби перерву, ми з тобою підемо в похід.
+## dd4n_attack | Програма-вимагач | Кіберзагрози і захист | 14 | D | cyber_threats,it_security2,it_mobile2
+P Auf einem Laptop erscheint eine Lösegeldforderung. | На одному ноутбуці з'явилася вимога викупу.
+- Sofort vom Netzwerk trennen! | Негайно від'єднай від мережі!
+P Schon passiert. Haben wir ein Backup? | Уже зроблено. У нас є резервна копія?
+- Ja, von heute Nacht. Wir zahlen auf keinen Fall. | Так, з минулої ночі. Ми в жодному разі не платимо.
+P Ich informiere das Team und prüfe die anderen Geräte. | Я повідомлю команду і перевірю інші пристрої.
+
+## ds4o_mood | Настрій | Ідіоми про настрій і цілі | 15 | S | mood_idioms,life_goals,inner_critic
+- Heute bin ich mit dem falschen Fuß aufgestanden. | Сьогодні я встав не з тієї ноги.
+- Seit der Hochzeit ist sie im siebten Himmel. | Після весілля вона на сьомому небі.
+- Mein Traumberuf war schon immer Pilot. | Моєю омріяною професією завжди був пілот.
+- Mein innerer Kritiker sagt, dass ich nicht gut genug bin. | Мій внутрішній критик каже, що я недостатньо добрий.
+## ds4o_budget | Сімейний бюджет | Бюджет і борги | 15 | S | household_money,debt,divorce
+- Jeden Monat schreiben wir alle Ausgaben auf. | Щомісяця ми записуємо всі витрати.
+- Die Fixkosten sind fast die Hälfte unseres Einkommens. | Постійні витрати становлять майже половину нашого доходу.
+- Für Notfälle haben wir einen Notgroschen. | На крайній випадок у нас є заначка.
+- Bei Schulden hilft eine Schuldnerberatung. | Із боргами допомагає консультація для боржників.
+## dd4o_parcel | Де посилка? | Доставка і знижки | 15 | D | delivery,online_shopping2,communication
+- Mein Paket sollte gestern ankommen. | Моя посилка мала прийти вчора.
+P Laut Lieferstatus gab es einen Zustellversuch. | Згідно зі статусом доставки, була спроба вручення.
+- Aber ich war den ganzen Tag zu Hause! | Але я був удома весь день!
+P Das Paket liegt jetzt in der Abholstation. | Посилка зараз у пункті видачі.
+- Na gut, dann hole ich es heute Abend ab. | Ну добре, тоді заберу її сьогодні ввечері.
+## dd4o_gym | Травма в спортзалі | Спортзал і травми | 15 | D | gym2,sports_injury,it_deploy2
+P Was ist mit deinem Knie passiert? | Що сталося з твоїм коліном?
+- Ich habe mich beim Krafttraining verletzt. | Я травмувався на силовому тренуванні.
+P Hast du dich vorher nicht aufgewärmt? | Ти не розігрівся перед цим?
+- Nein, das war mein Fehler. Jetzt habe ich eine Zerrung. | Ні, це моя помилка. Тепер у мене розтягнення.
+P Dann gute Besserung! Mach lieber ein paar Wochen Pause. | Тоді одужуй! Краще зроби кілька тижнів перерви.
+
+## ds4p_press | Вибори | Вибори і парламент | 16 | S | elections,parliament,press
+- Die Wahlbeteiligung war dieses Mal sehr hoch. | Явка на виборах цього разу була дуже високою.
+- Laut Hochrechnung liegt die Partei vorne. | Згідно з прогнозом, партія попереду.
+- Das Gesetz wird morgen im Bundestag beraten. | Закон завтра обговорюватимуть у Бундестазі.
+- Der Pressesprecher hat eine Stellungnahme veröffentlicht. | Речник оприлюднив заяву.
+## ds4p_art | Мистецтво | Театр, живопис і аукціони | 16 | S | performing_arts,visual_art,auctions
+- Gestern waren wir in der Oper. | Учора ми були в опері.
+- Das Bühnenbild war beeindruckend. | Сценографія була вражаючою.
+- Das Ölgemälde wurde für zwei Millionen versteigert. | Картину олією продали з аукціону за два мільйони.
+- Mein Opa sammelt alte Briefmarken. | Мій дідусь збирає старі поштові марки.
+## dd4p_job | Новий договір | Види зайнятості | 16 | D | work_contracts,diplomacy,archaeology
+P Ist dein neuer Vertrag befristet? | Твій новий договір строковий?
+- Ja, zunächst auf ein Jahr. | Так, спершу на рік.
+P Und danach? | А потім?
+- Wenn alles gut läuft, bekomme ich eine Festanstellung. | Якщо все піде добре, мене візьмуть на постійну роботу.
+P Drück dir die Daumen! | Тримаю за тебе кулаки!
+## dd4p_ux | Користувачі губляться | UX і аналітика | 16 | D | it_ux,it_analytics,ai_attacks
+P Die Absprungrate auf der Startseite ist sehr hoch. | Показник відмов на головній сторінці дуже високий.
+- Vielleicht ist die Nutzerführung zu kompliziert. | Можливо, навігація для користувачів надто складна.
+P Wir sollten einen Nutzertest machen. | Нам варто провести тест із користувачами.
+- Ja, mit fünf Personen und einem einfachen Wireframe. | Так, із п'ятьма людьми і простим макетом.
+P Gut, ich lade die Teilnehmer für Donnerstag ein. | Добре, я запрошу учасників на четвер.
+
+## ds4q_road | Подорож автом | Подорож автом і велоспорт | 17 | S | road_trip2,cycling,binomials
+- Für die Autobahn in Österreich braucht man eine Vignette. | Для автобану в Австрії потрібна віньєтка.
+- Nach und nach haben wir das ganze Land gesehen. | Поступово ми побачили всю країну.
+- Am Wochenende machen wir eine Radtour an der Donau. | На вихідних ми їдемо у велопоїздку вздовж Дунаю.
+- Ohne Fahrradhelm fahre ich nie los. | Без велошолома я ніколи не вирушаю.
+## ds4q_doctor | Обстеження | Медичні обстеження і дрес-код | 17 | S | medical_tests,dress_codes,fashion_industry
+- Zur Blutabnahme muss ich nüchtern kommen. | На забір крові я маю прийти натщесерце.
+- Der Befund ist zum Glück unauffällig. | Результат, на щастя, без відхилень.
+- Für die Feier gilt sportlich-elegant. | На святі дрес-код — спортивно-елегантний.
+- Eine Krawatte ist nicht nötig. | Краватка не потрібна.
+## dd4q_breakdown | Поломка на трасі | Проблеми з авто | 17 | D | car_trouble,sales_events,virtual_reality
+- Hallo, ich habe eine Panne auf der A7. | Добрий день, у мене поломка на трасі A7.
+P Was genau ist passiert? | Що саме сталося?
+- Die Warnleuchte ist an und der Motor geht aus. | Горить індикатор, і двигун глухне.
+P Bleiben Sie hinter der Leitplanke. Der Abschleppdienst kommt in einer Stunde. | Залишайтеся за огорожею. Евакуатор приїде за годину.
+- Danke, ich warte hier. | Дякую, я чекатиму тут.
+## dd4q_local | ШІ на телефоні | ШІ на пристрої і залізо | 17 | D | ai_edge,it_gpu,docs_help
+P Kann das Modell auch ohne Internet laufen? | Чи може модель працювати без інтернету?
+- Ja, ein kleines Modell läuft lokal auf dem Handy. | Так, маленька модель працює локально на телефоні.
+P Und die Daten bleiben auf dem Gerät? | А дані залишаються на пристрої?
+- Genau, nichts geht an einen Server. | Саме так, нічого не йде на сервер.
+P Wie hoch ist der Stromverbrauch? | Яке споживання енергії?
+- Etwas höher, aber für kurze Fragen ist das okay. | Трохи вище, але для коротких запитань це нормально.
+
+## ds4r_money | Гроші | Ідіоми про гроші і причина | 18 | S | money_idioms,money_people,cause_linkers
+- Er hat Geld wie Heu. | У нього грошей кури не клюють.
+- Am Monatsende bin ich oft knapp bei Kasse. | У кінці місяця мені часто бракує грошей.
+- Aufgrund der hohen Preise kaufen wir weniger. | Через високі ціни ми купуємо менше.
+- Daher dreht meine Oma jeden Cent zweimal um. | Тому моя бабуся рахує кожну копійку.
+## ds4r_home | Розумний дім | Опалення і розумний дім | 18 | S | heating,smart_home,gardening2
+- Wir haben eine Fußbodenheizung. | У нас тепла підлога.
+- Das intelligente Thermostat senkt nachts die Temperatur. | Розумний термостат уночі знижує температуру.
+- Ich steuere das Licht mit meinem Handy. | Я керую світлом зі свого телефону.
+- Im Hochbeet wachsen Tomaten und Kräuter. | На піднятій грядці ростуть помідори і зелень.
+## dd4r_allotment | Город за містом | Город і алергія | 18 | D | allotment,allergies2,neighbourhood
+P Wir haben endlich einen Schrebergarten bekommen! | Ми нарешті отримали дачну ділянку!
+- Glückwunsch! Gibt es dort eine Laube? | Вітаю! Там є альтанка?
+P Ja, und Platz für drei Beete. | Так, і місце для трьох грядок.
+- Aber du hast doch Heuschnupfen. | Але ж у тебе сінна гарячка.
+P Stimmt, ich nehme einfach ein Antihistaminikum. | Правда, я просто прийму антигістамінний препарат.
+## dd4r_eval | Оцінка моделі | Оцінювання ШІ | 18 | D | ai_eval2,ai_internals,online_learning
+P Welches Modell ist besser für unsere Kunden? | Яка модель краща для наших клієнтів?
+- Laut Rangliste das große, aber das ist nicht alles. | Згідно з рейтингом — велика, але це не все.
+P Was meinst du? | Що ти маєш на увазі?
+- Wir sollten eine Stichprobenprüfung mit echten Fragen machen. | Нам варто зробити вибіркову перевірку на справжніх запитаннях.
+P Gut, dann vergleichen wir beide mit hundert Beispielen. | Добре, тоді порівняємо обидві на сотні прикладів.
