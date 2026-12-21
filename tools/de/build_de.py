@@ -208,7 +208,111 @@ def build_phrases():
           f"{sum(len(t['lines']) for t in talks)} реплік")
 
 
+SOUNDS_OUT = ROOT / 'lib' / 'src' / 'de' / 'de_sounds.dart'
+
+
+def build_sounds():
+    """content/sounds.txt → de_sounds.dart (тренажер звуків: мінімальні пари)."""
+    cs = []
+    for n, raw in enumerate((CONTENT / 'sounds.txt').read_text(encoding='utf-8').splitlines(), 1):
+        line = raw.strip()
+        if not line or (line.startswith('#') and not line.startswith('##')):
+            continue
+        if line.startswith('## '):
+            cid, title = [x.strip() for x in line[3:].split('|')]
+            cs.append(dict(id=cid, title=title, pairs=[]))
+            continue
+        cols = [x.strip() for x in line.split('|')]
+        c = cs[-1]
+        if cols[0] in ('A', 'B') and len(cols) == 4:
+            c[cols[0]] = cols[1:]
+        elif cols[0] == 'T' and len(cols) == 2:
+            c['tip'] = cols[1]
+        elif len(cols) == 4:
+            c['pairs'].append(cols)
+        else:
+            sys.exit(f'sounds.txt:{n}: поганий рядок')
+    out = ['// ЗГЕНЕРОВАНО tools/de/build_de.py з tools/de/content/sounds.txt — не редагуй вручну.',
+           '/// Тренажер звуків Vymova DE: мінімальні пари.', 'library;', '',
+           "import '../sounds.dart';", '', 'const deSoundContrasts = <SoundContrast>[']
+    ipa = {}
+    for c in cs:
+        side = lambda k: f"SoundSide({dart_str(c[k][0])}, {dart_str(c[k][1])}, {dart_str(c[k][2])})"
+        out.append(f"  SoundContrast(id: {dart_str(c['id'])}, title: {dart_str(c['title'])},"
+                   f" a: {side('A')}, b: {side('B')}, tip: {dart_str(c['tip'])}, pairs: [")
+        for a, au, b, bu in c['pairs']:
+            out.append(f"    MinPair({dart_str(a)}, {dart_str(au)}, {dart_str(b)}, {dart_str(bu)}),")
+            for w in (a, b):
+                ipa[w.lower()] = ipa_word(w)
+        out.append('  ]),')
+    out += ['];', '', '/// Транскрипція слів тренажера (без косих рисок).', 'const deMinPairIpa = <String, String>{']
+    out += [f"  {dart_str(w)}: {dart_str(i.strip('/'))}," for w, i in sorted(ipa.items())]
+    out += ['};', '']
+    SOUNDS_OUT.write_text('\n'.join(out), encoding='utf-8')
+    print(f'{SOUNDS_OUT.relative_to(ROOT)}: {len(cs)} звуків, {sum(len(c["pairs"]) for c in cs)} пар')
+
+
+READING_OUT = ROOT / 'lib' / 'src' / 'de' / 'de_reading.dart'
+
+
+def build_reading():
+    """content/reading.txt + glossary.txt → de_reading.dart (тексти й словничок)."""
+    texts = []
+    for n, raw in enumerate((CONTENT / 'reading.txt').read_text(encoding='utf-8').splitlines(), 1):
+        line = raw.strip()
+        if not line or (line.startswith('#') and not line.startswith('##')):
+            continue
+        cols = [x.strip() for x in line[2:].split('|')]
+        if line.startswith('## '):
+            tid, level, title, title_uk, kind = cols
+            texts.append(dict(id=tid, level=level, title=title, title_uk=title_uk, kind=kind, lines=[], quiz=[]))
+        elif line.startswith('- ') and len(cols) == 2:
+            texts[-1]['lines'].append(cols)
+        elif line.startswith('? ') and len(cols) == 3:
+            opts = [o.strip() for o in cols[1].split(';')]
+            texts[-1]['quiz'].append((cols[0], opts, int(cols[2])))
+        else:
+            sys.exit(f'reading.txt:{n}: поганий рядок')
+    out = ['// ЗГЕНЕРОВАНО tools/de/build_de.py з tools/de/content/reading.txt і glossary.txt — не редагуй вручну.',
+           '/// Тексти для читання й словничок Vymova DE.', 'library;', '',
+           "import '../reading.dart';", '', 'const deReadTexts = <ReadText>[']
+    for ti, t in enumerate(texts):
+        out.append(f"  ReadText(id: {dart_str(t['id'])}, level: '{t['level']}', title: {dart_str(t['title'])},"
+                   f" titleUk: {dart_str(t['title_uk'])}, kind: {dart_str(t['kind'])}, lines: [")
+        for i, (de, uk) in enumerate(t['lines'], 1):
+            out.append(f"    ReadLine({dart_str(t['id'] + '_' + str(i))}, {dart_str(de)}, {dart_str(uk)}),")
+        out.append('  ], quiz: [')
+        for qi, (q, opts, ans) in enumerate(t['quiz']):
+            # Правильну відповідь у файлі пишемо будь-де, а тут ставимо на різні місця.
+            right = opts[ans]
+            rest = [o for i, o in enumerate(opts) if i != ans]
+            pos = (ti + qi * 2) % len(opts)
+            opts = rest[:pos] + [right] + rest[pos:]
+            os_ = ', '.join(dart_str(o) for o in opts)
+            out.append(f"    ReadQuiz({dart_str(q)}, [{os_}], {pos}),")
+        out.append('  ]),')
+    out += ['];', '', '/// Словничок читання: форми слів, яких нема серед слів застосунку.',
+            'const deReadingGlossary = <Gloss>[']
+    gl = CONTENT / 'glossary.txt'
+    seen = set()
+    for n, raw in enumerate(gl.read_text(encoding='utf-8').splitlines() if gl.exists() else [], 1):
+        line = raw.strip()
+        if not line or line.startswith('#'):
+            continue
+        cols = [x.strip() for x in line.split('|')]
+        if len(cols) != 2 or cols[0].lower() in seen:
+            sys.exit(f'glossary.txt:{n}: поганий рядок або повтор')
+        seen.add(cols[0].lower())
+        out.append(f"  Gloss({dart_str(cols[0])}, {dart_str(ipa_word(cols[0]).strip('/'))}, {dart_str(cols[1])}),")
+    out += ['];', '']
+    READING_OUT.write_text('\n'.join(out), encoding='utf-8')
+    print(f'{READING_OUT.relative_to(ROOT)}: {len(texts)} текстів, {sum(len(t["lines"]) for t in texts)} речень, '
+          f'{len(seen)} слів словничка')
+
+
 if __name__ == '__main__':
     main()
     build_letters()
     build_phrases()
+    build_sounds()
+    build_reading()

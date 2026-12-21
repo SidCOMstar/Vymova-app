@@ -7,15 +7,18 @@ import 'audio.dart';
 import 'lesson.dart' show RoundButton;
 import 'pron_score.dart';
 import 'progress.dart';
+import 'edition.dart';
 import 'sounds.dart';
 import 'study_time.dart';
 
 /// Порада, яка з'являється на екранах тренажера: оцінка вимови
 /// залежить від того, як тримати телефон і коли почати говорити.
-const micTip =
-    'Тримай телефон 20–30 см від рота і почни говорити, коли '
-    'з\'явиться червоне «Говори!». Розпізнавач американський, тож '
-    'британські голосні він інколи чує інакше.';
+const micTip = isDe
+    ? 'Тримай телефон 20–30 см від рота і почни говорити, коли '
+          'з\'явиться червоне «Говори!». Кажи слово чітко, як диктор.'
+    : 'Тримай телефон 20–30 см від рота і почни говорити, коли '
+          'з\'явиться червоне «Говори!». Розпізнавач американський, тож '
+          'британські голосні він інколи чує інакше.';
 
 Color _scoreColor(BuildContext context, int s) => s >= 85
     ? Colors.green.shade700
@@ -54,8 +57,12 @@ class _SoundListScreenState extends State<SoundListScreen> {
         padding: const EdgeInsets.all(12),
         children: [
           Text(
-            'Пари слів, що різняться одним звуком: ship і sheep, '
-            'west і vest. Спершу вчися чути різницю, потім вимовляти її.',
+            isDe
+                ? 'Пари слів, що різняться одним звуком: schon і schön, '
+                      'Kirche і Kirsche. Спершу вчися чути різницю, потім '
+                      'вимовляти її.'
+                : 'Пари слів, що різняться одним звуком: ship і sheep, '
+                      'west і vest. Спершу вчися чути різницю, потім вимовляти її.',
             style: theme.textTheme.bodyLarge,
           ),
           const SizedBox(height: 12),

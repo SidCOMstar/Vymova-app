@@ -5,6 +5,9 @@
 /// Озвучка: assets/audio/m_<слово>.ogg (make_audio.py читає MinPair звідси).
 library;
 
+import 'de/de_sounds.dart';
+import 'edition.dart';
+
 /// Пара слів: [a] має перший звук контрасту, [b] другий.
 class MinPair {
   const MinPair(this.a, this.aUk, this.b, this.bUk);
@@ -50,9 +53,14 @@ class SoundContrast {
 }
 
 /// Звідки грати слово пари.
-String minPairAsset(String word) => 'assets/audio/m_${word.toLowerCase()}.ogg';
+String minPairAsset(String word) =>
+    'assets/audio/m_${isDe ? fileKey(word) : word.toLowerCase()}.ogg';
 
-const soundContrasts = <SoundContrast>[
+/// Звуки тренажера поточного видання.
+List<SoundContrast> get soundContrasts =>
+    isDe ? deSoundContrasts : _enSoundContrasts;
+
+const _enSoundContrasts = <SoundContrast>[
   SoundContrast(
     id: 'i_long',
     title: 'Довге [iː] і коротке [ɪ]',
@@ -334,8 +342,11 @@ Set<String> get minPairWords => {
     for (final p in c.pairs) ...[p.a, p.b],
 };
 
+/// Транскрипція слів тренажера поточного видання (без косих рисок).
+Map<String, String> get minPairIpa => isDe ? deMinPairIpa : _enMinPairIpa;
+
 /// Британська транскрипція слів тренажера (без косих рисок).
-const minPairIpa = <String, String>{
+const _enMinPairIpa = <String, String>{
   'ship': 'ʃɪp',
   'sheep': 'ʃiːp',
   'bit': 'bɪt',

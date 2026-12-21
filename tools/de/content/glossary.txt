@@ -1,0 +1,194 @@
+# Словничок читання Vymova DE: форми слів із текстів, яких нема серед слів застосунку.
+# слово | переклад (так, як слово вжито в текстах)
+die | (артикль ж. р. і множини)
+der | (артикль ч. р.)
+das | (артикль с. р.); це
+den | (артикль ч. р., знахідний відмінок)
+dem | (артикль ч. і с. р., давальний відмінок)
+des | (артикль ч. і с. р., родовий відмінок)
+ein | (неозначений артикль ч. і с. р.)
+eine | (неозначений артикль ж. р.)
+einen | (неозначений артикль, знахідний відмінок)
+einem | (неозначений артикль, давальний відмінок)
+einer | (неозначений артикль ж. р., давальний відмінок)
+auf | на
+aus | з
+mit | з (разом)
+bei | у, біля
+beim | у (bei + dem)
+im | у (in + dem)
+am | у, на (an + dem)
+in | у, в
+an | на, до
+um | о (годині)
+für | для
+von | від, з
+nach | після
+ohne | без
+ab | з (якогось часу)
+pro | на (за одиницю)
+zwischen | між
+innerhalb | протягом
+ich | я
+du | ти
+es | воно
+wir | ми
+Sie | ви (ввічливо)
+man | (безособово) варто, можна
+sich | себе, -ся
+uns | нам, нас
+dein | твій
+deine | твоя, твої
+deinem | твоєму
+deiner | твоєю
+mein | мій
+meine | моя, мої
+Ihr | ваш
+Ihre | ваша, ваші
+Ihren | ваш (знахідний відмінок)
+Ihrem | вашому
+unser | наш
+unseren | наш (знахідний відмінок)
+dieser | цей, цьому
+diese | ця, ці
+dieses | це, цей
+jede | кожна, кожен
+jeder | кожен
+alle | усі
+allen | усім
+viele | багато (людей, речей)
+jemand | хтось
+nichts | нічого
+selbst | сам
+und | і
+oder | або
+dann | потім, тоді
+so | так, отже
+nicht | не
+nur | лише
+zwar | щоправда
+dafür | для цього
+gerade | саме
+ist | є (він, вона, воно)
+sind | є (ми, вони, ви)
+bist | (ти) є
+hat | має
+wird | буде
+wurde | було (пасив)
+muss | мусить
+darf | може (має право)
+kam | прийшов, прийшла
+gib | дай (gib … ein — введи)
+erstelle | створи
+schalte | вимикай (schalte … aus)
+mach | роби
+nenne | назви, вкажи
+startet | запускається
+dauert | триває
+beträgt | становить
+hilft | допомагає
+vermieten | здавати в оренду
+bekommen | отримувати
+bieten | пропонувати
+erheben | збирати (дані)
+ändern | змінювати
+verändern | змінювати
+informieren | повідомляти
+kontrollieren | перевіряти
+setzen | ставити (setzen auf — робити ставку на)
+schauen | дивитися
+befürchten | побоюватися
+leidet | страждає
+verschwimmt | розмивається
+weitergeben | передавати далі
+eingeladen | запрошені
+kaputtgegangen | зламався
+passiert | сталося
+beschrieben | описав
+verarbeitet | обробляються
+erkannt | помітив
+geprüft | перевірена
+vereinbart | домовлені
+gepflegt | підтримується
+eingehalten | дотримується
+bestehenden | наявних
+betroffenen | постраждалих, яких це зачепило
+gesparte | заощаджений
+freiwilliger | волонтерів, добровольців
+hybrides | гібридну
+flexible | гнучкі
+klare | чіткі
+bisschen | трохи (ein bisschen)
+herzlich | щиро
+willkommen | ласкаво просимо
+leider | на жаль
+frei | вільна
+vielen | багатьом (Vielen Dank — щиро дякую)
+zehnten | десятого
+achthundert | вісімсот
+vorher | заздалегідь
+normalerweise | зазвичай
+kostenlos | безкоштовний
+sorgfältig | ретельно
+perfekt | досконалий
+unbedingt | неодмінно
+erforderlich | необхідний
+ausschließlich | виключно
+jederzeit | будь-коли
+rechtzeitig | вчасно
+erreichbar | доступний
+inzwischen | тим часом, тепер
+rückgängig | скасованим (rückgängig machen — скасувати)
+künftig | надалі
+zumindest | щонайменше, хоча б
+teilweise | частково
+außerdem | крім того
+entscheidend | вирішальний
+letztlich | зрештою
+zunächst | спершу
+Liste | список
+Party | вечірка
+Ende | кінець
+Zeichen | символ, знак
+Praxis | кабінет лікаря
+Update | оновлення
+System | система
+Zeit | час
+Zweizimmerwohnung | двокімнатна квартира
+Glück | щастя (zum Glück — на щастя)
+September | вересень
+Kursbuch | підручник курсу
+Test | тест
+Meldungen | звернення, повідомлення
+Bankkonto | банківський рахунок
+KI | ШІ (штучний інтелект)
+Verstärkung | підкріплення
+Deutschkenntnisse | знання німецької
+Betrieb | робота (сервісу)
+Gerät | пристрій
+Weitergabe | передача
+Dienst | сервіс, служба
+Personen | особи, люди
+Befürworter | прихильники
+Flexibilität | гнучкість
+Austausch | обмін, спілкування
+Freizeit | вільний час
+Regeln | правила
+Projekt | проєкт
+Gemeinschaft | спільнота
+Übersetzungen | переклади
+Tom | Том (ім'я)
+Berlin | Берлін
+Python | Python (мова програмування)
+JavaScript | JavaScript (мова програмування)
+tippe | натисни
+heiße | мене звати (heißen — називатися)
+mache | роблю, влаштовую
+weiter | далі
+rufen | кликати (rufen Sie an — зателефонуйте)
+speichere | збережи, зберігаю
+lade | завантажую (hochladen)
+hast | маєш
+seit | від, відтоді як
+Kritiker | критики
+sollten | якщо (умови) … ; слід було б

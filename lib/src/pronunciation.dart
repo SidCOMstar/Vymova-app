@@ -140,8 +140,9 @@ class PronunciationChecker {
     final recognizer = _recognizer!;
     final address = recognizer.ptr.address;
     final config = recognizer.config;
-    final ht = toHotword(target, _tokens);
-    final ho = toHotword(other, _tokens);
+    // Німецька модель (NeMo) підказок не підтримує: лише звичайне розпізнавання.
+    final ht = isDe ? null : toHotword(target, _tokens);
+    final ho = isDe ? null : toHotword(other, _tokens);
     final hotwords = ht == null || ho == null ? null : '$ht/$ho';
     try {
       final (plain, hinted, info) = await Isolate.run(() {

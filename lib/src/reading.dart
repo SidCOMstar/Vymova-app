@@ -4,6 +4,7 @@
 /// files → file, added → add, using → use.
 library;
 
+import 'de/de_reading.dart';
 import 'edition.dart';
 import 'us_english.dart';
 import 'words.dart';
@@ -50,8 +51,9 @@ class ReadEntry {
 }
 
 /// Ім’я файлу озвучки для слова словничка.
-String glossAsset(String en) =>
-    'assets/audio/g_${en.toLowerCase().replaceAll(RegExp('[^a-z0-9-]'), '_')}.ogg';
+String glossAsset(String en) => isDe
+    ? 'assets/audio/g_${fileKey(en)}.ogg'
+    : 'assets/audio/g_${en.toLowerCase().replaceAll(RegExp('[^a-z0-9-]'), '_')}.ogg';
 
 /// Шматок речення: слово (можна торкнутися) або розділові знаки.
 class ReadToken {
@@ -64,9 +66,12 @@ class ReadToken {
   String get key => normalizeWord(text);
 }
 
+/// Літери слова: у Vymova DE також умлаути й ß.
+const _letters = 'A-Za-zÄÖÜäöüß';
+
 String normalizeWord(String raw) => raw
     .replaceAll('’', "'")
-    .replaceAll(RegExp(r"^[^A-Za-z]+|[^A-Za-z]+$"), '')
+    .replaceAll(RegExp('^[^$_letters]+|[^$_letters]+\$'), '')
     .toLowerCase();
 
 /// Розбиває речення на слова з розділовими знаками поруч:
@@ -75,7 +80,8 @@ List<ReadToken> tokenize(String sentence) {
   final out = <ReadToken>[];
   for (final part in sentence.split(' ')) {
     if (part.isEmpty) continue;
-    final m = RegExp(r"^([^A-Za-z]*)(.*?)([^A-Za-z]*)$").firstMatch(part)!;
+    final m = RegExp('^([^$_letters]*)(.*?)([^$_letters]*)\$')
+        .firstMatch(part)!;
     final lead = m[1]!, core = m[2]!, tail = m[3]!;
     if (lead.isNotEmpty) out.add(ReadToken(lead));
     if (core.isNotEmpty) out.add(ReadToken(core, isWord: true));
@@ -86,6 +92,7 @@ List<ReadToken> tokenize(String sentence) {
 
 /// Можливі основні форми: спершу саме слово, потім довші основи.
 List<String> wordVariants(String w) {
+  if (isDe) return _deVariants(w);
   final v = <String>[];
   void add(String s) {
     if (s.length >= 2 && !v.contains(s)) v.add(s);
@@ -124,6 +131,43 @@ List<String> wordVariants(String w) {
   return [w, ...v.where((s) => s != w)];
 }
 
+/// Німецькі закінчення: Dateien → Datei, öffnest → öffne(n), kleine → klein.
+List<String> _deVariants(String w) {
+  final v = <String>[];
+  const rules = [
+    ('ern', ''),
+    ('en', ''),
+    ('en', 'e'),
+    ('em', ''),
+    ('er', ''),
+    ('es', ''),
+    ('st', 'en'),
+    ('st', 'n'),
+    ('t', 'en'),
+    ('t', 'n'),
+    ('te', 'en'),
+    ('ten', 'en'),
+    ('e', ''),
+    ('e', 'en'),
+    ('n', ''),
+    ('s', ''),
+  ];
+  for (final (suf, rep) in rules) {
+    if (!w.endsWith(suf) || w.length - suf.length < 3) continue;
+    final base = w.substring(0, w.length - suf.length) + rep;
+    if (base != w && !v.contains(base)) v.add(base);
+  }
+  return [w, ...v];
+}
+
+/// Слово з words.dart без артикля: «der Hund» → «hund».
+String _bareDe(String s) =>
+    s.toLowerCase().replaceFirst(RegExp(r'^(der|die|das|sich) '), '');
+
+/// Словничок читання поточного видання.
+List<Gloss> get readingGlossary =>
+    isDe ? deReadingGlossary : _enReadingGlossary;
+
 final Map<String, Gloss> _glossByWord = {
   for (final g in readingGlossary) g.en.toLowerCase(): g,
 };
@@ -132,7 +176,13 @@ final Map<String, Word> _wordByEn = () {
   final map = <String, Word>{};
   for (final g in groups) {
     for (final w in g.words) {
-      map.putIfAbsent(w.en.toLowerCase(), () => w);
+      if (isDe) {
+        map.putIfAbsent(_bareDe(w.en), () => w);
+        final pl = w.plural;
+        if (pl != null && pl != '-') map.putIfAbsent(_bareDe(pl), () => w);
+      } else {
+        map.putIfAbsent(w.en.toLowerCase(), () => w);
+      }
     }
   }
   return map;
@@ -175,7 +225,7 @@ String readLineAsset(String lineId) => 'assets/audio/r_$lineId.ogg';
 /// Словничок читання: службові й часті слова, яких нема серед слів
 /// застосунку, з британською транскрипцією. Переклад дано так, як слово
 /// вжито в текстах.
-const readingGlossary = <Gloss>[
+const _enReadingGlossary = <Gloss>[
   Gloss('a', '/ə/', 'неозначений артикль: один, якийсь (не перекладається)'),
   Gloss('about', '/əˈbaʊt/', 'про'),
   Gloss('actually', '/ˈæktʃuəli/', 'насправді'),

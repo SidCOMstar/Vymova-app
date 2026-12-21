@@ -134,12 +134,3 @@ tankstelle | die Tankstelle | die Tankstellen | заправка | Die Tankstell
 parkplatz | der Parkplatz | die Parkplätze | парковка | Ich suche einen Parkplatz. | Я шукаю парковку. | -
 zentrum | das Zentrum | die Zentren | центр | Das Hotel ist im Zentrum. | Готель у центрі. | z
 arztpraxis | die Arztpraxis | die Arztpraxen | лікарський кабінет | Die Arztpraxis ist im ersten Stock. | Кабінет лікаря на другому поверсі. | z
-
-## ordinals | Порядкові числа | A1 | 5
-erste | erste | - | перший | Das ist mein erster Tag hier. | Це мій перший день тут. | er
-zweite | zweite | - | другий | Nehmen Sie die zweite Straße links. | Поверніть на другу вулицю ліворуч. | z
-dritte | dritte | - | третій | Ich wohne im dritten Stock. | Я живу на четвертому поверсі. | short
-letzte | letzte | - | останній | Das ist der letzte Bus. | Це останній автобус. | z
-naechste | nächste | - | наступний | Wann kommt der nächste Zug? | Коли наступний потяг? | ich
-stock | der Stock | die Stockwerke | поверх | Die Wohnung ist im zweiten Stock. | Квартира на третьому поверсі. | sp
-mal | das Mal | die Male | раз | Das erste Mal in Berlin! | Уперше в Берліні! | -

@@ -1,0 +1,159 @@
+# Тексти для читання Vymova DE. Власні тексти, не скопійовані.
+# ## id | рівень | заголовок | заголовок українською | що це за текст
+# - речення | переклад            (id речень: <id>_1, <id>_2, …)
+# ? питання | варіант ; варіант ; варіант | номер правильного (з 0)
+
+## dr1_wlan | A1 | WLAN verbinden | Підключитися до Wi-Fi | Інструкція в телефоні
+- Öffne die Einstellungen auf deinem Handy. | Відкрий налаштування на своєму телефоні.
+- Tippe auf WLAN. | Натисни на Wi-Fi.
+- Wähle dein Netzwerk aus der Liste. | Обери свою мережу зі списку.
+- Gib das Passwort ein. | Введи пароль.
+- Das Passwort steht auf dem Router. | Пароль написаний на роутері.
+- Jetzt bist du online. | Тепер ти в мережі.
+? Wo steht das Passwort? | Auf dem Router ; Im Handy ; In der Liste | 0
+? Was öffnest du zuerst? | Die Einstellungen ; Den Router ; Das Fenster | 0
+
+## dr1_nachbar | A1 | Eine Nachricht vom Nachbarn | Повідомлення від сусіда | Записка в під'їзді
+- Hallo, ich heiße Tom und wohne im zweiten Stock. | Привіт, мене звати Том, я живу на третьому поверсі.
+- Am Samstag habe ich Geburtstag. | У суботу в мене день народження.
+- Ich mache eine kleine Party. | Я влаштовую невелику вечірку.
+- Es wird vielleicht ein bisschen laut. | Можливо, буде трохи гучно.
+- Die Party ist um elf Uhr zu Ende. | Вечірка закінчиться об одинадцятій.
+- Sie sind herzlich eingeladen! | Щиро запрошую вас!
+? Wann ist die Party? | Am Samstag ; Am Montag ; Am Freitag | 0
+? Wann ist die Party zu Ende? | Um elf Uhr ; Um zehn Uhr ; Um Mitternacht | 0
+
+## dr1_app | A1 | Die App starten | Запустити застосунок | Перший екран застосунку
+- Willkommen bei der App! | Ласкаво просимо до застосунку!
+- Bitte wähle deine Sprache. | Будь ласка, обери свою мову.
+- Erstelle ein Konto mit deiner E-Mail. | Створи обліковий запис зі своєю електронною поштою.
+- Dein Passwort braucht mindestens acht Zeichen. | Твій пароль має містити щонайменше вісім символів.
+- Dann klicke auf Weiter. | Потім натисни «Далі».
+? Wie viele Zeichen braucht das Passwort? | Mindestens acht ; Genau vier ; Zwölf | 0
+? Womit erstellst du ein Konto? | Mit deiner E-Mail ; Mit deinem Namen ; Mit dem Router | 0
+
+## dr1_arzt | A1 | Termin beim Arzt | Запис до лікаря | SMS від лікарні
+- Ihr Termin ist am Dienstag um neun Uhr. | Ваш прийом у вівторок о дев'ятій.
+- Bitte kommen Sie zehn Minuten früher. | Будь ласка, прийдіть на десять хвилин раніше.
+- Bringen Sie Ihre Versichertenkarte mit. | Візьміть із собою картку медичного страхування.
+- Die Praxis ist im ersten Stock. | Кабінет на другому поверсі.
+- Können Sie nicht kommen? Dann rufen Sie uns bitte an. | Не можете прийти? Тоді, будь ласка, зателефонуйте нам.
+? Was bringen Sie mit? | Die Versichertenkarte ; Ein Foto ; Geld | 0
+? Wann sollen Sie kommen? | Zehn Minuten früher ; Eine Stunde früher ; Um zehn Uhr | 0
+
+## dr2_update | A2 | Ein Update installieren | Встановити оновлення | Повідомлення на ноутбуці
+- Ein neues Update ist verfügbar. | Доступне нове оновлення.
+- Es macht dein System sicherer und schneller. | Воно робить твою систему безпечнішою і швидшою.
+- Speichere zuerst alle offenen Dateien. | Спершу збережи всі відкриті файли.
+- Der Computer startet danach neu. | Після цього комп'ютер перезапуститься.
+- Die Installation dauert etwa zwanzig Minuten. | Встановлення триває приблизно двадцять хвилин.
+- Schalte den Laptop in dieser Zeit nicht aus. | Не вимикай ноутбук у цей час.
+? Was machst du vor dem Update? | Dateien speichern ; Den Laptop ausschalten ; Ein Passwort ändern | 0
+? Wie lange dauert die Installation? | Etwa zwanzig Minuten ; Zwei Stunden ; Fünf Minuten | 0
+
+## dr2_wohnung | A2 | Wohnung zu vermieten | Квартира в оренду | Оголошення
+- Wir vermieten eine helle Zweizimmerwohnung im Zentrum. | Здаємо світлу двокімнатну квартиру в центрі.
+- Die Wohnung hat einen Balkon und eine neue Küche. | У квартирі є балкон і нова кухня.
+- Die Miete beträgt achthundert Euro warm. | Оренда становить вісімсот євро з опаленням.
+- Haustiere sind leider nicht erlaubt. | Домашні тварини, на жаль, заборонені.
+- Die Wohnung ist ab dem ersten März frei. | Квартира вільна з першого березня.
+- Bitte schreiben Sie uns eine kurze E-Mail. | Будь ласка, напишіть нам короткий лист.
+? Was ist nicht erlaubt? | Haustiere ; Kinder ; Fahrräder | 0
+? Ab wann ist die Wohnung frei? | Ab dem ersten März ; Ab sofort ; Ab Juni | 0
+
+## dr2_backup | A2 | Warum ein Backup? | Навіщо резервна копія? | Порада в блозі
+- Gestern ist mein Laptop kaputtgegangen. | Учора мій ноутбук зламався.
+- Zum Glück hatte ich ein Backup. | На щастя, у мене була резервна копія.
+- Ich speichere meine Fotos jede Woche auf einer externen Festplatte. | Щотижня я зберігаю свої фото на зовнішньому диску.
+- Wichtige Dokumente lade ich auch in die Cloud hoch. | Важливі документи я також завантажую в хмару.
+- So habe ich nichts verloren. | Тож я нічого не втратив.
+- Mach auch du regelmäßig ein Backup! | Роби й ти регулярно резервну копію!
+? Wie oft speichert er seine Fotos? | Jede Woche ; Jeden Monat ; Nie | 0
+? Was ist mit dem Laptop passiert? | Er ist kaputtgegangen ; Er ist verloren ; Er ist neu | 0
+
+## dr2_kurs | A2 | Der Deutschkurs | Курс німецької | Лист від мовної школи
+- Vielen Dank für Ihre Anmeldung. | Щиро дякуємо за вашу реєстрацію.
+- Der Kurs beginnt am zehnten September. | Курс починається десятого вересня.
+- Wir treffen uns zweimal pro Woche am Abend. | Ми зустрічаємося двічі на тиждень увечері.
+- Bitte kaufen Sie vorher das Kursbuch. | Будь ласка, купіть заздалегідь підручник.
+- Am ersten Tag machen wir einen kurzen Test. | Першого дня ми напишемо короткий тест.
+? Wie oft ist der Kurs? | Zweimal pro Woche ; Jeden Tag ; Einmal im Monat | 0
+? Was passiert am ersten Tag? | Ein kurzer Test ; Eine Party ; Eine Reise | 0
+
+## dr3_fehler | B1 | Einen Fehler melden | Як повідомити про помилку | Правила проєкту
+- Bevor du einen Fehler meldest, suche bitte in den bestehenden Meldungen. | Перш ніж повідомити про помилку, пошукай, будь ласка, серед наявних звернень.
+- Vielleicht hat jemand das Problem schon beschrieben. | Можливо, хтось уже описав цю проблему.
+- Beschreibe genau, was du gemacht hast und was passiert ist. | Опиши точно, що ти зробив і що сталося.
+- Nenne auch deine Version und dein Betriebssystem. | Також вкажи свою версію і свою операційну систему.
+- Ein Screenshot hilft uns oft sehr. | Знімок екрана часто дуже нам допомагає.
+- Wir antworten normalerweise innerhalb von drei Tagen. | Зазвичай ми відповідаємо протягом трьох днів.
+? Was sollst du zuerst tun? | In den Meldungen suchen ; Einen Screenshot löschen ; Die App neu kaufen | 0
+? Wann kommt normalerweise eine Antwort? | Innerhalb von drei Tagen ; Sofort ; Nach einem Monat | 0
+
+## dr3_amt | B1 | Anmeldung beim Bürgeramt | Реєстрація в бюргерамті | Інформація на сайті міста
+- Nach einem Umzug müssen Sie sich innerhalb von zwei Wochen anmelden. | Після переїзду ви маєте зареєструватися протягом двох тижнів.
+- Dafür brauchen Sie einen Termin beim Bürgeramt. | Для цього вам потрібен запис до бюргерамту.
+- Bringen Sie Ihren Ausweis und die Bestätigung des Vermieters mit. | Візьміть паспорт і підтвердження від орендодавця.
+- Die Anmeldung ist kostenlos. | Реєстрація безкоштовна.
+- Danach bekommen Sie eine Meldebescheinigung. | Після цього ви отримаєте довідку про реєстрацію.
+- Diese brauchen Sie zum Beispiel für ein Bankkonto. | Вона потрібна вам, наприклад, для банківського рахунку.
+? Bis wann müssen Sie sich anmelden? | Innerhalb von zwei Wochen ; Innerhalb von zwei Monaten ; Sofort | 0
+? Was kostet die Anmeldung? | Nichts ; Zehn Euro ; Fünfzig Euro | 0
+
+## dr3_ki | B1 | Wie lernt eine KI? | Як навчається ШІ? | Стаття для початківців
+- Eine KI lernt aus sehr vielen Beispielen. | ШІ навчається на дуже великій кількості прикладів.
+- Sie sucht Muster in den Daten. | Вона шукає закономірності в даних.
+- Wenn die Daten schlecht sind, sind auch die Antworten schlecht. | Якщо дані погані, то й відповіді погані.
+- Deshalb prüfen Entwickler die Daten sorgfältig. | Тому розробники ретельно перевіряють дані.
+- Trotzdem macht eine KI manchmal Fehler. | Попри це ШІ іноді помиляється.
+- Man sollte wichtige Antworten immer selbst kontrollieren. | Важливі відповіді завжди варто перевіряти самому.
+? Woraus lernt eine KI? | Aus vielen Beispielen ; Aus einem Buch ; Aus einem Gespräch | 0
+? Was sollte man immer tun? | Wichtige Antworten prüfen ; Die KI ausschalten ; Weniger Daten nutzen | 0
+
+## dr3_job | B1 | Stellenanzeige: Junior-Entwickler | Вакансія: молодший розробник | Оголошення про роботу
+- Wir sind ein kleines Team in Berlin und suchen Verstärkung. | Ми невелика команда в Берліні й шукаємо підкріплення.
+- Sie haben erste Erfahrungen mit Python oder JavaScript. | Ви маєте перший досвід із Python або JavaScript.
+- Sie arbeiten gern im Team und lernen schnell. | Ви любите працювати в команді та швидко вчитеся.
+- Wir bieten flexible Arbeitszeiten und zwei Tage Homeoffice pro Woche. | Ми пропонуємо гнучкий графік і два дні віддаленої роботи на тиждень.
+- Gute Deutschkenntnisse sind wichtig, aber nicht perfekt. | Добре знання німецької важливе, але не обов'язково досконале.
+- Schicken Sie uns Ihren Lebenslauf bis Ende des Monats. | Надішліть нам своє резюме до кінця місяця.
+? Wie viele Tage Homeoffice gibt es? | Zwei pro Woche ; Fünf pro Woche ; Keine | 0
+? Was sollen Sie schicken? | Den Lebenslauf ; Ein Foto ; Ein Zeugnis der Schule | 0
+
+## dr4_datenschutz | B2 | Datenschutzerklärung | Політика конфіденційності | Уривок з умов застосунку
+- Wir erheben nur die Daten, die für den Betrieb der App unbedingt erforderlich sind. | Ми збираємо лише ті дані, які абсолютно необхідні для роботи застосунку.
+- Ihre Sprachaufnahmen werden ausschließlich auf Ihrem Gerät verarbeitet. | Ваші голосові записи обробляються виключно на вашому пристрої.
+- Eine Weitergabe an Dritte findet nicht statt. | Передача третім особам не відбувається.
+- Sie können Ihre Daten jederzeit in den Einstellungen löschen. | Ви можете будь-коли видалити свої дані в налаштуваннях.
+- Sollten sich diese Bedingungen ändern, informieren wir Sie rechtzeitig. | Якщо ці умови зміняться, ми своєчасно вас повідомимо.
+? Wo werden die Sprachaufnahmen verarbeitet? | Auf dem Gerät ; Auf einem Server ; In der Cloud | 0
+? Werden Daten an Dritte weitergegeben? | Nein ; Ja, immer ; Nur am Wochenende | 0
+
+## dr4_ausfall | B2 | Bericht über einen Ausfall | Звіт про збій | Пост-мортем команди
+- Am Montag war unser Dienst etwa zwei Stunden lang nicht erreichbar. | У понеділок наш сервіс був недоступний приблизно дві години.
+- Ursache war eine fehlerhafte Konfiguration, die ohne Prüfung veröffentlicht wurde. | Причиною була помилкова конфігурація, яку опублікували без перевірки.
+- Unser Monitoring hat den Fehler zwar sofort erkannt, die Benachrichtigung kam aber zu spät. | Наш моніторинг одразу помітив помилку, але сповіщення прийшло надто пізно.
+- Inzwischen haben wir die Änderung rückgängig gemacht. | Тепер ми скасували цю зміну.
+- Künftig muss jede Konfiguration von zwei Personen geprüft werden. | Надалі кожну конфігурацію мають перевіряти двоє людей.
+- Wir entschuldigen uns bei allen betroffenen Kunden. | Ми перепрошуємо всіх клієнтів, яких це зачепило.
+? Was war die Ursache? | Eine fehlerhafte Konfiguration ; Ein Stromausfall ; Ein Angriff | 0
+? Was ändert sich künftig? | Zwei Personen prüfen ; Kein Monitoring mehr ; Weniger Kunden | 0
+
+## dr4_homeoffice | B2 | Homeoffice: Fluch oder Segen? | Віддалена робота: прокляття чи благословення? | Колонка в журналі
+- Seit der Pandemie arbeiten viele Menschen zumindest teilweise von zu Hause. | Від часів пандемії багато людей працюють з дому хоча б частково.
+- Befürworter loben die gesparte Zeit und die größere Flexibilität. | Прихильники хвалять заощаджений час і більшу гнучкість.
+- Kritiker befürchten dagegen, dass der Austausch im Team leidet. | Критики ж побоюються, що страждає спілкування в команді.
+- Außerdem verschwimmt die Grenze zwischen Arbeit und Freizeit. | Крім того, межа між роботою і вільним часом розмивається.
+- Viele Firmen setzen deshalb auf ein hybrides Modell. | Тому багато фірм обирають гібридну модель.
+- Entscheidend ist letztlich, dass klare Regeln vereinbart werden. | Зрештою, вирішальне те, щоб домовитися про чіткі правила.
+? Was loben die Befürworter? | Gesparte Zeit und Flexibilität ; Mehr Meetings ; Ein größeres Büro | 0
+? Was machen viele Firmen? | Ein hybrides Modell ; Nur Büroarbeit ; Kein Homeoffice | 0
+
+## dr4_open_source | B2 | Warum Open Source? | Навіщо відкритий код? | Вступ до документації
+- Dieses Projekt ist quelloffen und wird von einer Gemeinschaft freiwilliger Entwickler gepflegt. | Цей проєкт має відкритий код, і його підтримує спільнота розробників-волонтерів.
+- Jeder darf den Code lesen, verändern und weitergeben, sofern die Lizenz eingehalten wird. | Кожен може читати, змінювати й поширювати код, якщо дотримується ліцензії.
+- Gerade weil viele Augen auf den Code schauen, werden Sicherheitslücken oft schneller entdeckt. | Саме тому, що на код дивиться багато очей, вразливості часто знаходять швидше.
+- Wer beitragen möchte, sollte zunächst unseren Leitfaden lesen. | Хто хоче долучитися, має спершу прочитати наш посібник.
+- Auch Übersetzungen und Verbesserungen der Dokumentation sind herzlich willkommen. | Переклади й покращення документації також щиро вітаються.
+? Wer pflegt das Projekt? | Freiwillige Entwickler ; Eine Bank ; Die Regierung | 0
+? Was sollte man vor einem Beitrag lesen? | Den Leitfaden ; Die Zeitung ; Den Lebenslauf | 0

@@ -3,7 +3,7 @@
 # - німецькою | українською      (твоя репліка / речення)
 # P німецькою | українською      (співрозмовник, лише в діалогах)
 
-## ds1b_week | Мій тиждень | Дні, час і плани | 2 | S | days,time2,numbers2
+## ds1b_week | Мій тиждень | Дні, час і плани | 2 | S | days,time2
 - Am Montag gehe ich zum Kurs. | У понеділок я йду на курс.
 - Am Freitag habe ich keine Zeit. | У п'ятницю в мене немає часу.
 - Die Stunde beginnt um neun Uhr. | Урок починається о дев'ятій.
@@ -38,7 +38,7 @@
 - Die Hausaufgabe ist kurz. | Домашнє завдання коротке.
 - Mein Rücken tut weh. | У мене болить спина.
 - Das Glas ist leer. | Склянка порожня.
-## dd1b_market | На ринку | Купуєш овочі й фрукти | 2 | D | fruit,numbers2,verbs3
+## dd1b_market | На ринку | Купуєш овочі й фрукти | 2 | D | fruit,verbs3
 P Guten Morgen! Was möchten Sie? | Доброго ранку! Що бажаєте?
 - Ich brauche Tomaten und Gurken. | Мені потрібні помідори й огірки.
 P Wie viele Tomaten? | Скільки помідорів?
@@ -102,7 +102,7 @@ P Um elf Uhr. | Об одинадцятій.
 - Der Elefant ist krank. | Слон хворий.
 - Die Schlange tanzt leise. | Змія тихо танцює.
 - Der Löwe sitzt unter dem Baum. | Лев сидить під деревом.
-## ds1c_money | Числа й дати | Гроші, місяці й календар | 3 | S | numbers3,calendar,food3
+## ds1c_money | Числа й дати | Гроші, місяці й календар | 3 | S | calendar,food3
 - Das kostet fünfzehn Euro. | Це коштує п'ятнадцять євро.
 - Mein Termin ist im März. | Мій запис у березні.
 - Im Mai fahre ich ans Meer. | У травні я їду на море.
@@ -118,7 +118,7 @@ P Nein, nur fünf Minuten. | Ні, лише п'ять хвилин.
 - Fährt dort die Straßenbahn? | Там їздить трамвай?
 P Ja, die Linie drei. | Так, третій маршрут.
 - Vielen Dank! | Щиро дякую!
-## dd1c_shop | Купую одяг | У магазині одягу | 3 | D | clothes3,colours2,numbers3
+## dd1c_shop | Купую одяг | У магазині одягу | 3 | D | clothes3,colours2
 P Hallo! Suchen Sie etwas? | Привіт! Ви щось шукаєте?
 - Ja, ich suche einen Pullover. | Так, я шукаю светр.
 P Welche Farbe möchten Sie? | Який колір бажаєте?
@@ -136,7 +136,7 @@ P Tanzen macht auch Spaß! | Танцювати теж весело!
 - Komm doch mit am Samstag! | Ходімо разом у суботу!
 P Gern! Um wie viel Uhr? | Залюбки! О котрій?
 - Um acht Uhr am Abend. | О восьмій вечора.
-## dd1c_doctor | Запис до лікаря | Телефонуєш у практику | 3 | D | calendar,numbers3,where
+## dd1c_doctor | Запис до лікаря | Телефонуєш у практику | 3 | D | calendar,where
 P Praxis Doktor Weber, guten Tag! | Практика доктора Вебера, добрий день!
 - Guten Tag! Ich brauche einen Termin. | Добрий день! Мені потрібен запис.
 P Geht es am Montag? | У понеділок вам підходить?
