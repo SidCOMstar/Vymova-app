@@ -68,14 +68,12 @@ jobs:
       - run: flutter pub get
       - run: flutter analyze
       - name: Test every edition that is built
-        # Без копіювання 16 тис. звуків: тести їх не відкривають, лише
-        # перевіряють, що файли є.
         run: |
           for f in $EDITIONS; do
             case $f in
-              usa) flutter test --no-test-assets --dart-define=VYMOVA_USA=true ;;
-              de) flutter test --no-test-assets --dart-define=VYMOVA_DE=true ;;
-              *) flutter test --no-test-assets ;;
+              usa) flutter test --dart-define=VYMOVA_USA=true ;;
+              de) flutter test --dart-define=VYMOVA_DE=true ;;
+              *) flutter test ;;
             esac
           done
       - name: Build test APKs
