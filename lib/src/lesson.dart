@@ -7,6 +7,7 @@ import 'pron_score.dart';
 import 'progress.dart';
 import 'words.dart';
 import 'study_time.dart';
+import 'voice_take.dart';
 
 const requiredRepeats = 3;
 
@@ -51,8 +52,8 @@ class _LessonScreenState extends State<LessonScreen>
 
   /// Кожен новий цикл збільшує лічильник; старий цикл бачить це і зупиняється.
   int _cycle = 0;
-  Completer<void>? _stopRecording;
-  StreamSubscription<dynamic>? _amplitudeSub;
+  late final _take = VoiceTake(widget.audio);
+  final _taps = TapGuard();
 
   /// Підказка розпізнавача для останнього запису.
   PronResult? _result;
@@ -124,12 +125,7 @@ class _LessonScreenState extends State<LessonScreen>
 
   Future<void> _cancelCycle() async {
     _cycle++;
-    _stopRecording?.complete();
-    _stopRecording = null;
-    await _amplitudeSub?.cancel();
-    _amplitudeSub = null;
-    await widget.audio.stopAll();
-    if (_phase == _Phase.recording) await widget.audio.stopRecording();
+    await Future.wait([_take.cancel(), widget.audio.stopAll()]);
   }
 
   /// Еталон, потім (якщо ввімкнено) автоматичний запис.
@@ -152,46 +148,23 @@ class _LessonScreenState extends State<LessonScreen>
   }
 
   Future<void> _record(int cycle) async {
-    if (!await widget.audio.hasMicPermission()) {
-      if (!mounted) return;
-      _setPhase(_Phase.idle);
-      ScaffoldMessenger.of(context).showSnackBar(
-        const SnackBar(
-          content: Text('Дозвольте доступ до мікрофона в налаштуваннях.'),
-        ),
-      );
+    if (!await micAllowed(context, widget.audio)) {
+      if (_alive(cycle)) _setPhase(_Phase.idle);
       return;
     }
-    _clearResult();
-    await widget.audio.startRecording();
-    if (!_alive(cycle)) {
-      await widget.audio.stopRecording();
-      return;
-    }
-    _setPhase(_Phase.recording);
-
-    final stop = Completer<void>();
-    _stopRecording = stop;
-    final maxDuration = Duration(seconds: _stage == _Stage.sentence ? 8 : 4);
-    var heardSpeech = false;
-    var silentTicks = 0;
-    _amplitudeSub = widget.audio.amplitude().listen((a) {
-      if (a.current > -35) {
-        heardSpeech = true;
-        silentTicks = 0;
-      } else if (heardSpeech) {
-        silentTicks++;
-        // 1,2 с тиші після мовлення — запис закінчено.
-        if (silentTicks >= 12 && !stop.isCompleted) stop.complete();
-      }
-    });
-    await Future.any([stop.future, Future<void>.delayed(maxDuration)]);
-    await _amplitudeSub?.cancel();
-    _amplitudeSub = null;
-    _stopRecording = null;
     if (!_alive(cycle)) return;
-    final path = await widget.audio.stopRecording();
-    if (path != null) _check(cycle, path);
+    _clearResult();
+    final path = await _take.record(
+      max: Duration(seconds: _stage == _Stage.sentence ? 8 : 4),
+      silentTicks: 12,
+      onStarted: () => _setPhase(_Phase.recording),
+    );
+    if (!_alive(cycle)) return;
+    if (path == null) {
+      _setPhase(_Phase.idle);
+      return;
+    }
+    unawaited(_check(cycle, path));
     await _playback(cycle);
   }
 
@@ -228,8 +201,7 @@ class _LessonScreenState extends State<LessonScreen>
   Future<void> _mainButton() async {
     switch (_phase) {
       case _Phase.recording:
-        final stop = _stopRecording;
-        if (stop != null && !stop.isCompleted) stop.complete();
+        _take.finish();
       case _Phase.idle:
       case _Phase.reference:
       case _Phase.getReady:
@@ -242,33 +214,46 @@ class _LessonScreenState extends State<LessonScreen>
     }
   }
 
-  Future<void> _accept() async {
+  /// Еталон ще раз. Після нього вертаємося туди, де були: якщо запис уже
+  /// є, його й далі можна зарахувати.
+  Future<void> _reference() async {
+    final back = _phase;
+    if (back != _Phase.idle && back != _Phase.review) return;
+    await _cancelCycle();
+    final cycle = _cycle;
+    _setPhase(_Phase.reference);
+    await widget.audio.speakReference(_target, asset: _targetAsset);
+    if (_alive(cycle)) _setPhase(back);
+  }
+
+  Future<void> _accept() => _taps.run(() async {
+    if (_phase != _Phase.review) return;
+    _setPhase(_Phase.reference);
     await _cancelCycle();
     await widget.audio.deleteLast();
+    if (!mounted) return;
     if (_stage == _Stage.word) {
-      _repeats++;
-      if (_repeats >= requiredRepeats) {
-        setState(() => _stage = _Stage.sentence);
-      } else {
-        setState(() {});
-      }
-      await _runCycle();
+      setState(() {
+        _repeats++;
+        if (_repeats >= requiredRepeats) _stage = _Stage.sentence;
+      });
+      unawaited(_runCycle());
       return;
     }
     await widget.progress.markLearned(_word.id);
     await _next();
-  }
+  });
 
-  Future<void> _cantSpeakNow() async {
+  Future<void> _cantSpeakNow() => _taps.run(() async {
     await _cancelCycle();
     _skipped.add(_word);
     await _next();
-  }
+  });
 
   Future<void> _next() async {
     await widget.audio.deleteLast();
+    if (!mounted) return;
     if (_index + 1 >= _words.length) {
-      if (!mounted) return;
       await showDialog<void>(
         context: context,
         builder: (context) => AlertDialog(
@@ -295,7 +280,7 @@ class _LessonScreenState extends State<LessonScreen>
       _stage = _Stage.word;
       _repeats = 0;
     });
-    await _runCycle();
+    unawaited(_runCycle());
   }
 
   @override
@@ -478,17 +463,7 @@ class _LessonScreenState extends State<LessonScreen>
                   RoundButton(
                     icon: Icons.volume_up,
                     label: 'Еталон',
-                    onPressed: canListen
-                        ? () async {
-                            await _cancelCycle();
-                            _setPhase(_Phase.reference);
-                            await widget.audio.speakReference(
-                              _target,
-                              asset: _targetAsset,
-                            );
-                            _setPhase(_Phase.idle);
-                          }
-                        : null,
+                    onPressed: canListen ? _reference : null,
                   ),
                   RoundButton(
                     icon: _phase == _Phase.idle ? Icons.mic : Icons.replay,

@@ -2,6 +2,8 @@ import 'dart:convert';
 
 import 'package:shared_preferences/shared_preferences.dart';
 
+import 'backup.dart';
+
 /// Прогрес зберігається лише на телефоні.
 /// Для кожного слова: коли вивчене і на якому кроці повторення воно зараз.
 class Progress {
@@ -20,9 +22,11 @@ class Progress {
   /// Скільки днів поспіль треба вимовити слово, щоб воно стало вивченим.
   static const daysToLearn = 3;
 
-  /// Скільки днів можна прострочити повторення, перш ніж слово
-  /// повернеться до невивчених.
+  /// Скільки днів можна прострочити повторення без наслідків.
   static const graceDays = 3;
+
+  /// Потім слово відступає на крок назад, і ще на крок за кожні стільки днів.
+  static const forgetDays = 14;
 
   DateTime? _date(String key) {
     final ms = _prefs.getInt(key);
@@ -34,16 +38,23 @@ class Progress {
     return DateTime(now.year, now.month, now.day);
   }
 
-  /// Слово вже почали вчити і не закинули (повторення не прострочене).
-  bool isStarted(String wordId) {
+  /// Крок слова з урахуванням забування: прострочене слово поволі відступає
+  /// назад, а не скидається одразу. -1: не вчили або зовсім забуте.
+  int _step(String wordId) {
     final due = dueDate(wordId);
-    if (due == null) return false;
-    return DateTime.now().difference(due).inDays <= graceDays;
+    if (due == null) return -1;
+    final step = _prefs.getInt('step_$wordId') ?? 0;
+    final late = DateTime.now().difference(due).inDays - graceDays;
+    if (late <= 0) return step;
+    final left = step - 1 - (late - 1) ~/ forgetDays;
+    return left < 0 ? -1 : left;
   }
 
+  /// Слово вже почали вчити і ще не забули.
+  bool isStarted(String wordId) => _step(wordId) >= 0;
+
   /// Скільки вдалих днів у слова (0, якщо ще не вчили або закинули).
-  int daysDone(String wordId) =>
-      isStarted(wordId) ? (_prefs.getInt('step_$wordId') ?? 0) + 1 : 0;
+  int daysDone(String wordId) => _step(wordId) + 1;
 
   /// Вивчене: вимовлене щонайменше [daysToLearn] різні дні.
   bool isLearned(String wordId) => daysDone(wordId) >= daysToLearn;
@@ -62,8 +73,7 @@ class Progress {
   /// Слово вдало вимовлене сьогодні. Повтор того самого дня не рахується.
   Future<void> markLearned(String wordId) async {
     if (isDoneForNow(wordId)) return;
-    final step = isStarted(wordId) ? (_prefs.getInt('step_$wordId') ?? -1) : -1;
-    final next = (step + 1).clamp(0, intervals.length - 1);
+    final next = (_step(wordId) + 1).clamp(0, intervals.length - 1);
     await _prefs.setInt('step_$wordId', next);
     await _addToDay('study_words', 1);
     final day = _today();
@@ -251,6 +261,87 @@ class Progress {
       prev = d;
     }
     return best;
+  }
+
+  // ---------- Збереження у файл ----------
+
+  static final _wordKey = RegExp(r'^(step|due)_.{1,80}$');
+  static final _scoreKey = RegExp(
+    r'^(level_test|read|sound_listen|sound_say)_.{1,80}$',
+  );
+  static final _dayKey = RegExp(r'^\d{4}-\d{2}-\d{2}$');
+  static const _listKeys = {
+    'seen_rewards',
+    'letters_done',
+    'talks_done',
+    'saved_words',
+    'selected_groups',
+    'themes_unlocked',
+  };
+  static const _boolKeys = {'auto_record', 'check_pronunciation'};
+  static const _textKeys = {'start_level', 'theme'};
+  static const _dayMapKeys = {'study_secs', 'study_words'};
+
+  /// Значення з файлу, якщо воно справді може бути в прогресі, інакше null.
+  static Object? validValue(String key, Object? value) {
+    if (_wordKey.hasMatch(key)) {
+      if (value is! int || value < 0) return null;
+      final max = key.startsWith('step_')
+          ? intervals.length - 1
+          : DateTime(2100).millisecondsSinceEpoch;
+      return value <= max ? value : null;
+    }
+    if (_scoreKey.hasMatch(key)) {
+      return value is int && value >= 0 && value <= 100 ? value : null;
+    }
+    if (_boolKeys.contains(key)) return value is bool ? value : null;
+    if (_textKeys.contains(key)) return value is String ? value : null;
+    if (_listKeys.contains(key)) {
+      return value is List && value.every((e) => e is String)
+          ? value.cast<String>()
+          : null;
+    }
+    if (_dayMapKeys.contains(key) && value is String) {
+      try {
+        final map = jsonDecode(value);
+        final ok =
+            map is Map<String, dynamic> &&
+            map.entries.every(
+              (e) =>
+                  _dayKey.hasMatch(e.key) &&
+                  e.value is int &&
+                  (e.value as int) >= 0,
+            );
+        return ok ? value : null;
+      } on FormatException {
+        return null;
+      }
+    }
+    return null;
+  }
+
+  Map<String, Object> exportData() => {
+    for (final key in _prefs.getKeys()) key: ?validValue(key, _prefs.get(key)),
+  };
+
+  /// Замінює весь прогрес на [data] (уже перевірені [validValue]).
+  Future<void> importData(Map<String, Object> data) async {
+    final old = exportData().keys.toList();
+    await BackupFiles.replaceInts(old, {
+      for (final MapEntry(:key, :value) in data.entries)
+        if (value is int) key: value,
+    });
+    await _prefs.reload();
+    for (final MapEntry(:key, :value) in data.entries) {
+      switch (value) {
+        case bool():
+          await _prefs.setBool(key, value);
+        case String():
+          await _prefs.setString(key, value);
+        case List<String>():
+          await _prefs.setStringList(key, value);
+      }
+    }
   }
 
   // ---------- Кольори ----------

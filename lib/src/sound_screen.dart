@@ -10,6 +10,7 @@ import 'progress.dart';
 import 'edition.dart';
 import 'sounds.dart';
 import 'study_time.dart';
+import 'voice_take.dart';
 
 /// Порада, яка з'являється на екранах тренажера: оцінка вимови
 /// залежить від того, як тримати телефон і коли почати говорити.
@@ -456,6 +457,7 @@ class _ListenDrillScreenState extends State<ListenDrillScreen>
   }
 
   Future<void> _next() async {
+    if (_picked == null) return; // подвійний дотик
     _scores.add(_picked == _item.word ? 100 : 0);
     setState(() {
       _index++;
@@ -650,8 +652,11 @@ class _SayDrillScreenState extends State<SayDrillScreen>
   PairResult? _result;
   _SayPhase _phase = _SayPhase.idle;
   int _cycle = 0;
-  Completer<void>? _stop;
-  StreamSubscription<dynamic>? _ampSub;
+  late final _take = VoiceTake(widget.audio);
+  final _taps = TapGuard();
+
+  /// Куди вертаємося після еталону.
+  _SayPhase _back = _SayPhase.idle;
 
   bool get _done => _index >= _items.length;
   DrillItem get _item => _items[_index];
@@ -687,75 +692,47 @@ class _SayDrillScreenState extends State<SayDrillScreen>
 
   Future<void> _cancel() async {
     _cycle++;
-    _stop?.complete();
-    _stop = null;
-    await _ampSub?.cancel();
-    _ampSub = null;
-    await widget.audio.stopAll();
-    if (_phase == _SayPhase.recording) await widget.audio.stopRecording();
+    await Future.wait([_take.cancel(), widget.audio.stopAll()]);
   }
 
   Future<void> _reference(String word) async {
+    if (_phase != _SayPhase.reference) {
+      _back = _phase == _SayPhase.result || _phase == _SayPhase.selfRate
+          ? _phase
+          : _SayPhase.idle;
+    }
     await _cancel();
-    final back = _phase;
+    final cycle = _cycle;
     _set(_SayPhase.reference);
     await widget.audio.speakReference(word, asset: minPairAsset(word));
-    if (_phase == _SayPhase.reference) {
-      _set(back == _SayPhase.result ? _SayPhase.result : _SayPhase.idle);
-    }
+    if (_alive(cycle)) _set(_back);
   }
 
   Future<void> _record() async {
     await _cancel();
     final cycle = _cycle;
-    if (!await widget.audio.hasMicPermission()) {
-      if (!mounted) return;
-      ScaffoldMessenger.of(context).showSnackBar(
-        const SnackBar(
-          content: Text('Дозвольте доступ до мікрофона в налаштуваннях.'),
-        ),
-      );
-      return;
-    }
-    await widget.audio.startRecording();
-    if (!_alive(cycle)) {
-      await widget.audio.stopRecording();
-      return;
-    }
-    setState(() {
-      _phase = _SayPhase.recording;
-      _result = null;
-    });
-    final stop = Completer<void>();
-    _stop = stop;
-    var heard = false;
-    var silent = 0;
-    _ampSub = widget.audio.amplitude().listen((a) {
-      if (a.current > -35) {
-        heard = true;
-        silent = 0;
-      } else if (heard) {
-        silent++;
-        if (silent >= 10 && !stop.isCompleted) stop.complete();
-      }
-    });
-    await Future.any([
-      stop.future,
-      Future<void>.delayed(const Duration(seconds: 4)),
-    ]);
-    await _ampSub?.cancel();
-    _ampSub = null;
-    _stop = null;
+    if (!mounted) return;
+    if (!await micAllowed(context, widget.audio)) return;
     if (!_alive(cycle)) return;
-    final path = await widget.audio.stopRecording();
+    final path = await _take.record(
+      max: const Duration(seconds: 4),
+      silentTicks: 10,
+      onStarted: () => setState(() {
+        _phase = _SayPhase.recording;
+        _result = null;
+      }),
+    );
+    if (!_alive(cycle)) return;
+    if (path == null) {
+      _set(_SayPhase.idle);
+      return;
+    }
     _set(_SayPhase.checking);
-    final result = path == null
-        ? null
-        : await widget.audio.pronunciation.checkPair(
-            path,
-            _item.word,
-            _item.other,
-          );
+    final result = await widget.audio.pronunciation.checkPair(
+      path,
+      _item.word,
+      _item.other,
+    );
     if (!_alive(cycle)) return;
     _attempt++;
     if (result == null) {
@@ -769,9 +746,11 @@ class _SayDrillScreenState extends State<SayDrillScreen>
     });
   }
 
-  Future<void> _next([int? selfScore]) async {
+  Future<void> _next([int? selfScore]) => _taps.run(() async {
+    if (_done) return;
     await _cancel();
     await widget.audio.deleteLast();
+    if (!mounted) return;
     _scores.add(selfScore ?? _best);
     setState(() {
       _index++;
@@ -788,7 +767,7 @@ class _SayDrillScreenState extends State<SayDrillScreen>
       );
       if (mounted) setState(() {});
     }
-  }
+  });
 
   void _restart() {
     setState(() {
@@ -957,10 +936,7 @@ class _SayDrillScreenState extends State<SayDrillScreen>
           height: 48,
           child: _phase == _SayPhase.recording
               ? TextButton.icon(
-                  onPressed: () {
-                    final s = _stop;
-                    if (s != null && !s.isCompleted) s.complete();
-                  },
+                  onPressed: _take.finish,
                   style: TextButton.styleFrom(foregroundColor: scheme.error),
                   icon: const Icon(Icons.fiber_manual_record),
                   label: const Text('Говори! Торкнись, щоб закінчити'),

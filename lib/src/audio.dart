@@ -36,15 +36,32 @@ class AudioService {
     _dir = Directory('${(await getTemporaryDirectory()).path}/recordings');
     await clearAll();
     await _dir!.create(recursive: true);
-    await _tts.setLanguage(ttsLanguage);
-    await _tts.setSpeechRate(0.4);
-    await _tts.awaitSpeakCompletion(true);
+    // Голос телефону — лише запасний. Не чекаємо на нього: якщо рушій
+    // мовлення завис, застосунок однаково має відкритися.
+    unawaited(_initTts());
     _lifecycle ??= AppLifecycleListener(
       onHide: _onHide,
       onShow: () => hidden.value = false,
     );
     // Модель вантажиться у фоні, щоб перше слово не чекало.
     pronunciation.warmUp();
+  }
+
+  Future<void> _initTts() async {
+    try {
+      await _tts.setLanguage(ttsLanguage);
+      await _tts.setSpeechRate(0.4);
+      await _tts.awaitSpeakCompletion(true);
+    } catch (_) {
+      // Нема голосу: еталони вбудовані, він потрібен лише як запасний.
+    }
+  }
+
+  /// Голос телефону хоч раз говорив (інакше зупиняти нема чого).
+  bool _ttsUsed = false;
+
+  Future<void> _stopTts() async {
+    if (_ttsUsed) await _tts.stop();
   }
 
   Future<bool> hasMicPermission() => _recorder.hasPermission();
@@ -73,23 +90,16 @@ class AudioService {
     hidden.value = true;
     _interrupt();
     await _player.stop();
-    await _tts.stop();
-    if (await _recorder.isRecording()) {
-      // Недописаний запис видаляємо одразу, а не при закритті застосунку.
-      final path = await _recorder.stop();
-      if (path != null) {
-        final f = File(path);
-        if (await f.exists()) await f.delete();
-      }
-    }
-    await deleteLast();
+    await _stopTts();
+    // Недописаний запис видаляємо одразу, а не при закритті застосунку.
+    await discardRecording();
   }
 
   Future<void> _speak(int gen, String text, String? asset) async {
     if (hidden.value) return;
     if (asset != null) asset = audioAsset(asset);
     await _player.stop();
-    await _tts.stop();
+    await _stopTts();
     if (gen != _gen) return;
     if (asset != null && !_missingAssets.contains(asset)) {
       try {
@@ -102,6 +112,7 @@ class AudioService {
         _missingAssets.add(asset);
       }
     }
+    _ttsUsed = true;
     await _tts.speak(text);
   }
 
@@ -123,7 +134,7 @@ class AudioService {
   Future<void> startRecording() async {
     final gen = _interrupt();
     await _player.stop();
-    await _tts.stop();
+    await _stopTts();
     await deleteLast();
     if (hidden.value) return;
     final path =
@@ -150,13 +161,30 @@ class AudioService {
     return _lastRecording;
   }
 
+  /// Вимикає мікрофон і стирає записане: запис скасовано.
+  Future<void> discardRecording() async {
+    if (await _recorder.isRecording()) {
+      final path = await _recorder.stop();
+      if (path != null) await _delete(path);
+    }
+    await deleteLast();
+  }
+
+  Future<void> _delete(String path) async {
+    try {
+      await File(path).delete();
+    } on FileSystemException {
+      // Файл уже стерто.
+    }
+  }
+
   /// Гучність мікрофона (dBFS) кожні 100 мс під час запису.
   Stream<Amplitude> amplitude() =>
       _recorder.onAmplitudeChanged(const Duration(milliseconds: 100));
 
   Future<void> stopAll() async {
     _interrupt();
-    await _tts.stop();
+    await _stopTts();
     await _player.stop();
   }
 
@@ -166,7 +194,7 @@ class AudioService {
   Future<void> _playLast(int gen) async {
     final path = _lastRecording;
     if (path == null || hidden.value) return;
-    await _tts.stop();
+    await _stopTts();
     await _player.setFilePath(path);
     if (gen != _gen) return;
     await _playToEnd(gen);
@@ -185,10 +213,7 @@ class AudioService {
   Future<void> deleteLast() async {
     final path = _lastRecording;
     _lastRecording = null;
-    if (path != null) {
-      final f = File(path);
-      if (await f.exists()) await f.delete();
-    }
+    if (path != null) await _delete(path);
   }
 
   Future<void> clearAll() async {
@@ -205,6 +230,6 @@ class AudioService {
     await clearAll();
     await _recorder.dispose();
     await _player.dispose();
-    await _tts.stop();
+    await _stopTts();
   }
 }
