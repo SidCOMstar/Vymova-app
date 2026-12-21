@@ -142,10 +142,17 @@ jobs:
           # прибираємо збірку APK і непотрібні раннеру інструменти.
           rm -rf build/app/intermediates build/app/outputs/flutter-apk
           df -h / | tail -1
-          flutter build appbundle --release --flavor uk
           v=$(grep '^version:' pubspec.yaml | awk '{print $2}' | cut -d+ -f1)
-          cp build/app/outputs/bundle/ukRelease/app-uk-release.aab "vymova-$v.aab"
-          gh release upload "test-$v" "vymova-$v.aab" --clobber
+          # Окремий .aab для кожного видання (окремий додаток у Google Play).
+          for f in $EDITIONS; do
+            case $f in uk) n="vymova-$v.aab";; *) n="vymova-$f-$v.aab";; esac
+            echo "::notice::Збираю .aab $f: вільно $(df -h / | tail -1 | awk '{print $4}')"
+            flutter build appbundle --release --flavor $f
+            cp "build/app/outputs/bundle/${f}Release/app-$f-release.aab" "$n"
+            gh release upload "test-$v" "$n" --clobber
+            # Місця мало: прибираємо проміжні файли і сам .aab перед наступним виданням.
+            rm -rf build/app/intermediates build/app/outputs build/app/tmp "$n"
+          done
       - name: Keep only the 10 newest APKs
         if: github.event_name != 'pull_request' || github.event.pull_request.head.repo.full_name == github.repository
         env:
