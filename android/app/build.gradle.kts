@@ -4,6 +4,12 @@ plugins {
     id("dev.flutter.flutter-gradle-plugin")
 }
 
+// Збірка для Google Play — та, яку підписує ключ завантаження. Усе інше —
+// тестові збірки: у них свій ID (….test) і назва «… тест», тож вони стоять
+// поруч із версією з Google Play, а підробка, підписана відкритим тестовим
+// ключем із цього репозиторію, не може прикинутися її оновленням.
+val isPlayBuild = System.getenv("UPLOAD_KEYSTORE_PATH") != null
+
 android {
     namespace = "ua.repeat.repeat"
     compileSdk = flutter.compileSdkVersion
@@ -64,18 +70,27 @@ android {
         create("uk") {
             dimension = "edition"
             applicationId = "ua.vymova.uk"
+            manifestPlaceholders["appLabel"] =
+                if (isPlayBuild) "@string/app_name" else "Vymova тест"
         }
         create("usa") {
             dimension = "edition"
             applicationId = "ua.vymova.usa"
+            manifestPlaceholders["appLabel"] =
+                if (isPlayBuild) "@string/app_name" else "Vymova USA тест"
         }
         create("de") {
             dimension = "edition"
             applicationId = "ua.vymova.de"
+            manifestPlaceholders["appLabel"] =
+                if (isPlayBuild) "@string/app_name" else "Vymova DE тест"
         }
     }
 
     buildTypes {
+        configureEach {
+            if (!isPlayBuild) applicationIdSuffix = ".test"
+        }
         release {
             // Тестові APK — тестовим ключем (ставляться поверх старих),
             // файл .aab для Google Play — ключем завантаження.
