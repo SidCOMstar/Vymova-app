@@ -12,7 +12,6 @@ const pictureOf = <String, String>{
   // Частина 1
   'linkers3': 'linkers2',
   // A1, частина 2
-  'numbers2': 'numbers',
   'days': 'time',
   'seasons': 'weather',
   'time2': 'time',
@@ -40,7 +39,6 @@ const pictureOf = <String, String>{
   'verbs5': 'actions',
   'routine': 'time',
   'likes': 'feelings',
-  'numbers3': 'numbers',
   'calendar': 'time',
   'where': 'things',
   'animals3': 'animals',

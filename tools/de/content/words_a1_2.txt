@@ -1,14 +1,5 @@
 # A1 частина 2. Формат як у words_0_a1_1.txt.
 
-## numbers2 | Числа 2 | A1 | 2
-sechs | sechs | - | шість | Ich stehe um sechs Uhr auf. | Я встаю о шостій. | ach
-sieben | sieben | - | сім | Die Woche hat sieben Tage. | У тижні сім днів. | ie
-acht | acht | - | вісім | Der Film beginnt um acht. | Фільм починається о восьмій. | ach
-neun | neun | - | дев'ять | Mein Sohn ist neun Jahre alt. | Моєму синові дев'ять років. | eu
-elf | elf | - | одинадцять | Wir haben elf Katzen und einen Hund. | У нас одинадцять кішок і один собака. | -
-zwanzig | zwanzig | - | двадцять | Das kostet zwanzig Euro. | Це коштує двадцять євро. | ich
-hundert | hundert | - | сто | Mein Opa wird hundert Jahre alt. | Моєму дідусеві виповнюється сто років. | er
-
 ## days | Дні тижня | A1 | 2
 montag | der Montag | die Montage | понеділок | Am Montag arbeite ich. | У понеділок я працюю. | final
 dienstag | der Dienstag | die Dienstage | вівторок | Am Dienstag gehe ich zum Arzt. | У вівторок я йду до лікаря. | final

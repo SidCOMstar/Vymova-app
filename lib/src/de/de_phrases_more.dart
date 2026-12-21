@@ -11,7 +11,7 @@ const deSentenceSetsMore = <Talk>[
     'Дні, час і плани',
     level: 'A1',
     part: 2,
-    groups: ['days', 'time2', 'numbers2'],
+    groups: ['days', 'time2'],
     [
       Say(
         'ds1b_week1',
@@ -275,7 +275,7 @@ const deSentenceSetsMore = <Talk>[
     'Гроші, місяці й календар',
     level: 'A1',
     part: 3,
-    groups: ['numbers3', 'calendar', 'food3'],
+    groups: ['calendar', 'food3'],
     [
       Say(
         'ds1c_money1',
@@ -3631,7 +3631,7 @@ const deDialoguesMore = <Talk>[
     'Купуєш овочі й фрукти',
     level: 'A1',
     part: 2,
-    groups: ['fruit', 'numbers2', 'verbs3'],
+    groups: ['fruit', 'verbs3'],
     isDialogue: true,
     [
       Say(
@@ -3863,7 +3863,7 @@ const deDialoguesMore = <Talk>[
     'У магазині одягу',
     level: 'A1',
     part: 3,
-    groups: ['clothes3', 'colours2', 'numbers3'],
+    groups: ['clothes3', 'colours2'],
     isDialogue: true,
     [
       Say(
@@ -3949,7 +3949,7 @@ const deDialoguesMore = <Talk>[
     'Телефонуєш у практику',
     level: 'A1',
     part: 3,
-    groups: ['calendar', 'numbers3', 'where'],
+    groups: ['calendar', 'where'],
     isDialogue: true,
     [
       Say(

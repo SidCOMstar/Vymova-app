@@ -384,7 +384,7 @@ const _enSentenceSets = <Talk>[
     'Тварини роблять дивні речі',
     level: 'A1',
     part: 2,
-    groups: ['animals2', 'verbs3', 'numbers2'],
+    groups: ['animals2', 'verbs3'],
     [
       Say(
         's1b_farm1',
@@ -477,7 +477,7 @@ const _enSentenceSets = <Talk>[
     'Що я роблю зранку до вечора',
     level: 'A1',
     part: 3,
-    groups: ['routine', 'home3', 'numbers3'],
+    groups: ['routine', 'home3'],
     [
       Say(
         's1c_day1',
@@ -673,7 +673,7 @@ const _enSentenceSets = <Talk>[
     'Продукти, ціни і числа',
     level: 'A1',
     part: 3,
-    groups: ['food3', 'numbers3', 'describe5'],
+    groups: ['food3', 'describe5'],
     [
       Say(
         's1c_shop1',
@@ -11192,7 +11192,7 @@ const _enDialogues = <Talk>[
     'Ти знайомишся з новим сусідом',
     level: 'A1',
     part: 2,
-    groups: ['people', 'family2', 'numbers2'],
+    groups: ['people', 'family2'],
     isDialogue: true,
     [
       Say(
@@ -11490,7 +11490,7 @@ const _enDialogues = <Talk>[
     'Ти купуєш овочі',
     level: 'A1',
     part: 2,
-    groups: ['fruit', 'numbers2', 'verbs3'],
+    groups: ['fruit', 'verbs3'],
     isDialogue: true,
     [
       Say(
@@ -11813,7 +11813,7 @@ const _enDialogues = <Talk>[
     'Ви з другом говорите про дати',
     level: 'A1',
     part: 3,
-    groups: ['calendar', 'numbers3', 'hobbies'],
+    groups: ['calendar', 'hobbies'],
     isDialogue: true,
     [
       Say(
@@ -11868,7 +11868,7 @@ const _enDialogues = <Talk>[
     'Ти з другом у супермаркеті',
     level: 'A1',
     part: 3,
-    groups: ['food3', 'numbers3', 'verbs5'],
+    groups: ['food3', 'verbs5'],
     isDialogue: true,
     [
       Say(

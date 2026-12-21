@@ -99,15 +99,6 @@ spass | der Spaß | - | задоволення, забава | Deutsch macht Spa
 lecker | lecker | - | смачний | Der Kuchen ist lecker. | Пиріг смачний. | er
 toll | toll | - | чудовий | Das ist eine tolle Idee! | Це чудова ідея! | short
 
-## numbers3 | Числа 3 | A1 | 3
-dreizehn | dreizehn | - | тринадцять | Meine Tochter ist dreizehn. | Моїй доньці тринадцять. | z
-fuenfzehn | fünfzehn | - | п'ятнадцять | Der Bus kommt in fünfzehn Minuten. | Автобус прийде за п'ятнадцять хвилин. | ue
-dreissig | dreißig | - | тридцять | Ich bin dreißig Jahre alt. | Мені тридцять років. | ss
-fuenfzig | fünfzig | - | п'ятдесят | Das Ticket kostet fünfzig Euro. | Квиток коштує п'ятдесят євро. | ich
-tausend | tausend | - | тисяча | Die Stadt ist tausend Jahre alt. | Місту тисяча років. | au_eu
-euro | der Euro | die Euro | євро | Das kostet zehn Euro. | Це коштує десять євро. | eu
-cent | der Cent | die Cent | цент | Ich habe nur fünf Cent. | У мене лише п'ять центів. | z
-
 ## calendar | Календар | A1 | 3
 januar | der Januar | - | січень | Im Januar ist es kalt. | У січні холодно. | j
 februar | der Februar | - | лютий | Der Februar ist kurz. | Лютий короткий. | -

@@ -71,13 +71,47 @@ neu | neu | - | новий | Ich habe ein neues Handy. | У мене новий 
 schoen | schön | - | гарний | Berlin ist schön. | Берлін гарний. | oe
 
 ## numbers | Числа | A1 | 1
+null | null | - | нуль | Draußen sind null Grad. | Надворі нуль градусів. | -
 eins | eins | - | один | Ich habe eins, du hast zwei. | У мене один, у тебе два. | ei
 zwei | zwei | - | два | Zwei Kaffee, bitte. | Дві кави, будь ласка. | z
 drei | drei | - | три | Ich habe drei Katzen. | У мене три кішки. | ei
 vier | vier | - | чотири | Der Tisch hat vier Beine. | У стола чотири ніжки. | ie
 fuenf | fünf | - | п'ять | Der Bus kommt in fünf Minuten. | Автобус приїде за п'ять хвилин. | ue
+sechs | sechs | - | шість | Ich stehe um sechs Uhr auf. | Я встаю о шостій. | ach
+sieben | sieben | - | сім | Die Woche hat sieben Tage. | У тижні сім днів. | ie
+acht | acht | - | вісім | Der Film beginnt um acht. | Фільм починається о восьмій. | ach
+neun | neun | - | дев'ять | Mein Sohn ist neun Jahre alt. | Моєму синові дев'ять років. | eu
 zehn | zehn | - | десять | Ich arbeite zehn Stunden. | Я працюю десять годин. | z
+elf | elf | - | одинадцять | Wir haben elf Katzen und einen Hund. | У нас одинадцять кішок і один собака. | -
 zwoelf | zwölf | - | дванадцять | Wir essen um zwölf Uhr. | Ми обідаємо о дванадцятій. | oe
+dreizehn | dreizehn | - | тринадцять | Meine Tochter ist dreizehn. | Моїй доньці тринадцять. | z
+vierzehn | vierzehn | - | чотирнадцять | Der Kurs dauert vierzehn Tage. | Курс триває чотирнадцять днів. | ie
+fuenfzehn | fünfzehn | - | п'ятнадцять | Der Bus kommt in fünfzehn Minuten. | Автобус прийде за п'ятнадцять хвилин. | ue
+sechzehn | sechzehn | - | шістнадцять | Mein Bruder ist sechzehn. | Моєму братові шістнадцять. | ich
+siebzehn | siebzehn | - | сімнадцять | Der Laden schließt um siebzehn Uhr. | Магазин зачиняється о сімнадцятій. | ie
+achtzehn | achtzehn | - | вісімнадцять | Mit achtzehn darf man Auto fahren. | З вісімнадцяти можна водити машину. | ach
+neunzehn | neunzehn | - | дев'ятнадцять | Der Zug fährt um neunzehn Uhr. | Потяг відходить о дев'ятнадцятій. | eu
+zwanzig | zwanzig | - | двадцять | Das kostet zwanzig Euro. | Це коштує двадцять євро. | ich
+dreissig | dreißig | - | тридцять | Ich bin dreißig Jahre alt. | Мені тридцять років. | ss
+vierzig | vierzig | - | сорок | Ich arbeite vierzig Stunden pro Woche. | Я працюю сорок годин на тиждень. | ie
+fuenfzig | fünfzig | - | п'ятдесят | Das Ticket kostet fünfzig Euro. | Квиток коштує п'ятдесят євро. | ich
+sechzig | sechzig | - | шістдесят | Eine Stunde hat sechzig Minuten. | В одній годині шістдесят хвилин. | ich
+siebzig | siebzig | - | сімдесят | Meine Oma ist siebzig Jahre alt. | Моїй бабусі сімдесят років. | ie
+achtzig | achtzig | - | вісімдесят | Hier darf man achtzig fahren. | Тут можна їхати вісімдесят. | ach
+neunzig | neunzig | - | дев'яносто | Mein Opa ist neunzig. | Моєму дідусеві дев'яносто. | eu
+hundert | hundert | - | сто | Mein Opa wird hundert Jahre alt. | Моєму дідусеві виповнюється сто років. | er
+zweihundert | zweihundert | - | двісті | Das Handy kostet zweihundert Euro. | Телефон коштує двісті євро. | ei
+tausend | tausend | - | тисяча | Die Stadt ist tausend Jahre alt. | Місту тисяча років. | au_eu
+million | die Million | die Millionen | мільйон | Die Stadt hat eine Million Einwohner. | У місті мільйон жителів. | -
+
+## ordinals | Порядкові числа | A1 | 1
+erste | erste | - | перший | Das ist mein erster Tag hier. | Це мій перший день тут. | er
+zweite | zweite | - | другий | Nehmen Sie die zweite Straße links. | Поверніть на другу вулицю ліворуч. | z
+dritte | dritte | - | третій | Ich wohne im dritten Stock. | Я живу на четвертому поверсі. | short
+letzte | letzte | - | останній | Das ist der letzte Bus. | Це останній автобус. | z
+naechste | nächste | - | наступний | Wann kommt der nächste Zug? | Коли наступний потяг? | ich
+stock | der Stock | die Stockwerke | поверх | Die Wohnung ist im zweiten Stock. | Квартира на третьому поверсі. | sp
+mal | das Mal | die Male | раз | Das erste Mal in Berlin! | Уперше в Берліні! | -
 
 ## time | Час | A1 | 1
 tag | der Tag | die Tage | день | Guten Tag! | Добрий день! | final
@@ -123,6 +157,8 @@ rechnung | die Rechnung | die Rechnungen | рахунок | Die Rechnung, bitte!
 broetchen | das Brötchen | die Brötchen | булочка | Zwei Brötchen, bitte. | Дві булочки, будь ласка. | oe
 kuchen | der Kuchen | die Kuchen | пиріг | Der Kuchen ist sehr lecker. | Пиріг дуже смачний. | ach
 zucker | der Zucker | - | цукор | Mit Zucker oder ohne? | З цукром чи без? | z
+euro | der Euro | die Euro | євро | Das kostet zehn Euro. | Це коштує десять євро. | eu
+cent | der Cent | die Cent | цент | Ich habe nur fünf Cent. | У мене лише п'ять центів. | z
 
 ## polite | Ввічливість | A1 | 1
 bitte | bitte | - | будь ласка; прошу | Bitte schön! | Будь ласка! | short
