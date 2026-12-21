@@ -1,0 +1,145 @@
+# B2 частина 6.
+
+## idioms6 | Ідіоми 6 | B2 | 6
+reinen_wein | reinen Wein einschenken | - | сказати чисту правду | Ich muss dir reinen Wein einschenken. | Мушу сказати тобі всю правду. | ei
+haare_raufen | die Haare raufen | - | рвати на собі волосся | Bei diesem Chaos könnte ich mir die Haare raufen. | Через цей хаос я готовий рвати на собі волосся. | au_eu
+flinte_korn | die Flinte ins Korn werfen | - | опустити руки | Wirf nicht gleich die Flinte ins Korn! | Не опускай одразу руки! | -
+allen_wolken | aus allen Wolken fallen | - | бути приголомшеним | Als ich das hörte, fiel ich aus allen Wolken. | Коли я це почув, то був приголомшений. | -
+schwarz_weiss | schwarz auf weiß | - | чорним по білому | Das will ich schwarz auf weiß haben. | Я хочу мати це чорним по білому. | sch
+unter_teppich | unter den Teppich kehren | - | замести під килим | Man darf das Problem nicht unter den Teppich kehren. | Не можна замітати проблему під килим. | -
+leviten_lesen | die Leviten lesen | - | дати прочухана | Der Trainer hat uns die Leviten gelesen. | Тренер дав нам прочухана. | s
+
+## cleft | Наголос: Was ich brauche, ist… | B2 | 6
+was_ich_brauche | was ich brauche, ist | - | що мені потрібно, то це | Was ich brauche, ist ein bisschen Ruhe. | Що мені потрібно, то це трохи спокою. | au_eu
+das_einzige_was | das Einzige, was | - | єдине, що | Das Einzige, was zählt, ist die Gesundheit. | Єдине, що має значення, — здоров'я. | ei
+worauf_es_ankommt | worauf es ankommt | - | що головне | Worauf es ankommt, ist Geduld. | Головне — терпіння. | au_eu
+der_grund_warum | der Grund, warum | - | причина, чому | Der Grund, warum ich anrufe, ist dein Brief. | Причина, чому я дзвоню, — твій лист. | final
+es_war_der | es war … , der | - | саме … зробив | Es war mein Bruder, der mir geholfen hat. | Саме мій брат мені допоміг. | -
+wovon_ich_traeume | wovon ich träume | - | про що я мрію | Wovon ich träume, ist eine Reise nach Japan. | Про що я мрію, то це про подорож до Японії. | ae
+was_mich_stoert | was mich stört, ist | - | що мене дратує, то це | Was mich stört, ist der Lärm. | Що мене дратує, то це шум. | oe
+
+## immigration | Еміграція | B2 | 6
+einwanderung | die Einwanderung | -en | імміграція | Das Land regelt die Einwanderung neu. | Країна по-новому регулює імміграцію. | ng
+integrationskurs | der Integrationskurs | -e | інтеграційний курс | Der Integrationskurs hat sechshundert Stunden. | Інтеграційний курс має шістсот годин. | -
+auslaenderbehoerde | die Ausländerbehörde | -n | відомство у справах іноземців | Ich habe einen Termin bei der Ausländerbehörde. | У мене запис до відомства у справах іноземців. | oe
+anerkennung | die Anerkennung | -en | визнання диплома | Die Anerkennung meines Diploms dauert lange. | Визнання мого диплома триває довго. | ng
+fluechtling | der Flüchtling | -e | біженець | Viele Flüchtlinge haben hier Arbeit gefunden. | Багато біженців знайшли тут роботу. | ue
+abschiebung | die Abschiebung | -en | депортація | Die Abschiebung wurde gestoppt. | Депортацію зупинили. | ie
+arbeitserlaubnis | die Arbeitserlaubnis | -se | дозвіл на роботу | Mit der Arbeitserlaubnis darf sie sofort anfangen. | З дозволом на роботу вона може одразу почати. | au_eu
+
+## investing | Інвестиції | B2 | 6
+aktie | die Aktie | -n | акція | Er hat Aktien einer Autofirma gekauft. | Він купив акції автомобільної компанії. | e_end
+rendite | die Rendite | -n | дохідність | Die Rendite liegt bei fünf Prozent. | Дохідність — п'ять відсотків. | e_end
+dividende | die Dividende | -n | дивіденд | Die Firma zahlt eine hohe Dividende. | Компанія виплачує високий дивіденд. | e_end
+fonds | der Fonds | - | фонд | Ich spare monatlich in einen Fonds. | Я щомісяця відкладаю у фонд. | -
+portfolio | das Portfolio | -s | портфель інвестицій | Ein breites Portfolio senkt das Risiko. | Широкий портфель зменшує ризик. | -
+boerse | die Börse | -n | біржа | An der Börse fallen heute die Kurse. | На біржі сьогодні падають курси. | oe
+risiko_streuen | das Risiko streuen | - | розподіляти ризик | Man sollte das Risiko streuen. | Варто розподіляти ризик. | sp
+
+## architecture | Архітектура | B2 | 6
+fassade | die Fassade | -n | фасад | Die Fassade wurde frisch gestrichen. | Фасад щойно пофарбували. | e_end
+grundriss | der Grundriss | -e | план поверху | Der Grundriss der Wohnung ist praktisch. | План квартири практичний. | short
+neubau | der Neubau | -ten | новобудова | Wir wohnen in einem Neubau. | Ми живемо в новобудові. | eu
+altbau | der Altbau | -ten | старий будинок | Der Altbau hat hohe Decken. | Старий будинок має високі стелі. | au_eu
+denkmalgeschuetzt | denkmalgeschützt | - | пам'ятка архітектури | Das Rathaus ist denkmalgeschützt. | Ратуша — пам'ятка архітектури. | ue
+baugenehmigung | die Baugenehmigung | -en | дозвіл на будівництво | Die Baugenehmigung liegt endlich vor. | Дозвіл на будівництво нарешті є. | ng
+gewoelbe | das Gewölbe | - | склепіння | Das Gewölbe der Kirche ist sehr alt. | Склепіння церкви дуже старе. | oe
+
+## consumerism | Споживання | B2 | 6
+konsum | der Konsum | - | споживання | Der Konsum von Fleisch sinkt. | Споживання м'яса зменшується. | -
+wegwerfgesellschaft | die Wegwerfgesellschaft | -en | суспільство одноразових речей | Wir leben in einer Wegwerfgesellschaft. | Ми живемо в суспільстві одноразових речей. | w
+impulskauf | der Impulskauf | -käufe | імпульсивна покупка | Die Jacke war ein Impulskauf. | Куртка була імпульсивною покупкою. | au_eu
+kaufsucht | die Kaufsucht | - | залежність від покупок | Kaufsucht kann zu Schulden führen. | Залежність від покупок може призвести до боргів. | ach
+verzicht | der Verzicht | - | відмова від чогось | Verzicht kann auch befreien. | Відмова від чогось теж може звільняти. | ich
+konsumverhalten | das Konsumverhalten | - | споживча поведінка | Das Konsumverhalten hat sich verändert. | Споживча поведінка змінилася. | ae
+markenzwang | der Markenzwang | - | гонитва за брендами | Bei Jugendlichen gibt es oft Markenzwang. | У підлітків часто буває гонитва за брендами. | z
+
+## ageing | Старіння і довголіття | B2 | 6
+lebenserwartung | die Lebenserwartung | -en | тривалість життя | Die Lebenserwartung steigt weiter. | Тривалість життя продовжує зростати. | ng
+pflegeheim | das Pflegeheim | -e | будинок догляду | Meine Oma lebt im Pflegeheim. | Моя бабуся живе в будинку догляду. | ei
+demenz | die Demenz | - | деменція | Demenz verändert das ganze Familienleben. | Деменція змінює все сімейне життя. | z
+ruestig | rüstig | - | бадьорий | Mit achtzig ist er noch sehr rüstig. | У вісімдесят він ще дуже бадьорий. | ich
+altersarmut | die Altersarmut | - | бідність у старості | Altersarmut betrifft vor allem Frauen. | Бідність у старості торкається насамперед жінок. | -
+generationenvertrag | der Generationenvertrag | -verträge | договір поколінь | Die Rente beruht auf dem Generationenvertrag. | Пенсія тримається на договорі поколінь. | -
+betreutes_wohnen | betreutes Wohnen | - | житло з доглядом | Betreutes Wohnen gibt Senioren Sicherheit. | Житло з доглядом дає літнім людям безпеку. | eu
+
+## filmmaking | Кіновиробництво | B2 | 6
+drehbuch | das Drehbuch | -bücher | сценарій | Das Drehbuch hat drei Jahre gedauert. | Над сценарієм працювали три роки. | ach
+hauptrolle | die Hauptrolle | -n | головна роль | Sie spielt die Hauptrolle. | Вона грає головну роль. | au_eu
+drehort | der Drehort | -e | місце зйомок | Der Drehort ist ein altes Schloss. | Місце зйомок — старий замок. | -
+filmschnitt | der Filmschnitt | -e | монтаж | Der Filmschnitt macht den Film spannend. | Монтаж робить фільм захопливим. | sch
+abspann | der Abspann | -e | фінальні титри | Nach dem Abspann kommt noch eine Szene. | Після титрів є ще одна сцена. | sp
+kamerafuehrung | die Kameraführung | -en | операторська робота | Die Kameraführung ist großartig. | Операторська робота чудова. | ue
+dreharbeiten | die Dreharbeiten | - | зйомки | Die Dreharbeiten beginnen im Sommer. | Зйомки починаються влітку. | ei
+
+## nutrition | Харчування | B2 | 6
+ballaststoffe | die Ballaststoffe | - | клітковина | Vollkornbrot enthält viele Ballaststoffe. | Цільнозерновий хліб містить багато клітковини. | sp
+kohlenhydrate | die Kohlenhydrate | - | вуглеводи | Nudeln haben viele Kohlenhydrate. | Макарони містять багато вуглеводів. | -
+mangelernaehrung | die Mangelernährung | - | неповноцінне харчування | Mangelernährung schwächt das Immunsystem. | Неповноцінне харчування послаблює імунітет. | ae
+naehrstoff | der Nährstoff | -e | поживна речовина | Gemüse liefert wichtige Nährstoffe. | Овочі дають важливі поживні речовини. | ae
+kaloriengehalt | der Kaloriengehalt | -e | калорійність | Der Kaloriengehalt steht auf der Packung. | Калорійність вказана на упаковці. | -
+vollwertkost | die Vollwertkost | - | повноцінне харчування | Vollwertkost enthält wenig Zucker. | Повноцінне харчування містить мало цукру. | v
+suessstoff | der Süßstoff | -e | цукрозамінник | Im Kaffee nehme ich Süßstoff. | У каву я кладу цукрозамінник. | sp
+
+## fraud | Шахрайство | B2 | 6
+betrueger | der Betrüger | - | шахрай | Der Betrüger gab sich als Polizist aus. | Шахрай видавав себе за поліцейського. | ue
+faelschung | die Fälschung | -en | підробка | Das Bild ist eine Fälschung. | Картина — підробка. | ae
+enkeltrick | der Enkeltrick | -s | шахрайство «онук у біді» | Der Enkeltrick zielt auf ältere Menschen. | Схема «онук у біді» спрямована на літніх людей. | ei
+abzocke | die Abzocke | - | обдирання | Diese Preise sind reine Abzocke. | Такі ціни — суцільне обдирання. | z
+identitaetsdiebstahl | der Identitätsdiebstahl | -stähle | крадіжка особистих даних | Nach dem Identitätsdiebstahl war das Konto leer. | Після крадіжки особистих даних рахунок був порожній. | ie
+geldwaesche | die Geldwäsche | - | відмивання грошей | Die Bank meldet den Verdacht auf Geldwäsche. | Банк повідомляє про підозру на відмивання грошей. | ae
+schneeballsystem | das Schneeballsystem | -e | фінансова піраміда | Das Investment war ein Schneeballsystem. | Ця інвестиція була фінансовою пірамідою. | sch
+
+## volunteering | Волонтерство | B2 | 6
+ehrenamt | das Ehrenamt | -ämter | волонтерська посада | Sie übt ein Ehrenamt im Sportverein aus. | Вона волонтерить у спортивному клубі. | -
+hilfsorganisation | die Hilfsorganisation | -en | благодійна організація | Die Hilfsorganisation schickt Ärzte ins Ausland. | Благодійна організація відправляє лікарів за кордон. | -
+freiwilligendienst | der Freiwilligendienst | -e | волонтерська служба | Nach der Schule macht er einen Freiwilligendienst. | Після школи він проходить волонтерську службу. | ei
+nachbarschaftshilfe | die Nachbarschaftshilfe | - | сусідська допомога | Nachbarschaftshilfe funktioniert hier sehr gut. | Сусідська допомога тут працює дуже добре. | ach
+helferkreis | der Helferkreis | -e | група помічників | Der Helferkreis unterstützt neue Familien. | Група помічників підтримує нові родини. | ei
+engagement | das Engagement | -s | залученість, участь | Danke für Ihr Engagement! | Дякуємо за вашу участь! | -
+spendenaufruf | der Spendenaufruf | -e | заклик до пожертв | Der Spendenaufruf war ein großer Erfolg. | Заклик до пожертв мав великий успіх. | au_eu
+
+## strong_feelings | Сильні емоції | B2 | 6
+verzweiflung | die Verzweiflung | - | відчай | In ihrer Verzweiflung rief sie die Polizei. | У відчаї вона викликала поліцію. | ei
+empoerung | die Empörung | -en | обурення | Die Entscheidung löste Empörung aus. | Рішення викликало обурення. | oe
+fassungslos | fassungslos | - | приголомшений | Wir waren völlig fassungslos. | Ми були зовсім приголомшені. | short
+eifersucht | die Eifersucht | - | ревнощі | Eifersucht zerstört Beziehungen. | Ревнощі руйнують стосунки. | ei
+euphorie | die Euphorie | -n | ейфорія | Nach dem Sieg herrschte Euphorie. | Після перемоги панувала ейфорія. | eu
+abscheu | der Abscheu | - | огида | Er empfindet Abscheu vor Gewalt. | Він відчуває огиду до насильства. | au_eu
+wehmut | die Wehmut | - | світлий сум | Mit Wehmut denke ich an meine Kindheit. | Зі світлим сумом згадую дитинство. | -
+
+## cars_ev | Електромобілі | B2 | 6
+elektroauto | das Elektroauto | -s | електромобіль | Unser neues Elektroauto ist sehr leise. | Наш новий електромобіль дуже тихий. | au_eu
+ladesaeule | die Ladesäule | -n | зарядна станція | Die nächste Ladesäule ist zwei Kilometer entfernt. | Найближча зарядна станція за два кілометри. | ae
+hybridantrieb | der Hybridantrieb | -e | гібридний привід | Das Taxi hat einen Hybridantrieb. | Таксі має гібридний привід. | ie
+schnellladung | die Schnellladung | -en | швидка зарядка | Mit Schnellladung ist der Akku in zwanzig Minuten voll. | Зі швидкою зарядкою акумулятор повний за двадцять хвилин. | ng
+reichweitenangst | die Reichweitenangst | - | страх не доїхати | Reichweitenangst ist bei neuen Fahrern häufig. | Страх не доїхати часто буває в нових водіїв. | ei
+verbrenner | der Verbrenner | - | авто з ДВЗ | Ab wann dürfen keine Verbrenner mehr verkauft werden? | З якого часу не можна буде продавати авто з ДВЗ? | er
+wallbox | die Wallbox | -en | домашня зарядка | Wir laden das Auto an der Wallbox in der Garage. | Ми заряджаємо авто від домашньої зарядки в гаражі. | -
+
+## it_containers | Контейнери | B2 | 6
+container_it | der Container | - | контейнер | Jeder Dienst läuft in einem eigenen Container. | Кожен сервіс працює у власному контейнері. | -
+image_it | das Container-Image | -s | образ контейнера | Das Container-Image ist nur hundert Megabyte groß. | Образ контейнера має лише сто мегабайт. | -
+orchestrierung | die Orchestrierung | -en | оркестрація | Für die Orchestrierung nutzen wir Kubernetes. | Для оркестрації ми використовуємо Kubernetes. | ng
+pod | der Pod | -s | под | Der Pod startet immer wieder neu. | Под постійно перезапускається. | -
+volume_it | das Volume | -s | том для даних | Die Daten liegen auf einem Volume. | Дані лежать на окремому томі. | -
+registry | die Registry | -s | реєстр образів | Das Image wird in die Registry hochgeladen. | Образ завантажують у реєстр. | -
+dockerfile | das Dockerfile | -s | Dockerfile | Im Dockerfile steht die Basisversion. | У Dockerfile вказана базова версія. | -
+
+## ai_finetune | Донавчання ШІ | B2 | 6
+feintuning | das Feintuning | - | донавчання | Das Feintuning dauert nur eine Nacht. | Донавчання триває лише одну ніч. | ei
+basismodell | das Basismodell | -e | базова модель | Wir starten mit einem offenen Basismodell. | Ми починаємо з відкритої базової моделі. | -
+gewichte | die Gewichte | - | ваги моделі | Die Gewichte des Modells sind öffentlich. | Ваги моделі відкриті. | ich
+trainingslauf | der Trainingslauf | -läufe | запуск навчання | Der Trainingslauf ist nach zwei Stunden abgestürzt. | Запуск навчання впав за дві години. | au_eu
+adapter | der Adapter | - | адаптер | Ein kleiner Adapter reicht für die neue Aufgabe. | Невеликого адаптера досить для нового завдання. | er
+datenaufbereitung | die Datenaufbereitung | -en | підготовка даних | Die Datenaufbereitung kostet die meiste Zeit. | Підготовка даних забирає найбільше часу. | ei
+validierungsdaten | die Validierungsdaten | - | валідаційні дані | Die Validierungsdaten sieht das Modell nie im Training. | Валідаційних даних модель ніколи не бачить під час навчання. | ie
+
+## docs_rfc | Стандарти і RFC | B2 | 6
+norm | die Norm | -en | стандарт, норма | Das Kabel entspricht der europäischen Norm. | Кабель відповідає європейському стандарту. | -
+verbindlich | verbindlich | - | обов'язковий | Diese Regel ist für alle verbindlich. | Це правило обов'язкове для всіх. | ich
+arbeitsgruppe | die Arbeitsgruppe | -n | робоча група | Die Arbeitsgruppe trifft sich monatlich. | Робоча група збирається щомісяця. | e_end
+normungsgremium | das Normungsgremium | -gremien | орган стандартизації | Das Normungsgremium hat den Entwurf angenommen. | Орган стандартизації ухвалив проєкт. | ng
+aenderungsvorschlag | der Änderungsvorschlag | -schläge | пропозиція змін | Jeder darf einen Änderungsvorschlag einreichen. | Кожен може подати пропозицію змін. | ae
+konformitaet | die Konformität | - | відповідність стандарту | Wir prüfen die Konformität mit dem Standard. | Ми перевіряємо відповідність стандарту. | oe
+revision_norm | die Revision | -en | перегляд, нова редакція | Die Revision des Standards erscheint nächstes Jahr. | Нова редакція стандарту вийде наступного року. | -

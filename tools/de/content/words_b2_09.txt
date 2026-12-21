@@ -1,0 +1,145 @@
+# B2 частина 9.
+
+## proverbs | Прислів'я | B2 | 9
+uebung_meister | Übung macht den Meister | - | повторення — мати навчання | Gib nicht auf, Übung macht den Meister! | Не здавайся, повторення — мати навчання! | ue
+morgenstund | Morgenstund hat Gold im Mund | - | хто рано встає, тому Бог дає | Steh früh auf, Morgenstund hat Gold im Mund. | Вставай рано: хто рано встає, тому Бог дає. | final
+a_sagen_b_sagen | Wer A sagt, muss auch B sagen | - | взявся за гуж — не кажи, що не дуж | Wer A sagt, muss auch B sagen: Jetzt machen wir weiter. | Взявся за гуж — не кажи, що не дуж: тепер продовжуємо. | w
+aller_anfang | Aller Anfang ist schwer | - | важко лише спочатку | Keine Sorge, aller Anfang ist schwer. | Не хвилюйся, важко лише спочатку. | sch
+ende_gut | Ende gut, alles gut | - | все добре, що добре закінчується | Wir haben den Zug noch erreicht. Ende gut, alles gut! | Ми встигли на потяг. Все добре, що добре закінчується! | e_end
+luegen_beine | Lügen haben kurze Beine | - | брехня має короткі ноги | Lügen haben kurze Beine, das wirst du sehen. | Брехня має короткі ноги, побачиш. | ue
+viele_koeche | Viele Köche verderben den Brei | - | у семи няньок дитя без ока | Zu viele Leute im Projekt: viele Köche verderben den Brei. | Забагато людей у проєкті: у семи няньок дитя без ока. | oe
+
+## formal_linkers | Книжні сполучники | B2 | 9
+hinsichtlich | hinsichtlich | - | щодо | Hinsichtlich der Kosten gibt es noch Fragen. | Щодо витрат ще є питання. | ich
+im_hinblick | im Hinblick auf | - | з огляду на | Im Hinblick auf die Prüfung lerne ich jeden Tag. | З огляду на іспит я вчуся щодня. | h_start
+diesbezueglich | diesbezüglich | - | щодо цього | Diesbezüglich melde ich mich morgen. | Щодо цього я зв'яжуся завтра. | ue
+gemaess | gemäß | - | згідно з | Gemäß dem Vertrag zahlen wir monatlich. | Згідно з договором ми платимо щомісяця. | ss
+zufolge | zufolge | - | за даними, згідно з | Dem Bericht zufolge sinkt die Arbeitslosigkeit. | За даними звіту, безробіття знижується. | z
+mittels | mittels | - | за допомогою | Die Daten werden mittels Software analysiert. | Дані аналізують за допомогою програми. | short
+anhand | anhand | - | на основі, за | Anhand der Fotos konnte man den Täter finden. | За фотографіями вдалося знайти злочинця. | final
+
+## spoken_grammar | Розмовні конструкції | B2 | 9
+halt | halt | - | ну, що поробиш | Das ist halt so. | Ну, так воно є. | h_start
+eben_partikel | eben | - | саме так, от і все | Dann nehmen wir eben den Bus. | Тоді просто поїдемо автобусом. | -
+doch_partikel | doch | - | ж, адже | Komm doch mit! | Ходи ж з нами! | ach
+eh | eh | - | все одно | Das ist mir eh egal. | Мені й так все одно. | h
+denn_partikel | denn | - | ж, бо (у питанні) | Was ist denn los? | Що ж сталося? | short
+wohl | wohl | - | мабуть | Er ist wohl krank. | Він, мабуть, захворів. | h
+etwa | etwa | - | невже, часом не | Bist du etwa schon fertig? | Невже ти вже закінчив? | -
+
+## eco_fashion | Свідома мода | B2 | 9
+fast_fashion | die Fast Fashion | - | швидка мода | Fast Fashion verschwendet viele Ressourcen. | Швидка мода марнує багато ресурсів. | -
+secondhandkleidung | die Secondhandkleidung | - | одяг секонд-хенд | Ich kaufe fast nur Secondhandkleidung. | Я купую майже тільки одяг секонд-хенд. | ei
+kleidertausch | der Kleidertausch | - | обмін одягом | Am Samstag gibt es einen Kleidertausch. | У суботу буде обмін одягом. | au_eu
+biobaumwolle | die Biobaumwolle | - | органічна бавовна | Das T-Shirt ist aus Biobaumwolle. | Футболка з органічної бавовни. | au_eu
+fair_produziert | fair produziert | - | виготовлений чесно | Die Schuhe sind fair produziert. | Взуття виготовлене з дотриманням прав працівників. | ie
+upcycling | das Upcycling | - | апсайклінг | Aus alten Jeans macht sie mit Upcycling Taschen. | Зі старих джинсів вона робить сумки. | -
+kapselgarderobe | die Kapselgarderobe | -n | капсульний гардероб | Eine Kapselgarderobe hat nur dreißig Teile. | Капсульний гардероб має лише тридцять речей. | e_end
+
+## epidemics | Епідемії | B2 | 9
+epidemie | die Epidemie | -n | епідемія | Die Epidemie breitete sich schnell aus. | Епідемія швидко поширилася. | ie
+pandemie | die Pandemie | -n | пандемія | Während der Pandemie arbeiteten viele zu Hause. | Під час пандемії багато хто працював удома. | ie
+ansteckung | die Ansteckung | -en | зараження | Die Ansteckung erfolgt über die Luft. | Зараження відбувається повітрям. | sp
+quarantaene | die Quarantäne | -n | карантин | Er musste zwei Wochen in Quarantäne. | Йому довелося два тижні сидіти на карантині. | ae
+inkubationszeit | die Inkubationszeit | -en | інкубаційний період | Die Inkubationszeit beträgt fünf Tage. | Інкубаційний період — п'ять днів. | z
+herdenimmunitaet | die Herdenimmunität | - | колективний імунітет | Für Herdenimmunität müssen viele geimpft sein. | Для колективного імунітету багато хто має бути щеплений. | h_start
+ausbruch | der Ausbruch | -brüche | спалах | Es gab einen Ausbruch in einer Schule. | Стався спалах у школі. | ach
+
+## donation | Донорство | B2 | 9
+blutspende | die Blutspende | -n | здача крові | Die Blutspende dauert nur zehn Minuten. | Здача крові триває лише десять хвилин. | sp
+organspende | die Organspende | -n | донорство органів | Über Organspende sollte man mit der Familie sprechen. | Про донорство органів варто поговорити з родиною. | sp
+organspendeausweis | der Organspendeausweis | -e | картка донора органів | Ich habe immer meinen Organspendeausweis dabei. | Я завжди маю при собі картку донора органів. | ei
+knochenmarkspende | die Knochenmarkspende | -n | донорство кісткового мозку | Eine Knochenmarkspende kann Leben retten. | Донорство кісткового мозку може врятувати життя. | sp
+spender | der Spender | - | донор | Für das Kind wurde ein passender Spender gefunden. | Для дитини знайшли відповідного донора. | sp
+lebendspender | der Lebendspender | - | живий донор | Seine Schwester war die Lebendspenderin. | Його сестра стала живим донором. | sp
+blutplasma | das Blutplasma | - | плазма крові | Blutplasma wird für Medikamente gebraucht. | Плазма крові потрібна для ліків. | -
+
+## road_rules | На дорозі | B2 | 9
+vorfahrt | die Vorfahrt | -en | перевага в русі | Rechts vor links: Der Wagen von rechts hat Vorfahrt. | Правило правої руки: авто справа має перевагу. | v
+tempolimit | das Tempolimit | -s | обмеження швидкості | Auf der Autobahn gibt es oft kein Tempolimit. | На автобані часто немає обмеження швидкості. | -
+bussgeldkatalog | der Bußgeldkatalog | -e | перелік штрафів | Der Bußgeldkatalog wurde verschärft. | Перелік штрафів посилили. | ss
+punkt_flensburg | der Punkt in Flensburg | -e | штрафний бал водія | Für das Rotlicht gab es einen Punkt in Flensburg. | За червоне світло дали штрафний бал. | -
+ueberholverbot | das Überholverbot | -e | заборона обгону | Hier gilt ein Überholverbot. | Тут діє заборона обгону. | ue
+rettungsgasse | die Rettungsgasse | -n | коридор для рятувальників | Bei Stau muss man eine Rettungsgasse bilden. | У заторі треба утворити коридор для рятувальників. | e_end
+blitzer | der Blitzer | - | камера контролю швидкості | Achtung, da vorne steht ein Blitzer! | Увага, попереду камера! | er
+
+## celebrations | Свята і вечірки | B2 | 9
+jubilaeum | das Jubiläum | Jubiläen | ювілей | Die Firma feiert ihr fünfzigjähriges Jubiläum. | Фірма святкує п'ятдесятирічний ювілей. | j
+polterabend | der Polterabend | -e | вечір перед весіллям | Beim Polterabend zerschlägt man Geschirr. | На вечорі перед весіллям б'ють посуд. | final
+einweihungsparty | die Einweihungsparty | -s | новосілля | Am Samstag machen wir eine Einweihungsparty. | У суботу святкуємо новосілля. | ei
+richtfest | das Richtfest | -e | свято зведення даху | Nach dem Dach feiert man Richtfest. | Після даху святкують зведення. | ich
+junggesellenabschied | der Junggesellenabschied | -e | парубоцька вечірка | Der Junggesellenabschied war in Prag. | Парубоцька вечірка була в Празі. | j
+taufe | die Taufe | -n | хрестини | Die Taufe ist am Sonntag in der Kirche. | Хрестини в неділю в церкві. | au_eu
+silberhochzeit | die Silberhochzeit | -en | срібне весілля | Meine Eltern feiern Silberhochzeit. | Мої батьки святкують срібне весілля. | ach
+
+## mortgage | Іпотека | B2 | 9
+tilgung | die Tilgung | -en | погашення боргу | Die Tilgung beträgt zwei Prozent im Jahr. | Погашення — два відсотки на рік. | ng
+zinssatz | der Zinssatz | -sätze | процентна ставка | Der Zinssatz ist gestiegen. | Процентна ставка зросла. | z
+anschlussfinanzierung | die Anschlussfinanzierung | -en | рефінансування | Nach zehn Jahren brauchen wir eine Anschlussfinanzierung. | Через десять років нам знадобиться рефінансування. | ng
+eigenkapital | das Eigenkapital | -e | власний внесок | Die Bank verlangt zwanzig Prozent Eigenkapital. | Банк вимагає двадцять відсотків власного внеску. | ei
+sondertilgung | die Sondertilgung | -en | дострокове погашення | Eine Sondertilgung spart viele Zinsen. | Дострокове погашення економить багато відсотків. | ng
+zinsbindung | die Zinsbindung | -en | фіксація ставки | Wir haben fünfzehn Jahre Zinsbindung. | У нас ставка зафіксована на п'ятнадцять років. | z
+monatsrate | die Monatsrate | -n | щомісячний платіж | Die Monatsrate liegt bei tausend Euro. | Щомісячний платіж — тисяча євро. | e_end
+
+## disasters2 | Стихійні лиха | B2 | 9
+tsunami | der Tsunami | -s | цунамі | Nach dem Beben kam ein Tsunami. | Після землетрусу прийшло цунамі. | z
+vulkanausbruch | der Vulkanausbruch | -brüche | виверження вулкана | Der Vulkanausbruch stoppte alle Flüge. | Виверження вулкана зупинило всі рейси. | -
+erdrutsch | der Erdrutsch | -e | зсув ґрунту | Ein Erdrutsch hat die Straße zerstört. | Зсув ґрунту зруйнував дорогу. | sch
+sturmflut | die Sturmflut | -en | штормовий нагін води | Die Sturmflut überschwemmte die Küste. | Штормовий нагін затопив узбережжя. | sp
+wirbelsturm | der Wirbelsturm | -stürme | ураган | Der Wirbelsturm erreicht morgen Florida. | Ураган завтра досягне Флориди. | w
+evakuierung | die Evakuierung | -en | евакуація | Die Evakuierung des Dorfes dauerte die ganze Nacht. | Евакуація села тривала всю ніч. | ng
+katastrophenschutz | der Katastrophenschutz | - | цивільний захист | Der Katastrophenschutz warnt vor Hochwasser. | Цивільний захист попереджає про повінь. | z
+
+## home_energy | Енергія вдома | B2 | 9
+waermepumpe | die Wärmepumpe | -n | тепловий насос | Wir heizen jetzt mit einer Wärmepumpe. | Тепер ми опалюємо тепловим насосом. | pf
+stromzaehler | der Stromzähler | - | електролічильник | Der Stromzähler hängt im Keller. | Електролічильник висить у підвалі. | sp
+heizkosten | die Heizkosten | - | витрати на опалення | Die Heizkosten sind dieses Jahr gestiegen. | Витрати на опалення цього року зросли. | ei
+energieausweis | der Energieausweis | -e | енергетичний паспорт будинку | Der Vermieter muss den Energieausweis zeigen. | Орендодавець мусить показати енергетичний паспорт. | ie
+stromanbieter | der Stromanbieter | - | постачальник електроенергії | Wir haben den Stromanbieter gewechselt. | Ми змінили постачальника електроенергії. | sp
+balkonkraftwerk | das Balkonkraftwerk | -e | балконна сонячна станція | Mit dem Balkonkraftwerk sparen wir Strom. | Балконна сонячна станція економить нам електрику. | -
+standby_verbrauch | der Standby-Verbrauch | - | споживання в режимі очікування | Der Standby-Verbrauch kostet jedes Jahr Geld. | Споживання в режимі очікування щороку коштує грошей. | ach
+
+## photography2 | Фотографія | B2 | 9
+belichtung | die Belichtung | -en | експозиція | Die Belichtung ist zu dunkel. | Експозиція затемна. | ich
+blende | die Blende | -n | діафрагма | Mit offener Blende wird der Hintergrund unscharf. | З відкритою діафрагмою фон розмивається. | e_end
+brennweite | die Brennweite | -n | фокусна відстань | Welche Brennweite hat das Objektiv? | Яка фокусна відстань в об'єктива? | ei
+stativ | das Stativ | -e | штатив | Für Nachtfotos braucht man ein Stativ. | Для нічних фото потрібен штатив. | sp
+verschlusszeit | die Verschlusszeit | -en | витримка | Eine kurze Verschlusszeit friert Bewegung ein. | Коротка витримка «заморожує» рух. | ei
+bildausschnitt | der Bildausschnitt | -e | кадрування | Der Bildausschnitt ist perfekt gewählt. | Кадрування вибране ідеально. | sch
+tiefenschaerfe | die Tiefenschärfe | - | глибина різкості | Die Tiefenschärfe ist bei Porträts gering. | У портретах глибина різкості мала. | ae
+
+## it_login | Вхід і акаунти | B2 | 9
+anmeldung_login | die Anmeldung | -en | вхід в акаунт | Die Anmeldung funktioniert nicht. | Вхід в акаунт не працює. | ng
+einmalpasswort | das Einmalpasswort | -wörter | одноразовий пароль | Das Einmalpasswort kommt per SMS. | Одноразовий пароль приходить у SMS. | ei
+passwort_zuruecksetzen | das Passwort zurücksetzen | - | скинути пароль | Hier kannst du das Passwort zurücksetzen. | Тут можна скинути пароль. | ue
+anmeldeversuch | der Anmeldeversuch | -e | спроба входу | Nach drei Anmeldeversuchen wird das Konto gesperrt. | Після трьох спроб входу акаунт блокується. | ach
+kontosperre | die Kontosperre | -n | блокування акаунта | Die Kontosperre dauert fünfzehn Minuten. | Блокування акаунта триває п'ятнадцять хвилин. | sp
+single_sign_on | das Single Sign-on | - | єдиний вхід | Mit Single Sign-on reicht ein Passwort. | З єдиним входом досить одного пароля. | -
+passkey | der Passkey | -s | ключ доступу | Mit einem Passkey brauchst du kein Passwort mehr. | З ключем доступу пароль більше не потрібен. | -
+
+## it_mail | Пошта і розсилки | B2 | 9
+weiterleitung | die Weiterleitung | -en | переадресація | Ich habe eine Weiterleitung eingerichtet. | Я налаштував переадресацію. | ei
+abwesenheitsnotiz | die Abwesenheitsnotiz | -en | автовідповідь про відсутність | Meine Abwesenheitsnotiz ist bis Montag aktiv. | Моя автовідповідь активна до понеділка. | z
+verteiler | der Verteiler | - | список розсилки | Setz mich bitte auf den Verteiler. | Додай мене, будь ласка, до списку розсилки. | ei
+in_kopie | in Kopie | - | у копії | Ich habe den Chef in Kopie gesetzt. | Я поставив шефа в копію. | -
+blindkopie | die Blindkopie | -n | прихована копія | Schick die Mail an alle als Blindkopie. | Надішли лист усім прихованою копією. | ie
+mailingliste | die Mailingliste | -n | розсилка | Die Mailingliste hat zweitausend Empfänger. | Розсилка має дві тисячі адресатів. | e_end
+zustellbarkeit | die Zustellbarkeit | - | доставлюваність листів | Die Zustellbarkeit unserer Mails ist gesunken. | Доставлюваність наших листів знизилася. | z
+
+## ai_assistant | ШІ-помічник у коді | B2 | 9
+codevervollstaendigung | die Codevervollständigung | -en | автодоповнення коду | Die Codevervollständigung spart viel Tipparbeit. | Автодоповнення коду економить багато набору. | ae
+refactoring | das Refactoring | -s | рефакторинг | Der Assistent schlägt ein Refactoring vor. | Помічник пропонує рефакторинг. | -
+programmierassistent | der Programmierassistent | -en | помічник програміста | Der Programmierassistent erklärt den Fehler. | Помічник програміста пояснює помилку. | ie
+generierter_code | generierter Code | - | згенерований код | Generierter Code muss geprüft werden. | Згенерований код треба перевіряти. | ie
+testgenerierung | die Testgenerierung | -en | генерування тестів | Die Testgenerierung schreibt zwanzig Tests in einer Minute. | Генерування тестів пише двадцять тестів за хвилину. | ng
+diff | der Diff | -s | різниця змін | Schau dir den Diff vor dem Commit an. | Переглянь різницю змін перед комітом. | -
+vorschlag_annehmen | den Vorschlag annehmen | - | прийняти пропозицію | Mit Tab kannst du den Vorschlag annehmen. | Клавішею Tab можна прийняти пропозицію. | v
+
+## docs_flags | Функції за прапорцем | B2 | 9
+feature_flag | das Feature-Flag | -s | прапорець функції | Das Feature-Flag ist nur für Tester an. | Прапорець функції увімкнений лише для тестувальників. | -
+freischaltung | die Freischaltung | -en | відкриття доступу | Die Freischaltung erfolgt schrittweise. | Доступ відкривають поступово. | ei
+schrittweise_einfuehrung | die schrittweise Einführung | -en | поетапне впровадження | Die schrittweise Einführung reduziert das Risiko. | Поетапне впровадження зменшує ризик. | sch
+notschalter | der Notschalter | - | аварійний вимикач | Mit dem Notschalter schalten wir die Funktion sofort ab. | Аварійним вимикачем ми одразу вимикаємо функцію. | sch
+ab_test | der A/B-Test | -s | A/B-тест | Der A/B-Test vergleicht zwei Varianten. | A/B-тест порівнює два варіанти. | -
+standardmaessig | standardmäßig | - | за замовчуванням | Die Funktion ist standardmäßig aus. | Функція за замовчуванням вимкнена. | sp
+testlauf | der Testlauf | -läufe | пробний запуск | Der Testlauf mit zehn Prozent der Nutzer war erfolgreich. | Пробний запуск на десяти відсотках користувачів був успішним. | au_eu

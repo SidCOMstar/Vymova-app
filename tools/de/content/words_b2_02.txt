@@ -1,0 +1,145 @@
+# B2 частина 2.
+
+## idioms2 | Ідіоми 2 | B2 | 2
+katze_sack | die Katze im Sack kaufen | - | купувати кота в мішку | Ohne Probefahrt kaufe ich keine Katze im Sack. | Без тест-драйву я не куплю кота в мішку. | au_eu
+nagel_kopf | den Nagel auf den Kopf treffen | - | влучити в саму точку | Mit dieser Antwort hast du den Nagel auf den Kopf getroffen. | Цією відповіддю ти влучив у саму точку. | -
+schwein_haben | Schwein haben | - | мати везіння | Wir hatten Schwein, der Zug war noch da. | Нам пощастило, потяг ще стояв. | sch
+luft_rein | die Luft ist rein | - | шлях вільний | Komm, die Luft ist rein! | Ходи, шлях вільний! | ei
+baeren_aufbinden | einen Bären aufbinden | - | вішати локшину на вуха | Du willst mir einen Bären aufbinden! | Ти хочеш повісити мені локшину на вуха! | ae
+kopf_zerbrechen | den Kopf zerbrechen | - | ламати голову | Ich zerbreche mir den Kopf über das Problem. | Я ламаю голову над цією проблемою. | z
+leben_lassen | leben und leben lassen | - | живи й дай жити іншим | Mein Motto: leben und leben lassen. | Мій девіз: живи й дай жити іншим. | -
+
+## phrasal2 | Дієслова з префіксом B2 | B2 | 2
+durchsetzen | durchsetzen | - | домогтися, наполягти | Sie konnte ihre Idee durchsetzen. | Їй вдалося домогтися свого. | z
+nachgeben | nachgeben | - | поступитися | Am Ende musste er nachgeben. | Зрештою йому довелося поступитися. | ach
+einlenken | einlenken | - | піти на поступки | Die Firma will jetzt einlenken. | Фірма тепер хоче піти на поступки. | ei
+herausstellen | herausstellen | - | виявитися | Es wird sich bald herausstellen, wer recht hat. | Скоро виявиться, хто має рацію. | sp
+abwaegen | abwägen | - | зважувати | Wir müssen die Vor- und Nachteile abwägen. | Нам треба зважити переваги й недоліки. | ae
+zurueckziehen | zurückziehen | - | відкликати | Er will seine Bewerbung zurückziehen. | Він хоче відкликати свою заявку. | ue
+umgehen | umgehen mit | - | поводитися з, справлятися з | Sie kann gut mit Stress umgehen. | Вона добре справляється зі стресом. | -
+
+## hedging | Обережні формулювання | B2 | 2
+moeglicherweise | möglicherweise | - | можливо | Möglicherweise kommt er später. | Можливо, він прийде пізніше. | oe
+anscheinend | anscheinend | - | схоже, мабуть | Anscheinend ist niemand zu Hause. | Схоже, нікого немає вдома. | sch
+gewissermassen | gewissermaßen | - | певною мірою | Das ist gewissermaßen ein Kompromiss. | Це певною мірою компроміс. | ss
+eher | eher | - | радше | Ich würde eher sagen, das ist zu teuer. | Я б радше сказав, що це задорого. | h
+vermutlich | vermutlich | - | імовірно | Vermutlich regnet es morgen. | Імовірно, завтра буде дощ. | ich
+soweit_ich_weiss | soweit ich weiß | - | наскільки я знаю | Soweit ich weiß, ist das Büro geschlossen. | Наскільки я знаю, офіс зачинений. | ei
+unter_umstaenden | unter Umständen | - | за певних обставин | Unter Umständen dauert es länger. | За певних обставин це триватиме довше. | ae
+
+## negotiation | Переговори | B2 | 2
+verhandeln | verhandeln | - | вести переговори | Wir verhandeln über den Preis. | Ми домовляємося про ціну. | v
+angebot_vorlegen | ein Angebot vorlegen | - | подати пропозицію | Wir wollen morgen ein Angebot vorlegen. | Ми хочемо завтра подати пропозицію. | -
+zugestaendnis | das Zugeständnis | die Zugeständnisse | поступка | Wir machen ein kleines Zugeständnis. | Ми робимо невелику поступку. | ae
+einigung | die Einigung | die Einigungen | згода, домовленість | Endlich haben wir eine Einigung erzielt. | Нарешті ми дійшли згоди. | ng
+bedingung | die Bedingung | die Bedingungen | умова | Unter einer Bedingung: Du zahlst die Hälfte. | За однієї умови: ти платиш половину. | ng
+verhandlungsspielraum | der Verhandlungsspielraum | - | простір для переговорів | Beim Preis gibt es keinen Verhandlungsspielraum. | Щодо ціни простору для переговорів немає. | sp
+gegenangebot | das Gegenangebot | die Gegenangebote | зустрічна пропозиція | Wir machen Ihnen ein Gegenangebot. | Ми робимо вам зустрічну пропозицію. | -
+
+## relationships | Стосунки | B2 | 2
+partnerschaft | die Partnerschaft | die Partnerschaften | партнерство, стосунки | Ihre Partnerschaft ist sehr stabil. | Їхні стосунки дуже стабільні. | sch
+fernbeziehung | die Fernbeziehung | die Fernbeziehungen | стосунки на відстані | Eine Fernbeziehung ist nicht leicht. | Стосунки на відстані — це нелегко. | ie
+trennung | die Trennung | die Trennungen | розставання | Nach der Trennung zog sie um. | Після розставання вона переїхала. | ng
+zusammenziehen | zusammenziehen | - | з'їхатися | Wir wollen im Sommer zusammenziehen. | Ми хочемо з'їхатися влітку. | z
+verstaendnis | das Verständnis | - | розуміння | Danke für dein Verständnis. | Дякую за твоє розуміння. | ae
+auseinanderleben | auseinanderleben | - | віддалитися одне від одного | Mit der Zeit kann man sich auseinanderleben. | З часом люди можуть віддалитися одне від одного. | ei
+schwiegereltern | die Schwiegereltern | - | батьки чоловіка чи дружини | Am Sonntag besuchen wir die Schwiegereltern. | У неділю ми навідуємо тестя з тещею. | sch
+
+## politics | Політика і новини | B2 | 2
+regierung | die Regierung | die Regierungen | уряд | Die Regierung plant neue Gesetze. | Уряд планує нові закони. | ng
+opposition | die Opposition | - | опозиція | Die Opposition kritisiert den Plan. | Опозиція критикує план. | -
+abgeordnete | der Abgeordnete | die Abgeordneten | депутат | Der Abgeordnete spricht im Parlament. | Депутат виступає в парламенті. | -
+koalition | die Koalition | die Koalitionen | коаліція | Drei Parteien bilden eine Koalition. | Три партії утворюють коаліцію. | -
+gesetzentwurf | der Gesetzentwurf | die Gesetzentwürfe | законопроєкт | Der Gesetzentwurf wird heute diskutiert. | Законопроєкт сьогодні обговорюють. | z
+buergermeister | der Bürgermeister | die Bürgermeister | мер, голова громади | Der Bürgermeister eröffnet das Fest. | Мер відкриває свято. | ue
+demokratie | die Demokratie | die Demokratien | демократія | Freie Wahlen gehören zur Demokratie. | Вільні вибори — частина демократії. | ie
+
+## law2 | Закон і суд | B2 | 2
+justiz | die Justiz | - | правосуддя, судова система | Die Justiz ist unabhängig. | Судова система незалежна. | z
+richter | der Richter | die Richter | суддя | Der Richter spricht das Urteil. | Суддя виносить вирок. | ich
+staatsanwalt | der Staatsanwalt | die Staatsanwälte | прокурор | Der Staatsanwalt erhebt Anklage. | Прокурор висуває обвинувачення. | sp
+urteil | das Urteil | die Urteile | вирок, рішення суду | Das Urteil fällt nächste Woche. | Рішення суду ухвалять наступного тижня. | ei
+klage | die Klage | die Klagen | позов | Er hat eine Klage eingereicht. | Він подав позов. | e_end
+zeuge | der Zeuge | die Zeugen | свідок | Der Zeuge hat alles gesehen. | Свідок усе бачив. | eu
+schuldig | schuldig | - | винний | Der Angeklagte ist nicht schuldig. | Обвинувачений не винний. | ich
+
+## economy | Економіка і фінанси | B2 | 2
+wirtschaft | die Wirtschaft | - | економіка | Die Wirtschaft wächst langsam. | Економіка зростає повільно. | sch
+arbeitslosigkeit | die Arbeitslosigkeit | - | безробіття | Die Arbeitslosigkeit ist gesunken. | Безробіття знизилося. | ich
+steuer | die Steuer | die Steuern | податок | Die Steuer auf Benzin ist hoch. | Податок на бензин високий. | sp
+konjunktur | die Konjunktur | - | економічна кон'юнктура | Die Konjunktur erholt sich. | Кон'юнктура відновлюється. | -
+haushalt_staat | der Staatshaushalt | - | державний бюджет | Der Staatshaushalt hat ein Defizit. | Державний бюджет має дефіцит. | au_eu
+zinsen | die Zinsen | - | відсотки (банківські) | Die Zinsen sind wieder gestiegen. | Відсотки знову зросли. | z
+wachstum | das Wachstum | - | зростання | Das Wachstum liegt bei zwei Prozent. | Зростання становить два відсотки. | ach
+
+## abroad2 | Життя за кордоном | B2 | 2
+auswandern | auswandern | - | емігрувати | Sie wollen nach Kanada auswandern. | Вони хочуть емігрувати до Канади. | au_eu
+heimweh | das Heimweh | - | туга за домом | Am Anfang hatte ich starkes Heimweh. | Спершу я дуже сумував за домом. | h
+kulturschock | der Kulturschock | - | культурний шок | Der Kulturschock war größer als gedacht. | Культурний шок був більшим, ніж я думав. | sch
+anpassen | anpassen | - | пристосовуватися | Man muss sich an das neue Land anpassen. | До нової країни треба пристосуватися. | short
+einbuergerung | die Einbürgerung | - | набуття громадянства | Er hat die Einbürgerung beantragt. | Він подав заяву на громадянство. | ue
+aufenthaltserlaubnis | die Aufenthaltserlaubnis | - | дозвіл на проживання | Die Aufenthaltserlaubnis gilt zwei Jahre. | Дозвіл на проживання дійсний два роки. | au_eu
+einheimisch | einheimisch | - | місцевий | Die Einheimischen sind sehr hilfsbereit. | Місцеві дуже охоче допомагають. | sch
+
+## writing | Письмо і стиль | B2 | 2
+formulieren | formulieren | - | формулювати | Kannst du das höflicher formulieren? | Можеш сформулювати це ввічливіше? | ie
+entwurf_text | der erste Entwurf | - | перша чернетка | Der erste Entwurf ist fertig. | Перша чернетка готова. | -
+ueberarbeiten | überarbeiten | - | переробляти | Ich muss den Text noch überarbeiten. | Мені треба ще переробити текст. | ue
+gliederung | die Gliederung | die Gliederungen | план (структура) | Die Gliederung hat drei Teile. | План має три частини. | ng
+ausdrucksweise | die Ausdrucksweise | - | манера висловлюватися | Achte auf deine Ausdrucksweise. | Стеж за своєю манерою висловлюватися. | ei
+zitat | das Zitat | die Zitate | цитата | Das Zitat ist von Goethe. | Цитата з Гете. | z
+zeichensetzung | die Zeichensetzung | - | пунктуація | Die Zeichensetzung im Deutschen ist schwer. | Пунктуація в німецькій складна. | z
+
+## presentation | Презентація | B2 | 2
+vortrag | der Vortrag | die Vorträge | доповідь | Sein Vortrag war sehr interessant. | Його доповідь була дуже цікавою. | -
+folie | die Folie | die Folien | слайд | Auf der nächsten Folie sehen Sie die Zahlen. | На наступному слайді ви бачите цифри. | -
+zuhoerer | die Zuhörer | - | слухачі | Die Zuhörer stellen viele Fragen. | Слухачі ставлять багато запитань. | oe
+zusammenfassung_vortrag | zum Schluss | - | наостанок, на завершення | Zum Schluss fasse ich alles zusammen. | На завершення я все підсумую. | sch
+veranschaulichen | veranschaulichen | - | наочно показувати | Ein Beispiel soll das veranschaulichen. | Приклад має це наочно показати. | ich
+beamer | der Beamer | die Beamer | проєктор | Der Beamer funktioniert nicht. | Проєктор не працює. | er
+handout | das Handout | die Handouts | роздатковий матеріал | Alle bekommen ein Handout. | Усі отримують роздатковий матеріал. | h_start
+
+## it_devops | IT: випуск і підтримка | B2 | 2
+ausrollen | ausrollen | - | розгортати (для всіх) | Wir wollen das Update langsam ausrollen. | Ми хочемо розгортати оновлення поступово. | au_eu
+wartung | die Wartung | - | обслуговування | Wegen Wartung ist die Seite offline. | Через обслуговування сайт недоступний. | ng
+ueberwachung | die Überwachung | - | моніторинг | Die Überwachung meldet einen Fehler. | Моніторинг повідомляє про помилку. | ue
+ausfallzeit | die Ausfallzeit | die Ausfallzeiten | час простою | Die Ausfallzeit war nur fünf Minuten. | Простій тривав лише п'ять хвилин. | au_eu
+bereitschaftsdienst | der Bereitschaftsdienst | - | чергування | Diese Woche habe ich Bereitschaftsdienst. | Цього тижня я на чергуванні. | ie
+automatisierung | die Automatisierung | - | автоматизація | Automatisierung spart viel Zeit. | Автоматизація економить багато часу. | au_eu
+produktivsystem | das Produktivsystem | die Produktivsysteme | продакшн-система | Teste nie direkt im Produktivsystem! | Ніколи не тестуй прямо на продакшені! | -
+
+## it_arch | IT: архітектура | B2 | 2
+softwarearchitektur | die Softwarearchitektur | - | архітектура ПЗ | Die Softwarearchitektur ist gut dokumentiert. | Архітектура ПЗ добре задокументована. | -
+mikrodienst | der Microservice | die Microservices | мікросервіс | Jeder Microservice hat eine eigene Datenbank. | Кожен мікросервіс має власну базу даних. | -
+monolith | der Monolith | die Monolithen | моноліт | Wir zerlegen den Monolithen in kleine Teile. | Ми розбиваємо моноліт на малі частини. | -
+abhaengig | abhängig | - | залежний | Das Modul ist von der Datenbank abhängig. | Модуль залежить від бази даних. | ae
+entkoppeln | entkoppeln | - | розв'язувати (від'єднувати) | Wir wollen die Dienste entkoppeln. | Ми хочемо розв'язати сервіси. | -
+softwareschicht | die Softwareschicht | die Softwareschichten | програмний шар | Die Logik liegt in einer eigenen Softwareschicht. | Логіка лежить в окремому програмному шарі. | sch
+lastverteilung | die Lastverteilung | - | балансування навантаження | Die Lastverteilung schützt den Server. | Балансування навантаження захищає сервер. | ei
+
+## ai_agents | ШІ: агенти й інструменти | B2 | 2
+ki_agent | der KI-Agent | die KI-Agenten | ШІ-агент | Der KI-Agent bucht selbstständig Termine. | ШІ-агент сам записує на прийоми. | -
+werkzeugaufruf | der Werkzeugaufruf | die Werkzeugaufrufe | виклик інструмента | Der Werkzeugaufruf ist fehlgeschlagen. | Виклик інструмента не вдався. | au_eu
+ausfuehren | ausführen | - | виконувати | Der Agent kann Befehle ausführen. | Агент може виконувати команди. | ue
+zwischenschritt_ki | der Arbeitsschritt | die Arbeitsschritte | робочий крок | Jeder Arbeitsschritt wird protokolliert. | Кожен робочий крок записується. | sch
+autonom | autonom | - | автономний | Der Agent arbeitet fast autonom. | Агент працює майже автономно. | au_eu
+freigabe | die Freigabe | die Freigaben | дозвіл, схвалення | Für Zahlungen braucht der Agent eine Freigabe. | Для платежів агенту потрібне схвалення. | ei
+aufgabenliste | die Aufgabenliste | die Aufgabenlisten | список завдань | Der Agent arbeitet die Aufgabenliste ab. | Агент виконує список завдань. | au_eu
+
+## ai_ethics | ШІ: безпека й етика | B2 | 2
+ethik | die Ethik | - | етика | Ethik spielt bei KI eine große Rolle. | Етика відіграє велику роль у ШІ. | -
+verantwortungsvoll | verantwortungsvoll | - | відповідальний | Wir wollen KI verantwortungsvoll einsetzen. | Ми хочемо відповідально використовувати ШІ. | v
+transparenz | die Transparenz | - | прозорість | Transparenz schafft Vertrauen. | Прозорість створює довіру. | z
+diskriminierung | die Diskriminierung | - | дискримінація | Das System darf keine Diskriminierung verursachen. | Система не повинна спричиняти дискримінацію. | ie
+missbrauch | der Missbrauch | - | зловживання | Wir schützen das Modell vor Missbrauch. | Ми захищаємо модель від зловживань. | short
+rechenschaft | die Rechenschaft | - | підзвітність | Wer muss Rechenschaft ablegen? | Хто має звітувати? | sch
+regulierung | die Regulierung | die Regulierungen | регулювання | Die EU plant eine strenge Regulierung. | ЄС планує суворе регулювання. | ng
+
+## docs_spec | Документація: специфікація | B2 | 2
+spezifikation | die Spezifikation | die Spezifikationen | специфікація | Die Spezifikation beschreibt alle Felder. | Специфікація описує всі поля. | sp
+anforderung | die Anforderung | die Anforderungen | вимога | Jede Anforderung hat eine Nummer. | Кожна вимога має номер. | ng
+verpflichtend | verpflichtend | - | обов'язковий | Dieses Feld ist verpflichtend. | Це поле обов'язкове. | ich
+akzeptanzkriterium | das Akzeptanzkriterium | die Akzeptanzkriterien | критерій приймання | Das Akzeptanzkriterium ist erfüllt. | Критерій приймання виконано. | z
+anwendungsfall | der Anwendungsfall | die Anwendungsfälle | сценарій використання | Beschreibe jeden Anwendungsfall genau. | Опиши кожен сценарій використання точно. | ng
+datenformat | das Datenformat | die Datenformate | формат даних | Das Datenformat ist JSON. | Формат даних — JSON. | -
+eindeutig | eindeutig | - | однозначний | Die Definition muss eindeutig sein. | Визначення має бути однозначним. | ei

@@ -1,0 +1,145 @@
+# B2 частина 18.
+
+## idioms16 | Ідіоми 16 | B2 | 18
+ins_gras_beissen | ins Gras beißen | - | дуба врізати | Die alte Waschmaschine hat ins Gras gebissen. | Стара пральна машина дуба врізала. | ss
+loeffel_abgeben | den Löffel abgeben | - | віддати богові душу | Mein Laptop hat endgültig den Löffel abgegeben. | Мій ноутбук остаточно сконав. | oe
+an_den_nagel | an den Nagel hängen | - | покинути заняття | Er hat seinen Job an den Nagel gehängt. | Він кинув свою роботу. | ae
+unter_die_lupe | unter die Lupe nehmen | - | ретельно перевірити | Die Behörde nimmt die Firma unter die Lupe. | Відомство ретельно перевіряє фірму. | -
+ins_wasser_fallen | ins Wasser fallen | - | зірватися (про плани) | Das Picknick ist ins Wasser gefallen. | Пікнік зірвався. | short
+nase_ruempfen | die Nase rümpfen | - | кривитися, зневажати | Über billigen Wein rümpft er die Nase. | Від дешевого вина він кривиться. | ue
+auf_die_nerven | auf die Nerven gehen | - | діяти на нерви | Der Lärm geht mir auf die Nerven. | Шум діє мені на нерви. | -
+
+## money_idioms | Ідіоми про гроші | B2 | 18
+geld_wie_heu | Geld wie Heu haben | - | грошей кури не клюють | Seine Familie hat Geld wie Heu. | У його родини грошей кури не клюють. | eu
+knapp_bei_kasse | knapp bei Kasse sein | - | сидіти без грошей | Am Monatsende bin ich immer knapp bei Kasse. | Наприкінці місяця я завжди без грошей. | short
+fenster_hinauswerfen | Geld zum Fenster hinauswerfen | - | викидати гроші на вітер | Das ist Geld zum Fenster hinausgeworfen. | Це гроші, викинуті на вітер. | ei
+cent_umdrehen | jeden Cent zweimal umdrehen | - | рахувати кожну копійку | Als Student musste ich jeden Cent zweimal umdrehen. | Студентом я мусив рахувати кожну копійку. | z
+loch_geldbeutel | ein Loch in den Geldbeutel reißen | - | пробити діру в бюджеті | Die Reparatur reißt ein Loch in den Geldbeutel. | Ремонт пробиває діру в бюджеті. | eu
+apfel_und_ei | für einen Apfel und ein Ei | - | за безцінь | Das Fahrrad habe ich für einen Apfel und ein Ei gekauft. | Велосипед я купив за безцінь. | pf
+vermoegen_kosten | ein Vermögen kosten | - | коштувати цілий статок | Die Wohnung kostet ein Vermögen. | Квартира коштує цілий статок. | oe
+
+## money_people | Багаті й ощадливі | B2 | 18
+geizhals | der Geizhals | -hälse | скнара | Der Geizhals gibt nie Trinkgeld. | Скнара ніколи не дає чайових. | ei
+pfennigfuchser | der Pfennigfuchser | - | крохобор | Mein Onkel ist ein echter Pfennigfuchser. | Мій дядько — справжній крохобор. | pf
+wohlhabend | wohlhabend | - | заможний | Sie stammt aus einer wohlhabenden Familie. | Вона з заможної родини. | h
+millionaer | der Millionär | -e | мільйонер | Mit dreißig war er schon Millionär. | У тридцять він уже був мільйонером. | ae
+geizig | geizig | - | скупий | Sei nicht so geizig! | Не будь таким скупим! | ich
+verschwender | der Verschwender | - | марнотратник | Er ist ein Verschwender und hat nie Geld. | Він марнотратник і ніколи не має грошей. | v
+schnaeppchenjaeger | der Schnäppchenjäger | - | мисливець за знижками | Schnäppchenjäger stehen schon um sechs vor dem Laden. | Мисливці за знижками стоять біля крамниці вже о шостій. | j
+
+## cause_linkers | Причина і наслідок | B2 | 18
+daher | daher | - | тому, через це | Es war spät, daher nahm ich ein Taxi. | Було пізно, тому я взяв таксі. | h_start
+aufgrund | aufgrund | - | через, внаслідок | Aufgrund des Wetters fällt der Flug aus. | Через погоду рейс скасовано. | final
+infolge | infolge | - | унаслідок | Infolge des Unfalls war die Straße gesperrt. | Унаслідок аварії дорогу перекрили. | e_end
+somit | somit | - | отже | Er hat bezahlt, somit ist alles erledigt. | Він заплатив, отже все вирішено. | s
+demnach | demnach | - | відповідно, отже | Demnach müssen wir den Plan ändern. | Отже, нам треба змінити план. | ach
+aus_diesem_grund | aus diesem Grund | - | з цієї причини | Aus diesem Grund bleibe ich heute zu Hause. | З цієї причини я сьогодні лишаюся вдома. | final
+dank | dank | - | завдяки | Dank deiner Hilfe habe ich es geschafft. | Завдяки твоїй допомозі я впорався. | -
+
+## heating | Опалення | B2 | 18
+fussbodenheizung | die Fußbodenheizung | -en | тепла підлога | Die Fußbodenheizung macht das Bad gemütlich. | Тепла підлога робить ванну затишною. | ss
+heizkoerper | der Heizkörper | - | радіатор | Der Heizkörper wird nicht warm. | Радіатор не гріється. | oe
+gasheizung | die Gasheizung | -en | газове опалення | Die Gasheizung ist zwanzig Jahre alt. | Газовому опаленню двадцять років. | ei
+pelletofen | der Pelletofen | -öfen | пелетна піч | Im Wohnzimmer steht ein Pelletofen. | У вітальні стоїть пелетна піч. | -
+fernwaerme | die Fernwärme | - | централізоване опалення | Unser Haus ist an die Fernwärme angeschlossen. | Наш будинок підключено до централізованого опалення. | ae
+thermostatventil | das Thermostatventil | -e | термостатичний клапан | Dreh das Thermostatventil auf drei. | Поверни терморегулятор на три. | -
+heizperiode | die Heizperiode | -n | опалювальний сезон | Die Heizperiode beginnt im Oktober. | Опалювальний сезон починається в жовтні. | ei
+
+## smart_home | Розумний дім | B2 | 18
+intelligentes_thermostat | das intelligente Thermostat | -e | розумний термостат | Das intelligente Thermostat lernt unsere Gewohnheiten. | Розумний термостат вивчає наші звички. | -
+smarte_steckdose | die smarte Steckdose | -n | розумна розетка | Die smarte Steckdose schaltet die Lampe um acht ein. | Розумна розетка вмикає лампу о восьмій. | sp
+bewegungsmelder | der Bewegungsmelder | - | датчик руху | Der Bewegungsmelder schaltet das Licht an. | Датчик руху вмикає світло. | er
+hausautomation | die Hausautomation | -en | автоматизація будинку | Mit Hausautomation spart man Energie. | Автоматизація будинку економить енергію. | au_eu
+fernsteuerung | die Fernsteuerung | -en | дистанційне керування | Die Rollläden haben eine Fernsteuerung. | Ролети мають дистанційне керування. | eu
+smarte_gluehbirne | die smarte Glühbirne | -n | розумна лампочка | Die smarte Glühbirne leuchtet in jeder Farbe. | Розумна лампочка світить будь-яким кольором. | ue
+tuerklingel_kamera | die Videotürklingel | -n | дзвінок з камерою | Die Videotürklingel zeigt, wer vor der Tür steht. | Дзвінок з камерою показує, хто стоїть під дверима. | ue
+
+## gardening2 | Сад і город | B2 | 18
+hochbeet | das Hochbeet | -e | піднята грядка | Im Hochbeet wachsen Tomaten. | На піднятій грядці ростуть помідори. | h_start
+jaeten | jäten | - | полоти | Am Wochenende muss ich Unkraut jäten. | На вихідних мені треба полоти бур'ян. | ae
+giesskanne | die Gießkanne | -n | лійка | Die Gießkanne steht neben dem Wasserhahn. | Лійка стоїть біля крана. | ss
+rasenmaeher | der Rasenmäher | - | газонокосарка | Der Rasenmäher ist sehr laut. | Газонокосарка дуже гучна. | ae
+saat | die Saat | -en | посів | Die Saat geht nach zwei Wochen auf. | Посів сходить за два тижні. | long
+rueckschnitt | der Rückschnitt | -e | обрізка | Im Frühling ist der Rückschnitt der Rosen dran. | Навесні час обрізати троянди. | ue
+hecke | die Hecke | -n | живопліт | Die Hecke muss geschnitten werden. | Живопліт треба підстригти. | e_end
+
+## allotment | Город за містом | B2 | 18
+schrebergarten | der Schrebergarten | -gärten | дачна ділянка | Am Wochenende sind wir im Schrebergarten. | На вихідних ми на дачній ділянці. | sch
+kleingartenanlage | die Kleingartenanlage | -n | дачний масив | Die Kleingartenanlage hat hundert Parzellen. | Дачний масив має сто ділянок. | ei
+laube | die Laube | -n | альтанка, садовий будиночок | In der Laube trinken wir Kaffee. | В альтанці ми п'ємо каву. | au_eu
+gartenverein | der Gartenverein | -e | садове товариство | Der Gartenverein hat strenge Regeln. | Садове товариство має суворі правила. | ei
+beet | das Beet | -e | грядка | Auf diesem Beet wachsen Kräuter. | На цій грядці ростуть трави. | long
+parzelle | die Parzelle | -n | ділянка | Wir pachten eine kleine Parzelle. | Ми орендуємо невелику ділянку. | z
+gemueseanbau | der Gemüseanbau | - | вирощування овочів | Gemüseanbau macht mir viel Spaß. | Вирощування овочів мені дуже подобається. | ue
+
+## allergies2 | Алергія й астма | B2 | 18
+pollenflug | der Pollenflug | - | цвітіння, пилок у повітрі | Der Pollenflug ist heute stark. | Сьогодні в повітрі багато пилку. | -
+asthma | das Asthma | - | астма | Sein Asthma ist im Frühling schlimmer. | Навесні його астма загострюється. | -
+inhalator | der Inhalator | -en | інгалятор | Sie hat immer einen Inhalator dabei. | Вона завжди має при собі інгалятор. | h_start
+hausstauballergie | die Hausstauballergie | -n | алергія на домашній пил | Bei Hausstauballergie helfen spezielle Bezüge. | При алергії на пил допомагають спеціальні чохли. | au_eu
+desensibilisierung | die Desensibilisierung | -en | десенсибілізація | Die Desensibilisierung dauert drei Jahre. | Десенсибілізація триває три роки. | ng
+antihistaminikum | das Antihistaminikum | -histaminika | антигістамінний засіб | Gegen die Allergie nehme ich ein Antihistaminikum. | Від алергії я приймаю антигістамінний засіб. | -
+nesselsucht | die Nesselsucht | - | кропив'янка | Nach den Erdbeeren bekam sie Nesselsucht. | Після полуниці в неї з'явилася кропив'янка. | ach
+
+## idioms17 | Ідіоми 17 | B2 | 18
+zelte_abbrechen | die Zelte abbrechen | - | знятися з місця | Nach zehn Jahren brechen wir hier die Zelte ab. | Через десять років ми знімаємося з місця. | z
+regen_traufe | vom Regen in die Traufe kommen | - | з вогню та в полум'я | Mit dem neuen Job bin ich vom Regen in die Traufe gekommen. | З новою роботою я потрапив з вогню та в полум'я. | au_eu
+kopf_in_sand | den Kopf in den Sand stecken | - | ховати голову в пісок | Wir dürfen jetzt nicht den Kopf in den Sand stecken. | Зараз не можна ховати голову в пісок. | -
+hinter_die_ohren | hinter die Ohren schreiben | - | зарубати собі на носі | Das solltest du dir hinter die Ohren schreiben! | Зарубай собі це на носі! | h_start
+muecke_elefant | aus einer Mücke einen Elefanten machen | - | робити з мухи слона | Mach doch nicht aus einer Mücke einen Elefanten! | Не роби з мухи слона! | ue
+licht_aufgehen | mir geht ein Licht auf | - | до мене дійшло | Jetzt geht mir ein Licht auf! | Тепер до мене дійшло! | ich
+auf_granit | auf Granit beißen | - | наштовхнутися на опір | Mit dieser Bitte beißt du bei ihm auf Granit. | З цим проханням ти наштовхнешся на його опір. | ss
+
+## neighbourhood | Наш район | B2 | 18
+kiez | der Kiez | -e | квартал, район | In unserem Kiez kennt jeder jeden. | У нашому кварталі всі одне одного знають. | ie
+eckkneipe | die Eckkneipe | -n | пивничка на розі | In der Eckkneipe trifft sich die Nachbarschaft. | У пивничці на розі збираються сусіди. | ei
+spaetkauf | der Spätkauf | -käufe | нічна крамничка | Der Spätkauf hat bis zwei Uhr nachts geöffnet. | Нічна крамничка працює до другої ночі. | sp
+gentrifizierung | die Gentrifizierung | -en | джентрифікація | Durch Gentrifizierung steigen die Mieten. | Через джентрифікацію ростуть орендні ціни. | ng
+wohnviertel | das Wohnviertel | - | житловий квартал | Das Wohnviertel ist ruhig und grün. | Житловий квартал тихий і зелений. | v
+nachbarschaftstreff | der Nachbarschaftstreff | -s | сусідський клуб | Im Nachbarschaftstreff gibt es Deutschkurse. | У сусідському клубі є курси німецької. | ach
+strassenfest | das Straßenfest | -e | вуличне свято | Im Sommer feiern wir ein Straßenfest. | Улітку ми святкуємо вуличне свято. | ss
+
+## online_learning | Онлайн-навчання | B2 | 18
+selbststaendig_lernen | selbstständig lernen | - | навчатися самостійно | Online muss man selbstständig lernen. | Онлайн треба навчатися самостійно. | ae
+lernvideo | das Lernvideo | -s | навчальне відео | Jedes Lernvideo dauert zehn Minuten. | Кожне навчальне відео триває десять хвилин. | -
+lernfortschritt | der Lernfortschritt | -e | прогрес у навчанні | Die App zeigt den Lernfortschritt an. | Застосунок показує прогрес у навчанні. | -
+selbstdisziplin | die Selbstdisziplin | - | самодисципліна | Ohne Selbstdisziplin klappt Fernlernen nicht. | Без самодисципліни дистанційне навчання не вдається. | z
+diskussionsforum | das Diskussionsforum | -foren | форум для обговорень | Fragen stellen wir im Diskussionsforum. | Питання ми ставимо на форумі. | short
+lernpfad | der Lernpfad | -e | навчальна траєкторія | Der Lernpfad passt sich deinem Niveau an. | Навчальна траєкторія підлаштовується під твій рівень. | pf
+abschlusstest | der Abschlusstest | -s | підсумковий тест | Nach dem Kurs gibt es einen Abschlusstest. | Після курсу є підсумковий тест. | short
+
+## it_ops2 | Планові роботи | B2 | 18
+wartungsarbeiten | die Wartungsarbeiten | - | технічні роботи | Wegen Wartungsarbeiten ist die Seite offline. | Через технічні роботи сайт недоступний. | ei
+geplante_abschaltung | die geplante Abschaltung | -en | планове відключення | Die geplante Abschaltung dauert eine Stunde. | Планове відключення триває годину. | ng
+wartungsplan | der Wartungsplan | -pläne | графік обслуговування | Der Wartungsplan hängt im Wiki. | Графік обслуговування — у вікі. | -
+patchmanagement | das Patchmanagement | - | керування оновленнями | Gutes Patchmanagement schließt Lücken schnell. | Добре керування оновленнями швидко закриває вразливості. | -
+kapazitaetsplanung | die Kapazitätsplanung | -en | планування потужностей | Die Kapazitätsplanung für nächstes Jahr ist fertig. | Планування потужностей на наступний рік готове. | ae
+betriebsablauf | der Betriebsablauf | -läufe | робочий процес | Das Update stört den Betriebsablauf nicht. | Оновлення не порушує робочого процесу. | au_eu
+serverwartung | die Serverwartung | -en | обслуговування серверів | Die Serverwartung ist am Sonntag um drei. | Обслуговування серверів — у неділю о третій. | ng
+
+## ai_eval2 | Оцінювання ШІ 2 | B2 | 18
+bewertungsmassstab | der Bewertungsmaßstab | -stäbe | критерій оцінювання | Der Bewertungsmaßstab muss klar sein. | Критерій оцінювання має бути чітким. | ss
+rangliste | die Rangliste | -n | рейтинг | Das Modell steht auf Platz eins der Rangliste. | Модель на першому місці рейтингу. | e_end
+bewertungsmodell | das Bewertungsmodell | -e | модель-оцінювач | Ein Bewertungsmodell vergibt Punkte für die Antworten. | Модель-оцінювач ставить бали відповідям. | -
+uebereinstimmung | die Übereinstimmung | -en | узгодженість | Die Übereinstimmung zwischen den Prüfern ist hoch. | Узгодженість між оцінювачами висока. | ue
+stichprobenpruefung | die Stichprobenprüfung | -en | вибіркова перевірка | Eine Stichprobenprüfung findet die meisten Fehler. | Вибіркова перевірка знаходить більшість помилок. | ich
+goldstandard | der Goldstandard | - | еталон | Menschliche Antworten gelten als Goldstandard. | Людські відповіді вважають еталоном. | -
+fehleranalyse | die Fehleranalyse | -n | аналіз помилок | Die Fehleranalyse zeigt typische Schwächen. | Аналіз помилок показує типові слабкі місця. | e_end
+
+## ai_internals | Як влаштований ШІ | B2 | 18
+neuron | das Neuron | -en | нейрон | Jedes Neuron rechnet eine kleine Summe. | Кожен нейрон обчислює невелику суму. | eu
+aufmerksamkeit | die Aufmerksamkeit | - | механізм уваги | Die Aufmerksamkeit verbindet Wörter im Satz. | Механізм уваги пов'язує слова в реченні. | au_eu
+transformer | der Transformer | - | трансформер | Fast alle Sprachmodelle sind Transformer. | Майже всі мовні моделі — трансформери. | er
+aktivierungsfunktion | die Aktivierungsfunktion | -en | функція активації | Die Aktivierungsfunktion entscheidet über die Ausgabe. | Функція активації визначає вихід. | -
+wahrscheinlichkeit | die Wahrscheinlichkeit | -en | імовірність | Das Modell wählt das Wort mit der höchsten Wahrscheinlichkeit. | Модель обирає слово з найвищою імовірністю. | ei
+modellschicht | die Modellschicht | -en | шар моделі | Jede Modellschicht verarbeitet die Daten weiter. | Кожен шар моделі обробляє дані далі. | sch
+gradient | der Gradient | -en | градієнт | Der Gradient zeigt, wie man die Gewichte ändert. | Градієнт показує, як змінювати ваги. | -
+
+## docs_governance | Керування відкритим проєктом | B2 | 18
+lenkungsausschuss | der Lenkungsausschuss | -schüsse | керівний комітет | Der Lenkungsausschuss trifft wichtige Entscheidungen. | Керівний комітет ухвалює важливі рішення. | short
+satzung | die Satzung | -en | статут | Die Satzung regelt die Wahl des Vorstands. | Статут визначає вибори правління. | ng
+kernentwickler | der Kernentwickler | - | основний розробник | Nur Kernentwickler dürfen Änderungen zusammenführen. | Лише основні розробники можуть зливати зміни. | er
+abstimmung | die Abstimmung | -en | голосування | Die Abstimmung endet nach sieben Tagen. | Голосування закінчується через сім днів. | ng
+konsens | der Konsens | -e | консенсус | Wir entscheiden im Konsens. | Ми ухвалюємо рішення консенсусом. | -
+stiftung | die Stiftung | -en | фонд, фундація | Eine Stiftung finanziert das Projekt. | Проєкт фінансує фундація. | sp
+vetorecht | das Vetorecht | -e | право вето | Der Gründer hat ein Vetorecht. | Засновник має право вето. | -

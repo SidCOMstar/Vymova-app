@@ -1,0 +1,145 @@
+# B2 частина 4.
+
+## idioms4 | Ідіоми 4 | B2 | 4
+busch_klopfen | auf den Busch klopfen | - | обережно випитувати | Ich klopfe mal beim Chef auf den Busch. | Я обережно розпитаю шефа. | -
+oel_feuer | Öl ins Feuer gießen | - | підливати олії у вогонь | Mit diesem Kommentar gießt du nur Öl ins Feuer. | Цим коментарем ти лише підливаєш олії у вогонь. | oe
+braten_riechen | den Braten riechen | - | відчути підступ | Als er so freundlich war, habe ich den Braten gerochen. | Коли він був такий привітний, я відчув підступ. | -
+ball_flach | den Ball flach halten | - | не здіймати галасу | Lass uns den Ball flach halten und abwarten. | Давай не здіймати галасу й почекаймо. | -
+leine_ziehen | Leine ziehen | - | забиратися геть | Der Verkäufer musste ohne Vertrag Leine ziehen. | Продавцю довелося піти ні з чим. | ei
+nerven_liegen | mit den Nerven am Ende sein | - | бути на межі нервового зриву | Mit den Prüfungen bin ich mit den Nerven am Ende. | Через іспити я на межі. | -
+hals_kopf | Hals über Kopf | - | стрімголов, похапцем | Sie sind Hals über Kopf abgereist. | Вони поїхали стрімголов. | h_start
+
+## phrasal5 | Дієслова з префіксом 5 | B2 | 4
+aufbrauchen | aufbrauchen | - | витратити до кінця | Wir haben das ganze Budget aufgebraucht. | Ми витратили весь бюджет. | au_eu
+nachruesten | nachrüsten | - | дооснастити | Wir rüsten das alte Haus mit Solarzellen nach. | Ми дооснащуємо старий будинок сонячними панелями. | ue
+dahinterkommen | dahinterkommen | - | розкусити, зрозуміти | Ich werde schon noch dahinterkommen, wie das funktioniert. | Я ще розберуся, як це працює. | h_start
+auftreiben | auftreiben | - | роздобути | Wo kann ich so schnell ein Auto auftreiben? | Де мені так швидко роздобути авто? | au_eu
+zurueckhalten | sich zurückhalten | - | стримуватися | Er konnte sich kaum zurückhalten. | Він ледве стримувався. | ue
+ausweichen | ausweichen | - | ухилятися | Der Politiker weicht jeder Frage aus. | Політик ухиляється від кожного питання. | ei
+nachlassen | nachlassen | - | слабшати | Der Schmerz lässt langsam nach. | Біль поволі слабшає. | ach
+
+## wishes | Жаль і мрії | B2 | 4
+wenn_nur | wenn ich nur | - | якби ж я | Wenn ich nur mehr Zeit hätte! | Якби ж у мене було більше часу! | -
+fernweh | das Fernweh | - | жага подорожей | Im Winter habe ich oft Fernweh. | Узимку мене часто тягне в подорожі. | h
+waere_schoen | es wäre schön, wenn | - | було б чудово, якби | Es wäre schön, wenn du mitkommst. | Було б чудово, якби ти пішов зі мною. | ae
+waere_ich_bloss | wäre ich bloß | - | якби ж я був | Wäre ich bloß zu Hause geblieben! | Краще б я лишився вдома! | ae
+wunschtraum | der Wunschtraum | -träume | заповітна мрія | Ein Haus am Meer bleibt ein Wunschtraum. | Будинок біля моря лишається заповітною мрією. | au_eu
+lebenstraum | der Lebenstraum | -träume | мрія життя | Ein eigenes Café ist ihr Lebenstraum. | Власне кафе — мрія її життя. | au_eu
+vertane_gelegenheit | die vertane Gelegenheit | -n | змарнована нагода | Das war eine vertane Gelegenheit. | Це була змарнована нагода. | -
+
+## persuasion | Переконання | B2 | 4
+ueberreden | überreden | - | умовити | Sie hat mich überredet mitzukommen. | Вона умовила мене піти разом. | ue
+umstimmen | umstimmen | - | переконати змінити думку | Niemand konnte ihn umstimmen. | Ніхто не міг переконати його змінити думку. | sp
+ueberzeugend | überzeugend | - | переконливий | Seine Rede war sehr überzeugend. | Його промова була дуже переконлива. | ue
+appellieren | appellieren | - | закликати | Wir appellieren an alle Bürger. | Ми закликаємо всіх громадян. | ie
+zugestehen | zugestehen | - | визнати, поступитися | Ich muss dir zugestehen, dass du recht hast. | Мушу визнати, що ти маєш рацію. | sp
+gegenvorschlag | der Gegenvorschlag | -schläge | зустрічна пропозиція | Wir machen Ihnen einen Gegenvorschlag. | Ми зробимо вам зустрічну пропозицію. | -
+beweggrund | der Beweggrund | -gründe | мотив | Was war dein Beweggrund für diesen Schritt? | Що спонукало тебе до цього кроку? | final
+
+## media2 | Медіа і соцмережі | B2 | 4
+reichweite | die Reichweite | -n | охоплення | Der Kanal hat eine große Reichweite. | Канал має велике охоплення. | ei
+beitrag_teilen | einen Beitrag teilen | - | поділитися дописом | Kannst du einen Beitrag teilen? | Можеш поділитися дописом? | ei
+shitstorm | der Shitstorm | -s | хвиля хейту | Nach dem Video kam ein Shitstorm. | Після відео налетіла хвиля хейту. | sch
+filterblase | die Filterblase | -n | інформаційна бульбашка | Viele leben in ihrer eigenen Filterblase. | Багато хто живе у своїй бульбашці. | e_end
+desinformation | die Desinformation | - | дезінформація | Desinformation ist eine Gefahr für die Demokratie. | Дезінформація — загроза для демократії. | -
+abonnent | der Abonnent | -en | підписник | Sie hat schon tausend Abonnenten. | У неї вже тисяча підписників. | -
+viral_gehen | viral gehen | - | ставати вірусним | Das Video ist sofort viral gegangen. | Відео одразу стало вірусним. | -
+
+## psychology | Психологія | B2 | 4
+unterbewusstsein | das Unterbewusstsein | - | підсвідомість | Träume kommen aus dem Unterbewusstsein. | Сни приходять з підсвідомості. | ei
+verdraengen | verdrängen | - | витісняти | Er verdrängt seine Probleme. | Він витісняє свої проблеми. | ae
+selbstwert | das Selbstwertgefühl | - | самооцінка | Lob stärkt das Selbstwertgefühl. | Похвала зміцнює самооцінку. | ue
+trauma | das Trauma | Traumata | травма | Der Unfall hat ein Trauma hinterlassen. | Аварія залишила травму. | au_eu
+verhaltensmuster | das Verhaltensmuster | - | модель поведінки | Alte Verhaltensmuster sind schwer zu ändern. | Старі моделі поведінки важко змінити. | er
+wahrnehmung | die Wahrnehmung | -en | сприйняття | Unsere Wahrnehmung kann uns täuschen. | Наше сприйняття може нас обманювати. | ng
+zwanghaft | zwanghaft | - | нав'язливий | Er räumt zwanghaft auf. | Він нав'язливо прибирає. | z
+
+## innovation | Інновації | B2 | 4
+durchbruch | der Durchbruch | -brüche | прорив | Das ist ein Durchbruch in der Medizin. | Це прорив у медицині. | ach
+bahnbrechend | bahnbrechend | - | новаторський | Die Erfindung war bahnbrechend. | Винахід був новаторським. | ich
+prototyp | der Prototyp | -en | прототип | Wir testen den Prototyp nächste Woche. | Ми тестуємо прототип наступного тижня. | -
+patent_anmelden | ein Patent anmelden | - | подати заявку на патент | Die Firma will ein Patent anmelden. | Фірма хоче подати заявку на патент. | -
+vorreiter | der Vorreiter | - | першопроходець | Das Land ist Vorreiter bei Solarenergie. | Країна — першопроходець у сонячній енергетиці. | ei
+umsetzbar | umsetzbar | - | здійсненний | Ist die Idee überhaupt umsetzbar? | Чи ця ідея взагалі здійсненна? | -
+tueftler | der Tüftler | - | винахідник-ентузіаст | Mein Onkel ist ein echter Tüftler. | Мій дядько справжній винахідник. | ue
+
+## urban | Місто майбутнього | B2 | 4
+stadtplanung | die Stadtplanung | - | містобудування | Die Stadtplanung braucht neue Ideen. | Містобудуванню потрібні нові ідеї. | ng
+verdichtung | die Verdichtung | - | ущільнення забудови | Die Verdichtung der Innenstadt ist umstritten. | Ущільнення центру викликає суперечки. | ich
+gruenflaeche | die Grünfläche | -n | зелена зона | Wir brauchen mehr Grünflächen. | Нам потрібно більше зелених зон. | ue
+begegnungszone | die Begegnungszone | -n | зона спільного руху | In der Begegnungszone gilt Tempo zwanzig. | У зоні спільного руху діє обмеження двадцять. | z
+nahverkehr | der Nahverkehr | - | місцевий транспорт | Der Nahverkehr wird ausgebaut. | Місцевий транспорт розширюють. | -
+mietpreisbremse | die Mietpreisbremse | -n | обмеження зростання оренди | Die Mietpreisbremse soll Mieter schützen. | Обмеження оренди має захистити орендарів. | ei
+smart_city | die Smart City | -s | розумне місто | Die Smart City nutzt viele Sensoren. | Розумне місто використовує багато датчиків. | -
+
+## marketing | Маркетинг | B2 | 4
+zielgruppe | die Zielgruppe | -n | цільова аудиторія | Wer ist unsere Zielgruppe? | Хто наша цільова аудиторія? | ie
+markenbekanntheit | die Markenbekanntheit | - | впізнаваність бренду | Die Werbung steigert die Markenbekanntheit. | Реклама підвищує впізнаваність бренду. | ei
+werbekampagne | die Werbekampagne | -n | рекламна кампанія | Die Werbekampagne startet im Mai. | Рекламна кампанія стартує в травні. | e_end
+alleinstellung | das Alleinstellungsmerkmal | -e | унікальна перевага | Was ist unser Alleinstellungsmerkmal? | Яка наша унікальна перевага? | ei
+kundenbindung | die Kundenbindung | - | утримання клієнтів | Treuepunkte verbessern die Kundenbindung. | Бонусні бали покращують утримання клієнтів. | ng
+streuverlust | der Streuverlust | -e | марні покази реклами | Gezielte Werbung senkt den Streuverlust. | Цільова реклама зменшує марні покази. | eu
+werbebotschaft | die Werbebotschaft | -en | рекламне послання | Die Werbebotschaft muss klar sein. | Рекламне послання має бути чітким. | sch
+
+## interview2 | Співбесіда 2 | B2 | 4
+staerken_schwaechen | Stärken und Schwächen | - | сильні та слабкі сторони | Nennen Sie bitte Ihre Stärken und Schwächen. | Назвіть, будь ласка, свої сильні й слабкі сторони. | ae
+gehaltsvorstellung | die Gehaltsvorstellung | -en | очікувана зарплата | Was ist Ihre Gehaltsvorstellung? | Яку зарплату ви очікуєте? | ng
+gehaltswunsch | der Gehaltswunsch | -wünsche | бажана зарплата | Nennen Sie bitte Ihren Gehaltswunsch. | Назвіть, будь ласка, бажану зарплату. | h_start
+probezeit | die Probezeit | -en | випробувальний термін | Die Probezeit dauert sechs Monate. | Випробувальний термін триває пів року. | ei
+kuendigungsfrist | die Kündigungsfrist | -en | строк звільнення | Meine Kündigungsfrist beträgt drei Monate. | Мій строк попередження — три місяці. | ue
+probearbeit | die Probearbeit | - | пробний робочий день | Morgen habe ich einen Tag Probearbeit. | Завтра в мене пробний робочий день. | ei
+werdegang | der Werdegang | -gänge | кар'єрний шлях | Erzählen Sie kurz von Ihrem Werdegang. | Коротко розкажіть про свій кар'єрний шлях. | ng
+
+## disputes | Суперечки і згода | B2 | 4
+kompromissbereit | kompromissbereit | - | готовий до компромісу | Beide Seiten waren kompromissbereit. | Обидві сторони були готові до компромісу. | ei
+streitpunkt | der Streitpunkt | -e | предмет суперечки | Der Preis ist der größte Streitpunkt. | Ціна — головний предмет суперечки. | sp
+schlichten | schlichten | - | залагодити спір | Der Lehrer hat den Streit geschlichtet. | Учитель залагодив сварку. | ich
+meinungsverschiedenheit | die Meinungsverschiedenheit | -en | розбіжність думок | Wir hatten eine kleine Meinungsverschiedenheit. | У нас була невелика розбіжність думок. | ei
+nachtragend | nachtragend | - | злопам'ятний | Sei nicht so nachtragend! | Не будь таким злопам'ятним! | ach
+schlichter | der Schlichter | - | посередник у спорі | Ein Schlichter soll den Streik beenden. | Посередник має завершити страйк. | ich
+gespraechsbasis | die Gesprächsbasis | - | основа для розмови | Wir haben endlich eine Gesprächsbasis gefunden. | Ми нарешті знайшли основу для розмови. | ae
+
+## linkers4 | Зв'язки в тексті 4 | B2 | 4
+zumal | zumal | - | тим паче що | Ich bleibe zu Hause, zumal es regnet. | Я лишаюся вдома, тим паче що йде дощ. | z
+nichtsdestoweniger | nichtsdestoweniger | - | проте, тим не менш | Es war teuer, nichtsdestoweniger hat es sich gelohnt. | Було дорого, проте воно того варте. | ich
+geschweige_denn | geschweige denn | - | не кажучи вже про | Er kann kaum laufen, geschweige denn rennen. | Він ледве ходить, не кажучи вже про біг. | ei
+ungeachtet | ungeachtet | - | незважаючи на | Ungeachtet der Kritik bleibt er bei seinem Plan. | Незважаючи на критику, він дотримується плану. | ach
+wohingegen | wohingegen | - | тоді як | Er liebt Kaffee, wohingegen sie Tee mag. | Він любить каву, тоді як вона — чай. | h_start
+vorausgesetzt | vorausgesetzt, dass | - | за умови, що | Ich helfe dir, vorausgesetzt, dass du pünktlich bist. | Я допоможу, за умови, що ти будеш вчасно. | au_eu
+demzufolge | demzufolge | - | відповідно до цього | Demzufolge steigen die Preise. | Відповідно ціни ростуть. | z
+
+## it_testing | Тестування | B2 | 4
+testabdeckung | die Testabdeckung | - | покриття тестами | Die Testabdeckung liegt bei achtzig Prozent. | Покриття тестами — вісімдесят відсотків. | ng
+regressionstest | der Regressionstest | -s | регресійний тест | Der Regressionstest hat einen Fehler gefunden. | Регресійний тест знайшов помилку. | short
+testfall | der Testfall | -fälle | тестовий випадок | Für jeden Testfall gibt es ein Ergebnis. | Для кожного тестового випадку є результат. | -
+fehlschlagen | fehlschlagen | - | провалюватися | Der Test schlägt nur auf dem Server fehl. | Тест падає лише на сервері. | h
+attrappe | die Attrappe | -n | заглушка, мок | Wir ersetzen die Datenbank durch eine Attrappe. | Ми замінюємо базу даних заглушкою. | e_end
+lasttest | der Lasttest | -s | навантажувальний тест | Der Lasttest simuliert tausend Nutzer. | Навантажувальний тест імітує тисячу користувачів. | -
+reproduzierbar | reproduzierbar | - | відтворюваний | Der Fehler ist leider nicht reproduzierbar. | Помилка, на жаль, не відтворюється. | ie
+
+## it_db | Бази даних | B2 | 4
+sql_abfrage | die SQL-Abfrage | -n | SQL-запит | Die SQL-Abfrage liefert zehn Zeilen. | SQL-запит повертає десять рядків. | e_end
+tabelle_db | die Datenbanktabelle | -n | таблиця бази даних | Jede Datenbanktabelle hat einen Schlüssel. | Кожна таблиця бази даних має ключ. | e_end
+primaerschluessel | der Primärschlüssel | - | первинний ключ | Die ID ist der Primärschlüssel. | ID — це первинний ключ. | ae
+fremdschluessel | der Fremdschlüssel | - | зовнішній ключ | Ein Fremdschlüssel verbindet zwei Tabellen. | Зовнішній ключ поєднує дві таблиці. | ue
+rollback | das Rollback | -s | відкат | Nach dem Fehler machen wir ein Rollback. | Після помилки робимо відкат. | -
+index_db | der Datenbankindex | -e | індекс бази даних | Ein Datenbankindex macht die Suche schneller. | Індекс робить пошук швидшим. | -
+schemamigration | die Schemamigration | -en | міграція схеми | Die Schemamigration läuft beim Start. | Міграція схеми запускається під час старту. | sch
+
+## ai_vision | ШІ: зображення і голос | B2 | 4
+bilderkennung | die Bilderkennung | - | розпізнавання зображень | Die Bilderkennung findet Katzen auf Fotos. | Розпізнавання зображень знаходить котів на фото. | ng
+gesichtserkennung | die Gesichtserkennung | - | розпізнавання облич | Gesichtserkennung ist datenschutzrechtlich heikel. | Розпізнавання облич — делікатна тема для захисту даних. | ich
+spracherkennung | die Spracherkennung | - | розпізнавання мовлення | Die Spracherkennung versteht auch Dialekte. | Розпізнавання мовлення розуміє й діалекти. | ach
+sprachsynthese | die Sprachsynthese | -n | синтез мовлення | Diese App nutzt Sprachsynthese. | Цей застосунок використовує синтез мовлення. | e_end
+bildunterschrift | die Bildunterschrift | -en | підпис до зображення | Das Modell schreibt eine Bildunterschrift. | Модель пише підпис до зображення. | sch
+pixel | das Pixel | - | піксель | Jedes Pixel hat eine Farbe. | Кожен піксель має колір. | -
+objekterkennung | die Objekterkennung | - | розпізнавання об'єктів | Autos nutzen Objekterkennung im Verkehr. | Авто використовують розпізнавання об'єктів на дорозі. | ng
+
+## docs_paper | Наукові статті | B2 | 4
+zusammenfassung_abstract | der Abstract | -s | анотація статті | Lies zuerst den Abstract. | Спершу прочитай анотацію. | -
+fachzeitschrift | die Fachzeitschrift | -en | фаховий журнал | Der Artikel erschien in einer Fachzeitschrift. | Стаття вийшла у фаховому журналі. | ach
+begutachtung | die Begutachtung | -en | рецензування | Die Begutachtung dauert Monate. | Рецензування триває місяцями. | ng
+literaturverzeichnis | das Literaturverzeichnis | -se | список літератури | Das Literaturverzeichnis steht am Ende. | Список літератури в кінці. | ie
+stichprobe | die Stichprobe | -n | вибірка | Die Stichprobe war zu klein. | Вибірка була замала. | ich
+signifikant | signifikant | - | статистично значущий | Der Unterschied ist signifikant. | Різниця статистично значуща. | -
+methodik | die Methodik | -en | методологія | Die Methodik der Studie ist sauber. | Методологія дослідження бездоганна. | -

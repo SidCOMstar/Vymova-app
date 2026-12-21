@@ -9,4 +9,5 @@ const deLevels = <Level>[
   Level('A1', 'Рівень A1', 'Слова на кожен день'),
   Level('A2', 'Рівень A2', 'Perfekt, плани, робота і IT'),
   Level('B1', 'Рівень B1', 'Präteritum, Konjunktiv, побут, робота і ШІ'),
+  Level('B2', 'Рівень B2', 'Ідіоми, Konjunktiv II, суспільство, IT і ШІ'),
 ];

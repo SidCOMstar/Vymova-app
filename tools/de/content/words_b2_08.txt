@@ -1,0 +1,145 @@
+# B2 частина 8.
+
+## idioms8 | Ідіоми 8 | B2 | 8
+kopf_wand | mit dem Kopf durch die Wand wollen | - | пертися напролом | Er will immer mit dem Kopf durch die Wand. | Він завжди преться напролом. | -
+haende_schoss | die Hände in den Schoß legen | - | сидіти склавши руки | Wir dürfen jetzt nicht die Hände in den Schoß legen. | Нам не можна зараз сидіти склавши руки. | ae
+keks_gehen | auf den Keks gehen | - | діяти на нерви | Dein Gejammer geht mir auf den Keks. | Твоє ниття діє мені на нерви. | -
+hut_sein | auf der Hut sein | - | бути насторожі | Bei solchen Angeboten sollte man auf der Hut sein. | З такими пропозиціями варто бути насторожі. | h_start
+bare_muenze | für bare Münze nehmen | - | сприймати за чисту монету | Nimm nicht alles für bare Münze! | Не сприймай усе за чисту монету! | ue
+sauren_apfel | in den sauren Apfel beißen | - | змиритися з неприємним | Wir müssen in den sauren Apfel beißen und zahlen. | Доведеться змиритися й заплатити. | pf
+kirche_dorf | die Kirche im Dorf lassen | - | не перебільшувати | Lass mal die Kirche im Dorf, so schlimm ist es nicht. | Не перебільшуй, не так уже й погано. | ich
+
+## verb_patterns | Дієслово + zu | B2 | 8
+scheinen_zu | scheinen zu | - | здаватися | Er scheint müde zu sein. | Він, здається, втомився. | ei
+drohen_zu | drohen zu | - | загрожувати | Das Projekt droht zu scheitern. | Проєкт може провалитися. | h
+pflegen_zu | pflegen zu | - | мати звичку | Er pflegt jeden Morgen zu joggen. | Він має звичку бігати щоранку. | pf
+es_lohnt_sich | es lohnt sich zu | - | варто | Es lohnt sich, früh zu buchen. | Варто бронювати заздалегідь. | h
+weigern_zu | sich weigern zu | - | відмовлятися | Sie weigert sich, das zu unterschreiben. | Вона відмовляється це підписувати. | ei
+ohne_zu | ohne zu | - | не роблячи чогось | Er ging, ohne sich zu verabschieden. | Він пішов не попрощавшись. | h
+anstatt_zu | anstatt zu | - | замість того щоб | Anstatt zu lernen, spielt er am Handy. | Замість того щоб вчитися, він грає в телефоні. | sp
+
+## emergency_care | Невідкладна допомога | B2 | 8
+seitenlage | die stabile Seitenlage | - | стабільне бокове положення | Bring ihn in die stabile Seitenlage! | Поклади його в стабільне бокове положення! | ei
+herzdruckmassage | die Herzdruckmassage | -n | непрямий масаж серця | Beginnen Sie sofort mit der Herzdruckmassage. | Негайно почніть непрямий масаж серця. | sch
+defibrillator | der Defibrillator | -en | дефібрилятор | Im Bahnhof hängt ein Defibrillator. | На вокзалі висить дефібрилятор. | -
+rettungswagen | der Rettungswagen | - | швидка допомога | Der Rettungswagen kam nach acht Minuten. | Швидка приїхала за вісім хвилин. | ng
+bewusstlos | bewusstlos | - | непритомний | Der Mann lag bewusstlos auf der Straße. | Чоловік лежав непритомний на вулиці. | short
+beatmung | die Beatmung | -en | штучне дихання | Die Beatmung ist bei Kindern besonders wichtig. | Штучне дихання особливо важливе для дітей. | ng
+ersthelfer | der Ersthelfer | - | людина, що надає першу допомогу | Der Ersthelfer hat ihr das Leben gerettet. | Той, хто надав першу допомогу, врятував їй життя. | er
+
+## social_issues | Соціальні проблеми | B2 | 8
+obdachlosigkeit | die Obdachlosigkeit | - | безпритульність | Die Obdachlosigkeit in Großstädten nimmt zu. | Безпритульність у великих містах зростає. | ach
+sucht | die Sucht | Süchte | залежність | Die Sucht hat sein Leben zerstört. | Залежність зруйнувала його життя. | ach
+ungleichheit | die Ungleichheit | -en | нерівність | Die soziale Ungleichheit wächst. | Соціальна нерівність зростає. | ei
+vereinsamung | die Vereinsamung | - | самотність, ізоляція | Die Vereinsamung alter Menschen ist ein Problem. | Самотність літніх людей — проблема. | ei
+kinderarmut | die Kinderarmut | - | дитяча бідність | Die Regierung will die Kinderarmut bekämpfen. | Уряд хоче боротися з дитячою бідністю. | er
+sozialhilfe | die Sozialhilfe | -n | соціальна допомога | Er lebt von Sozialhilfe. | Він живе на соціальну допомогу. | z
+brennpunkt | der soziale Brennpunkt | -e | проблемний район | Die Schule liegt in einem sozialen Brennpunkt. | Школа розташована в проблемному районі. | z
+
+## schooling | Освітня система | B2 | 8
+grundschule | die Grundschule | -n | початкова школа | Die Grundschule dauert vier Jahre. | Початкова школа триває чотири роки. | sch
+gymnasium | das Gymnasium | Gymnasien | гімназія | Nach der vierten Klasse geht sie aufs Gymnasium. | Після четвертого класу вона йде в гімназію. | -
+realschule | die Realschule | -n | реальна школа | Die Realschule endet nach der zehnten Klasse. | Реальна школа закінчується після десятого класу. | sch
+gesamtschule | die Gesamtschule | -n | загальноосвітня школа | An der Gesamtschule lernen alle zusammen. | У загальноосвітній школі всі вчаться разом. | sch
+abitur | das Abitur | -e | атестат зрілості | Mit dem Abitur kann man studieren. | З атестатом зрілості можна вступати до університету. | -
+schulpflicht | die Schulpflicht | - | обов'язкове шкільне навчання | In Deutschland gibt es eine Schulpflicht. | У Німеччині навчання в школі обов'язкове. | pf
+kita | die Kita | -s | дитячий садок | Unser Sohn geht in die Kita. | Наш син ходить у дитсадок. | -
+
+## adventure | Екстрим і пригоди | B2 | 8
+fallschirmspringen | das Fallschirmspringen | - | стрибки з парашутом | Fallschirmspringen ist nichts für schwache Nerven. | Стрибки з парашутом — не для слабких нервів. | sp
+rafting | das Rafting | - | рафтинг | Beim Rafting sind wir alle nass geworden. | На рафтингу ми всі промокли. | -
+riskant | riskant | - | ризикований | Das ist mir zu riskant. | Для мене це надто ризиковано. | -
+herausforderung | die Herausforderung | -en | виклик | Der Marathon war eine echte Herausforderung. | Марафон був справжнім викликом. | h_start
+abenteuer | das Abenteuer | - | пригода | Die Reise war ein großes Abenteuer. | Подорож була великою пригодою. | eu
+adrenalinkick | der Adrenalinkick | -s | викид адреналіну | Er sucht immer den Adrenalinkick. | Він завжди шукає адреналіну. | -
+bungeespringen | das Bungeespringen | - | банджі-джампінг | Bungeespringen würde ich nie machen. | На банджі-джампінг я б ніколи не наважився. | sp
+
+## dating | Побачення | B2 | 8
+dating_app | die Dating-App | -s | застосунок для знайомств | Sie haben sich über eine Dating-App kennengelernt. | Вони познайомилися через застосунок для знайомств. | -
+erstes_date | das erste Date | -s | перше побачення | Beim ersten Date war ich sehr nervös. | На першому побаченні я дуже хвилювався. | -
+verabredung | die Verabredung | -en | домовлена зустріч | Ich habe heute Abend eine Verabredung. | У мене сьогодні ввечері побачення. | ng
+partnerboerse | die Partnerbörse | -n | сайт знайомств | Auf der Partnerbörse gibt es viele Profile. | На сайті знайомств багато анкет. | oe
+korb_geben | einen Korb geben | - | відшити, відмовити | Sie hat ihm einen Korb gegeben. | Вона йому відмовила. | ei
+schwaermen | schwärmen | - | бути закоханим, захоплюватися | Sie schwärmt für ihren Lehrer. | Вона закохана у свого вчителя. | ae
+kribbeln | das Kribbeln | - | метелики в животі | Ich spüre ein Kribbeln im Bauch. | Я відчуваю метеликів у животі. | -
+
+## digital_life | Цифрове життя | B2 | 8
+bildschirmzeit | die Bildschirmzeit | -en | екранний час | Meine Bildschirmzeit ist zu hoch. | У мене забагато екранного часу. | ei
+smartphone | das Smartphone | -s | смартфон | Ohne Smartphone fühle ich mich verloren. | Без смартфона я почуваюся загубленим. | -
+digital_detox | der Digital Detox | - | цифровий детокс | Im Urlaub mache ich einen Digital Detox. | У відпустці я роблю цифровий детокс. | -
+handysucht | die Handysucht | - | залежність від телефона | Handysucht ist bei Jugendlichen verbreitet. | Залежність від телефона поширена серед підлітків. | ach
+doomscrolling | das Doomscrolling | - | безкінечне гортання поганих новин | Doomscrolling vor dem Schlafen ist ungesund. | Гортати погані новини перед сном шкідливо. | -
+push_nachricht | die Push-Nachricht | -en | пуш-сповіщення | Ich habe alle Push-Nachrichten ausgeschaltet. | Я вимкнув усі пуш-сповіщення. | ach
+offline_gehen | offline gehen | - | вийти з мережі | Am Wochenende gehe ich bewusst offline. | На вихідних я свідомо виходжу з мережі. | -
+
+## local_council | Місцева влада | B2 | 8
+gemeinderat | der Gemeinderat | -räte | рада громади | Der Gemeinderat entscheidet über den neuen Spielplatz. | Рада громади вирішує щодо нового майданчика. | ei
+buergeramt | das Bürgeramt | -ämter | центр надання послуг | Den Ausweis beantragt man im Bürgeramt. | Посвідчення замовляють у центрі надання послуг. | ue
+buergerversammlung | die Bürgerversammlung | -en | збори мешканців | Zur Bürgerversammlung kamen zweihundert Leute. | На збори мешканців прийшли двісті людей. | ue
+kommune | die Kommune | -n | громада, муніципалітет | Die Kommune hat kein Geld für Straßen. | Громада не має грошей на дороги. | e_end
+stadtrat | der Stadtrat | -räte | міська рада | Der Stadtrat tagt jeden Donnerstag. | Міська рада засідає щочетверга. | sp
+buergerbeteiligung | die Bürgerbeteiligung | -en | участь громадян | Bürgerbeteiligung macht Politik näher. | Участь громадян наближає політику до людей. | ue
+haushaltsplan | der Haushaltsplan | -pläne | бюджет міста | Der Haushaltsplan wurde beschlossen. | Бюджет міста ухвалили. | au_eu
+
+## customer_service | Служба підтримки | B2 | 8
+hotline | die Hotline | -s | гаряча лінія | Ich rufe die Hotline an. | Я дзвоню на гарячу лінію. | h_start
+warteschleife | die Warteschleife | -n | очікування на лінії | Ich hänge seit zwanzig Minuten in der Warteschleife. | Я вже двадцять хвилин чекаю на лінії. | ei
+kundendienst | der Kundendienst | -e | служба підтримки | Der Kundendienst war sehr freundlich. | Служба підтримки була дуже привітна. | ie
+anliegen | das Anliegen | - | питання, прохання | Was ist Ihr Anliegen? | З яким питанням ви звертаєтеся? | ie
+rueckruf | der Rückruf | -e | зворотний дзвінок | Ich warte noch auf einen Rückruf. | Я ще чекаю на зворотний дзвінок. | ue
+ticketnummer | die Ticketnummer | -n | номер звернення | Bitte nennen Sie Ihre Ticketnummer. | Назвіть, будь ласка, номер звернення. | er
+servicemitarbeiter | der Servicemitarbeiter | - | працівник підтримки | Ein Servicemitarbeiter meldet sich morgen. | Працівник підтримки зв'яжеться завтра. | er
+
+## expressions | Сталі вирази | B2 | 8
+erwaegung_ziehen | in Erwägung ziehen | - | розглядати можливість | Wir ziehen einen Umzug in Erwägung. | Ми розглядаємо можливість переїзду. | ae
+zur_sprache | zur Sprache bringen | - | порушити питання | Ich bringe das Thema morgen zur Sprache. | Я порушу цю тему завтра. | sp
+in_anspruch | in Anspruch nehmen | - | скористатися | Sie können eine Beratung in Anspruch nehmen. | Ви можете скористатися консультацією. | sp
+zum_ausdruck | zum Ausdruck bringen | - | висловити | Er bringt seine Dankbarkeit zum Ausdruck. | Він висловлює свою вдячність. | au_eu
+in_betracht | in Betracht ziehen | - | брати до уваги | Diese Möglichkeit ziehen wir nicht in Betracht. | Цю можливість ми не беремо до уваги. | ach
+abschied_nehmen | Abschied nehmen | - | прощатися | Wir mussten von unserem Hund Abschied nehmen. | Нам довелося попрощатися з нашим псом. | ie
+gelegenheit_nutzen | die Gelegenheit nutzen | - | скористатися нагодою | Ich möchte die Gelegenheit nutzen und Danke sagen. | Хочу скористатися нагодою й подякувати. | ei
+
+## pet_care2 | Улюбленці і ветеринар | B2 | 8
+tierversicherung | die Tierversicherung | -en | страхування тварин | Die Tierversicherung zahlt die Operation. | Страхування тварин покриває операцію. | ie
+hundesitter | der Hundesitter | - | доглядач собак | Im Urlaub kommt ein Hundesitter. | Під час відпустки приходить доглядач собак. | er
+kratzbaum | der Kratzbaum | -bäume | дряпка для кота | Die Katze liebt ihren Kratzbaum. | Кішка обожнює свою дряпку. | z
+hundeschule | die Hundeschule | -n | школа дресирування | In der Hundeschule lernt er gehorchen. | У школі дресирування він вчиться слухатися. | sch
+maulkorb | der Maulkorb | -körbe | намордник | Im Bus braucht der Hund einen Maulkorb. | В автобусі собаці потрібен намордник. | au_eu
+leckerli | das Leckerli | -s | ласощі для тварини | Für jedes Kunststück gibt es ein Leckerli. | За кожен трюк дають ласощі. | -
+fellpflege | die Fellpflege | - | догляд за шерстю | Langhaarige Katzen brauchen viel Fellpflege. | Довгошерсті коти потребують багато догляду за шерстю. | pf
+
+## it_scaling | Масштабування | B2 | 8
+skalieren | skalieren | - | масштабувати | Der Dienst skaliert automatisch. | Сервіс масштабується автоматично. | ie
+lastverteiler | der Lastverteiler | - | балансувальник навантаження | Der Lastverteiler schickt Anfragen an drei Server. | Балансувальник надсилає запити на три сервери. | ei
+horizontal | horizontal | - | горизонтально | Wir skalieren horizontal mit mehr Servern. | Ми масштабуємо горизонтально, додаючи сервери. | h_start
+replik | die Replik | -en | репліка бази | Die Replik übernimmt, wenn der Hauptserver ausfällt. | Репліка бере на себе роботу, якщо падає основний сервер. | -
+elastizitaet | die Elastizität | - | еластичність | Die Cloud bietet Elastizität bei Lastspitzen. | Хмара дає еластичність під час пікових навантажень. | z
+knoten | der Knoten | - | вузол | Der Cluster hat zwölf Knoten. | Кластер має дванадцять вузлів. | -
+lastspitze | die Lastspitze | -n | пік навантаження | Am Black Friday gibt es eine Lastspitze. | У «чорну п'ятницю» буває пік навантаження. | sp
+
+## it_checkout | Онлайн-платежі | B2 | 8
+zahlungsdienstleister | der Zahlungsdienstleister | - | платіжний сервіс | Der Zahlungsdienstleister prüft die Karte. | Платіжний сервіс перевіряє картку. | z
+zahlungsart | die Zahlungsart | -en | спосіб оплати | Wählen Sie eine Zahlungsart. | Оберіть спосіб оплати. | z
+bestellbestaetigung | die Bestellbestätigung | -en | підтвердження замовлення | Die Bestellbestätigung kommt per E-Mail. | Підтвердження замовлення приходить електронною поштою. | ae
+rueckbuchung | die Rückbuchung | -en | повернення платежу | Die Bank hat eine Rückbuchung veranlasst. | Банк ініціював повернення платежу. | ue
+bezahlvorgang | der Bezahlvorgang | -gänge | процес оплати | Der Bezahlvorgang wurde abgebrochen. | Процес оплати перервали. | ng
+kaufabwicklung | die Kaufabwicklung | -en | оформлення покупки | Die Kaufabwicklung dauert nur eine Minute. | Оформлення покупки займає лише хвилину. | au_eu
+zahlungsfreigabe | die Zahlungsfreigabe | -n | підтвердження платежу | Bestätige die Zahlungsfreigabe in der Banking-App. | Підтверди платіж у банківському застосунку. | ei
+
+## ai_eval | Оцінювання ШІ | B2 | 8
+bewertung_ki | die Bewertung | -en | оцінювання | Die Bewertung des Modells dauert zwei Tage. | Оцінювання моделі триває два дні. | ng
+benchmark | der Benchmark | -s | бенчмарк | Das Modell schneidet im Benchmark gut ab. | Модель добре показує себе в бенчмарку. | -
+testdatensatz | der Testdatensatz | -sätze | тестовий набір даних | Der Testdatensatz ist streng getrennt. | Тестовий набір даних суворо відокремлений. | z
+metrik | die Metrik | -en | метрика | Welche Metrik verwenden wir? | Яку метрику ми використовуємо? | -
+trefferquote | die Trefferquote | -n | частка влучань | Die Trefferquote liegt bei neunzig Prozent. | Частка влучань — дев'яносто відсотків. | e_end
+menschliches_urteil | das menschliche Urteil | - | людська оцінка | Das menschliche Urteil bleibt der Maßstab. | Людська оцінка лишається еталоном. | ei
+bewertungsrunde | die Bewertungsrunde | -n | раунд оцінювання | Nach jeder Bewertungsrunde verbessern wir den Prompt. | Після кожного раунду оцінювання ми покращуємо промпт. | e_end
+
+## docs_runbook | Інструкція на випадок аварії | B2 | 8
+notfallplan | der Notfallplan | -pläne | план дій в аварії | Im Notfallplan steht jeder Schritt. | У плані дій в аварії описано кожен крок. | -
+eskalation | die Eskalation | -en | ескалація | Ohne Antwort folgt nach zehn Minuten die Eskalation. | Без відповіді через десять хвилин іде ескалація. | -
+wiederherstellung | die Wiederherstellung | -en | відновлення | Die Wiederherstellung aus dem Backup dauert eine Stunde. | Відновлення з резервної копії триває годину. | ie
+ausfall | der Ausfall | -fälle | збій, простій | Der Ausfall betraf alle Kunden. | Збій зачепив усіх клієнтів. | au_eu
+nachbetrachtung | die Nachbetrachtung | -en | розбір після інциденту | In der Nachbetrachtung suchen wir die Ursache. | У розборі після інциденту ми шукаємо причину. | ach
+rufbereitschaft | die Rufbereitschaft | -en | чергування на виклик | Diese Woche habe ich Rufbereitschaft. | Цього тижня я на чергуванні. | ei
+schadensbegrenzung | die Schadensbegrenzung | - | обмеження шкоди | Zuerst kommt die Schadensbegrenzung. | Спершу — обмеження шкоди. | ng

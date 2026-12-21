@@ -75,9 +75,14 @@ class AudioService {
     await _player.stop();
     await _tts.stop();
     if (await _recorder.isRecording()) {
-      await _recorder.stop();
-      await deleteLast();
+      // Недописаний запис видаляємо одразу, а не при закритті застосунку.
+      final path = await _recorder.stop();
+      if (path != null) {
+        final f = File(path);
+        if (await f.exists()) await f.delete();
+      }
     }
+    await deleteLast();
   }
 
   Future<void> _speak(int gen, String text, String? asset) async {
@@ -116,13 +121,15 @@ class AudioService {
   }
 
   Future<void> startRecording() async {
-    _interrupt();
+    final gen = _interrupt();
     await _player.stop();
     await _tts.stop();
     await deleteLast();
     if (hidden.value) return;
     final path =
         '${_dir!.path}/rec_${DateTime.now().millisecondsSinceEpoch}.wav';
+    // Поки чекали, застосунок могли згорнути: тоді не вмикаємо мікрофон.
+    if (hidden.value || gen != _gen) return;
     await _recorder.start(
       const RecordConfig(
         encoder: AudioEncoder.wav,
