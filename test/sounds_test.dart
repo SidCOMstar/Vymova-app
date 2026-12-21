@@ -1,6 +1,7 @@
 import 'dart:math';
 
 import 'package:flutter_test/flutter_test.dart';
+import 'package:repeat/src/edition.dart';
 import 'package:repeat/src/pron_score.dart';
 import 'package:repeat/src/sound_screen.dart';
 import 'package:repeat/src/sounds.dart';
@@ -10,15 +11,19 @@ void main() {
     final ids = <String>{};
     for (final c in soundContrasts) {
       expect(ids.add(c.id), isTrue, reason: c.id);
-      expect(c.pairs.length, inInclusiveRange(5, 8), reason: c.id);
+      expect(c.pairs.length, inInclusiveRange(isDe ? 4 : 5, 8), reason: c.id);
       final words = <String>{};
       for (final p in c.pairs) {
         for (final w in [p.a, p.b]) {
-          expect(w, matches(RegExp(r'^[a-z]+$')), reason: w);
+          expect(
+            w,
+            matches(RegExp(isDe ? r'^[A-Za-zäöüÄÖÜß]+$' : r'^[a-z]+$')),
+            reason: w,
+          );
           expect(words.add(w), isTrue, reason: '${c.id}: $w twice');
         }
-        expect(minPairIpa[p.a], isNotNull, reason: p.a);
-        expect(minPairIpa[p.b], isNotNull, reason: p.b);
+        expect(minPairIpa[p.a.toLowerCase()], isNotNull, reason: p.a);
+        expect(minPairIpa[p.b.toLowerCase()], isNotNull, reason: p.b);
         expect(p.aUk, isNotEmpty);
         expect(p.bUk, isNotEmpty);
       }
@@ -48,5 +53,9 @@ void main() {
     expect(const PairResult('ship', PairHeard.target).score, 100);
     expect(const PairResult('', PairHeard.target, withHint: true).score, 70);
     expect(const PairResult('sheep', PairHeard.other).score, 0);
+    // Німецька: ß і ss звучать однаково, регістр не важливий.
+    expect(classifyPair('Reißen.', 'reißen', 'reisen'), PairHeard.target);
+    expect(classifyPair('reissen', 'reißen', 'reisen'), PairHeard.target);
+    expect(classifyPair('Schön', 'schon', 'schön'), PairHeard.other);
   });
 }

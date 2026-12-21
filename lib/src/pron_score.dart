@@ -141,8 +141,8 @@ enum PairHeard { target, other, unclear }
 /// схожим (≥ 0,75) і помітно ближчим за суперника.
 PairHeard classifyPair(String heard, String target, String other) {
   final h = splitWords(heard);
-  final t = target.toLowerCase();
-  final o = other.toLowerCase();
+  final t = target.toLowerCase().replaceAll('ß', 'ss');
+  final o = other.toLowerCase().replaceAll('ß', 'ss');
   if (h.contains(t)) return PairHeard.target;
   if (h.contains(o)) return PairHeard.other;
   var st = 0.0;

@@ -20,16 +20,14 @@ void main() {
         ],
       for (final t in allTalks)
         for (final s in t.lines) s.asset,
-      if (isDe) ...[
+      if (isDe)
         for (final l in letters)
           for (final s in l.sounds)
             for (final w in s.words) w.asset,
-      ] else ...[
-        for (final w in minPairWords) minPairAsset(w),
-        for (final t in readTexts)
-          for (final l in t.lines) readLineAsset(l.id),
-        for (final g in readingGlossary) glossAsset(g.key),
-      ],
+      for (final w in minPairWords) minPairAsset(w),
+      for (final t in readTexts)
+        for (final l in t.lines) readLineAsset(l.id),
+      for (final g in readingGlossary) glossAsset(g.key),
     ].map(audioAsset).where((f) => !File(f).existsSync()).toList();
     expect(missing, isEmpty);
   });

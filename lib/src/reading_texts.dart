@@ -7,6 +7,7 @@
 /// tools/kokoro/make_audio.py читає цей файл сам.
 library;
 
+import 'de/de_reading.dart';
 import 'edition.dart';
 import 'us_english.dart';
 
@@ -59,7 +60,10 @@ class ReadText {
   final List<ReadQuiz> quiz;
 }
 
-const readTexts = <ReadText>[
+/// Тексти поточного видання.
+List<ReadText> get readTexts => isDe ? deReadTexts : _enReadTexts;
+
+const _enReadTexts = <ReadText>[
   // ---------------------------------------------------------------- A1
   ReadText(
     id: 'r1_wifi',

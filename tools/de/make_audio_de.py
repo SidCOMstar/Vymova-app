@@ -3,8 +3,10 @@
 Голоси (вибір Ігоря 2026-12-20):
   окремі слова (w_, x_) і співрозмовник у діалогах — de_DE-thorsten-high;
   речення до слів (s_) і твої репліки (p_) — de_DE-eva_k-x_low.
+Тренажер звуків (m_) і словничок читання (g_) — Thorsten, речення текстів (r_) — Eva.
 
-Читає de_words.dart, de_phrases.dart, de_phrases_more.dart і de_letters.dart з цієї ж папки
+Читає de_words.dart, de_phrases.dart, de_phrases_more.dart, de_letters.dart,
+de_sounds.dart і de_reading.dart з цієї ж папки
 (або з lib/src/de у репозиторії) і пише audio_de/*.ogg. Наявні файли
 пропускає, тож після нових слів досить запустити ще раз.
 
@@ -34,6 +36,9 @@ _STR = r"'((?:[^'\\]|\\.)*)'"
 _WORD = re.compile(r"Word\(\s*" + r",\s*".join([_STR] * 5))
 _SAY = re.compile(r"Say\(\s*" + r",\s*".join([_STR] * 3) + r"(\s*,\s*partner:\s*true)?")
 _LETTER_WORD = re.compile(r"LetterWord\(\s*" + _STR)
+_MIN_PAIR = re.compile(r"MinPair\(\s*" + r",\s*".join([_STR] * 4))
+_READ_LINE = re.compile(r"ReadLine\(\s*" + r",\s*".join([_STR] * 2))
+_GLOSS = re.compile(r"Gloss\(\s*" + _STR)
 
 
 def unescape(s: str) -> str:
@@ -72,6 +77,19 @@ def jobs() -> list[tuple[str, str, str]]:
         if w not in seen:
             seen.add(w)
             out.append((f'x_{file_key(w)}.ogg', w, WORD_VOICE))
+    sounds = find('de_sounds.dart').read_text(encoding='utf-8')
+    seen = set()
+    for m in _MIN_PAIR.finditer(sounds):
+        for w in (unescape(m[1]), unescape(m[3])):
+            if file_key(w) not in seen:
+                seen.add(file_key(w))
+                out.append((f'm_{file_key(w)}.ogg', w, WORD_VOICE))
+    reading = find('de_reading.dart').read_text(encoding='utf-8')
+    for m in _READ_LINE.finditer(reading):
+        out.append((f'r_{m[1]}.ogg', unescape(m[2]), SENT_VOICE))
+    for m in _GLOSS.finditer(reading):
+        w = unescape(m[1])
+        out.append((f'g_{file_key(w)}.ogg', w, WORD_VOICE))
     return out
 
 

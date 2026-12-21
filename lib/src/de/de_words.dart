@@ -3375,7 +3375,7 @@ const deGroups = <WordGroup>[
     Word(
       'gern',
       'gern',
-      '/ˈɡɛɐ̯n/',
+      '/ˈɡɛʁn/',
       'охоче',
       'Ich lese gern.',
       'Я люблю читати.',
