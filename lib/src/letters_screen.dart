@@ -6,6 +6,7 @@ import 'audio.dart';
 import 'letters.dart';
 import 'progress.dart';
 import 'study_time.dart';
+import 'voice_take.dart';
 
 /// Необов'язковий розділ: як читаються букви. Від A до Z по черзі.
 class LettersScreen extends StatefulWidget {
@@ -160,22 +161,14 @@ class _LetterScreenState extends State<LetterScreen>
   int _sound = 0;
   _RecState _rec = _RecState.idle;
   bool _hasRecording = false;
-  Completer<void>? _stop;
-  StreamSubscription<dynamic>? _amp;
+  late final _take = VoiceTake(widget.audio);
+  final _taps = TapGuard();
+
+  /// Кожне «Усі слова» і кожен перехід збільшують його: старе читання вголос
+  /// бачить це і зупиняється.
+  int _playGen = 0;
 
   Letter get _letter => letters[widget.index];
-
-  @override
-  void initState() {
-    super.initState();
-    widget.audio.hidden.addListener(_onHidden);
-  }
-
-  /// Застосунок згорнули: запис закінчуємо (сервіс уже вимкнув мікрофон).
-  void _onHidden() {
-    final s = _stop;
-    if (widget.audio.hidden.value && s != null && !s.isCompleted) s.complete();
-  }
 
   Future<void> _play(LetterWord w) async {
     if (_rec == _RecState.recording) return;
@@ -183,8 +176,9 @@ class _LetterScreenState extends State<LetterScreen>
   }
 
   Future<void> _playAll() async {
+    final gen = ++_playGen;
     for (final w in _letter.sounds[_sound].words) {
-      if (!mounted || _rec == _RecState.recording) return;
+      if (!mounted || gen != _playGen || _rec == _RecState.recording) return;
       await _play(w);
       await Future<void>.delayed(const Duration(milliseconds: 400));
     }
@@ -192,41 +186,17 @@ class _LetterScreenState extends State<LetterScreen>
 
   Future<void> _record() async {
     if (_rec == _RecState.recording) {
-      final s = _stop;
-      if (s != null && !s.isCompleted) s.complete();
+      _take.finish();
       return;
     }
-    if (!await widget.audio.hasMicPermission()) {
-      if (!mounted) return;
-      ScaffoldMessenger.of(context).showSnackBar(
-        const SnackBar(
-          content: Text('Дозвольте доступ до мікрофона в налаштуваннях.'),
-        ),
-      );
-      return;
-    }
-    await widget.audio.startRecording();
-    setState(() => _rec = _RecState.recording);
-    final stop = Completer<void>();
-    _stop = stop;
-    var heard = false;
-    var silent = 0;
-    _amp = widget.audio.amplitude().listen((a) {
-      if (a.current > -35) {
-        heard = true;
-        silent = 0;
-      } else if (heard && ++silent >= 20 && !stop.isCompleted) {
-        stop.complete(); // 2 с тиші після читання
-      }
-    });
-    await Future.any([
-      stop.future,
-      Future<void>.delayed(const Duration(seconds: 15)),
-    ]);
-    await _amp?.cancel();
-    _amp = null;
-    _stop = null;
-    final path = await widget.audio.stopRecording();
+    _playGen++;
+    if (!await micAllowed(context, widget.audio)) return;
+    if (!mounted) return;
+    final path = await _take.record(
+      max: const Duration(seconds: 15),
+      silentTicks: 20, // 2 с тиші після читання
+      onStarted: () => setState(() => _rec = _RecState.recording),
+    );
     if (!mounted) return;
     if (path == null) {
       setState(() => _rec = _RecState.idle);
@@ -246,9 +216,11 @@ class _LetterScreenState extends State<LetterScreen>
     if (mounted) setState(() => _rec = _RecState.idle);
   }
 
-  Future<void> _next() async {
+  Future<void> _next() => _taps.run(() async {
+    _playGen++;
     await widget.audio.stopAll();
     await widget.audio.deleteLast();
+    if (!mounted) return;
     if (_sound + 1 < _letter.sounds.length) {
       setState(() {
         _sound++;
@@ -273,13 +245,11 @@ class _LetterScreenState extends State<LetterScreen>
         ),
       ),
     );
-  }
+  });
 
   @override
   void dispose() {
-    widget.audio.hidden.removeListener(_onHidden);
-    _stop?.complete();
-    _amp?.cancel();
+    _take.cancel();
     widget.audio.stopAll();
     widget.audio.deleteLast();
     super.dispose();

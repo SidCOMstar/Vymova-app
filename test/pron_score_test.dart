@@ -110,4 +110,32 @@ void main() {
     }
     r.free();
   }, skip: !model.existsSync() || wavDir == null);
+
+  test('a short word that became another word is not good', () {
+    for (final (said, heard) in [
+      ('car', 'card'),
+      ('can', "can't"),
+      ('for', 'forty'),
+      ('the', 'they'),
+      ('see', 'seed'),
+    ]) {
+      expect(
+        scorePronunciation(said, heard).verdict,
+        PronVerdict.close,
+        reason: '$said → $heard',
+      );
+    }
+    for (final (said, heard) in [
+      ('dog', 'doggy'),
+      ('cat', 'cats'),
+      ('fast', 'faster'),
+      ('wind', 'windy'),
+    ]) {
+      expect(
+        scorePronunciation(said, heard).verdict,
+        PronVerdict.good,
+        reason: '$said → $heard',
+      );
+    }
+  });
 }

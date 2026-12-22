@@ -112,6 +112,8 @@ class _QuietLessonScreenState extends State<QuietLessonScreen>
   }
 
   Future<void> _next() async {
+    // Подвійний дотик: наступний крок ще не виконано.
+    if (_stage == _QuietStage.spell ? !_spellOk : _orderOk != true) return;
     if (_stage == _QuietStage.spell) {
       setState(() => _stage = _QuietStage.order);
       return;

@@ -1,6 +1,10 @@
+import 'dart:async';
+
+import 'package:flutter/services.dart';
 import 'package:material_ui/material_ui.dart';
 
 import 'audio.dart';
+import 'backup.dart';
 import 'lesson.dart' show requiredRepeats;
 import 'letters.dart';
 import 'progress.dart';
@@ -977,7 +981,7 @@ const _rewardsUk = {
   ),
 };
 
-const appVersion = '0.54.1';
+const appVersion = '0.55.0';
 
 List<Word> get allWords => [for (final g in groups) ...g.words];
 
@@ -1061,20 +1065,81 @@ class DictionaryScreen extends StatefulWidget {
 class _DictionaryScreenState extends State<DictionaryScreen> {
   final _search = TextEditingController();
 
+  /// Рядки списку: заголовок групи (слово null) або слово.
+  late List<(WordGroup, Word?)> _rows = _find('');
+  Timer? _typing;
+
+  static List<(WordGroup, Word?)> _find(String query) {
+    final rows = <(WordGroup, Word?)>[];
+    for (final g in groups) {
+      final words = g.words.where((w) => wordMatches(w, query)).toList();
+      if (words.isEmpty) continue;
+      rows.add((g, null));
+      rows.addAll([for (final w in words) (g, w)]);
+    }
+    return rows;
+  }
+
+  /// Шукаємо, коли людина на мить перестала друкувати, а не на кожну літеру.
+  void _onTyped() {
+    _typing?.cancel();
+    _typing = Timer(const Duration(milliseconds: 200), () {
+      setState(() => _rows = _find(_search.text));
+    });
+    setState(() {});
+  }
+
+  void _clear() {
+    _typing?.cancel();
+    setState(() {
+      _search.clear();
+      _rows = _find('');
+    });
+  }
+
+  Widget _row(BuildContext context, (WordGroup, Word?) row) {
+    final progress = widget.progress;
+    final (g, w) = row;
+    if (w == null) {
+      final theme = Theme.of(context);
+      return ListTile(
+        title: Text(
+          g.level == '0' ? g.title : '${g.title} · ${g.level}',
+          style: theme.textTheme.titleSmall?.copyWith(
+            color: theme.colorScheme.primary,
+          ),
+        ),
+        dense: true,
+      );
+    }
+    return ListTile(
+      leading: Icon(
+        progress.isLearned(w.id)
+            ? Icons.check_circle
+            : progress.isStarted(w.id)
+            ? Icons.timelapse
+            : Icons.circle_outlined,
+      ),
+      title: Text('${w.en}  ${w.ipa}'),
+      subtitle: Text(w.uk),
+      trailing: const Icon(Icons.volume_up),
+      onTap: () => widget.audio.speakReference(
+        w.en,
+        asset: 'assets/audio/w_${w.id}.ogg',
+      ),
+    );
+  }
+
   @override
   void dispose() {
+    _typing?.cancel();
     _search.dispose();
     super.dispose();
   }
 
   @override
   Widget build(BuildContext context) {
-    final progress = widget.progress;
     final q = _search.text;
-    final shown = [
-      for (final g in groups)
-        (g, g.words.where((w) => wordMatches(w, q)).toList()),
-    ].where((e) => e.$2.isNotEmpty).toList();
     return Scaffold(
       appBar: AppBar(title: const Text('Словник')),
       body: SafeArea(
@@ -1084,7 +1149,7 @@ class _DictionaryScreenState extends State<DictionaryScreen> {
               padding: const EdgeInsets.fromLTRB(16, 8, 16, 8),
               child: TextField(
                 controller: _search,
-                onChanged: (_) => setState(() {}),
+                onChanged: (_) => _onTyped(),
                 decoration: InputDecoration(
                   prefixIcon: const Icon(Icons.search),
                   hintText: 'Слово українською або $langInstr',
@@ -1095,50 +1160,17 @@ class _DictionaryScreenState extends State<DictionaryScreen> {
                       : IconButton(
                           tooltip: 'Очистити',
                           icon: const Icon(Icons.clear),
-                          onPressed: () => setState(_search.clear),
+                          onPressed: _clear,
                         ),
                 ),
               ),
             ),
             Expanded(
-              child: shown.isEmpty
+              child: _rows.isEmpty
                   ? const Center(child: Text('Нічого не знайдено'))
-                  : ListView(
-                      children: [
-                        for (final (g, words) in shown) ...[
-                          ListTile(
-                            title: Text(
-                              g.level == '0'
-                                  ? g.title
-                                  : '${g.title} · ${g.level}',
-                              style: Theme.of(context).textTheme.titleSmall
-                                  ?.copyWith(
-                                    color: Theme.of(context)
-                                        .colorScheme
-                                        .primary,
-                                  ),
-                            ),
-                            dense: true,
-                          ),
-                          for (final w in words)
-                            ListTile(
-                              leading: Icon(
-                                progress.isLearned(w.id)
-                                    ? Icons.check_circle
-                                    : progress.isStarted(w.id)
-                                    ? Icons.timelapse
-                                    : Icons.circle_outlined,
-                              ),
-                              title: Text('${w.en}  ${w.ipa}'),
-                              subtitle: Text(w.uk),
-                              trailing: const Icon(Icons.volume_up),
-                              onTap: () => widget.audio.speakReference(
-                                w.en,
-                                asset: 'assets/audio/w_${w.id}.ogg',
-                              ),
-                            ),
-                        ],
-                      ],
+                  : ListView.builder(
+                      itemCount: _rows.length,
+                      itemBuilder: (context, i) => _row(context, _rows[i]),
                     ),
             ),
           ],
@@ -1163,6 +1195,67 @@ class SettingsScreen extends StatefulWidget {
 }
 
 class _SettingsScreenState extends State<SettingsScreen> {
+  void _say(String text) {
+    if (!mounted) return;
+    ScaffoldMessenger.of(context).showSnackBar(SnackBar(content: Text(text)));
+  }
+
+  Future<void> _saveProgress() async {
+    final now = DateTime.now();
+    try {
+      final saved = await BackupFiles.save(
+        Backup.fileName(now),
+        Backup.encode(widget.progress, now),
+      );
+      if (saved) _say('Прогрес збережено у файл.');
+    } on PlatformException {
+      _say('Не вдалося зберегти файл. Спробуй іншу папку.');
+    }
+  }
+
+  Future<void> _restoreProgress() async {
+    try {
+      final text = await BackupFiles.open();
+      if (text == null) return;
+      final backup = Backup.decode(text);
+      if (!mounted) return;
+      final ok = await showDialog<bool>(
+        context: context,
+        builder: (context) => AlertDialog(
+          title: const Text('Замінити прогрес?'),
+          content: Text(
+            'У файлі від ${_date(backup.saved)} слів: ${backup.words}.\n\n'
+            'Прогрес, який зараз на цьому телефоні, буде замінено. '
+            'Якщо він потрібен, спершу збережи його у файл.',
+          ),
+          actions: [
+            TextButton(
+              onPressed: () => Navigator.pop(context, false),
+              child: const Text('Скасувати'),
+            ),
+            FilledButton(
+              onPressed: () => Navigator.pop(context, true),
+              child: const Text('Замінити'),
+            ),
+          ],
+        ),
+      );
+      if (ok != true) return;
+      await widget.progress.importData(backup.data);
+      themeNotifier.value = activeTheme(widget.progress);
+      if (mounted) setState(() {});
+      _say('Прогрес відновлено.');
+    } on BackupException catch (e) {
+      _say(e.message);
+    } on PlatformException {
+      _say('Не вдалося прочитати файл.');
+    }
+  }
+
+  static String _date(DateTime d) =>
+      '${d.day.toString().padLeft(2, '0')}.'
+      '${d.month.toString().padLeft(2, '0')}.${d.year}';
+
   @override
   Widget build(BuildContext context) {
     final p = widget.progress;
@@ -1252,6 +1345,21 @@ class _SettingsScreenState extends State<SettingsScreen> {
                         ),
               ],
             ),
+          ),
+          const Divider(),
+          ListTile(
+            leading: const Icon(Icons.save_alt),
+            title: const Text('Зберегти прогрес у файл'),
+            subtitle: const Text(
+              'Слова, тести, статистика й налаштування. Наприклад, '
+              'щоб перенести їх на новий телефон.',
+            ),
+            onTap: _saveProgress,
+          ),
+          ListTile(
+            leading: const Icon(Icons.settings_backup_restore),
+            title: const Text('Відновити прогрес із файлу'),
+            onTap: _restoreProgress,
           ),
           const Divider(),
           ListTile(
@@ -1605,7 +1713,9 @@ class RulesScreen extends StatelessWidget {
             'Далі все рідше',
             'Вивчене слово повертається через $later днів. '
                 'Якщо пропустити повторення більше ніж на '
-                '${Progress.graceDays} дні, слово знову стає невивченим.',
+                '${Progress.graceDays} дні, слово відступає на крок назад, '
+                'а далі ще на крок кожні ${Progress.forgetDays} днів. '
+                'Слово, яке вчиш лише перший день, тоді почнеться спочатку.',
           ),
           section(
             Icons.timelapse,

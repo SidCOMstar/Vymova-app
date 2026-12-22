@@ -8,6 +8,7 @@ import 'pron_score.dart';
 import 'progress.dart';
 import 'reading.dart';
 import 'study_time.dart';
+import 'voice_take.dart';
 import 'words.dart';
 
 /// Розділ «Читання»: список текстів за рівнями.
@@ -650,8 +651,7 @@ class _ReadAloudSheetState extends State<_ReadAloudSheet> {
   _SayPhase _phase = _SayPhase.idle;
   PronResult? _result;
   int _cycle = 0;
-  Completer<void>? _stop;
-  StreamSubscription<dynamic>? _ampSub;
+  late final _take = VoiceTake(widget.audio);
 
   String get _asset => readLineAsset(widget.line.id);
 
@@ -670,12 +670,7 @@ class _ReadAloudSheetState extends State<_ReadAloudSheet> {
 
   Future<void> _cancel() async {
     _cycle++;
-    _stop?.complete();
-    _stop = null;
-    await _ampSub?.cancel();
-    _ampSub = null;
-    await widget.audio.stopAll();
-    if (_phase == _SayPhase.recording) await widget.audio.stopRecording();
+    await Future.wait([_take.cancel(), widget.audio.stopAll()]);
   }
 
   void _set(_SayPhase p) {
@@ -685,48 +680,20 @@ class _ReadAloudSheetState extends State<_ReadAloudSheet> {
   Future<void> _record() async {
     await _cancel();
     final cycle = _cycle;
-    if (!await widget.audio.hasMicPermission()) {
-      if (!mounted) return;
-      ScaffoldMessenger.of(context).showSnackBar(
-        const SnackBar(
-          content: Text('Дозвольте доступ до мікрофона в налаштуваннях.'),
-        ),
-      );
-      return;
-    }
-    await widget.audio.startRecording();
-    if (!mounted || cycle != _cycle) {
-      await widget.audio.stopRecording();
-      return;
-    }
-    setState(() {
-      _phase = _SayPhase.recording;
-      _result = null;
-    });
-    final stop = Completer<void>();
-    _stop = stop;
+    if (!mounted) return;
+    if (!await micAllowed(context, widget.audio)) return;
+    if (!mounted || cycle != _cycle) return;
     final words = splitWords(widget.line.en).length;
     final seconds = (4 + words * 0.7).clamp(5, 18);
-    var heard = false;
-    var silent = 0;
-    _ampSub = widget.audio.amplitude().listen((a) {
-      if (a.current > -35) {
-        heard = true;
-        silent = 0;
-      } else if (heard) {
-        silent++;
-        if (silent >= 15 && !stop.isCompleted) stop.complete();
-      }
-    });
-    await Future.any([
-      stop.future,
-      Future<void>.delayed(Duration(milliseconds: (seconds * 1000).round())),
-    ]);
-    await _ampSub?.cancel();
-    _ampSub = null;
-    _stop = null;
+    final path = await _take.record(
+      max: Duration(milliseconds: (seconds * 1000).round()),
+      silentTicks: 15,
+      onStarted: () => setState(() {
+        _phase = _SayPhase.recording;
+        _result = null;
+      }),
+    );
     if (!mounted || cycle != _cycle) return;
-    final path = await widget.audio.stopRecording();
     if (path == null) {
       _set(_SayPhase.idle);
       return;
@@ -746,7 +713,7 @@ class _ReadAloudSheetState extends State<_ReadAloudSheet> {
 
   Future<void> _mainButton() async {
     if (_phase == _SayPhase.recording) {
-      _stop?.complete();
+      _take.finish();
       return;
     }
     await _record();

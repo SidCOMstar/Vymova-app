@@ -11,6 +11,7 @@ import 'pron_score.dart';
 import 'progress.dart';
 import 'words.dart';
 import 'study_time.dart';
+import 'voice_take.dart';
 
 /// Список: набори речень і діалоги за рівнями.
 class TalkListScreen extends StatefulWidget {
@@ -174,8 +175,8 @@ class _TalkScreenState extends State<TalkScreen> with StudyTime<TalkScreen> {
   int _index = 0;
   _Phase _phase = _Phase.idle;
   int _cycle = 0;
-  Completer<void>? _stopRecording;
-  StreamSubscription<dynamic>? _amplitudeSub;
+  late final _take = VoiceTake(widget.audio);
+  final _taps = TapGuard();
   PronResult? _result;
   bool _checking = false;
   final _scroll = ScrollController();
@@ -215,12 +216,7 @@ class _TalkScreenState extends State<TalkScreen> with StudyTime<TalkScreen> {
 
   Future<void> _cancelCycle() async {
     _cycle++;
-    _stopRecording?.complete();
-    _stopRecording = null;
-    await _amplitudeSub?.cancel();
-    _amplitudeSub = null;
-    await widget.audio.stopAll();
-    if (_phase == _Phase.recording) await widget.audio.stopRecording();
+    await Future.wait([_take.cancel(), widget.audio.stopAll()]);
   }
 
   void _scrollDown() {
@@ -267,51 +263,27 @@ class _TalkScreenState extends State<TalkScreen> with StudyTime<TalkScreen> {
   }
 
   Future<void> _record(int cycle) async {
-    if (!await widget.audio.hasMicPermission()) {
-      if (!mounted) return;
-      _setPhase(_Phase.idle);
-      ScaffoldMessenger.of(context).showSnackBar(
-        const SnackBar(
-          content: Text('Дозвольте доступ до мікрофона в налаштуваннях.'),
-        ),
-      );
+    if (!await micAllowed(context, widget.audio)) {
+      if (_alive(cycle)) _setPhase(_Phase.idle);
       return;
     }
+    if (!_alive(cycle)) return;
     _clearResult();
-    await widget.audio.startRecording();
-    if (!_alive(cycle)) {
-      await widget.audio.stopRecording();
-      return;
-    }
-    _setPhase(_Phase.recording);
-
-    final stop = Completer<void>();
-    _stopRecording = stop;
     // Довша фраза — більше часу. З пам'яті говорять повільніше.
     final words = splitWords(_line.en).length;
     final seconds = (4 + words * (widget.hideText ? 1.0 : 0.6)).clamp(5, 15);
-    var heardSpeech = false;
-    var silentTicks = 0;
-    _amplitudeSub = widget.audio.amplitude().listen((a) {
-      if (a.current > -35) {
-        heardSpeech = true;
-        silentTicks = 0;
-      } else if (heardSpeech) {
-        silentTicks++;
-        // 1,5 с тиші після мовлення: у фразі бувають паузи між словами.
-        if (silentTicks >= 15 && !stop.isCompleted) stop.complete();
-      }
-    });
-    await Future.any([
-      stop.future,
-      Future<void>.delayed(Duration(milliseconds: (seconds * 1000).round())),
-    ]);
-    await _amplitudeSub?.cancel();
-    _amplitudeSub = null;
-    _stopRecording = null;
+    final path = await _take.record(
+      max: Duration(milliseconds: (seconds * 1000).round()),
+      // 1,5 с тиші після мовлення: у фразі бувають паузи між словами.
+      silentTicks: 15,
+      onStarted: () => _setPhase(_Phase.recording),
+    );
     if (!_alive(cycle)) return;
-    final path = await widget.audio.stopRecording();
-    if (path != null) _check(cycle, path);
+    if (path == null) {
+      _setPhase(_Phase.idle);
+      return;
+    }
+    unawaited(_check(cycle, path));
     await _playback(cycle);
   }
 
@@ -346,8 +318,7 @@ class _TalkScreenState extends State<TalkScreen> with StudyTime<TalkScreen> {
   Future<void> _mainButton() async {
     switch (_phase) {
       case _Phase.recording:
-        final stop = _stopRecording;
-        if (stop != null && !stop.isCompleted) stop.complete();
+        _take.finish();
       case _Phase.idle:
       case _Phase.reference:
       case _Phase.getReady:
@@ -367,12 +338,28 @@ class _TalkScreenState extends State<TalkScreen> with StudyTime<TalkScreen> {
     }
   }
 
+  /// Еталон ще раз. Після нього вертаємося туди, де були: якщо запис уже
+  /// є, його й далі можна зарахувати.
+  Future<void> _reference() async {
+    final back = _phase;
+    if (back != _Phase.idle && back != _Phase.review) return;
+    await _cancelCycle();
+    final cycle = _cycle;
+    _setPhase(_Phase.reference);
+    await widget.audio.speakReference(_line.en, asset: _line.asset);
+    if (_alive(cycle)) _setPhase(back);
+  }
+
+  /// Кнопки «Правильно» і «Пропустити фразу».
+  Future<void> _nextTapped() => _taps.run(_next);
+
   Future<void> _next() async {
     await _cancelCycle();
     await widget.audio.deleteLast();
+    if (!mounted) return;
     if (_index + 1 < _lines.length) {
       setState(() => _index++);
-      await _runLine();
+      unawaited(_runLine());
       return;
     }
     await widget.progress.markTalkDone(widget.talk.id);
@@ -462,7 +449,7 @@ class _TalkScreenState extends State<TalkScreen> with StudyTime<TalkScreen> {
         actions: [
           IconButton(
             tooltip: 'Пропустити фразу',
-            onPressed: _phase == _Phase.partner ? null : _next,
+            onPressed: _phase == _Phase.partner ? null : _nextTapped,
             icon: const Icon(Icons.skip_next),
           ),
         ],
@@ -521,17 +508,7 @@ class _TalkScreenState extends State<TalkScreen> with StudyTime<TalkScreen> {
                   RoundButton(
                     icon: Icons.volume_up,
                     label: 'Еталон',
-                    onPressed: canListen
-                        ? () async {
-                            await _cancelCycle();
-                            _setPhase(_Phase.reference);
-                            await widget.audio.speakReference(
-                              _line.en,
-                              asset: _line.asset,
-                            );
-                            _setPhase(_Phase.idle);
-                          }
-                        : null,
+                    onPressed: canListen ? _reference : null,
                   ),
                   RoundButton(
                     icon: _phase == _Phase.idle ? Icons.mic : Icons.replay,
@@ -546,7 +523,7 @@ class _TalkScreenState extends State<TalkScreen> with StudyTime<TalkScreen> {
                     icon: Icons.check,
                     label: 'Правильно',
                     big: true,
-                    onPressed: _phase == _Phase.review ? _next : null,
+                    onPressed: _phase == _Phase.review ? _nextTapped : null,
                   ),
                 ],
               ),

@@ -1,6 +1,7 @@
 import 'package:material_ui/material_ui.dart';
 
 import 'audio.dart';
+import 'letters.dart';
 import 'letters_screen.dart';
 import 'menu_screens.dart' show currentLevel, groupFinished, planGroups;
 import 'progress.dart';
@@ -123,7 +124,7 @@ class _SelectScreenState extends State<SelectScreen> {
                       leading: const Icon(Icons.abc),
                       title: const Text('Букви і читання'),
                       subtitle: Text(
-                        'Необов\'язково · пройдено ${p.lettersDone.length}/26',
+                        'Необов\'язково · пройдено ${p.lettersDone.length}/${letters.length}',
                       ),
                       trailing: const Icon(Icons.chevron_right),
                       onTap: () async {

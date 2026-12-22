@@ -10,6 +10,8 @@ set -euo pipefail
 cd "$(dirname "$0")/.."
 base=https://github.com/k2-fsa/sherpa-onnx/releases/download/asr-models
 work=build/asr-download
+# Контрольні суми архівів (2026-12-21): підмінений чи зіпсований файл зупинить збірку.
+check() { echo "$1  $2" | sha256sum -c -; }
 mkdir -p "$work" assets/asr assets/asr_de
 
 if [ -f assets/asr/encoder.int8.onnx ]; then
@@ -17,6 +19,7 @@ if [ -f assets/asr/encoder.int8.onnx ]; then
 else
   name=sherpa-onnx-zipformer-small-en-2023-06-26
   curl -fsSL -o "$work/en.tar.bz2" "$base/$name.tar.bz2"
+  check c8bff1091c26c49731cddbcd60ef18061142ea11523df1b73bf1b14451b9c15e "$work/en.tar.bz2"
   tar xjf "$work/en.tar.bz2" -C "$work"
   for part in encoder decoder joiner; do
     cp "$work/$name/$part-epoch-99-avg-1.int8.onnx" "assets/asr/$part.int8.onnx"
@@ -29,6 +32,7 @@ if [ -f assets/asr_de/encoder.int8.onnx ]; then
 else
   name=sherpa-onnx-nemo-transducer-stt_de_fastconformer_hybrid_large_pc-int8
   curl -fsSL -o "$work/de.tar.bz2" "$base/$name.tar.bz2"
+  check 73b3cce9f94a19fc04bc54b55abd576b622e3925a84ddd554a95e5984bc11677 "$work/de.tar.bz2"
   tar xjf "$work/de.tar.bz2" -C "$work"
   for part in encoder decoder joiner; do
     cp "$work/$name/$part.int8.onnx" "assets/asr_de/$part.int8.onnx"

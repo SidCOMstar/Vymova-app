@@ -22,7 +22,7 @@ permissions:
 jobs:
   build:
     runs-on: ubuntu-latest
-    timeout-minutes: 45
+    timeout-minutes: 90
     steps:
       - name: Free disk space
         # Три видання × тисячі звуків не вміщаються на диск раннера разом
@@ -31,7 +31,7 @@ jobs:
           sudo rm -rf /usr/share/dotnet /opt/ghc /usr/local/.ghcup /opt/hostedtoolcache/CodeQL /usr/local/share/boost /usr/share/swift /usr/local/lib/node_modules /opt/hostedtoolcache/go /opt/hostedtoolcache/PyPy /opt/microsoft /opt/google/chrome /usr/share/az_* || true
           sudo docker image prune -a -f >/dev/null 2>&1 || true
           echo "::notice::Диск після прибирання: $(df -h / | tail -1 | awk '{print $4}') вільно, пам'ять: $(free -g | awk '/Mem/{print $2}') ГБ"
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
       - name: Choose editions to build
         # Змінено лише файли одного видання → збираємо тільки його
         # (tools/ci/editions.sh). Спільний код → усі три.
@@ -50,11 +50,11 @@ jobs:
           fi
           echo "EDITIONS=$ed" >> "$GITHUB_ENV"
           echo "::notice::Збираю видання: $ed"
-      - uses: actions/setup-java@v4
+      - uses: actions/setup-java@cf277c60eb25467037889841efdb72551f06f6c3 # v4
         with:
           distribution: temurin
           java-version: '17'
-      - uses: subosito/flutter-action@v2
+      - uses: subosito/flutter-action@65e5822761c45b7f5db6a348c78e39e77e3ff2dc # v2
         with:
           channel: stable
           flutter-version: '3.50.3'
@@ -67,6 +67,15 @@ jobs:
           python3 tools/compress_assets.py
       - run: flutter pub get
       - run: flutter analyze
+      - name: Test every edition that is built
+        run: |
+          for f in $EDITIONS; do
+            case $f in
+              usa) flutter test --dart-define=VYMOVA_USA=true ;;
+              de) flutter test --dart-define=VYMOVA_DE=true ;;
+              *) flutter test ;;
+            esac
+          done
       - name: Build test APKs
         env:
           APK_ARM64_ONLY: 'true'
@@ -133,10 +142,17 @@ jobs:
           # прибираємо збірку APK і непотрібні раннеру інструменти.
           rm -rf build/app/intermediates build/app/outputs/flutter-apk
           df -h / | tail -1
-          flutter build appbundle --release --flavor uk
           v=$(grep '^version:' pubspec.yaml | awk '{print $2}' | cut -d+ -f1)
-          cp build/app/outputs/bundle/ukRelease/app-uk-release.aab "vymova-$v.aab"
-          gh release upload "test-$v" "vymova-$v.aab" --clobber
+          # Окремий .aab для кожного видання (окремий додаток у Google Play).
+          for f in $EDITIONS; do
+            case $f in uk) n="vymova-$v.aab";; *) n="vymova-$f-$v.aab";; esac
+            echo "::notice::Збираю .aab $f: вільно $(df -h / | tail -1 | awk '{print $4}')"
+            flutter build appbundle --release --flavor $f
+            cp "build/app/outputs/bundle/${f}Release/app-$f-release.aab" "$n"
+            gh release upload "test-$v" "$n" --clobber
+            # Місця мало: прибираємо проміжні файли і сам .aab перед наступним виданням.
+            rm -rf build/app/intermediates build/app/outputs build/app/tmp "$n"
+          done
       - name: Keep only the 10 newest APKs
         if: github.event_name != 'pull_request' || github.event.pull_request.head.repo.full_name == github.repository
         env:

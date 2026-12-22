@@ -5,6 +5,8 @@
 /// розпізнавач часто додає хвостики («dog» → «doggy», «fast» → «faster»).
 library;
 
+import 'edition.dart';
+
 enum PronVerdict { good, close, bad }
 
 class PronResult {
@@ -69,9 +71,29 @@ double wordSimilarity(String target, String heard) {
           (target.length > heard.length ? target.length : heard.length);
   // «dog» → «doggy», «fast» → «faster»: основа слова вимовлена.
   if (target.length >= 3 && heard.startsWith(target)) {
-    return base > 0.85 ? base : 0.85;
+    if (_usualTail(target, heard.substring(target.length))) {
+      return base > 0.85 ? base : 0.85;
+    }
+    // «car» → «card», «can» → «can't»: коротке слово стало іншим.
+    // Не вище за «майже».
+    return 0.8;
   }
   return base;
+}
+
+/// Чи [tail] — звичний хвостик, який розпізнавач додає сам. У коротких
+/// словах будь-який інший хвостик означає вже інше слово.
+bool _usualTail(String target, String tail) {
+  if (target.length > 4) return true;
+  final doubled = tail.startsWith(target[target.length - 1]);
+  final t = doubled ? tail.substring(1) : tail;
+  if (const {'s', 'es', "'s", 'er', 'ers', 'ing', 'ed'}.contains(t)) {
+    return true;
+  }
+  // «doggy», «windy», але не «they» замість «the».
+  if (t == 'y' || t == 'ie') return doubled || target.length == 4;
+  // Hund → Hunde, Hunden.
+  return isDe && target.length == 4 && const {'e', 'en', 'n'}.contains(t);
 }
 
 /// Оцінка: наскільки почуте [heard] схоже на очікуване [target].

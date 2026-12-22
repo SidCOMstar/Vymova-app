@@ -11,6 +11,7 @@ import 'pron_score.dart';
 import 'progress.dart';
 import 'words.dart';
 import 'study_time.dart';
+import 'voice_take.dart';
 
 /// Короткий тест вимови після рівня: 7 слів і 3 речення цього рівня.
 /// Еталон перед записом не грає: читаєш сам. Підказка можлива,
@@ -225,8 +226,8 @@ class _LevelTestScreenState extends State<LevelTestScreen>
   PronResult? _result;
   _Phase _phase = _Phase.idle;
   int _cycle = 0;
-  Completer<void>? _stop;
-  StreamSubscription<dynamic>? _ampSub;
+  late final _take = VoiceTake(widget.audio);
+  final _taps = TapGuard();
 
   TestItem get _item => _items[_index];
 
@@ -249,12 +250,7 @@ class _LevelTestScreenState extends State<LevelTestScreen>
 
   Future<void> _cancel() async {
     _cycle++;
-    _stop?.complete();
-    _stop = null;
-    await _ampSub?.cancel();
-    _ampSub = null;
-    await widget.audio.stopAll();
-    if (_phase == _Phase.recording) await widget.audio.stopRecording();
+    await Future.wait([_take.cancel(), widget.audio.stopAll()]);
   }
 
   @override
@@ -282,63 +278,36 @@ class _LevelTestScreenState extends State<LevelTestScreen>
 
   Future<void> _hint() async {
     await _cancel();
+    final cycle = _cycle;
     _hintUsed = true;
     _set(_Phase.hint);
     await widget.audio.speakReference(_item.en, asset: _item.asset);
-    if (_phase == _Phase.hint) _set(_Phase.idle);
+    if (_alive(cycle)) _set(_Phase.idle);
   }
 
   Future<void> _record() async {
     await _cancel();
     final cycle = _cycle;
-    if (!await widget.audio.hasMicPermission()) {
-      if (!mounted) return;
-      ScaffoldMessenger.of(context).showSnackBar(
-        const SnackBar(
-          content: Text('Дозвольте доступ до мікрофона в налаштуваннях.'),
-        ),
-      );
-      return;
-    }
-    await widget.audio.startRecording();
-    if (!_alive(cycle)) {
-      await widget.audio.stopRecording();
-      return;
-    }
-    setState(() {
-      _phase = _Phase.recording;
-      _result = null;
-    });
-    final stop = Completer<void>();
-    _stop = stop;
+    if (!mounted) return;
+    if (!await micAllowed(context, widget.audio)) return;
+    if (!_alive(cycle)) return;
     final words = splitWords(_item.en).length;
     final seconds = (4 + words * 0.8).clamp(4, 12);
-    var heard = false;
-    var silent = 0;
-    _ampSub = widget.audio.amplitude().listen((a) {
-      if (a.current > -35) {
-        heard = true;
-        silent = 0;
-      } else if (heard) {
-        silent++;
-        if (silent >= (words > 1 ? 15 : 10) && !stop.isCompleted) {
-          stop.complete();
-        }
-      }
-    });
-    await Future.any([
-      stop.future,
-      Future<void>.delayed(Duration(milliseconds: (seconds * 1000).round())),
-    ]);
-    await _ampSub?.cancel();
-    _ampSub = null;
-    _stop = null;
+    final path = await _take.record(
+      max: Duration(milliseconds: (seconds * 1000).round()),
+      silentTicks: words > 1 ? 15 : 10,
+      onStarted: () => setState(() {
+        _phase = _Phase.recording;
+        _result = null;
+      }),
+    );
     if (!_alive(cycle)) return;
-    final path = await widget.audio.stopRecording();
+    if (path == null) {
+      _set(_Phase.idle);
+      return;
+    }
     _set(_Phase.checking);
-    final result = path == null
-        ? null
-        : await widget.audio.pronunciation.check(path, _item.en);
+    final result = await widget.audio.pronunciation.check(path, _item.en);
     if (!_alive(cycle)) return;
     _attempt++;
     if (result == null) {
@@ -357,9 +326,13 @@ class _LevelTestScreenState extends State<LevelTestScreen>
     if (s > _best) _best = s;
   }
 
-  Future<void> _next() async {
+  /// [selfScore]: власна оцінка, якщо перевірка недоступна.
+  Future<void> _next([int? selfScore]) => _taps.run(() async {
+    if (_done) return;
+    if (selfScore != null) _applyScore(selfScore);
     await _cancel();
     await widget.audio.deleteLast();
+    if (!mounted) return;
     _scores.add(_best);
     setState(() {
       _index++;
@@ -373,7 +346,7 @@ class _LevelTestScreenState extends State<LevelTestScreen>
       await widget.progress.saveLevelTest(widget.level.id, testScore(_scores));
       if (mounted) setState(() {});
     }
-  }
+  });
 
   void _restart() {
     setState(() {
@@ -479,10 +452,7 @@ class _LevelTestScreenState extends State<LevelTestScreen>
           height: 48,
           child: _phase == _Phase.recording
               ? TextButton.icon(
-                  onPressed: () {
-                    final s = _stop;
-                    if (s != null && !s.isCompleted) s.complete();
-                  },
+                  onPressed: _take.finish,
                   style: TextButton.styleFrom(foregroundColor: scheme.error),
                   icon: const Icon(Icons.fiber_manual_record),
                   label: const Text('Говори! Торкнись, щоб закінчити'),
@@ -506,10 +476,7 @@ class _LevelTestScreenState extends State<LevelTestScreen>
                 ('Добре', 100),
               ])
                 FilledButton.tonal(
-                  onPressed: () {
-                    _applyScore(score);
-                    _next();
-                  },
+                  onPressed: () => _next(score),
                   child: Text(label),
                 ),
             ],
