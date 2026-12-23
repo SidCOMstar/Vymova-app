@@ -31,7 +31,8 @@ MAIN_SID, PARTNER_SID = 1, 5
 
 # Слова, які синтезатор читає неточно: як їх записати
 # іспанськими буквами. На екрані лишається звичайне написання.
-SAY_AS = {'Kyiv': 'Kíiv', 'koala': 'koála', 'Olena': 'Oléna'}
+SAY_AS = {'Kyiv': 'Kíiv', 'koala': 'koála', 'Olena': 'Oléna', 'jersey': 'jerséi',
+          'kétchup': 'quéchup'}
 
 _STR = r"'((?:[^'\\]|\\.)*)'"
 _WORD = re.compile(r"Word\(" + r",\s*".join([_STR] * 5))

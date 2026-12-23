@@ -86,6 +86,18 @@ void main() {
     }
   }, skip: isEs ? null : 'лише Vymova ES');
 
+  test('Spanish: whole A2 in eight parts', () {
+    expect(partsOfLevel('A2'), [1, 2, 3, 4, 5, 6, 7, 8]);
+    for (var part = 1; part <= 8; part++) {
+      final a2 = groupsOfLevel('A2').where((g) => g.part == part);
+      expect(a2.length, 16, reason: 'A2 part $part');
+      expect(a2.every((g) => g.words.length == 7), isTrue);
+    }
+    for (final id in ['aguila', 'ala']) {
+      expect(words.firstWhere((w) => w.id == id).gender, 'f', reason: id);
+    }
+  }, skip: isEs ? null : 'лише Vymova ES');
+
   test('Italian: whole A1 in five parts', () {
     expect(partsOfLevel('A1'), [1, 2, 3, 4, 5]);
     expect(groupsOfLevel('0').length, 8);
