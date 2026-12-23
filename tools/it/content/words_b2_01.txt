@@ -1,0 +1,145 @@
+# B2 частина 1. Формат як у words_0_a1_1.txt.
+
+## idioms | Ідіоми | B2 | 1
+in_bocca_al_lupo | in bocca al lupo | - | ні пуху ні пера | Domani hai l'esame? In bocca al lupo! | Завтра в тебе іспит? Ні пуху ні пера! | doppie
+incrociare_le_dita | incrociare le dita | - | тримати кулаки | Devi incrociare le dita per me. | Тримай за мене кулаки. | cia
+fare_una_gaffe | fare una gaffe | - | бовкнути щось недоречне | Non voglio fare una gaffe. | Я не хочу бовкнути дурницю. | doppie
+averne_fin_sopra_i_capelli | averne fin sopra i capelli | - | бути ситим по горло | Comincio ad averne fin sopra i capelli! | Я вже ситий цим по горло! | doppie
+prendere_un_granchio | prendere un granchio | - | сильно помилитися | Tutti possono prendere un granchio. | Кожен може сильно помилитися. | ch
+girarci_intorno | girarci intorno | - | ходити околяса | Smettila di girarci intorno! | Годі ходити околяса! | ci
+avere_le_fette_di_salame_sugli_occhi | avere le fette di salame sugli occhi | - | не бачити очевидного | Devi avere le fette di salame sugli occhi! | Ти зовсім не бачиш очевидного! | gli
+
+## conditionals | Якби в минулому | B2 | 1
+se_l_avessi_saputo | se l'avessi saputo | - | якби я це знав | Se l'avessi saputo, non sarei venuto. | Якби я це знав, то не прийшов би. | doppie
+avrei_potuto | avrei potuto | - | я міг би (тоді) | Avrei potuto vincere! | Я міг би виграти! | -
+come_se | come se | - | ніби, наче | Parla come se fosse un re. | Він говорить, ніби король. | -
+supponiamo | supponiamo | - | припустімо | Supponiamo che tu abbia ragione. | Припустімо, що ти маєш рацію. | doppie
+altrimenti | altrimenti | - | інакше | Corri, altrimenti perdiamo il treno. | Біжи, інакше запізнимося на потяг. | r
+per_poco_non | per poco non | - | мало не | Per poco non cadevo dalla sedia. | Я мало не впав зі стільця. | -
+di_per_se | di per sé | - | саме по собі | Di per sé l'idea è buona. | Сама по собі ідея добра. | r
+
+## passive | Пасив | B2 | 1
+viene_costruito | viene costruito | - | будується | Qui viene costruito un ponte. | Тут будується міст. | -
+e_stato_inventato | è stato inventato | - | було винайдено | Quando è stato inventato il telefono? | Коли винайшли телефон? | accento
+va_riparato | va riparato | - | треба відремонтувати | Il tetto va riparato subito. | Дах треба негайно відремонтувати. | -
+e_aperto | è aperto | - | відчинено | Il museo è aperto fino alle sei. | Музей відчинено до шостої. | accento
+da_parte_di | da parte di | - | з боку, від (когось) | È un regalo da parte di mia zia. | Це подарунок від моєї тітки. | -
+si_dice_che | si dice che | - | кажуть, що | Si dice che porti fortuna. | Кажуть, що це приносить щастя. | ch
+si_puo_risolvere | si può risolvere | - | можна вирішити | Tutto si può risolvere con calma. | Усе можна спокійно вирішити. | s_z
+
+## discussion | Дискусія | B2 | 1
+argomentazione | l'argomentazione | le argomentazioni | аргументація, доказ | È un'argomentazione debole. | Це слабкий аргумент. | z
+punto_di_vista | il punto di vista | i punti di vista | точка зору | Capisco il tuo punto di vista. | Я розумію твою точку зору. | -
+obiezione | l'obiezione | le obiezioni | заперечення | Ci sono obiezioni? | Є заперечення? | z
+contraddire | contraddire | - | суперечити | Non mi contraddire davanti a tutti! | Не супереч мені при всіх! | doppie
+persuadere | persuadere | - | переконувати | È difficile persuadere un gatto. | Кота важко переконати. | stress3
+da_un_lato | da un lato | - | з одного боку | Da un lato è comodo, dall'altro è caro. | З одного боку зручно, з іншого — дорого. | -
+controproposta | la controproposta | le controproposte | зустрічна пропозиція | Aspettiamo la vostra controproposta. | Ми чекаємо на вашу зустрічну пропозицію. | r
+
+## feelings2 | Почуття і стосунки | B2 | 1
+geloso | geloso | - | ревнивий | Il cane è geloso del bambino. | Собака ревнує до дитини. | gi
+nostalgia | la nostalgia | - | туга, ностальгія | Ho nostalgia dell'estate. | Я сумую за літом. | accento_i
+affetto | l'affetto | gli affetti | прихильність, ніжність | Lo dico con affetto. | Я кажу це з любов'ю. | doppie
+innamorato | innamorato | - | закоханий | È innamorato della sua moto. | Він закоханий у свій мотоцикл. | doppie
+fedelta | la fedeltà | - | вірність | La fedeltà di un cane è infinita. | Собача вірність безмежна. | accento
+offeso | offeso | - | ображений | Sei ancora offeso? | Ти ще ображаєшся? | doppie
+al_sicuro | al sicuro | - | у безпеці | Con te mi sento al sicuro. | З тобою я почуваюся в безпеці. | -
+
+## society | Суспільство | B2 | 1
+societa | la società | le società | суспільство; компанія | La società cambia in fretta. | Суспільство швидко змінюється. | accento
+parita | la parità | - | рівноправність | Lottano per la parità. | Вони борються за рівноправність. | accento
+poverta | la povertà | - | бідність | La povertà è ancora un problema. | Бідність досі є проблемою. | accento
+benessere | il benessere | - | добробут; добре самопочуття | Il benessere non è solo denaro. | Добробут — це не лише гроші. | stress3
+minoranza | la minoranza | le minoranze | меншина | Chi ama l'ananas sulla pizza è in minoranza. | Ті, хто любить ананас на піці, в меншості. | z
+preconcetto | il preconcetto | i preconcetti | упередження | Non avere preconcetti! | Не май упереджень! | doppie
+integrazione | l'integrazione | - | інтеграція | L'integrazione comincia dalla lingua. | Інтеграція починається з мови. | z
+
+## health2 | Здоров'я і лікар | B2 | 1
+impegnativa | l'impegnativa | le impegnative | направлення до фахівця | Mi serve l'impegnativa del medico. | Мені потрібне направлення від лікаря. | gn
+specialista | lo specialista | gli specialisti | лікар-фахівець | Lo specialista riceve il martedì. | Фахівець приймає у вівторок. | art_lo
+cronico | cronico | - | хронічний | È un dolore cronico. | Це хронічний біль. | stress3
+pressione_arteriosa | la pressione arteriosa | - | артеріальний тиск | La pressione arteriosa è normale. | Артеріальний тиск у нормі. | doppie
+reazione_avversa | la reazione avversa | le reazioni avverse | небажана реакція на ліки | Ha avuto una reazione avversa. | У нього була небажана реакція. | z
+riprendersi | riprendersi | - | одужувати, оговтуватися | Ha bisogno di tempo per riprendersi. | Йому потрібен час, щоб оговтатися. | stress3
+accertamenti | gli accertamenti | - | обстеження | Il dottore vuole altri accertamenti. | Лікар хоче додаткових обстежень. | doppie
+
+## science | Наука | B2 | 1
+ricerca_scientifica | la ricerca scientifica | le ricerche scientifiche | наукове дослідження | La ricerca scientifica costa. | Наукові дослідження коштують грошей. | sc
+scienziato | lo scienziato | gli scienziati | науковець | Lo scienziato ha perso gli occhiali. | Науковець загубив окуляри. | art_lo
+rivelazione | la rivelazione | le rivelazioni | відкриття, одкровення | È stata una rivelazione! | Це було відкриття! | z
+teoria | la teoria | le teorie | теорія | In teoria funziona. | У теорії працює. | accento_i
+dimostrare | dimostrare | - | доводити | Lo posso dimostrare. | Я можу це довести. | r
+misurazione | la misurazione | le misurazioni | вимірювання | La misurazione è precisa. | Вимірювання точне. | z
+scoperta_scientifica | la scoperta scientifica | le scoperte scientifiche | наукове відкриття | È una scoperta scientifica importante. | Це важливе наукове відкриття. | sc
+
+## career | Кар'єра і співбесіда | B2 | 1
+carriera | la carriera | le carriere | кар'єра | Ha fatto carriera in un anno. | Він зробив кар'єру за рік. | doppie
+promozione | la promozione | le promozioni | підвищення; акція | Ho avuto una promozione! | Я отримав підвищення! | z
+trattativa | la trattativa | le trattative | переговори | La trattativa è lunga. | Переговори тривають довго. | doppie
+qualifica | la qualifica | le qualifiche | кваліфікація | Che qualifica ha? | Яка у вас кваліфікація? | stress3
+colloquio_di_lavoro | il colloquio di lavoro | i colloqui di lavoro | співбесіда | Ho un colloquio di lavoro domani. | Завтра в мене співбесіда. | qu
+esperienza_lavorativa | l'esperienza lavorativa | le esperienze lavorative | досвід роботи | Serve esperienza lavorativa. | Потрібен досвід роботи. | z
+corso_di_aggiornamento | il corso di aggiornamento | i corsi di aggiornamento | курс підвищення кваліфікації | Il corso di aggiornamento è gratuito. | Курс підвищення кваліфікації безкоштовний. | cia
+
+## business | Бізнес і нарада | B2 | 1
+impresa | l'impresa | le imprese | підприємство; подвиг | L'impresa cerca nuovi dipendenti. | Підприємство шукає нових працівників. | s_z
+profitto | il profitto | i profitti | прибуток | Il profitto è raddoppiato. | Прибуток подвоївся. | doppie
+deficit | il deficit | i deficit | дефіцит, збиток | L'azienda è in deficit. | Компанія в збитках. | stress3
+strategia | la strategia | le strategie | стратегія | Ci serve una strategia. | Нам потрібна стратегія. | accento_i
+concorrenza | la concorrenza | - | конкуренція | La concorrenza non dorme. | Конкуренти не сплять. | z
+amministratore_delegato | l'amministratore delegato | gli amministratori delegati | генеральний директор | L'amministratore delegato viene in bici. | Генеральний директор їздить на велосипеді. | doppie
+realizzare | realizzare | - | втілювати, здійснювати | Vogliono realizzare un sogno. | Вони хочуть здійснити мрію. | z_dz
+
+## formal | Діловий лист | B2 | 1
+con_la_presente | con la presente | - | цим листом | Con la presente disdico il contratto. | Цим листом я розриваю договір. | s_z
+allegare | allegare | - | додавати (до листа) | Può allegare il documento? | Можете додати документ? | doppie
+quanto_prima | quanto prima | - | якнайшвидше | Le risponderò quanto prima. | Я відповім вам якнайшвидше. | qu
+previo_accordo | previo accordo | - | за попередньою домовленістю | La visita è possibile previo accordo. | Візит можливий за попередньою домовленістю. | doppie
+entro_i_termini | entro i termini | - | вчасно, у строк | Ho consegnato entro i termini. | Я здав у строк. | -
+in_fede | in fede | - | з повагою (в офіційних листах) | In fede, Anna Bianchi. | З повагою, Анна Б'янкі. | -
+senza_impegno | senza impegno | - | без зобов'язань | Il preventivo è senza impegno. | Кошторис без зобов'язань. | gn
+
+## linkers3 | Слова-зв'язки 3 | B2 | 1
+tuttavia | tuttavia | - | проте | È caro, tuttavia lo compro. | Це дорого, проте я куплю. | accento_i
+dunque | dunque | - | отже | Penso, dunque sono. | Мислю, отже існую. | qu
+inoltre | inoltre | - | до того ж | Inoltre, è anche bello. | До того ж це ще й гарно. | r
+in_modo_che | in modo che | - | так, щоб | Parla piano, in modo che capisca. | Говори повільно, щоб він зрозумів. | ch
+tramite | tramite | - | через, за допомогою | L'ho saputo tramite un amico. | Я дізнався про це через друга. | stress3
+nel_frattempo | nel frattempo | - | тим часом | Nel frattempo preparo il caffè. | Тим часом я зварю каву. | doppie
+a_meno_che | a meno che | - | хіба що, якщо тільки не | Usciamo, a meno che non piova. | Виходимо, хіба що піде дощ. | ch
+
+## it_cloud | IT: хмара і DevOps | B2 | 1
+servizio_cloud | il servizio cloud | i servizi cloud | хмарний сервіс | Il servizio cloud è fermo. | Хмарний сервіс не працює. | z
+centro_dati | il centro dati | i centri dati | дата-центр | Il centro dati è in Islanda. | Дата-центр в Ісландії. | ci
+scalabile | scalabile | - | масштабований | Il sistema è scalabile. | Система масштабована. | stress3
+tollerante_ai_guasti | tollerante ai guasti | - | відмовостійкий | La rete è tollerante ai guasti. | Мережа відмовостійка. | gu
+messa_in_produzione | la messa in produzione | - | розгортання | La messa in produzione è alle sei. | Розгортання о шостій. | z
+infrastruttura | l'infrastruttura | le infrastrutture | інфраструктура | L'infrastruttura è vecchia. | Інфраструктура стара. | doppie
+macchina_virtuale | la macchina virtuale | le macchine virtuali | віртуальна машина | Avvia la macchina virtuale. | Запусти віртуальну машину. | ch
+
+## it_security | IT: безпека | B2 | 1
+vulnerabilita | la vulnerabilità | le vulnerabilità | вразливість | Hanno trovato una vulnerabilità. | Знайшли вразливість. | accento
+crittografia | la crittografia | - | шифрування | La crittografia protegge i messaggi. | Шифрування захищає повідомлення. | accento_i
+attacco | l'attacco | gli attacchi | атака, напад | L'attacco è durato un'ora. | Атака тривала годину. | doppie
+programma_dannoso | il programma dannoso | i programmi dannosi | шкідлива програма | È un programma dannoso. | Це шкідлива програма. | doppie
+phishing | il phishing | - | фішинг | Attenzione al phishing! | Обережно, фішинг! | -
+credenziali | le credenziali | - | дані для входу | Non dare a nessuno le credenziali. | Нікому не давай дані для входу. | z
+correzione_di_sicurezza | la correzione di sicurezza | le correzioni di sicurezza | оновлення безпеки | Installa la correzione di sicurezza. | Встанови оновлення безпеки. | z
+
+## ai_models | ШІ: моделі і навчання | B2 | 1
+rete_neurale | la rete neurale | le reti neurali | нейронна мережа | La rete neurale impara dagli esempi. | Нейронна мережа вчиться на прикладах. | -
+affinare | affinare | - | донавчати, відточувати | Bisogna affinare il modello. | Модель треба донавчити. | doppie
+peso_del_modello | il peso del modello | i pesi del modello | вага (параметр моделі) | Ogni peso del modello è un numero. | Кожна вага моделі — це число. | doppie
+sovradattamento | il sovradattamento | - | перенавчання | Il sovradattamento è un problema. | Перенавчання — це проблема. | doppie
+dati_di_prova | i dati di prova | - | тестові дані | Usa solo i dati di prova. | Використовуй лише тестові дані. | -
+inferenza | l'inferenza | le inferenze | виведення (робота моделі) | L'inferenza è veloce. | Виведення швидке. | z
+numero_di_parametri | il numero di parametri | - | кількість параметрів | Il numero di parametri è enorme. | Кількість параметрів величезна. | -
+
+## docs_deep | Документація глибше | B2 | 1
+schema_dell_architettura | lo schema dell'architettura | gli schemi dell'architettura | схема архітектури | Ecco lo schema dell'architettura. | Ось схема архітектури. | art_lo
+componente | il componente | i componenti | компонент | Manca un componente. | Бракує компонента. | -
+descrizione_tecnica | la descrizione tecnica | le descrizioni tecniche | технічний опис | Leggi la descrizione tecnica. | Прочитай технічний опис. | z
+caso_limite | il caso limite | i casi limite | граничний випадок | È un caso limite. | Це граничний випадок. | s_z
+limiti_noti | i limiti noti | - | відомі обмеження | I limiti noti sono in fondo. | Відомі обмеження внизу. | -
+retrocompatibilita | la retrocompatibilità | - | зворотна сумісність | La retrocompatibilità è garantita. | Зворотна сумісність гарантована. | accento
+nota_a_pie_di_pagina | la nota a piè di pagina | le note a piè di pagina | виноска | Leggi la nota a piè di pagina. | Прочитай виноску. | gi

@@ -1,0 +1,145 @@
+# B2 частина 13. Формат як у words_0_a1_1.txt.
+
+## idioms12 | Ідіоми про зміни | B2 | 13
+mancare_la_terra_sotto_i_piedi | mancare la terra sotto i piedi | - | вибити ґрунт з-під ніг | Mi sento mancare la terra sotto i piedi. | У мене земля йде з-під ніг. | doppie
+musica_e_cambiata | la musica è cambiata | - | ситуація змінилася | Con il nuovo capo la musica è cambiata. | З новим начальником усе змінилося. | s_z
+voltare_pagina | voltare pagina | - | почати нову сторінку | È ora di voltare pagina. | Час почати нову сторінку. | gi
+portare_aria_fresca | portare aria fresca | - | внести свіжий струмінь | I giovani sanno portare aria fresca. | Молодь уміє внести свіжий струмінь. | r
+buttare_alle_ortiche | buttare alle ortiche | - | викинути, змарнувати | Non buttare alle ortiche dieci anni di lavoro! | Не викидай десять років роботи! | ch
+da_cima_a_fondo | da cima a fondo | - | докорінно, від початку до кінця | Ho pulito la casa da cima a fondo. | Я прибрав дім згори донизу. | ci
+fuori_dal_mondo | fuori dal mondo | - | відірваний від життя | È un'idea fuori dal mondo. | Це ідея, відірвана від життя. | -
+
+## concession2 | Хай там що | B2 | 13
+sebbene | sebbene | - | хоча | Sebbene sia ricco, prende l'autobus. | Хоча він багатий, він їздить автобусом. | doppie
+quand_anche | quand'anche | - | навіть якби | Non lo direi, quand'anche lo sapessi. | Я не сказав би, навіть якби знав. | qu
+per_quanto | per quanto | - | хоч би як | Per quanto corra, arriva tardi. | Хоч би як він біг, він спізнюється. | qu
+in_ogni_modo | in ogni modo | - | так чи інакше | In ogni modo, grazie. | Так чи інакше, дякую. | gn
+qualsiasi_cosa_succeda | qualsiasi cosa succeda | - | хай що станеться | Qualsiasi cosa succeda, resta calmo. | Хай що станеться, зберігай спокій. | qu
+bene_o_male | bene o male | - | так чи сяк | Bene o male ce la faremo. | Так чи сяк ми впораємося. | -
+malgrado_tutto | malgrado tutto | - | попри все | Malgrado tutto siamo amici. | Попри все ми друзі. | doppie
+
+## markets | Біржа | B2 | 13
+quotazione_in_borsa | la quotazione in borsa | le quotazioni in borsa | вихід на біржу | La quotazione in borsa è a marzo. | Вихід на біржу в березні. | qu
+valore_del_titolo | il valore del titolo | i valori dei titoli | курс акції | Il valore del titolo è sceso. | Курс акції впав. | r
+crollo | il crollo | i crolli | обвал | Dopo il crollo tutti vendono. | Після обвалу всі продають. | doppie
+investitore | l'investitore | gli investitori | інвестор, вкладник | L'investitore dorme male. | Інвестор погано спить. | art_l
+vigilanza | la vigilanza | - | нагляд | La vigilanza controlla le banche. | Нагляд перевіряє банки. | z
+al_rialzo | al rialzo | - | на підвищення | La borsa chiude al rialzo. | Біржа закривається зростанням. | z
+indice_di_borsa | l'indice di borsa | gli indici di borsa | біржовий індекс | L'indice di borsa è stabile. | Біржовий індекс стабільний. | ci
+
+## crypto | Криптовалюти | B2 | 13
+criptovaluta | la criptovaluta | le criptovalute | криптовалюта | Il barista accetta la criptovaluta. | Бариста приймає криптовалюту. | r
+blockchain | la blockchain | le blockchain | блокчейн | La blockchain è una lunga catena. | Блокчейн — це довгий ланцюг. | stress3
+portafoglio_virtuale | il portafoglio virtuale | i portafogli virtuali | криптогаманець | Il portafoglio virtuale è vuoto. | Криптогаманець порожній. | gli
+moneta_digitale | la moneta digitale | le monete digitali | цифрова валюта | È una moneta digitale. | Це цифрова валюта. | gi
+fluttuazione | la fluttuazione | le fluttuazioni | коливання (курсу) | La fluttuazione è forte. | Коливання сильне. | z
+speculazione | la speculazione | le speculazioni | спекуляція | È pura speculazione. | Це чиста спекуляція. | z
+frase_di_recupero | la frase di recupero | le frasi di recupero | фраза відновлення | Non perdere la frase di recupero! | Не загуби фразу відновлення! | s_z
+
+## world_trade | Світова торгівля | B2 | 13
+libero_scambio | il libero scambio | - | вільна торгівля | Sono favorevoli al libero scambio. | Вони за вільну торгівлю. | -
+accordo_commerciale | l'accordo commerciale | gli accordi commerciali | торговельна угода | Hanno firmato l'accordo commerciale. | Підписали торговельну угоду. | cia
+esportazione | l'esportazione | le esportazioni | експорт | L'esportazione di vino cresce. | Експорт вина зростає. | z
+importazione | l'importazione | le importazioni | імпорт | L'importazione costa cara. | Імпорт дорогий. | z
+catena_di_fornitura | la catena di fornitura | le catene di fornitura | ланцюг постачання | La catena di fornitura si è fermata. | Ланцюг постачання зупинився. | -
+embargo | l'embargo | gli embarghi | ембарго | C'è un embargo sulle armi. | Діє ембарго на зброю. | art_l
+dazio | il dazio | i dazi | мито | Hanno alzato il dazio. | Підвищили мито. | z
+
+## grief | Втрата і співчуття | B2 | 13
+lutto | il lutto | i lutti | скорбота, жалоба | È in lutto per il nonno. | Він у жалобі за дідусем. | doppie
+piangere_una_persona_cara | piangere una persona cara | - | оплакувати близьку людину | È umano piangere una persona cara. | Оплакувати близьку людину — це по-людськи. | gi
+funerale | il funerale | i funerali | похорон | Il funerale è domani mattina. | Похорон завтра вранці. | r
+condoglianze | le condoglianze | - | співчуття | Le mie condoglianze. | Мої співчуття. | gli
+cerimonia_d_addio | la cerimonia d'addio | le cerimonie d'addio | прощальна церемонія | La cerimonia d'addio è stata semplice. | Прощальна церемонія була простою. | doppie
+cimitero | il cimitero | i cimiteri | цвинтар | Il cimitero è tranquillo. | На цвинтарі тихо. | ci
+biglietto_di_cordoglio | il biglietto di cordoglio | i biglietti di cordoglio | листівка зі співчуттям | Ho scritto un biglietto di cordoglio. | Я написав листівку зі співчуттям. | gli
+
+## milestones | Важливі події | B2 | 13
+finire_la_scuola | finire la scuola | - | закінчити школу | Non vedo l'ora di finire la scuola. | Не можу дочекатися, коли закінчу школу. | -
+maggiore_eta | la maggiore età | - | повноліття | Ha raggiunto la maggiore età. | Він досяг повноліття. | cia
+prima_casa | la prima casa | - | перше власне житло | La prima casa era minuscola. | Перша квартира була крихітна. | s_z
+tappa_importante | la tappa importante | le tappe importanti | важлива подія, віха | È una tappa importante. | Це важлива віха. | doppie
+andare_a_vivere_da_solo | andare a vivere da solo | - | почати жити окремо | A trent'anni vuole andare a vivere da solo. | У тридцять він хоче жити окремо. | -
+fidanzamento | il fidanzamento | i fidanzamenti | заручини | Annunciano il fidanzamento. | Вони оголошують про заручини. | z
+muovere_i_primi_passi | muovere i primi passi | - | робити перші кроки | Comincia a muovere i primi passi nel lavoro. | Він робить перші кроки в роботі. | doppie
+
+## rescue | Рятувальники | B2 | 13
+soccorso_alpino | il soccorso alpino | - | гірська рятувальна служба | Abbiamo chiamato il soccorso alpino. | Ми викликали гірських рятувальників. | doppie
+guardia_costiera | la guardia costiera | - | берегова охорона | La guardia costiera è già in mare. | Берегова охорона вже в морі. | gu
+ricerca_dei_dispersi | la ricerca dei dispersi | - | пошук зниклих | Continua la ricerca dei dispersi. | Триває пошук зниклих. | ci
+elicottero_di_soccorso | l'elicottero di soccorso | gli elicotteri di soccorso | рятувальний гелікоптер | Arriva l'elicottero di soccorso. | Летить рятувальний гелікоптер. | doppie
+denuncia_di_scomparsa | la denuncia di scomparsa | le denunce di scomparsa | заява про зникнення | Ha fatto una denuncia di scomparsa. | Він подав заяву про зникнення. | cia
+trarre_in_salvo | trarre in salvo | - | урятувати, витягти | Sono riusciti a trarre in salvo tutti. | Їм вдалося врятувати всіх. | doppie
+cane_da_ricerca | il cane da ricerca | i cani da ricerca | пошуковий собака | Il cane da ricerca ha trovato lo sciatore. | Пошуковий собака знайшов лижника. | ci
+
+## writing_tools | Інструменти для письма | B2 | 13
+correttore_ortografico | il correttore ortografico | i correttori ortografici | перевірка правопису | Il correttore ortografico non perdona. | Перевірка правопису не прощає. | doppie
+elaboratore_di_testi | l'elaboratore di testi | gli elaboratori di testi | текстовий редактор | Apri l'elaboratore di testi. | Відкрий текстовий редактор. | art_l
+stile_del_paragrafo | lo stile del paragrafo | gli stili del paragrafo | стиль абзацу | Cambia lo stile del paragrafo. | Зміни стиль абзацу. | art_lo
+trova_e_sostituisci | trova e sostituisci | - | знайти й замінити | Usa la funzione trova e sostituisci. | Скористайся функцією «знайти й замінити». | sc
+dizionario_dei_sinonimi | il dizionario dei sinonimi | i dizionari dei sinonimi | словник синонімів | Cerca nel dizionario dei sinonimi. | Пошукай у словнику синонімів. | z
+andare_a_capo | andare a capo | - | перейти на новий рядок | Qui devi andare a capo. | Тут треба почати з нового рядка. | r
+numero_di_caratteri | il numero di caratteri | - | кількість символів | Il numero di caratteri è limitato. | Кількість символів обмежена. | doppie
+
+## academic | Академічне письмо | B2 | 13
+relazione_scritta | la relazione scritta | le relazioni scritte | письмова робота, реферат | Consegno la relazione scritta lunedì. | Я здам письмову роботу в понеділок. | z
+tesina | la tesina | le tesine | курсова робота | La tesina è di venti pagine. | Курсова на двадцять сторінок. | s_z
+tesi_di_laurea | la tesi di laurea | le tesi di laurea | дипломна робота | Scrivo la tesi di laurea. | Я пишу дипломну роботу. | s_z
+plagio | il plagio | i plagi | плагіат | È un plagio! | Це плагіат! | cia
+testo_principale | il testo principale | - | основний текст | Il testo principale è pronto. | Основний текст готовий. | ci
+domanda_di_ricerca | la domanda di ricerca | le domande di ricerca | дослідницьке питання | La domanda di ricerca è troppo ampia. | Дослідницьке питання надто широке. | ci
+relatore | il relatore | i relatori | науковий керівник; доповідач | Il relatore non risponde alle mail. | Науковий керівник не відповідає на листи. | r
+
+## sleep2 | Сон | B2 | 13
+mancanza_di_sonno | la mancanza di sonno | - | недосипання | La mancanza di sonno mi rende nervoso. | Від недосипання я нервую. | z
+insonne | insonne | - | безсонний | Ho passato una notte insonne. | Я провів безсонну ніч. | doppie
+riposino | il riposino | i riposini | денний сон | Dopo pranzo faccio un riposino. | Після обіду я трохи сплю. | s_z
+fase_del_sonno | la fase del sonno | le fasi del sonno | фаза сну | È la fase del sonno più profonda. | Це найглибша фаза сну. | doppie
+ritmo_del_sonno | il ritmo del sonno | - | режим сну | Ho perso il ritmo del sonno. | У мене збився режим сну. | doppie
+apnee_notturne | le apnee notturne | - | апное сну | Soffre di apnee notturne. | Він страждає на апное сну. | doppie
+sonnambulo | il sonnambulo | i sonnambuli | сновида | Il sonnambulo ha svuotato il frigo. | Сновида спустошив холодильник. | stress3
+
+## life_phrases | Життєві вирази | B2 | 13
+vita_non_e_una_passeggiata | la vita non è una passeggiata | - | життя — не казка | Lo sai: la vita non è una passeggiata. | Знаєш, життя — не казка. | cia
+cosi_e_la_vita | così è la vita | - | таке життя | Il gelato è caduto. Così è la vita. | Морозиво впало. Таке життя. | accento
+si_vive_una_volta_sola | si vive una volta sola | - | живемо лише раз | Prendi il dolce, si vive una volta sola! | Бери десерт, живемо лише раз! | -
+fare_buon_viso_a_cattivo_gioco | fare buon viso a cattivo gioco | - | робити добру міну при поганій грі | Bisogna fare buon viso a cattivo gioco. | Треба робити добру міну при поганій грі. | cia
+su_con_la_vita | su con la vita | - | не вішай носа | Su con la vita, passerà! | Не вішай носа, минеться! | -
+ogni_cosa_a_suo_tempo | ogni cosa a suo tempo | - | на все свій час | Con calma: ogni cosa a suo tempo. | Спокійно: на все свій час. | gn
+sara_quel_che_sara | sarà quel che sarà | - | що буде, те буде | Domani? Sarà quel che sarà. | Завтра? Що буде, те буде. | accento
+
+## it_media | Аудіо й відео файли | B2 | 13
+streaming | lo streaming | - | стримінг | Lo streaming si blocca sempre sul più bello. | Стримінг завжди зависає на найцікавішому. | art_lo
+codec | il codec | i codec | кодек | Il video usa un vecchio codec. | Відео використовує старий кодек. | -
+compressione | la compressione | le compressioni | стиснення | La compressione rovina la foto. | Стиснення псує фото. | doppie
+fotogrammi_al_secondo | i fotogrammi al secondo | - | кадри на секунду | Conta i fotogrammi al secondo. | Порахуй кадри на секунду. | doppie
+proporzioni | le proporzioni | - | співвідношення сторін, пропорції | Le proporzioni sono sbagliate. | Пропорції неправильні. | z
+raccolta_multimediale | la raccolta multimediale | le raccolte multimediali | медіатека | La mia raccolta multimediale è enorme. | Моя медіатека величезна. | doppie
+traccia_audio | la traccia audio | le tracce audio | звукова доріжка | Scegli la traccia audio. | Вибери звукову доріжку. | cia
+
+## ai_costs | Швидкість і ціна ШІ | B2 | 13
+prezzo_per_token | il prezzo per token | i prezzi per token | ціна за токен | Il prezzo per token è sceso. | Ціна за токен знизилася. | z
+costi_di_calcolo | i costi di calcolo | - | обчислювальні витрати | I costi di calcolo sono alti. | Обчислювальні витрати високі. | -
+quota | la quota | le quote | квота; внесок | Hai superato la quota. | Ти перевищив квоту. | qu
+tetto_di_spesa | il tetto di spesa | i tetti di spesa | ліміт витрат | Imposta un tetto di spesa. | Встанови ліміт витрат. | doppie
+tempo_di_calcolo | il tempo di calcolo | - | час обчислень | Il tempo di calcolo è breve. | Час обчислень короткий. | -
+elaborazione_in_blocco | l'elaborazione in blocco | le elaborazioni in blocco | пакетна обробка | L'elaborazione in blocco costa la metà. | Пакетна обробка вдвічі дешевша. | z
+portata | la portata | le portate | пропускна здатність; страва | La portata è limitata. | Пропускна здатність обмежена. | r
+
+## ai_memory | Пам'ять чат-бота | B2 | 13
+ricordarsi_di | ricordarsi di | - | пам'ятати про | Deve ricordarsi di me. | Він має мене пам'ятати. | -
+conversazione_precedente | la conversazione precedente | le conversazioni precedenti | попередня розмова | Apri la conversazione precedente. | Відкрий попередню розмову. | z
+memoria_a_lungo_termine | la memoria a lungo termine | - | довготривала пам'ять | Ha una memoria a lungo termine. | Він має довготривалу пам'ять. | -
+gusti_personali | i gusti personali | - | особисті вподобання | Conosce i miei gusti personali. | Він знає мої вподобання. | r
+memoria_a_breve_termine | la memoria a breve termine | - | короткочасна пам'ять | La memoria a breve termine si svuota. | Короткочасна пам'ять очищується. | -
+cancellare_la_cronologia | cancellare la cronologia | - | очистити історію | Voglio cancellare la cronologia. | Я хочу очистити історію. | cia
+su_misura | su misura | - | індивідуально, на замовлення | È una risposta su misura. | Це відповідь саме для тебе. | s_z
+
+## docs_sla | Угоди про сервіс | B2 | 13
+tempo_di_risposta | il tempo di risposta | i tempi di risposta | час відповіді | Il tempo di risposta è di un'ora. | Час відповіді — година. | r
+livello_di_servizio | il livello di servizio | i livelli di servizio | рівень сервісу | Garantiamo il livello di servizio. | Ми гарантуємо рівень сервісу. | z
+penale_contrattuale | la penale contrattuale | le penali contrattuali | договірний штраф | È prevista una penale contrattuale. | Передбачено договірний штраф. | doppie
+finestra_di_manutenzione | la finestra di manutenzione | le finestre di manutenzione | вікно техобслуговування | La finestra di manutenzione è domenica. | Вікно техобслуговування в неділю. | z
+disponibilita_garantita | la disponibilità garantita | - | гарантована доступність | La disponibilità garantita è del novantanove per cento. | Гарантована доступність — дев'яносто дев'ять відсотків. | accento
+segnalare_un_guasto | segnalare un guasto | - | повідомити про збій | Vorrei segnalare un guasto. | Я хотів би повідомити про збій. | gn
+tempo_di_ripristino | il tempo di ripristino | i tempi di ripristino | час усунення збою | Il tempo di ripristino è di quattro ore. | Час усунення збою — чотири години. | r

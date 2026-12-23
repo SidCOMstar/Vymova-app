@@ -1,0 +1,145 @@
+# B2 частина 10. Формат як у words_0_a1_1.txt.
+
+## idioms9 | Ідіоми 9 | B2 | 10
+essere_all_altezza | essere all'altezza | - | бути рівнею, впоратися | Spero di essere all'altezza. | Сподіваюся, що впораюся. | z
+restare_a_mani_vuote | restare a mani vuote | - | лишитися ні з чим | Non voglio restare a mani vuote. | Я не хочу лишитися ні з чим. | r
+mantenere_il_sangue_freddo | mantenere il sangue freddo | - | зберігати холоднокровність | Bisogna mantenere il sangue freddo. | Треба зберігати холоднокровність. | gu
+fare_i_conti_senza_l_oste | fare i conti senza l'oste | - | не врахувати головного | Non fare i conti senza l'oste! | Не забудь урахувати головного! | z
+tentare_il_tutto_per_tutto | tentare il tutto per tutto | - | іти ва-банк | È ora di tentare il tutto per tutto. | Час іти ва-банк. | doppie
+puntare_sul_cavallo_sbagliato | puntare sul cavallo sbagliato | - | зробити хибну ставку | Capita di puntare sul cavallo sbagliato. | Буває, що робиш хибну ставку. | gli
+andare_a_monte | andare a monte | - | зірватися, не вдатися | Il piano rischia di andare a monte. | План може зірватися. | -
+
+## negative_inversion | Сильне заперечення | B2 | 10
+in_nessun_caso | in nessun caso | - | у жодному разі | In nessun caso devi aprire la porta. | У жодному разі не відчиняй дверей. | doppie
+neanche_per_sogno | neanche per sogno | - | ні за що | Ballare io? Neanche per sogno! | Мені танцювати? Ні за що! | gn
+per_nessuna_ragione | per nessuna ragione | - | за жодних обставин | Non toccarlo per nessuna ragione. | Не торкайся цього за жодних обставин. | cia
+niente_affatto | niente affatto | - | анітрохи | Non sono niente affatto stanco. | Я анітрохи не втомився. | doppie
+nemmeno_un_po | nemmeno un po' | - | ні крихти | Non ho paura, nemmeno un po'. | Я не боюся ні крихти. | doppie
+neppure | neppure | - | навіть не | Non mi ha neppure salutato. | Він навіть не привітався зі мною. | doppie
+tutto_tranne_che | tutto tranne che | - | аж ніяк не | È tutto tranne che pigro. | Він аж ніяк не ледачий. | ch
+
+## diets | Особливі дієти | B2 | 10
+crudismo | il crudismo | - | сироїдіння | Il crudismo non fa per me. | Сироїдіння не для мене. | -
+digiuno_intermittente | il digiuno intermittente | - | інтервальне голодування | Il digiuno intermittente finisce sempre in pizzeria. | Інтервальне голодування завжди закінчується в піцерії. | cia
+povero_di_grassi | povero di grassi | - | з низьким умістом жиру | È uno yogurt povero di grassi. | Це нежирний йогурт. | doppie
+kosher | kosher | - | кошерний | È un ristorante kosher. | Це кошерний ресторан. | r
+halal | halal | - | халяльний | La carne è halal. | М'ясо халяльне. | h
+dieta_mediterranea | la dieta mediterranea | - | середземноморська дієта | La dieta mediterranea è squisita. | Середземноморська дієта дуже смачна. | doppie
+dieta_in_bianco | la dieta in bianco | - | щадна дієта | Il medico consiglia la dieta in bianco. | Лікар радить щадну дієту. | -
+
+## recruitment | Пошук роботи 2 | B2 | 10
+cacciatore_di_teste | il cacciatore di teste | i cacciatori di teste | хедхантер | Mi ha chiamato un cacciatore di teste. | Мені телефонував хедхантер. | cia
+lettera_di_presentazione | la lettera di presentazione | le lettere di presentazione | супровідний лист | Scrivo la lettera di presentazione. | Я пишу супровідний лист. | z
+candidatura_spontanea | la candidatura spontanea | le candidature spontanee | ініціативне резюме | Ho mandato una candidatura spontanea. | Я надіслав резюме з власної ініціативи. | r
+referenze | le referenze | - | рекомендації (з роботи) | Ha ottime referenze. | У нього чудові рекомендації. | z
+selezione | la selezione | le selezioni | відбір | La selezione dura due giorni. | Відбір триває два дні. | z
+rifiuto | il rifiuto | i rifiuti | відмова | Ho ricevuto un rifiuto gentile. | Я отримав ввічливу відмову. | -
+termine_ultimo | il termine ultimo | i termini ultimi | кінцевий строк | Il termine ultimo è venerdì. | Кінцевий строк — п'ятниця. | r
+
+## startups | Стартапи | B2 | 10
+startup | la startup | le startup | стартап | La startup è nata in un garage. | Стартап народився в гаражі. | -
+fondatore | il fondatore | i fondatori | засновник | Il fondatore fa anche il caffè. | Засновник ще й варить каву. | r
+finanziatore | il finanziatore | i finanziatori | інвестор | Cerchiamo un finanziatore. | Ми шукаємо інвестора. | z
+giro_di_finanziamenti | il giro di finanziamenti | i giri di finanziamenti | раунд фінансування | Il giro di finanziamenti è chiuso. | Раунд фінансування закрито. | z
+modello_di_business | il modello di business | i modelli di business | бізнес-модель | Il modello di business è semplice. | Бізнес-модель проста. | doppie
+presentare_un_idea | presentare un'idea | - | представити ідею | Ho tre minuti per presentare un'idea. | Маю три хвилини, щоб представити ідею. | s_z
+capitale_di_rischio | il capitale di rischio | - | венчурний капітал | Serve capitale di rischio. | Потрібен венчурний капітал. | ch
+
+## disability | Інвалідність і доступність | B2 | 10
+disabilita | la disabilità | le disabilità | інвалідність | La disabilità non è un limite. | Інвалідність — не межа. | accento
+sedia_a_rotelle | la sedia a rotelle | le sedie a rotelle | інвалідний візок | Usa la sedia a rotelle. | Він користується візком. | doppie
+rampa | la rampa | le rampe | пандус | Manca la rampa. | Бракує пандуса. | r
+sordo | sordo | - | глухий | Mio nonno è un po' sordo. | Мій дідусь трохи глухий. | -
+lingua_dei_segni | la lingua dei segni | - | мова жестів | Imparo la lingua dei segni. | Я вчу мову жестів. | gn
+inclusione | l'inclusione | - | інклюзія | L'inclusione comincia a scuola. | Інклюзія починається в школі. | s_z
+accompagnatore | l'accompagnatore | gli accompagnatori | супровідник | L'accompagnatore entra gratis. | Супровідник заходить безкоштовно. | gn
+
+## gap_year | Рік за кордоном | B2 | 10
+anno_all_estero | l'anno all'estero | gli anni all'estero | рік за кордоном | L'anno all'estero mi ha cambiato. | Рік за кордоном мене змінив. | doppie
+lavorare_viaggiando | lavorare viaggiando | - | працювати в подорожі | Sogno di lavorare viaggiando. | Я мрію працювати й подорожувати. | cia
+ragazza_alla_pari | la ragazza alla pari | le ragazze alla pari | ау-пер, помічниця в родині | Fa la ragazza alla pari a Bologna. | Вона працює ау-пер у Болоньї. | z
+famiglia_ospitante | la famiglia ospitante | le famiglie ospitanti | приймаюча родина | La famiglia ospitante cucina troppo bene. | Приймаюча родина готує надто смачно. | gli
+scambio_scolastico | lo scambio scolastico | gli scambi scolastici | шкільний обмін | Partecipo a uno scambio scolastico. | Я беру участь у шкільному обміні. | art_lo
+borsa_di_studio | la borsa di studio | le borse di studio | стипендія | Ha vinto una borsa di studio. | Він виграв стипендію. | r
+vacanza_studio | la vacanza studio | le vacanze studio | мовна поїздка | Vado in vacanza studio a Siena. | Я їду на мовні курси до Сієни. | z
+
+## airport_rules | Правила в аеропорту | B2 | 10
+controllo_di_sicurezza | il controllo di sicurezza | i controlli di sicurezza | огляд безпеки | Al controllo di sicurezza suono sempre. | На огляді безпеки я завжди дзвеню. | z
+liquidi | i liquidi | - | рідини | I liquidi vanno nel sacchetto. | Рідини треба покласти в пакетик. | stress3
+bagaglio_in_franchigia | il bagaglio in franchigia | - | безкоштовний багаж | Il bagaglio in franchigia è di venti chili. | Безкоштовний багаж — двадцять кілограмів. | gli
+etichetta_del_bagaglio | l'etichetta del bagaglio | le etichette del bagaglio | багажна бирка | Conserva l'etichetta del bagaglio. | Зберігай багажну бирку. | gli
+imbarco_prioritario | l'imbarco prioritario | gli imbarchi prioritari | пріоритетна посадка | Ho l'imbarco prioritario. | У мене пріоритетна посадка. | art_l
+peso_in_eccesso | il peso in eccesso | - | зайва вага | Ho pagato il peso in eccesso. | Я заплатив за зайву вагу. | doppie
+togliersi_le_scarpe | togliersi le scarpe | - | роззутися | Bisogna togliersi le scarpe. | Треба роззутися. | gli
+
+## people_idioms | Ідіоми про людей | B2 | 10
+topo_di_biblioteca | un topo di biblioteca | - | книжковий хробак | È un vero topo di biblioteca. | Він справжній книжковий хробак. | -
+nato_con_la_camicia | nato con la camicia | - | щасливчик, народжений у сорочці | È nato con la camicia. | Він у сорочці народився. | cia
+sfigato | lo sfigato | gli sfigati | невдаха (розм.) | Mi sento uno sfigato. | Я почуваюся невдахою. | art_lo
+rompiscatole | il rompiscatole | i rompiscatole | зануда, причепа | Mio cugino è un rompiscatole. | Мій кузен — причепа. | stress3
+sapientone | il sapientone | i sapientoni | всезнайко | Il sapientone ha sbagliato! | Всезнайко помилився! | -
+pecora_nera | la pecora nera | le pecore nere | біла ворона, паршива вівця | È la pecora nera della famiglia. | Він біла ворона в родині. | r
+fannullone | il fannullone | i fannulloni | ледар | Alzati, fannullone! | Вставай, ледарю! | doppie
+
+## home_emergency | Аварії вдома | B2 | 10
+rottura_del_tubo | la rottura del tubo | - | прорив труби | È stata la rottura del tubo. | Це прорвало трубу. | doppie
+fabbro | il fabbro | i fabbri | майстер із замків, коваль | Chiama un fabbro, siamo chiusi fuori! | Виклич майстра, ми не можемо зайти додому! | doppie
+rubinetto_generale | il rubinetto generale | - | головний вентиль води | Chiudi il rubinetto generale! | Перекрий головний вентиль! | doppie
+quadro_elettrico | il quadro elettrico | i quadri elettrici | електрощиток | Il quadro elettrico è in cantina. | Електрощиток у підвалі. | qu
+allagamento | l'allagamento | gli allagamenti | затоплення | Abbiamo un allagamento in bagno! | У нас затопило ванну! | doppie
+fuga_di_gas | la fuga di gas | le fughe di gas | витік газу | C'è una fuga di gas! | Витік газу! | -
+pronto_intervento | il pronto intervento | - | аварійна служба | Telefona al pronto intervento. | Телефонуй до аварійної служби. | r
+
+## cooking_skills | Кулінарні техніки | B2 | 10
+sbollentare | sbollentare | - | бланшувати | Devi sbollentare gli spinaci. | Треба забланшувати шпинат. | doppie
+cuocere_al_vapore | cuocere al vapore | - | готувати на парі | Preferisco cuocere al vapore. | Я волію готувати на парі. | ci
+rosolare | rosolare | - | обсмажувати до золотистого | Bisogna rosolare bene la cipolla. | Цибулю треба добре обсмажити. | s_z
+stufare | stufare | - | тушкувати | Lascia stufare la carne. | Хай м'ясо тушкується. | r
+in_camicia | in camicia | - | пашот (про яйце) | Vorrei un uovo in camicia. | Я хотів би яйце пашот. | cia
+caramellare | caramellare | - | карамелізувати | Fai caramellare lo zucchero. | Карамелізуй цукор. | doppie
+marinare | marinare | - | маринувати | Lascia marinare il pesce. | Хай риба маринується. | -
+
+## legal_papers | Юридичні документи | B2 | 10
+procura | la procura | le procure | довіреність; прокуратура | Mi serve una procura. | Мені потрібна довіреність. | r
+testamento | il testamento | i testamenti | заповіт | Nel testamento lascia tutto al cane. | У заповіті він лишає все собаці. | -
+copia_autenticata | la copia autenticata | le copie autenticate | завірена копія | Serve una copia autenticata. | Потрібна завірена копія. | -
+notaio | il notaio | i notai | нотаріус | Il notaio legge velocissimo. | Нотаріус читає дуже швидко. | -
+atto_di_nascita | l'atto di nascita | gli atti di nascita | свідоцтво про народження | Porti l'atto di nascita. | Принесіть свідоцтво про народження. | sc
+dichiarazione_giurata | la dichiarazione giurata | le dichiarazioni giurate | заява під присягою | È una dichiarazione giurata. | Це заява під присягою. | ch
+marca_temporale | la marca temporale | le marche temporali | позначка часу | Il documento ha la marca temporale. | Документ має позначку часу. | r
+
+## it_network2 | Мережа вдома й на роботі | B2 | 10
+vpn | la VPN | le VPN | VPN | La VPN non si collega. | VPN не підключається. | -
+switch | lo switch | gli switch | комутатор | Lo switch ha otto porte. | Комутатор має вісім портів. | art_lo
+sottorete | la sottorete | le sottoreti | підмережа | È in un'altra sottorete. | Це в іншій підмережі. | doppie
+punto_di_accesso | il punto di accesso | i punti di accesso | точка доступу | Il punto di accesso è sul soffitto. | Точка доступу на стелі. | doppie
+porta_aperta | la porta aperta | le porte aperte | відкритий порт; відчинені двері | C'è una porta aperta nel firewall. | У брандмауері є відкритий порт. | -
+server_dns | il server DNS | i server DNS | DNS-сервер | Il server DNS è lento. | DNS-сервер повільний. | r
+rete_per_gli_ospiti | la rete per gli ospiti | le reti per gli ospiti | гостьова мережа | La rete per gli ospiti è gratuita. | Гостьова мережа безкоштовна. | gli
+
+## it_opensource | Відкритий код | B2 | 10
+copia_derivata | la copia derivata | le copie derivate | форк | Ho creato una copia derivata. | Я створив форк. | r
+responsabile_del_progetto | il responsabile del progetto | i responsabili del progetto | супровідник проєкту | Il responsabile del progetto è in vacanza. | Супровідник проєкту у відпустці. | doppie
+aprire_una_segnalazione | aprire una segnalazione | - | створити задачу | Puoi aprire una segnalazione. | Можеш створити задачу. | gn
+collaboratore | il collaboratore | i collaboratori | учасник проєкту, співробітник | Ringrazio ogni collaboratore. | Дякую кожному учасникові. | doppie
+software_libero | il software libero | - | вільне ПЗ | Il software libero è di tutti. | Вільне ПЗ належить усім. | r
+progetto_condiviso | il progetto condiviso | i progetti condivisi | спільний проєкт | È un progetto condiviso. | Це спільний проєкт. | doppie
+a_codice_aperto | a codice aperto | - | з відкритим кодом | Il programma è a codice aperto. | Програма з відкритим кодом. | ci
+
+## ai_safety | Безпека ШІ | B2 | 10
+allineamento | l'allineamento | gli allineamenti | узгодження (цілей ШІ) | L'allineamento è un tema difficile. | Узгодження цілей — складна тема. | doppie
+misura_di_protezione | la misura di protezione | le misure di protezione | захисний захід | È una misura di protezione. | Це захисний захід. | z
+simulazione_di_attacco | la simulazione di attacco | le simulazioni di attacco | навчальна атака | Facciamo una simulazione di attacco. | Ми проводимо навчальну атаку. | z
+rifiutare_la_risposta | rifiutare la risposta | - | відмовитися відповідати | Il modello può rifiutare la risposta. | Модель може відмовитися відповідати. | r
+aggirare_i_filtri | aggirare i filtri | - | обійти фільтри | Cercano di aggirare i filtri. | Вони намагаються обійти фільтри. | doppie
+norme_di_sicurezza | le norme di sicurezza | - | правила безпеки | Rispetta le norme di sicurezza. | Дотримуйся правил безпеки. | z
+uso_improprio | l'uso improprio | gli usi impropri | неправильне застосування | È un uso improprio. | Це неправильне застосування. | s_z
+
+## ai_media | Дипфейки | B2 | 10
+video_falsificato | il video falsificato | i video falsificati | дипфейк | È un video falsificato. | Це дипфейк. | -
+manipolazione | la manipolazione | le manipolazioni | маніпуляція | È una manipolazione evidente. | Це очевидна маніпуляція. | z
+autenticita | l'autenticità | - | справжність | Verifica l'autenticità. | Перевір справжність. | accento
+voce_clonata | la voce clonata | le voci clonate | клонований голос | È una voce clonata. | Це клонований голос. | ci
+falsificato | falsificato | - | підроблений | Il documento è falsificato. | Документ підроблений. | -
+verifica_dei_fatti | la verifica dei fatti | - | перевірка фактів | La verifica dei fatti richiede tempo. | Перевірка фактів потребує часу. | doppie
+etichetta_obbligatoria | l'etichetta obbligatoria | le etichette obbligatorie | обов'язкове маркування | C'è un'etichetta obbligatoria. | Є обов'язкове маркування. | ch

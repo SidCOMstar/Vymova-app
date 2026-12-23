@@ -1,0 +1,145 @@
+# B2 частина 9. Формат як у words_0_a1_1.txt.
+
+## proverbs | Прислів'я | B2 | 9
+sbagliando_si_impara | sbagliando si impara | - | на помилках учаться | Non piangere: sbagliando si impara. | Не плач: на помилках учаться. | gli
+mattino_ha_l_oro_in_bocca | il mattino ha l'oro in bocca | - | хто рано встає, тому Бог дає | Alzati, il mattino ha l'oro in bocca! | Вставай, хто рано встає, тому Бог дає! | doppie
+chi_la_fa_l_aspetti | chi la fa l'aspetti | - | як ти, так і тобі | Attento: chi la fa l'aspetti! | Обережно: як ти, так і тобі! | ch
+chi_ben_comincia_e_a_meta_dell_opera | chi ben comincia è a metà dell'opera | - | добрий початок — половина діла | Coraggio! Chi ben comincia è a metà dell'opera. | Сміливіше! Добрий початок — половина діла. | ch
+tutto_e_bene_quel_che_finisce_bene | tutto è bene quel che finisce bene | - | усе добре, що добре закінчується | Siamo salvi: tutto è bene quel che finisce bene. | Ми врятовані: усе добре, що добре закінчується. | sc
+bugie_hanno_le_gambe_corte | le bugie hanno le gambe corte | - | брехня має короткі ноги | Ricorda: le bugie hanno le gambe corte. | Пам'ятай: брехня має короткі ноги. | doppie
+chi_va_piano_va_sano_e_va_lontano | chi va piano va sano e va lontano | - | тихіше їдеш — далі будеш | Rallenta! Chi va piano va sano e va lontano. | Пригальмуй! Тихіше їдеш — далі будеш. | ch
+
+## formal_linkers | Книжні сполучники | B2 | 9
+per_quanto_riguarda | per quanto riguarda | - | щодо | Per quanto riguarda il prezzo, siamo d'accordo. | Щодо ціни ми згодні. | qu
+in_vista_di | in vista di | - | напередодні, готуючись до | Sono a dieta in vista di giugno. | Я на дієті, бо скоро червень. | -
+a_tale_proposito | a tale proposito | - | щодо цього | A tale proposito vorrei dire una cosa. | Щодо цього я хотів би дещо сказати. | s_z
+ai_sensi_di | ai sensi di | - | згідно з (законом) | È vietato ai sensi di legge. | Це заборонено згідно із законом. | -
+stando_a | stando a | - | за словами, судячи з | Stando a lui, è facile. | За його словами, це легко. | -
+per_mezzo_di | per mezzo di | - | за допомогою | Comunicano per mezzo di segni. | Вони спілкуються за допомогою знаків. | z_dz
+in_base_a | in base a | - | на основі, залежно від | Paghi in base al consumo. | Ти платиш залежно від споживання. | s_z
+
+## spoken_grammar | Розмовні конструкції | B2 | 9
+che_ci_vuoi_fare | che ci vuoi fare | - | ну, що поробиш | È fatto così, che ci vuoi fare! | Такий він є, що поробиш! | ch
+ecco_perche | ecco perché | - | ось чому | Ah, ecco perché ride! | А, ось чому він сміється! | ch
+mica | mica | - | зовсім (не), аж ніяк | Non sono mica scemo! | Я ж не дурний! | -
+tanto | tanto | - | усе одно | Non correre, tanto è tardi. | Не біжи, усе одно пізно. | -
+insomma | insomma | - | одне слово, ну годі | Insomma, vieni o no? | Одне слово, ідеш чи ні? | doppie
+figurati | figurati | - | та нема за що; уяви | Grazie! — Figurati! | Дякую! — Та нема за що! | stress3
+boh | boh | - | хтозна | Dov'è Marco? Boh! | Де Марко? Хтозна! | -
+
+## eco_fashion | Свідома мода | B2 | 9
+moda_usa_e_getta | la moda usa e getta | - | швидка мода | Dico no alla moda usa e getta. | Я кажу «ні» швидкій моді. | doppie
+abito_vintage | l'abito vintage | gli abiti vintage | вінтажна сукня; вінтажний костюм | È un abito vintage della nonna. | Це бабусина вінтажна сукня. | gi
+scambio_di_vestiti | lo scambio di vestiti | gli scambi di vestiti | обмін одягом | Organizziamo uno scambio di vestiti. | Ми влаштовуємо обмін одягом. | art_lo
+cotone_biologico | il cotone biologico | - | органічна бавовна | È cotone biologico. | Це органічна бавовна. | gi
+equo_e_solidale | equo e solidale | - | справедливої торгівлі | È caffè equo e solidale. | Це кава справедливої торгівлі. | qu
+riciclo_creativo | il riciclo creativo | - | апсайклінг | La borsa è un esempio di riciclo creativo. | Сумка — приклад апсайклінгу. | ci
+guardaroba_essenziale | il guardaroba essenziale | i guardaroba essenziali | капсульний гардероб | Ho un guardaroba essenziale: tre magliette. | У мене капсульний гардероб: три футболки. | gu
+
+## epidemics | Епідемії | B2 | 9
+epidemia | l'epidemia | le epidemie | епідемія | L'epidemia è finita. | Епідемія скінчилася. | accento_i
+pandemia | la pandemia | le pandemie | пандемія | Durante la pandemia tutti facevano il pane. | Під час пандемії всі пекли хліб. | accento_i
+contagio | il contagio | i contagi | зараження | Il contagio è rapido. | Зараження швидке. | cia
+quarantena | la quarantena | le quarantene | карантин | Sono in quarantena. | Я на карантині. | qu
+periodo_di_incubazione | il periodo di incubazione | i periodi di incubazione | інкубаційний період | Il periodo di incubazione è di cinque giorni. | Інкубаційний період — п'ять днів. | z
+immunita_di_gregge | l'immunità di gregge | - | колективний імунітет | L'immunità di gregge ci protegge. | Колективний імунітет нас захищає. | accento
+focolaio | il focolaio | i focolai | осередок, спалах | È un nuovo focolaio. | Це новий осередок. | -
+
+## donation | Донорство | B2 | 9
+donazione_di_sangue | la donazione di sangue | le donazioni di sangue | здача крові | Dopo la donazione di sangue offrono la colazione. | Після здачі крові пригощають сніданком. | gu
+donazione_degli_organi | la donazione degli organi | - | донорство органів | La donazione degli organi salva vite. | Донорство органів рятує життя. | gli
+tessera_del_donatore | la tessera del donatore | le tessere del donatore | картка донора | Porto con me la tessera del donatore. | Я ношу з собою картку донора. | doppie
+midollo_osseo | il midollo osseo | - | кістковий мозок | Cercano un donatore di midollo osseo. | Шукають донора кісткового мозку. | doppie
+donatore | il donatore | i donatori | донор | È un donatore da vent'anni. | Він донор уже двадцять років. | r
+gruppo_sanguigno | il gruppo sanguigno | i gruppi sanguigni | група крові | Qual è il tuo gruppo sanguigno? | Яка в тебе група крові? | gn
+plasma | il plasma | - | плазма | Il plasma è prezioso. | Плазма цінна. | -
+
+## road_rules | На дорозі | B2 | 9
+precedenza | la precedenza | - | перевага в русі | Ho la precedenza io! | Перевага в мене! | z
+limite_di_velocita | il limite di velocità | i limiti di velocità | обмеження швидкості | Rispetta il limite di velocità. | Дотримуйся обмеження швидкості. | ci
+codice_della_strada | il codice della strada | - | правила дорожнього руху | Studio il codice della strada. | Я вчу правила дорожнього руху. | doppie
+punti_della_patente | i punti della patente | - | бали водійських прав | Attento ai punti della patente! | Бережи бали на правах! | doppie
+divieto_di_sorpasso | il divieto di sorpasso | i divieti di sorpasso | заборона обгону | Qui c'è il divieto di sorpasso. | Тут обгін заборонено. | doppie
+corsia_di_emergenza | la corsia di emergenza | le corsie di emergenza | аварійна смуга | Lascia libera la corsia di emergenza. | Лиши вільною аварійну смугу. | accento_i
+autovelox | l'autovelox | gli autovelox | камера контролю швидкості | Rallenta, c'è l'autovelox! | Пригальмуй, там камера! | art_l
+
+## celebrations | Свята і вечірки | B2 | 9
+ricorrenza | la ricorrenza | le ricorrenze | річниця, урочиста дата | È una ricorrenza importante. | Це важлива дата. | z
+cena_di_fidanzamento | la cena di fidanzamento | le cene di fidanzamento | вечеря на честь заручин | Alla cena di fidanzamento c'erano sessanta parenti. | На вечері на честь заручин було шістдесят родичів. | z
+festa_di_inaugurazione | la festa di inaugurazione | le feste di inaugurazione | новосілля; свято відкриття | Sabato facciamo la festa di inaugurazione. | У суботу в нас новосілля. | z
+onomastico | l'onomastico | gli onomastici | іменини | Oggi è il mio onomastico. | Сьогодні мої іменини. | stress3
+addio_al_celibato | l'addio al celibato | gli addii al celibato | парубоцька вечірка | All'addio al celibato lo sposo dormiva. | На парубоцькій вечірці наречений спав. | doppie
+battesimo | il battesimo | i battesimi | хрестини | Il battesimo è domenica. | Хрестини в неділю. | stress3
+nozze_d_argento | le nozze d'argento | - | срібне весілля | Festeggiano le nozze d'argento. | Вони святкують срібне весілля. | z
+
+## mortgage | Іпотека | B2 | 9
+estinguere_il_debito | estinguere il debito | - | погасити борг | Vorrei estinguere il debito. | Я хотів би погасити борг. | gu
+tasso_fisso | il tasso fisso | i tassi fissi | фіксована ставка | Preferisco il tasso fisso. | Я волію фіксовану ставку. | doppie
+tasso_variabile | il tasso variabile | i tassi variabili | змінна ставка | Il tasso variabile fa paura. | Змінна ставка лякає. | doppie
+anticipo | l'anticipo | gli anticipi | перший внесок, аванс | Ci manca l'anticipo. | Нам бракує першого внеску. | stress3
+rimborso_anticipato | il rimborso anticipato | i rimborsi anticipati | дострокове погашення | Il rimborso anticipato è possibile. | Дострокове погашення можливе. | ci
+surroga | la surroga | le surroghe | перенесення іпотеки в інший банк | Con la surroga risparmiamo. | Завдяки перенесенню іпотеки ми заощадимо. | doppie
+rata_mensile | la rata mensile | le rate mensili | щомісячний платіж | La rata mensile è di seicento euro. | Щомісячний платіж — шістсот євро. | -
+
+## disasters2 | Стихійні лиха | B2 | 9
+tsunami | lo tsunami | gli tsunami | цунамі | Lo tsunami è passato. | Цунамі минуло. | art_lo
+eruzione | l'eruzione | le eruzioni | виверження | L'eruzione illumina la notte. | Виверження освітлює ніч. | z
+frana | la frana | le frane | зсув ґрунту | La frana ha bloccato la strada. | Зсув перекрив дорогу. | r
+mareggiata | la mareggiata | le mareggiate | штормовий приплив | La mareggiata ha distrutto il molo. | Штормовий приплив зруйнував мол. | cia
+uragano | l'uragano | gli uragani | ураган | L'uragano ha un nome gentile. | В урагану ніжне ім'я. | art_l
+evacuazione | l'evacuazione | le evacuazioni | евакуація | L'evacuazione è cominciata. | Евакуація почалася. | z
+protezione_civile | la protezione civile | - | цивільний захист | La protezione civile distribuisce l'acqua. | Цивільний захист роздає воду. | z
+
+## home_energy | Енергія вдома | B2 | 9
+pompa_di_calore | la pompa di calore | le pompe di calore | тепловий насос | La pompa di calore consuma poco. | Тепловий насос споживає мало. | -
+contatore_della_luce | il contatore della luce | i contatori della luce | електролічильник | Il contatore della luce gira veloce. | Електролічильник крутиться швидко. | doppie
+spese_di_riscaldamento | le spese di riscaldamento | - | витрати на опалення | Le spese di riscaldamento sono alte. | Витрати на опалення високі. | s_z
+classe_energetica | la classe energetica | le classi energetiche | клас енергоефективності | La casa è in classe energetica A. | Будинок має клас енергоефективності A. | doppie
+fornitore_di_energia | il fornitore di energia | i fornitori di energia | постачальник електроенергії | Ho cambiato il fornitore di energia. | Я змінив постачальника електроенергії. | cia
+doppi_vetri | i doppi vetri | - | склопакети | Con i doppi vetri non sento i vicini. | Зі склопакетами я не чую сусідів. | doppie
+in_standby | in standby | - | у режимі очікування | Non lasciare la TV in standby. | Не лишай телевізор у режимі очікування. | -
+
+## photography2 | Фотографія | B2 | 9
+esposizione | l'esposizione | le esposizioni | експозиція; виставка | L'esposizione è troppo lunga. | Експозиція задовга. | z
+diaframma | il diaframma | i diaframmi | діафрагма | Apri il diaframma. | Відкрий діафрагму. | doppie
+obiettivo_grandangolare | l'obiettivo grandangolare | gli obiettivi grandangolari | ширококутний об'єктив | Uso un obiettivo grandangolare. | Я користуюся ширококутним об'єктивом. | doppie
+treppiede | il treppiede | i treppiedi | штатив | Il treppiede è caduto in acqua. | Штатив упав у воду. | doppie
+tempo_di_posa | il tempo di posa | i tempi di posa | витримка | Il tempo di posa è breve. | Витримка коротка. | s_z
+ritagliare_la_foto | ritagliare la foto | - | кадрувати фото | Devi ritagliare la foto. | Треба кадрувати фото. | gli
+profondita_di_campo | la profondità di campo | - | глибина різкості | La profondità di campo è minima. | Глибина різкості мінімальна. | accento
+
+## it_login | Вхід і акаунти | B2 | 9
+effettuare_l_accesso | effettuare l'accesso | - | увійти в акаунт | Devi effettuare l'accesso. | Треба ввійти в акаунт. | doppie
+password_temporanea | la password temporanea | le password temporanee | одноразовий пароль | Ti mando una password temporanea. | Надсилаю тобі тимчасовий пароль. | doppie
+reimpostare | reimpostare | - | скинути, налаштувати заново | Vorrei reimpostare la password. | Я хотів би скинути пароль. | -
+tentativo_di_accesso | il tentativo di accesso | i tentativi di accesso | спроба входу | C'è stato un tentativo di accesso. | Була спроба входу. | doppie
+account_bloccato | l'account bloccato | gli account bloccati | заблокований акаунт | Il mio account bloccato è di nuovo attivo. | Мій заблокований акаунт знову активний. | doppie
+accesso_unico | l'accesso unico | - | єдиний вхід | L'accesso unico è comodo. | Єдиний вхід зручний. | doppie
+impronta_digitale | l'impronta digitale | le impronte digitali | відбиток пальця | Entro con l'impronta digitale. | Я входжу за відбитком пальця. | gi
+
+## it_mail | Пошта і розсилки | B2 | 9
+inoltro | l'inoltro | gli inoltri | переадресація | L'inoltro è attivo. | Переадресація ввімкнена. | art_l
+risposta_automatica | la risposta automatica | le risposte automatiche | автовідповідь | Ho attivato la risposta automatica. | Я ввімкнув автовідповідь. | -
+lista_di_distribuzione | la lista di distribuzione | le liste di distribuzione | список розсилки | Toglimi dalla lista di distribuzione! | Викресли мене зі списку розсилки! | z
+in_copia | in copia | - | у копії | Metti il capo in copia. | Постав начальника в копію. | -
+in_copia_nascosta | in copia nascosta | - | у прихованій копії | Sono in copia nascosta. | Я в прихованій копії. | -
+indirizzi_dei_destinatari | gli indirizzi dei destinatari | - | адреси одержувачів | Nascondi gli indirizzi dei destinatari. | Сховай адреси одержувачів. | z
+posta_indesiderata | la posta indesiderata | - | спам | È finito nella posta indesiderata. | Це потрапило в спам. | s_z
+
+## ai_assistant | ШІ-помічник у коді | B2 | 9
+completamento_automatico | il completamento automatico | i completamenti automatici | автодоповнення | Il completamento automatico indovina tutto. | Автодоповнення все вгадує. | -
+ristrutturazione_del_codice | la ristrutturazione del codice | - | рефакторинг | La ristrutturazione del codice è necessaria. | Рефакторинг потрібен. | z
+assistente_di_programmazione | l'assistente di programmazione | gli assistenti di programmazione | помічник програміста | L'assistente di programmazione non dorme. | Помічник програміста не спить. | z
+generato | generato | - | згенерований | È codice generato. | Це згенерований код. | gi
+generazione_di_test | la generazione di test | - | генерування тестів | La generazione di test fa risparmiare tempo. | Генерування тестів заощаджує час. | z
+righe_modificate | le righe modificate | - | змінені рядки | Controlla le righe modificate. | Перевір змінені рядки. | ch
+accettare_il_suggerimento | accettare il suggerimento | - | прийняти пропозицію | Premi Tab per accettare il suggerimento. | Натисни Tab, щоб прийняти пропозицію. | doppie
+
+## docs_flags | Функції за прапорцем | B2 | 9
+interruttore_di_funzione | l'interruttore di funzione | gli interruttori di funzione | прапорець функції | C'è un interruttore di funzione. | Є прапорець функції. | z
+attivazione | l'attivazione | le attivazioni | активація | L'attivazione è gratuita. | Активація безкоштовна. | z
+rilascio_graduale | il rilascio graduale | i rilasci graduali | поетапне впровадження | È un rilascio graduale. | Це поетапне впровадження. | sc
+arresto_di_emergenza | l'arresto di emergenza | gli arresti di emergenza | аварійна зупинка | Premi l'arresto di emergenza. | Натисни аварійну зупинку. | z
+test_comparativo | il test comparativo | i test comparativi | порівняльний тест | Il test comparativo dura una settimana. | Порівняльний тест триває тиждень. | r
+in_via_predefinita | in via predefinita | - | за замовчуванням | In via predefinita è spento. | За замовчуванням це вимкнено. | -
+fase_pilota | la fase pilota | le fasi pilota | пробний запуск | Siamo nella fase pilota. | Ми на етапі пробного запуску. | s_z

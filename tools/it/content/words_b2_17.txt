@@ -1,0 +1,145 @@
+# B2 частина 17. Формат як у words_0_a1_1.txt.
+
+## idioms14 | Ідіоми 14 | B2 | 17
+essere_cieco_come_una_talpa | essere cieco come una talpa | - | бути сліпим як кріт | Devi essere cieco come una talpa! | Ти, певно, сліпий як кріт! | doppie
+stringere_i_denti | stringere i denti | - | зціпити зуби | Bisogna stringere i denti. | Треба зціпити зуби. | gi
+parlare_fuori_dai_denti | parlare fuori dai denti | - | говорити без манівців | Mi piace parlare fuori dai denti. | Я люблю говорити без манівців. | -
+mettere_in_gioco | mettere in gioco | - | ставити на карту | Non mettere in gioco la salute. | Не став на карту здоров'я. | cia
+tirare_la_cinghia | tirare la cinghia | - | затягнути пасок | A fine mese tocca tirare la cinghia. | Наприкінці місяця доводиться затягувати пасок. | ch
+alzare_bandiera_bianca | alzare bandiera bianca | - | здатися | Non alzare bandiera bianca! | Не здавайся! | z
+farsi_violenza | farsi violenza | - | переступити через себе | Per alzarsi presto bisogna farsi violenza. | Щоб рано встати, треба себе змусити. | z
+
+## idioms15 | Ідіоми 15 | B2 | 17
+avere_le_mani_bucate | avere le mani bucate | - | розкидатися грошима | Deve avere le mani bucate. | Він, певно, розкидається грошима. | r
+parlare_a_cuore_aperto | parlare a cuore aperto | - | говорити відверто | Possiamo parlare a cuore aperto. | Ми можемо поговорити відверто. | -
+a_qualunque_costo | a qualunque costo | - | за будь-яку ціну | Voglio vincere a qualunque costo. | Я хочу виграти за будь-яку ціну. | qu
+girarsi_i_pollici | girarsi i pollici | - | байдикувати | È ora di smettere di girarsi i pollici. | Годі байдикувати. | doppie
+parlare_al_vento | parlare al vento | - | говорити марно | Con lui è come parlare al vento. | З ним говорити — як об стіну горохом. | r
+rompere_le_uova_nel_paniere | rompere le uova nel paniere | - | зіпсувати плани | Non volevo rompere le uova nel paniere. | Я не хотів зіпсувати плани. | -
+mettere_nel_cassetto | mettere nel cassetto | - | відкласти в шухляду | Hanno deciso di mettere nel cassetto il progetto. | Проєкт вирішили відкласти в шухляду. | doppie
+
+## binomials | Парні вирази | B2 | 17
+armi_e_bagagli | armi e bagagli | - | з усіма пожитками | È partito con armi e bagagli. | Він поїхав з усіма пожитками. | gli
+papale_papale | papale papale | - | прямо, без прикрас | Te lo dico papale papale. | Кажу тобі прямо. | -
+piano_piano | piano piano | - | поступово, потихеньку | Piano piano s'impara. | Потихеньку навчаєшся. | -
+su_e_giu | su e giù | - | туди-сюди, вгору-вниз | Cammina su e giù. | Він ходить туди-сюди. | gi
+stanco_morto | stanco morto | - | смертельно втомлений | Sono stanco morto. | Я смертельно втомлений. | -
+chiaro_e_tondo | chiaro e tondo | - | чітко і ясно | L'ho detto chiaro e tondo. | Я сказав це чітко і ясно. | ch
+bene_e_male | bene e male | - | добре й погано | Tra bene e male sceglie la pizza. | Між добром і злом він обирає піцу. | -
+
+## binomials2 | Парні вирази 2 | B2 | 17
+corpo_e_anima | corpo e anima | - | душею й тілом | Si dedica corpo e anima al calcio. | Він відданий футболу душею й тілом. | r
+sano_e_salvo | sano e salvo | - | живий-здоровий | Il gatto è tornato sano e salvo. | Кіт повернувся живий-здоровий. | -
+sottosopra | sottosopra | - | шкереберть | La camera è sottosopra. | У кімнаті все шкереберть. | doppie
+di_punto_in_bianco | di punto in bianco | - | ні з того ні з сього | Di punto in bianco è partito. | Ні з того ні з сього він поїхав. | -
+in_lungo_e_in_largo | in lungo e in largo | - | уздовж і впоперек | Ho girato la Sicilia in lungo e in largo. | Я об'їздив Сицилію вздовж і впоперек. | r
+faccia_a_faccia | faccia a faccia | - | віч-на-віч | Parliamone faccia a faccia. | Поговорімо віч-на-віч. | cia
+testa_a_testa | testa a testa | - | ніздря в ніздрю | È un testa a testa fino alla fine. | Вони йдуть ніздря в ніздрю до кінця. | -
+
+## road_trip2 | Подорож автом | B2 | 17
+bollino_autostradale | il bollino autostradale | i bollini autostradali | віньєтка | In Svizzera serve il bollino autostradale. | У Швейцарії потрібна віньєтка. | doppie
+navigatore_satellitare | il navigatore satellitare | i navigatori satellitari | навігатор GPS | Il navigatore satellitare ci ha portati nel lago. | Навігатор завів нас в озеро. | doppie
+viaggio_in_macchina | il viaggio in macchina | i viaggi in macchina | автоподорож | Il viaggio in macchina è lungo. | Подорож автом довга. | ch
+strada_panoramica | la strada panoramica | le strade panoramiche | панорамна дорога | Prendiamo la strada panoramica. | Поїдьмо панорамною дорогою. | r
+sosta_per_il_rifornimento | la sosta per il rifornimento | le soste per il rifornimento | зупинка на заправку | Facciamo una sosta per il rifornimento. | Зупинімося заправитися. | -
+autogrill | l'autogrill | gli autogrill | придорожній ресторан і магазин | All'autogrill compro il panino. | В автогрилі я купую бутерброд. | doppie
+tappa_del_viaggio | la tappa del viaggio | le tappe del viaggio | етап подорожі | È la prima tappa del viaggio. | Це перший етап подорожі. | cia
+
+## car_trouble | Проблеми з авто | B2 | 17
+guasto_al_motore | il guasto al motore | i guasti al motore | поломка двигуна | È un guasto al motore. | Це поломка двигуна. | gu
+carro_attrezzi | il carro attrezzi | i carri attrezzi | евакуатор | Aspettiamo il carro attrezzi. | Ми чекаємо на евакуатор. | z
+cambio_gomme | il cambio gomme | - | заміна шин | A novembre faccio il cambio gomme. | У листопаді я міняю шини. | doppie
+cavi_della_batteria | i cavi della batteria | - | дроти для прикурювання | Hai i cavi della batteria? | У тебе є дроти для прикурювання? | doppie
+autofficina | l'autofficina | le autofficine | автомайстерня | L'autofficina è chiusa ad agosto. | Автомайстерня в серпні зачинена. | doppie
+gomma_a_terra | la gomma a terra | le gomme a terra | пробите колесо | Abbiamo una gomma a terra. | У нас пробите колесо. | doppie
+spia_rossa | la spia rossa | le spie rosse | червона контрольна лампа | Si è accesa la spia rossa. | Засвітилася червона лампа. | accento_i
+
+## cycling | Велоспорт | B2 | 17
+casco_da_bici | il casco da bici | i caschi da bici | велошолом | Metti il casco da bici! | Надягни велошолом! | ci
+bici_da_carico | la bici da carico | le bici da carico | вантажний велосипед | La bici da carico porta tre bambini. | Вантажний велосипед везе трьох дітей. | ci
+cambio_della_bici | il cambio della bici | i cambi della bici | перемикач передач | Il cambio della bici è bloccato. | Перемикач передач заклинило. | doppie
+bici_elettrica | la bici elettrica | le bici elettriche | електровелосипед | Con la bici elettrica supero tutti. | На електровелосипеді я всіх обганяю. | doppie
+giro_in_bici | il giro in bici | i giri in bici | велопрогулянка | Facciamo un giro in bici? | Проїдьмося на велосипедах? | ci
+camera_d_aria | la camera d'aria | le camere d'aria | велокамера | Devo cambiare la camera d'aria. | Мені треба поміняти камеру. | r
+corsia_per_biciclette | la corsia per biciclette | le corsie per biciclette | велосмуга | Non parcheggiare sulla corsia per biciclette! | Не паркуйся на велосмузі! | accento_i
+
+## fashion_industry | Індустрія моди | B2 | 17
+industria_della_moda | l'industria della moda | - | модна індустрія | L'industria della moda corre veloce. | Модна індустрія швидко рухається. | doppie
+collezione_autunnale | la collezione autunnale | le collezioni autunnali | осіння колекція | La collezione autunnale è pronta. | Осіння колекція готова. | z
+passerella | la passerella | le passerelle | подіум | È caduta sulla passerella. | Вона впала на подіумі. | doppie
+modella | la modella | le modelle | модель, манекенниця | La modella mangia una carbonara. | Модель їсть карбонару. | doppie
+sfilata_di_moda | la sfilata di moda | le sfilate di moda | показ мод | La sfilata di moda è a Milano. | Показ мод у Мілані. | -
+tendenza | la tendenza | le tendenze | тренд | È l'ultima tendenza. | Це останній тренд. | z
+fabbrica_tessile | la fabbrica tessile | le fabbriche tessili | текстильна фабрика | La fabbrica tessile assume. | Текстильна фабрика набирає людей. | doppie
+
+## dress_codes | Дрес-код | B2 | 17
+codice_di_abbigliamento | il codice di abbigliamento | i codici di abbigliamento | дрес-код | Il codice di abbigliamento vieta le ciabatte. | Дрес-код забороняє капці. | gli
+da_festa | da festa | - | святковий (одяг) | È un vestito da festa. | Це святкова сукня. | -
+elegante_ma_comodo | elegante ma comodo | - | смарт-кежуал | Vestiti in modo elegante ma comodo. | Вдягнися елегантно, але зручно. | -
+abito_da_sera | l'abito da sera | gli abiti da sera | вечірня сукня | Ho affittato un abito da sera. | Я взяла напрокат вечірню сукню. | art_l
+farfallino | il farfallino | i farfallini | краватка-метелик | Il farfallino mi stringe. | Метелик мені тисне. | doppie
+disinvolto | disinvolto | - | невимушений | Ha un look disinvolto. | У нього невимушений вигляд. | s_z
+completo_da_lavoro | il completo da lavoro | i completi da lavoro | діловий костюм | Porta il completo da lavoro. | Він носить діловий костюм. | -
+
+## medical_tests | Медичні обстеження | B2 | 17
+prelievo_di_sangue | il prelievo di sangue | i prelievi di sangue | забір крові | Al prelievo di sangue svengo sempre. | Під час забору крові я завжди непритомнію. | gu
+analisi_del_sangue | le analisi del sangue | - | аналіз крові | Le analisi del sangue sono perfette. | Аналізи крові чудові. | gu
+risonanza_magnetica | la risonanza magnetica | le risonanze magnetiche | МРТ | Domani faccio la risonanza magnetica. | Завтра в мене МРТ. | gn
+referto | il referto | i referti | висновок обстеження | Il referto è pronto. | Висновок готовий. | -
+biopsia | la biopsia | le biopsie | біопсія | La biopsia non fa male. | Біопсія не болить. | accento_i
+elettrocardiogramma | l'elettrocardiogramma | gli elettrocardiogrammi | ЕКГ | L'elettrocardiogramma è normale. | ЕКГ нормальна. | doppie
+a_digiuno | a digiuno | - | натщесерце | Venga a digiuno. | Приходьте натщесерце. | cia
+
+## sales_events | Виставки і продажі | B2 | 17
+fiera | la fiera | le fiere | виставка, ярмарок | La fiera è a Bologna. | Виставка в Болоньї. | -
+stand | lo stand | gli stand | виставковий стенд | Il nostro stand offre caffè gratis. | На нашому стенді безкоштовна кава. | art_lo
+espositore | l'espositore | gli espositori | учасник виставки | Ogni espositore ha un badge. | Кожен учасник має бейдж. | s_z
+incontro_con_il_cliente | l'incontro con il cliente | gli incontri con il cliente | зустріч з клієнтом | Ho un incontro con il cliente. | У мене зустріч з клієнтом. | art_l
+chiamata_a_freddo | la chiamata a freddo | le chiamate a freddo | холодний дзвінок | Odio la chiamata a freddo. | Я ненавиджу холодні дзвінки. | ch
+concludere_un_affare | concludere un affare | - | укласти угоду | Siamo pronti a concludere un affare. | Ми готові укласти угоду. | doppie
+buono_d_ordine | il buono d'ordine | i buoni d'ordine | бланк замовлення | Firmi il buono d'ordine. | Підпишіть бланк замовлення. | -
+
+## virtual_reality | Віртуальна реальність | B2 | 17
+realta_virtuale | la realtà virtuale | - | віртуальна реальність | Nella realtà virtuale so volare. | У віртуальній реальності я вмію літати. | accento
+visore | il visore | i visori | VR-окуляри | Con il visore ho rotto la lampada. | У VR-окулярах я розбив лампу. | s_z
+realta_aumentata | la realtà aumentata | - | доповнена реальність | L'app usa la realtà aumentata. | Застосунок використовує доповнену реальність. | accento
+avatar | l'avatar | gli avatar | аватар | Il mio avatar è più magro. | Мій аватар стрункіший. | stress3
+mondo_virtuale | il mondo virtuale | i mondi virtuali | віртуальний світ | È un mondo virtuale enorme. | Це величезний віртуальний світ. | r
+coinvolgente | coinvolgente | - | захопливий, з ефектом занурення | Il gioco è molto coinvolgente. | Гра дуже захоплива. | gi
+nausea | la nausea | le nausee | нудота, заколисування | Il visore mi dà la nausea. | Від VR-окулярів мене нудить. | stress3
+
+## it_gpu | Залізо для ШІ | B2 | 17
+potenza_di_calcolo | la potenza di calcolo | - | обчислювальна потужність | Serve più potenza di calcolo. | Потрібно більше обчислювальної потужності. | z
+calcolare_in_parallelo | calcolare in parallelo | - | рахувати паралельно | La scheda può calcolare in parallelo. | Карта може рахувати паралельно. | doppie
+raffreddamento | il raffreddamento | i raffreddamenti | охолодження | Il raffreddamento è rumoroso. | Охолодження шумне. | doppie
+tensore | il tensore | i tensori | тензор | Il tensore ha tre dimensioni. | Тензор має три виміри. | r
+memoria_video | la memoria video | - | відеопам'ять | La memoria video è piena. | Відеопам'ять повна. | -
+gruppo_di_server | il gruppo di server | i gruppi di server | обчислювальний кластер | Il gruppo di server lavora giorno e notte. | Кластер працює вдень і вночі. | doppie
+consumare_corrente | consumare corrente | - | споживати струм | Continua a consumare corrente. | Він далі споживає струм. | doppie
+
+## ai_edge | ШІ на пристрої | B2 | 17
+dispositivo_locale | il dispositivo locale | i dispositivi locali | локальний пристрій | Gira su un dispositivo locale. | Це працює на локальному пристрої. | s_z
+eseguire_in_locale | eseguire in locale | - | запускати локально | Puoi eseguire in locale il modello. | Можеш запустити модель локально. | gu
+microcontrollore | il microcontrollore | i microcontrollori | мікроконтролер | Il microcontrollore costa due euro. | Мікроконтролер коштує два євро. | doppie
+consumo_di_corrente | il consumo di corrente | - | споживання струму | Il consumo di corrente è minimo. | Споживання струму мінімальне. | doppie
+modello_leggero | il modello leggero | i modelli leggeri | мала модель | Sul telefono basta un modello leggero. | На телефоні досить малої моделі. | doppie
+restare_sul_dispositivo | restare sul dispositivo | - | залишатися на пристрої | I dati devono restare sul dispositivo. | Дані мають лишатися на пристрої. | s_z
+dimensioni_del_modello | le dimensioni del modello | - | розмір моделі | Riduci le dimensioni del modello. | Зменш розмір моделі. | doppie
+
+## docs_diagrams | Діаграми | B2 | 17
+diagramma_di_flusso | il diagramma di flusso | i diagrammi di flusso | блок-схема | Disegna un diagramma di flusso. | Намалюй блок-схему. | doppie
+diagramma_di_sequenza | il diagramma di sequenza | i diagrammi di sequenza | діаграма послідовності | Il diagramma di sequenza è utile. | Діаграма послідовності корисна. | qu
+diagramma_delle_classi | il diagramma delle classi | i diagrammi delle classi | діаграма класів | Il diagramma delle classi è vecchio. | Діаграма класів застаріла. | doppie
+freccia | la freccia | le frecce | стрілка; поворотник | Segui la freccia. | Іди за стрілкою. | cia
+riquadro | il riquadro | i riquadri | прямокутник, рамка | Scrivi il nome nel riquadro. | Напиши назву в прямокутнику. | qu
+disegno_dell_architettura | il disegno dell'architettura | i disegni dell'architettura | креслення архітектури | Ecco il disegno dell'architettura. | Ось креслення архітектури. | gn
+scritta | la scritta | le scritte | напис, підпис | La scritta è illeggibile. | Напис нечитабельний. | doppie
+
+## docs_help | Довідковий центр | B2 | 17
+pagina_di_aiuto | la pagina di aiuto | le pagine di aiuto | сторінка довідки | Apri la pagina di aiuto. | Відкрий сторінку довідки. | gi
+risposte_pronte | le risposte pronte | - | готові відповіді | Leggi le risposte pronte. | Прочитай готові відповіді. | -
+funzione_di_ricerca | la funzione di ricerca | le funzioni di ricerca | пошук (функція) | Usa la funzione di ricerca. | Скористайся пошуком. | z
+consiglio_utile | il consiglio utile | i consigli utili | корисна порада | Ecco un consiglio utile. | Ось корисна порада. | gli
+articolo_della_guida | l'articolo della guida | gli articoli della guida | стаття довідки | L'articolo della guida è breve. | Стаття довідки коротка. | gu
+guida_contestuale | la guida contestuale | - | контекстна довідка | La guida contestuale appare da sola. | Контекстна довідка з'являється сама. | gu
+modulo_di_contatto | il modulo di contatto | i moduli di contatto | форма звернення | Compila il modulo di contatto. | Заповни форму звернення. | doppie
