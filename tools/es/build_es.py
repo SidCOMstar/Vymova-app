@@ -1,0 +1,269 @@
+"""Збирає lib/src/es/*.dart (слова, букви, речення й діалоги Vymova ES)
+з tools/es/content/*.txt.
+
+Запуск:  python3 tools/es/build_es.py
+"""
+from __future__ import annotations
+
+import re
+import sys
+import unicodedata
+from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).parent))
+from es_ipa import ipa_word  # noqa: E402
+
+ROOT = Path(__file__).resolve().parents[2]
+CONTENT = Path(__file__).parent / 'content'
+OUT = ROOT / 'lib' / 'src' / 'es'
+HEADER = ('// ЗГЕНЕРОВАНО tools/es/build_es.py з tools/es/content/{} — не редагуй вручну.\n'
+          '// ignore_for_file: lines_longer_than_80_chars\n')
+
+TIPS = {
+    'vowels': 'Голосних лише п\'ять: a, e, i, o, u. Вони завжди чіткі, навіть без наголосу: o не стає «а», e не стає «и».',
+    'acc': 'Значок ´ показує, на який склад падає наголос. Сам звук не змінюється.',
+    'stress_l': 'Слово кінчається на приголосну (не n і не s), тож наголос на останньому складі.',
+    'inf': 'Початкова форма дієслова кінчається на -ar, -er або -ir, і наголос завжди на цьому закінченні.',
+    'refl': '-se на кінці — як українське «-ся». Воно змінюється: me levanto — я встаю, te levantas — ти встаєш.',
+    'b': 'b між голосними м\'яке: губи майже торкаються, але не змикаються. На початку слова — звичайне «б».',
+    'v': 'v читається так само, як b: на початку слова «б». Звука «в» в іспанській нема.',
+    'c_k': 'c перед a, o, u читається як «к».',
+    'c_th': 'c перед e та i читається як англійське th у think: кінчик язика між зубами. Не «с» і не «ц».',
+    'cc': 'cc тут — два звуки: «к» і th між зубами: di-rec-ción.',
+    'sc': 'sc перед i та e: спершу «с», одразу за ним th між зубами: pis-ci-na.',
+    'cion': '-ción — як «сьйон», але з th замість «с». Наголос на «о». Такі слова жіночого роду.',
+    'z': 'z завжди читається як th у think: кінчик язика між зубами. Це не українське «з».',
+    'ch': 'ch читається як «ч».',
+    'd': 'd між голосними м\'яке, як th в англійському this. На початку слова — звичайне «д».',
+    'd_fin': 'd у кінці слова дуже слабке, його ледь чути. Слова на -dad жіночого роду.',
+    'g': 'g перед a, o, u і приголосними — «ґ», а між голосними м\'якше. Це не «г».',
+    'ge': 'g перед e та i читається як сильне «х».',
+    'gente': 'g перед e — сильне «х». Слово gente стоїть в однині: hay mucha gente.',
+    'gu': 'gue і gui: u не читається, лише «ґ»: juguete — «хуґете».',
+    'gua': 'gua читається «ґуа», одним складом.',
+    'cua': 'cua читається «куа», одним складом.',
+    'sua': 'ua — один склад: «суа-ве».',
+    'h': 'h на початку слова ніколи не читається: hola — «ола».',
+    'h_mid': 'h усередині слова теж мовчить: голосні просто йдуть одна за одною.',
+    'j': 'j читається як сильне «х», твердіше за українське.',
+    'reloj': 'j у кінці слова — слабке «х». Наголос на останньому складі: re-loj.',
+    'jersey': 'Слово з англійської, але читається по-іспанськи: «херсей», наголос на останньому складі.',
+    'hamster': 'Виняток: h у цьому слові читається, як «х».',
+    'pizza': 'pizza читається як в італійській, з «ц»: «піца». Іспанського th тут нема.',
+    'll': 'll читається майже як «й»: calle — «кайє».',
+    'tortilla': 'll — як «й». В Іспанії tortilla — це омлет із картоплею, а в Мексиці — коржик.',
+    'apellido': 'Не плутай: el nombre — ім\'я, el apellido — прізвище. В іспанців зазвичай два прізвища.',
+    'y': 'y перед голосною — як «й», часто твердіше, ближче до «дь».',
+    'enye': 'ñ — м\'яке «нь»: niño — «ніньйо».',
+    'qu': 'qu читається просто як «к», u не звучить: queso — «кесо».',
+    'rr': 'rr — довге розкотисте «р»: perro (собака), а pero з одним r означає «але».',
+    'r_ini': 'r на початку слова розкотисте, так само як rr.',
+    'r': 'Одне r усередині чи в кінці слова — один легкий удар язика.',
+    'nr': 'r після n розкотисте, як rr: son-risa.',
+    'caro': 'Одне r — один легкий удар. Порівняй: caro — дорогий, carro — візок.',
+    's': 's завжди «с». Між голосними не стає «з»: casa — «каса».',
+    'x': 'x читається як «кс».',
+    'ue': 'ue — один склад: puerta — «пуер-та», перше «у» дуже коротке.',
+    'ie': 'ie — один склад: tienda — «тьєн-да».',
+    'ee': 'Дві сильні голосні поруч (a, e, o) — це два окремі склади: le-er, le-ón.',
+    'io': 'Значок над í розділяє голосні на два склади: frí-o, tí-a.',
+    'pais': 'Значок над í розділяє голосні: pa-ís, два склади, наголос на другому.',
+    'dia': 'día чоловічого роду, хоч і кінчається на -a: el día, los días.',
+    'dias': 'Buenos días кажуть до обіду, потім buenas tardes, а пізно ввечері buenas noches.',
+    'mano': 'mano жіночого роду, хоч і кінчається на -o: la mano, las manos.',
+    'foto': 'foto і moto жіночого роду, бо це скорочення від fotografía і motocicleta: la foto, la moto.',
+    'idioma': 'Чоловічого роду, хоч і кінчається на -a: el idioma, los idiomas.',
+    'el_agua': 'agua жіночого роду, але в однині має артикль el, бо починається з наголошеного a: el agua fría, las aguas.',
+    'el_hambre': 'hambre жіночого роду, але в однині має el, бо починається з наголошеного a: mucha hambre.',
+    'el_aula': 'aula жіночого роду, але в однині має el, бо починається з наголошеного a: las aulas.',
+    'policia': 'el policía — поліцейський, la policía — поліція (або жінка-поліцейська).',
+    'bueno': 'Перед чоловічим іменником bueno скорочується: un buen libro. Про смачну їжу кажуть está bueno.',
+    'malo': 'Перед чоловічим іменником malo скорочується: un mal día.',
+    'primero': 'Перед чоловічим іменником primero і tercero гублять -o: el primer día, el tercer piso.',
+    'planta': 'Перший поверх в Іспанії — planta baja, тож primera planta — це наш другий.',
+    'uno': 'Перед чоловічим іменником uno стає un, перед жіночим — una: un gato, una casa.',
+    'dieci': 'dieci- це «десять і»: 16–19 пишуться одним словом, наголос на другій частині.',
+    'veinti': '21–29 пишуться одним словом: veintiuno, veintidós.',
+    'ytres': 'Від 31 числа пишуться окремо, через y: treinta y uno, cuarenta y dos.',
+    'sesenta': 'Не сплутай: sesenta — 60, setenta — 70.',
+    'cien': 'Рівно сто — cien, а 101 і далі — ciento uno, ciento dos.',
+    'cientos': 'Сотні змінюються за родом: doscientos euros, doscientas personas.',
+    'mil': 'Перед mil не ставимо un: mil euros. Дві тисячі — dos mil.',
+    'euro': 'eu читається «еу», одним складом: «еу-ро».',
+    'te': 'té зі значком — чай, а te без значка — «тебе, тобі».',
+    'si': 'sí зі значком — «так», а si без значка — «якщо».',
+    'no': 'no означає і «ні», і «не»: No, no trabajo — Ні, я не працюю.',
+    'hace': 'Про погоду кажуть hace: hace sol, hace calor, hace frío.',
+    'tengo': 'Іспанською «мають» голод, спрагу, холод і страх: tengo hambre, tengo sed, tengo frío, tengo miedo.',
+    'ser': 'ser — хто ти і який узагалі (soy médico), estar — де ти і в якому стані зараз (estoy en casa, estoy contento).',
+    'gustar': 'Дослівно «мені подобається»: me gusta el café, а в множині me gustan los gatos.',
+    'conocer': 'conocer — знати людину чи місце, saber — знати факт або вміти щось робити.',
+    'tomar': 'tomar un café — випити кави, tomar el autobús — сісти на автобус.',
+    'acc_q': 'У питальних словах завжди є значок ´. На початку питання ставиться перевернутий знак ¿.',
+    'porque': 'por qué (окремо, зі значком) — «чому», porque (разом) — «бо».',
+    'days': 'Дні тижня пишуться з малої літери. el lunes — у понеділок, los lunes — щопонеділка.',
+    'meses': 'Місяці пишуться з малої літери і без артикля: en enero.',
+    'comida': 'Обід в Іспанії пізній, о 14–15 годині, а вечеря близько 21-ї.',
+    'tarde': 'La tarde триває від обіду до темряви: las siete de la tarde — сьома вечора.',
+    'la_manana': 'la mañana — ранок, а mañana без артикля — «завтра». mañana por la mañana — завтра вранці.',
+    'media': 'Половину додають до години, що минула: las ocho y media — пів на дев\'яту.',
+    'hora': 'Відповідь: es la una (перша), але son las dos, son las tres.',
+    'largo': 'Обережно: largo означає «довгий», а не «широкий».',
+    'rosa': 'rosa і naranja як кольори за родом не змінюються: el bolso rosa, la falda rosa.',
+    'ordenador': 'Так кажуть в Іспанії. У Латинській Америці комп\'ютер — computadora.',
+    'internet': 'internet зазвичай вживають без артикля. Наголос на останньому складі: inter-net.',
+    'ito': '-ito, -ita роблять слово зменшеним: gato — gatito, casa — casita.',
+    'uvas': 'Іспанська традиція: опівночі на Новий рік з\'їдають 12 виноградин, по одній на кожен удар годинника.',
+    'aburrido': 'ser aburrido — бути нудним, а estar aburrido — нудьгувати.',
+}
+
+
+def cname(key: str) -> str:
+    a, *rest = key.split('_')
+    return '_' + a + ''.join(x.capitalize() for x in rest)
+
+
+def dart_str(s: str) -> str:
+    return "'" + s.replace('\\', '\\\\').replace("'", "\\'") + "'"
+
+
+def file_key(word: str) -> str:
+    """Як fileKey у lib/src/edition.dart."""
+    w = word.lower().replace('ñ', 'ny').replace('ü', 'ue')
+    w = ''.join(c for c in unicodedata.normalize('NFD', w) if not unicodedata.combining(c))
+    return re.sub('[^a-z0-9]', '_', w)
+
+
+def bare(es: str) -> str:
+    return re.sub('^(el |la |los |las )', '', es)
+
+
+def rows(pattern: str):
+    """(файл, № рядка, рядок) без порожніх і коментарів."""
+    for f in sorted(CONTENT.glob(pattern)):
+        for n, line in enumerate(f.read_text(encoding='utf-8').splitlines(), 1):
+            line = line.strip()
+            if line and not line.startswith('# '):
+                yield f, n, line
+
+
+def word_args(form: str) -> tuple[str | None, dict[str, str]]:
+    """Розбирає колонку «форма»: (id, іменовані параметри Word)."""
+    wid, named = None, {}
+    if form == '-':
+        return wid, named
+    for part in (x.strip() for x in form.split(';')):
+        if part.startswith('id='):
+            wid = part[3:]
+        elif part.startswith('+'):
+            named['feminine'] = part[1:]
+        elif part in ('m', 'f'):
+            named['gender'] = part
+        else:
+            raise ValueError(f'незрозуміла форма «{part}»')
+    return wid, named
+
+
+def build_words():
+    groups, seen, used = [], set(), set()
+    for f, n, line in rows('words_*.txt'):
+        if line.startswith('## '):
+            gid, title, level, part = [x.strip() for x in line[3:].split('|')]
+            groups.append((gid, title, level, int(part), []))
+            continue
+        cols = [x.strip() for x in line.split('|')]
+        if len(cols) != 6:
+            sys.exit(f'{f.name}:{n}: треба 6 колонок, є {len(cols)}')
+        es, form, uk, sent, sent_uk, tip = cols
+        if tip != '-' and tip not in TIPS:
+            sys.exit(f'{f.name}:{n}: невідома підказка {tip}')
+        wid, named = word_args(form)
+        wid = wid or file_key(bare(es))
+        if wid in seen:
+            sys.exit(f'{f.name}:{n}: повтор id {wid}')
+        seen.add(wid)
+        args = [wid, es, ipa_word(es), uk, sent, sent_uk]
+        out = [dart_str(a) for a in args]
+        if tip != '-':
+            used.add(tip)
+            out.append(f'tip: {cname(tip)}')
+        out += [f'{k}: {dart_str(v)}' for k, v in named.items()]
+        groups[-1][4].append('    Word(' + ', '.join(out) + '),')
+    lines = [HEADER.format('words_*.txt') + "import '../words.dart';", '']
+    lines += [f'const {cname(t)} = {dart_str(TIPS[t])};' for t in sorted(used)]
+    lines += ['', 'const esGroups = <WordGroup>[']
+    for gid, title, level, part, words in groups:
+        extra = (f', level: {dart_str(level)}' if level != '0' else '') + (f', part: {part}' if part != 1 else '')
+        lines += [f'  WordGroup({dart_str(gid)}, {dart_str(title)}{extra}, [', *words, '  ]),']
+    lines.append('];')
+    write('es_words.dart', lines, f'{len(groups)} груп, {len(seen)} слів')
+
+
+def build_letters():
+    lines = [HEADER.format('letters.txt') + "import '../letters.dart';", '', 'const esLetters = <Letter>[']
+    count = 0
+    for f, n, line in rows('letters.txt'):
+        if line.startswith('## '):
+            ch, name = [x.strip() for x in line[3:].split('|')]
+            if count:
+                lines.append('  ]),')
+            count += 1
+            lines.append(f"  Letter({dart_str(ch)}, {dart_str('/' + name + '/')}, [")
+            continue
+        cols = [x.strip() for x in line.split('|')]
+        if len(cols) != 3:
+            sys.exit(f'{f.name}:{n}: треба 3 колонки')
+        sound, rule, words = cols
+        ws = ', '.join(f'LetterWord({dart_str(w)}, {dart_str(ipa_word(w))})'
+                       for w in (x.strip() for x in words.split(',')))
+        lines.append(f'    LetterSound({dart_str(sound)}, {dart_str(rule)}, [{ws}]),')
+    lines += ['  ]),', '];']
+    write('es_letters.dart', lines, f'{count} букв')
+
+
+def build_phrases():
+    talks = []
+    for f, n, line in rows('phrases_*.txt'):
+        if line.startswith('##'):
+            cols = [x.strip() for x in line[2:].split('|')]
+            if len(cols) != 6 or cols[4] not in ('S', 'D'):
+                sys.exit(f'{f.name}:{n}: поганий заголовок')
+            talks.append(dict(id=cols[0], title=cols[1], about=cols[2], part=int(cols[3]), dialogue=cols[4] == 'D',
+                              groups=[g.strip() for g in cols[5].split(',')],
+                              level=f.stem.split('_')[1].upper(), lines=[]))
+            continue
+        es, uk = [x.strip() for x in line[1:].split('|')]
+        partner = line[0] == 'P'
+        if line[0] not in 'P-' or (partner and not talks[-1]['dialogue']):
+            sys.exit(f'{f.name}:{n}: поганий рядок')
+        talks[-1]['lines'].append((es, uk, partner))
+    if len({t['id'] for t in talks}) != len(talks):
+        sys.exit('Повтор id у фразах')
+    lines = [HEADER.format('phrases_*.txt') + "import '../phrases.dart';", '']
+    for name, dialogue in (('esSentenceSets', False), ('esDialogues', True)):
+        lines.append(f'const {name} = <Talk>[')
+        for t in talks:
+            if t['dialogue'] != dialogue:
+                continue
+            gs = ', '.join(dart_str(g) for g in t['groups'])
+            lines.append(f"  Talk({dart_str(t['id'])}, {dart_str(t['title'])}, {dart_str(t['about'])},"
+                         f" level: '{t['level']}', part: {t['part']}, groups: [{gs}],"
+                         + (' isDialogue: true,' if dialogue else '') + ' [')
+            for i, (es, uk, partner) in enumerate(t['lines'], 1):
+                lines.append(f"    Say({dart_str(t['id'] + str(i))}, {dart_str(es)}, {dart_str(uk)}"
+                             + (', partner: true' if partner else '') + '),')
+            lines.append('  ]),')
+        lines += ['];', '']
+    write('es_phrases.dart', lines, f"{len(talks)} наборів і діалогів, {sum(len(t['lines']) for t in talks)} реплік")
+
+
+def write(name: str, lines: list[str], what: str):
+    OUT.mkdir(parents=True, exist_ok=True)
+    (OUT / name).write_text('\n'.join(lines).rstrip('\n') + '\n', encoding='utf-8')
+    print(f'lib/src/es/{name}: {what}')
+
+
+if __name__ == '__main__':
+    build_words()
+    build_letters()
+    build_phrases()

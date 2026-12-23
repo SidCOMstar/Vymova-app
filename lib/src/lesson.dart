@@ -590,7 +590,7 @@ class HeardLine extends StatelessWidget {
 }
 
 /// Колір роду іменника (Vymova DE): der — синій, die —
-/// червоний, das — зелений. У Vymova FR і IT: чоловічий — синій,
+/// червоний, das — зелений. У Vymova FR, ES і IT: чоловічий — синій,
 /// жіночий — червоний.
 /// Так рід запам'ятовується разом зі словом.
 Color? genderColor(Word w) => switch (w.gender) {
@@ -604,7 +604,7 @@ String? genderName(Word w) => switch (w.gender) {
   'm' =>
     isIt
         ? 'чоловічий рід'
-        : isFr
+        : isFr || isEs
         ? 'чоловічий рід (un)'
         : 'der — чоловічий рід',
   'f' =>
@@ -612,6 +612,8 @@ String? genderName(Word w) => switch (w.gender) {
         ? 'жіночий рід'
         : isFr
         ? 'жіночий рід (une)'
+        : isEs
+        ? 'жіночий рід (una)'
         : 'die — жіночий рід',
   'n' => 'das — середній рід',
   _ => null,

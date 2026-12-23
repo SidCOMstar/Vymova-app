@@ -8,6 +8,7 @@ library;
 import 'de/de_phrases.dart';
 import 'de/de_phrases_more.dart';
 import 'edition.dart';
+import 'es/es_phrases.dart';
 import 'fr/fr_phrases.dart';
 import 'it/it_phrases.dart';
 import 'us_english.dart';
@@ -65,6 +66,8 @@ List<Talk> get sentenceSets => isDe
     ? const [...deSentenceSets, ...deSentenceSetsMore]
     : isFr
     ? frSentenceSets
+    : isEs
+    ? esSentenceSets
     : isIt
     ? itSentenceSets
     : _enSentenceSets;
@@ -10798,6 +10801,8 @@ List<Talk> get dialogues => isDe
     ? const [...deDialogues, ...deDialoguesMore]
     : isFr
     ? frDialogues
+    : isEs
+    ? esDialogues
     : isIt
     ? itDialogues
     : _enDialogues;

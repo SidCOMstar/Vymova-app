@@ -32,6 +32,8 @@ class Backup {
       ? 'de'
       : isFr
       ? 'fr'
+      : isEs
+      ? 'es'
       : isIt
       ? 'it'
       : 'en';

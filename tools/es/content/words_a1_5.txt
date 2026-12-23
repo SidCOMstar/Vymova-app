@@ -1,0 +1,136 @@
+# A1 частина 5. Формат як у words_0_a1_1.txt.
+
+## meet | Знайомство | A1 | 5
+el nombre | - | ім'я | ¿Cuál es su nombre? | Як ваше ім'я? | b
+el apellido | - | прізвище | Mi apellido es Kovalenko. | Моє прізвище Коваленко. | apellido
+la edad | - | вік | ¿Qué edad tiene tu hijo? | Скільки років твоєму синові? | d_fin
+la dirección | - | адреса; напрямок | ¿Cuál es tu dirección? | Яка твоя адреса? | cc
+el número de teléfono | - | номер телефону | ¿Me da su número de teléfono? | Дасте мені свій номер телефону? | acc
+el país | - | країна | Ucrania es un país grande. | Україна — велика країна. | pais
+el idioma | - | мова | Hablo tres idiomas. | Я говорю трьома мовами. | idioma
+
+## opposites | Протилежності | A1 | 5
+abierto | +abierta | відчинений | El museo está abierto. | Музей відчинений. | ie
+cerrado | +cerrada | зачинений | El banco está cerrado. | Банк зачинений. | rr
+cerca | - | близько | La playa está muy cerca. | Пляж дуже близько. | c_th
+lejos | - | далеко | El aeropuerto está lejos. | Аеропорт далеко. | j
+temprano | - | рано | Me levanto temprano. | Я встаю рано. | r
+tarde | id=tarde_adv | пізно | Hoy llego tarde a casa. | Сьогодні я прийду додому пізно. | r
+limpio | +limpia | чистий | El baño está limpio. | Ванна кімната чиста. | -
+
+## face | Обличчя | A1 | 5
+el labio | - | губа | Tengo los labios secos. | У мене сухі губи. | b
+la barbilla | - | підборіддя | Tienes chocolate en la barbilla. | У тебе шоколад на підборідді. | ll
+la frente | - | лоб | Tiene la frente caliente. | У нього гарячий лоб. | r
+la mejilla | - | щока | La niña tiene las mejillas rojas. | У дівчинки червоні щоки. | j
+la barba | - | борода | Mi abuelo tiene una barba blanca. | У мого дідуся біла борода. | b
+el bigote | - | вуса | El gato tiene un bigote largo. | У кота довгі вуса. | g
+la sonrisa | - | усмішка | Tienes una sonrisa bonita. | У тебе гарна усмішка. | nr
+
+## drinks2 | Напої 2 | A1 | 5
+el chocolate caliente | - | гарячий шоколад | Un chocolate caliente con churros. | Гарячий шоколад із чуросами. | ch
+la limonada | - | лимонад | La limonada está muy fría. | Лимонад дуже холодний. | d
+el agua mineral | f | мінеральна вода | Un agua mineral sin gas. | Мінеральну воду без газу. | el_agua
+el zumo de manzana | - | яблучний сік | Mi hija bebe zumo de manzana. | Моя донька п'є яблучний сік. | z
+la nata | - | вершки | Fresas con nata, por favor. | Полуницю з вершками, будь ласка. | -
+el refresco | - | газований напій | ¿Quieres un refresco? | Хочеш газованки? | r_ini
+la bebida | - | напій | ¿Y de bebida? | А що питимете? | b
+
+## pets | Домашні улюбленці | A1 | 5
+el animal | - | тварина | ¿Cuál es tu animal favorito? | Яка твоя улюблена тварина? | stress_l
+el loro | - | папуга | El loro habla tres idiomas. | Папуга говорить трьома мовами. | r
+el hámster | - | хом'як | El hámster corre toda la noche. | Хом'як бігає всю ніч. | hamster
+la tortuga | - | черепаха | La tortuga tiene cien años. | Черепасі сто років. | g
+la jaula | - | клітка | La jaula está abierta. | Клітка відчинена. | j
+la cola | - | хвіст; черга | El perro mueve la cola. | Собака махає хвостом. | -
+la pata | - | лапа; ніжка | El gato me da la pata. | Кіт дає мені лапу. | -
+
+## toys | Іграшки й ігри | A1 | 5
+la muñeca | - | лялька; зап'ястя | La muñeca tiene un vestido rosa. | У ляльки рожева сукня. | enye
+el juguete | - | іграшка | El suelo está lleno de juguetes. | Підлога повна іграшок. | gu
+el peluche | - | плюшева іграшка | Mi hija duerme con un peluche. | Моя донька спить із плюшевою іграшкою. | ch
+el puzle | - | пазл | Este puzle tiene mil piezas. | У цьому пазлі тисяча деталей. | z
+la postal | - | листівка | Escribo una postal a mi abuela. | Я пишу бабусі листівку. | stress_l
+el dado | - | гральний кубик | Tira el dado, por favor. | Кинь кубик, будь ласка. | d
+el parque infantil | - | дитячий майданчик | El parque infantil es nuevo. | Дитячий майданчик новий. | qu
+
+## verbs9 | Дієслова 9 | A1 | 5
+pedir | - | замовляти; просити | ¿Quieren pedir algo? | Бажаєте щось замовити? | d
+costar | - | коштувати | Puede costar mucho dinero. | Це може коштувати багато грошей. | -
+alquilar | - | орендувати | Quiero alquilar un coche. | Я хочу орендувати машину. | qu
+cambiar | - | міняти | ¿Puedo cambiar mi billete? | Можна поміняти мій квиток? | b
+pasear | - | гуляти | Me gusta pasear con el perro. | Я люблю гуляти з собакою. | ee
+vender | - | продавати | Mi vecino quiere vender su coche. | Мій сусід хоче продати свою машину. | v
+poder | - | могти | Es bueno poder ayudar. | Добре, коли можеш допомогти. | d
+
+## chores | Справи вдома | A1 | 5
+ordenar | - | складати, наводити лад | Tengo que ordenar mi habitación. | Мені треба прибрати в кімнаті. | r
+fregar | - | мити (посуд, підлогу) | No me gusta fregar los platos. | Я не люблю мити посуд. | g
+planchar | - | прасувати | Voy a planchar la camisa. | Я попрасую сорочку. | ch
+la basura | - | сміття | ¿Puedes sacar la basura? | Можеш винести сміття? | s
+la aspiradora | - | пилосос | Al gato no le gusta la aspiradora. | Кіт не любить пилососа. | r
+la lavadora | - | пральна машина | La lavadora no funciona. | Пральна машина не працює. | v
+la limpieza | - | прибирання | El sábado es día de limpieza. | Субота — день прибирання. | z
+
+## clock | Котра година | A1 | 5
+y media | - | пів (на годиннику) | Son las ocho y media. | Пів на дев'яту. | media
+el cuarto | - | чверть | Son las dos y cuarto. | Чверть на третю. | cua
+qué hora es | - | котра година | Perdón, ¿qué hora es? | Вибачте, котра година? | hora
+el horario | - | розклад; години роботи | ¿Cuál es el horario del museo? | Які години роботи музею? | h
+el mediodía | - | полудень | Comemos al mediodía. | Ми обідаємо опівдні. | io
+la medianoche | - | північ (час) | El tren llega a medianoche. | Потяг прибуває опівночі. | ch
+a tiempo | - | вчасно | El autobús llega a tiempo. | Автобус приходить вчасно. | ie
+
+## sky | Небо | A1 | 5
+el cielo | - | небо | El cielo está gris hoy. | Сьогодні небо сіре. | c_th
+la luna | - | місяць (на небі) | La luna está muy grande. | Місяць дуже великий. | -
+la estrella | - | зірка | Veo una estrella. | Я бачу зірку. | ll
+la nube | - | хмара | Hay una nube negra. | Там чорна хмара. | b
+la tormenta | - | гроза, буря | El perro tiene miedo de la tormenta. | Собака боїться грози. | r
+la niebla | - | туман | Hay mucha niebla en la carretera. | На дорозі густий туман. | ie
+el arcoíris | - | веселка | ¡Mira, un arcoíris! | Дивись, веселка! | acc
+
+## transport3 | Транспорт 3 | A1 | 5
+la moto | - | мотоцикл | Mi tía va en moto. | Моя тітка їздить на мотоциклі. | foto
+el camión | - | вантажівка | El camión es muy largo. | Вантажівка дуже довга. | acc
+el andén | - | платформа | El andén tres está allí. | Третя платформа там. | acc
+la salida | - | вихід; відправлення | ¿Dónde está la salida? | Де вихід? | d
+la llegada | - | прибуття | La llegada es a las nueve. | Прибуття о дев'ятій. | ll
+el retraso | - | запізнення | El tren tiene un retraso de una hora. | Потяг запізнюється на годину. | r_ini
+bajar | - | виходити; спускатися | Tenemos que bajar aquí. | Нам треба вийти тут. | j
+
+## food4 | Обід і вечеря | A1 | 5
+el pollo | - | курка (м'ясо) | Pollo con patatas, por favor. | Курку з картоплею, будь ласка. | ll
+la pizza | - | піца | La pizza está fría. | Піца холодна. | pizza
+las patatas fritas | - | картопля фрі, чипси | El pato roba patatas fritas. | Качка краде картоплю фрі. | r
+la salsa | - | соус | Sin salsa, por favor. | Без соусу, будь ласка. | s
+el postre | - | десерт | ¿Qué hay de postre? | Що на десерт? | r
+la tortilla | - | іспанський омлет | La tortilla lleva huevos y patatas. | В омлеті яйця й картопля. | tortilla
+el jamón | - | хамон, шинка | Un bocadillo de jamón, por favor. | Бутерброд із хамоном, будь ласка. | j
+
+## house5 | Речі вдома | A1 | 5
+la toalla | - | рушник | La toalla está mojada. | Рушник мокрий. | ll
+el jabón | - | мило | No hay jabón en el baño. | У ванній немає мила. | j
+la almohada | - | подушка | Necesito otra almohada. | Мені потрібна ще одна подушка. | h_mid
+la manta | - | ковдра | El gato está debajo de la manta. | Кіт під ковдрою. | -
+el cepillo de dientes | - | зубна щітка | Compro un cepillo de dientes. | Я купую зубну щітку. | c_th
+la televisión | - | телевізор, телебачення | La televisión está en el salón. | Телевізор у вітальні. | v
+el despertador | - | будильник | El despertador suena a las seis. | Будильник дзвонить о шостій. | stress_l
+
+## feelings5 | Настрій | A1 | 5
+divertido | +divertida | веселий, кумедний | Tu tío es muy divertido. | Твій дядько дуже кумедний. | v
+enfadado | +enfadada | злий, розгніваний | El vecino está enfadado. | Сусід сердитий. | d
+tranquilo | +tranquila | спокійний | Es un pueblo tranquilo. | Це спокійне село. | qu
+nervioso | +nerviosa | знервований | El alumno está nervioso. | Учень нервує. | v
+satisfecho | +satisfecha | задоволений | El cliente está satisfecho. | Клієнт задоволений. | ch
+aburrido | +aburrida | нудний | Este libro es aburrido. | Ця книжка нудна. | aburrido
+el miedo | - | страх | El león tiene miedo del ratón. | Лев боїться миші. | tengo
+
+## places3 | Місця в місті | A1 | 5
+la oficina de turismo | - | туристичний центр | La oficina de turismo está en la plaza. | Туристичний центр на площі. | c_th
+la biblioteca | - | бібліотека | Estudio en la biblioteca. | Я вчуся в бібліотеці. | b
+la recepción | - | рецепція | La llave está en la recepción. | Ключ на рецепції. | cion
+la gasolinera | - | заправка | Hay una gasolinera cerca. | Поруч є заправка. | s
+el aparcamiento | - | парковка | El aparcamiento es gratis. | Парковка безкоштовна. | ie
+el centro | - | центр (міста) | Vivo en el centro. | Я живу в центрі. | c_th
+la consulta | - | лікарський кабінет | La consulta abre a las nueve. | Лікарський кабінет відчиняється о дев'ятій. | -

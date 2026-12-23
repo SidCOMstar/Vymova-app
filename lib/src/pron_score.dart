@@ -6,6 +6,7 @@
 library;
 
 import 'edition.dart';
+import 'es/es_sound.dart';
 import 'fr/fr_sound.dart';
 import 'it/it_sound.dart';
 
@@ -35,11 +36,13 @@ class PronResult {
       : PronVerdict.bad;
 }
 
-/// Vymova FR і IT порівнюють звуки, а не літери.
-const _bySound = isFr || isIt;
+/// Vymova FR, ES і IT порівнюють звуки, а не літери.
+const _bySound = isFr || isEs || isIt;
 
 List<String> splitWords(String text) => isFr
     ? frWords(text)
+    : isEs
+    ? esWords(text)
     : isIt
     ? itWords(text)
     : _splitLatin(text);
@@ -109,11 +112,17 @@ bool _usualTail(String target, String tail) {
   return isDe && target.length == 4 && const {'e', 'en', 'n'}.contains(t);
 }
 
-/// Слова або (Vymova FR і IT) їхні звукові ключі: mère і mer звучать однаково.
+/// Слова або (Vymova FR, ES і IT) їхні звукові ключі: mère і mer, vaca і baca
+/// звучать однаково.
 List<String> _soundWords(String text) => _bySound
-    ? [for (final w in splitWords(text)) isIt ? itSound(w) : frSound(w)]
-          .where((k) => k.isNotEmpty)
-          .toList()
+    ? [
+        for (final w in splitWords(text))
+          isEs
+              ? esSound(w)
+              : isIt
+              ? itSound(w)
+              : frSound(w),
+      ].where((k) => k.isNotEmpty).toList()
     : splitWords(text);
 
 /// Оцінка: наскільки почуте [heard] схоже на очікуване [target].

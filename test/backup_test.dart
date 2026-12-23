@@ -100,6 +100,8 @@ void main() {
           ? 'de'
           : isFr
           ? 'fr'
+          : isEs
+          ? 'es'
           : isIt
           ? 'it'
           : 'en',
@@ -146,6 +148,8 @@ void main() {
           ? 'de'
           : isFr
           ? 'fr'
+          : isEs
+          ? 'es'
           : isIt
           ? 'it'
           : 'en',

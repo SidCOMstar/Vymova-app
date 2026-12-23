@@ -1,0 +1,145 @@
+# A1 частина 4. Формат як у words_0_a1_1.txt.
+
+## kitchen2 | Посуд 2 | A1 | 4
+la sartén | - | сковорідка | La sartén está muy caliente. | Сковорідка дуже гаряча. | acc
+el microondas | - | мікрохвильовка | La sopa está en el microondas. | Суп у мікрохвильовці. | -
+el horno | - | духовка | La pizza está en el horno. | Піца в духовці. | h
+el cuenco | - | миска | Un cuenco de sopa, por favor. | Миску супу, будь ласка. | ue
+la tetera | - | чайник | La tetera es de mi abuela. | Чайник бабусин. | r
+el fregadero | - | мийка | Los platos están en el fregadero. | Тарілки в мийці. | d
+la caja | - | коробка; каса | El gato duerme en una caja. | Кіт спить у коробці. | j
+
+## treats | Солодощі й напої | A1 | 4
+el chocolate | - | шоколад | El chocolate es mi desayuno. | Шоколад — мій сніданок. | ch
+el helado | - | морозиво | Quiero un helado de fresa. | Я хочу полуничне морозиво. | h
+la galleta | - | печиво | La galleta está rica. | Печиво смачне. | ll
+el caramelo | - | цукерка, льодяник | El niño quiere un caramelo. | Дитина хоче цукерку. | r
+la miel | - | мед | Al oso le gusta la miel. | Ведмідь любить мед. | ie
+la cerveza | - | пиво | Una cerveza fría, por favor. | Холодне пиво, будь ласка. | z
+el vino | - | вино | Este vino es de La Rioja. | Це вино з Ріохи. | v
+
+## vegetables | Овочі | A1 | 4
+la zanahoria | - | морква | Al conejo le gusta la zanahoria. | Кролик любить моркву. | h_mid
+la col | - | капуста | Hago una sopa de col. | Я варю суп із капусти. | -
+el pimiento | - | болгарський перець | El pimiento rojo es dulce. | Червоний перець солодкий. | ie
+la ensalada | - | салат | Una ensalada verde, por favor. | Зелений салат, будь ласка. | d
+el ajo | - | часник | La sopa lleva mucho ajo. | У супі багато часнику. | j
+la judía | - | квасоля | No me gustan las judías verdes. | Я не люблю зелену квасолю. | io
+el champiñón | - | печериця, гриб | Pizza con champiñones, por favor. | Піцу з грибами, будь ласка. | enye
+
+## fruit2 | Фрукти 2 | A1 | 4
+la fresa | - | полуниця | La tarta es de fresa. | Торт полуничний. | s
+la cereza | - | вишня, черешня | Las cerezas son caras en enero. | У січні черешні дорогі. | z
+el limón | - | лимон | Un té con limón. | Чай із лимоном. | acc
+la uva | - | виноград (ягода) | En Nochevieja comemos doce uvas. | На Новий рік ми їмо дванадцять виноградин. | uvas
+la ciruela | - | слива | Esta ciruela está dulce. | Ця слива солодка. | c_th
+el melón | - | диня | Comemos melón con jamón. | Ми їмо диню з хамоном. | acc
+la fruta | - | фрукти | Como fruta todos los días. | Я щодня їм фрукти. | r
+
+## body3 | Тіло 3 | A1 | 4
+la cara | - | обличчя | Me lavo la cara. | Я вмиваю обличчя. | r
+la garganta | - | горло | Me duele la garganta. | У мене болить горло. | g
+el hombro | - | плече | El loro está en mi hombro. | Папуга на моєму плечі. | h
+la rodilla | - | коліно | Me duele la rodilla. | У мене болить коліно. | r_ini
+el corazón | - | серце | Tienes un corazón grande. | У тебе велике серце. | z
+la sangre | - | кров | Es un análisis de sangre. | Це аналіз крові. | g
+la piel | - | шкіра | El bebé tiene la piel suave. | У немовляти ніжна шкіра. | ie
+
+## clothes4 | Одяг 4 | A1 | 4
+la blusa | - | блузка | La blusa es de seda. | Блузка шовкова. | s
+el traje | - | костюм | El mono lleva un traje. | Мавпа носить костюм. | j
+el cinturón | - | пасок | Necesito un cinturón. | Мені потрібен пасок. | c_th
+el sombrero | - | капелюх | El sombrero del pato es verde. | Капелюх качки зелений. | b
+la mochila | - | рюкзак | Mi mochila pesa mucho. | Мій рюкзак важкий. | ch
+el reloj | - | годинник | Mi reloj no funciona. | Мій годинник не працює. | reloj
+el impermeable | - | дощовик | Llueve, coge el impermeable. | Дощить, візьми дощовик. | b
+
+## sport3 | Спорт 3 | A1 | 4
+el deporte | - | спорт | ¿Haces deporte? | Ти займаєшся спортом? | r
+el balón | - | м'яч | El perro tiene el balón. | М'яч у собаки. | acc
+el equipo | - | команда | Mi equipo juega hoy. | Моя команда грає сьогодні. | qu
+la piscina | - | басейн | La piscina abre a las siete. | Басейн відчиняється о сьомій. | sc
+el gimnasio | - | спортзал | Voy al gimnasio los martes. | Щовівторка я ходжу в спортзал. | ge
+el tenis | - | теніс | Mi abuelo juega al tenis. | Мій дідусь грає в теніс. | -
+ganar | - | вигравати; заробляти | ¡Queremos ganar! | Ми хочемо виграти! | g
+
+## jobs3 | Професії 3 | A1 | 4
+el policía | - | поліцейський | El policía ayuda a la abuela. | Поліцейський допомагає бабусі. | policia
+el camarero | - | офіціант | El camarero trae la cuenta. | Офіціант приносить рахунок. | r
+el peluquero | - | перукар | El peluquero no tiene pelo. | У перукаря немає волосся. | qu
+el panadero | - | пекар | El panadero trabaja de noche. | Пекар працює вночі. | d
+la enfermera | - | медсестра | La enfermera es muy amable. | Медсестра дуже люб'язна. | r
+el ingeniero | - | інженер | Mi padre es ingeniero. | Мій тато інженер. | ge
+el estudiante | - | студент | El estudiante vive con su tía. | Студент живе з тіткою. | d
+
+## state | Самопочуття | A1 | 4
+el hambre | f | голод | Tengo mucha hambre. | Я дуже голодний. | el_hambre
+la sed | - | спрага | Tengo sed. | Я хочу пити. | tengo
+el sueño | - | сон, сонливість | El bebé tiene sueño. | Немовля хоче спати. | tengo
+tengo calor | - | мені жарко | Tengo calor, abre la ventana. | Мені жарко, відчини вікно. | tengo
+tengo frío | - | мені холодно | Tengo frío, cierra la puerta. | Мені холодно, зачини двері. | tengo
+feliz | - | щасливий | Soy muy feliz aquí. | Я дуже щаслива тут. | z
+triste | - | сумний | El payaso está triste. | Клоун сумний. | r
+
+## verbs6 | Рухи | A1 | 4
+sentarse | - | сідати | El perro quiere sentarse aquí. | Собака хоче сісти тут. | refl
+caminar | - | іти пішки | Me gusta caminar por la playa. | Я люблю ходити пляжем. | r
+saltar | - | стрибати | El gato puede saltar muy alto. | Кіт може стрибати дуже високо. | -
+caerse | - | падати | El vaso va a caerse. | Склянка зараз упаде. | refl
+volar | - | літати | El pingüino no sabe volar. | Пінгвін не вміє літати. | v
+llevar | - | нести; носити | ¿Puedes llevar mi maleta? | Можеш понести мою валізу? | ll
+traer | - | приносити | ¿Puede traer la cuenta? | Можете принести рахунок? | ee
+
+## verbs7 | Дієслова 7 | A1 | 4
+conocer | - | знати (когось); знайомитися | Quiero conocer a tu familia. | Я хочу познайомитися з твоєю сім'єю. | conocer
+saber | - | знати (щось); уміти | Quiero saber la verdad. | Я хочу знати правду. | conocer
+pensar | - | думати | Tengo que pensar un poco. | Мені треба трохи подумати. | s
+creer | - | вірити; вважати | No lo puedo creer. | Не можу в це повірити. | ee
+decir | - | казати | ¿Qué quieres decir? | Що ти хочеш сказати? | c_th
+mostrar | - | показувати | ¿Me puede mostrar el piso? | Можете показати мені квартиру? | r
+explicar | - | пояснювати | ¿Puede explicar esta palabra? | Можете пояснити це слово? | x
+
+## verbs8 | Дієслова 8 | A1 | 4
+quedarse | - | залишатися | El gato prefiere quedarse en casa. | Кіт воліє лишитися вдома. | qu
+visitar | - | відвідувати | Queremos visitar el museo. | Ми хочемо відвідати музей. | v
+llamar | - | телефонувати; кликати | Tengo que llamar al médico. | Мені треба зателефонувати лікарю. | ll
+enviar | - | надсилати | Quiero enviar esta carta. | Я хочу надіслати цього листа. | v
+olvidar | - | забувати | No quiero olvidar tu nombre. | Я не хочу забути твоє ім'я. | v
+empezar | - | починати | Vamos a empezar la clase. | Починаємо урок. | z
+necesitar | - | потребувати | Vas a necesitar un abrigo. | Тобі знадобиться пальто. | c_th
+
+## house4 | Дім 4 | A1 | 4
+la escalera | - | сходи; драбина | La escalera es muy alta. | Сходи дуже високі. | r
+el tejado | - | дах | Hay un gato en el tejado. | На даху кіт. | j
+la pared | - | стіна | La pared es blanca. | Стіна біла. | d_fin
+el suelo | - | підлога | El suelo está limpio. | Підлога чиста. | ue
+el balcón | - | балкон | Desayuno en el balcón. | Я снідаю на балконі. | acc
+el sótano | - | підвал | Las bicicletas están en el sótano. | Велосипеди в підвалі. | acc
+el alquiler | - | орендна плата | El alquiler es muy caro. | Оренда дуже дорога. | qu
+
+## places2 | Місця 2 | A1 | 4
+el restaurante | - | ресторан | El restaurante abre a la una. | Ресторан відчиняється о першій. | r_ini
+el cine | - | кінотеатр | Esta noche vamos al cine. | Сьогодні ввечері ми йдемо в кіно. | c_th
+el museo | - | музей | El museo es gratis los domingos. | У неділю музей безкоштовний. | vowels
+la panadería | - | пекарня | La panadería abre a las seis. | Пекарня відчиняється о шостій. | io
+el aeropuerto | - | аеропорт | Vamos al aeropuerto en taxi. | Ми їдемо в аеропорт на таксі. | ee
+la policía | id=la_policia | поліція | ¡Llama a la policía! | Телефонуй у поліцію! | policia
+la guardería | - | дитячий садок, ясла | Mi hijo va a la guardería. | Мій син ходить у садок. | gua
+
+## school3 | Клас | A1 | 4
+la pizarra | - | дошка | El profesor escribe en la pizarra. | Учитель пише на дошці. | z
+el aula | f | аудиторія, клас | El aula es grande. | Аудиторія велика. | el_aula
+el descanso | - | перерва, відпочинок | El descanso es a las once. | Перерва об одинадцятій. | -
+el examen | - | іспит | Mañana tengo un examen. | Завтра в мене іспит. | x
+el error | - | помилка | Hay un error en esta página. | На цій сторінці помилка. | rr
+la página | - | сторінка | Abrid el libro en la página diez. | Відкрийте книжку на десятій сторінці. | ge
+el papel | - | папір | Necesito papel y un bolígrafo. | Мені потрібні папір і ручка. | stress_l
+
+## family3 | Сім'я 3 | A1 | 4
+los abuelos | - | дідусь і бабуся | Mis abuelos bailan tango. | Мої дідусь і бабуся танцюють танго. | b
+el tío | - | дядько | Mi tío tiene un barco. | Мій дядько має човен. | io
+la tía | - | тітка | Mi tía vive en Barcelona. | Моя тітка живе в Барселоні. | io
+el primo | - | двоюрідний брат | Mi primo es camarero. | Мій двоюрідний брат офіціант. | r
+el nieto | - | онук | Su nieto tiene dos años. | Її онукові два роки. | ie
+el gatito | - | кошеня | El gatito duerme en mi zapato. | Кошеня спить у моєму черевику. | ito
+casado | +casada | одружений | Mi hermano está casado. | Мій брат одружений. | d

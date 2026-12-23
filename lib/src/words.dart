@@ -9,6 +9,8 @@ library;
 import 'de/de_levels.dart';
 import 'de/de_words.dart';
 import 'edition.dart';
+import 'es/es_levels.dart';
+import 'es/es_words.dart';
 import 'fr/fr_levels.dart';
 import 'fr/fr_words.dart';
 import 'it/it_levels.dart';
@@ -37,18 +39,26 @@ class Word {
   /// особлива: «les yeux».
   final String? plural;
 
-  /// Жіночий рід прикметника (Vymova FR): «grande».
+  /// Жіночий рід прикметника (Vymova FR і ES): «grande», «roja».
   final String? feminine;
 
-  /// Рід, коли артикль його не показує (Vymova FR і IT): l'eau, l'acqua.
+  /// Рід, коли артикль його не показує: l'eau, les gens (Vymova FR),
+  /// el agua (Vymova ES), l'acqua (Vymova IT).
   final String? _gender;
 
-  /// Рід іменника за артиклем (Vymova DE, FR і IT): 'm', 'f', 'n' або null.
+  /// Рід іменника за артиклем (Vymova DE, FR, ES і IT): 'm', 'f', 'n' або null.
   String? get gender => isFr
       ? _gender ??
             (_en.startsWith('le ')
                 ? 'm'
                 : _en.startsWith('la ')
+                ? 'f'
+                : null)
+      : isEs
+      ? _gender ??
+            (_en.startsWith(RegExp('(el|los) '))
+                ? 'm'
+                : _en.startsWith(RegExp('las? '))
                 ? 'f'
                 : null)
       : isIt
@@ -135,6 +145,8 @@ List<Level> get levels => isDe
     ? deLevels
     : isFr
     ? frLevels
+    : isEs
+    ? esLevels
     : isIt
     ? itLevels
     : _enLevels;
@@ -558,6 +570,8 @@ List<WordGroup> get groups => isDe
     ? deGroups
     : isFr
     ? frGroups
+    : isEs
+    ? esGroups
     : isIt
     ? itGroups
     : _enGroups;

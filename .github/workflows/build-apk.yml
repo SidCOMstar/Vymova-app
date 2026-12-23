@@ -11,9 +11,9 @@ on:
         type: boolean
         default: false
       editions:
-        description: 'Які видання збирати (через пробіл): uk usa de fr it'
+        description: 'Які видання збирати (через пробіл): uk usa de fr es it'
         type: string
-        default: 'uk usa de fr it'
+        default: 'uk usa de fr es it'
 
 permissions:
   contents: write
@@ -41,7 +41,7 @@ jobs:
           BASE: ${{ github.event.pull_request.base.sha || github.event.before }}
         run: |
           if [ "$EVENT" = workflow_dispatch ]; then
-            ed="${INPUT_EDITIONS:-uk usa de fr it}"
+            ed="${INPUT_EDITIONS:-uk usa de fr es it}"
           else
             if [ -n "$BASE" ] && [ "$BASE" != 0000000000000000000000000000000000000000 ]; then
               git fetch -q --depth=1 origin "$BASE" || true
@@ -74,6 +74,7 @@ jobs:
               usa) flutter test --dart-define=VYMOVA_USA=true ;;
               de) flutter test --dart-define=VYMOVA_DE=true ;;
               fr) flutter test --dart-define=VYMOVA_FR=true ;;
+              es) flutter test --dart-define=VYMOVA_ES=true ;;
               it) flutter test --dart-define=VYMOVA_IT=true ;;
               *) flutter test ;;
             esac
@@ -109,7 +110,7 @@ jobs:
           else
             gh release create "$tag" "${files[@]}" --prerelease \
               --target "$GITHUB_SHA" --title "Vymova $v (тест)" \
-              --notes "Тестова збірка $v для перевірки на телефоні: vymova-$v.apk — британська, vymova-usa-$v.apk — американська, vymova-de-$v.apk — німецька (Vymova DE), vymova-fr-$v.apk — французька (Vymova FR), vymova-it-$v.apk — італійська (Vymova IT). Збираються лише видання, які змінилися."
+              --notes "Тестова збірка $v для перевірки на телефоні: vymova-$v.apk — британська, vymova-usa-$v.apk — американська, vymova-de-$v.apk — німецька (Vymova DE), vymova-fr-$v.apk — французька (Vymova FR), vymova-es-$v.apk — іспанська (Vymova ES), vymova-it-$v.apk — італійська (Vymova IT). Збираються лише видання, які змінилися."
           fi
       - name: Build signed .aab for Google Play
         if: github.event_name == 'workflow_dispatch' && inputs.aab
@@ -163,8 +164,14 @@ jobs:
           # Тестові релізи: лишаємо 10 найновіших, решту видаляємо разом із тегами.
           gh api "repos/${{ github.repository }}/releases?per_page=100" \
             --jq '[.[] | select(.tag_name | startswith("test-"))] | sort_by(.created_at) | reverse | .[10:] | .[].tag_name' |
-          while read -r tag; do gh release delete "$tag" --yes --cleanup-tag; done
+          while read -r tag; do
+            # Паралельна збірка могла вже видалити цей реліз: тоді все гаразд.
+            gh release delete "$tag" --yes --cleanup-tag || ! gh release view "$tag" >/dev/null 2>&1
+          done
           # Старі артефакти repeat-apk: теж лишаємо 10 найновіших.
           gh api "repos/${{ github.repository }}/actions/artifacts?per_page=100" \
             --jq '[.artifacts[] | select(.expired | not)] | sort_by(.created_at) | reverse | .[10:] | .[].id' |
-          while read -r id; do gh api -X DELETE "repos/${{ github.repository }}/actions/artifacts/$id"; done
+          while read -r id; do
+            url="repos/${{ github.repository }}/actions/artifacts/$id"
+            gh api -X DELETE "$url" || ! gh api "$url" >/dev/null 2>&1
+          done

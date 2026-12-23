@@ -30,32 +30,44 @@ void main() {
     }
   });
 
-  test('drill uses every pair once', () {
-    final c = soundContrasts.first;
-    final items = buildDrill(c, Random(1));
-    expect(items.length, c.pairs.length);
-    for (final p in c.pairs) {
-      expect(
-        items.where((i) => {i.word, i.other}.containsAll([p.a, p.b])).length,
-        1,
-      );
-    }
-  }, skip: isFr || isIt ? 'у Vymova FR і IT тренажера ще нема' : null);
+  test(
+    'drill uses every pair once',
+    () {
+      final c = soundContrasts.first;
+      final items = buildDrill(c, Random(1));
+      expect(items.length, c.pairs.length);
+      for (final p in c.pairs) {
+        expect(
+          items.where((i) => {i.word, i.other}.containsAll([p.a, p.b])).length,
+          1,
+        );
+      }
+    },
+    skip: isFr || isEs || isIt
+        ? 'у Vymova FR, ES і IT тренажера ще нема'
+        : null,
+  );
 
-  test('classifyPair', () {
-    expect(classifyPair('ship', 'ship', 'sheep'), PairHeard.target);
-    expect(classifyPair('SHEEP', 'ship', 'sheep'), PairHeard.other);
-    expect(classifyPair('the ship', 'ship', 'sheep'), PairHeard.target);
-    expect(classifyPair('ships', 'ship', 'sheep'), PairHeard.target);
-    expect(classifyPair('', 'ship', 'sheep'), PairHeard.unclear);
-    expect(classifyPair('hello', 'ship', 'sheep'), PairHeard.unclear);
-    expect(classifyPair('vests', 'west', 'vest'), PairHeard.other);
-    expect(const PairResult('ship', PairHeard.target).score, 100);
-    expect(const PairResult('', PairHeard.target, withHint: true).score, 70);
-    expect(const PairResult('sheep', PairHeard.other).score, 0);
-    // Німецька: ß і ss звучать однаково, регістр не важливий.
-    expect(classifyPair('Reißen.', 'reißen', 'reisen'), PairHeard.target);
-    expect(classifyPair('reissen', 'reißen', 'reisen'), PairHeard.target);
-    expect(classifyPair('Schön', 'schon', 'schön'), PairHeard.other);
-  }, skip: isFr || isIt ? 'у Vymova FR і IT тренажера ще нема' : null);
+  test(
+    'classifyPair',
+    () {
+      expect(classifyPair('ship', 'ship', 'sheep'), PairHeard.target);
+      expect(classifyPair('SHEEP', 'ship', 'sheep'), PairHeard.other);
+      expect(classifyPair('the ship', 'ship', 'sheep'), PairHeard.target);
+      expect(classifyPair('ships', 'ship', 'sheep'), PairHeard.target);
+      expect(classifyPair('', 'ship', 'sheep'), PairHeard.unclear);
+      expect(classifyPair('hello', 'ship', 'sheep'), PairHeard.unclear);
+      expect(classifyPair('vests', 'west', 'vest'), PairHeard.other);
+      expect(const PairResult('ship', PairHeard.target).score, 100);
+      expect(const PairResult('', PairHeard.target, withHint: true).score, 70);
+      expect(const PairResult('sheep', PairHeard.other).score, 0);
+      // Німецька: ß і ss звучать однаково, регістр не важливий.
+      expect(classifyPair('Reißen.', 'reißen', 'reisen'), PairHeard.target);
+      expect(classifyPair('reissen', 'reißen', 'reisen'), PairHeard.target);
+      expect(classifyPair('Schön', 'schon', 'schön'), PairHeard.other);
+    },
+    skip: isFr || isEs || isIt
+        ? 'у Vymova FR, ES і IT тренажера ще нема'
+        : null,
+  );
 }

@@ -17,6 +17,8 @@ import 'pron_score.dart';
 /// підказки (hotwords) вона не підтримує, тож там лише перший прохід.
 /// У Vymova FR — французька Kroko (~68 МБ) в assets/asr_fr: потокова
 /// модель (OnlineRecognizer), теж без підказок.
+/// У Vymova ES — іспанська NeMo FastConformer (~136 МБ) в assets/asr_es,
+/// працює так само, як німецька.
 ///
 /// У Vymova IT — багатомовна NeMo FastConformer (~138 МБ) в assets/asr_it,
 /// теж без підказок. Вона може відповісти кирилицею (див. it_sound.dart).
@@ -27,6 +29,9 @@ import 'pron_score.dart';
 ///
 /// Усе працює на телефоні, без інтернету. Запис нікуди не передається.
 class PronunciationChecker {
+  /// Моделі NVIDIA NeMo: інший тип, без підказок.
+  static const _isNemo = isDe || isEs || isIt;
+
   static const _suffix = isFr ? '.onnx' : '.int8.onnx';
   static const _files = [
     'encoder$_suffix',
@@ -39,12 +44,11 @@ class PronunciationChecker {
       ? 'assets/asr_de'
       : isFr
       ? 'assets/asr_fr'
+      : isEs
+      ? 'assets/asr_es'
       : isIt
       ? 'assets/asr_it'
       : 'assets/asr';
-
-  /// Моделі NeMo: інший тип і без підказок.
-  static const _isNemo = isDe || isIt;
 
   so.OfflineRecognizer? _recognizer;
 
@@ -202,14 +206,14 @@ class PronunciationChecker {
     String target,
     String other,
   ) async {
-    // У Vymova FR і IT тренажера звуків ще нема.
-    if (isFr || isIt || !await warmUp()) return null;
+    // У Vymova FR, ES і IT тренажера звуків ще нема.
+    if (isFr || isEs || isIt || !await warmUp()) return null;
     final recognizer = _recognizer!;
     final address = recognizer.ptr.address;
     final config = recognizer.config;
-    // Німецька модель (NeMo) підказок не підтримує: лише звичайне розпізнавання.
-    final ht = isDe ? null : toHotword(target, _tokens);
-    final ho = isDe ? null : toHotword(other, _tokens);
+    // Моделі NeMo підказок не підтримують: лише звичайне розпізнавання.
+    final ht = _isNemo ? null : toHotword(target, _tokens);
+    final ho = _isNemo ? null : toHotword(other, _tokens);
     final hotwords = ht == null || ho == null ? null : '$ht/$ho';
     try {
       final (plain, hinted, info) = await Isolate.run(() {

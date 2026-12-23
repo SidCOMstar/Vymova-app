@@ -68,6 +68,21 @@ void main() {
     }
   }, skip: isFr ? null : 'лише Vymova FR');
 
+  test('Spanish: whole A1 in five parts', () {
+    expect(partsOfLevel('A1'), [1, 2, 3, 4, 5]);
+    expect(groupsOfLevel('0').length, 8);
+    expect(words.length, greaterThan(600));
+    for (final w in words) {
+      if (RegExp('^(el|la|los|las) ').hasMatch(w.en)) {
+        expect(w.gender, isNotNull, reason: w.id);
+      }
+    }
+    // el перед наголошеним a — це жіночий рід.
+    for (final id in ['agua', 'hambre', 'aula', 'agua_mineral']) {
+      expect(words.firstWhere((w) => w.id == id).gender, 'f', reason: id);
+    }
+  }, skip: isEs ? null : 'лише Vymova ES');
+
   test('Italian: whole A1 in five parts', () {
     expect(partsOfLevel('A1'), [1, 2, 3, 4, 5]);
     expect(groupsOfLevel('0').length, 8);
@@ -86,7 +101,9 @@ void main() {
       // У німецькій артикль не обов'язково стоїть у реченні: die Katze →
       // «Meine Katze…».
       final en = w.en.toLowerCase().replaceFirst(
-        RegExp("^(der |die |das |le |la |les |il |lo |i |gli |un |l'|se |s'(?!il))"),
+        RegExp(
+          "^(der |die |das |le |la |les |l'|il |lo |i |gli |un |se |s'(?!il)|el |los |las )",
+        ),
         '',
       );
       final stem = en.length > 3 ? en.substring(0, 3) : en;
