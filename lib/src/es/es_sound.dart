@@ -9,6 +9,9 @@ library;
 const _accents = {'á': 'a', 'é': 'e', 'í': 'i', 'ó': 'o', 'ú': 'u'};
 
 final _rules = <(RegExp, String)>[
+  // «Scáner», «Clackson»: так розпізнавач пише escáner і claxon.
+  (RegExp('^s(?=[ckpt])'), 'es'),
+  (RegExp('ck'), 'k'),
   (RegExp('ch'), 'C'),
   (RegExp('h'), ''),
   (RegExp('ll'), 'y'),
@@ -47,10 +50,17 @@ const _short = {
   'uds': 'ustedes',
 };
 
+/// Те саме, але скорочення видно лише з сусідніх слів: «El No.» — це
+/// el número, «La doctor guería» — la droguería.
+final _shortPhrases = <(RegExp, String)>[
+  (RegExp(r'\bel no\.'), 'el número '),
+  (RegExp(r'\bdoctor guer'), 'droguer'),
+];
+
 /// Слова іспанського тексту малими літерами; числа цифрами стають словами:
 /// розпізнавач може написати «8» замість «ocho».
-List<String> esWords(String text) => text
-    .toLowerCase()
+List<String> esWords(String text) => _shortPhrases
+    .fold(text.toLowerCase(), (t, p) => t.replaceAll(p.$1, p.$2))
     .replaceAllMapped(
       RegExp(r'\d{1,4}'),
       (m) => ' ${esNumber(int.parse(m[0]!))} ',

@@ -1,0 +1,145 @@
+# A2 частина 3.
+
+## events | Свята і події | A2 | 3
+la boda | - | весілля | La boda es en junio. | Весілля в червні. | d
+el aniversario | - | річниця | Hoy es nuestro aniversario. | Сьогодні наша річниця. | v
+la fiesta | - | свято, вечірка | La fiesta empieza a las nueve. | Вечірка починається о дев'ятій. | ie
+la vela | - | свічка | Hay diez velas en la tarta. | На торті десять свічок. | v
+los fuegos artificiales | - | феєрверк | Vemos los fuegos artificiales. | Ми дивимося феєрверк. | ue
+felicitar | - | вітати | Quiero felicitar a tu hermana. | Я хочу привітати твою сестру. | c_th
+la Semana Santa | - | Великдень, Страсний тиждень | En Semana Santa viajamos a Sevilla. | На Великдень ми їдемо до Севільї. | -
+
+## illness | У лікаря 2 | A2 | 3
+la tos | - | кашель | Tengo mucha tos. | У мене сильний кашель. | s
+los mocos | - | нежить | El niño tiene mocos. | У дитини нежить. | c_k
+estornudar | - | чхати | No paro de estornudar. | Я не перестаю чхати. | inf
+la venda | - | бинт, пов'язка | Necesito una venda para la mano. | Мені потрібен бинт для руки. | v
+la alergia | - | алергія | Tengo alergia a los gatos. | У мене алергія на котів. | ge
+la receta | - | рецепт | El médico me da una receta. | Лікар дає мені рецепт. | c_th
+la ambulancia | - | швидка допомога | Llama a una ambulancia. | Виклич швидку. | c_th
+
+## cooking | Готуємо їжу | A2 | 3
+freír | - | смажити | Voy a freír dos huevos. | Я посмажу два яйця. | io
+asar | - | запікати | Vamos a asar un pollo. | Ми запечемо курку. | inf
+cortar | - | різати | Tienes que cortar la cebolla. | Треба порізати цибулю. | inf
+mezclar | - | змішувати | Hay que mezclar la harina con el agua. | Треба змішати борошно з водою. | z
+echar | - | додавати, наливати | Ahora hay que echar la leche. | Тепер треба додати молоко. | ch
+hervir | - | кип'ятити, варити | Voy a hervir la pasta. | Я зварю макарони. | h
+el libro de cocina | - | кулінарна книга | Es un libro de cocina italiana. | Це книжка італійської кухні. | b
+
+## money2 | Гроші 2 | A2 | 3
+la moneda | - | монета | Tengo una moneda de un euro. | У мене є монета в один євро. | -
+la cartera | - | гаманець | He perdido la cartera. | Я загубив гаманець. | c_k
+el cajero automático | - | банкомат | ¿Hay un cajero automático por aquí? | Тут є банкомат? | j
+el efectivo | - | готівка | ¿Puedo pagar en efectivo? | Можна заплатити готівкою? | v
+el cambio | - | решта; обмін | Aquí tiene su cambio. | Ось ваша решта. | b
+ahorrar | - | заощаджувати | Quiero ahorrar para un coche. | Я хочу заощадити на машину. | h_mid
+gastar | - | витрачати | No quiero gastar mucho dinero. | Я не хочу витрачати багато грошей. | inf
+
+## jobs2 | Професії 2 | A2 | 3
+el fontanero | - | сантехнік | El fontanero viene a las tres. | Сантехнік прийде о третій. | r
+el electricista | - | електрик | Necesitamos un electricista. | Нам потрібен електрик. | c_th
+el piloto | - | пілот | El piloto habla con los pasajeros. | Пілот говорить із пасажирами. | -
+el bombero | - | пожежник | Mi tío es bombero. | Мій дядько пожежник. | b
+el mecánico | - | механік | El mecánico repara mi coche. | Механік ремонтує мою машину. | acc
+el abogado | - | адвокат | Hablo con mi abogado. | Я говорю зі своїм адвокатом. | b
+el albañil | - | муляр, будівельник | El albañil trabaja en el tejado. | Будівельник працює на даху. | enye
+
+## school2 | Навчання 2 | A2 | 3
+la asignatura | - | предмет (у школі) | ¿Cuál es tu asignatura favorita? | Який твій улюблений предмет? | g
+las matemáticas | - | математика | Las matemáticas son difíciles. | Математика складна. | acc
+la historia | - | історія | Me gusta la historia de España. | Мені подобається історія Іспанії. | h
+la geografía | - | географія | En geografía estudiamos los ríos. | На географії ми вивчаємо річки. | ge
+la nota | - | оцінка; нотатка | Tengo buenas notas. | У мене хороші оцінки. | -
+estudiar | - | вчити, навчатися | Tengo que estudiar para el examen. | Мені треба вчитися до іспиту. | inf
+de memoria | - | напам'ять | Aprendo el poema de memoria. | Я вчу вірш напам'ять. | r
+
+## countries | Країни | A2 | 3
+el extranjero | - | закордон; іноземець | Mi hermana vive en el extranjero. | Моя сестра живе за кордоном. | j
+España | f | Іспанія | Vivo en España. | Я живу в Іспанії. | enye
+la nacionalidad | - | громадянство | ¿Cuál es su nacionalidad? | Яке у вас громадянство? | d_fin
+la bandera | - | прапор | La bandera es azul y amarilla. | Прапор синьо-жовтий. | b
+la capital | - | столиця | Madrid es la capital de España. | Мадрид — столиця Іспанії. | stress_l
+el turista | - | турист | El turista hace fotos. | Турист фотографує. | r
+Ucrania | f | Україна | Soy de Ucrania. | Я з України. | -
+
+## past4 | Минулий час: учора 2 | A2 | 3
+fui | - | я пішов, їздив (ir); я був (ser) | Ayer fui al cine. | Учора я ходив у кіно. | fui
+hice | - | я зробив (hacer) | El domingo hice una tarta. | У неділю я зробив торт. | indef_irr
+tuve | - | я мав (tener) | Ayer tuve un examen. | Учора в мене був іспит. | indef_irr
+estuve | - | я був (де) (estar) | En mayo estuve en Kyiv. | У травні я був у Києві. | indef_irr
+vine | - | я прийшов (venir) | Vine a España en marzo. | Я приїхав до Іспанії в березні. | indef_irr
+dije | - | я сказав (decir) | No dije nada. | Я нічого не сказав. | indef_irr
+vi | - | я побачив (ver) | Ayer vi a tu hermano. | Учора я бачив твого брата. | indef_irr
+
+## time3 | Час 3 | A2 | 3
+esta noche | - | сьогодні ввечері | ¿Qué haces esta noche? | Що ти робиш сьогодні ввечері? | ch
+el día laborable | - | робочий день | Mañana es día laborable. | Завтра робочий день. | b
+el siglo | - | століття | Vivimos en el siglo veintiuno. | Ми живемо у двадцять першому столітті. | g
+el momento | - | момент, мить | Un momento, por favor. | Хвилинку, будь ласка. | -
+todavía | - | досі, ще | Todavía estoy en casa. | Я ще вдома. | io
+ya | - | вже | Ya son las diez. | Вже десята. | y
+anteayer | - | позавчора | Anteayer fue lunes. | Позавчора був понеділок. | y
+
+## sport2 | Спорт 2 | A2 | 3
+el partido | - | матч | El partido empieza a las siete. | Матч починається о сьомій. | r
+el gol | - | гол | ¡Qué gol tan bonito! | Який гарний гол! | g
+el entrenador | - | тренер | El entrenador está enfadado. | Тренер сердитий. | r
+el árbitro | - | суддя (у спорті) | El árbitro mira el reloj. | Суддя дивиться на годинник. | acc
+el campeón | - | чемпіон | Somos los campeones. | Ми чемпіони. | ee
+el estadio | - | стадіон | El estadio está lleno. | Стадіон повний. | d
+animar | - | підбадьорювати, вболівати | Vamos a animar a nuestro equipo. | Ми вболіватимемо за нашу команду. | inf
+
+## repairs | Ремонт удома | A2 | 3
+el cajón | - | шухляда | Las llaves están en el cajón. | Ключі в шухляді. | j
+la escalera de mano | - | драбина | Necesito una escalera de mano. | Мені потрібна драбина. | -
+el martillo | - | молоток | ¿Dónde está el martillo? | Де молоток? | ll
+la bombilla | - | лампочка | Hay que cambiar la bombilla. | Треба замінити лампочку. | ll
+el grifo | - | кран | El grifo no cierra bien. | Кран погано закривається. | g
+el lavabo | - | умивальник | El lavabo está sucio. | Умивальник брудний. | v
+reparar | - | лагодити | ¿Puedes reparar la bicicleta? | Можеш полагодити велосипед? | r_ini
+
+## nature2 | Природа 2 | A2 | 3
+el océano | - | океан | El océano es muy profundo. | Океан дуже глибокий. | c_th
+el desierto | - | пустеля | En el desierto hace mucho calor. | У пустелі дуже спекотно. | ie
+el valle | - | долина | El río pasa por el valle. | Річка тече долиною. | ll
+la cueva | - | печера | La cueva es oscura. | Печера темна. | ue
+la costa | - | узбережжя | Vivimos en la costa. | Ми живемо на узбережжі. | c_k
+la ola | - | хвиля | Las olas son muy altas. | Хвилі дуже високі. | -
+el terremoto | - | землетрус | Ayer hubo un terremoto. | Учора був землетрус. | rr
+
+## adverbs | Як саме? | A2 | 3
+con cuidado | - | обережно | Conduce con cuidado. | Їдь обережно. | -
+claramente | - | чітко | Hable claramente, por favor. | Говоріть чітко, будь ласка. | mente
+fácilmente | - | легко | Aprendo idiomas fácilmente. | Я легко вчу мови. | mente
+juntos | +juntas | разом | Vamos juntos al trabajo. | Ми йдемо на роботу разом. | j
+despacio | - | повільно | Más despacio, por favor. | Повільніше, будь ласка. | c_th
+enseguida | - | негайно, зараз же | Vuelvo enseguida. | Я зараз повернуся. | gu
+exactamente | - | точно, саме так | Son exactamente las cinco. | Рівно п'ята. | mente
+
+## it_apps | IT: програми | A2 | 3
+la notificación | - | сповіщення | Tengo una notificación nueva. | У мене нове сповіщення. | cion
+el acceso directo | - | ярлик | Hay un acceso directo en la pantalla. | На екрані є ярлик. | cc
+la captura de pantalla | - | знімок екрана | Haz una captura de pantalla. | Зроби знімок екрана. | ll
+bloquearse | - | зависати | El móvil se bloquea mucho. | Телефон часто зависає. | qu
+reiniciar | - | перезапустити | Tienes que reiniciar el ordenador. | Треба перезапустити комп'ютер. | r_ini
+la memoria | - | пам'ять | El móvil no tiene memoria. | У телефоні немає пам'яті. | r
+el archivo adjunto | - | вкладення | El archivo adjunto es grande. | Вкладення велике. | j
+
+## it_team | IT: робота в команді | A2 | 3
+la tarea | - | завдання | Esta tarea es urgente. | Це завдання термінове. | ee
+el grupo | - | група | Trabajamos en un grupo pequeño. | Ми працюємо в маленькій групі. | -
+valorar | - | оцінювати | Vamos a valorar tu trabajo. | Ми оцінимо твою роботу. | v
+el problema | - | проблема | No hay ningún problema. | Немає жодної проблеми. | idioma
+la presentación | - | презентація | Mi presentación es mañana. | Моя презентація завтра. | cion
+el plazo | - | термін, дедлайн | El plazo termina el viernes. | Термін закінчується в п'ятницю. | z
+probar | - | пробувати, тестувати | Tenemos que probar el programa. | Нам треба протестувати програму. | inf
+
+## ai_chat | ШІ: розмова з асистентом | A2 | 3
+la conversación | - | розмова | Es una conversación larga. | Це довга розмова. | cion
+reescribir | - | переписати | ¿Puedes reescribir el texto? | Можеш переписати текст? | ee
+la fuente | - | джерело; фонтан | ¿Cuál es la fuente de este dato? | Яке джерело цих даних? | ue
+el tono | - | тон | El tono es muy formal. | Тон дуже офіційний. | -
+el formato | - | формат | Me gusta este formato. | Мені подобається цей формат. | r
+la respuesta | - | відповідь | No sé la respuesta. | Я не знаю відповіді. | r_ini
+crear | - | створювати | El programa puede crear imágenes. | Програма може створювати зображення. | ee
