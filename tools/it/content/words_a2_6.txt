@@ -1,0 +1,145 @@
+# A2 частина 6. Формат як у words_0_a1_1.txt.
+
+## airport | В аеропорту 2 | A2 | 6
+check_in | il check-in | - | реєстрація на рейс | Ho già fatto il check-in. | Я вже зареєструвався на рейс. | -
+equipaggio | l'equipaggio | gli equipaggi | екіпаж | L'equipaggio saluta i passeggeri. | Екіпаж вітає пасажирів. | qu
+corridoio_posto | il posto corridoio | i posti corridoio | місце біля проходу | Preferisco il posto corridoio. | Я віддаю перевагу місцю біля проходу. | doppie
+finestrino | il finestrino | i finestrini | віконце (в літаку, потязі) | Vorrei un posto vicino al finestrino. | Я хотів би місце біля віконця. | -
+decollo | il decollo | i decolli | зліт | Durante il decollo chiudo gli occhi. | Під час зльоту я заплющую очі. | doppie
+atterraggio | l'atterraggio | gli atterraggi | посадка (літака) | Dopo l'atterraggio tutti applaudono. | Після посадки всі аплодують. | gi
+bagaglio_a_mano | il bagaglio a mano | i bagagli a mano | ручна поклажа | Ho solo un bagaglio a mano. | У мене лише ручна поклажа. | gli
+
+## teeth | У стоматолога | A2 | 6
+otturazione | l'otturazione | le otturazioni | пломба | Ho bisogno di un'otturazione. | Мені потрібна пломба. | z
+mal_di_denti | il mal di denti | - | зубний біль | Il coccodrillo ha mal di denti. | У крокодила болить зуб. | -
+apparecchio | l'apparecchio | gli apparecchi | брекети, прилад | Mia figlia porta l'apparecchio. | Моя донька носить брекети. | ch
+gengiva | la gengiva | le gengive | ясна | Mi fanno male le gengive. | У мене болять ясна. | gi
+filo_interdentale | il filo interdentale | - | зубна нитка | Uso il filo interdentale ogni sera. | Я щовечора користуюся зубною ниткою. | -
+antidolorifico | l'antidolorifico | gli antidolorifici | знеболювальне | Prendo un antidolorifico. | Я приймаю знеболювальне. | stress3
+puntura | la puntura | le punture | укол, укус (комахи) | La puntura non fa male. | Укол не болить. | r
+
+## books | Книги й бібліотека | A2 | 6
+bibliotecario | il bibliotecario | i bibliotecari | бібліотекар | Il bibliotecario dice «silenzio!». | Бібліотекар каже: «Тихо!» | r
+prestito | il prestito | i prestiti | позика, видача (книжок) | Prendo in prestito due libri. | Я беру дві книжки на час. | stress3
+romanzo | il romanzo | i romanzi | роман | È un romanzo d'amore. | Це любовний роман. | z_dz
+autore | l'autore | gli autori | автор | L'autore è di Napoli. | Автор із Неаполя. | r
+poesia | la poesia | le poesie | вірш, поезія | Ho scritto una poesia per te. | Я написав для тебе вірш. | accento_i
+capitolo | il capitolo | i capitoli | розділ | Leggo un capitolo ogni sera. | Щовечора я читаю один розділ. | stress3
+dizionario | il dizionario | i dizionari | словник | Cerco la parola nel dizionario. | Я шукаю слово в словнику. | z
+
+## hair | У перукарні | A2 | 6
+taglio | il taglio di capelli | i tagli di capelli | стрижка | Mi piace il tuo taglio di capelli. | Мені подобається твоя стрижка. | gli
+frangia | la frangia | le frange | чубчик | Vorrei la frangia. | Я хотіла б чубчик. | cia
+tingere | tingere | - | фарбувати (волосся) | Vuole tingere i capelli di blu. | Він хоче пофарбувати волосся в синій. | stress3
+spuntare | spuntare | - | підрівняти (кінчики) | Può spuntare solo un po'? | Можете лише трохи підрівняти? | -
+treccia | la treccia | le trecce | коса | La bambina ha una lunga treccia. | У дівчинки довга коса. | cia
+coda_di_cavallo | la coda di cavallo | le code di cavallo | хвостик (зачіска) | Porto sempre la coda di cavallo. | Я завжди ношу хвостик. | doppie
+asciugacapelli | l'asciugacapelli | gli asciugacapelli | фен | L'asciugacapelli fa troppo rumore. | Фен надто шумить. | sc
+
+## camping | Кемпінг | A2 | 6
+falo | il falò | i falò | вогнище | Cantiamo intorno al falò. | Ми співаємо біля вогнища. | accento
+torcia | la torcia | le torce | ліхтарик | Prendi la torcia, è buio. | Візьми ліхтарик, темно. | cia
+campeggio | il campeggio | i campeggi | кемпінг | Il campeggio è vicino al mare. | Кемпінг біля моря. | gi
+bussola | la bussola | le bussole | компас | La bussola indica il nord. | Компас показує північ. | stress3
+camper | il camper | i camper | будинок на колесах | Viaggiamo in camper. | Ми подорожуємо в будинку на колесах. | -
+sacco_a_pelo | il sacco a pelo | i sacchi a pelo | спальний мішок | C'è un riccio nel mio sacco a pelo! | У моєму спальному мішку їжак! | doppie
+ruscello | il ruscello | i ruscelli | струмок | L'acqua del ruscello è fredda. | Вода у струмку холодна. | sc
+
+## gifts | Подарунки | A2 | 6
+regalare | regalare | - | дарувати | Cosa posso regalare a mia madre? | Що можна подарувати мамі? | r
+incartare | incartare | - | загортати | Può incartare il libro? | Можете загорнути книжку? | r
+scartare | scartare | - | розгортати (подарунок) | I bambini vogliono scartare i regali. | Діти хочуть розгорнути подарунки. | r
+carta_da_regalo | la carta da regalo | - | подарунковий папір | Il gatto gioca con la carta da regalo. | Кіт грається подарунковим папером. | r
+fiocco | il fiocco | i fiocchi | бант; пластівець | Un pacco con un fiocco rosso. | Пакунок із червоним бантом. | doppie
+desiderio | il desiderio | i desideri | бажання | Esprimi un desiderio! | Загадай бажання! | r
+congratulazioni | congratulazioni! | - | вітаю! (з успіхом) | Congratulazioni per il nuovo lavoro! | Вітаю з новою роботою! | z
+
+## bedroom | Спальня | A2 | 6
+guardaroba | il guardaroba | i guardaroba | гардероб, шафа | Il guardaroba è pieno di vestiti. | Шафа повна одягу. | gu
+persiana | la persiana | le persiane | віконниця | Apri le persiane, è giorno! | Відчини віконниці, вже день! | r
+piumone | il piumone | i piumoni | пухова ковдра | Sotto il piumone fa caldo. | Під пуховою ковдрою тепло. | -
+pantofola | la pantofola | le pantofole | капець | Il cane ha rubato una pantofola. | Собака вкрав капець. | stress3
+comodino | il comodino | i comodini | приліжкова тумбочка | Il telefono è sul comodino. | Телефон на тумбочці. | -
+sgabello | lo sgabello | gli sgabelli | табурет | Mi siedo sullo sgabello. | Я сідаю на табурет. | art_lo
+materasso | il materasso | i materassi | матрац | Il materasso è troppo duro. | Матрац занадто твердий. | doppie
+
+## ing_adj | Цікавий чи нудний | A2 | 6
+avvincente | avvincente | - | захопливий | È un romanzo avvincente. | Це захопливий роман. | doppie
+faticoso | faticoso | - | виснажливий | Il viaggio è stato faticoso. | Поїздка була виснажлива. | -
+confuso | confuso | - | заплутаний, спантеличений | Sono un po' confuso. | Я трохи спантеличений. | s_z
+meraviglioso | meraviglioso | - | чудовий, дивовижний | Che posto meraviglioso! | Яке чудове місце! | gli
+fastidioso | fastidioso | - | що дратує, набридливий | Questo rumore è fastidioso. | Цей шум дратує. | -
+deludente | deludente | - | що розчаровує | Il finale è deludente. | Фінал розчаровує. | -
+disgustoso | disgustoso | - | гидкий | Pizza con l'ananas? Disgustoso! | Піца з ананасом? Гидота! | -
+
+## instruments | Музичні інструменти | A2 | 6
+pianoforte | il pianoforte | i pianoforti | піаніно | Il gatto cammina sul pianoforte. | Кіт ходить по піаніно. | r
+tamburo | il tamburo | i tamburi | барабан | Mio figlio vuole un tamburo. Aiuto! | Мій син хоче барабан. Рятуйте! | r
+violino | il violino | i violini | скрипка | Suona il violino da bambina. | Вона грає на скрипці з дитинства. | -
+tromba | la tromba | le trombe | труба (музична) | La tromba è molto rumorosa. | Труба дуже гучна. | r
+flauto | il flauto | i flauti | флейта | Suono il flauto a scuola. | Я граю на флейті в школі. | -
+orchestra | l'orchestra | le orchestre | оркестр | L'orchestra suona in piazza. | Оркестр грає на площі. | ch
+musicista | il musicista | i musicisti | музикант | Il musicista dorme fino a mezzogiorno. | Музикант спить до полудня. | s_z
+
+## car | Автомобіль | A2 | 6
+motore | il motore | i motori | двигун | Il motore non parte. | Двигун не заводиться. | r
+gomma | la gomma | le gomme | шина; гумка | Dobbiamo cambiare la gomma. | Треба замінити шину. | doppie
+bagagliaio | il bagagliaio | i bagagliai | багажник | Le valigie sono nel bagagliaio. | Валізи в багажнику. | gli
+clacson | il clacson | i clacson | клаксон | A Roma si suona spesso il clacson. | У Римі часто сигналять. | -
+volante | il volante | i volanti | кермо | Tieni le mani sul volante! | Тримай руки на кермі! | -
+parabrezza | il parabrezza | i parabrezza | лобове скло | C'è neve sul parabrezza. | На лобовому склі сніг. | r
+patente | la patente | le patenti | водійські права | Ho preso la patente! | Я отримав права! | -
+
+## subjects | Предмети й оцінки | A2 | 6
+biologia | la biologia | - | біологія | In biologia studiamo le rane. | На біології ми вивчаємо жаб. | accento_i
+chimica | la chimica | - | хімія | La chimica è interessante. | Хімія цікава. | stress3
+fisica | la fisica | - | фізика | Non capisco la fisica. | Я не розумію фізики. | stress3
+arte | l'arte | le arti | мистецтво | Firenze è la città dell'arte. | Флоренція — місто мистецтва. | r
+ginnastica | la ginnastica | - | гімнастика, фізкультура | Ogni mattina faccio ginnastica. | Щоранку я роблю гімнастику. | stress3
+superare | superare | - | скласти (іспит), подолати | Voglio superare l'esame. | Я хочу скласти іспит. | r
+bocciare | bocciare | - | завалити (на іспиті) | Il professore non vuole bocciare nessuno. | Професор не хоче нікого завалити. | cia
+
+## cooking2 | Готуємо їжу 2 | A2 | 6
+tritare | tritare | - | дрібно сікти | Bisogna tritare la cipolla. | Треба дрібно посікти цибулю. | r
+impastare | impastare | - | місити (тісто) | La nonna mi insegna a impastare. | Бабуся вчить мене місити тісто. | -
+griglia | la griglia | le griglie | гриль, решітка | Mi piacciono le verdure alla griglia. | Я люблю овочі на грилі. | gli
+sbucciare | sbucciare | - | чистити (від шкірки) | Devo sbucciare dieci patate. | Мені треба почистити десять картоплин. | cia
+cereali | i cereali | - | пластівці | Mangio cereali a colazione. | Я їм пластівці на сніданок. | ci
+yogurt | lo yogurt | gli yogurt | йогурт | Lo yogurt è nel frigorifero. | Йогурт у холодильнику. | art_lo
+spezia | la spezia | le spezie | прянощі, спеція | Questa spezia è molto forte. | Ця спеція дуже сильна. | z
+
+## verbs10 | Дієслова: позичити, пробачити | A2 | 6
+prestare | prestare | - | позичати (комусь) | Mi puoi prestare dieci euro? | Можеш позичити мені десять євро? | r
+accettare | accettare | - | приймати, погоджуватися | Voglio accettare l'invito. | Я хочу прийняти запрошення. | doppie
+perdonare | perdonare | - | пробачати | Mi puoi perdonare? | Можеш мене пробачити? | r
+sostituire | sostituire | - | замінювати | Devo sostituire la batteria. | Мені треба замінити батарею. | -
+raccogliere | raccogliere | - | збирати | Andiamo a raccogliere i funghi. | Ходімо збирати гриби. | gli
+indovinare | indovinare | - | вгадувати | Prova a indovinare! | Спробуй угадати! | -
+andare_a_prendere | andare a prendere | - | забирати (когось) | Devo andare a prendere i bambini. | Мені треба забрати дітей. | -
+
+## it_social | Соцмережі | A2 | 6
+profilo | il profilo | i profili | профіль | Il mio cane ha un profilo. | У мого собаки є профіль. | r
+hashtag | l'hashtag | gli hashtag | хештег | Questo hashtag è famoso. | Цей хештег відомий. | h
+selfie | il selfie | i selfie | селфі | Facciamo un selfie! | Зробімо селфі! | -
+emoji | l'emoji | le emoji | емодзі | Mia nonna usa troppe emoji. | Моя бабуся вживає забагато емодзі. | -
+follower | il follower | i follower | підписник | Il gatto ha mille follower. | У кота тисяча підписників. | -
+commento | il commento | i commenti | коментар | Ho letto il tuo commento. | Я прочитав твій коментар. | doppie
+condividere | condividere | - | ділитися, поширювати | Vuoi condividere la foto? | Хочеш поділитися фото? | stress3
+
+## it_screen | Екран і принтер | A2 | 6
+scorrere | scorrere | - | гортати | Devi scorrere verso il basso. | Треба прогорнути вниз. | doppie
+ingrandire | ingrandire | - | збільшувати | Posso ingrandire il testo? | Можна збільшити текст? | r
+icona | l'icona | le icone | значок | Tocca l'icona verde. | Торкнися зеленого значка. | -
+cursore | il cursore | i cursori | курсор | Il cursore non si muove. | Курсор не рухається. | r
+rinominare | rinominare | - | перейменувати | Vorrei rinominare il file. | Я хотів би перейменувати файл. | r
+stampare | stampare | - | друкувати | Devo stampare il biglietto. | Мені треба роздрукувати квиток. | -
+scanner | lo scanner | gli scanner | сканер | Lo scanner è vicino alla stampante. | Сканер біля принтера. | art_lo
+
+## ai_write | ШІ допомагає писати | A2 | 6
+accorciare | accorciare | - | скоротити | Puoi accorciare questo testo? | Можеш скоротити цей текст? | cia
+formale | formale | - | офіційний | La mail è troppo formale. | Лист надто офіційний. | r
+informale | informale | - | невимушений, неформальний | Scrivi in modo informale. | Пиши неформально. | r
+riformulare | riformulare | - | переформулювати | Prova a riformulare la domanda. | Спробуй переформулювати запитання. | r
+bozza | la bozza | le bozze | чернетка | È solo una bozza. | Це лише чернетка. | z
+ortografia | l'ortografia | - | правопис | Controlla l'ortografia, per favore. | Перевір правопис, будь ласка. | accento_i
+titolo | il titolo | i titoli | заголовок, назва | Il titolo è troppo lungo. | Заголовок задовгий. | stress3

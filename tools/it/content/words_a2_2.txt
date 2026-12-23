@@ -1,0 +1,145 @@
+# A2 частина 2. Формат як у words_0_a1_1.txt.
+
+## hotel | Готель | A2 | 2
+ascensore | l'ascensore | gli ascensori | ліфт | L'ascensore non funziona. | Ліфт не працює. | sc
+ospite | l'ospite | gli ospiti | гість | Un ospite dorme sul divano. | Гість спить на дивані. | stress3
+pernottare | pernottare | - | ночувати | Vogliamo pernottare a Roma. | Ми хочемо переночувати в Римі. | doppie
+singola | la camera singola | le camere singole | одномісний номер | Una camera singola, per favore. | Одномісний номер, будь ласка. | stress3
+doppia | la camera doppia | le camere doppie | двомісний номер | La camera doppia ha un balcone. | У двомісному номері є балкон. | doppie
+disponibile | disponibile | - | вільний, доступний | La stanza è disponibile da domani. | Кімната вільна від завтра. | stress3
+mezza_pensione | la mezza pensione | - | напівпансіон | Prendiamo la mezza pensione. | Ми беремо напівпансіон. | z_dz
+
+## cafe2 | У кафе 2 | A2 | 2
+piccante | piccante | - | гострий | Questa zuppa è troppo piccante. | Цей суп надто гострий. | doppie
+zuccherato | zuccherato | - | підсолоджений, з цукром | Il mio tè è già zuccherato. | Мій чай уже з цукром. | ch
+aspro | aspro | - | кислий | Il limone è aspro. | Лимон кислий. | r
+amaro | amaro | - | гіркий | Il caffè senza zucchero è amaro. | Кава без цукру гірка. | r
+fresco | fresco | - | свіжий, прохолодний | Il pesce è fresco oggi. | Риба сьогодні свіжа. | r
+salato | salato | - | солоний | Il mare è salato. | Море солоне. | -
+mancia | la mancia | le mance | чайові | Lasciamo una mancia al cameriere. | Залишмо чайові офіціантові. | cia
+
+## weather2 | Погода 2 | A2 | 2
+soleggiato | soleggiato | - | сонячний | Domani sarà soleggiato. | Завтра буде сонячно. | cia
+nuvoloso | nuvoloso | - | хмарний | Il cielo è nuvoloso. | Небо хмарне. | s_z
+ventoso | ventoso | - | вітряний | Trieste è una città ventosa. | Трієст — вітряне місто. | s_z
+nebbioso | nebbioso | - | туманний | A Milano è spesso nebbioso. | У Мілані часто туманно. | doppie
+umido | umido | - | вологий | L'aria è molto umida. | Повітря дуже вологе. | stress3
+temperatura | la temperatura | le temperature | температура | La temperatura scende di notte. | Температура вночі падає. | r
+grado | il grado | i gradi | градус | Ci sono trenta gradi. | Тридцять градусів. | r
+
+## phone | Телефон і зв'язок | A2 | 2
+chiamata | la chiamata | le chiamate | дзвінок | Ho una chiamata di lavoro. | У мене робочий дзвінок. | ch
+messaggio | il messaggio | i messaggi | повідомлення | Ti mando un messaggio. | Я надішлю тобі повідомлення. | gi
+batteria | la batteria | le batterie | батарея | La batteria è scarica. | Батарея розряджена. | accento_i
+caricabatterie | il caricabatterie | i caricabatterie | зарядка | Dov'è il mio caricabatterie? | Де моя зарядка? | r
+segnale | il segnale | i segnali | сигнал | In cantina non c'è segnale. | У підвалі немає сигналу. | gn
+prefisso | il prefisso | i prefissi | телефонний код | Il prefisso dell'Italia è trentanove. | Код Італії — тридцять дев'ять. | doppie
+contatto | il contatto | i contatti | контакт | Salvo il tuo contatto. | Я збережу твій контакт. | doppie
+
+## housework | Хатні справи | A2 | 2
+bucato | il bucato | i bucati | прання | Il sabato faccio il bucato. | У суботу я перу. | -
+ferro_da_stiro | il ferro da stiro | i ferri da stiro | праска | Attento, il ferro da stiro è caldo! | Обережно, праска гаряча! | r
+polvere | la polvere | - | пил | C'è polvere dappertutto. | Скрізь пил. | stress3
+spolverare | spolverare | - | витирати пил | Oggi tocca a te spolverare. | Сьогодні твоя черга витирати пил. | r
+lavastoviglie | la lavastoviglie | le lavastoviglie | посудомийка | Metti i piatti nella lavastoviglie. | Постав тарілки в посудомийку. | gli
+ordinato | ordinato | - | охайний | La sua stanza è sempre ordinata. | Його кімната завжди охайна. | r
+stendere | stendere | - | розвішувати (білизну) | Devo stendere le camicie. | Мені треба розвісити сорочки. | stress3
+
+## clothes2 | Одяг 2 | A2 | 2
+jeans | i jeans | - | джинси | Questi jeans sono stretti. | Ці джинси тісні. | -
+collant | i collant | - | колготки | Compro dei collant neri. | Я куплю чорні колготки. | -
+abbigliamento | l'abbigliamento | - | одяг | Un negozio di abbigliamento. | Крамниця одягу. | gli
+mutande | le mutande | - | труси | Le mutande sono nel cassetto. | Труси в шухляді. | -
+pigiama | il pigiama | i pigiami | піжама | Mio zio va al bar in pigiama. | Мій дядько ходить у бар у піжамі. | cia
+sandalo | il sandalo | i sandali | сандалія | D'estate porto i sandali. | Улітку я ношу сандалі. | stress3
+indossare | indossare | - | носити, бути вдягненим у | Le piace indossare vestiti rossi. | Їй подобається носити червоні сукні. | doppie
+
+## looks | Зовнішність | A2 | 2
+riccio | riccio | - | кучерявий | Ha i capelli ricci. | У нього кучеряве волосся. | cia
+biondo | biondo | - | світловолосий | Mia cugina è bionda. | Моя двоюрідна сестра світловолоса. | -
+magro | magro | - | худий, стрункий | Il cane è troppo magro. | Собака занадто худий. | r
+grasso | grasso | - | товстий, жирний | Il mio gatto è un po' grasso. | Мій кіт трохи товстий. | doppie
+carino | carino | - | милий, гарненький | Che cagnolino carino! | Який милий песик! | r
+calvo | calvo | - | лисий | Mio nonno è calvo. | Мій дідусь лисий. | -
+sembrare | sembrare | - | здаватися, виглядати | Vuole sembrare più giovane. | Він хоче виглядати молодшим. | r
+
+## town | Місто 2 | A2 | 2
+teatro | il teatro | i teatri | театр | Stasera andiamo a teatro. | Сьогодні ввечері йдемо в театр. | r
+duomo | il duomo | i duomi | собор | Il Duomo di Milano è enorme. | Міланський собор величезний. | -
+castello | il castello | i castelli | замок | Nel castello vive un fantasma. | У замку живе привид. | doppie
+monumento | il monumento | i monumenti | пам'ятник | Ci vediamo sotto il monumento. | Зустрінемося біля пам'ятника. | -
+centro_storico | il centro storico | i centri storici | старе місто | Il centro storico è bellissimo. | Старе місто дуже гарне. | ci
+zona_pedonale | la zona pedonale | le zone pedonali | пішохідна зона | In zona pedonale non ci sono macchine. | У пішохідній зоні немає машин. | z_dz
+centro_commerciale | il centro commerciale | i centri commerciali | торговий центр | Il centro commerciale è chiuso. | Торговий центр зачинений. | ci
+
+## travel3 | У дорозі | A2 | 2
+imbarco | l'imbarco | gli imbarchi | посадка (на борт) | L'imbarco è alle dieci. | Посадка о десятій. | r
+posto | il posto | i posti | місце | È libero questo posto? | Це місце вільне? | -
+confine | il confine | i confini | кордон | Siamo vicini al confine. | Ми поблизу кордону. | -
+dogana | la dogana | le dogane | митниця | Alla dogana aprono la valigia. | На митниці відкривають валізу. | -
+passeggero | il passeggero | i passeggeri | пасажир | Un passeggero dorme sempre. | Один пасажир увесь час спить. | gi
+carta_identita | la carta d'identità | le carte d'identità | посвідчення особи | Mi serve la carta d'identità. | Мені потрібне посвідчення особи. | accento
+salire | salire | - | сідати (в транспорт), підніматися | Dobbiamo salire sul treno. | Нам треба сідати в потяг. | r
+
+## past3 | Минулий час 3 | A2 | 2
+nuotato | nuotato | - | плавав (nuotare → ha nuotato) | Ho nuotato nel lago. | Я плавав в озері. | -
+letto2 | letto | - | прочитав (leggere → ha letto) | Hai letto il mio messaggio? | Ти прочитав моє повідомлення? | doppie
+aiutato | aiutato | - | допоміг (aiutare → ha aiutato) | Mi ha aiutato un vicino. | Мені допоміг сусід. | -
+lavorato | lavorato | - | працював (lavorare → ha lavorato) | Ho lavorato fino a tardi. | Я працював допізна. | r
+abitato | abitato | - | жив (abitare → ha abitato) | Abbiamo abitato a Napoli. | Ми жили в Неаполі. | -
+giocato | giocato | - | грав (giocare → ha giocato) | Avete giocato a calcio? | Ви грали у футбол? | cia
+dimenticato | dimenticato | - | забув (dimenticare → ha dimenticato) | Ho dimenticato la password. | Я забув пароль. | -
+
+## compare | Порівняння | A2 | 2
+migliore | migliore | - | кращий | Questa pizza è migliore. | Ця піца краща. | gli
+peggiore | peggiore | - | гірший | Il secondo film è peggiore. | Другий фільм гірший. | gi
+maggiore | maggiore | - | більший, старший | Mia sorella maggiore vive a Torino. | Моя старша сестра живе в Турині. | gi
+minore | minore | - | менший, молодший | Ho un fratello minore. | У мене є молодший брат. | r
+piu | più | - | більше | Vorrei più formaggio. | Я хотів би більше сиру. | accento
+meno | meno | - | менше | Devo lavorare di meno. | Мені треба менше працювати. | -
+meglio | meglio | - | краще | Oggi sto meglio. | Сьогодні мені краще. | gli
+
+## often | Як часто | A2 | 2
+a_volte | a volte | - | іноді | A volte ceno a letto. | Іноді я вечеряю в ліжку. | -
+raramente | raramente | - | рідко | Mangio raramente la carne. | Я рідко їм м'ясо. | r
+una_volta | una volta | - | один раз, колись | Vado in piscina una volta alla settimana. | Я ходжу в басейн раз на тиждень. | -
+ogni_giorno | ogni giorno | - | щодня | Studio l'italiano ogni giorno. | Я вчу італійську щодня. | gn
+fa | fa | - | тому (два роки тому) | Sono arrivato due anni fa. | Я приїхав два роки тому. | -
+durante | durante | - | під час | Non parlare durante il film! | Не розмовляй під час фільму! | r
+fino_a | fino a | - | до (часу, місця) | Lavoro fino alle sei. | Я працюю до шостої. | -
+
+## friends | Друзі і гості | A2 | 2
+invitare | invitare | - | запрошувати | Voglio invitare tutti i vicini. | Я хочу запросити всіх сусідів. | r
+festeggiare | festeggiare | - | святкувати | Andiamo a festeggiare! | Ходімо святкувати! | cia
+presentare | presentare | - | знайомити, представляти | Ti presento mia moglie. | Знайомся, це моя дружина. | s_z
+chiacchierare | chiacchierare | - | балакати | Ci piace chiacchierare al bar. | Ми любимо балакати в барі. | ch
+promettere | promettere | - | обіцяти | Non posso promettere niente. | Я нічого не можу обіцяти. | stress3
+mancare | mancare | - | бракувати (mi manchi — сумую за тобою) | Mi manchi tanto! | Я дуже за тобою сумую! | ch
+invito | l'invito | gli inviti | запрошення | Grazie per l'invito! | Дякую за запрошення! | -
+
+## it_devices | IT: файли і пристрої | A2 | 2
+cartella | la cartella | le cartelle | папка | Il file è in questa cartella. | Файл у цій папці. | doppie
+caricare | caricare | - | вивантажити (на сервер), заряджати | Puoi caricare qui le foto. | Сюди можна завантажити фото. | r
+stampante | la stampante | le stampanti | принтер | La stampante fa uno strano rumore. | Принтер видає дивний звук. | -
+cavo | il cavo | i cavi | кабель | Il criceto ha mangiato il cavo. | Хом'як з'їв кабель. | -
+cliccare | cliccare | - | клацати | Devi cliccare due volte. | Треба клацнути двічі. | doppie
+link | il link | i link | посилання | Non aprire quel link! | Не відкривай те посилання! | -
+impostazioni | le impostazioni | - | налаштування | Apri le impostazioni. | Відкрий налаштування. | z
+
+## it_web | IT: онлайн і акаунт | A2 | 2
+browser | il browser | i browser | браузер | Il browser è lento. | Браузер повільний. | -
+accedere | accedere | - | увійти (в акаунт) | Non riesco ad accedere. | Мені не вдається увійти. | stress3
+nome_utente | il nome utente | i nomi utente | ім'я користувача | Scrivi il tuo nome utente. | Напиши своє ім'я користувача. | -
+aggiornare | aggiornare | - | оновлювати | Devo aggiornare il telefono. | Мені треба оновити телефон. | cia
+ricerca | la ricerca | le ricerche | пошук | La ricerca non trova niente. | Пошук нічого не знаходить. | ci
+account | l'account | gli account | акаунт | Ho due account. | У мене два акаунти. | -
+disconnettersi | disconnettersi | - | вийти (з акаунта) | Ricordati di disconnetterti. | Не забудь вийти з акаунта. | doppie
+
+## ai_basic | ШІ: перші кроки | A2 | 2
+chatbot | il chatbot | i chatbot | чат-бот | Il chatbot non dorme mai. | Чат-бот ніколи не спить. | -
+assistente | l'assistente | gli assistenti | помічник | L'assistente risponde subito. | Помічник відповідає одразу. | doppie
+tradurre | tradurre | - | перекладати | Puoi tradurre questa frase? | Можеш перекласти це речення? | r
+riassunto | il riassunto | i riassunti | короткий зміст | Scrivi un breve riassunto. | Напиши короткий зміст. | doppie
+immagine | l'immagine | le immagini | зображення | L'immagine è molto bella. | Зображення дуже гарне. | stress3
+voce | la voce | le voci | голос | Hai una bella voce. | У тебе гарний голос. | ci
+controllare | controllare | - | перевіряти | È meglio controllare la risposta. | Відповідь краще перевірити. | doppie

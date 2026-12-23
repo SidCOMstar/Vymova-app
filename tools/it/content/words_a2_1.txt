@@ -1,0 +1,145 @@
+# A2 частина 1. Формат як у words_0_a1_1.txt.
+
+## health | Здоров'я | A2 | 1
+medicina | la medicina | le medicine | ліки | Prendo la medicina dopo cena. | Я приймаю ліки після вечері. | ci
+dolore | il dolore | i dolori | біль | Il dolore è passato. | Біль минув. | vocali
+mal_di_testa | il mal di testa | - | головний біль | Ho mal di testa. | У мене болить голова. | -
+dentista | il dentista | i dentisti | стоматолог | Il gatto ha paura del dentista. | Кіт боїться стоматолога. | -
+influenza | l'influenza | le influenze | грип | Marco ha l'influenza e resta a letto. | У Марко грип, і він лежить у ліжку. | z
+compressa | la compressa | le compresse | таблетка | Una compressa al giorno. | Одна таблетка на день. | doppie
+raffreddore | il raffreddore | i raffreddori | застуда | Ho un forte raffreddore. | У мене сильна застуда. | doppie
+
+## feelings | Почуття | A2 | 1
+furioso | furioso | - | розлючений | Il capo è furioso. | Начальник розлючений. | s_z
+infelice | infelice | - | нещасний | Senza musica sono infelice. | Без музики я нещасний. | ci
+preoccupato | preoccupato | - | стурбований | Mia madre è preoccupata per me. | Моя мама хвилюється за мене. | doppie
+sorpreso | sorpreso | - | здивований | Il cane sembra sorpreso. | Собака здається здивованим. | r
+orgoglioso | orgoglioso | - | гордий | Sono orgoglioso di mio figlio. | Я пишаюся своїм сином. | gli
+solo | solo | - | самотній, сам | Mi sento solo in questa città. | Я почуваюся самотнім у цьому місті. | vocali
+emozionato | emozionato | - | схвильований | Sono emozionato per il viaggio. | Я схвильований через поїздку. | z
+
+## shopping | Покупки | A2 | 1
+prezzo | il prezzo | i prezzi | ціна | Il prezzo è troppo alto. | Ціна зависока. | z
+taglia | la taglia | le taglie | розмір (одягу) | Che taglia porta? | Який у вас розмір? | gli
+cassa | la cassa | le casse | каса | Si paga alla cassa. | Платять на касі. | doppie
+scontrino | lo scontrino | gli scontrini | чек | Ecco lo scontrino. | Ось чек. | art_lo
+cliente | il cliente | i clienti | клієнт, покупець | Il cliente ha sempre ragione. | Клієнт завжди має рацію. | vocali
+offerta | l'offerta | le offerte | пропозиція, акція | Oggi il caffè è in offerta. | Сьогодні кава за акцією. | doppie
+sconto | lo sconto | gli sconti | знижка | C'è uno sconto del venti per cento. | Є знижка двадцять відсотків. | art_lo
+
+## nature | Природа | A2 | 1
+natura | la natura | - | природа | Amo la natura. | Я люблю природу. | r
+isola | l'isola | le isole | острів | La Sicilia è un'isola. | Сицилія — це острів. | stress3
+prato | il prato | i prati | луг, галявина | Le mucche dormono sul prato. | Корови сплять на лузі. | r
+campo | il campo | i campi | поле | Nel campo ci sono i girasoli. | У полі ростуть соняшники. | -
+foglia | la foglia | le foglie | листок | La foglia è gialla. | Листок жовтий. | gli
+pietra | la pietra | le pietre | камінь | Il ponte è di pietra. | Міст із каменю. | r
+collina | la collina | le colline | пагорб | La casa è sulla collina. | Будинок стоїть на пагорбі. | doppie
+
+## sport | Спорт і хобі | A2 | 1
+chitarra | la chitarra | le chitarre | гітара | Il cavallo suona la chitarra. | Кінь грає на гітарі. | ch
+allenamento | l'allenamento | gli allenamenti | тренування | L'allenamento comincia alle sei. | Тренування починається о шостій. | doppie
+circolo | il circolo | i circoli | клуб, гурток | Gioco a scacchi in un circolo. | Я граю в шахи в клубі. | stress3
+giocatore | il giocatore | i giocatori | гравець | È un giocatore molto forte. | Це дуже сильний гравець. | cia
+allenarsi | allenarsi | - | тренуватися | Mi piace allenarmi al parco. | Мені подобається тренуватися в парку. | doppie
+perdere | perdere | - | програвати, губити | Non mi piace perdere. | Я не люблю програвати. | stress3
+escursione | l'escursione | le escursioni | похід | Domenica facciamo un'escursione. | У неділю ми йдемо в похід. | vocali
+
+## past | Минулий час: passato prossimo | A2 | 1
+andato | andato | - | пішов, поїхав (andare → è andato) | Ieri sono andato al cinema. | Учора я ходив у кіно. | -
+partito | partito | - | вирушив (partire → è partito) | Il treno è già partito. | Потяг уже вирушив. | r
+visto | visto | - | побачив (vedere → ha visto) | Ho visto un orso nel bosco. | Я бачив ведмедя в лісі. | -
+fatto | fatto | - | зробив (fare → ha fatto) | Hai fatto i compiti? | Ти зробив домашнє завдання? | doppie
+mangiato | mangiato | - | з'їв (mangiare → ha mangiato) | Il cane ha mangiato la mia pizza. | Собака з'їв мою піцу. | cia
+bevuto | bevuto | - | випив (bere → ha bevuto) | Ho bevuto due caffè. | Я випив дві кави. | vocali
+comprato | comprato | - | купив (comprare → ha comprato) | Abbiamo comprato una casa. | Ми купили будинок. | r
+
+## past2 | Минулий час 2 | A2 | 1
+venuto | venuto | - | прийшов (venire → è venuto) | Paolo è venuto con sua sorella. | Паоло прийшов із сестрою. | -
+preso | preso | - | взяв (prendere → ha preso) | Ho preso l'ombrello. | Я взяв парасольку. | r
+dato | dato | - | дав (dare → ha dato) | Mi ha dato il suo numero. | Він дав мені свій номер. | -
+trovato | trovato | - | знайшов (trovare → ha trovato) | Ho trovato le chiavi! | Я знайшов ключі! | r
+scritto | scritto | - | написав (scrivere → ha scritto) | Mia nonna ha scritto un libro. | Моя бабуся написала книжку. | doppie
+parlato | parlato | - | говорив (parlare → ha parlato) | Abbiamo parlato tutta la notte. | Ми говорили всю ніч. | r
+dormito | dormito | - | спав (dormire → ha dormito) | Hai dormito bene? | Ти добре спав? | r
+
+## plans | Плани | A2 | 1
+progetto | il progetto | i progetti | план, проєкт | Ho un progetto per l'estate. | У мене є план на літо. | gi
+ferie | le ferie | - | відпустка | In agosto sono in ferie. | У серпні я у відпустці. | r
+fine_settimana | il fine settimana | i fine settimana | вихідні | Buon fine settimana! | Гарних вихідних! | doppie
+fra_poco | fra poco | - | незабаром | Il film comincia fra poco. | Фільм скоро почнеться. | -
+piu_tardi | più tardi | - | пізніше | Ti chiamo più tardi. | Я подзвоню тобі пізніше. | accento
+forse | forse | - | можливо | Forse domani piove. | Можливо, завтра буде дощ. | r
+pronto | pronto | - | готовий | La cena è pronta! | Вечеря готова! | r
+
+## work2 | Робота | A2 | 1
+capo | il capo | i capi | начальник | Il mio capo canta in ufficio. | Мій начальник співає в офісі. | -
+riunione | la riunione | le riunioni | нарада | La riunione è finita. | Нарада закінчилася. | r
+collega | il collega | i colleghi | колега | Il mio collega è simpatico. | Мій колега приємний. | doppie
+colloquio | il colloquio | i colloqui | співбесіда | Domani ho un colloquio di lavoro. | Завтра в мене співбесіда. | qu
+occupato | occupato | - | зайнятий | Adesso sono occupato. | Зараз я зайнятий. | doppie
+stipendio | lo stipendio | gli stipendi | зарплата | Lo stipendio arriva venerdì. | Зарплата прийде в п'ятницю. | art_lo
+azienda | l'azienda | le aziende | компанія, фірма | Lavoro in una piccola azienda. | Я працюю в невеликій компанії. | z_dz
+
+## transport | Транспорт | A2 | 1
+volo | il volo | i voli | рейс, політ | Il volo dura due ore. | Політ триває дві години. | -
+bagaglio | il bagaglio | i bagagli | багаж | Il mio bagaglio è pesante. | Мій багаж важкий. | gli
+uscita | l'uscita | le uscite | вихід | Dov'è l'uscita? | Де вихід? | sc
+banchina | la banchina | le banchine | платформа, перон | Aspettiamo sulla banchina. | Ми чекаємо на платформі. | ch
+conducente | il conducente | i conducenti | водій | Il conducente saluta tutti. | Водій вітається з усіма. | ci
+perso | perso | - | пропустив, загубив (perdere → ha perso) | Ho perso l'autobus. | Я запізнився на автобус. | r
+decollare | decollare | - | злітати | L'aereo decolla alle nove. | Літак злітає о дев'ятій. | doppie
+
+## city2 | Дорога в місті | A2 | 1
+incrocio | l'incrocio | gli incroci | перехрестя | All'incrocio giri a destra. | На перехресті поверніть праворуч. | cia
+traffico | il traffico | - | рух, затори | Oggi c'è molto traffico. | Сьогодні великі затори. | stress3
+via | la via | le vie | вулиця (у назвах) | Abito in via Garibaldi. | Я живу на вулиці Гарібальді. | -
+mappa | la mappa | le mappe | мапа | Hai una mappa della città? | У тебе є мапа міста? | doppie
+di_fronte | di fronte a | - | навпроти | La banca è di fronte alla chiesa. | Банк навпроти церкви. | r
+accanto | accanto a | - | поруч, біля | Siediti accanto a me. | Сядь поруч зі мною. | doppie
+dietro | dietro | - | за, позаду | Il gatto è dietro la porta. | Кіт за дверима. | r
+
+## describe3 | Опис 3 | A2 | 1
+semplice | semplice | - | простий | È una domanda semplice. | Це просте запитання. | stress3
+complicato | complicato | - | складний | Questo gioco è complicato. | Ця гра складна. | -
+importante | importante | - | важливий | È una riunione importante. | Це важлива нарада. | r
+diverso | diverso | - | інакший, різний | I gemelli sono molto diversi. | Близнюки дуже різні. | r
+uguale | uguale | - | однаковий | Le due scarpe non sono uguali. | Ці два черевики не однакові. | gu
+interessante | interessante | - | цікавий | Ho letto un libro interessante. | Я прочитав цікаву книжку. | doppie
+pericoloso | pericoloso | - | небезпечний | Il pappagallo non è pericoloso. | Папуга не небезпечний. | r
+
+## linkers | Слова-зв'язки | A2 | 1
+siccome | siccome | - | оскільки | Siccome piove, resto a casa. | Оскільки йде дощ, я лишаюся вдома. | doppie
+ma | ma | - | але | È piccolo ma forte. | Він маленький, але сильний. | -
+anche | anche | - | також | Vengo anch'io! Vieni anche tu? | Я теж іду! Ти також прийдеш? | ch
+sempre | sempre | - | завжди | Il bagno è sempre occupato. | Ванна завжди зайнята. | r
+di_solito | di solito | - | зазвичай | Di solito ceno alle otto. | Зазвичай я вечеряю о восьмій. | stress3
+spesso | spesso | - | часто | Vado spesso in montagna. | Я часто їжджу в гори. | doppie
+mai | mai | - | ніколи | Non bevo mai la birra. | Я ніколи не п'ю пива. | -
+
+## it_basic | IT: основи | A2 | 1
+programma | il programma | i programmi | програма | Il programma è gratis. | Програма безкоштовна. | genere
+app | l'app | le app | застосунок | Quest'app funziona senza internet. | Цей застосунок працює без інтернету. | -
+sito | il sito | i siti | сайт | Il sito non si apre. | Сайт не відкривається. | -
+dati | i dati | - | дані | I dati sono al sicuro. | Дані в безпеці. | -
+portatile | il portatile | i portatili | ноутбук | Il gatto dorme sul portatile. | Кіт спить на ноутбуці. | stress3
+codice | il codice | i codici | код | Il codice è molto lungo. | Код дуже довгий. | stress3
+tastiera | la tastiera | le tastiere | клавіатура | C'è del caffè sulla tastiera. | На клавіатурі кава. | r
+
+## it_code | IT: код і помилки | A2 | 1
+messaggio_errore | il messaggio di errore | i messaggi di errore | повідомлення про помилку | Vedo un messaggio di errore. | Я бачу повідомлення про помилку. | gi
+installare | installare | - | встановити | Devo installare il programma. | Мені треба встановити програму. | doppie
+scaricare | scaricare | - | завантажити | Puoi scaricare l'app gratis. | Ти можеш безкоштовно завантажити застосунок. | r
+cancellare | cancellare | - | видалити | Non cancellare questa foto! | Не видаляй це фото! | ci
+salvare | salvare | - | зберегти | Ricordati di salvare il lavoro. | Не забудь зберегти роботу. | r
+versione | la versione | le versioni | версія | Ecco la nuova versione. | Ось нова версія. | r
+file | il file | i file | файл | Il file è troppo grande. | Файл завеликий. | -
+
+## ai_docs | ШІ і документація | A2 | 1
+modello | il modello | i modelli | модель | Il modello capisce l'ucraino. | Модель розуміє українську. | doppie
+richiesta | la richiesta | le richieste | запит | La richiesta è troppo lunga. | Запит задовгий. | ch
+esempio | l'esempio | gli esempi | приклад | Mi fai un esempio? | Наведеш мені приклад? | -
+passo | il passo | i passi | крок | Facciamo un passo alla volta. | Робімо по одному кроку. | doppie
+utente | l'utente | gli utenti | користувач | L'utente non legge mai le istruzioni. | Користувач ніколи не читає інструкцій. | -
+istruzioni | le istruzioni | - | інструкція | Prima leggi le istruzioni. | Спершу прочитай інструкцію. | z
+risultato | il risultato | i risultati | результат | Il risultato è corretto. | Результат правильний. | r
