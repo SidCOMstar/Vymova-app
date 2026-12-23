@@ -1,0 +1,145 @@
+# A2 частина 7. Формат як у words_0_a1_1.txt.
+
+## train | Подорож потягом | A2 | 7
+carrozza | la carrozza | le carrozze | вагон | La nostra carrozza è la numero tre. | Наш вагон — номер три. | z
+controllore | il controllore | i controllori | контролер | Il controllore chiede i biglietti. | Контролер просить квитки. | doppie
+andata_e_ritorno | andata e ritorno | - | туди й назад (квиток) | Un biglietto andata e ritorno. | Квиток туди й назад. | r
+portabagagli | il portabagagli | i portabagagli | полиця для багажу, багажник | Metti lo zaino sul portabagagli. | Поклади рюкзак на полицю для багажу. | gli
+ferrovia | la ferrovia | le ferrovie | залізниця | La ferrovia passa vicino al mare. | Залізниця проходить біля моря. | accento_i
+tabellone | il tabellone | i tabelloni | табло | Guarda il tabellone! | Подивися на табло! | doppie
+biglietteria | la biglietteria | le biglietterie | квиткова каса | La biglietteria apre alle sei. | Квиткова каса відчиняється о шостій. | gli
+
+## supermarket | У супермаркеті | A2 | 7
+carrello | il carrello | i carrelli | візок для покупок | Il bambino dorme nel carrello. | Дитина спить у візку. | doppie
+tessera | la tessera | le tessere | картка (клієнта, члена) | Ha la tessera del supermercato? | У вас є картка супермаркету? | stress3
+cassa_automatica | la cassa automatica | le casse automatiche | каса самообслуговування | La cassa automatica parla troppo. | Каса самообслуговування забагато говорить. | stress3
+etichetta | l'etichetta | le etichette | етикетка, цінник | Leggi l'etichetta! | Прочитай етикетку! | ch
+fila | la fila | le file | черга | C'è una lunga fila alla cassa. | На касі довга черга. | -
+data_scadenza | la data di scadenza | le date di scadenza | термін придатності | Controlla la data di scadenza. | Перевір термін придатності. | z
+reparto | il reparto | i reparti | відділ | Dov'è il reparto dei formaggi? | Де відділ сирів? | r
+
+## pharmacy2 | В аптеці | A2 | 7
+garza | la garza | le garze | марля, бинт | Mi serve una garza. | Мені потрібен бинт. | z_dz
+pomata | la pomata | le pomate | мазь | Metta la pomata due volte al giorno. | Мастіть маззю двічі на день. | -
+goccia | la goccia | le gocce | крапля | Tre gocce in un bicchiere d'acqua. | Три краплі на склянку води. | cia
+dose | la dose | le dosi | доза | Qual è la dose per un bambino? | Яка доза для дитини? | -
+effetto_collaterale | l'effetto collaterale | gli effetti collaterali | побічна дія | Non ha effetti collaterali. | Не має побічних дій. | doppie
+vitamina | la vitamina | le vitamine | вітамін | D'inverno prendo la vitamina C. | Узимку я приймаю вітамін C. | -
+termometro | il termometro | i termometri | термометр | Il termometro segna trentotto. | Термометр показує тридцять вісім. | stress3
+
+## accessories | Прикраси й аксесуари | A2 | 7
+anello | l'anello | gli anelli | каблучка | L'anello è troppo piccolo. | Каблучка замала. | doppie
+collana | la collana | le collane | намисто | Mia nonna ha una collana d'oro. | У моєї бабусі золоте намисто. | doppie
+orecchino | l'orecchino | gli orecchini | сережка | Ho perso un orecchino. | Я загубила сережку. | ch
+braccialetto | il braccialetto | i braccialetti | браслет | Il braccialetto è un regalo. | Браслет — подарунок. | cia
+gioiello | il gioiello | i gioielli | коштовність, прикраса | È un gioiello antico. | Це старовинна прикраса. | cia
+fermaglio | il fermaglio | i fermagli | заколка | Il fermaglio ha una farfalla. | На заколці метелик. | gli
+borsellino | il borsellino | i borsellini | гаманець для монет | Le monete sono nel borsellino. | Монети в маленькому гаманці. | r
+
+## sea_animals | Морські тварини | A2 | 7
+delfino | il delfino | i delfini | дельфін | Il delfino salta fuori dall'acqua. | Дельфін вистрибує з води. | -
+balena | la balena | le balene | кит | La balena canta sott'acqua. | Кит співає під водою. | -
+squalo | lo squalo | gli squali | акула | Lo squalo sorride. Scappiamo! | Акула усміхається. Тікаймо! | qu
+polpo | il polpo | i polpi | восьминіг | Il polpo ha otto braccia. | Восьминіг має вісім рук. | -
+granchio | il granchio | i granchi | краб | Il granchio cammina di lato. | Краб ходить боком. | ch
+medusa | la medusa | le meduse | медуза | Attenzione alle meduse! | Обережно, медузи! | s_z
+foca | la foca | le foche | тюлень | La foca gioca con la palla. | Тюлень грається м'ячем. | -
+
+## body_moves | Рухи тіла | A2 | 7
+inginocchiarsi | inginocchiarsi | - | ставати на коліна | Non serve inginocchiarsi. | Не треба ставати на коліна. | ch
+appoggiarsi | appoggiarsi | - | спиратися | Non appoggiarsi alla porta. | Не притулятися до дверей. | doppie
+piegarsi | piegarsi | - | нахилятися | Il nonno non riesce a piegarsi. | Дідусь не може нахилитися. | -
+strisciare | strisciare | - | повзати | Il serpente può solo strisciare. | Змія може лише повзати. | sc
+annuire | annuire | - | кивати | È facile annuire quando non capisci. | Легко кивати, коли не розумієш. | doppie
+sbadigliare | sbadigliare | - | позіхати | A lezione non si può sbadigliare. | На уроці не можна позіхати. | gli
+applaudire | applaudire | - | плескати | Tutti cominciano ad applaudire. | Усі починають аплодувати. | doppie
+
+## sounds2 | Звуки й тиша | A2 | 7
+silenzio | il silenzio | i silenzi | тиша | Silenzio, il gatto dorme! | Тихо, кіт спить! | z
+bussare | bussare | - | стукати | Devi bussare prima di entrare. | Треба постукати, перш ніж увійти. | doppie
+suonare | suonare | - | дзвонити; грати (на інструменті) | Sento suonare il telefono. | Я чую, як дзвонить телефон. | -
+ronzare | ronzare | - | дзижчати | Sento ronzare una mosca. | Я чую, як дзижчить муха. | z_dz
+rumore | il rumore | i rumori | шум, звук | Che cos'è questo rumore? | Що це за шум? | r
+fischiare | fischiare | - | свистіти | Mio padre fischia sotto la doccia. | Мій батько свистить у душі. | ch
+urlo | l'urlo | gli urli | крик | Ho sentito un urlo. | Я почув крик. | r
+
+## museum2 | У музеї | A2 | 7
+mostra | la mostra | le mostre | виставка | La mostra è aperta fino a maggio. | Виставка відкрита до травня. | r
+quadro | il quadro | i quadri | картина | Il quadro mi guarda. | Картина дивиться на мене. | qu
+antico | antico | - | старовинний | È un vaso molto antico. | Це дуже давня ваза. | -
+collezione | la collezione | le collezioni | колекція | Ha una collezione di francobolli. | У нього колекція марок. | z
+audioguida | l'audioguida | le audioguide | аудіогід | L'audioguida è in ucraino. | Аудіогід українською. | gu
+dinosauro | il dinosauro | i dinosauri | динозавр | Il dinosauro ha i denti enormi. | У динозавра величезні зуби. | r
+scheletro | lo scheletro | gli scheletri | скелет | Lo scheletro ha bisogno di una giacca. | Скелетові потрібна куртка. | stress3
+
+## future | Майбутнє: futuro semplice | A2 | 7
+saro | sarò | - | я буду (essere) | Domani sarò a Milano. | Завтра я буду в Мілані. | accento
+avro | avrò | - | я матиму (avere) | Avrò più tempo in estate. | Улітку я матиму більше часу. | accento
+andro | andrò | - | я піду, поїду (andare) | Un giorno andrò sulla luna. | Колись я полечу на Місяць. | accento
+faro | farò | - | я зроблю (fare) | Lo farò domani. Forse. | Я зроблю це завтра. Можливо. | accento
+prevedere | prevedere | - | передбачати | Nessuno può prevedere il futuro. | Ніхто не може передбачити майбутнє. | -
+sperare | sperare | - | сподіватися | Possiamo solo sperare. | Ми можемо лише сподіватися. | r
+possibilita | la possibilità | le possibilità | можливість, шанс | È una grande possibilità. | Це великий шанс. | accento
+
+## stationery | Канцелярія | A2 | 7
+cucitrice | la cucitrice | le cucitrici | степлер | La cucitrice è vuota. | Степлер порожній. | ci
+foglietto | il foglietto adesivo | i foglietti adesivi | стікер | Lascio un foglietto adesivo sulla porta. | Я залишаю стікер на дверях. | gli
+calcolatrice | la calcolatrice | le calcolatrici | калькулятор | Posso usare la calcolatrice? | Можна скористатися калькулятором? | ci
+graffetta | la graffetta | le graffette | скріпка | Il gatto gioca con una graffetta. | Кіт грається скріпкою. | doppie
+evidenziatore | l'evidenziatore | gli evidenziatori | маркер | L'evidenziatore è giallo. | Маркер жовтий. | z
+matita | la matita | le matite | олівець | Scrivi a matita. | Пиши олівцем. | -
+forbici | le forbici | - | ножиці | Attento, le forbici tagliano bene! | Обережно, ножиці добре ріжуть! | stress3
+
+## bank2 | У банку | A2 | 7
+banca_online | la banca online | - | онлайн-банкінг | La banca online è comoda. | Онлайн-банкінг зручний. | -
+carta_credito | la carta di credito | le carte di credito | кредитна картка | Posso pagare con la carta di credito? | Можна заплатити кредитною карткою? | stress3
+cambio | il cambio | i cambi | обмін, курс валют | Il cambio oggi è buono. | Сьогодні добрий курс. | -
+bonifico | il bonifico | i bonifici | банківський переказ | Ti faccio un bonifico. | Я зроблю тобі переказ. | stress3
+estratto_conto | l'estratto conto | gli estratti conto | банківська виписка | L'estratto conto arriva ogni mese. | Виписка приходить щомісяця. | doppie
+valuta | la valuta | le valute | валюта | L'euro è la valuta dell'Italia. | Євро — валюта Італії. | -
+prelevare | prelevare | - | знімати (гроші) | Vorrei prelevare cento euro. | Я хотів би зняти сто євро. | r
+
+## kitchen3 | Кухонне приладдя | A2 | 7
+casseruola | la casseruola | le casseruole | каструля | La casseruola è sul fornello. | Каструля на плиті. | doppie
+mestolo | il mestolo | i mestoli | ополоник | La nonna gira la zuppa con il mestolo. | Бабуся мішає суп ополоником. | stress3
+grattugia | la grattugia | le grattugie | тертка | Mi passi la grattugia? | Подаси мені тертку? | cia
+vassoio | il vassoio | i vassoi | піднос | Il cameriere porta il vassoio. | Офіціант несе піднос. | doppie
+tagliere | il tagliere | i taglieri | обробна дошка | Taglia il pane sul tagliere. | Ріж хліб на дошці. | gli
+coperchio | il coperchio | i coperchi | кришка | Dov'è il coperchio della pentola? | Де кришка від каструлі? | ch
+microonde | il microonde | - | мікрохвильовка | Scaldo il latte nel microonde. | Я грію молоко в мікрохвильовці. | -
+
+## phrasal_a2 | Щоденні дієслова | A2 | 7
+spegnere | spegnere | - | вимикати | Puoi spegnere la luce? | Можеш вимкнути світло? | gn
+accendere | accendere | - | вмикати, запалювати | Non accendere la radio! | Не вмикай радіо! | stress3
+restituire | restituire | - | повертати (річ) | Devo restituire il libro. | Мені треба повернути книжку. | -
+provare | provare | - | приміряти, пробувати | Posso provare questa giacca? | Можна приміряти цю куртку? | r
+buttare | buttare | - | викидати | Non buttare la bottiglia! | Не викидай пляшку! | doppie
+togliere | togliere | - | знімати, прибирати | Puoi togliere le scarpe? | Можеш зняти взуття? | gli
+tornare | tornare | - | повертатися | Voglio tornare a casa. | Я хочу повернутися додому. | r
+
+## it_email | IT: електронна пошта | A2 | 7
+posta_in_arrivo | la posta in arrivo | - | вхідні (листи) | La posta in arrivo è piena. | Вхідні заповнені. | doppie
+inoltrare | inoltrare | - | переслати | Puoi inoltrare la mail al capo? | Можеш переслати лист начальникові? | r
+oggetto | l'oggetto | gli oggetti | тема (листа); предмет | Hai dimenticato l'oggetto della mail. | Ти забув тему листа. | doppie
+cancellarsi | cancellarsi | - | відписатися | Vorrei cancellarmi dalla lista. | Я хотів би відписатися від розсилки. | ci
+newsletter | la newsletter | le newsletter | розсилка | Ricevo troppe newsletter. | Я отримую забагато розсилок. | -
+rispondere_a_tutti | rispondi a tutti | - | відповісти всім (кнопка) | Attento, hai premuto «rispondi a tutti»! | Обережно, ти натиснув «відповісти всім»! | doppie
+destinatario | il destinatario | i destinatari | отримувач | Il destinatario non esiste. | Отримувача не існує. | r
+
+## it_games | IT: комп'ютерні ігри | A2 | 7
+controller | il controller | i controller | контролер (геймпад) | Il controller è scarico. | Контролер розряджений. | -
+console | la console | le console | ігрова приставка | Mia zia ha una console nuova. | У моєї тітки нова приставка. | -
+sfida | la sfida | le sfide | виклик, змагання | Accetto la sfida! | Приймаю виклик! | -
+record | il record | i record | рекорд | È un nuovo record! | Це новий рекорд! | r
+partita | la partita | le partite | партія, матч | Ancora una partita e poi dormo. | Ще одна партія, і потім спати. | r
+videogioco | il videogioco | i videogiochi | відеогра | Questo videogioco è difficile. | Ця відеогра складна. | cia
+avversario | l'avversario | gli avversari | суперник | Il mio avversario ha sei anni. | Моєму супернику шість років. | doppie
+
+## ai_images | ШІ малює картинки | A2 | 7
+realistico | realistico | - | реалістичний | Il ritratto è molto realistico. | Портрет дуже реалістичний. | stress3
+sfocato | sfocato | - | розмитий | La foto è sfocata. | Фото розмите. | -
+schizzo | lo schizzo | gli schizzi | ескіз | Prima faccio uno schizzo. | Спершу я роблю ескіз. | art_lo
+colorato | colorato | - | барвистий | Voglio un'immagine colorata. | Я хочу барвисте зображення. | r
+ritratto | il ritratto | i ritratti | портрет | Fammi un ritratto del gatto. | Зроби мені портрет кота. | doppie
+filigrana | la filigrana | le filigrane | водяний знак | L'immagine ha una filigrana. | На зображенні є водяний знак. | r
+risoluzione | la risoluzione | le risoluzioni | роздільна здатність | La risoluzione è troppo bassa. | Роздільна здатність занизька. | z

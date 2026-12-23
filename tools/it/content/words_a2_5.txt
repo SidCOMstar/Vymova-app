@@ -1,0 +1,145 @@
+# A2 частина 5. Формат як у words_0_a1_1.txt.
+
+## shops2 | Магазини 2 | A2 | 5
+macelleria | la macelleria | le macellerie | м'ясна крамниця | Compro la carne in macelleria. | Я купую м'ясо в м'ясній крамниці. | accento_i
+profumeria | la profumeria | le profumerie | магазин косметики | In profumeria c'è un buon odore. | У магазині косметики гарно пахне. | accento_i
+fioraio | il fioraio | i fiorai | квіткар | Il fioraio vende rose e tulipani. | Квіткар продає троянди й тюльпани. | r
+gioielleria | la gioielleria | le gioiellerie | ювелірна крамниця | La gioielleria è molto cara. | Ювелірна крамниця дуже дорога. | cia
+ottico | l'ottico | gli ottici | оптик | L'ottico mi ha venduto gli occhiali. | Оптик продав мені окуляри. | stress3
+edicola | l'edicola | le edicole | газетний кіоск | Compro il giornale in edicola. | Я купую газету в кіоску. | stress3
+lavanderia | la lavanderia | le lavanderie | пральня, хімчистка | Porto la giacca in lavanderia. | Я несу куртку в хімчистку. | accento_i
+
+## cinema2 | Кіно і театр | A2 | 5
+attrice | l'attrice | le attrici | акторка | L'attrice ha dimenticato le parole. | Акторка забула слова. | ci
+palco | il palco | i palchi | сцена | Il gatto è salito sul palco. | Кіт виліз на сцену. | -
+popcorn | i popcorn | - | попкорн | Ho finito tutti i popcorn. | Я доїв увесь попкорн. | -
+commedia | la commedia | le commedie | комедія | Stasera guardiamo una commedia. | Сьогодні ввечері ми дивимося комедію. | doppie
+giallo2 | il film giallo | i film gialli | детектив (фільм) | Mi piacciono i film gialli. | Мені подобаються детективи. | cia
+cartone | il cartone animato | i cartoni animati | мультфільм | Mio nonno guarda i cartoni animati. | Мій дідусь дивиться мультфільми. | r
+spettacolo | lo spettacolo | gli spettacoli | вистава, шоу | Lo spettacolo comincia alle otto. | Вистава починається о восьмій. | stress3
+
+## phone2 | Телефонна розмова | A2 | 5
+segreteria | la segreteria telefonica | - | автовідповідач | Risponde la segreteria telefonica. | Відповідає автовідповідач. | accento_i
+digitare | digitare | - | набирати (номер, текст) | Devi digitare il numero. | Треба набрати номер. | gi
+chiamata_persa | la chiamata persa | le chiamate perse | пропущений дзвінок | Ho tre chiamate perse. | У мене три пропущені дзвінки. | ch
+suoneria | la suoneria | le suonerie | мелодія дзвінка | La sua suoneria è un gallo. | У нього на дзвінку півень. | accento_i
+riattaccare | riattaccare | - | покласти слухавку | Non riattaccare! | Не клади слухавку! | doppie
+sconosciuto | sconosciuto | - | невідомий | Chiama un numero sconosciuto. | Дзвонить невідомий номер. | sc
+richiamare | richiamare | - | передзвонити | Può richiamare domani? | Можете передзвонити завтра? | ch
+
+## farm2 | Ферма | A2 | 5
+trattore | il trattore | i trattori | трактор | Il nonno guida il trattore. | Дідусь водить трактор. | doppie
+fienile | il fienile | i fienili | сінник, стодола | I gatti dormono nel fienile. | Коти сплять у стодолі. | -
+contadino | il contadino | i contadini | селянин, фермер | Il contadino si alza presto. | Селянин устає рано. | -
+asino | l'asino | gli asini | віслюк | L'asino non vuole camminare. | Віслюк не хоче йти. | stress3
+agnello | l'agnello | gli agnelli | ягня | L'agnello segue la madre. | Ягня йде за матір'ю. | gn
+raccolto | il raccolto | i raccolti | урожай | Il raccolto è buono quest'anno. | Цього року врожай добрий. | doppie
+fattoria | la fattoria | le fattorie | ферма | Vivono in una fattoria. | Вони живуть на фермі. | accento_i
+
+## tools | Інструменти | A2 | 5
+chiodo | il chiodo | i chiodi | цвях | Il quadro ha bisogno di un chiodo. | Для картини потрібен цвях. | ch
+cacciavite | il cacciavite | i cacciaviti | викрутка | Passami il cacciavite. | Подай мені викрутку. | cia
+trapano | il trapano | i trapani | дриль | Il vicino usa il trapano la domenica. | Сусід користується дрилем у неділю. | stress3
+nastro_adesivo | il nastro adesivo | i nastri adesivi | скотч | Mi serve il nastro adesivo. | Мені потрібен скотч. | s_z
+vite | la vite | le viti | шуруп, гвинт | Manca una vite. | Бракує одного гвинта. | -
+pinza | la pinza | le pinze | плоскогубці | Prendi la pinza. | Візьми плоскогубці. | z
+attrezzo | l'attrezzo | gli attrezzi | інструмент | Gli attrezzi sono in cantina. | Інструменти в підвалі. | doppie
+
+## emergency2 | Небезпека і допомога | A2 | 5
+ferito | ferito | - | поранений | Nessuno è ferito. | Ніхто не поранений. | r
+fumo | il fumo | - | дим | Vedo del fumo! | Я бачу дим! | -
+incendio | l'incendio | gli incendi | пожежа | C'è un incendio nel bosco. | У лісі пожежа. | ci
+pronto_soccorso | il pronto soccorso | - | відділення невідкладної допомоги | Dov'è il pronto soccorso? | Де відділення невідкладної допомоги? | doppie
+emergenza | l'emergenza | le emergenze | надзвичайна ситуація | È un'emergenza! | Це надзвичайна ситуація! | gi
+aiuto | l'aiuto | gli aiuti | допомога | Ho bisogno di aiuto. | Мені потрібна допомога. | -
+pericolo | il pericolo | i pericoli | небезпека | Attenzione, pericolo! | Увага, небезпека! | stress3
+
+## movement | Куди: рух | A2 | 5
+attraverso | attraverso | - | через, крізь | Passiamo attraverso il parco. | Ми йдемо через парк. | doppie
+lungo2 | lungo il | - | уздовж | Camminiamo lungo il fiume. | Ми йдемо вздовж річки. | -
+verso | verso | - | у бік, до | Il cane corre verso di me. | Собака біжить до мене. | r
+oltre | oltre | - | повз, за, далі | La farmacia è oltre il ponte. | Аптека за мостом. | -
+dentro | dentro | - | усередині, всередину | Il gatto è dentro la scatola. | Кіт усередині коробки. | r
+fuori | fuori | - | надворі, назовні | Fuori fa freddo. | Надворі холодно. | r
+intorno | intorno a | - | навколо | Corriamo intorno al lago. | Ми бігаємо навколо озера. | r
+
+## house6 | Будинок зсередини | A2 | 5
+al_piano_di_sopra | al piano di sopra | - | поверхом вище, нагорі | La camera è al piano di sopra. | Спальня поверхом вище. | -
+giu | giù | - | вниз, унизу | Vieni giù, la cena è pronta! | Спускайся, вечеря готова! | accento
+campanello | il campanello | i campanelli | дверний дзвінок | Il campanello è rotto. | Дзвінок зламаний. | doppie
+ingresso | l'ingresso | gli ingressi | вхід, передпокій | Lascia le scarpe all'ingresso. | Залиш взуття в передпокої. | doppie
+soffitta | la soffitta | le soffitte | горище | In soffitta ci sono vecchi libri. | На горищі старі книжки. | doppie
+corridoio | il corridoio | i corridoi | коридор | Il bagno è in fondo al corridoio. | Ванна в кінці коридору. | doppie
+soffitto | il soffitto | i soffitti | стеля | C'è un ragno sul soffitto. | На стелі павук. | doppie
+
+## sightseeing | Екскурсія містом | A2 | 5
+visita_guidata | la visita guidata | le visite guidate | екскурсія з гідом | La visita guidata dura un'ora. | Екскурсія з гідом триває годину. | stress3
+statua | la statua | le statue | статуя | Un uccello dorme sulla statua. | Пташка спить на статуї. | -
+attrazione | l'attrazione | le attrazioni | пам'ятка, атракція | Il Colosseo è un'attrazione famosa. | Колізей — відома пам'ятка. | z
+palazzo | il palazzo | i palazzi | палац, будинок | Il palazzo ha cento finestre. | У палаці сто вікон. | z
+fontana | la fontana | le fontane | фонтан | Butto una moneta nella fontana. | Я кидаю монету у фонтан. | -
+torre | la torre | le torri | вежа | La torre di Pisa è storta. | Пізанська вежа похила. | r
+guida | la guida | le guide | гід; путівник | La guida parla tre lingue. | Гід говорить трьома мовами. | gu
+
+## character3 | Який він? | A2 | 5
+amichevole | amichevole | - | привітний, дружній | Il cane del vicino è amichevole. | Сусідський собака дружній. | ch
+serio | serio | - | серйозний | Perché sei così serio? | Чому ти такий серйозний? | r
+maleducato | maleducato | - | невихований | Il cameriere è maleducato. | Офіціант невихований. | -
+severo | severo | - | суворий | La professoressa è severa. | Викладачка сувора. | r
+laborioso | laborioso | - | працьовитий | Le formiche sono laboriose. | Мурахи працьовиті. | r
+pigro | pigro | - | лінивий | Il mio gatto è molto pigro. | Мій кіт дуже лінивий. | r
+educato | educato | - | ввічливий, вихований | È un ragazzo educato. | Він вихований хлопець. | -
+
+## party2 | Вечірка | A2 | 5
+sorpresa | la sorpresa | le sorprese | сюрприз | Ho una sorpresa per te. | У мене для тебе сюрприз. | r
+maschera | la maschera | le maschere | маска | A Venezia tutti portano una maschera. | У Венеції всі носять маски. | ch
+decorazione | la decorazione | le decorazioni | прикраса | Le decorazioni sono pronte. | Прикраси готові. | z
+cin_cin | cin cin! | - | будьмо! | Alla nostra amicizia, cin cin! | За нашу дружбу, будьмо! | ci
+padrone | il padrone di casa | i padroni di casa | господар | Il padrone di casa cucina bene. | Господар добре готує. | r
+invitato | l'invitato | gli invitati | запрошений гість | Gli invitati arrivano alle otto. | Гості приходять о восьмій. | -
+palloncino | il palloncino | i palloncini | повітряна кулька | Il palloncino è volato via. | Кулька полетіла. | ci
+
+## past6 | Минулий час 6 | A2 | 5
+caduto | caduto | - | упав (cadere → è caduto) | Sono caduto dalla bicicletta. | Я впав з велосипеда. | -
+arrivato | arrivato | - | прибув (arrivare → è arrivato) | Il treno è arrivato in orario. | Потяг прибув вчасно. | doppie
+disegnato | disegnato | - | намалював (disegnare → ha disegnato) | Ha disegnato un elefante viola. | Він намалював фіолетового слона. | gn
+nascosto | nascosto | - | сховав (nascondere → ha nascosto) | Chi ha nascosto i biscotti? | Хто сховав печиво? | -
+messo | messo | - | поклав (mettere → ha messo) | Dove ho messo gli occhiali? | Куди я поклав окуляри? | doppie
+vinto | vinto | - | виграв (vincere → ha vinto) | Abbiamo vinto la partita! | Ми виграли матч! | -
+detto | detto | - | сказав (dire → ha detto) | Che cosa hai detto? | Що ти сказав? | doppie
+
+## language | Вчимо мову | A2 | 5
+esercitarsi | esercitarsi | - | вправлятися | Bisogna esercitarsi ogni giorno. | Треба вправлятися щодня. | ci
+grammatica | la grammatica | - | граматика | La grammatica italiana mi piace. | Італійська граматика мені подобається. | stress3
+pronunciare | pronunciare | - | вимовляти | Come si pronuncia questa parola? | Як вимовляється це слово? | cia
+vocabolario | il vocabolario | i vocabolari | словниковий запас, словник | Il mio vocabolario è ancora piccolo. | Мій словниковий запас ще малий. | r
+correntemente | correntemente | - | вільно (про мову) | Parla correntemente tre lingue. | Він вільно говорить трьома мовами. | doppie
+accento | l'accento | gli accenti | акцент, наголос | Hai un bell'accento. | У тебе гарний акцент. | ci
+correggere | correggere | - | виправляти | Mi puoi correggere? | Можеш мене виправляти? | stress3
+
+## it_settings | IT: налаштування | A2 | 5
+modalita | la modalità | le modalità | режим | Attiva la modalità aereo. | Увімкни режим польоту. | accento
+volume | il volume | i volumi | гучність | Abbassa il volume, per favore. | Зменш гучність, будь ласка. | -
+luminosita | la luminosità | - | яскравість | La luminosità è troppo bassa. | Яскравість занизька. | accento
+ripristinare | ripristinare | - | скинути, відновити (налаштування) | Vuoi ripristinare le impostazioni? | Хочеш скинути налаштування? | r
+sfondo | lo sfondo | gli sfondi | фон, шпалери | Il mio cane è lo sfondo del telefono. | Мій собака — на шпалерах телефона. | art_lo
+disinstallare | disinstallare | - | видалити (програму) | Come posso disinstallare questa app? | Як видалити цей застосунок? | doppie
+lingua_sistema | la lingua del sistema | - | мова системи | Cambia la lingua del sistema. | Зміни мову системи. | gu
+
+## it_video | IT: відеодзвінок | A2 | 5
+microfono | il microfono | i microfoni | мікрофон | Il microfono è spento. | Мікрофон вимкнений. | stress3
+silenziare | silenziare | - | вимкнути звук | Puoi silenziare il telefono? | Можеш вимкнути звук телефона? | z
+cuffie | le cuffie | - | навушники | Lavoro sempre con le cuffie. | Я завжди працюю в навушниках. | doppie
+webcam | la webcam | le webcam | вебкамера | Il gatto guarda nella webcam. | Кіт дивиться у вебкамеру. | -
+eco | l'eco | - | відлуння | Sento un'eco nella chiamata. | Я чую відлуння під час дзвінка. | -
+partecipante | il partecipante | i partecipanti | учасник | Ci sono dieci partecipanti. | Є десять учасників. | r
+videochiamata | la videochiamata | le videochiamate | відеодзвінок | La videochiamata comincia adesso. | Відеодзвінок починається зараз. | ch
+
+## ai_learn | ШІ: вчимося з ШІ | A2 | 5
+lezione | la lezione | le lezioni | урок | La lezione è finita. | Урок закінчився. | z
+quiz | il quiz | i quiz | вікторина, тест | Facciamo un quiz! | Пройдімо вікторину! | -
+scheda | la scheda | le schede | картка | Ripasso con le schede. | Я повторюю за картками. | ch
+spiegazione | la spiegazione | le spiegazioni | пояснення | La spiegazione è chiara. | Пояснення зрозуміле. | z
+semplificare | semplificare | - | спростити | Puoi semplificare il testo? | Можеш спростити текст? | -
+consiglio | il consiglio | i consigli | порада | Mi dai un consiglio? | Даси мені пораду? | gli
+livello | il livello | i livelli | рівень | Il mio livello è A2. | Мій рівень — A2. | doppie
