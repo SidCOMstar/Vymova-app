@@ -1,0 +1,223 @@
+# Словничок читання Vymova ES: форми слів із текстів, яких нема серед слів застосунку.
+# слово | переклад (так, як слово вжито в текстах)
+el | (артикль чоловічого роду)
+la | (артикль жіночого роду); її
+los | (артикль чоловічого роду, множина); їх
+las | (артикль жіночого роду, множина)
+lo | це, його; lo siento = на жаль, вибачте
+un | (неозначений артикль чоловічого роду); один
+una | (неозначений артикль жіночого роду); одна
+unos | близько (unos veinte = десь двадцять)
+unas | близько (unas dos horas = десь дві години)
+a | до, на, о (годині)
+al | до, в (a + el); al mes = на місяць
+de | з, від; також родовий відмінок
+del | (de + el) — родовий відмінок
+en | у, в, на
+con | з (разом)
+sin | без
+por | за, через; por semana = на тиждень
+para | для, щоб
+desde | від, з (якогось часу або місця)
+y | і, та
+o | або
+si | якщо
+como | як; оскільки
+aun | aun así = і все одно
+así | так; aun así = і все одно
+después | потім, після цього
+debajo | під (debajo de)
+antelación | con antelación = заздалегідь
+quizá | можливо
+ella | вона, нею
+mi | мій, моя
+mis | мої
+tu | твій, твоя
+su | ваш, його, її, їхній
+sus | ваші, його, її, їхні
+nuestro | наш
+nuestra | наша, наш
+ese | той, цей
+eso | це, те
+esta | ця
+este | цей
+estas | ці
+se | -ся (зворотна частка): se rompió = зламався
+le | вам, йому, їй
+cada | кожен, що-
+todos | усі
+otras | інші
+mucha | багато
+mucho | дуже, багато
+muchas | багато
+muchos | багато
+poco | трохи (un poco de)
+pocos | кілька, небагато
+ninguna | жодна
+cualquier | будь-який
+cualquiera | будь-хто
+alguien | хтось
+mismo | самий; hoy mismo = сьогодні ж
+soy | (я) є: soy Pablo = я Пабло
+es | (він, вона, воно) є; (ви) є
+son | (вони) є
+somos | (ми) є
+fue | був, була
+está | (він, вона) є, перебуває
+estáis | (ви) є: estáis invitados = ви запрошені
+estuvo | був, була (якийсь час)
+estén | були (щоб були)
+ha | (допоміжне слово минулого часу): ha pasado = сталося
+has | (ти): has hecho = ти зробив
+he | (я): he perdido = я втратив
+hemos | (ми): hemos vuelto = ми повернулися
+haber | бути, матися: va a haber = буде
+hay | є, мається
+tiene | має, (ви) маєте
+tienes | (ти) маєш
+tenemos | (ми) маємо
+va | іде; va a + дієслово = буде щось робити
+vivo | (я) живу
+vive | (він) живе, (ви) живете
+hago | (я) роблю
+hacemos | (ми) робимо
+hace | робить; no hace falta = не потрібно
+hecho | зробив (has hecho = ти зробив)
+haz | зроби
+puede | може, (ви) можете
+debe | мусить, має
+abre | відкрий
+toca | торкнися
+busca | шукай; (він) шукає
+buscamos | (ми) шукаємо
+escribe | напиши
+elige | вибери
+crea | створи
+pulsa | натисни
+termina | закінчується
+empieza | починається
+venga | прийдіть
+traiga | принесіть, візьміть із собою
+llame | зателефонуйте
+lleve | візьміть, принесіть
+compre | купіть
+guarda | збережи
+guardo | (я) зберігаю
+apagues | no apagues = не вимикай
+reinicia | se reinicia = перезапускається
+dura | триває
+alquila | se alquila = здається в оренду
+cuesta | коштує
+incluida | включена
+permiten | se permiten = дозволені
+rompió | se rompió = зламався
+subo | (я) завантажую (в хмару)
+perdido | втратив (he perdido)
+preocupe | no se preocupe = не хвилюйтеся
+necesita | (вам) потрібно
+descrito | описав (ha descrito)
+explica | поясни
+indica | вкажи
+pasado | сталося (ha pasado)
+ayuda | допомагає
+contestamos | (ми) відповідаємо
+empadronarse | зареєструватися за місцем проживання
+dan | дають
+aprende | вчиться, навчається
+repiten | se repiten = повторюються
+revisan | перевіряють
+revisarán | перевірятимуть
+equivoca | se equivoca = помиляється
+mira | дивись; mira bien = добре перевіряй
+queremos | (ми) хочемо
+quieres | (ти) хочеш
+ofrecemos | (ми) пропонуємо
+envíanos | надішли нам
+recogemos | (ми) збираємо
+funcione | працювала (щоб працювала)
+salen | виходять, залишають
+compartimos | (ми) ділимося, передаємо
+cambian | (вони) змінюються
+avisaremos | (ми) попередимо
+publicó | se publicó = опублікували
+detectó | виявила
+llegó | прийшов, прийшла
+vuelto | повернулися (hemos vuelto)
+pedimos | (ми) просимо
+trabaja | працює
+destacan | підкреслюють
+temen | бояться
+pierda | втратить
+resulta | виявляється, є
+prefieren | віддають перевагу, воліють
+mantiene | підтримує
+respeta | дотримується, поважає
+miran | (вони) дивляться
+descubren | se descubren = знаходяться, виявляються
+lee | прочитай
+agradecemos | (ми) вдячні
+router | роутер
+wifi | Wi-Fi, бездротовий інтернет
+lista | список
+cuenta | обліковий запис, акаунт
+letras | літери
+cita | запис (до лікаря), зустріч
+teléfono | телефон
+favor | por favor = будь ласка
+primer | перший
+primero | спершу; перший
+uno | один; перше число місяця
+tarde | por la tarde = увечері, після обіду; demasiado tarde = надто пізно
+sanitaria | tarjeta sanitaria = медична картка
+bienvenido | ласкаво просимо
+invitados | запрошені
+inscripción | запис, реєстрація
+español | іспанська мова
+curso | курс
+septiembre | вересень
+seguro | безпечний
+solo | лише; сам
+menos | al menos = щонайменше; менше
+copia | копія
+disco | диск
+externo | зовнішній
+luz | світло; електрика
+ochocientos | вісімсот
+captura | captura de pantalla = знімок екрана
+operativo | sistema operativo = операційна система
+certificado | довідка
+inteligencia | інтелект; розум
+artificial | штучний
+cosas | речі, те
+cuidado | con cuidado = уважно, обережно
+ganas | ganas de aprender = бажання вчитися
+falta | no hace falta = не потрібно
+flexible | гнучкий
+perfecto | ідеальний
+final | кінець
+imprescindibles | конче необхідні
+información | інформація
+partir | a partir de ahora = відтепер
+servicio | сервіс, служба
+parado | зупинений, що не працює
+anterior | попередній
+cambio | зміна; en cambio = натомість, а от
+afectados | яких це зачепило, постраждалі
+defensores | прихильники, захисники
+críticos | критики
+ahorro | економія
+libertad | свобода
+equipo | команда
+vida | життя
+privada | особисте, приватне
+mixto | змішаний
+reglas | правила
+guía | посібник
+traducciones | переклади
+clase | заняття, урок
+claras | чіткі, зрозумілі
+Bilbao | Більбао (місто на півночі Іспанії)
+Valencia | Валенсія (місто на сході Іспанії)
+Pablo | Пабло (ім'я)
+siento | lo siento = на жаль, вибачте
+bien | добре

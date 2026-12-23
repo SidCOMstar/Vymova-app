@@ -100,6 +100,17 @@ String fileKey(String word) {
   return key.replaceAll(RegExp('[^a-z0-9]'), '_');
 }
 
+/// Ключ слова, у якому видно й наголос: papa → papa, papá → papa1. Потрібен
+/// тренажеру звуків і словничку читання Vymova ES, де є обидва слова.
+String accentKey(String word) => fileKey(
+  isEs
+      ? word.toLowerCase().replaceAllMapped(
+          RegExp('[áéíóú]'),
+          (m) => '${foldAccents(m[0]!)}1',
+        )
+      : word,
+);
+
 /// Французькі, іспанські й італійські літери без значків: é → e, ç → c, œ → oe,
 /// ñ → n (малі літери).
 String foldAccents(String s) => s
