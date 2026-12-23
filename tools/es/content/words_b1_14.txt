@@ -1,0 +1,145 @@
+# B1 частина 14.
+
+## second_hand | Вживані речі | B1 | 14
+de segunda mano | - | вживаний, з рук | Compro ropa de segunda mano. | Я купую вживаний одяг. | mano
+usado | +usada | вживаний, ношений | Es un coche usado. | Це вживана машина. | s
+como nuevo | - | як новий | El sofá está como nuevo. | Диван як новий. | ue
+negociar | - | торгуватися, домовлятися | ¿Podemos negociar el precio? | Можемо поторгуватися? | c_th
+el anticuario | - | антиквар; антикварна крамниця | Lo compré en un anticuario. | Я купив це в антикварній крамниці. | cua
+el comprador | - | покупець | Ya tengo comprador. | У мене вже є покупець. | -
+el precio fijo | - | фіксована ціна | Tiene precio fijo. | Ціна фіксована. | j
+
+## podcasts | Подкасти | B1 | 14
+el pódcast | - | подкаст | Escucho un pódcast en español. | Я слухаю подкаст іспанською. | eng
+el episodio | - | епізод, випуск | Este episodio es muy bueno. | Цей випуск дуже хороший. | io
+el oyente | - | слухач | Los oyentes hacen preguntas. | Слухачі ставлять запитання. | y
+suscribirse | - | підписатися | Puedes suscribirte gratis. | Можна підписатися безкоштовно. | refl
+el presentador | - | ведучий | El presentador es muy gracioso. | Ведучий дуже дотепний. | -
+el invitado especial | - | запрошений гість | Hoy tenemos un invitado especial. | Сьогодні в нас особливий гість. | v
+el audiolibro | - | аудіокнига | En el coche pongo un audiolibro. | У машині я вмикаю аудіокнигу. | au
+
+## tennis | Теніс | B1 | 14
+la raqueta | - | ракетка | Se me ha roto la raqueta. | У мене зламалася ракетка. | qu
+la pista de tenis | - | тенісний корт | He reservado la pista de tenis. | Я забронював корт. | -
+la pelota de tenis | - | тенісний м'яч | He perdido la pelota de tenis. | Я загубив тенісний м'яч. | -
+el saque | - | подача | Tiene un saque muy fuerte. | У неї дуже сильна подача. | qu
+la red de la pista | - | сітка (на корті) | La pelota ha dado en la red. | М'яч влучив у сітку. | d_fin
+el adversario | - | супротивник | Mi adversario juega bien. | Мій супротивник грає добре. | v
+empatar | - | зіграти внічию | No me gusta empatar. | Я не люблю грати внічию. | inf
+
+## retirement | Пенсія | B1 | 14
+el plan de pensiones | - | пенсійний план | Tengo un plan de pensiones. | У мене є пенсійний план. | s
+la pensión | - | пенсія | Vive de su pensión. | Він живе на пенсію. | s
+jubilarse | - | виходити на пенсію | Quiere jubilarse pronto. | Він хоче скоро вийти на пенсію. | refl
+el jubilado | - | пенсіонер | Es un grupo de jubilados. | Це група пенсіонерів. | j
+la vejez | - | старість | Ahorro para la vejez. | Я відкладаю на старість. | z
+la residencia de mayores | - | будинок для літніх людей | Trabaja en una residencia de mayores. | Вона працює в будинку для літніх людей. | y
+el tiempo de ocio | - | дозвілля | Tengo más tiempo de ocio. | У мене більше дозвілля. | c_th
+
+## petrol_station | На заправці | B1 | 14
+echar gasolina | - | заправляти авто | Tenemos que echar gasolina. | Нам треба заправитися. | ch
+el surtidor | - | колонка (на заправці) | Estoy en el surtidor cuatro. | Я біля четвертої колонки. | r
+el diésel | - | дизель | El coche es diésel. | Машина дизельна. | acc
+el aceite del motor | - | моторна олива | Mira el aceite del motor. | Перевір моторну оливу. | c_th
+la presión de las ruedas | - | тиск у шинах | Comprueba la presión de las ruedas. | Перевір тиск у шинах. | r_ini
+el túnel de lavado | - | автомийка | Voy al túnel de lavado. | Я їду на автомийку. | acc
+el cargador eléctrico | - | зарядна станція | Aquí hay un cargador eléctrico. | Тут є зарядна станція. | acc
+
+## furniture | Меблі | B1 | 14
+el sillón | - | крісло | Este sillón es muy cómodo. | Це крісло дуже зручне. | ll
+la cómoda | - | комод | La ropa está en la cómoda. | Одяг у комоді. | acc
+montar un mueble | - | зібрати меблі | ¿Me ayudas a montar un mueble? | Допоможеш мені зібрати меблі? | ue
+la pieza | - | деталь | Falta una pieza. | Бракує однієї деталі. | z
+las instrucciones de montaje | - | інструкція зі складання | ¿Dónde están las instrucciones de montaje? | Де інструкція зі складання? | cc
+el sofá cama | - | диван-ліжко | Duermo en un sofá cama. | Я сплю на дивані-ліжку. | acc
+de madera | - | дерев'яний | Es una mesa de madera. | Це дерев'яний стіл. | -
+
+## storytelling | Розповідаємо історії | B1 | 14
+érase una vez | - | жив собі колись | Érase una vez un rey. | Жив собі колись король. | z
+el cuento | - | казка, оповідання | Mi abuela me contó un cuento. | Бабуся розповіла мені казку. | ue
+el protagonista | - | головний герой | El protagonista es un perro. | Головний герой — собака. | -
+de pronto | - | раптом | De pronto se abrió la puerta. | Раптом двері відчинилися. | -
+el misterio | - | таємниця | Es un misterio para mí. | Для мене це таємниця. | io
+el desenlace | - | розв'язка | Nadie esperaba ese desenlace. | Ніхто не чекав такої розв'язки. | c_th
+imaginarse | - | уявляти собі | No puedo imaginarme eso. | Не можу собі цього уявити. | refl
+
+## vet | У ветеринара | B1 | 14
+la cola del perro | - | хвіст собаки | La cola del perro es muy corta. | Хвіст у собаки дуже короткий. | -
+el transportín | - | переноска (для тварин) | El gato duerme en el transportín. | Кіт спить у переносці. | acc
+la pulga | - | блоха | El gato tiene pulgas. | У кота блохи. | g
+vacunar | - | вакцинувати | Hay que vacunar al cachorro. | Треба вакцинувати цуценя. | v
+el cachorro | - | цуценя | El cachorro tiene dos meses. | Цуценяті два місяці. | rr
+el microchip | - | мікрочип | Mi perro lleva microchip. | Мій собака має мікрочип. | ch
+el hocico | - | писок, морда | Tiene el hocico mojado. | У нього мокрий ніс. | h
+
+## olympics | Олімпіада | B1 | 14
+los Juegos Olímpicos | - | Олімпійські ігри | Veo los Juegos Olímpicos. | Я дивлюся Олімпійські ігри. | j
+el atleta | - | спортсмен, легкоатлет | El atleta entrena cada día. | Спортсмен тренується щодня. | -
+la antorcha | - | факел | Llevan la antorcha por la ciudad. | Факел несуть містом. | ch
+batir un récord | - | побити рекорд | Quiere batir un récord. | Він хоче побити рекорд. | acc
+el himno | - | гімн | Todos cantan el himno. | Усі співають гімн. | h
+el podio | - | п'єдестал | Los tres suben al podio. | Усі троє підіймаються на п'єдестал. | io
+representar | - | представляти | Quiere representar a su país. | Він хоче представляти свою країну. | r_ini
+
+## flatmates | Співмешканці | B1 | 14
+el compañero de piso | - | співмешканець | Busco compañero de piso. | Я шукаю співмешканця. | enye
+compartir piso | - | винаймати квартиру разом | Prefiero compartir piso. | Мені краще винаймати квартиру разом. | inf
+el turno de limpieza | - | черга прибирати | Hoy es mi turno de limpieza. | Сьогодні моя черга прибирати. | z
+la zona común | - | спільна зона | Hay que limpiar la zona común. | Треба прибрати спільну зону. | acc
+desordenado | +desordenada | неохайний, у безладі | Mi cuarto está desordenado. | У моїй кімнаті безлад. | -
+convivir | - | жити разом | No es fácil convivir. | Жити разом непросто. | v
+quedar libre | - | звільнитися (про кімнату) | La habitación va a quedar libre. | Кімната звільниться. | -
+
+## yoga | Йога | B1 | 14
+la esterilla | - | килимок (для йоги) | He traído mi esterilla. | Я взяв свій килимок. | ll
+la postura | - | поза, постава | Es una postura difícil. | Це складна поза. | r
+el equilibrio | - | рівновага | No pierdas el equilibrio. | Не втрать рівноваги. | qu
+la respiración | - | дихання | Controla la respiración. | Стеж за диханням. | cion
+meditar | - | медитувати | Me gusta meditar por la mañana. | Я люблю медитувати вранці. | inf
+el estiramiento | - | розтяжка | Empezamos con un estiramiento. | Починаємо з розтяжки. | ie
+la flexibilidad | - | гнучкість | La flexibilidad mejora poco a poco. | Гнучкість поступово покращується. | x
+
+## circus | Цирк | B1 | 14
+el payaso | - | клоун | El payaso hace reír a todos. | Клоун усіх смішить. | y
+el acróbata | - | акробат | El acróbata salta muy alto. | Акробат стрибає дуже високо. | acc
+el malabarista | - | жонглер | El malabarista tiene cinco pelotas. | У жонглера п'ять м'ячів. | b
+la carpa | - | цирковий намет; шатро | La carpa es muy grande. | Шатро дуже велике. | -
+el mago | - | фокусник | El mago saca un conejo. | Фокусник дістає кролика. | g
+el truco | - | трюк, фокус | ¿Cómo haces ese truco? | Як ти робиш цей фокус? | c_k
+la función de circo | id=funcion_circo | циркова вистава | La función de circo es a las cinco. | Циркова вистава о п'ятій. | cion
+
+## it_maps | IT: карти й навігація | B1 | 14
+la ubicación | - | місцезнаходження | Mándame tu ubicación. | Надішли мені своє місцезнаходження. | cion
+la ruta más corta | - | найкоротший маршрут | Es la ruta más corta. | Це найкоротший маршрут. | r_ini
+volver a calcular | - | перерахувати | El navegador va a volver a calcular. | Навігатор перерахує маршрут. | v
+el mapa sin conexión | - | офлайн-карта | Descarga el mapa sin conexión. | Завантаж офлайн-карту. | mapa
+llegar al destino | - | прибути до місця призначення | Vas a llegar al destino en diez minutos. | За десять хвилин ти будеш на місці. | inf
+el lugar cercano | - | місце поблизу | Busco un lugar cercano para comer. | Шукаю, де поїсти поблизу. | c_th
+activar la ubicación | - | увімкнути геолокацію | Tienes que activar la ubicación. | Треба увімкнути геолокацію. | cion
+
+## it_payments | IT: онлайн-платежі | B1 | 14
+el pago en línea | - | онлайн-платіж | El pago en línea es seguro. | Онлайн-платіж безпечний. | acc
+el recibo electrónico | - | електронний чек | Te mando el recibo electrónico. | Надсилаю тобі електронний чек. | c_th
+el pago rechazado | - | відхилений платіж | Tengo un pago rechazado. | У мене відхилений платіж. | ch
+la transferencia inmediata | - | миттєвий переказ | Hice una transferencia inmediata. | Я зробив миттєвий переказ. | c_th
+pagar con el móvil | - | платити телефоном | ¿Puedo pagar con el móvil? | Можна заплатити телефоном? | acc
+la estafa | - | шахрайство | Cuidado, es una estafa. | Обережно, це шахрайство. | -
+el pago seguro | - | безпечний платіж | La página ofrece un pago seguro. | Сторінка пропонує безпечний платіж. | g
+
+## ai_music | ШІ і творчість | B1 | 14
+componer | - | складати (музику) | El programa puede componer canciones. | Програма може складати пісні. | inf
+la imagen generada | - | згенероване зображення | Es una imagen generada. | Це згенероване зображення. | ge
+creativo | +creativa | творчий | Eres muy creativo. | Ти дуже творчий. | v
+el videoclip | - | музичний кліп | He visto su videoclip. | Я бачив його кліп. | eng
+la obra de arte | - | витвір мистецтва | ¿Es una obra de arte? | Це витвір мистецтва? | -
+la melodía | - | мелодія | Es una melodía triste. | Це сумна мелодія. | io
+la imaginación | - | уява | Tienes mucha imaginación. | У тебе багата уява. | cion
+
+## docs_accessibility | Документація: доступність | B1 | 14
+la accesibilidad | - | доступність | La accesibilidad es para todos. | Доступність — для всіх. | cc
+el lector de pantalla | - | програма зчитування з екрана | Funciona con un lector de pantalla. | Працює з програмою зчитування з екрана. | ll
+el contraste | - | контраст | Aumenta el contraste. | Збільш контраст. | -
+el tamaño de letra | - | розмір шрифту | Cambia el tamaño de letra. | Зміни розмір шрифту. | enye
+la persona con discapacidad | - | людина з інвалідністю | Ayuda a las personas con discapacidad. | Це допомагає людям з інвалідністю. | d_fin
+la imagen con descripción | - | зображення з описом | Usa una imagen con descripción. | Використовуй зображення з описом. | cion
+accesible | - | доступний (для всіх) | La página es accesible. | Сторінка доступна. | cc

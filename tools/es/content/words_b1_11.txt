@@ -1,0 +1,145 @@
+# B1 частина 11.
+
+## lost_found | Загублене | B1 | 11
+desaparecer | - | зникати | No puede desaparecer así. | Воно не могло просто так зникнути. | c_th
+la recompensa | - | винагорода | Ofrecen una recompensa. | Пропонують винагороду. | r_ini
+el propietario | - | власник | Buscamos al propietario. | Шукаємо власника. | io
+sin dejar rastro | - | безслідно | Se fue sin dejar rastro. | Він зник безслідно. | r_ini
+por todas partes | - | усюди | He buscado por todas partes. | Я всюди шукав. | -
+la descripción del objeto | - | опис предмета | Necesito una descripción del objeto. | Мені потрібен опис предмета. | j
+denunciar | - | заявляти (в поліцію) | Quiero denunciar la pérdida. | Я хочу заявити про втрату. | c_th
+
+## swimming | Плавання | B1 | 11
+bucear | - | пірнати | En verano voy a bucear. | Улітку я пірнатиму. | c_th
+las gafas de natación | - | окуляри для плавання | ¿Dónde están mis gafas de natación? | Де мої окуляри для плавання? | cion
+hacer pie | - | діставати дна ногами | Aquí no puedo hacer pie. | Тут я не дістаю дна. | ie
+el chaleco salvavidas | - | рятувальний жилет | Ponte el chaleco salvavidas. | Одягни рятувальний жилет. | v
+poco profundo | - | мілкий | Aquí es poco profundo. | Тут мілко. | -
+flotar | - | триматися на воді | Primero aprende a flotar. | Спершу навчися триматися на воді. | inf
+la orilla | - | берег | Nadamos hasta la orilla. | Ми пливемо до берега. | ll
+
+## dentist | Стоматолог | B1 | 11
+la caries | - | карієс | Tienes una caries. | У тебе карієс. | r
+el nervio | - | нерв | El nervio del diente me duele. | Нерв у зубі болить. | v
+la corona dental | - | зубна коронка | Me ponen una corona dental. | Мені ставлять коронку. | stress_l
+la limpieza dental | - | чистка зубів (у лікаря) | Pido cita para una limpieza dental. | Я записуюся на чистку зубів. | z
+la anestesia | - | анестезія | Me pusieron anestesia. | Мені зробили анестезію. | s
+sacar una muela | - | вирвати зуб | Me tienen que sacar una muela. | Мені мають вирвати зуб. | ue
+la mandíbula | - | щелепа | Me duele la mandíbula. | У мене болить щелепа. | acc
+
+## mountains | Гори | B1 | 11
+el glaciar | - | льодовик | El glaciar es cada año más pequeño. | Льодовик щороку меншає. | c_th
+el teleférico | - | канатна дорога | Subimos en teleférico. | Ми підіймаємося канаткою. | acc
+la avalancha | - | лавина | Hay peligro de avalancha. | Є небезпека лавини. | ch
+el refugio de montaña | - | гірський притулок | Dormimos en un refugio de montaña. | Ми ночуємо в гірському притулку. | ge
+escalar | - | лазити по скелях | Me gusta escalar. | Я люблю скелелазіння. | sc_k
+la roca | - | скеля, камінь | La roca es muy dura. | Скеля дуже тверда. | r_ini
+la altura | - | висота | Tengo miedo a la altura. | Я боюся висоти. | -
+
+## feedback | Відгуки | B1 | 11
+la crítica | - | критика; рецензія | Acepto la crítica. | Я приймаю критику. | acc
+criticar | - | критикувати | Es fácil criticar. | Критикувати легко. | inf
+el elogio | - | похвала | Gracias por el elogio. | Дякую за похвалу. | ge
+la encuesta | - | опитування | Rellena la encuesta, por favor. | Заповни опитування, будь ласка. | ue
+constructivo | +constructiva | конструктивний | Es un comentario constructivo. | Це конструктивний коментар. | v
+la satisfacción | - | задоволення | Es una gran satisfacción. | Це велике задоволення. | cc
+positivo | +positiva | позитивний | La respuesta fue positiva. | Відповідь була позитивна. | v
+
+## reactions | Реакції | B1 | 11
+¡qué pena! | - | як шкода! | ¡Qué pena, no puedo ir! | Як шкода, я не можу піти! | qu
+¡qué suerte! | - | от щастить! | ¡Qué suerte tienes! | Як тобі щастить! | qu
+¡no me digas! | - | та невже! | ¡No me digas que te casas! | Невже ти одружуєшся! | -
+¡qué horror! | - | який жах! | ¡Qué horror, cuánta gente! | Який жах, скільки людей! | qu
+menos mal | - | добре, що так | Menos mal que has venido. | Добре, що ти прийшов. | stress_l
+¡ánimo! | - | тримайся! | ¡Ánimo, ya queda poco! | Тримайся, вже недовго! | acc
+¡enhorabuena! | - | вітаю! | ¡Enhorabuena por el trabajo! | Вітаю з роботою! | h_in
+
+## commute | Дорога на роботу | B1 | 11
+la línea de metro | - | лінія метро | ¿Qué línea de metro es? | Яка це лінія метро? | acc
+el trayecto | - | шлях, поїздка | El trayecto dura media hora. | Дорога триває пів години. | y
+hacer transbordo | - | пересідати | Tengo que hacer transbordo en Sol. | Мені треба пересісти на станції «Соль». | h
+el abono de transporte | - | проїзний | Compro el abono de transporte. | Я купую проїзний. | b
+compartir coche | - | їздити разом (однією машиною) | Es barato compartir coche. | Їздити однією машиною дешево. | ch
+el asiento libre | - | вільне місце | No hay ningún asiento libre. | Немає жодного вільного місця. | ie
+ir de pie | - | їхати стоячи | Siempre tengo que ir de pie. | Мені завжди доводиться їхати стоячи. | ie
+
+## night_out | Вечір у місті | B1 | 11
+la discoteca | - | дискотека, клуб | La discoteca abre a medianoche. | Клуб відчиняється опівночі. | sc_k
+salir de copas | - | піти випити в бар | ¿Te apetece salir de copas? | Хочеш піти випити? | -
+el brindis | - | тост | Quiero hacer un brindis. | Я хочу виголосити тост. | -
+¡salud! | - | будьмо!; будь здоров! | ¡Salud, amigos! | Будьмо, друзі! | d_fin
+la resaca | - | похмілля | Tengo una resaca terrible. | У мене жахливе похмілля. | r_ini
+la madrugada | - | досвітня пора | Volvimos de madrugada. | Ми повернулися вдосвіта. | -
+el cóctel | - | коктейль | Este cóctel no lleva alcohol. | Цей коктейль без алкоголю. | acc
+
+## budget | Бюджет | B1 | 11
+el presupuesto | - | бюджет; кошторис | Tenemos un presupuesto pequeño. | У нас невеликий бюджет. | ue
+los ingresos | - | доходи | Mis ingresos han bajado. | Мої доходи впали. | g
+los gastos fijos | - | постійні витрати | Tengo muchos gastos fijos. | У мене багато постійних витрат. | j
+los ahorros | - | заощадження | Gasté todos mis ahorros. | Я витратив усі заощадження. | h_mid
+permitirse | - | дозволити собі | No puedo permitirme un coche. | Я не можу дозволити собі машину. | refl
+la cuenta corriente | - | поточний рахунок | Abro una cuenta corriente. | Я відкриваю поточний рахунок. | ue
+gastar demasiado | - | витрачати забагато | No quiero gastar demasiado. | Я не хочу витрачати забагато. | inf
+
+## shopping_mall | Торговий центр | B1 | 11
+las escaleras mecánicas | - | ескалатор | Sube por las escaleras mecánicas. | Піднімайся ескалатором. | acc
+los grandes almacenes | - | універмаг | Compro en los grandes almacenes. | Я купую в універмазі. | c_th
+la planta de arriba | - | верхній поверх | La ropa está en la planta de arriba. | Одяг на верхньому поверсі. | rr
+la hora de cierre | - | час зачинення | La hora de cierre es a las diez. | Зачиняються о десятій. | ie
+el horario de apertura | - | години роботи | ¿Cuál es el horario de apertura? | Які години роботи? | h
+la zona de restaurantes | - | фудкорт | Comemos en la zona de restaurantes. | Ми їмо на фудкорті. | au
+la tarjeta regalo | - | подарункова картка | Le compré una tarjeta regalo. | Я купив їй подарункову картку. | j
+
+## hospital | Лікарня | B1 | 11
+el quirófano | - | операційна | Está en el quirófano. | Він в операційній. | qu
+el paciente | - | пацієнт | El paciente está mejor. | Пацієнтові краще. | c_th
+el cirujano | - | хірург | El cirujano tiene mucha experiencia. | Хірург дуже досвідчений. | j
+ingresar | - | класти в лікарню | Lo van a ingresar hoy. | Його сьогодні покладуть у лікарню. | inf
+dar el alta | - | виписати з лікарні | Mañana me van a dar el alta. | Завтра мене випишуть. | el_aguila
+la camilla | - | ноші, каталка | Lo llevan en camilla. | Його везуть на каталці. | ll
+el horario de visitas | - | години відвідування | El horario de visitas es por la tarde. | Відвідування — по обіді. | v
+
+## laundry | Прання | B1 | 11
+la mancha | - | пляма | La mancha no sale. | Пляма не відпирається. | ch
+el suavizante | - | кондиціонер для білизни | No queda suavizante. | Кондиціонер закінчився. | sua
+el tendedero | - | сушарка для білизни | Pon la camisa en el tendedero. | Повісь сорочку на сушарку. | -
+tender la ropa | - | розвішувати білизну | Voy a tender la ropa. | Я розвішу білизну. | r_ini
+encoger | - | сісти (про одяг) | El jersey va a encoger. | Светр сяде. | ge
+la tintorería | - | хімчистка | Llevo el traje a la tintorería. | Я несу костюм у хімчистку. | io
+la pinza | - | прищіпка | Dame una pinza para la ropa. | Дай мені прищіпку. | z
+
+## it_keyboard | IT: клавіатура | B1 | 11
+el atajo de teclado | - | комбінація клавіш | Aprende este atajo de teclado. | Вивчи цю комбінацію клавіш. | j
+la barra espaciadora | - | пробіл (клавіша) | Pulsa la barra espaciadora. | Натисни пробіл. | rr
+la tecla de borrar | - | клавіша видалення | Usa la tecla de borrar. | Користуйся клавішею видалення. | rr
+la mayúscula | - | велика літера | Empieza con mayúscula. | Починається з великої літери. | y
+la minúscula | - | мала літера | Escribe todo en minúscula. | Пиши все малими літерами. | sc_k
+hacer doble clic | - | двічі клацнути | Tienes que hacer doble clic. | Треба двічі клацнути. | c_k
+la tecla de flecha | - | клавіша зі стрілкою | Pulsa la tecla de flecha. | Натисни клавішу зі стрілкою. | ch
+
+## it_ticket | IT: заявка в підтримку | B1 | 11
+la incidencia | - | інцидент, проблема | He abierto una incidencia. | Я створив заявку. | c_th
+cerrar la incidencia | - | закрити заявку | Ya podemos cerrar la incidencia. | Ми вже можемо закрити заявку. | c_th
+el nivel de prioridad | - | рівень пріоритету | El nivel de prioridad es alto. | Рівень пріоритету високий. | d_fin
+resuelto | +resuelta | вирішений | El problema está resuelto. | Проблему вирішено. | part_irr
+el técnico | - | технік, фахівець | El técnico viene mañana. | Технік прийде завтра. | acc
+el tiempo de respuesta | - | час відповіді | El tiempo de respuesta es corto. | Час відповіді короткий. | ue
+el acceso remoto | - | віддалений доступ | Necesito acceso remoto. | Мені потрібен віддалений доступ. | cc
+
+## ai_privacy | ШІ і приватність | B1 | 11
+los datos personales | - | персональні дані | No escribas tus datos personales. | Не пиши своїх персональних даних. | stress_l
+confidencial | - | конфіденційний | Este documento es confidencial. | Цей документ конфіденційний. | stress_l
+el consentimiento | - | згода | Necesitamos su consentimiento. | Нам потрібна ваша згода. | ie
+anónimo | +anónima | анонімний | La encuesta es anónima. | Опитування анонімне. | acc
+cifrado | +cifrada | зашифрований | El mensaje está cifrado. | Повідомлення зашифроване. | c_th
+la protección de datos | - | захист даних | Es una ley de protección de datos. | Це закон про захист даних. | cc
+borrar los datos | - | видалити дані | Quiero borrar los datos. | Я хочу видалити дані. | rr
+
+## docs_config | Документація: налаштування | B1 | 11
+el archivo de configuración | - | файл конфігурації | Edita el archivo de configuración. | Відредагуй файл конфігурації. | cion
+el valor predeterminado | - | значення за замовчуванням | El valor predeterminado es cero. | Значення за замовчуванням — нуль. | v
+habilitar | - | увімкнути (функцію) | Hay que habilitar esta función. | Треба увімкнути цю функцію. | h
+deshabilitar | - | вимкнути (функцію) | Puedes deshabilitar el sonido. | Можеш вимкнути звук. | h_mid
+personalizar | - | налаштувати під себе | Me gusta personalizar el menú. | Я люблю налаштовувати меню під себе. | z
+la preferencia | - | налаштування; перевага | Guarda tus preferencias. | Збережи свої налаштування. | c_th
+obligatorio | +obligatoria | обов'язковий | El nombre es obligatorio. | Ім'я обов'язкове. | r

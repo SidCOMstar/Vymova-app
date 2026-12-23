@@ -1,0 +1,145 @@
+# B1 частина 5.
+
+## contest | Змагання | B1 | 5
+el concurso | - | конкурс | He ganado un concurso de cocina. | Я виграв кулінарний конкурс. | c_k
+el torneo | - | турнір | El torneo dura una semana. | Турнір триває тиждень. | ee
+el rival | - | суперник | Mi rival es muy fuerte. | Мій суперник дуже сильний. | r_ini
+el aficionado | - | уболівальник; любитель | Los aficionados cantan en el estadio. | Уболівальники співають на стадіоні. | c_th
+la victoria | - | перемога | Celebramos la victoria. | Ми святкуємо перемогу. | v
+la derrota | - | поразка | Fue una derrota triste. | Це була сумна поразка. | rr
+la medalla | - | медаль | Tengo una medalla de plata. | У мене є срібна медаль. | ll
+
+## fault | Хто винен | B1 | 5
+la culpa | - | провина | No es culpa tuya. | Це не твоя провина. | -
+culpar | - | звинувачувати | No quiero culpar a nadie. | Я не хочу нікого звинувачувати. | inf
+la excusa | - | відмовка | Siempre tienes una excusa. | У тебе завжди є відмовка. | x
+el malentendido | - | непорозуміння | Fue un malentendido. | Це було непорозуміння. | stress_l
+a propósito | - | навмисно | Lo hizo a propósito. | Він зробив це навмисно. | acc
+sin querer | - | ненавмисно | Lo rompí sin querer. | Я ненавмисно це розбив. | qu
+estropear | - | зіпсувати | No quiero estropear la sorpresa. | Я не хочу зіпсувати сюрприз. | ee
+
+## ing_verbs | Дієслово + інфінітив | B1 | 5
+evitar | - | уникати | Quiero evitar el tráfico. | Я хочу уникнути заторів. | inf
+intentar | - | намагатися | Voy a intentar llegar a tiempo. | Я спробую прийти вчасно. | inf
+pensar en | - | думати про | No dejo de pensar en el examen. | Я не перестаю думати про іспит. | inf
+no soportar | - | терпіти не могти | No soporto el ruido. | Терпіти не можу шуму. | r
+tener ganas de | - | мати бажання | No tengo ganas de salir. | Я не маю бажання виходити. | g
+atreverse a | - | наважуватися | Quiero atreverme a hablar. | Я хочу наважитися заговорити. | refl
+ponerse a | - | братися, починати | Tengo que ponerme a estudiar. | Мені треба братися за навчання. | refl
+
+## generations | Покоління | B1 | 5
+el pariente | - | родич | Tengo parientes en Polonia. | У мене є родичі в Польщі. | ie
+la generación | - | покоління | Es otra generación. | Це інше покоління. | ge
+criar | - | виховувати, ростити | Es difícil criar a tres hijos. | Важко ростити трьох дітей. | inf
+adoptar | - | усиновлювати; брати (тварину) | Queremos adoptar un perro. | Ми хочемо взяти собаку з притулку. | inf
+el divorcio | - | розлучення | El divorcio fue difícil. | Розлучення було важким. | c_th
+los gemelos | - | близнюки | Los gemelos son iguales. | Близнюки однакові. | ge
+el antepasado | - | предок | Mis antepasados eran campesinos. | Мої предки були селянами. | -
+
+## choices | Вибір і рішення | B1 | 5
+elegir | - | вибирати | Tienes que elegir uno. | Ти маєш вибрати один. | ge
+la elección | - | вибір | Es una buena elección. | Це хороший вибір. | cc
+la ventaja | - | перевага | La ventaja es el precio. | Перевага — ціна. | j
+la desventaja | - | недолік | Solo veo una desventaja. | Я бачу лише один недолік. | j
+el riesgo | - | ризик | No quiero correr ese riesgo. | Я не хочу так ризикувати. | r_ini
+dudar | - | сумніватися, вагатися | No hay que dudar tanto. | Не треба так вагатися. | inf
+la decisión | - | рішення | Es una decisión importante. | Це важливе рішення. | c_th
+
+## energy | Світло і тепло вдома | B1 | 5
+la electricidad | - | електрика | No hay electricidad en el pueblo. | У селі немає електрики. | d_fin
+el contador | - | лічильник | El contador está en la entrada. | Лічильник біля входу. | c_k
+la placa solar | - | сонячна панель | Tenemos una placa solar en el tejado. | У нас на даху сонячна панель. | stress_l
+el aislamiento | - | утеплення, ізоляція | El aislamiento de la casa es malo. | Утеплення будинку погане. | ie
+el termostato | - | термостат | Baja el termostato por la noche. | Уночі зменшуй термостат. | r
+el generador | - | генератор | El generador hace mucho ruido. | Генератор дуже шумить. | ge
+la batería externa | - | павербанк | Siempre llevo una batería externa. | Я завжди ношу павербанк. | x
+
+## inventions | Винаходи | B1 | 5
+inventar | - | винаходити; вигадувати | ¿Quién pudo inventar esto? | Хто міг це винайти? | inf
+el invento | - | винахід | La rueda es un gran invento. | Колесо — великий винахід. | v
+el inventor | - | винахідник | El inventor era muy pobre. | Винахідник був дуже бідний. | v
+descubrir | - | відкривати, виявляти | Quiero descubrir lugares nuevos. | Я хочу відкривати нові місця. | inf
+fabricar | - | виробляти | Aquí van a fabricar coches. | Тут вироблятимуть автомобілі. | inf
+diseñar | - | проєктувати | Me gusta diseñar muebles. | Я люблю проєктувати меблі. | enye
+publicar | - | публікувати | Va a publicar su primera novela. | Він опублікує свій перший роман. | inf
+
+## traditions | Свята й традиції | B1 | 5
+la tradición | - | традиція | Es una tradición de mi familia. | Це традиція моєї родини. | cion
+el desfile | - | парад, хода | El desfile pasa por el centro. | Парад іде центром. | s
+el farol | - | ліхтар | Los niños llevan faroles de papel. | Діти несуть паперові ліхтарики. | stress_l
+el día festivo | - | святковий день | Mañana es día festivo. | Завтра святковий день. | dia
+la superstición | - | забобон | Es solo una superstición. | Це лише забобон. | cion
+el carnaval | - | карнавал | El carnaval de Cádiz es famoso. | Карнавал у Кадісі знаменитий. | stress_l
+la costumbre local | - | місцевий звичай | Es una costumbre local. | Це місцевий звичай. | stress_l
+
+## injuries | Травми | B1 | 5
+torcerse el tobillo | - | підвернути щиколотку | Es fácil torcerse el tobillo. | Легко підвернути щиколотку. | refl
+hinchado | +hinchada | набряклий | Tengo el dedo hinchado. | У мене набряк палець. | ch
+doloroso | +dolorosa | болісний | El golpe fue muy doloroso. | Удар був дуже болісний. | s
+el rasguño | - | подряпина | Es solo un rasguño. | Це лише подряпина. | enye
+la muleta | - | милиця | Camino con muletas. | Я ходжу на милицях. | -
+la radiografía | - | рентгенівський знімок | Le hicieron una radiografía. | Йому зробили рентген. | io
+el punto de sutura | - | шов (на рані) | Me pusieron tres puntos de sutura. | Мені наклали три шви. | -
+
+## paperwork | Довідки й документи | B1 | 5
+el justificante | - | довідка, підтвердження | Necesito un justificante del médico. | Мені потрібна довідка від лікаря. | j
+rellenar | - | заповнювати | Tienes que rellenar el impreso. | Треба заповнити бланк. | ll
+el permiso de residencia | - | дозвіл на проживання | He renovado el permiso de residencia. | Я поновив дозвіл на проживання. | c_th
+la administración | - | адміністрація, держустанова | Trabaja en la administración. | Вона працює в держустанові. | cion
+la solicitud | - | заява, запит | He enviado la solicitud. | Я надіслав заяву. | d_fin
+la fotocopia | - | ксерокопія | Haga una fotocopia del pasaporte. | Зробіть ксерокопію паспорта. | c_k
+el empadronamiento | - | реєстрація місця проживання | Necesito el empadronamiento. | Мені потрібна довідка про реєстрацію. | empadronar
+
+## friendship | Дружба | B1 | 5
+confiar en | - | довіряти | Puedes confiar en mí. | Ти можеш мені довіряти. | inf
+mantener el contacto | - | підтримувати зв'язок | Queremos mantener el contacto. | Ми хочемо підтримувати зв'язок. | inf
+el amigo íntimo | - | близький друг | Es mi amigo íntimo. | Це мій близький друг. | acc
+la amistad | - | дружба | Nuestra amistad es muy antigua. | Наша дружба дуже давня. | d_fin
+el conocido | - | знайомий | Es un conocido del trabajo. | Це знайомий з роботи. | c_th
+apoyar | - | підтримувати | Mis amigos me van a apoyar. | Друзі мене підтримають. | y
+echar una mano | - | допомогти | ¿Me puedes echar una mano? | Можеш мені допомогти? | ch
+
+## travel5 | Проблеми в дорозі | B1 | 5
+la escala | - | проміжна зупинка (рейсу) | El vuelo hace escala en Roma. | Рейс має зупинку в Римі. | sc_k
+la sobreventa | - | перепродаж квитків | Hay sobreventa en este vuelo. | На цей рейс продано забагато квитків. | v
+atrapado | +atrapada | застряглий, у пастці | Estamos atrapados en el aeropuerto. | Ми застрягли в аеропорту. | -
+la recogida de equipajes | - | видача багажу | La recogida de equipajes está abajo. | Видача багажу внизу. | qu
+los objetos perdidos | - | бюро знахідок | Pregunta en objetos perdidos. | Запитай у бюро знахідок. | j
+el mostrador | - | стійка | Vaya al mostrador siete. | Ідіть до стійки сім. | r
+la reclamación | - | скарга, претензія | Quiero poner una reclamación. | Я хочу подати скаргу. | cion
+
+## it_hardware | IT: залізо комп'ютера | B1 | 5
+el procesador | - | процесор | El procesador es muy potente. | Процесор дуже потужний. | c_th
+la tarjeta gráfica | - | відеокарта | La tarjeta gráfica es cara. | Відеокарта дорога. | acc
+la placa base | - | материнська плата | Hay que cambiar la placa base. | Треба замінити материнську плату. | -
+calentarse | - | нагріватися | El portátil suele calentarse. | Ноутбук часто нагрівається. | refl
+la memoria interna | - | внутрішня пам'ять | La memoria interna está llena. | Внутрішня пам'ять заповнена. | r
+el ventilador | - | вентилятор | El ventilador hace ruido. | Вентилятор шумить. | v
+la fuente de alimentación | - | блок живлення | La fuente de alimentación se ha roto. | Блок живлення зламався. | cion
+
+## it_terminal | IT: термінал і команди | B1 | 5
+el directorio | - | каталог, тека | Cambia de directorio. | Перейди в інший каталог. | r
+la salida de texto | - | текстовий вивід | La salida de texto es muy larga. | Текстовий вивід дуже довгий. | x
+la extensión | - | розширення | ¿Qué extensión tiene el archivo? | Яке розширення має файл? | x
+la variable de entorno | - | змінна середовища | Falta una variable de entorno. | Бракує змінної середовища. | v
+el código de salida | - | код завершення | El código de salida es cero. | Код завершення — нуль. | acc
+el administrador | - | адміністратор | Pide permiso al administrador. | Попроси дозволу в адміністратора. | r
+el proceso | - | процес | Este proceso usa mucha memoria. | Цей процес займає багато пам'яті. | c_th
+
+## ai_local | ШІ на своєму комп'ютері | B1 | 5
+el modelo local | - | локальна модель | Uso un modelo local. | Я користуюся локальною моделлю. | stress_l
+sin conexión | - | без інтернету | La aplicación funciona sin conexión. | Застосунок працює без інтернету. | x
+el procesador gráfico | - | відеопроцесор | Necesitas un procesador gráfico. | Тобі потрібен відеопроцесор. | acc
+comprimir | - | стискати | Podemos comprimir el modelo. | Ми можемо стиснути модель. | inf
+la ventana de contexto | - | контекстне вікно | La ventana de contexto es pequeña. | Контекстне вікно мале. | x
+la potencia | - | потужність | Mi ordenador tiene poca potencia. | Мій комп'ютер малопотужний. | c_th
+la memoria de vídeo | - | відеопам'ять | No tengo bastante memoria de vídeo. | Мені бракує відеопам'яті. | acc
+
+## docs_faq | Документація: FAQ і вимоги | B1 | 5
+las preguntas frecuentes | - | часті запитання | Lee las preguntas frecuentes. | Прочитай часті запитання. | cua
+el problema conocido | - | відома проблема | Es un problema conocido. | Це відома проблема. | c_th
+las notas de la versión | - | примітки до випуску | Mira las notas de la versión. | Подивися примітки до випуску. | v
+la compatibilidad | - | сумісність | Comprueba la compatibilidad. | Перевір сумісність. | d_fin
+el soporte | id=soporte_ayuda | підтримка | Escribe al soporte de la empresa. | Напиши в підтримку компанії. | r
+al menos | - | щонайменше | Necesitas al menos dos gigas. | Потрібно щонайменше два гігабайти. | -
+recomendado | +recomendada | рекомендований | Es el método recomendado. | Це рекомендований метод. | r_ini
