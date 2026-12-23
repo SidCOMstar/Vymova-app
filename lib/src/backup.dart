@@ -28,7 +28,11 @@ class Backup {
   static const _format = 1;
 
   /// UK і USA мають ті самі слова, тож прогрес підходить обом.
-  static const _language = isDe ? 'de' : 'en';
+  static const _language = isDe
+      ? 'de'
+      : isFr
+      ? 'fr'
+      : 'en';
 
   static String fileName(DateTime now) =>
       '${appName.toLowerCase().replaceAll(' ', '-')}-'

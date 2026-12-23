@@ -20,7 +20,7 @@ void main() {
         ],
       for (final t in allTalks)
         for (final s in t.lines) s.asset,
-      if (isDe)
+      if (!isEnglish)
         for (final l in letters)
           for (final s in l.sounds)
             for (final w in s.words) w.asset,

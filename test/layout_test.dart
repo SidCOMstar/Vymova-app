@@ -47,8 +47,8 @@ void main() {
         await show(LevelTestScreen(level: l, audio: audio, progress: p));
         expect(find.text('Говорити'), findsOneWidget);
       }
-      // Тренажера звуків і читання у Vymova DE ще нема.
-      if (!isDe) {
+      // У Vymova DE інші слова в словничку, у Vymova FR цих розділів ще нема.
+      if (isEnglish) {
         await show(SoundListScreen(audio: audio, progress: p));
         for (final c in soundContrasts) {
           await show(SoundScreen(contrast: c, audio: audio, progress: p));

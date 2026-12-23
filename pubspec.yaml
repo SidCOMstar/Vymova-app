@@ -1,7 +1,7 @@
 name: repeat
 description: "Vymova — offline English learning with pronunciation practice."
 publish_to: 'none'
-version: 0.55.0+71
+version: 0.56.0+72
 
 environment:
   sdk: ^3.14.3
@@ -27,15 +27,19 @@ flutter:
   uses-material-design: true
   assets:
     # Британські звуки — лише у Vymova (uk), американські — лише у Vymova USA,
-    # німецькі — лише у Vymova DE. Так само модель розпізнавання.
+    # німецькі — лише у Vymova DE, французькі — лише у Vymova FR. Так само модель розпізнавання.
     - path: assets/audio/
       flavors: [uk]
     - path: assets/audio_us/
       flavors: [usa]
     - path: assets/audio_de/
       flavors: [de]
+    - path: assets/audio_fr/
+      flavors: [fr]
     - assets/images/
     - path: assets/asr/
       flavors: [uk, usa]
     - path: assets/asr_de/
       flavors: [de]
+    - path: assets/asr_fr/
+      flavors: [fr]

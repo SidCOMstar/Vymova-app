@@ -60,8 +60,12 @@ class ReadText {
   final List<ReadQuiz> quiz;
 }
 
-/// Тексти поточного видання.
-List<ReadText> get readTexts => isDe ? deReadTexts : _enReadTexts;
+/// Тексти поточного видання (у Vymova FR текстів ще нема).
+List<ReadText> get readTexts => isDe
+    ? deReadTexts
+    : isFr
+    ? const []
+    : _enReadTexts;
 
 const _enReadTexts = <ReadText>[
   // ---------------------------------------------------------------- A1

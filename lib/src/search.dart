@@ -1,3 +1,4 @@
+import 'edition.dart';
 import 'words.dart';
 
 /// Українська розкладка ЙЦУКЕН на тих самих клавішах, що й QWERTY.
@@ -32,5 +33,8 @@ bool wordMatches(Word w, String query) {
     w.sentence.toLowerCase(),
     w.sentenceUk.toLowerCase(),
   ];
-  return variants.any((v) => fields.any((f) => f.contains(v)));
+  if (variants.any((v) => fields.any((f) => f.contains(v)))) return true;
+  // Vymova FR: «ecole» знаходить «école».
+  return isFr &&
+      variants.any((v) => fields.any((f) => foldAccents(f).contains(v)));
 }

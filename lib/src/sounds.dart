@@ -54,11 +54,14 @@ class SoundContrast {
 
 /// Звідки грати слово пари.
 String minPairAsset(String word) =>
-    'assets/audio/m_${isDe ? fileKey(word) : word.toLowerCase()}.ogg';
+    'assets/audio/m_${isEnglish ? word.toLowerCase() : fileKey(word)}.ogg';
 
-/// Звуки тренажера поточного видання.
-List<SoundContrast> get soundContrasts =>
-    isDe ? deSoundContrasts : _enSoundContrasts;
+/// Звуки тренажера поточного видання (у Vymova FR тренажера ще нема).
+List<SoundContrast> get soundContrasts => isDe
+    ? deSoundContrasts
+    : isFr
+    ? const []
+    : _enSoundContrasts;
 
 const _enSoundContrasts = <SoundContrast>[
   SoundContrast(
@@ -343,7 +346,11 @@ Set<String> get minPairWords => {
 };
 
 /// Транскрипція слів тренажера поточного видання (без косих рисок).
-Map<String, String> get minPairIpa => isDe ? deMinPairIpa : _enMinPairIpa;
+Map<String, String> get minPairIpa => isDe
+    ? deMinPairIpa
+    : isFr
+    ? const {}
+    : _enMinPairIpa;
 
 /// Британська транскрипція слів тренажера (без косих рисок).
 const _enMinPairIpa = <String, String>{

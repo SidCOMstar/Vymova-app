@@ -1,9 +1,13 @@
 import 'dart:io';
 
 import 'package:flutter_test/flutter_test.dart';
+import 'package:repeat/src/edition.dart';
 import 'package:repeat/src/pron_score.dart';
 import 'package:repeat/src/pronunciation.dart';
 import 'package:sherpa_onnx/sherpa_onnx.dart' as so;
+
+// Vymova FR порівнює звуки, а не літери: її правила в fr_sound_test.dart.
+const _letters = isFr ? 'Vymova FR порівнює звуки' : null;
 
 void main() {
   test('exact word is 100', () {
@@ -16,7 +20,7 @@ void main() {
       scorePronunciation('window', 'wind over').verdict,
       isNot(PronVerdict.bad),
     );
-  });
+  }, skip: _letters);
   test('wrong word is bad', () {
     expect(scorePronunciation('cat', 'dog').verdict, PronVerdict.bad);
     expect(scorePronunciation('water', '').verdict, PronVerdict.bad);
@@ -137,5 +141,5 @@ void main() {
         reason: '$said → $heard',
       );
     }
-  });
+  }, skip: _letters);
 }

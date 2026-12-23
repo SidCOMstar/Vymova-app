@@ -5,14 +5,16 @@
 #                    (Apache-2.0, k2-fsa/icefall) — для Vymova і Vymova USA;
 #   assets/asr_de/ — NeMo FastConformer, німецька, int8, ~136 МБ
 #                    (CC-BY-4.0, NVIDIA stt_de_fastconformer_hybrid_large_pc,
-#                    у форматі sherpa-onnx) — для Vymova DE.
+#                    у форматі sherpa-onnx) — для Vymova DE;
+#   assets/asr_fr/ — Kroko (Banafo), французька потокова, ~68 МБ
+#                    (CC-BY-SA, у форматі sherpa-onnx) — для Vymova FR.
 set -euo pipefail
 cd "$(dirname "$0")/.."
 base=https://github.com/k2-fsa/sherpa-onnx/releases/download/asr-models
 work=build/asr-download
 # Контрольні суми архівів (2026-12-21): підмінений чи зіпсований файл зупинить збірку.
 check() { echo "$1  $2" | sha256sum -c -; }
-mkdir -p "$work" assets/asr assets/asr_de
+mkdir -p "$work" assets/asr assets/asr_de assets/asr_fr
 
 if [ -f assets/asr/encoder.int8.onnx ]; then
   echo "Англійська модель уже є"
@@ -39,4 +41,13 @@ else
   done
   cp "$work/$name/tokens.txt" assets/asr_de/
 fi
-ls -la assets/asr assets/asr_de
+if [ -f assets/asr_fr/encoder.onnx ]; then
+  echo "Французька модель уже є"
+else
+  name=sherpa-onnx-streaming-zipformer-fr-kroko-2025-08-06
+  curl -fsSL -o "$work/fr.tar.bz2" "$base/$name.tar.bz2"
+  check e6ffd3dc43725cd6c8137b05c739f15607d0df946b9b90eb141e10059efca024 "$work/fr.tar.bz2"
+  tar xjf "$work/fr.tar.bz2" -C "$work"
+  cp "$work/$name"/{encoder,decoder,joiner}.onnx "$work/$name/tokens.txt" assets/asr_fr/
+fi
+ls -la assets/asr assets/asr_de assets/asr_fr

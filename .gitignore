@@ -57,3 +57,4 @@ tools/kokoro/letters.dart
 # Модель розпізнавання (завантажує tools/get_asr_model.sh)
 assets/asr/*.onnx
 assets/asr_de/*.onnx
+assets/asr_fr/*.onnx

@@ -96,7 +96,11 @@ void main() {
     String make(Map<String, Object?> change) => jsonEncode({
       'app': 'vymova',
       'format': 1,
-      'language': isDe ? 'de' : 'en',
+      'language': isDe
+          ? 'de'
+          : isFr
+          ? 'fr'
+          : 'en',
       'saved': '2026-12-21T10:00:00.000',
       'data': <String, Object?>{},
       ...change,
@@ -136,7 +140,11 @@ void main() {
     final text = jsonEncode({
       'app': 'vymova',
       'format': 1,
-      'language': isDe ? 'de' : 'en',
+      'language': isDe
+          ? 'de'
+          : isFr
+          ? 'fr'
+          : 'en',
       'saved': '2026-12-21',
       'data': data,
     });

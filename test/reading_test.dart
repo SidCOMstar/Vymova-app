@@ -49,7 +49,7 @@ void main() {
       '.',
     ]);
     expect(t.where((x) => x.isWord).length, 4);
-  }, skip: isDe ? 'лише англійські видання' : null);
+  }, skip: !isEnglish ? 'лише англійські видання' : null);
 
   test('lookup finds base forms', () {
     expect(lookupWord('files')?.word, 'file');
@@ -57,7 +57,7 @@ void main() {
     expect(lookupWord('using')?.word, 'use');
     expect(lookupWord('Wi-Fi')?.word, 'Wi-Fi');
     expect(lookupWord('xyzzy'), isNull);
-  }, skip: isDe ? 'лише англійські видання' : null);
+  }, skip: !isEnglish ? 'лише англійські видання' : null);
 
   test('German: tokenize and lookup', () {
     final t = tokenize('Öffne die Einstellungen, bitte!');

@@ -9,6 +9,8 @@ library;
 import 'de/de_levels.dart';
 import 'de/de_words.dart';
 import 'edition.dart';
+import 'fr/fr_levels.dart';
+import 'fr/fr_words.dart';
 import 'us_english.dart';
 
 class Word {
@@ -21,15 +23,33 @@ class Word {
     this._sentenceUk, {
     String? tip,
     this.plural,
+    this.feminine,
+    String? gender,
     // Іменований параметр не може бути приватним (this._tip).
     // ignore: prefer_initializing_formals
-  }) : _tip = tip;
+  }) : _tip = tip,
+       // ignore: prefer_initializing_formals
+       _gender = gender;
 
-  /// Множина іменника (Vymova DE): «die Katzen».
+  /// Множина іменника (Vymova DE): «die Katzen». У Vymova FR — лише
+  /// особлива: «les yeux».
   final String? plural;
 
-  /// Рід іменника за артиклем (Vymova DE): 'm', 'f', 'n' або null.
-  String? get gender => !isDe
+  /// Жіночий рід прикметника (Vymova FR): «grande».
+  final String? feminine;
+
+  /// Рід, коли артикль його не показує (Vymova FR): l'eau, les gens.
+  final String? _gender;
+
+  /// Рід іменника за артиклем (Vymova DE і FR): 'm', 'f', 'n' або null.
+  String? get gender => isFr
+      ? _gender ??
+            (_en.startsWith('le ')
+                ? 'm'
+                : _en.startsWith('la ')
+                ? 'f'
+                : null)
+      : !isDe
       ? null
       : _en.startsWith('der ')
       ? 'm'
@@ -102,7 +122,11 @@ class Level {
 }
 
 /// Рівні по порядку. Новий рівень додавати в кінець.
-List<Level> get levels => isDe ? deLevels : _enLevels;
+List<Level> get levels => isDe
+    ? deLevels
+    : isFr
+    ? frLevels
+    : _enLevels;
 
 const _enLevels = <Level>[
   Level('0', 'Рівень 0', 'Перші 50 слів'),
@@ -519,7 +543,11 @@ const _character = 'character: ch тут читається як «к», /ˈkær
 const _flatpack = 'flat-pack: обидва a короткі й широкі, /æ/, як у cat.';
 
 /// Усі групи слів поточного видання.
-List<WordGroup> get groups => isDe ? deGroups : _enGroups;
+List<WordGroup> get groups => isDe
+    ? deGroups
+    : isFr
+    ? frGroups
+    : _enGroups;
 
 const _enGroups = <WordGroup>[
   WordGroup('animals', 'Тварини', [

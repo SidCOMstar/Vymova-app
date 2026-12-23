@@ -15,6 +15,8 @@ import 'pron_score.dart';
 /// Zipformer small (англійська, ~28 МБ), яка лежить в assets/asr.
 /// У Vymova DE — німецька NeMo FastConformer (~136 МБ) в assets/asr_de;
 /// підказки (hotwords) вона не підтримує, тож там лише перший прохід.
+/// У Vymova FR — французька Kroko (~68 МБ) в assets/asr_fr: потокова
+/// модель (OnlineRecognizer), теж без підказок.
 ///
 /// Два проходи: спершу розпізнавач слухає без підказки (так, як почув би
 /// носій мови), а якщо не почув слово, то ще раз із підказкою очікуваного
@@ -22,16 +24,24 @@ import 'pron_score.dart';
 ///
 /// Усе працює на телефоні, без інтернету. Запис нікуди не передається.
 class PronunciationChecker {
+  static const _suffix = isFr ? '.onnx' : '.int8.onnx';
   static const _files = [
-    'encoder.int8.onnx',
-    'decoder.int8.onnx',
-    'joiner.int8.onnx',
+    'encoder$_suffix',
+    'decoder$_suffix',
+    'joiner$_suffix',
     'tokens.txt',
   ];
 
-  static const _assetDir = isDe ? 'assets/asr_de' : 'assets/asr';
+  static const _assetDir = isDe
+      ? 'assets/asr_de'
+      : isFr
+      ? 'assets/asr_fr'
+      : 'assets/asr';
 
   so.OfflineRecognizer? _recognizer;
+
+  /// Потоковий розпізнавач Vymova FR (решта видань має [_recognizer]).
+  so.OnlineRecognizer? _online;
   Set<String> _tokens = const {};
   Future<bool>? _loading;
 
@@ -55,12 +65,16 @@ class PronunciationChecker {
           .map((l) => l.split(' ').first)
           .where((t) => t.isNotEmpty)
           .toSet();
+      if (isFr) {
+        _online = await _createOnline(paths);
+        return true;
+      }
       final config = so.OfflineRecognizerConfig(
         model: so.OfflineModelConfig(
           transducer: so.OfflineTransducerModelConfig(
-            encoder: paths['encoder.int8.onnx']!,
-            decoder: paths['decoder.int8.onnx']!,
-            joiner: paths['joiner.int8.onnx']!,
+            encoder: paths['encoder$_suffix']!,
+            decoder: paths['decoder$_suffix']!,
+            joiner: paths['joiner$_suffix']!,
           ),
           tokens: paths['tokens.txt']!,
           modelType: isDe ? 'nemo_transducer' : '',
@@ -76,6 +90,48 @@ class PronunciationChecker {
       // Нема моделі (локальна збірка без tools/get_asr_model.sh) або
       // телефон її не потягнув: просто працюємо без підказки.
       return false;
+    }
+  }
+
+  static Future<so.OnlineRecognizer> _createOnline(
+    Map<String, String> paths,
+  ) async {
+    final config = onlineConfig(
+      encoder: paths['encoder$_suffix']!,
+      decoder: paths['decoder$_suffix']!,
+      joiner: paths['joiner$_suffix']!,
+      tokens: paths['tokens.txt']!,
+    );
+    // Модель відкривається помітний час: робимо це не в головному потоці.
+    final address = await Isolate.run(() {
+      so.initBindings();
+      return so.OnlineRecognizer(config).ptr.address;
+    });
+    return so.OnlineRecognizer.fromPtr(
+      ptr: Pointer.fromAddress(address),
+      config: config,
+    );
+  }
+
+  /// Перевірка у Vymova FR: один прохід потоковою моделлю.
+  Future<PronResult?> _checkOnline(String wavPath, String target) async {
+    final address = _online!.ptr.address;
+    final config = _online!.config;
+    try {
+      final (plain, info) = await Isolate.run(() {
+        so.initBindings();
+        final r = so.OnlineRecognizer.fromPtr(
+          ptr: Pointer.fromAddress(address),
+          config: config,
+        );
+        final audio = loadSamples(wavPath);
+        if (audio == null) return ('', 'Порожній запис');
+        return (decodeOnline(r, audio), audio.info);
+      });
+      lastInfo = '$info. Почуто: «$plain»';
+      return scorePronunciation(target, plain);
+    } catch (_) {
+      return null;
     }
   }
 
@@ -96,6 +152,7 @@ class PronunciationChecker {
   /// Повертає null, якщо перевірка недоступна.
   Future<PronResult?> check(String wavPath, String target) async {
     if (!await warmUp()) return null;
+    if (isFr) return _checkOnline(wavPath, target);
     final recognizer = _recognizer!;
     final address = recognizer.ptr.address;
     final config = recognizer.config;
@@ -136,7 +193,8 @@ class PronunciationChecker {
     String target,
     String other,
   ) async {
-    if (!await warmUp()) return null;
+    // У Vymova FR тренажера звуків ще нема.
+    if (isFr || !await warmUp()) return null;
     final recognizer = _recognizer!;
     final address = recognizer.ptr.address;
     final config = recognizer.config;
@@ -246,6 +304,44 @@ String decodeSamples(
       : _streamWithHotwords(r, hotword);
   stream.acceptWaveform(samples: audio.samples, sampleRate: audio.sampleRate);
   r.decode(stream);
+  final text = r.getResult(stream).text;
+  stream.free();
+  return text;
+}
+
+/// Налаштування потокової моделі Vymova FR.
+so.OnlineRecognizerConfig onlineConfig({
+  required String encoder,
+  required String decoder,
+  required String joiner,
+  required String tokens,
+}) => so.OnlineRecognizerConfig(
+  model: so.OnlineModelConfig(
+    transducer: so.OnlineTransducerModelConfig(
+      encoder: encoder,
+      decoder: decoder,
+      joiner: joiner,
+    ),
+    tokens: tokens,
+    numThreads: 2,
+    debug: false,
+  ),
+  enableEndpoint: false,
+);
+
+/// Розпізнає [audio] потоковою моделлю: увесь запис одразу і секунда тиші,
+/// щоб модель дослухала останній звук.
+String decodeOnline(so.OnlineRecognizer r, LoadedAudio audio) {
+  final stream = r.createStream();
+  stream.acceptWaveform(samples: audio.samples, sampleRate: audio.sampleRate);
+  stream.acceptWaveform(
+    samples: Float32List(audio.sampleRate),
+    sampleRate: audio.sampleRate,
+  );
+  stream.inputFinished();
+  while (r.isReady(stream)) {
+    r.decode(stream);
+  }
   final text = r.getResult(stream).text;
   stream.free();
   return text;

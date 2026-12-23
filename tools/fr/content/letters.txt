@@ -1,0 +1,88 @@
+# Французька абетка для розділу «Букви» (Vymova FR).
+# Буква:  ## буква | назва в абетці (IPA)
+# Звук:   звук | правило українською | слова через кому
+## A | a
+/a/ | Як українське «а». | chat, papa, table
+/ɛ/ ai | ai читається як відкрите «е». | lait, maison, semaine
+/o/ au, eau | au та eau читаються як «о». | eau, beau, chaud
+/ɑ̃/ an, am | Носовий звук: кажи «а» і випускай повітря через ніс. «н» у кінці не вимовляй. | grand, blanc, jambe
+## B | be
+/b/ | Як «б». | bus, beau, bébé
+## C | se
+/k/ | Перед a, o, u і приголосними — «к». | café, école, clé
+/s/ | Перед e, i, y — «с». | merci, cinq, place
+/ʃ/ ch | ch читається як «ш». | chat, chien, poche
+## Ç | se sedij
+/s/ | Ç завжди читається «с», навіть перед a, o, u. | garçon, français, ça
+## D | de
+/d/ | Як «д». У кінці слова мовчить: grand — «ґран» з носовим «а». | deux, dormir, froid
+## E | ə
+/ə/ | У коротких словах і складах e — короткий нечіткий звук із заокругленими губами. | le, petit, cheval
+мовчазне e | e в кінці слова не читається, зате приголосна перед ним звучить. | table, rouge, porte
+/e/ er, ez | er у кінці дієслів і ez читаються як закрите «е». | parler, manger, nez
+/ɑ̃/ en, em | en та em — той самий носовий звук, що й an. | dent, enfant, temps
+/ø/ eu | eu — губи трубочкою, як для «о», а кажи «е». | deux, bleu, feu
+/œ/ eu, œu | Перед приголосною, яку вимовляємо, eu та œu відкритіші, ближче до «ьо» в «сьогодні». | sœur, neuf, heure
+## É | e aksɑ̃t‿eɡy
+/e/ | É — закрите «е», губи розтягнуті, ніби всміхаєшся. | café, école, clé
+## È | ɛ aksɑ̃ ɡʁav
+/ɛ/ | È та Ê — відкрите «е», рот ширше. | mère, frère, fenêtre
+## F | ɛf
+/f/ | Як «ф». | frère, neuf, café
+## G | ʒe
+/ɡ/ | Перед a, o, u і приголосними — «ґ» (не «г»!). | gare, grand, gâteau
+/ʒ/ | Перед e, i, y — «ж». | rouge, manger, page
+/ɲ/ gn | gn читається як м'яке «нь». | montagne, champignon, gagner
+## H | aʃ
+мовчазне h | H ніколи не читається: homme — «ом», huit — «юїт». | homme, heure, hôtel
+## I | i
+/i/ | Як «і». | lit, midi, livre
+/ɛ̃/ in, ain | in, ain, ein, un — носове «е»: кажи «е» і випускай повітря через ніс. | vin, pain, cinq
+/j/ ill | ill після голосної і в -ille читається як «й». | fille, famille, bouteille
+## J | ʒi
+/ʒ/ | J читається як «ж». | jour, jaune, jupe
+## K | ka
+/k/ | Як «к». Трапляється рідко, у запозиченнях. | kilo, ski, kiwi
+## L | ɛl
+/l/ | Світле «л», ближче до «ль». | lune, livre, école
+## M | ɛm
+/m/ | Як «м». | mère, moto, pomme
+## N | ɛn
+/n/ | Як «н». Після голосної в кінці складу не читається, а робить голосну носовою. | nez, neige, lune
+## O | o
+/o/ | Закрите «о»: у кінці слова, перед звуком «з» і в ô. | moto, rose, hôtel
+/ɔ/ | Відкрите «о» перед іншими приголосними. | porte, pomme, robe
+/ɔ̃/ on, om | Носове «о»: губи округлені, «н» не вимовляй. | bon, maison, pont
+/wa/ oi | oi читається як «уа». | trois, noir, boire
+/u/ ou | ou читається як українське «у». | rouge, jour, soupe
+## Œ | ə dɑ̃ lo
+/œ/ œu | œu зазвичай читається як відкрите eu. | sœur, cœur, œuf
+## P | pe
+/p/ | Як «п», без придиху. | pain, porte, soupe
+/f/ ph | ph читається як «ф». | photo, pharmacie, éléphant
+## Q | ky
+/k/ qu | qu читається просто «к», u не звучить. | quatre, quand, musique
+## R | ɛʁ
+/ʁ/ | Гаркаве r у горлі, ніби легко полощеш горло. Не «р» кінчиком язика. | rue, rouge, frère
+## S | ɛs
+/s/ | На початку слова і в ss — «с». | soleil, sac, tasse
+/z/ | Одне s між голосними — «з». | maison, cuisine, rose
+мовчазне s | У кінці слова s зазвичай мовчить, навіть у множині. | trois, gris, temps
+## T | te
+/t/ | Як «т», без придиху. | table, tête, carte
+мовчазне t | У кінці слова t зазвичай мовчить. | chat, petit, nuit
+## U | y
+/y/ | Губи трубочкою, як для «у», а кажи «і». Це не «у»! | rue, lune, jupe
+/ɥi/ ui | ui — дуже коротке «ü» і одразу «і». | nuit, huit, cuisine
+## V | ve
+/v/ | Як «в» перед голосною: губа торкається зубів. | vert, vin, livre
+## W | dubləve
+/w/ | Лише в запозиченнях, як коротке «у». | week-end, kiwi, sandwich
+## X | iks
+/ks/ | Зазвичай «кс». | taxi, texte, expliquer
+мовчазне x | У кінці слова x мовчить. | deux, chevaux, heureux
+## Y | iɡʁɛk
+/i/ | Між приголосними — як «і». | stylo, système, bicyclette
+/j/ | Перед голосною — як «й». | voyage, payer, crayon
+## Z | zɛd
+/z/ | Як «з». | zéro, onze, zoo

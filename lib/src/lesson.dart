@@ -3,6 +3,7 @@ import 'dart:async';
 import 'package:material_ui/material_ui.dart';
 
 import 'audio.dart';
+import 'edition.dart';
 import 'pron_score.dart';
 import 'progress.dart';
 import 'words.dart';
@@ -358,13 +359,16 @@ class _LessonScreenState extends State<LessonScreen>
                                       ?.copyWith(color: genderColor(word)),
                                 ),
                                 if (word.gender != null ||
-                                    word.plural != null) ...[
+                                    word.plural != null ||
+                                    word.feminine != null) ...[
                                   const SizedBox(height: 4),
                                   Text(
                                     [
                                       ?genderName(word),
                                       if (word.plural != null)
                                         'множина: ${word.plural}',
+                                      if (word.feminine != null)
+                                        'жіночий рід: ${word.feminine}',
                                     ].join(' · '),
                                     textAlign: TextAlign.center,
                                     style: theme.textTheme.bodyMedium,
@@ -577,8 +581,9 @@ class HeardLine extends StatelessWidget {
   }
 }
 
-/// Колір роду німецького іменника (Vymova DE): der — синій, die —
-/// червоний, das — зелений. Так рід запам'ятовується разом зі словом.
+/// Колір роду іменника (Vymova DE): der — синій, die —
+/// червоний, das — зелений. У Vymova FR: le — синій, la — червоний.
+/// Так рід запам'ятовується разом зі словом.
 Color? genderColor(Word w) => switch (w.gender) {
   'm' => const Color(0xFF1E5BB8),
   'f' => const Color(0xFFC62828),
@@ -587,8 +592,8 @@ Color? genderColor(Word w) => switch (w.gender) {
 };
 
 String? genderName(Word w) => switch (w.gender) {
-  'm' => 'der — чоловічий рід',
-  'f' => 'die — жіночий рід',
+  'm' => isFr ? 'чоловічий рід (un)' : 'der — чоловічий рід',
+  'f' => isFr ? 'жіночий рід (une)' : 'die — жіночий рід',
   'n' => 'das — середній рід',
   _ => null,
 };

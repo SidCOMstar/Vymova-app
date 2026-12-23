@@ -40,7 +40,7 @@ void main() {
         1,
       );
     }
-  });
+  }, skip: isFr ? 'у Vymova FR тренажера ще нема' : null);
 
   test('classifyPair', () {
     expect(classifyPair('ship', 'ship', 'sheep'), PairHeard.target);
@@ -57,5 +57,5 @@ void main() {
     expect(classifyPair('Reißen.', 'reißen', 'reisen'), PairHeard.target);
     expect(classifyPair('reissen', 'reißen', 'reisen'), PairHeard.target);
     expect(classifyPair('Schön', 'schon', 'schön'), PairHeard.other);
-  });
+  }, skip: isFr ? 'у Vymova FR тренажера ще нема' : null);
 }
