@@ -1,0 +1,40 @@
+# Речення й діалоги рівня 0. Формат:
+# ## id | Назва | Про що | part | S або D | група,група
+# - французькою | українською      (твоя репліка / речення)
+# P французькою | українською      (співрозмовник, лише в діалогах)
+
+## fs0_zoo | Смішні тварини | Тварини роблять дивні речі | 1 | S | animals,colours,actions
+- Le chat est noir. | Кіт чорний.
+- Mon chien sait chanter. | Мій собака вміє співати.
+- La souris mange du fromage. | Миша їсть сир.
+- Le cheval dort dans le lit. | Кінь спить у ліжку.
+- Le poisson boit du lait. | Риба п'є молоко.
+- L'oiseau blanc lit un livre. | Білий птах читає книжку.
+## fs0_home | Вдома | Сім'я, їжа і дім | 1 | S | home,family,food
+- Ma mère est à la maison. | Моя мама вдома.
+- La porte est rouge. | Двері червоні.
+- Mon frère mange une pomme. | Мій брат їсть яблуко.
+- Mon père boit de l'eau. | Мій тато п'є воду.
+- L'enfant dort. | Дитина спить.
+- Le fromage est sur la chaise. | Сир на стільці.
+## fs0_city | У місті | Вулиця, парк і вокзал | 1 | S | city,describe
+- Le bus est nouveau. | Автобус новий.
+- Le parc est beau. | Парк гарний.
+- La gare est grande. | Вокзал великий.
+- La voiture est vieille. | Машина стара.
+- Le magasin est petit. | Крамниця маленька.
+- La rue est longue. | Вулиця довга.
+## fd0_meet | Знайомство | Ти знайомишся з Тома | 1 | D | animals,describe,family
+P Salut ! Je suis Thomas. | Привіт! Я Тома.
+- Salut, Thomas ! Moi, c'est Anna. | Привіт, Тома! А я Анна.
+P Tu as un chat ? | У тебе є кіт?
+- Non, j'ai un chien. | Ні, у мене собака.
+P Il est grand, ton chien ? | Твій собака великий?
+- Non, il est petit et vieux. | Ні, він маленький і старий.
+## fd0_food | Сніданок | Мама питає, що ти будеш | 1 | D | food,family
+P Tu veux un œuf ? | Хочеш яйце?
+- Oui, s'il te plaît. Et du pain. | Так, будь ласка. І хліба.
+P Du lait ou de l'eau ? | Молоко чи воду?
+- Du lait, s'il te plaît. | Молоко, будь ласка.
+P Il y a aussi du fromage. | Є ще сир.
+- Merci, maman ! | Дякую, мамо!

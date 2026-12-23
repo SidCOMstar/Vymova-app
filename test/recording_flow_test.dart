@@ -181,6 +181,8 @@ void main() {
     expect(audio.recording, isFalse);
     expect(audio.files, isEmpty);
 
+    // У Vymova FR тренажера звуків ще нема.
+    if (soundContrasts.isEmpty) return;
     final drill = await _open(
       tester,
       (a, p) =>

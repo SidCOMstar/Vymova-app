@@ -16,6 +16,16 @@ void main() {
     });
     return;
   }
+  if (isFr) {
+    test('французька: слово з артиклем і без, значки необов\'язкові', () {
+      final ecole = _find("l'école");
+      expect(wordMatches(ecole, 'école'), isTrue);
+      expect(wordMatches(ecole, 'ecole'), isTrue);
+      expect(wordMatches(ecole, 'школ'), isTrue);
+      expect(wordMatches(ecole, 'xyzq'), isFalse);
+    });
+    return;
+  }
   final dog = _find('dog');
   test('english and ukrainian', () {
     expect(wordMatches(dog, 'Dog'), isTrue);

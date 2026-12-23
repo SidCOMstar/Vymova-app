@@ -82,9 +82,11 @@ class _QuietLessonScreenState extends State<QuietLessonScreen>
   }
 
   /// У Vymova DE ä/ö/ü/ß можна набрати як ae/oe/ue/ss (якщо нема
-  /// німецької розкладки).
+  /// німецької розкладки). У Vymova FR значки над літерами
+  /// (é, è, ç, œ) теж необов'язкові.
   static String _norm(String s) {
     final t = s.trim().toLowerCase();
+    if (isFr) return foldAccents(t);
     if (!isDe) return t;
     return t
         .replaceAll('ä', 'ae')
@@ -201,11 +203,14 @@ class _QuietLessonScreenState extends State<QuietLessonScreen>
         Text('Напиши $langInstr', style: theme.textTheme.labelLarge),
         const SizedBox(height: 8),
         Text(_word.uk, style: theme.textTheme.displaySmall),
-        if (isDe) ...[
+        if (!isEnglish) ...[
           const SizedBox(height: 8),
           Text(
-            'Іменник пиши з артиклем (der, die, das). '
-            'Замість ä, ö, ü, ß можна ae, oe, ue, ss.',
+            isFr
+                ? 'Іменник пиши з артиклем (le, la, l\', les). '
+                      'Значки над літерами (é, è, ç) можна не ставити.'
+                : 'Іменник пиши з артиклем (der, die, das). '
+                      'Замість ä, ö, ü, ß можна ae, oe, ue, ss.',
             style: theme.textTheme.bodySmall,
           ),
         ],

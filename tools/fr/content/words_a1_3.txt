@@ -1,0 +1,136 @@
+# A1 частина 3. Формат як у words_0_a1_1.txt.
+
+## colours2 | Кольори 2 | A1 | 3
+marron | - | коричневий | Mes chaussures sont marron. | Мої черевики коричневі. | on
+gris | +grise | сірий | Le ciel est gris. | Небо сіре. | final
+rose | - | рожевий | Le cochon porte un chapeau rose. | Свиня носить рожевий капелюх. | s_z
+violet | +violette | фіолетовий | J'aime le violet. | Мені подобається фіолетовий. | final
+orange | id=orange2 | оранжевий | Le chat est orange. | Кіт оранжевий. | an
+clair | +claire | світлий | La chambre est claire. | Кімната світла. | e_grave
+foncé | +foncée | темний | J'aime le bleu foncé. | Мені подобається темно-синій. | c_s
+
+## food3 | Продукти | A1 | 3
+les pâtes | f | макарони | Ce soir, on mange des pâtes. | Сьогодні ввечері ми їмо макарони. | e_muet
+la saucisse | - | сосиска, ковбаска | Le chien veut ma saucisse. | Собака хоче мою сосиску. | au
+le sel | - | сіль | Passe-moi le sel, s'il te plaît. | Передай мені сіль, будь ласка. | final_pron
+le poivre | - | перець | Un peu de poivre ? | Трохи перцю? | oi
+la farine | - | борошно | Il faut de la farine pour le pain. | Для хліба треба борошно. | r
+l'huile | f | олія | Il n'y a plus d'huile. | Олії більше немає. | ui
+le jus | - | сік | Un jus d'orange, s'il vous plaît. | Апельсиновий сік, будь ласка. | u
+
+## transport2 | Транспорт 2 | A1 | 3
+le vélo | - | велосипед | Je vais au travail à vélo. | Я їжджу на роботу велосипедом. | e_acute
+le taxi | - | таксі | On prend un taxi ? | Візьмемо таксі? | -
+le tramway | - | трамвай | Le tramway est plein. | Трамвай повний. | -
+le métro | - | метро | Le métro est rapide. | Метро швидке. | e_acute
+l'arrêt | m | зупинка | L'arrêt de bus est là. | Автобусна зупинка там. | e_grave
+le ticket | - | квиток (на міський транспорт) | Un ticket de métro, s'il vous plaît. | Квиток на метро, будь ласка. | final
+le bateau | les bateaux | корабель, човен | Le bateau est sur la Seine. | Човен на Сені. | au
+
+## home3 | Дім 3 | A1 | 3
+l'armoire | f | шафа | La vache est dans l'armoire. | Корова в шафі. | oi
+le canapé | - | диван | Le chat dort sur le canapé. | Кіт спить на дивані. | e_acute
+la lampe | - | лампа | La lampe est sur la table. | Лампа на столі. | an
+l'étagère | f | полиця | Le livre est sur l'étagère. | Книжка на полиці. | j
+le tapis | - | килим | Le tapis est rouge. | Килим червоний. | final
+le miroir | - | дзеркало | Je me regarde dans le miroir. | Я дивлюся на себе в дзеркало. | oi
+le frigo | - | холодильник | Le lait est dans le frigo. | Молоко в холодильнику. | r
+
+## city3 | Місто 3 | A1 | 3
+la place | - | площа; місце | La place est grande. | Площа велика. | c_s
+le pont | - | міст | Le pont est vieux. | Міст старий. | on
+l'église | f | церква | L'église est très belle. | Церква дуже гарна. | e_acute
+le marché | - | ринок | Le marché est ouvert le samedi. | Ринок відчинений у суботу. | ch
+le feu | les feux | світлофор; вогонь | Tournez à gauche au feu. | Поверніть ліворуч на світлофорі. | eu
+le coin | - | ріг, кут | Le café est au coin de la rue. | Кафе на розі вулиці. | oin
+la ville | - | місто | J'aime cette ville. | Я люблю це місто. | mille
+
+## outside | Природа навколо | A1 | 3
+l'arbre | m | дерево | L'oiseau est dans l'arbre. | Птах на дереві. | r
+la fleur | - | квітка | Cette fleur est jaune. | Ця квітка жовта. | oeu
+la forêt | - | ліс | Le loup habite dans la forêt. | Вовк живе в лісі. | e_grave
+le lac | - | озеро | On nage dans le lac. | Ми плаваємо в озері. | final_pron
+la mer | - | море | La mer est calme. | Море спокійне. | e_grave
+la montagne | - | гора | J'aime la montagne. | Я люблю гори. | gn
+la rivière | - | річка | La rivière est froide. | Річка холодна. | e_grave
+
+## clothes3 | Одяг 3 | A1 | 3
+le manteau | les manteaux | пальто | Mets ton manteau, il fait froid. | Одягни пальто, холодно. | an
+le pull | - | светр | Mon pull est chaud. | Мій светр теплий. | u
+la chaussette | - | шкарпетка | J'ai perdu une chaussette. | Я загубив шкарпетку. | au
+le gant | - | рукавичка | Le gant est sous le lit. | Рукавичка під ліжком. | an
+l'écharpe | f | шарф | L'écharpe est longue. | Шарф довгий. | ch
+la botte | - | чобіт | Mes bottes sont sales. | Мої чоботи брудні. | e_muet
+le tee-shirt | - | футболка | Un tee-shirt blanc, s'il vous plaît. | Білу футболку, будь ласка. | -
+
+## hobbies | Хобі | A1 | 3
+la musique | - | музика | J'aime la musique. | Я люблю музику. | qu
+le film | - | фільм | Le film est drôle. | Фільм смішний. | -
+la photo | - | фото | Je peux prendre une photo ? | Можна зробити фото? | ph
+le football | - | футбол | Le football est populaire ici. | Футбол тут популярний. | ou
+la chanson | - | пісня | Cette chanson est triste. | Ця пісня сумна. | an
+le jeu | les jeux | гра | C'est un jeu pour enfants. | Це гра для дітей. | eu
+le loisir | - | хобі, дозвілля | Quels sont tes loisirs ? | Які в тебе хобі? | s_z
+
+## verbs5 | Дії 6 | A1 | 3
+courir | - | бігати | Je n'aime pas courir. | Я не люблю бігати. | ou
+nager | - | плавати | Je nage dans la mer. | Я плаваю в морі. | j
+danser | - | танцювати | Tu veux danser ? | Хочеш танцювати? | an
+chanter | - | співати | Le chien chante la nuit. | Собака співає вночі. | an
+dessiner | - | малювати | Ma fille aime dessiner. | Моя донька любить малювати. | e_grave
+rire | - | сміятися | Ce film me fait rire. | Цей фільм мене смішить. | r
+voyager | - | подорожувати | J'aime voyager en train. | Я люблю подорожувати потягом. | oi
+
+## routine | Мій день | A1 | 3
+se lever | - | вставати | Je dois me lever à sept heures. | Мені треба встати о сьомій. | e_caduc
+se doucher | - | приймати душ | Je me douche le matin. | Я приймаю душ вранці. | ou
+se réveiller | - | прокидатися | Je me réveille tôt. | Я прокидаюся рано. | ill
+s'habiller | - | одягатися | Les enfants s'habillent vite. | Діти швидко одягаються. | h
+faire les courses | - | робити покупки | Je dois faire les courses. | Мені треба зробити покупки. | ou
+nettoyer | - | чистити, прибирати | Je nettoie la cuisine. | Я прибираю кухню. | payer
+regarder la télé | - | дивитися телевізор | Le soir, on regarde la télé. | Увечері ми дивимося телевізор. | e_caduc
+
+## likes | Що я люблю | A1 | 3
+aimer | - | любити, подобатися | J'aime la France. | Я люблю Францію. | e_grave
+adorer | - | дуже любити, обожнювати | J'adore le chocolat. | Я обожнюю шоколад. | er
+détester | - | ненавидіти | Je déteste le bruit. | Я ненавиджу шум. | e_acute
+préféré | +préférée | улюблений | C'est mon livre préféré. | Це моя улюблена книжка. | e_acute
+le plaisir | - | задоволення | Avec plaisir ! | Із задоволенням! | e_grave
+délicieux | +délicieuse | смачний | Ce gâteau est délicieux. | Цей торт смачнющий. | eu
+super | - | чудовий, супер | C'est une idée super ! | Це чудова ідея! | u
+
+## calendar | Календар | A1 | 3
+janvier | - | січень | En janvier, il fait froid. | У січні холодно. | an
+février | - | лютий | Février est un mois court. | Лютий короткий місяць. | e_acute
+mars | - | березень | Mon anniversaire est en mars. | Мій день народження в березні. | final_pron
+avril | - | квітень | En avril, il pleut. | У квітні йде дощ. | final_pron
+mai | - | травень | En mai, il fait beau. | У травні гарна погода. | e_grave
+le rendez-vous | - | зустріч, запис | J'ai un rendez-vous à dix heures. | У мене зустріч о десятій. | an
+la date | - | дата | Quelle est la date d'aujourd'hui ? | Яке сьогодні число? | e_muet
+
+## where | Де це? | A1 | 3
+ici | - | тут | J'habite ici. | Я живу тут. | c_s
+là-bas | - | там | La gare est là-bas. | Вокзал там. | final
+à gauche | - | ліворуч | Tournez à gauche. | Поверніть ліворуч. | au
+à droite | - | праворуч | La poste est à droite. | Пошта праворуч. | oi
+tout droit | - | прямо | Allez tout droit. | Ідіть прямо. | ou
+en haut | - | нагорі | La chambre est en haut. | Спальня нагорі. | h
+en bas | - | внизу | Je t'attends en bas. | Я чекаю тебе внизу. | an
+
+## animals3 | Дикі тварини | A1 | 3
+l'ours | m | ведмідь | L'ours aime le miel. | Ведмідь любить мед. | final_pron
+le loup | - | вовк | Le loup a une grande bouche. | У вовка велика паща. | ou
+le renard | - | лисиця | Le renard est rusé. | Лисиця хитра. | e_caduc
+le singe | - | мавпа | Le singe conduit un taxi. | Мавпа водить таксі. | in
+le lion | - | лев | Le lion dort à l'hôtel. | Лев спить у готелі. | on
+l'éléphant | m | слон | L'éléphant ne sait pas danser. | Слон не вміє танцювати. | ph
+le serpent | - | змія | Le serpent est très long. | Змія дуже довга. | an
+
+## describe5 | Опис 5 | A1 | 3
+jeune | - | молодий | Mon professeur est jeune. | Мій учитель молодий. | oeu
+gentil | +gentille | добрий, милий | Tu es très gentil. | Ти дуже добрий. | gentil
+bruyant | +bruyante | гучний | Cette rue est bruyante. | Ця вулиця гучна. | ui
+doux | +douce | м'який, ніжний | Le chat est doux. | Кіт м'який. | ou
+malade | - | хворий | Je suis malade aujourd'hui. | Я сьогодні хворий. | e_muet
+en bonne santé | - | здоровий | Mon papi est en bonne santé. | Мій дідусь здоровий. | an
+content | +contente | радий | Je suis content de te voir. | Я радий тебе бачити. | an

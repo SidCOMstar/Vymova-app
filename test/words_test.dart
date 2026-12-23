@@ -54,14 +54,29 @@ void main() {
       expect(b2.length, 16, reason: 'B2 part $part');
       expect(b2.every((g) => g.words.length == 7), isTrue);
     }
-  }, skip: isDe ? 'лише англійські видання' : null);
+  }, skip: !isEnglish ? 'лише англійські видання' : null);
+
+  test('French: whole A1 in five parts', () {
+    expect(partsOfLevel('A1'), [1, 2, 3, 4, 5]);
+    expect(groupsOfLevel('0').length, 8);
+    expect(words.length, greaterThan(600));
+    for (final w in words) {
+      // l' і les не показують рід, тож він має бути вказаний.
+      if (w.en.startsWith("l'") && w.id != 'eleve') {
+        expect(w.gender, isNotNull, reason: w.id);
+      }
+    }
+  }, skip: isFr ? null : 'лише Vymova FR');
 
   test('words are filled in', () {
     for (final w in words) {
       expect(w.ipa, matches(RegExp(r'^/.+/$')), reason: w.id);
       // У німецькій артикль не обов'язково стоїть у реченні: die Katze →
       // «Meine Katze…».
-      final en = w.en.toLowerCase().replaceFirst(RegExp('^(der|die|das) '), '');
+      final en = w.en.toLowerCase().replaceFirst(
+        RegExp("^(der |die |das |le |la |les |l'|se |s'(?!il))"),
+        '',
+      );
       final stem = en.length > 3 ? en.substring(0, 3) : en;
       expect(w.sentence.toLowerCase(), contains(stem), reason: w.id);
       expect(w.uk.trim(), isNotEmpty);

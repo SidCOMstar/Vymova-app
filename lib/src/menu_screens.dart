@@ -16,8 +16,8 @@ import 'edition.dart';
 
 /// Нагорода-можливість за повністю вивчену групу.
 /// У Vymova USA «британські» стають «американськими», у Vymova DE
-/// «англійською» — «німецькою».
-final Map<String, (String, String)> rewards = isUsa || isDe
+/// «англійською» — «німецькою», у Vymova FR — «французькою».
+final Map<String, (String, String)> rewards = isUsa || !isEnglish
     ? {
         for (final e in _rewardsUk.entries)
           e.key: (e.value.$1, edText(e.value.$2)),
@@ -981,7 +981,7 @@ const _rewardsUk = {
   ),
 };
 
-const appVersion = '0.55.0';
+const appVersion = '0.56.0';
 
 List<Word> get allWords => [for (final g in groups) ...g.words];
 
@@ -1039,7 +1039,11 @@ class ProfileScreen extends StatelessWidget {
             leading: Icon(Icons.construction_outlined),
             title: Text('Скоро'),
             subtitle: Text(
-              isDe ? 'Тест рівня, вибір професії-нагороди, нові рівні A1–B2.' : 'Тест рівня, вибір професії-нагороди і британська/американська вимова.',
+              isFr
+                  ? 'Рівні A2, B1 і B2, тренажер звуків і тексти для читання.'
+                  : isDe
+                  ? 'Тест рівня, вибір професії-нагороди, нові рівні A1–B2.'
+                  : 'Тест рівня, вибір професії-нагороди і британська/американська вимова.',
             ),
           ),
         ],
@@ -1279,6 +1283,12 @@ class _SettingsScreenState extends State<SettingsScreen> {
                   ? 'Після запису показує, що почув розпізнавач (офлайн). '
                         'Це підказка: зараховуєш слово ти. Еталони й '
                         'розпізнавач — німецька мова, як у Німеччині.'
+                  : isFr
+                  ? 'Після запису показує, що почув розпізнавач (офлайн). '
+                        'Це підказка: зараховуєш слово ти. Еталони й '
+                        'розпізнавач — французька мова, як у Франції. '
+                        'Слова, що звучать однаково (mère і mer), '
+                        'вважаються правильними.'
                   : isUsa
                   ? 'Після запису показує, що почув розпізнавач (офлайн). '
                         'Це підказка: зараховуєш слово ти. Еталони й '
@@ -1692,6 +1702,16 @@ class RulesScreen extends StatelessWidget {
                 'вирішуєш, чи звучить правильно: підказка розпізнавача '
                 'лише допомагає.',
           ),
+          if (isFr)
+            section(
+              Icons.palette_outlined,
+              'Рід іменника',
+              'Французький іменник вчи разом з артиклем. Колір слова підказує '
+                  'рід: синій — чоловічий (le, un), червоний — жіночий '
+                  '(la, une). Перед голосною le і la стають l\', тому рід '
+                  'підписано під словом. Для прикметників показано жіночий '
+                  'рід, якщо він пишеться інакше.',
+            ),
           if (isDe)
             section(
               Icons.palette_outlined,
@@ -1755,6 +1775,17 @@ class RulesScreen extends StatelessWidget {
   }
 }
 
+/// Чиї голоси й розпізнавання мовлення (цього вимагають ліцензії).
+const _credits = isDe
+    ? 'Еталонні голоси: Piper (Thorsten і Eva), розпізнавання '
+          'мовлення: NVIDIA NeMo (CC-BY-4.0).'
+    : isFr
+    ? 'Еталонні голоси: Supertonic (OpenRAIL), '
+          'розпізнавання мовлення: Kroko ASR (CC-BY-SA).'
+    : isUsa
+    ? 'Еталонні голоси: Kokoro (американська вимова).'
+    : 'Еталонні голоси: Kokoro (британська вимова).';
+
 void showAbout(BuildContext context) {
   showDialog<void>(
     context: context,
@@ -1764,9 +1795,7 @@ void showAbout(BuildContext context) {
         'Версія $appVersion (прототип).\n\n'
         'Безкоштовно, без реклами, працює без інтернету. '
         'Відкритий код (GPL-3.0).\n\n'
-        '${isDe ? 'Еталонні голоси: Piper (Thorsten і Eva), розпізнавання '
-                  'мовлення: NVIDIA NeMo (CC-BY-4.0).' : 'Еталонні голоси: Kokoro '
-                  '(${isUsa ? 'американська' : 'британська'} вимова).'}',
+        '$_credits',
       ),
       actions: [
         TextButton(

@@ -12,8 +12,10 @@ import 'pictures.dart';
 import 'progress.dart';
 import 'quiet.dart';
 import 'reading_screen.dart';
+import 'reading_texts.dart';
 import 'select_screen.dart';
 import 'sound_screen.dart';
+import 'sounds.dart';
 import 'talk_screen.dart';
 import 'themes.dart';
 import 'words.dart';
@@ -707,17 +709,20 @@ class _Menu extends StatelessWidget {
             title: const Text('Букви'),
             onTap: () => go(LettersScreen(audio: audio, progress: progress)),
           ),
-          ListTile(
-            leading: const Icon(Icons.graphic_eq),
-            title: const Text('Тренажер звуків'),
-            onTap: () => go(SoundListScreen(audio: audio, progress: progress)),
-          ),
-          ListTile(
-            leading: const Icon(Icons.chrome_reader_mode_outlined),
-            title: const Text('Читання'),
-            onTap: () =>
-                go(ReadingListScreen(audio: audio, progress: progress)),
-          ),
+          if (soundContrasts.isNotEmpty)
+            ListTile(
+              leading: const Icon(Icons.graphic_eq),
+              title: const Text('Тренажер звуків'),
+              onTap: () =>
+                  go(SoundListScreen(audio: audio, progress: progress)),
+            ),
+          if (readTexts.isNotEmpty)
+            ListTile(
+              leading: const Icon(Icons.chrome_reader_mode_outlined),
+              title: const Text('Читання'),
+              onTap: () =>
+                  go(ReadingListScreen(audio: audio, progress: progress)),
+            ),
           ListTile(
             leading: const Icon(Icons.record_voice_over_outlined),
             title: const Text('Тест вимови'),

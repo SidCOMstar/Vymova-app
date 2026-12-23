@@ -1,0 +1,145 @@
+# A1 частина 4. Формат як у words_0_a1_1.txt.
+
+## kitchen2 | Посуд 2 | A1 | 4
+la poêle | - | сковорідка | L'œuf est dans la poêle. | Яйце на сковорідці. | poele
+la cuisinière | - | плита | La cuisinière est chaude. | Плита гаряча. | ui
+le four | - | духовка | Le gâteau est au four. | Торт у духовці. | ou
+le bol | - | миска | Un bol de soupe. | Миска супу. | final_pron
+la bouilloire | - | чайник | La bouilloire est vide. | Чайник порожній. | ill
+l'évier | m | мийка | L'évier est plein. | Мийка повна. | e_acute
+la boîte | - | коробка, банка | Ouvre la boîte. | Відкрий коробку. | oi
+
+## treats | Солодощі й напої | A1 | 4
+le chocolat | - | шоколад | Je mange du chocolat tous les jours. | Я їм шоколад щодня. | ch
+la glace | - | морозиво; лід | Une glace à la fraise. | Полуничне морозиво. | c_s
+le biscuit | - | печиво | Qui a mangé mon biscuit ? | Хто з'їв моє печиво? | ui
+le bonbon | - | цукерка | Un bonbon pour toi. | Цукерка для тебе. | on
+le miel | - | мед | Du thé avec du miel. | Чай із медом. | final_pron
+la bière | - | пиво | Une bière sans alcool. | Безалкогольне пиво. | e_grave
+le vin | - | вино | Un verre de vin rouge. | Келих червоного вина. | in
+
+## vegetables | Овочі | A1 | 4
+la carotte | - | морква | Le lapin aime les carottes. | Кролик любить моркву. | e_muet
+le chou | les choux | капуста | Je fais une soupe au chou. | Я готую суп із капустою. | ou
+le poivron | - | болгарський перець | Un poivron rouge. | Червоний перець. | oi
+la salade | - | салат | Une salade verte. | Зелений салат. | e_muet
+l'ail | m | часник | J'aime l'ail. | Я люблю часник. | ill
+le haricot | - | квасоля | J'achète des haricots verts. | Я купую зелену квасолю. | h_asp
+le champignon | - | гриб | On cherche des champignons dans la forêt. | Ми шукаємо гриби в лісі. | gn
+
+## fruit2 | Фрукти 2 | A1 | 4
+la fraise | - | полуниця | J'aime la glace à la fraise. | Я люблю полуничне морозиво. | s_z
+la cerise | - | вишня, черешня | Un kilo de cerises. | Кілограм черешень. | s_z
+le citron | - | лимон | Du thé avec du citron. | Чай із лимоном. | on
+le raisin | - | виноград | Le raisin est sucré. | Виноград солодкий. | in
+la prune | - | слива | La prune est violette. | Слива фіолетова. | u
+le melon | - | диня | Le melon est bon en été. | Диня смачна влітку. | e_caduc
+le fruit | - | фрукт | Je mange un fruit par jour. | Я їм один фрукт на день. | ui
+
+## body3 | Тіло 3 | A1 | 4
+le visage | - | обличчя | Je me lave le visage. | Я вмиваю обличчя. | s_z
+la gorge | - | горло | J'ai mal à la gorge. | У мене болить горло. | j
+l'épaule | f | плече | J'ai mal à l'épaule. | У мене болить плече. | au
+le genou | les genoux | коліно | Mon genou est rouge. | Моє коліно червоне. | e_caduc
+le cœur | - | серце | Mon cœur bat vite. | Моє серце б'ється швидко. | oeu
+le sang | - | кров | Il y a du sang sur ma main. | На моїй руці кров. | an
+la peau | - | шкіра | Elle a la peau claire. | У неї світла шкіра. | au
+
+## clothes4 | Одяг 4 | A1 | 4
+le chemisier | - | блузка | Un chemisier blanc. | Біла блузка. | er
+le costume | - | костюм | Le loup porte un costume. | Вовк носить костюм. | u
+la ceinture | - | пасок | Attachez votre ceinture. | Пристебніть пасок. | in
+le chapeau | les chapeaux | капелюх | Le cheval mange mon chapeau. | Кінь їсть мій капелюх. | ch
+le sac à main | - | сумочка | Mon sac à main est noir. | Моя сумочка чорна. | in
+la montre | - | наручний годинник | Ma montre est cassée. | Мій годинник зламаний. | on
+l'imperméable | m | дощовик | Il pleut, prends ton imperméable. | Йде дощ, візьми дощовик. | in
+
+## sport3 | Спорт 3 | A1 | 4
+le sport | - | спорт | Je fais du sport le matin. | Вранці я займаюся спортом. | final
+le ballon | - | м'яч | Le ballon est dans l'arbre. | М'яч на дереві. | on
+l'équipe | f | команда | Mon équipe a gagné. | Моя команда виграла. | qu
+la piscine | - | басейн | On va à la piscine. | Ми йдемо в басейн. | c_s
+la salle de sport | - | спортзал | La salle de sport est ouverte. | Спортзал відчинений. | e_muet
+le tennis | - | теніс | Je joue au tennis. | Я граю в теніс. | final_pron
+gagner | - | вигравати | Je veux gagner ! | Я хочу виграти! | gn
+
+## jobs3 | Професії 3 | A1 | 4
+le policier | - | поліцейський | Le policier parle au canard. | Поліцейський говорить із качкою. | er
+le serveur | - | офіціант | Le serveur apporte la carte. | Офіціант приносить меню. | oeu
+le coiffeur | - | перукар | Je vais chez le coiffeur. | Я йду до перукаря. | oi
+le boulanger | - | пекар | Le boulanger se lève tôt. | Пекар рано встає. | an
+l'infirmier | m | медбрат | L'infirmier est là. | Медбрат тут. | in
+l'ingénieur | m | інженер | Mon frère est ingénieur. | Мій брат інженер. | in
+l'étudiant | m | студент | Je suis étudiant à Paris. | Я студент у Парижі. | u
+
+## state | Самопочуття | A1 | 4
+la faim | - | голод | J'ai faim ! | Я голодний! | in
+la soif | - | спрага | J'ai soif, je veux de l'eau. | Я хочу пити, хочу води. | final_pron
+le sommeil | - | сон, сонливість | J'ai sommeil. | Я хочу спати. | ill
+j'ai chaud | - | мені жарко | Ouvre la fenêtre, j'ai chaud. | Відчини вікно, мені жарко. | au
+j'ai froid | - | мені холодно | J'ai froid sans manteau. | Мені холодно без пальта. | oi
+heureux | +heureuse | щасливий | Aujourd'hui, je suis heureux. | Сьогодні я щасливий. | eu
+triste | - | сумний | Pourquoi es-tu triste ? | Чому ти сумний? | r
+
+## verbs6 | Рухи | A1 | 4
+s'asseoir | - | сідати | Je peux m'asseoir ici ? | Можна мені тут сісти? | oi
+marcher | - | іти пішки | On marche dans la forêt. | Ми йдемо лісом. | ch
+sauter | - | стрибати | Le lapin saute très haut. | Кролик стрибає дуже високо. | au
+tomber | - | падати | Attention, tu vas tomber ! | Обережно, ти впадеш! | on
+voler | - | літати | Les vaches ne volent pas. | Корови не літають. | er
+porter | - | нести; носити | Je porte la valise. | Я несу валізу. | r
+apporter | - | приносити | Tu peux apporter du pain ? | Можеш принести хліба? | er
+
+## verbs7 | Дієслова 7 | A1 | 4
+connaître | - | знати (когось) | Je connais cette femme. | Я знаю цю жінку. | e_grave
+savoir | - | знати; уміти | Je veux savoir la réponse. | Я хочу знати відповідь. | oi
+penser | - | думати | Je pense à toi. | Я думаю про тебе. | an
+croire | - | вірити; вважати | Je ne peux pas le croire ! | Не можу в це повірити! | oi
+dire | - | казати | Comment dire ça en français ? | Як це сказати французькою? | r
+montrer | - | показувати | Montrez-moi la photo. | Покажіть мені фото. | on
+expliquer | - | пояснювати | Tu peux expliquer ce mot ? | Можеш пояснити це слово? | qu
+
+## verbs8 | Дієслова 8 | A1 | 4
+rester | - | залишатися | Je reste à la maison. | Я залишаюся вдома. | r
+visiter | - | відвідувати (місце) | On visite le musée. | Ми відвідуємо музей. | s_z
+rencontrer | - | зустрічати | J'ai rencontré ton frère. | Я зустрів твого брата. | an
+téléphoner | - | телефонувати | Je téléphone à ma mère. | Я телефоную мамі. | ph
+envoyer | - | надсилати | Je veux envoyer un colis. | Я хочу надіслати посилку. | payer
+oublier | - | забувати | J'oublie toujours mes clés. | Я завжди забуваю ключі. | ou
+commencer | - | починати | On commence maintenant. | Ми починаємо зараз. | c_s
+
+## house4 | Дім 4 | A1 | 4
+l'escalier | m | сходи | Le chat dort dans l'escalier. | Кіт спить на сходах. | er
+le toit | - | дах | Il y a un oiseau sur le toit. | На даху птах. | oi
+le mur | - | стіна | Le mur est blanc. | Стіна біла. | u
+le sol | - | підлога | Le tapis est sur le sol. | Килим на підлозі. | final_pron
+le balcon | - | балкон | On déjeune sur le balcon. | Ми обідаємо на балконі. | on
+la cave | - | підвал | Le vin est à la cave. | Вино в підвалі. | e_muet
+le loyer | - | орендна плата | Le loyer est trop cher. | Оренда задорога. | payer
+
+## places2 | Місця 2 | A1 | 4
+le restaurant | - | ресторан | Ce restaurant est fermé. | Цей ресторан зачинений. | au
+le cinéma | - | кінотеатр | On va au cinéma ce soir ? | Підемо ввечері в кіно? | c_s
+le musée | - | музей | Le musée ouvre à dix heures. | Музей відчиняється о десятій. | u
+la boulangerie | - | пекарня | La boulangerie sent bon. | У пекарні смачно пахне. | an
+l'aéroport | m | аеропорт | L'aéroport est loin. | Аеропорт далеко. | aeroport
+la police | - | поліція | Appelez la police ! | Викличте поліцію! | c_s
+la crèche | - | ясла | Mon bébé va à la crèche. | Моє маля ходить у ясла. | e_grave
+
+## school3 | Клас | A1 | 4
+le tableau | les tableaux | дошка; картина | Regardez le tableau. | Подивіться на дошку. | au
+la classe | - | клас | Il y a vingt élèves dans la classe. | У класі двадцять учнів. | e_muet
+la pause | - | перерва | On fait une pause ? | Зробимо перерву? | au
+l'examen | m | іспит | L'examen est demain. | Іспит завтра. | examen
+la faute | - | помилка | Il y a une faute ici. | Тут помилка. | au
+la page | - | сторінка | Ouvrez le livre à la page dix. | Відкрийте книжку на сторінці десять. | j
+le papier | - | папір | Une feuille de papier. | Аркуш паперу. | er
+
+## family3 | Сім'я 3 | A1 | 4
+les grands-parents | m | дідусь і бабуся | Mes grands-parents ont un jardin. | У моїх дідуся й бабусі є сад. | an
+l'oncle | m | дядько | Mon oncle a une ferme. | У мого дядька ферма. | on
+la tante | - | тітка | Ma tante parle beaucoup. | Моя тітка багато говорить. | an
+le cousin | - | двоюрідний брат | Mon cousin habite au Canada. | Мій двоюрідний брат живе в Канаді. | s_z
+le petit-fils | - | онук | Mon petit-fils a deux ans. | Моєму онукові два роки. | fils
+le chaton | - | кошеня | Le chaton dort dans mon chapeau. | Кошеня спить у моєму капелюсі. | ch
+marié | +mariée | одружений | Vous êtes marié ? | Ви одружені? | e_acute

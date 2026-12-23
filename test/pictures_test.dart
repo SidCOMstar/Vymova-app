@@ -19,7 +19,7 @@ void main() {
       expect(ids, contains(e.value), reason: e.key);
       expect(e.key, isNot(e.value));
     }
-  }, skip: isDe ? 'лише англійські видання' : null);
+  }, skip: !isEnglish ? 'лише англійські видання' : null);
 
   test('every group shows some picture', () {
     for (final g in groups) {

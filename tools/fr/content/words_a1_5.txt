@@ -1,0 +1,136 @@
+# A1 частина 5. Формат як у words_0_a1_1.txt.
+
+## meet | Знайомство | A1 | 5
+le nom | - | прізвище; назва | Quel est votre nom ? | Яке ваше прізвище? | on
+le prénom | - | ім'я | Mon prénom est Olena. | Моє ім'я Олена. | on
+l'âge | m | вік | Quel âge as-tu ? | Скільки тобі років? | j
+l'adresse | f | адреса | Voici mon adresse. | Ось моя адреса. | e_muet
+le numéro de téléphone | - | номер телефону | Quel est ton numéro de téléphone ? | Який твій номер телефону? | u
+le pays | - | країна | Mon pays est l'Ukraine. | Моя країна Україна. | pays
+la langue | - | мова; язик | Le français est une belle langue. | Французька гарна мова. | an
+
+## opposites | Протилежності | A1 | 5
+ouvert | +ouverte | відчинений | Le musée est ouvert. | Музей відчинений. | ou
+fermé | +fermée | зачинений | Le dimanche, tout est fermé. | У неділю все зачинено. | e_acute
+près | - | близько | J'habite près de la mer. | Я живу біля моря. | e_grave
+loin | - | далеко | C'est loin d'ici ? | Це далеко звідси? | oin
+tôt | - | рано | Il est trop tôt. | Ще зарано. | final
+tard | - | пізно | Il est tard, je rentre. | Пізно, я йду додому. | final
+propre | - | чистий | La cuisine est propre. | Кухня чиста. | r
+
+## face | Обличчя | A1 | 5
+la lèvre | - | губа | J'ai les lèvres sèches. | У мене сухі губи. | e_grave
+le menton | - | підборіддя | Il a un petit menton. | У нього маленьке підборіддя. | an
+le front | - | лоб | Ton front est chaud. | У тебе гарячий лоб. | on
+la joue | - | щока | J'ai mal à la joue. | У мене болить щока. | ou
+la barbe | - | борода | Mon oncle a une barbe. | У мого дядька борода. | r
+la moustache | - | вуса | Le chat a une moustache. | У кота є вуса. | ou
+le sourire | - | усмішка | Tu as un beau sourire. | У тебе гарна усмішка. | ou
+
+## drinks2 | Напої 2 | A1 | 5
+le chocolat chaud | - | гарячий шоколад | Un chocolat chaud pour ma fille. | Гарячий шоколад для моєї доньки. | au
+la limonade | - | лимонад | La limonade est fraîche. | Лимонад холодний. | e_muet
+l'eau minérale | f | мінеральна вода | Une bouteille d'eau minérale. | Пляшка мінеральної води. | au
+le jus de pomme | - | яблучний сік | Le jus de pomme est bon. | Яблучний сік смачний. | u
+la crème | - | вершки; крем | Un café avec de la crème. | Кава з вершками. | e_grave
+le coca | - | кола | Un coca sans glace. | Кола без льоду. | -
+la boisson | - | напій | Quelle boisson voulez-vous ? | Який напій бажаєте? | oi
+
+## pets | Домашні улюбленці | A1 | 5
+l'animal | m les animaux | тварина | J'aime les animaux. Voici mon animal préféré. | Я люблю тварин. Ось моя улюблена тварина. | final_pron
+le perroquet | - | папуга | Le perroquet parle trois langues. | Папуга говорить трьома мовами. | r
+le hamster | - | хом'як | Le hamster court la nuit. | Хом'як бігає вночі. | h_asp
+la tortue | - | черепаха | La tortue est lente. | Черепаха повільна. | u
+la cage | - | клітка | La cage est vide ! | Клітка порожня! | j
+la queue | - | хвіст; черга | Le chat a une longue queue. | У кота довгий хвіст. | eu
+la patte | - | лапа | Le chien donne la patte. | Собака дає лапу. | e_muet
+
+## toys | Іграшки й ігри | A1 | 5
+la poupée | - | лялька | La poupée a une robe rouge. | У ляльки червона сукня. | ou
+le jouet | - | іграшка | Range tes jouets ! | Прибери свої іграшки! | ou
+le nounours | - | плюшевий ведмедик | J'aime mon nounours. | Я люблю свого ведмедика. | final_pron
+le puzzle | - | пазл | On fait un puzzle ? | Складемо пазл? | -
+la carte postale | - | листівка | J'écris une carte postale. | Я пишу листівку. | e_muet
+le dé | - | гральний кубик | Lance le dé ! | Кидай кубик! | e_acute
+l'aire de jeux | f | дитячий майданчик | Les enfants sont à l'aire de jeux. | Діти на дитячому майданчику. | e_grave
+
+## verbs9 | Дієслова 9 | A1 | 5
+commander | - | замовляти | On peut commander ? | Можна замовити? | an
+coûter | - | коштувати | Combien ça va coûter ? | Скільки це коштуватиме? | ou
+louer | - | орендувати | Je loue un appartement. | Я орендую квартиру. | ou
+changer | - | міняти | Je dois changer de train. | Мені треба пересісти на інший потяг. | an
+vivre | - | жити | J'aime vivre à Paris. | Мені подобається жити в Парижі. | r
+se promener | - | гуляти | On se promène dans le parc. | Ми гуляємо в парку. | e_caduc
+vendre | - | продавати | Il veut vendre sa voiture. | Він хоче продати машину. | an
+
+## chores | Справи вдома | A1 | 5
+ranger | - | прибирати, складати | Range ta chambre ! | Прибери у своїй кімнаті! | an
+la vaisselle | - | посуд | Qui fait la vaisselle ? | Хто миє посуд? | e_grave
+repasser | - | прасувати | Le lion repasse sa chemise. | Лев прасує свою сорочку. | e_caduc
+la poubelle | - | смітник | La poubelle est pleine. | Смітник повний. | ou
+l'aspirateur | m | пилосос | Le chat a peur de l'aspirateur. | Кіт боїться пилососа. | oeu
+la machine à laver | - | пральна машина | La machine à laver est en panne. | Пральна машина зламалася. | ch
+le ménage | - | прибирання | Le samedi, je fais le ménage. | У суботу я прибираю. | j
+
+## clock | Котра година | A1 | 5
+et demie | - | пів (на годиннику) | Il est sept heures et demie. | Пів на восьму. | e_caduc
+le quart | - | чверть | Il est huit heures et quart. | Чверть на дев'яту. | qu
+quelle heure est-il | - | котра година | Quelle heure est-il ? | Котра година? | oeu
+l'horaire | m | розклад; час роботи | Voici les horaires du train. | Ось розклад потяга. | h
+midi | - | полудень | On mange à midi. | Ми їмо опівдні. | -
+minuit | - | північ (час) | Le chat chante à minuit. | Кіт співає опівночі. | ui
+à l'heure | - | вчасно | Le train est à l'heure. | Потяг прибуває вчасно. | oeu
+
+## sky | Небо | A1 | 5
+le ciel | - | небо | Le ciel est bleu aujourd'hui. | Сьогодні небо синє. | c_s
+la lune | - | місяць (на небі) | La lune est pleine. | Місяць уповні. | u
+l'étoile | f | зірка | Regarde les étoiles ! | Подивись на зірки! | oi
+le nuage | - | хмара | Ce nuage ressemble à un lapin. | Ця хмара схожа на кролика. | u
+l'orage | m | гроза | Le chien a peur de l'orage. | Собака боїться грози. | j
+le brouillard | - | туман | Il y a du brouillard ce matin. | Сьогодні вранці туман. | ill
+l'arc-en-ciel | m | веселка | Oh, un arc-en-ciel ! | О, веселка! | an
+
+## transport3 | Транспорт 3 | A1 | 5
+la moto | - | мотоцикл | Mamie a une moto rouge. | У бабусі червоний мотоцикл. | -
+le camion | - | вантажівка | Le camion est devant la maison. | Вантажівка перед будинком. | on
+le quai | - | платформа | Le train part du quai trois. | Потяг відходить від третьої платформи. | qu
+le départ | - | відправлення | Le départ est à midi. | Відправлення опівдні. | e_acute
+l'arrivée | f | прибуття | L'arrivée est à six heures. | Прибуття о шостій. | e_acute
+le retard | - | запізнення | Le train a dix minutes de retard. | Потяг запізнюється на десять хвилин. | e_caduc
+descendre | - | виходити; спускатися | Je dois descendre ici. | Мені треба тут вийти. | an
+
+## food4 | Обід і вечеря | A1 | 5
+le poulet | - | курка (страва) | Le poulet est très bon. | Курка дуже смачна. | ou
+la pizza | - | піца | On commande une pizza ? | Замовимо піцу? | -
+les frites | f | картопля фрі | Des frites, s'il vous plaît. | Картоплю фрі, будь ласка. | r
+la sauce | - | соус | La sauce est trop salée. | Соус занадто солоний. | au
+le dessert | - | десерт | Qu'est-ce qu'il y a comme dessert ? | Що є на десерт? | ss
+la crêpe | - | млинець | Une crêpe au chocolat, s'il vous plaît. | Млинець із шоколадом, будь ласка. | e_grave
+l'omelette | f | омлет | Je fais une omelette. | Я роблю омлет. | e_muet
+
+## house5 | Речі вдома | A1 | 5
+la serviette | - | рушник; серветка | La serviette est mouillée. | Рушник мокрий. | e_muet
+le savon | - | мило | Il n'y a plus de savon. | Мила більше немає. | on
+l'oreiller | m | подушка | Le chat dort sur mon oreiller. | Кіт спить на моїй подушці. | ill
+la couverture | - | ковдра | La couverture est chaude. | Ковдра тепла. | ou
+la brosse à dents | - | зубна щітка | Où est ma brosse à dents ? | Де моя зубна щітка? | an
+la télévision | - | телевізор | La télévision est trop forte. | Телевізор загучний. | s_z
+le réveil | - | будильник | Le réveil sonne à six heures. | Будильник дзвонить о шостій. | ill
+
+## feelings5 | Настрій | A1 | 5
+drôle | - | кумедний | Ton histoire est drôle. | Твоя історія кумедна. | r
+en colère | - | злий, розгніваний | Le canard est en colère. | Качка розлючена. | an
+calme | - | спокійний | Restez calme. | Зберігайте спокій. | e_muet
+stressé | +stressée | знервований | Je suis stressé avant l'examen. | Я нервую перед іспитом. | e_acute
+satisfait | +satisfaite | задоволений | Le client est satisfait. | Клієнт задоволений. | final
+ennuyeux | +ennuyeuse | нудний | Ce livre est ennuyeux. | Ця книжка нудна. | ennuyeux
+la peur | - | страх | J'ai peur des araignées. | Я боюся павуків. | oeu
+
+## places3 | Місця в місті | A1 | 5
+l'office de tourisme | m | туристичний центр | L'office de tourisme est sur la place. | Туристичний центр на площі. | ou
+la bibliothèque | - | бібліотека | Je lis à la bibliothèque. | Я читаю в бібліотеці. | th
+la réception | - | рецепція | La clé est à la réception. | Ключ на рецепції. | tion
+la station-service | - | заправка | Il y a une station-service ici ? | Тут є заправка? | tion
+le parking | - | парковка | Le parking est complet. | Парковка заповнена. | -
+le centre-ville | - | центр міста | J'habite au centre-ville. | Я живу в центрі міста. | an
+le cabinet médical | - | лікарський кабінет | Le cabinet médical est au premier étage. | Лікарський кабінет на другому поверсі. | etage

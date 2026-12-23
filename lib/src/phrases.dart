@@ -8,6 +8,7 @@ library;
 import 'de/de_phrases.dart';
 import 'de/de_phrases_more.dart';
 import 'edition.dart';
+import 'fr/fr_phrases.dart';
 import 'us_english.dart';
 
 class Say {
@@ -59,8 +60,11 @@ class Talk {
   final int part;
 }
 
-List<Talk> get sentenceSets =>
-    isDe ? const [...deSentenceSets, ...deSentenceSetsMore] : _enSentenceSets;
+List<Talk> get sentenceSets => isDe
+    ? const [...deSentenceSets, ...deSentenceSetsMore]
+    : isFr
+    ? frSentenceSets
+    : _enSentenceSets;
 
 const _enSentenceSets = <Talk>[
   // ---------- Рівень 0 ----------
@@ -10787,8 +10791,11 @@ const _enSentenceSets = <Talk>[
   ),
 ];
 
-List<Talk> get dialogues =>
-    isDe ? const [...deDialogues, ...deDialoguesMore] : _enDialogues;
+List<Talk> get dialogues => isDe
+    ? const [...deDialogues, ...deDialoguesMore]
+    : isFr
+    ? frDialogues
+    : _enDialogues;
 
 const _enDialogues = <Talk>[
   // ---------- Рівень 0 ----------

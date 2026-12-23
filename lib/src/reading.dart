@@ -165,8 +165,11 @@ String _bareDe(String s) =>
     s.toLowerCase().replaceFirst(RegExp(r'^(der|die|das|sich) '), '');
 
 /// Словничок читання поточного видання.
-List<Gloss> get readingGlossary =>
-    isDe ? deReadingGlossary : _enReadingGlossary;
+List<Gloss> get readingGlossary => isDe
+    ? deReadingGlossary
+    : isFr
+    ? const []
+    : _enReadingGlossary;
 
 final Map<String, Gloss> _glossByWord = {
   for (final g in readingGlossary) g.en.toLowerCase(): g,
