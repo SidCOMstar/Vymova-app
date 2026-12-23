@@ -1,0 +1,145 @@
+# A2 частина 3.
+
+## events | Свята і події | A2 | 3
+le mariage | - | весілля | Le mariage est en juin. | Весілля в червні. | j
+la naissance | - | народження | On fête la naissance du bébé. | Ми святкуємо народження малюка. | an
+la fête | - | свято, вечірка | La fête commence à huit heures. | Свято починається о восьмій. | e_grave
+la bougie | - | свічка | Il y a dix bougies sur le gâteau. | На торті десять свічок. | ou
+le feu d'artifice | - | феєрверк | Le feu d'artifice est magnifique. | Феєрверк чудовий. | eu
+féliciter | - | вітати | Je veux vous féliciter. | Я хочу вас привітати. | c_s
+Pâques | - | Великдень | À Pâques, on cherche des œufs. | На Великдень шукають яйця. | qu
+
+## illness | У лікаря 2 | A2 | 3
+la toux | - | кашель | Ma toux est terrible. | У мене жахливий кашель. | ou
+le nez qui coule | - | нежить | J'ai le nez qui coule. | У мене нежить. | ou
+éternuer | - | чхати | Le poivre me fait éternuer. | Від перцю я чхаю. | e_acute
+le bandage | - | бинт, пов'язка | Il a un bandage à la main. | У нього пов'язка на руці. | an
+l'allergie | f | алергія | J'ai une allergie aux chats. | У мене алергія на котів. | j
+l'ordonnance | f | рецепт (від лікаря) | Voici votre ordonnance. | Ось ваш рецепт. | an
+l'ambulance | f | швидка допомога | L'ambulance arrive vite. | Швидка приїжджає швидко. | an
+
+## cooking | Готуємо їжу | A2 | 3
+faire frire | - | смажити (в олії) | Il faut faire frire les oignons. | Треба посмажити цибулю. | r
+cuire au four | - | пекти, запікати | Le pain doit cuire au four. | Хліб має пектися в духовці. | ui
+couper | - | різати | Tu peux couper le pain ? | Можеш порізати хліб? | ou
+mélanger | - | змішувати | Il faut mélanger le sucre et les œufs. | Треба змішати цукор і яйця. | an
+verser | - | наливати, сипати | Je peux verser le café ? | Можна наливати каву? | r
+faire bouillir | - | кип'ятити | Je vais faire bouillir l'eau. | Я закип'ячу воду. | ill
+la recette | - | рецепт (страви) | C'est la recette de ma mamie. | Це рецепт моєї бабусі. | c_s
+
+## money2 | Гроші 2 | A2 | 3
+la pièce de monnaie | - | монета | J'ai trouvé une pièce de monnaie. | Я знайшов монету. | e_grave
+le portefeuille | - | гаманець | Mon portefeuille est vide. | Мій гаманець порожній. | ill
+le distributeur | - | банкомат, автомат | Où est le distributeur ? | Де банкомат? | oeu
+le billet de banque | - | банкнота | C'est un vieux billet de banque. | Це стара банкнота. | an
+en espèces | - | готівкою | Je paie en espèces. | Я плачу готівкою. | an
+économiser | - | заощаджувати | Je veux économiser de l'argent. | Я хочу заощаджувати гроші. | e_acute
+dépenser | - | витрачати | Je ne veux pas trop dépenser. | Я не хочу багато витрачати. | an
+
+## jobs2 | Професії 2 | A2 | 3
+le plombier | - | сантехнік | Le plombier vient demain. | Сантехнік прийде завтра. | on
+l'électricien | m | електрик | L'électricien répare la lampe. | Електрик лагодить лампу. | in
+le pilote | - | пілот | Le pilote est très calme. | Пілот дуже спокійний. | e_muet
+le pompier | - | пожежник | Les pompiers arrivent ! | Пожежники їдуть! | on
+le mécanicien | - | механік | Le mécanicien regarde la voiture. | Механік оглядає машину. | in
+l'avocat | m | адвокат | Je dois parler à un avocat. | Мені треба поговорити з адвокатом. | final
+l'artisan | m | ремісник, майстер | Cet artisan travaille le bois. | Цей майстер працює з деревом. | s_z
+
+## school2 | Навчання 2 | A2 | 3
+la matière | - | предмет (навчальний) | Quelle est ta matière préférée ? | Який твій улюблений предмет? | e_grave
+les maths | f | математика | Les maths sont faciles pour lui. | Математика для нього легка. | th
+l'histoire | f | історія | J'aime l'histoire de France. | Я люблю історію Франції. | h
+la géographie | - | географія | En géographie, on regarde des cartes. | На географії ми дивимося карти. | ph
+la note | - | оцінка | J'ai une bonne note. | У мене хороша оцінка. | e_muet
+le bulletin | - | табель | Mon bulletin est bon. | Мій табель хороший. | in
+apprendre par cœur | - | вчити напам'ять | Il faut apprendre par cœur ce poème. | Треба вивчити цей вірш напам'ять. | oeu
+
+## countries | Країни | A2 | 3
+l'étranger | m | закордон | Je travaille à l'étranger. | Я працюю за кордоном. | an
+francophone | - | франкомовний | La Belgique est en partie francophone. | Бельгія частково франкомовна. | ph
+la nationalité | - | громадянство, національність | Quelle est votre nationalité ? | Яке у вас громадянство? | e_acute
+le drapeau | - | прапор | Le drapeau est bleu et jaune. | Прапор синьо-жовтий. | au
+la capitale | - | столиця | Paris est la capitale de la France. | Париж — столиця Франції. | e_muet
+le touriste | - | турист | Les touristes font des photos. | Туристи фотографують. | ou
+la France | - | Франція | La France est un grand pays. | Франція — велика країна. | an
+
+## past4 | Минулий час: passé composé 4 | A2 | 3
+j'ai commencé | - | я почав | J'ai commencé un cours. | Я почав курс. | on
+j'ai cassé | - | я розбив, я зламав | J'ai cassé un verre. | Я розбив склянку. | ss
+j'ai choisi | - | я вибрав | J'ai choisi le poisson. | Я вибрав рибу. | s_z
+je suis parti | +je suis partie | я пішов, я поїхав геть | Je suis parti à midi. | Я пішов опівдні. | r
+j'ai fermé | - | я зачинив | J'ai fermé la porte. | Я зачинив двері. | r
+j'ai entendu | - | я почув | J'ai entendu un bruit. | Я почув шум. | an
+j'ai vendu | - | я продав | J'ai vendu ma voiture. | Я продав свою машину. | an
+
+## time3 | Час 3 | A2 | 3
+ce soir | - | сьогодні ввечері | Tu fais quoi ce soir ? | Що ти робиш сьогодні ввечері? | oi
+le jour ouvrable | - | робочий день | La poste ouvre les jours ouvrables. | Пошта відчинена в робочі дні. | j
+le siècle | - | століття | La maison a un siècle. | Будинкові сто років. | e_grave
+le moment | - | мить, момент | Attendez un moment. | Зачекайте хвильку. | an
+en ce moment | - | зараз, наразі | En ce moment, je cherche du travail. | Зараз я шукаю роботу. | an
+récemment | - | нещодавно | J'ai lu ce livre récemment. | Я нещодавно прочитав цю книжку. | -
+avant-hier | - | позавчора | Il est venu avant-hier. | Він прийшов позавчора. | an
+
+## sport2 | Спорт 2 | A2 | 3
+le match | - | матч | Le match commence dans une heure. | Матч починається за годину. | ch
+le but | - | гол, мета | Quel beau but ! | Який гарний гол! | u
+l'entraîneur | m | тренер | L'entraîneur est content. | Тренер задоволений. | oeu
+l'arbitre | m | суддя (у спорті) | L'arbitre siffle. | Суддя свистить. | r
+le champion | - | чемпіон | Il est champion de France. | Він чемпіон Франції. | on
+le stade | - | стадіон | Le stade est plein. | Стадіон повний. | e_muet
+encourager | - | підбадьорювати, вболівати | On va encourager notre équipe. | Ми вболіватимемо за нашу команду. | an
+
+## repairs | Ремонт удома | A2 | 3
+le tiroir | - | шухляда | Les clés sont dans le tiroir. | Ключі в шухляді. | oi
+l'échelle | f | драбина | Monte sur l'échelle. | Залізай на драбину. | ch
+le marteau | - | молоток | Donne-moi le marteau. | Дай мені молоток. | au
+l'ampoule | f | лампочка | Il faut changer l'ampoule. | Треба замінити лампочку. | an
+le robinet | - | кран | Ferme le robinet ! | Закрий кран! | final
+le lavabo | - | умивальник | Le lavabo est blanc. | Умивальник білий. | -
+réparer | - | лагодити, ремонтувати | Je sais réparer un vélo. | Я вмію лагодити велосипед. | e_acute
+
+## nature2 | Природа 2 | A2 | 3
+l'océan | m | океан | L'océan est immense. | Океан величезний. | an
+le désert | - | пустеля | Il fait chaud dans le désert. | У пустелі спекотно. | s_z
+la vallée | - | долина | Le village est dans la vallée. | Село в долині. | e_acute
+la grotte | - | печера | Un ours dort dans la grotte. | У печері спить ведмідь. | r
+la côte | - | узбережжя | La côte est belle ici. | Узбережжя тут гарне. | e_muet
+la vague | - | хвиля | Les vagues sont hautes. | Хвилі високі. | e_muet
+le tremblement de terre | - | землетрус | Le tremblement de terre a duré une minute. | Землетрус тривав хвилину. | an
+
+## adverbs | Як саме? | A2 | 3
+prudemment | - | обережно | Conduis prudemment ! | Їдь обережно! | u
+fort | - | голосно, сильно | Il parle trop fort. | Він говорить надто голосно. | final
+facilement | - | легко | Je me réveille facilement. | Я легко прокидаюся. | an
+ensemble | - | разом | On mange ensemble. | Ми їмо разом. | an
+doucement | - | тихо, обережно, поволі | Ferme la porte doucement. | Тихо зачини двері. | ou
+tout de suite | - | негайно, одразу | J'arrive tout de suite. | Я вже йду. | ui
+exactement | - | точно | C'est exactement ça. | Саме так. | an
+
+## it_apps | IT: програми | A2 | 3
+la notification | - | сповіщення | J'ai reçu une notification. | Я отримав сповіщення. | tion
+le raccourci | - | ярлик, скорочення | Ce raccourci est pratique. | Це скорочення зручне. | ou
+la capture d'écran | - | знімок екрана | Envoie-moi une capture d'écran. | Надішли мені знімок екрана. | u
+planter | - | зависати, падати (про програму) | L'application va encore planter. | Застосунок знову зависне. | an
+redémarrer | - | перезапускати | Il faut redémarrer l'ordinateur. | Треба перезавантажити комп'ютер. | e_caduc
+la mémoire | - | пам'ять | Il n'y a plus de mémoire. | Пам'яті більше немає. | oi
+la pièce jointe | - | вкладення (до листа) | La pièce jointe est trop lourde. | Вкладення завелике. | oin
+
+## it_team | IT: робота в команді | A2 | 3
+la tâche | - | завдання | Cette tâche est urgente. | Це завдання термінове. | ch
+le développeur | - | розробник | Le développeur boit du café. | Розробник п'є каву. | oeu
+estimer | - | оцінювати (приблизно) | C'est difficile à estimer. | Це важко оцінити. | er
+le problème | - | проблема | On a un petit problème. | У нас маленька проблема. | e_grave
+la présentation | - | презентація | Ma présentation est prête. | Моя презентація готова. | tion
+le délai | - | термін, строк | Le délai est trop court. | Термін закороткий. | e_grave
+le testeur | - | тестувальник | Le testeur trouve une erreur. | Тестувальник знаходить помилку. | oeu
+
+## ai_chat | ШІ: розмова з асистентом | A2 | 3
+la conversation | - | розмова | La conversation est longue. | Розмова довга. | tion
+réécrire | - | переписати | Tu peux réécrire ce texte ? | Можеш переписати цей текст? | r
+la source | - | джерело | Quelle est ta source ? | Яке твоє джерело? | ou
+le ton | - | тон | Le ton est trop froid. | Тон занадто холодний. | on
+le format | - | формат | Choisis un autre format. | Вибери інший формат. | r
+la longueur | - | довжина | Quelle est la longueur du texte ? | Яка довжина тексту? | oeu
+recommencer | - | почати спочатку | Tu peux tout recommencer. | Можеш почати все спочатку. | on

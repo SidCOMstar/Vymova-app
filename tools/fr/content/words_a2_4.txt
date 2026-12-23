@@ -1,0 +1,145 @@
+# A2 частина 4.
+
+## restaurant2 | Ресторан | A2 | 4
+la réservation | - | бронювання | J'ai une réservation pour deux. | У мене бронювання на двох. | tion
+l'entrée | f | закуска, вхід | En entrée, je prends une salade. | На закуску я беру салат. | an
+le plat principal | - | основна страва | Le plat principal est chaud. | Основна страва гаряча. | final
+la serviette en papier | - | паперова серветка | Une serviette en papier, s'il vous plaît. | Паперову серветку, будь ласка. | e_grave
+végétarien | +végétarienne | вегетаріанський | Ce plat est végétarien. | Ця страва вегетаріанська. | in
+à emporter | - | із собою | Un café à emporter. | Каву із собою. | an
+la carte des vins | - | винна карта | Je peux voir la carte des vins ? | Можна подивитися винну карту? | in
+
+## mail | Пошта | A2 | 4
+la lettre | - | лист, літера | J'écris une lettre à mamie. | Я пишу листа бабусі. | e_grave
+l'enveloppe | f | конверт | L'enveloppe est jaune. | Конверт жовтий. | an
+le timbre | - | поштова марка | Je voudrais deux timbres. | Мені дві марки. | in
+le colis | - | посилка | Le colis est arrivé. | Посилка прийшла. | final
+la boîte aux lettres | - | поштова скринька | La boîte aux lettres est vide. | Поштова скринька порожня. | oi
+l'expéditeur | m | відправник | Qui est l'expéditeur ? | Хто відправник? | oeu
+le facteur | - | листоноша | Le facteur passe à dix heures. | Листоноша приходить о десятій. | oeu
+
+## weekend2 | Відпочинок на природі | A2 | 4
+le pique-nique | - | пікнік | On fait un pique-nique au parc. | Ми робимо пікнік у парку. | qu
+le barbecue | - | барбекю | Dimanche, il y a un barbecue. | У неділю барбекю. | -
+la tente | - | намет | On dort sous la tente. | Ми спимо в наметі. | an
+la balade | - | прогулянка | On fait une balade en forêt. | Ми гуляємо лісом. | e_muet
+pêcher | - | рибалити | Mon père aime pêcher. | Мій тато любить рибалити. | ch
+faire du vélo | - | кататися на велосипеді | J'aime faire du vélo. | Я люблю кататися на велосипеді. | e_acute
+l'excursion | f | екскурсія, поїздка | L'excursion dure toute la journée. | Екскурсія триває весь день. | on
+
+## hygiene | Гігієна | A2 | 4
+le shampoing | - | шампунь | Il n'y a plus de shampoing. | Шампуню більше немає. | oin
+le dentifrice | - | зубна паста | Achète du dentifrice. | Купи зубну пасту. | an
+le peigne | - | гребінець | Mon peigne est cassé. | Мій гребінець зламаний. | gn
+le rasoir | - | бритва | Ce rasoir est neuf. | Ця бритва нова. | s_z
+le déodorant | - | дезодорант | Je cherche un déodorant. | Я шукаю дезодорант. | an
+le papier toilette | - | туалетний папір | Où est le papier toilette ? | Де туалетний папір? | oi
+se brosser les dents | - | чистити зуби | Va te brosser les dents ! | Іди чисти зуби! | an
+
+## materials | Матеріали | A2 | 4
+le bois | - | дерево (матеріал) | La table est en bois. | Стіл із дерева. | oi
+le métal | - | метал | Cette boîte est en métal. | Ця коробка з металу. | e_acute
+le coton | - | бавовна | Ma chemise est en coton. | Моя сорочка бавовняна. | on
+la laine | - | вовна | J'ai un pull en laine. | У мене вовняний светр. | e_grave
+le cuir | - | шкіра (матеріал) | Ce sac est en cuir. | Ця сумка шкіряна. | ui
+l'or | m | золото | La montre est en or. | Годинник золотий. | r
+le plastique | - | пластик | Le verre est en plastique. | Склянка пластикова. | qu
+
+## shapes | Форми | A2 | 4
+le cercle | - | коло | Dessine un cercle. | Намалюй коло. | c_s
+le triangle | - | трикутник | Le triangle est rouge. | Трикутник червоний. | an
+le carré | - | квадрат | Un carré a quatre côtés. | У квадрата чотири сторони. | e_acute
+la ligne | - | лінія, рядок | La ligne est droite. | Лінія пряма. | gn
+rond | +ronde | круглий | Mon miroir est rond. | Моє дзеркало кругле. | on
+large | - | широкий | La rue est large. | Вулиця широка. | j
+étroit | +étroite | вузький | L'escalier est étroit. | Сходи вузькі. | oi
+
+## insects | Комахи | A2 | 4
+l'insecte | m | комаха | Il y a un insecte dans ma soupe. | У моєму супі комаха. | in
+l'abeille | f | бджола | L'abeille aime les fleurs. | Бджола любить квіти. | ill
+le papillon | - | метелик | Le papillon est bleu. | Метелик синій. | ill
+l'araignée | f | павук | J'ai peur des araignées. | Я боюся павуків. | gn
+la fourmi | - | мурашка | La fourmi travaille toujours. | Мурашка завжди працює. | ou
+le moustique | - | комар | Un moustique est dans la chambre. | У кімнаті комар. | qu
+la mouche | - | муха | La mouche est sur le fromage. | Муха на сирі. | ch
+
+## directions | Сторони світу і дорога | A2 | 4
+le nord | - | північ (сторона світу) | Lille est dans le nord. | Лілль на півночі. | final
+le sud | - | південь | Il fait chaud dans le sud. | На півдні тепло. | final_pron
+l'est | m | схід | Strasbourg est dans l'est. | Страсбург на сході. | final_pron
+l'ouest | m | захід | Nantes est dans l'ouest. | Нант на заході. | final_pron
+le rond-point | - | кільце (на дорозі) | Au rond-point, allez tout droit. | На кільці їдьте прямо. | oin
+tourner | - | повертати | Il faut tourner à droite. | Треба повернути праворуч. | ou
+la direction | - | напрямок | C'est la bonne direction. | Це правильний напрямок. | tion
+
+## past5 | Минулий час: passé composé 5 | A2 | 4
+j'ai couru | - | я біг | J'ai couru dix kilomètres. | Я пробіг десять кілометрів. | ou
+j'ai attendu | - | я чекав | J'ai attendu une heure. | Я чекав годину. | an
+j'ai compris | - | я зрозумів | J'ai compris la question. | Я зрозумів запитання. | on
+j'ai apporté | - | я приніс | J'ai apporté un gâteau. | Я приніс торт. | r
+j'ai oublié | - | я забув | J'ai oublié ton nom. | Я забув твоє ім'я. | ou
+je suis resté | +je suis restée | я залишився | Je suis resté à la maison. | Я залишився вдома. | ui
+je suis né | +je suis née | я народився | Je suis né en Ukraine. | Я народився в Україні. | ui
+
+## superlative | Найкращий і найгірший | A2 | 4
+le mieux | - | найкраще | C'est le mieux pour toi. | Так найкраще для тебе. | eu
+la meilleure | id=la_meilleure | найкраща | C'est la meilleure pizza de la ville. | Це найкраща піца в місті. | ill
+le pire | id=le_pire | найгірше | Le pire est fini. | Найгірше минуло. | r
+le plus | id=le_plus | найбільше | C'est lui qui travaille le plus. | Найбільше працює він. | u
+le plus grand | id=le_plus_grand | найбільший | C'est le plus grand hôtel. | Це найбільший готель. | an
+le plus petit | - | найменший | C'est le plus petit chat. | Це найменший кіт. | final
+le plus vieux | - | найстаріший | C'est le plus vieux pont. | Це найстаріший міст. | eu
+
+## life | Життєві події | A2 | 4
+naître | - | народжуватися | Le bébé va naître en mai. | Дитина народиться в травні. | e_grave
+divorcé | +divorcée | розлучений | Mon oncle est divorcé. | Мій дядько розлучений. | c_s
+enceinte | - | вагітна | Ma sœur est enceinte. | Моя сестра вагітна. | in
+la retraite | - | пенсія | Mon papi est à la retraite. | Мій дідусь на пенсії. | e_grave
+se marier | - | одружуватися | Ils vont se marier en été. | Вони одружаться влітку. | er
+déménager | - | переїжджати | On va déménager bientôt. | Ми скоро переїжджаємо. | j
+mourir | - | помирати | Cette plante va mourir. | Ця рослина загине. | ou
+
+## amounts | Міри й упаковки | A2 | 4
+le kilo | - | кілограм | Un kilo de pommes, s'il vous plaît. | Кілограм яблук, будь ласка. | -
+le litre | - | літр | J'achète un litre de lait. | Я купую літр молока. | r
+le paquet | - | пачка, пакунок | Un paquet de pâtes, s'il vous plaît. | Пачку макаронів, будь ласка. | qu
+le morceau | - | шматок | Je prends un morceau de fromage. | Я беру шматок сиру. | au
+le gramme | - | грам | Il faut cent grammes de beurre. | Треба сто грамів масла. | r
+la moitié | - | половина | J'ai mangé la moitié. | Я з'їв половину. | oi
+le sachet | - | пакетик | Un sachet de thé par tasse. | Один пакетик чаю на чашку. | ch
+
+## seaside | Біля моря | A2 | 4
+le sable | - | пісок | Le sable est chaud. | Пісок гарячий. | e_muet
+le coquillage | - | мушля | Ma fille ramasse des coquillages. | Моя донька збирає мушлі. | ill
+les lunettes de soleil | f | сонцезахисні окуляри | Mets tes lunettes de soleil. | Одягни сонцезахисні окуляри. | ill
+la crème solaire | - | сонцезахисний крем | N'oublie pas la crème solaire. | Не забудь сонцезахисний крем. | e_grave
+se baigner | - | купатися | On va se baigner ? | Підемо купатися? | gn
+le port | - | порт, гавань | Le bateau est dans le port. | Корабель у порту. | final
+le maître-nageur | - | рятувальник (на воді) | Le maître-nageur regarde la mer. | Рятувальник дивиться на море. | oeu
+
+## it_safe | IT: безпека в мережі | A2 | 4
+le virus | - | вірус | Mon ordinateur a un virus. | На моєму комп'ютері вірус. | u
+le spam | - | спам | Ce message est du spam. | Це повідомлення — спам. | -
+le pirate | - | хакер, пірат | Un pirate a volé mon compte. | Хакер украв мій акаунт. | r
+l'arnaque | f | шахрайство | Attention, c'est une arnaque ! | Обережно, це шахрайство! | qu
+sûr | +sûre | безпечний, певний | Ce site est sûr. | Цей сайт безпечний. | u
+verrouiller | - | блокувати, замикати | Il faut verrouiller l'écran. | Треба заблокувати екран. | ill
+protéger | - | захищати | Je veux protéger mes données. | Я хочу захистити свої дані. | j
+
+## it_office | IT: документи й таблиці | A2 | 4
+le document | - | документ | Le document est prêt. | Документ готовий. | an
+le tableur | - | програма для таблиць | J'ouvre le tableur. | Я відкриваю програму для таблиць. | oeu
+copier | - | копіювати | Tu peux copier ce texte. | Можеш скопіювати цей текст. | er
+coller | - | вставляти, клеїти | Il faut coller le lien ici. | Посилання треба вставити тут. | er
+annuler | - | скасувати | Je veux annuler ma commande. | Я хочу скасувати замовлення. | u
+la police d'écriture | - | шрифт | Cette police d'écriture est belle. | Цей шрифт гарний. | c_s
+la colonne | - | стовпець, колона | La colonne A est vide. | Стовпець А порожній. | e_muet
+
+## ai_daily | ШІ навколо нас | A2 | 4
+le robot | - | робот | Le robot lave le sol. | Робот миє підлогу. | final
+intelligent | +intelligente | розумний | Ton chien est intelligent. | Твій собака розумний. | in
+la caméra | - | камера | La caméra est petite. | Камера маленька. | e_acute
+reconnaître | - | розпізнавати, впізнавати | L'appareil peut reconnaître un visage. | Пристрій може розпізнати обличчя. | e_grave
+le haut-parleur | - | гучномовець, динамік | Le haut-parleur est trop fort. | Динамік загучний. | h_asp
+le capteur | - | датчик | Le capteur est cassé. | Датчик зламаний. | oeu
+automatique | - | автоматичний | La porte est automatique. | Двері автоматичні. | au

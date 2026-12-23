@@ -1,0 +1,145 @@
+# A2 частина 7.
+
+## train | Подорож потягом | A2 | 7
+le wagon | - | вагон | Ma place est dans le wagon cinq. | Моє місце у п'ятому вагоні. | on
+le contrôleur | - | контролер | Le contrôleur regarde les billets. | Контролер перевіряє квитки. | oeu
+l'aller-retour | m | квиток туди й назад | Un aller-retour pour Lyon, s'il vous plaît. | Квиток до Ліона туди й назад, будь ласка. | ou
+la voiture-bar | - | вагон-бар | Je prends un café à la voiture-bar. | Я беру каву у вагоні-барі. | oi
+composter | - | компостувати (квиток) | Il faut composter le billet. | Квиток треба прокомпостувати. | on
+le panneau | - | табло, знак | Regarde le panneau. | Подивися на табло. | au
+le guichet | - | каса (квиткова), віконце | Le guichet est fermé. | Каса зачинена. | ch
+
+## supermarket | У супермаркеті | A2 | 7
+le chariot | - | візок (для покупок) | Je prends un chariot. | Я беру візок. | ch
+la carte de fidélité | - | картка постійного клієнта | Vous avez la carte de fidélité ? | У вас є картка постійного клієнта? | e_acute
+le panier | - | кошик | Mon panier est plein. | Мій кошик повний. | er
+l'étiquette | f | етикетка, цінник | Il n'y a pas d'étiquette. | Немає цінника. | qu
+la promotion | - | акція, знижка | Le café est en promotion. | На каву діє акція. | tion
+la date limite | - | кінцевий термін (придатності) | Regarde la date limite. | Подивися на термін придатності. | e_muet
+le rayon | - | відділ (у магазині) | Le lait est au rayon frais. | Молоко у відділі свіжих продуктів. | payer
+
+## pharmacy2 | В аптеці | A2 | 7
+le pansement | - | пластир, пов'язка | Je voudrais des pansements. | Мені потрібні пластирі. | an
+la pommade | - | мазь | Mets de la pommade sur ton genou. | Намасти коліно маззю. | e_muet
+la goutte | - | крапля | Dix gouttes par jour, s'il vous plaît. | Десять крапель на день, будь ласка. | ou
+la dose | - | доза | C'est la bonne dose. | Це правильна доза. | s_z
+l'effet secondaire | m | побічна дія | Il y a des effets secondaires ? | Є побічна дія? | an
+le sirop | - | сироп | Ce sirop est bon pour la toux. | Цей сироп добрий від кашлю. | final
+le thermomètre | - | термометр | Le thermomètre est cassé. | Термометр розбитий. | th
+
+## accessories | Прикраси й аксесуари | A2 | 7
+la bague | - | каблучка | Cette bague est trop petite. | Ця каблучка замала. | e_muet
+le collier | - | намисто, ланцюжок | Le chien a un beau collier. | У собаки гарний нашийник. | er
+la boucle d'oreille | - | сережка | J'ai perdu une boucle d'oreille. | Я загубила сережку. | ill
+le bracelet | - | браслет | Ce bracelet est en or. | Цей браслет золотий. | c_s
+le bijou | - | прикраса, коштовність | Elle aime les bijoux. | Вона любить прикраси. | ou
+la barrette | - | шпилька для волосся | Ma barrette est rose. | Моя шпилька рожева. | r
+le parapluie | - | парасоля | Prends ton parapluie. | Візьми парасолю. | ui
+
+## sea_animals | Морські тварини | A2 | 7
+le dauphin | - | дельфін | Le dauphin saute. | Дельфін стрибає. | in
+la baleine | - | кит | La baleine est énorme. | Кит величезний. | e_grave
+le requin | - | акула | Le requin a beaucoup de dents. | В акули багато зубів. | in
+la pieuvre | - | восьминіг | La pieuvre a huit bras. | У восьминога вісім рук. | oeu
+le crabe | - | краб | Un crabe marche sur la plage. | Пляжем іде краб. | r
+la méduse | - | медуза | Attention, une méduse ! | Обережно, медуза! | s_z
+le phoque | - | тюлень | Le phoque dort sur la pierre. | Тюлень спить на камені. | ph
+
+## body_moves | Рухи тіла | A2 | 7
+se pencher | - | нахилятися | Il ne faut pas se pencher. | Не можна висовуватися. | an
+s'allonger | - | лягати | Je vais m'allonger un peu. | Я трохи полежу. | on
+se lever d'un bond | - | схопитися на ноги | Il vient de se lever d'un bond. | Він щойно схопився на ноги. | on
+ramper | - | повзати | Le bébé commence à ramper. | Малюк починає повзати. | an
+hocher la tête | - | кивати головою | Il aime hocher la tête. | Він любить кивати головою. | h_asp
+cligner des yeux | - | кліпати очима | Le soleil me fait cligner des yeux. | Від сонця я кліпаю очима. | gn
+applaudir | - | аплодувати | Il faut applaudir maintenant ? | Зараз треба аплодувати? | au
+
+## sounds2 | Звуки й тиша | A2 | 7
+le silence | - | тиша | J'aime le silence du matin. | Я люблю ранкову тишу. | an
+frapper | - | стукати, бити | Tu peux frapper à la porte. | Можеш постукати у двері. | r
+sonner | - | дзвонити, дзеленчати | Le réveil va sonner. | Будильник зараз задзвонить. | on
+crier | - | кричати | Arrête de crier ! | Перестань кричати! | r
+le bruit | - | шум | Ce bruit me réveille. | Цей шум мене будить. | ui
+siffler | - | свистіти | Mon perroquet sait siffler. | Мій папуга вміє свистіти. | er
+l'explosion | f | вибух | J'ai entendu une explosion. | Я почув вибух. | on
+
+## museum2 | У музеї | A2 | 7
+l'exposition | f | виставка | L'exposition ouvre demain. | Виставка відкривається завтра. | s_z
+la peinture | - | живопис, картина; фарба | Cette peinture est célèbre. | Ця картина відома. | in
+le vase | - | ваза | Le chat a cassé le vase. | Кіт розбив вазу. | s_z
+la collection | - | колекція | La collection est immense. | Колекція величезна. | tion
+l'audioguide | m | аудіогід | L'audioguide est en français. | Аудіогід французькою. | au
+le dinosaure | - | динозавр | Mon fils adore les dinosaures. | Мій син обожнює динозаврів. | au
+le squelette | - | скелет | Le squelette n'a pas de tête. | У скелета немає голови. | qu
+
+## future | Майбутнє: futur proche | A2 | 7
+je vais manger | - | я зараз поїм, я їстиму | Je vais manger une pizza. | Я з'їм піцу. | an
+il va venir | - | він прийде | Il va venir demain. | Він прийде завтра. | r
+on va partir | - | ми поїдемо, ми підемо | On va partir en vacances. | Ми поїдемо у відпустку. | on
+un jour | - | колись, одного дня | Un jour, je vais visiter le Japon. | Колись я відвідаю Японію. | in
+l'avenir | m | майбутнє | Je pense à l'avenir. | Я думаю про майбутнє. | r
+espérer | - | сподіватися | Il faut toujours espérer. | Треба завжди сподіватися. | e_acute
+la chance | - | удача, шанс | Tu as de la chance ! | Тобі щастить! | an
+
+## stationery | Канцелярія | A2 | 7
+l'agrafeuse | f | степлер | Où est l'agrafeuse ? | Де степлер? | s_z
+le post-it | - | клейкий папірець | Écris-le sur un post-it. | Запиши це на клейкому папірці. | final_pron
+la calculatrice | - | калькулятор | J'ai besoin d'une calculatrice. | Мені потрібен калькулятор. | c_s
+le trombone | - | скріпка; тромбон | Je cherche un trombone. | Я шукаю скріпку. | on
+le surligneur | - | маркер (для тексту) | Mon surligneur est jaune. | Мій маркер жовтий. | gn
+la gomme | - | гумка (для стирання) | Tu me prêtes ta gomme ? | Позичиш мені гумку? | e_muet
+les ciseaux | m | ножиці | Attention aux ciseaux ! | Обережно з ножицями! | s_z
+
+## bank2 | У банку | A2 | 7
+la banque en ligne | - | онлайн-банкінг | J'utilise la banque en ligne. | Я користуюся онлайн-банкінгом. | gn
+la carte bancaire | - | банківська картка | J'ai perdu ma carte bancaire. | Я загубив банківську картку. | an
+le taux de change | - | обмінний курс | Quel est le taux de change ? | Який обмінний курс? | an
+le virement | - | банківський переказ | Le virement prend un jour. | Переказ триває один день. | an
+le relevé de compte | - | виписка з рахунку | Je voudrais un relevé de compte. | Мені потрібна виписка з рахунку. | on
+la monnaie | - | валюта, дрібні гроші, решта | Gardez la monnaie ! | Решти не треба! | e_grave
+retirer | - | знімати (гроші) | Je veux retirer cent euros. | Я хочу зняти сто євро. | er
+
+## kitchen3 | Кухонне приладдя | A2 | 7
+la marmite | - | великий горщик, каструля | La marmite est lourde. | Горщик важкий. | e_muet
+la spatule | - | лопатка (кухонна) | Où est la spatule ? | Де лопатка? | u
+la râpe | - | тертка | La râpe est dans le tiroir. | Тертка в шухляді. | r
+le plateau | - | таця | Il apporte le thé sur un plateau. | Він приносить чай на таці. | au
+la planche | - | дошка (для нарізання) | Coupe le pain sur la planche. | Ріж хліб на дошці. | an
+le couvercle | - | кришка | Mets le couvercle. | Накрий кришкою. | ou
+le micro-ondes | - | мікрохвильовка | Le micro-ondes ne marche plus. | Мікрохвильовка більше не працює. | on
+
+## phrasal_a2 | Корисні дієслова | A2 | 7
+éteindre | - | вимикати | Tu peux éteindre la lumière ? | Можеш вимкнути світло? | in
+allumer | - | вмикати, запалювати | Je vais allumer la lampe. | Я увімкну лампу. | u
+rendre | - | повертати, віддавати | Je dois rendre ce livre. | Я маю повернути цю книжку. | an
+essayer | - | пробувати, приміряти | Je peux essayer cette robe ? | Можна приміряти цю сукню? | payer
+se dépêcher | - | поспішати | Il faut se dépêcher ! | Треба поспішати! | ch
+jeter | - | кидати, викидати | Je vais jeter ces papiers. | Я викину ці папери. | j
+revenir | - | повертатися | Je vais revenir demain. | Я повернуся завтра. | e_caduc
+
+## it_email | IT: електронна пошта | A2 | 7
+la boîte de réception | - | вхідні (листи) | Ma boîte de réception est pleine. | Моя скринька вхідних повна. | tion
+transférer | - | пересилати | Je vais te transférer le mail. | Я перешлю тобі лист. | an
+l'objet | m | тема (листа); предмет | L'objet du mail est vide. | Тема листа порожня. | j
+se désabonner | - | відписатися | Comment se désabonner ? | Як відписатися? | s_z
+la newsletter | - | розсилка | Je ne lis jamais la newsletter. | Я ніколи не читаю розсилку. | -
+répondre à tous | - | відповісти всім | Évite de répondre à tous. | Не відповідай усім. | on
+le brouillon | - | чернетка | Le mail est dans les brouillons. | Лист у чернетках. | ill
+
+## it_games | IT: комп'ютерні ігри | A2 | 7
+la manette | - | геймпад, джойстик | La manette n'a plus de batterie. | Геймпад розрядився. | e_grave
+la console | - | ігрова приставка | La console est neuve. | Приставка нова. | on
+le multijoueur | - | гра для кількох гравців | J'aime le mode multijoueur. | Мені подобається режим для кількох гравців. | oeu
+le record | - | рекорд | C'est un nouveau record ! | Це новий рекорд! | final
+la partie | - | партія (гри), частина | On fait encore une partie ? | Зіграємо ще партію? | r
+le score | - | рахунок (у грі) | Quel est le score ? | Який рахунок? | r
+la sauvegarde | - | збереження (гри, даних) | J'ai perdu ma sauvegarde. | Я втратив збереження. | au
+
+## ai_images | ШІ малює картинки | A2 | 7
+réaliste | - | реалістичний | L'image est très réaliste. | Зображення дуже реалістичне. | e_acute
+flou | +floue | розмитий, нечіткий | La photo est floue. | Фото розмите. | ou
+le croquis | - | ескіз | Je fais d'abord un croquis. | Спершу я роблю ескіз. | qu
+coloré | +colorée | барвистий, кольоровий | Ce dessin est très coloré. | Цей малюнок дуже барвистий. | e_acute
+générer | - | створювати, генерувати | Je veux générer une image. | Я хочу створити зображення. | j
+le filigrane | - | водяний знак | Cette image a un filigrane. | Це зображення має водяний знак. | r
+la résolution | - | роздільна здатність | La résolution est trop basse. | Роздільна здатність занизька. | tion

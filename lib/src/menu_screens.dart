@@ -9,7 +9,9 @@ import 'lesson.dart' show requiredRepeats;
 import 'letters.dart';
 import 'progress.dart';
 import 'phrases.dart' show allTalks;
+import 'reading_texts.dart' show readTexts;
 import 'search.dart';
+import 'sounds.dart' show soundContrasts;
 import 'themes.dart';
 import 'words.dart';
 import 'edition.dart';
@@ -982,7 +984,7 @@ const _rewardsUk = {
   ),
 };
 
-const appVersion = '0.59.0';
+const appVersion = '0.60.0';
 
 List<Word> get allWords => [for (final g in groups) ...g.words];
 
@@ -1036,12 +1038,12 @@ class ProfileScreen extends StatelessWidget {
               '${progress.lettersDone.length} з ${letters.length}',
             ),
           ),
-          const ListTile(
-            leading: Icon(Icons.construction_outlined),
-            title: Text('Скоро'),
+          ListTile(
+            leading: const Icon(Icons.construction_outlined),
+            title: const Text('Скоро'),
             subtitle: Text(
               isFr || isEs || isIt
-                  ? 'Рівні A2, B1 і B2, тренажер звуків і тексти для читання.'
+                  ? 'Ще будуть: $newEditionPlans.'
                   : isDe
                   ? 'Тест рівня, вибір професії-нагороди, нові рівні A1–B2.'
                   : 'Тест рівня, вибір професії-нагороди і британська/американська вимова.',
@@ -1807,6 +1809,14 @@ class RulesScreen extends StatelessWidget {
     );
   }
 }
+
+/// Чого ще бракує в нових виданнях (FR, ES, IT): рівні рахуємо з [levels].
+String get newEditionPlans => [
+  for (final id in const ['A2', 'B1', 'B2'])
+    if (!levels.any((l) => l.id == id)) 'рівень $id',
+  if (soundContrasts.isEmpty) 'тренажер звуків',
+  if (readTexts.isEmpty) 'тексти для читання',
+].join(', ');
 
 /// Чиї голоси й розпізнавання мовлення (цього вимагають ліцензії).
 const _credits = isDe

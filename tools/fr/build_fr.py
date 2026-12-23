@@ -115,7 +115,8 @@ def word_args(form: str, fr: str) -> tuple[str | None, dict[str, str]]:
     if form == '-':
         return None, {}
     if form.startswith('id='):
-        return form[3:], {}
+        wid, _, rest = form[3:].partition(' ')
+        return wid, word_args(rest.strip() or '-', fr)[1]
     if form.startswith('+'):
         return None, {'feminine': form[1:]}
     if form == 'm/f':
