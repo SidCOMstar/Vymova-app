@@ -1,0 +1,145 @@
+# B1 частина 2. Формат як у words_0_a1_1.txt.
+
+## plans2 | Плани і ймовірність | B1 | 2
+probablement | - | мабуть, імовірно | Il va probablement pleuvoir. | Мабуть, піде дощ. | an
+sûrement | - | напевно | Tu as sûrement faim. | Ти, напевно, голодний. | u
+s'attendre à | - | очікувати, сподіватися | Il faut s'attendre à tout. | Треба бути готовим до всього. | an
+avoir l'intention | - | мати намір | Il semble avoir l'intention de partir. | Здається, він має намір поїхати. | an
+fixer un rendez-vous | - | домовлятися про зустріч | On peut fixer un rendez-vous demain. | Можемо домовитися про зустріч завтра. | ou
+reporter | - | переносити, відкладати | Il faut reporter la réunion. | Треба перенести нараду. | er
+j'espère que | - | сподіваюся, що | J'espère que tu vas bien. | Сподіваюся, що в тебе все добре. | j
+
+## shopping2 | Покупки і повернення | B1 | 2
+le remboursement | - | повернення грошей | Je demande un remboursement. | Я прошу повернути гроші. | an
+l'échange | m | обмін | L'échange est gratuit. | Обмін безкоштовний. | an
+la bonne affaire | - | вигідна покупка | C'est une bonne affaire ! | Це вигідна покупка! | e_grave
+les soldes | m | розпродаж | Les soldes commencent mercredi. | Розпродаж починається в середу. | final
+la marque | - | марка, бренд | Quelle marque préfères-tu ? | Який бренд ти любиш більше? | qu
+défectueux | +défectueuse | несправний, бракований | L'appareil est défectueux. | Прилад несправний. | eu
+la garantie | - | гарантія | La garantie dure deux ans. | Гарантія діє два роки. | an
+
+## fitness | Спорт і форма | B1 | 2
+le muscle | - | м'яз | Ce muscle me fait mal. | Цей м'яз болить. | u
+la musculation | - | силові тренування | Je fais de la musculation. | Я займаюся силовими тренуваннями. | tion
+le régime | - | дієта | Je suis au régime. | Я на дієті. | j
+le poids | - | вага | J'ai perdu du poids. | Я схуднув. | oi
+s'étirer | - | розтягуватися | Pense à t'étirer après le sport. | Не забудь розтягнутися після спорту. | er
+respirer | - | дихати | Il faut respirer lentement. | Треба дихати повільно. | er
+en forme | - | у формі | Tu es en forme aujourd'hui ! | Ти сьогодні у формі! | an
+
+## housing | Оренда житла | B1 | 2
+le propriétaire | - | власник, орендодавець | Le propriétaire est sympa. | Власник приємний. | e_grave
+la caution | - | застава | La caution est de mille euros. | Застава — тисяча євро. | au
+le contrat | - | договір | Lis bien le contrat. | Уважно прочитай договір. | final
+le quartier | - | район, квартал | J'habite dans un quartier calme. | Я живу в тихому районі. | qu
+meublé | +meublée | мебльований | L'appartement est meublé. | Квартира мебльована. | oeu
+charges comprises | - | з комунальними | Le loyer est de six cents euros charges comprises. | Оренда шістсот євро з комунальними. | on
+l'étage du haut | m | верхній поверх | Il vit à l'étage du haut. | Він живе на верхньому поверсі. | au
+
+## feelings3 | Емоції і стан | B1 | 2
+soulagé | +soulagée | той, хто відчув полегшення | Je suis vraiment soulagé. | Мені справді полегшало. | ou
+impatient | +impatiente | нетерплячий | Les enfants sont impatients. | Діти нетерплячі. | in
+agacé | +agacée | роздратований | Elle est agacée par le bruit. | Її дратує шум. | c_s
+anxieux | +anxieuse | тривожний | Il est anxieux avant l'examen. | Він тривожиться перед іспитом. | eu
+serein | +sereine | спокійний, врівноважений | Reste serein, tout va bien. | Будь спокійний, усе гаразд. | in
+frustré | +frustrée | розчарований, засмучений | Je suis frustré par ce résultat. | Мене засмучує цей результат. | u
+ravi | +ravie | дуже радий | Je suis ravi de vous voir. | Я дуже радий вас бачити. | r
+
+## travel4 | Аеропорт | B1 | 2
+la porte d'embarquement | - | вихід на посадку | Où est la porte d'embarquement ? | Де вихід на посадку? | an
+l'embarquement | m | посадка (на рейс) | L'embarquement commence dans dix minutes. | Посадка почнеться за десять хвилин. | an
+la carte d'embarquement | - | посадковий талон | Montrez votre carte d'embarquement. | Покажіть ваш посадковий талон. | qu
+le vol de correspondance | - | пересадковий рейс | J'ai raté mon vol de correspondance. | Я пропустив пересадковий рейс. | an
+la douane | - | митниця | On passe la douane ensemble. | Ми проходимо митницю разом. | ou
+déclarer | - | декларувати | Vous avez quelque chose à déclarer ? | Маєте щось декларувати? | er
+l'assurance | f | страховка | L'assurance est obligatoire. | Страховка обов'язкова. | an
+
+## phrasal | Корисні дієслова 2 | B1 | 2
+abandonner | - | здаватися, кидати | Il ne faut jamais abandonner. | Ніколи не треба здаватися. | an
+découvrir | - | дізнаватися, відкривати | Je veux découvrir la vérité. | Я хочу дізнатися правду. | ou
+aménager | - | облаштовувати | On va aménager le salon. | Ми облаштуємо вітальню. | j
+continuer | - | продовжувати | On peut continuer demain. | Можемо продовжити завтра. | on
+remettre | - | відкладати, класти назад | Il ne faut pas remettre à demain. | Не треба відкладати на завтра. | r
+jeter un œil | - | кинути оком | Tu peux jeter un œil au texte ? | Можеш кинути оком на текст? | oeil
+cesser | - | припиняти | Le bruit va bientôt cesser. | Шум скоро припиниться. | ss
+
+## modals | Модальні дієслова | B1 | 2
+devoir | - | мусити, бути повинним | On va devoir partir tôt. | Нам доведеться виїхати рано. | oi
+il faut | - | треба, потрібно | Il faut boire de l'eau. | Треба пити воду. | au
+avoir le droit | - | мати право | Tu vas avoir le droit d'entrer. | Ти матимеш право увійти. | oi
+pouvoir | - | могти | J'aimerais pouvoir voler. | Я хотів би вміти літати. | ou
+vouloir | - | хотіти | Il ne suffit pas de vouloir. | Хотіти замало. | ou
+souhaiter | - | бажати | Je voudrais te souhaiter bonne chance. | Я хотів би побажати тобі удачі. | ou
+pas besoin de | - | не треба | Pas besoin de crier ! | Не треба кричати! | oin
+
+## reported | Хто що сказав | B1 | 2
+mentionner | - | згадувати | Il a oublié de mentionner le prix. | Він забув згадати ціну. | an
+avouer | - | зізнаватися, визнавати | Je dois avouer mon erreur. | Мушу визнати свою помилку. | ou
+nier | - | заперечувати | Il ne peut pas nier les faits. | Він не може заперечити факти. | er
+se plaindre | - | скаржитися | Arrête de te plaindre ! | Годі скаржитися! | in
+prévenir | - | попереджати | Tu aurais pu me prévenir. | Ти міг би мене попередити. | e_acute
+décrire | - | описувати | Pouvez-vous décrire l'homme ? | Можете описати чоловіка? | r
+affirmer | - | стверджувати | Je peux affirmer que c'est vrai. | Я можу стверджувати, що це правда. | er
+
+## culture | Культура і дозвілля | B1 | 2
+le concert | - | концерт | Le concert était génial. | Концерт був чудовий. | final
+le public | - | публіка | Le public applaudit longtemps. | Публіка довго аплодує. | final_pron
+le spectacle | - | вистава, шоу | Le spectacle dure deux heures. | Вистава триває дві години. | e_muet
+la galerie | - | галерея | La galerie est ouverte le dimanche. | Галерея відкрита в неділю. | e_muet
+le festival | - | фестиваль | Ce festival a lieu en été. | Цей фестиваль проходить улітку. | final_pron
+la culture | - | культура | J'aime la culture française. | Я люблю французьку культуру. | u
+l'événement | m | подія, захід | C'est un événement important. | Це важлива подія. | an
+
+## services | Пошта і банк | B1 | 2
+livrer | - | доставляти | On peut livrer le colis demain. | Посилку можна доставити завтра. | er
+le formulaire | - | бланк, форма | Remplissez ce formulaire. | Заповніть цей бланк. | e_grave
+la signature | - | підпис | Il manque votre signature. | Бракує вашого підпису. | gn
+la file d'attente | - | черга | La file d'attente est longue. | Черга довга. | an
+retirer de l'argent | - | знімати гроші | Je dois retirer de l'argent. | Мені треба зняти гроші. | an
+les frais bancaires | m | банківська комісія | Les frais bancaires sont de deux euros. | Комісія — два євро. | e_grave
+le conseiller | - | консультант | Le conseiller vous attend. | Консультант вас чекає. | ill
+
+## project | Проєкт і завдання | B1 | 2
+le jalon | - | етап, віха | Le premier jalon est en juin. | Перший етап у червні. | on
+le contrôle | - | перевірка, контроль | Le contrôle est terminé. | Перевірку завершено. | on
+approuver | - | затверджувати | Le chef doit approuver le plan. | Керівник має затвердити план. | ou
+attribuer | - | призначати, доручати | Je vais attribuer les tâches. | Я розподілю завдання. | u
+l'ampleur | f | обсяг, масштаб | L'ampleur du projet est énorme. | Масштаб проєкту величезний. | an
+le progrès | - | прогрес | C'est un grand progrès. | Це великий прогрес. | e_grave
+la charge de travail | - | обсяг роботи | La charge de travail augmente. | Обсяг роботи зростає. | ill
+
+## it_data | IT: дані і таблиці | B1 | 2
+la demande | - | запит | La demande est trop lente. | Запит надто повільний. | an
+la ligne du tableau | - | рядок таблиці | Supprime cette ligne du tableau. | Видали цей рядок таблиці. | gn
+le champ de texte | - | текстове поле | Le champ de texte est vide. | Текстове поле порожнє. | an
+filtrer | - | фільтрувати | On peut filtrer par date. | Можна фільтрувати за датою. | er
+trier | - | сортувати | Je veux trier les noms. | Я хочу посортувати імена. | er
+le schéma | - | схема | Le schéma montre les tables. | Схема показує таблиці. | ch
+la saisie | - | введення (даних) | La saisie des données est longue. | Введення даних довге. | s_z
+
+## it_tools | IT: термінал і Git | B1 | 2
+le terminal | - | термінал | Ouvre le terminal. | Відкрий термінал. | final_pron
+la commande | - | команда, замовлення | Tape cette commande. | Набери цю команду. | an
+le commit | - | коміт | Ce commit corrige l'erreur. | Цей коміт виправляє помилку. | final_pron
+la branche | - | гілка | Crée une nouvelle branche. | Створи нову гілку. | an
+fusionner | - | зливати, об'єднувати | On peut fusionner les branches. | Можна злити гілки. | s_z
+cloner | - | клонувати | Il faut cloner le dépôt. | Треба клонувати репозиторій. | er
+le script | - | скрипт | Le script tourne chaque nuit. | Скрипт запускається щоночі. | final_pron
+
+## ai_use | ШІ: як ставити завдання | B1 | 2
+le contexte | - | контекст | Donne plus de contexte. | Дай більше контексту. | on
+le retour | - | відгук, повернення | Merci pour ton retour. | Дякую за твій відгук. | ou
+l'instruction | f | інструкція, вказівка | L'instruction doit être claire. | Вказівка має бути чіткою. | tion
+précis | +précise | точний | Ta question n'est pas assez précise. | Твоє запитання недостатньо точне. | c_s
+la limite | - | обмеження, межа | Chaque modèle a une limite. | Кожна модель має межу. | e_muet
+la protection des données | - | захист даних | La protection des données est importante. | Захист даних важливий. | tion
+l'historique | m | історія (дій) | Efface l'historique du chat. | Очисти історію чату. | h
+
+## docs_api | Документація: API | B1 | 2
+l'interface | f | інтерфейс | L'interface est simple. | Інтерфейс простий. | in
+le paramètre | - | параметр | Ajoute un paramètre. | Додай параметр. | e_grave
+la méthode | - | метод | Cette méthode renvoie un nombre. | Цей метод повертає число. | th
+la valeur | - | значення | La valeur est trop grande. | Значення завелике. | oeu
+facultatif | +facultative | необов'язковий | Ce champ est facultatif. | Це поле необов'язкове. | final_pron
+la syntaxe | - | синтаксис | Vérifie la syntaxe. | Перевір синтаксис. | in
+la documentation | - | документація | La documentation est en anglais. | Документація англійською. | tion

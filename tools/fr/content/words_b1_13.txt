@@ -1,0 +1,145 @@
+# B1 частина 13. Формат як у words_0_a1_1.txt.
+
+## library | Бібліотека | B1 | 13
+la carte de lecteur | - | читацький квиток | J'ai oublié ma carte de lecteur. | Я забув читацький квиток. | oeu
+la durée du prêt | - | термін позики | La durée du prêt est de trois semaines. | Термін позики — три тижні. | e_grave
+prolonger | - | продовжувати (термін) | Je peux prolonger le prêt ? | Можна продовжити термін? | on
+rendre un livre | - | повертати книжку | Je dois rendre un livre. | Мені треба повернути книжку. | an
+la salle de lecture | - | читальна зала | La salle de lecture est calme. | У читальній залі тихо. | u
+le documentaire | - | документальний фільм, наукпоп | J'ai vu un documentaire sur la mer. | Я бачив документальний фільм про море. | e_grave
+l'amende | f | штраф | J'ai payé une amende. | Я заплатив штраф. | an
+
+## cruise | Круїз | B1 | 13
+la croisière | - | круїз | On fait une croisière en mai. | У травні ми їдемо в круїз. | oi
+la cabine | - | каюта; кабіна | Notre cabine est petite. | Наша каюта маленька. | e_muet
+le pont du bateau | - | палуба | On se promène sur le pont du bateau. | Ми гуляємо палубою. | on
+le capitaine | - | капітан | Le capitaine salue les passagers. | Капітан вітає пасажирів. | e_grave
+avoir le mal de mer | - | мати морську хворобу | J'ai peur d'avoir le mal de mer. | Боюся морської хвороби. | e_grave
+le gilet de sauvetage | - | рятувальний жилет | Mets ton gilet de sauvetage. | Одягни рятувальний жилет. | j
+la passagère | - | пасажирка | La passagère cherche sa cabine. | Пасажирка шукає свою каюту. | ss
+
+## building | Будівництво | B1 | 13
+la grue | - | підйомний кран | La grue est très haute. | Кран дуже високий. | u
+l'ouvrier | m | робітник, будівельник | L'ouvrier porte un casque. | Робітник у касці. | ou
+le bâtiment | - | будівля | Ce bâtiment est ancien. | Ця будівля стара. | an
+la brique | - | цегла | La maison est en brique. | Будинок цегляний. | qu
+le béton | - | бетон | Le béton doit sécher. | Бетон має висохнути. | on
+l'architecte | m | архітектор | L'architecte montre les plans. | Архітектор показує плани. | ch
+l'échafaudage | m | риштування | L'échafaudage est dangereux. | Риштування небезпечне. | au
+
+## voting | Вибори | B1 | 13
+voter | - | голосувати | Je vais voter dimanche. | У неділю я йду голосувати. | er
+le bulletin de vote | - | виборчий бюлетень | Prenez un bulletin de vote. | Візьміть бюлетень. | in
+le bureau de vote | - | виборча дільниця | Le bureau de vote ferme à vingt heures. | Дільниця зачиняється о двадцятій. | au
+le parti | - | партія | Il est membre d'un parti. | Він член партії. | -
+le candidat | - | кандидат | Le candidat répond aux questions. | Кандидат відповідає на запитання. | an
+la majorité | - | більшість | La majorité a dit oui. | Більшість сказала «так». | j
+la campagne électorale | - | виборча кампанія | La campagne électorale commence. | Починається виборча кампанія. | gn
+
+## park_day | День у парку | B1 | 13
+la couverture de pique-nique | - | ковдра для пікніка | Étale la couverture de pique-nique. | Розстели ковдру для пікніка. | qu
+la balançoire | - | гойдалка | Ma fille adore la balançoire. | Моя донька обожнює гойдалку. | c_ced
+le toboggan | - | гірка | Le toboggan est mouillé. | Гірка мокра. | an
+l'étang | m | ставок | Il y a des canards sur l'étang. | На ставку качки. | an
+le bac à sable | - | пісочниця | Les petits jouent dans le bac à sable. | Малюки граються в пісочниці. | final_pron
+la pataugeoire | - | дитячий басейн | La pataugeoire ouvre en juin. | Дитячий басейн відкривають у червні. | j
+le banc | - | лавка | On s'assoit sur ce banc ? | Сядемо на цю лавку? | an
+
+## amusement_park | Парк розваг | B1 | 13
+le parc d'attractions | - | парк розваг | On va au parc d'attractions. | Ми їдемо в парк розваг. | tion
+les montagnes russes | f | американські гірки | J'ai peur des montagnes russes. | Я боюся американських гірок. | gn
+le manège | - | карусель | Le manège tourne lentement. | Карусель крутиться повільно. | e_grave
+la grande roue | - | оглядове колесо | On voit tout de la grande roue. | З оглядового колеса все видно. | ou
+les sensations fortes | f | гострі відчуття | Il aime les sensations fortes. | Він любить гострі відчуття. | an
+la maison hantée | - | кімната жахів | La maison hantée est drôle. | Кімната жахів смішна. | h_asp
+la barbe à papa | - | цукрова вата | Je veux une barbe à papa ! | Я хочу цукрову вату! | e_muet
+
+## food_review | Відгук про їжу | B1 | 13
+la critique gastronomique | - | ресторанна рецензія | J'ai lu une critique gastronomique. | Я прочитав ресторанну рецензію. | qu
+relevé | +relevée | гострий, пряний | Le plat est bien relevé. | Страва добре приправлена. | e_caduc
+fade | - | прісний, без смаку | La soupe est fade. | Суп прісний. | e_muet
+la viande dure | - | жорстке м'ясо | Je n'aime pas la viande dure. | Я не люблю жорсткого м'яса. | an
+juteux | +juteuse | соковитий | Le melon est juteux. | Диня соковита. | eu
+trop salé | +trop salée | пересолений | Ce plat est trop salé. | Ця страва пересолена. | e_acute
+le service | - | обслуговування | Le service était rapide. | Обслуговування було швидке. | c_s
+
+## fame | Слава | B1 | 13
+célèbre | - | відомий, славетний | Cet écrivain est célèbre. | Цей письменник відомий. | e_grave
+la gloire | - | слава | Il cherche la gloire. | Він шукає слави. | oi
+la star | - | зірка | C'est une star du cinéma. | Це зірка кіно. | final_pron
+la célébrité | - | знаменитість | Tu connais cette célébrité ? | Ти знаєш цю знаменитість? | e_acute
+l'autographe | m | автограф | Je voudrais un autographe. | Я хотів би автограф. | ph
+le paparazzi | - | папараці | Le paparazzi attend devant l'hôtel. | Папараці чекає біля готелю. | -
+l'interview | f | інтерв'ю | L'interview dure dix minutes. | Інтерв'ю триває десять хвилин. | in
+
+## fears | Страхи | B1 | 13
+le vertige | - | страх висоти, запаморочення | J'ai le vertige. | Я боюся висоти. | j
+la panique | - | паніка | Pas de panique ! | Без паніки! | qu
+avoir peur de | - | боятися | Il ne faut pas avoir peur de tout. | Не треба боятися всього. | oeu
+effrayant | +effrayante | моторошний, страшний | Ce film est effrayant. | Цей фільм страшний. | payer
+la phobie | - | фобія | Il a une phobie des araignées. | У нього фобія павуків. | ph
+claustrophobe | - | той, хто має клаустрофобію | Elle est claustrophobe. | У неї клаустрофобія. | au
+la chair de poule | - | гусяча шкіра | J'ai la chair de poule. | У мене мурашки по шкірі. | ou
+
+## university | Університет | B1 | 13
+l'amphi | m | велика лекційна аудиторія | L'amphi est plein. | Аудиторія повна. | ph
+le cours magistral | - | лекція | Le cours magistral est à neuf heures. | Лекція о дев'ятій. | j
+le séminaire | - | семінар | Le séminaire est annulé. | Семінар скасовано. | e_grave
+le semestre | - | семестр | Le semestre finit en juin. | Семестр закінчується в червні. | e_muet
+les frais d'inscription | m | плата за навчання | Les frais d'inscription ont augmenté. | Плата за навчання зросла. | tion
+le restaurant universitaire | - | студентська їдальня | On mange au restaurant universitaire. | Ми їмо в студентській їдальні. | an
+le diplôme | - | диплом | J'ai enfin mon diplôme. | Нарешті в мене є диплом. | e_muet
+
+## car_parts | Частини авто | B1 | 13
+l'essuie-glace | m | склоочисник | L'essuie-glace est cassé. | Склоочисник зламаний. | ui
+le phare | - | фара; маяк | Un phare ne marche pas. | Одна фара не працює. | ph
+l'embrayage | m | зчеплення | L'embrayage est usé. | Зчеплення зношене. | payer
+l'accélérateur | m | педаль газу | Lève le pied de l'accélérateur. | Відпусти педаль газу. | oeu
+le pot d'échappement | - | вихлопна труба | Le pot d'échappement fait du bruit. | Вихлопна труба шумить. | final
+le capot | - | капот | Ouvrez le capot, s'il vous plaît. | Відкрийте капот, будь ласка. | final
+la batterie de voiture | - | акумулятор авто | La batterie de voiture est vide. | Акумулятор сів. | oi
+
+## house_problems | Проблеми в домі | B1 | 13
+le dégât des eaux | - | затоплення, шкода від води | On a eu un dégât des eaux. | У нас було затоплення. | au
+la moisissure | - | цвіль | Il y a de la moisissure au mur. | На стіні цвіль. | oi
+le tuyau | - | труба, шланг | Le tuyau est percé. | Труба протікає. | au
+la panne de chauffage | - | поломка опалення | C'est encore une panne de chauffage. | Знову не працює опалення. | au
+la fissure | - | тріщина | Il y a une fissure au plafond. | На стелі тріщина. | ss
+l'humidité | f | вологість | L'humidité abîme les murs. | Вологість псує стіни. | h
+le cafard | - | тарган | J'ai vu un cafard dans la cuisine. | Я бачив на кухні таргана. | final
+
+## it_forms | IT: онлайн-форми | B1 | 13
+le champ obligatoire | - | обов'язкове поле | C'est un champ obligatoire. | Це обов'язкове поле. | oi
+soumettre | - | надсилати, подавати | Cliquez ici pour soumettre le formulaire. | Клацніть тут, щоб надіслати форму. | e_grave
+la liste déroulante | - | список, що розгортається | Choisis dans la liste déroulante. | Вибери зі списку. | an
+la case à cocher | - | прапорець | N'oublie pas la case à cocher. | Не забудь про прапорець. | s_z
+la zone de saisie | - | поле введення | Clique dans la zone de saisie. | Клацни в поле введення. | s_z
+l'astérisque | m | зірочка | L'astérisque indique un champ obligatoire. | Зірочка позначає обов'язкове поле. | qu
+non valide | - | недійсний | L'adresse est non valide. | Адреса недійсна. | on
+
+## it_smart | IT: розумні пристрої | B1 | 13
+la montre connectée | - | розумний годинник | Ma montre connectée compte mes pas. | Мій розумний годинник рахує кроки. | on
+l'aspirateur robot | m | робот-пилосос | L'aspirateur robot est coincé sous le lit. | Робот-пилосос застряг під ліжком. | oeu
+en réseau | - | у мережі | Tous les appareils sont en réseau. | Усі прилади в мережі. | au
+la maison connectée | - | розумний дім | J'aimerais une maison connectée. | Я хотів би розумний дім. | s_z
+piloter | - | керувати | On peut piloter les lampes à la voix. | Лампами можна керувати голосом. | er
+la télécommande | - | пульт | Où est la télécommande ? | Де пульт? | an
+la reconnaissance vocale | - | розпізнавання голосу | La reconnaissance vocale marche bien. | Розпізнавання голосу працює добре. | ss
+
+## ai_health | ШІ і здоров'я | B1 | 13
+le diagnostic | - | діагноз | Le diagnostic est fait par un médecin. | Діагноз ставить лікар. | final_pron
+le symptôme | - | симптом | La fièvre est un symptôme. | Температура — це симптом. | in
+les données de santé | f | дані про здоров'я | Les données de santé sont sensibles. | Дані про здоров'я чутливі. | an
+le bracelet connecté | - | фітнес-браслет | Je porte un bracelet connecté. | Я ношу фітнес-браслет. | c_s
+le podomètre | - | крокомір | Le podomètre affiche dix mille pas. | Крокомір показує десять тисяч кроків. | e_grave
+la prévention | - | профілактика | La prévention est importante. | Профілактика важлива. | tion
+le dépistage | - | раннє виявлення, скринінг | Le dépistage est gratuit. | Скринінг безкоштовний. | j
+
+## docs_migration | Документація: міграція | B1 | 13
+la migration | - | міграція | La migration est terminée. | Міграцію завершено. | tion
+basculer | - | переходити, перемикатися | On va basculer sur la nouvelle version. | Ми перейдемо на нову версію. | er
+le transfert de données | - | перенесення даних | Le transfert de données est long. | Перенесення даних довге. | an
+le remplacement | - | заміна | Le remplacement est automatique. | Заміна автоматична. | an
+l'ancien système | m | стара система | L'ancien système reste en ligne. | Стара система лишається онлайн. | an
+la période de transition | - | перехідний період | La période de transition dure un mois. | Перехідний період триває місяць. | tion
+l'étape intermédiaire | f | проміжний крок | C'est une étape intermédiaire. | Це проміжний крок. | in

@@ -1,0 +1,145 @@
+# B1 частина 12. Формат як у words_0_a1_1.txt.
+
+## maths | Математика | B1 | 12
+les mathématiques | f | математика | Les mathématiques me plaisent. | Математика мені подобається. | th
+calculer | - | рахувати, обчислювати | Il faut calculer le prix. | Треба порахувати ціну. | er
+additionner | - | додавати | On va additionner ces nombres. | Ми додамо ці числа. | er
+multiplier | - | множити | Il faut multiplier par deux. | Треба помножити на два. | er
+la fraction | - | дріб | Je ne comprends pas cette fraction. | Я не розумію цього дробу. | tion
+le pourcentage | - | відсоток | Quel est le pourcentage ? | Який відсоток? | an
+l'équation | f | рівняння | L'équation a deux solutions. | Рівняння має два розв'язки. | tion
+
+## manners | Манери | B1 | 12
+les bonnes manières | f | гарні манери | Il a de bonnes manières. | У нього гарні манери. | e_grave
+le comportement | - | поведінка | Son comportement est bizarre. | Його поведінка дивна. | an
+le respect | - | повага | C'est une question de respect. | Це питання поваги. | final
+saluer | - | вітатися | Il faut saluer les voisins. | Треба вітатися із сусідами. | er
+se tenir à table | - | поводитися за столом | Il faut savoir se tenir à table. | Треба вміти поводитися за столом. | e_muet
+la politesse | - | ввічливість | La politesse ne coûte rien. | Ввічливість нічого не коштує. | ss
+respectueux | +respectueuse | шанобливий | Sois respectueux avec elle. | Будь із нею шанобливим. | eu
+
+## allergies | Алергії | B1 | 12
+allergique | - | алергічний | Je suis allergique aux chats. | У мене алергія на котів. | j
+le rhume des foins | - | сінна лихоманка | Il a le rhume des foins. | У нього сінна лихоманка. | oin
+le pollen | - | пилок | Il y a beaucoup de pollen. | Багато пилку. | -
+sans lactose | - | без лактози | Je bois du lait sans lactose. | Я п'ю молоко без лактози. | an
+sans gluten | - | без глютену | Vous avez du pain sans gluten ? | У вас є хліб без глютену? | an
+l'intolérance | f | непереносимість | J'ai une intolérance au lactose. | У мене непереносимість лактози. | in
+la démangeaison | - | свербіж | Cette crème calme les démangeaisons. | Цей крем заспокоює свербіж. | an
+
+## road_trip | Подорож авто | B1 | 12
+l'aire de repos | f | зупинка на трасі | On s'arrête à la prochaine aire de repos. | Зупинимося на наступній стоянці. | e_grave
+la route nationale | - | національна траса | On prend la route nationale. | Ми їдемо національною трасою. | tion
+le camping-car | - | автодім | On voyage en camping-car. | Ми подорожуємо автодомом. | an
+l'itinéraire | m | маршрут | Tu as préparé l'itinéraire ? | Ти підготував маршрут? | e_grave
+les provisions | f | харчі в дорогу | Prends des provisions pour la route. | Візьми харчів у дорогу. | on
+le péage | - | плата за дорогу | Le péage est à dix kilomètres. | Пункт оплати за десять кілометрів. | e_acute
+la dépanneuse | - | евакуатор | On a appelé la dépanneuse. | Ми викликали евакуатор. | eu
+
+## salon | Салон краси | B1 | 12
+le salon de coiffure | - | перукарня | Elle travaille dans un salon de coiffure. | Вона працює в перукарні. | oi
+sécher les cheveux | - | сушити волосся | Je dois me sécher les cheveux. | Мені треба висушити волосся. | eu
+les mèches | f | мелірування; пасма | Elle s'est fait des mèches. | Вона зробила мелірування. | e_grave
+la manucure | - | манікюр | La manucure dure une heure. | Манікюр триває годину. | u
+le vernis à ongles | - | лак для нігтів | Elle a du vernis à ongles rouge. | У неї червоний лак для нігтів. | e_grave
+la boucle | - | кучерик, локон | Elle a de belles boucles. | У неї гарні кучері. | ou
+le rasage | - | гоління | Je mets de la crème après le rasage. | Після гоління я наношу крем. | s_z
+
+## lab | Лабораторія | B1 | 12
+le laboratoire | - | лабораторія | Le laboratoire est au sous-sol. | Лабораторія в підвалі. | oi
+l'expérience scientifique | f | науковий дослід | C'est une expérience scientifique. | Це науковий дослід. | an
+le tube à essai | - | пробірка | Le tube à essai est cassé. | Пробірка розбита. | u
+le microscope | - | мікроскоп | Regarde dans le microscope. | Подивися в мікроскоп. | -
+le chercheur | - | дослідник | Le chercheur note ses résultats. | Дослідник записує результати. | oeu
+l'hypothèse | f | гіпотеза | Ton hypothèse est juste. | Твоя гіпотеза правильна. | e_grave
+les lunettes de protection | f | захисні окуляри | Mets les lunettes de protection. | Одягни захисні окуляри. | tion
+
+## concert | Концерт | B1 | 12
+la chanteuse | - | співачка | La chanteuse a une belle voix. | У співачки гарний голос. | eu
+le rappel du public | - | виклик на біс | Il y a eu deux rappels du public. | Публіка двічі викликала на біс. | final_pron
+la tournée | - | гастролі | Le groupe est en tournée. | Гурт на гастролях. | ou
+le guitariste | - | гітарист | Le guitariste joue très bien. | Гітарист грає дуже добре. | e_muet
+chanter en chœur | - | співати хором | On va chanter en chœur. | Ми заспіваємо хором. | oeu
+la première partie | - | гурт на розігріві | J'aime aussi la première partie. | Мені подобається й гурт на розігріві. | e_grave
+le billet de concert | - | квиток на концерт | J'ai deux billets de concert. | У мене два квитки на концерт. | ill
+
+## compliments | Компліменти | B1 | 12
+complimenter | - | робити компліменти | Il aime complimenter ses amis. | Він любить робити друзям компліменти. | er
+flatter | - | лестити | Il essaie de me flatter. | Він намагається мені лестити. | er
+élégant | +élégante | елегантний | Tu es très élégant ce soir. | Ти сьогодні дуже елегантний. | an
+charmant | +charmante | чарівний | Votre fille est charmante. | Ваша донька чарівна. | ch
+admirer | - | захоплюватися | Je ne peux que t'admirer. | Можу лише захоплюватися тобою. | er
+de bon goût | - | зі смаком | Cette décoration est de bon goût. | Ця прикраса зі смаком. | ou
+impressionnant | +impressionnante | вражаючий | Ton travail est impressionnant. | Твоя робота вражає. | an
+
+## sewing | Шиття | B1 | 12
+le bouton de chemise | - | ґудзик на сорочці | J'ai perdu un bouton de chemise. | Я загубив ґудзик від сорочки. | on
+la machine à coudre | - | швейна машинка | Ma machine à coudre est vieille. | Моя швейна машинка стара. | ou
+le tissu | - | тканина | Ce tissu est très doux. | Ця тканина дуже м'яка. | ss
+raccommoder | - | латати, штопати | Je vais raccommoder ton pantalon. | Я залатаю твої штани. | er
+l'ourlet | m | підгин | L'ourlet est trop court. | Підгин закороткий. | ou
+la fermeture éclair | - | блискавка (застібка) | La fermeture éclair est coincée. | Блискавка застрягла. | e_grave
+l'épingle | f | шпилька | Attention à l'épingle ! | Обережно, шпилька! | in
+
+## board_games | Настільні ігри | B1 | 12
+le jeu de société | - | настільна гра | On joue à un jeu de société. | Ми граємо в настільну гру. | eu
+lancer les dés | - | кидати кубики | C'est à toi de lancer les dés. | Твоя черга кидати кубики. | an
+le pion | - | фішка; пішак | Avance ton pion de trois cases. | Пересунь фішку на три клітинки. | on
+les échecs | m | шахи | Tu joues aux échecs ? | Ти граєш у шахи? | final_pron
+la règle du jeu | - | правило гри | Explique-moi la règle du jeu. | Поясни мені правило гри. | e_grave
+la manche | - | раунд; рукав | J'ai gagné la première manche. | Я виграв перший раунд. | an
+c'est ton tour | - | твоя черга | Vas-y, c'est ton tour. | Давай, твоя черга. | ou
+
+## winter_sports | Зимові види спорту | B1 | 12
+le ski alpin | - | гірськолижний спорт | Le ski alpin coûte cher. | Гірські лижі коштують дорого. | in
+le snowboard | - | сноуборд | Je préfère le snowboard. | Мені більше подобається сноуборд. | -
+le patin à glace | - | ковзан | Mes patins à glace sont petits. | Мої ковзани малі. | in
+la luge | - | санчата | Les enfants font de la luge. | Діти катаються на санчатах. | j
+la piste de ski | - | лижна траса | La piste de ski est fermée. | Лижна траса закрита. | e_muet
+le télésiège | - | підйомник | On monte avec le télésiège. | Ми піднімаємося підйомником. | j
+le ski de fond | - | бігові лижі | Mon père fait du ski de fond. | Мій тато катається на бігових лижах. | on
+
+## fishing | Риболовля | B1 | 12
+la canne à pêche | - | вудка | C'est ma nouvelle canne à pêche. | Це моя нова вудка. | e_grave
+l'appât | m | наживка | L'appât est trop gros. | Наживка завелика. | final
+l'hameçon | m | гачок | L'hameçon est très pointu. | Гачок дуже гострий. | c_ced
+mordre | - | клювати; кусати | Les poissons vont mordre ce soir. | Увечері риба клюватиме. | -
+le permis de pêche | - | дозвіл на риболовлю | Il faut un permis de pêche. | Потрібен дозвіл на риболовлю. | e_grave
+la barque | - | човен на веслах | On traverse le lac en barque. | Ми перепливаємо озеро човном. | qu
+la prise du jour | - | улов дня | Voici la prise du jour ! | Ось сьогоднішній улов! | s_z
+
+## it_edit | IT: редагування | B1 | 12
+modifier | - | редагувати, змінювати | Tu peux modifier le texte. | Можеш відредагувати текст. | er
+couper-coller | - | вирізати і вставити | Il suffit de couper-coller le texte. | Досить вирізати і вставити текст. | er
+la taille du texte | - | розмір тексту | Augmente la taille du texte. | Збільш розмір тексту. | ill
+le presse-papiers | - | буфер обміну | Le lien est dans le presse-papiers. | Посилання в буфері обміну. | ss
+la mise en forme | - | форматування | La mise en forme est simple. | Форматування просте. | -
+en gras | - | жирним (шрифтом) | Mets le titre en gras. | Виділи заголовок жирним. | final
+en italique | - | курсивом | Le mot est en italique. | Слово виділено курсивом. | qu
+
+## it_storage | IT: зберігання даних | B1 | 12
+l'espace disque | m | місце на диску | Il n'y a plus d'espace disque. | На диску більше немає місця. | e_muet
+la clé USB | - | флешка | J'ai perdu ma clé USB. | Я загубив флешку. | -
+la copie complète | - | повна копія | Fais une copie complète. | Зроби повну копію. | e_grave
+le gigaoctet | - | гігабайт | Ce film fait deux gigaoctets. | Цей фільм — два гігабайти. | j
+externe | - | зовнішній | J'utilise un disque externe. | Я користуюся зовнішнім диском. | -
+la synchronisation | - | синхронізація | La synchronisation est lente. | Синхронізація повільна. | in
+la capacité de stockage | - | місткість сховища | La capacité de stockage est limitée. | Місткість сховища обмежена. | c_s
+
+## ai_work | ШІ на роботі | B1 | 12
+le flux de travail | - | робочий процес | L'IA change notre flux de travail. | ШІ змінює наш робочий процес. | u
+automatiser | - | автоматизувати | On peut automatiser cette tâche. | Це завдання можна автоматизувати. | au
+la productivité | - | продуктивність | La productivité augmente. | Продуктивність зростає. | u
+la tâche répétitive | - | рутинне завдання | L'IA fait cette tâche répétitive. | ШІ виконує це рутинне завдання. | e_acute
+l'efficacité | f | ефективність | Il faut améliorer l'efficacité. | Треба підвищити ефективність. | c_s
+soulager | - | розвантажувати, полегшувати | L'outil doit soulager l'équipe. | Інструмент має розвантажити команду. | ou
+le gain de temps | - | економія часу | C'est un vrai gain de temps. | Це справді економить час. | in
+
+## docs_versions | Документація: версії | B1 | 12
+la nouveauté | - | нововведення | Voici les nouveautés de la version trois. | Ось нововведення третьої версії. | au
+rétrocompatible | - | зворотно сумісний | La nouvelle version est rétrocompatible. | Нова версія зворотно сумісна. | on
+la prise en charge | - | підтримка | La prise en charge finit en mai. | Підтримка закінчується в травні. | an
+la version majeure | - | основна версія | C'est une version majeure. | Це основна версія. | j
+la version précédente | - | попередня версія | Je garde la version précédente. | Я лишаю попередню версію. | an
+le correctif | - | патч, виправлення | Installe le dernier correctif. | Встанови останній патч. | final_pron
+l'historique des versions | m | історія версій | Regarde l'historique des versions. | Подивися історію версій. | h

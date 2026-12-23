@@ -1,0 +1,145 @@
+# B1 частина 1. Формат як у words_0_a1_1.txt.
+
+## opinion | Думка і розмова | B1 | 1
+l'opinion | f | думка | Quelle est ton opinion ? | Яка твоя думка? | on
+être d'accord | - | погоджуватися | On ne peut pas toujours être d'accord. | Не можна завжди погоджуватися. | r
+justifier | - | обґрунтовувати | Tu peux justifier ta réponse ? | Можеш обґрунтувати свою відповідь? | er
+proposer | - | пропонувати | Je voudrais proposer une idée. | Я хотів би запропонувати ідею. | s_z
+débattre | - | дебатувати, обговорювати | On va débattre de ce projet. | Ми будемо обговорювати цей проєкт. | e_acute
+décider | - | вирішувати | Tu dois décider maintenant. | Ти маєш вирішити зараз. | c_s
+la raison | - | причина | Pour quelle raison es-tu ici ? | З якої причини ти тут? | s_z
+
+## perfect | Минуле: imparfait | B1 | 1
+j'étais | - | я був | Hier, j'étais très fatigué. | Учора я був дуже втомлений. | e_grave
+j'avais | - | я мав, у мене було | Avant, j'avais un chien. | Раніше в мене був собака. | e_grave
+je pouvais | - | я міг | Je ne pouvais pas dormir. | Я не міг спати. | ou
+je devais | - | я мусив | Je devais attendre longtemps. | Я мусив довго чекати. | e_caduc
+je voulais | - | я хотів | Je voulais t'appeler. | Я хотів тобі подзвонити. | ou
+déjà | - | вже | Je suis déjà allé à Paris. | Я вже був у Парижі. | j
+pas encore | - | ще не | Il n'est pas encore là. | Його ще немає. | an
+
+## character | Характер | B1 | 1
+patient | +patiente | терплячий | Sois patient avec lui. | Будь терплячим із ним. | an
+honnête | - | чесний | Elle est toujours honnête. | Вона завжди чесна. | h
+timide | - | сором'язливий | Mon fils est un peu timide. | Мій син трохи сором'язливий. | e_muet
+généreux | +généreuse | щедрий | Mon oncle est très généreux. | Мій дядько дуже щедрий. | eu
+sûr de soi | +sûre de soi | упевнений у собі | Il a l'air sûr de soi. | Він здається впевненим у собі. | oi
+fiable | - | надійний | Mon collègue est fiable. | Мій колега надійний. | e_muet
+curieux | +curieuse | допитливий | Les enfants sont curieux. | Діти допитливі. | eu
+
+## home2 | Дім і побут | B1 | 1
+les charges | f | комунальні платежі | Les charges sont comprises. | Комунальні платежі включено. | ch
+les meubles | m | меблі | Les meubles sont neufs. | Меблі нові. | oeu
+les tâches ménagères | f | хатні справи | On partage les tâches ménagères. | Ми ділимо хатні справи. | e_grave
+le locataire | - | орендар | Le locataire paie le loyer. | Орендар платить за житло. | e_grave
+le gardien | - | консьєрж, сторож | Le gardien a les clés. | Ключі у консьєржа. | in
+le radiateur | - | батарея, радіатор | Le radiateur est froid. | Батарея холодна. | oeu
+le contrat de location | - | договір оренди | J'ai signé le contrat de location. | Я підписав договір оренди. | tion
+
+## travel2 | Подорожі 2 | B1 | 1
+le vol direct | - | прямий рейс | Je préfère un vol direct. | Мені більше подобається прямий рейс. | final_pron
+la réclamation | - | скарга, претензія | Je voudrais faire une réclamation. | Я хотів би подати скаргу. | tion
+en retard | - | із запізненням | Le train est en retard. | Потяг запізнюється. | an
+le souvenir | - | сувенір, спогад | J'achète un souvenir pour ma mère. | Я купую сувенір для мами. | ou
+en route | - | у дорозі | Nous sommes déjà en route. | Ми вже в дорозі. | ou
+se reposer | - | відпочивати | Je veux me reposer à la mer. | Я хочу відпочити на морі. | s_z
+le paysage | - | краєвид, пейзаж | Le paysage est superbe. | Краєвид чудовий. | pays
+
+## food2 | Їжа і ресторан | B1 | 1
+le plat | - | страва | Ce plat est typique d'ici. | Це типова місцева страва. | final
+le goût | - | смак | Cette soupe a bon goût. | Цей суп смачний. | ou
+goûter | - | куштувати | Tu veux goûter ma soupe ? | Хочеш скуштувати мій суп? | er
+l'ingrédient | m | інгредієнт | Il manque un ingrédient. | Бракує одного інгредієнта. | in
+savoureux | +savoureuse | дуже смачний | Ce repas est savoureux. | Ця страва дуже смачна. | eu
+fait maison | +faite maison | домашній | C'est un gâteau fait maison. | Це домашній торт. | s_z
+la portion | - | порція | La portion est trop petite. | Порція замала. | tion
+
+## media | Новини і соцмережі | B1 | 1
+les informations | f | новини | Je regarde les informations le soir. | Увечері я дивлюся новини. | tion
+l'article | m | стаття | J'ai lu un article intéressant. | Я прочитав цікаву статтю. | e_muet
+le commentaire | - | коментар | Ton commentaire est gentil. | Твій коментар приємний. | e_grave
+la publication | - | допис | Sa publication est très drôle. | Його допис дуже смішний. | tion
+la chaîne | - | канал | Cette chaîne parle de cuisine. | Цей канал про кулінарію. | e_grave
+le journal | - | газета | Mon père lit le journal. | Мій тато читає газету. | j
+l'émission | f | передача | L'émission commence à vingt heures. | Передача починається о двадцятій. | ss
+
+## money | Гроші | B1 | 1
+gagner sa vie | - | заробляти на життя | Il gagne bien sa vie. | Він добре заробляє. | gn
+prêter de l'argent | - | позичати гроші (комусь) | Tu peux me prêter de l'argent ? | Можеш позичити мені грошей? | an
+la carte de crédit | - | кредитна картка | Je paie par carte de crédit. | Я плачу кредитною карткою. | final
+les espèces | f | готівка | Vous payez en espèces ? | Ви платите готівкою? | e_grave
+la remise | - | знижка | J'ai eu une remise de dix pour cent. | Я отримав знижку десять відсотків. | s_z
+la dette | - | борг | Il a encore une dette. | У нього ще є борг. | e_muet
+les dépenses | f | витрати | Mes dépenses sont trop élevées. | Мої витрати завеликі. | an
+
+## environment | Довкілля | B1 | 1
+l'environnement | m | довкілля | Il faut protéger l'environnement. | Треба берегти довкілля. | an
+le climat | - | клімат | Le climat change vite. | Клімат швидко змінюється. | final
+l'énergie | f | енергія | Le soleil donne de l'énergie. | Сонце дає енергію. | j
+recycler | - | переробляти | On peut recycler le verre. | Скло можна переробляти. | er
+la pollution | - | забруднення | La pollution est forte en ville. | У місті сильне забруднення. | tion
+le tri des déchets | - | сортування сміття | Le tri des déchets est facile. | Сортувати сміття легко. | ch
+le futur | - | майбутнє | Je pense souvent au futur. | Я часто думаю про майбутнє. | u
+
+## education | Навчання | B1 | 1
+les connaissances | f | знання | J'ai de bonnes connaissances en maths. | Я добре знаю математику. | ss
+améliorer | - | покращувати | Je veux améliorer mon français. | Я хочу покращити свою французьку. | er
+la capacité | - | здатність, уміння | Il a une grande capacité de travail. | Він має велику працездатність. | c_s
+l'éducation | f | освіта | L'éducation est importante. | Освіта важлива. | tion
+la formation | - | навчання, підготовка | Je commence une formation en mars. | У березні я починаю навчання. | tion
+participer | - | брати участь | Je veux participer au cours. | Я хочу брати участь у занятті. | c_s
+le certificat | - | сертифікат | J'ai reçu mon certificat. | Я отримав свій сертифікат. | c_s
+
+## linkers2 | Слова-зв'язки 2 | B1 | 1
+si | - | якщо | Si tu veux, on y va. | Якщо хочеш, ходімо. | -
+bien que | - | хоча | Il sort bien qu'il pleuve. | Він виходить, хоча йде дощ. | in
+quand même | - | все одно | Je viens quand même. | Я все одно прийду. | an
+c'est pourquoi | - | тому, ось чому | Il pleut, c'est pourquoi je reste. | Іде дощ, тому я залишаюся. | oi
+au lieu de | - | замість | Bois de l'eau au lieu de coca. | Пий воду замість коли. | eu
+dès que | - | щойно, як тільки | Appelle-moi dès que tu arrives. | Подзвони мені, щойно приїдеш. | e_grave
+que | - | що | Je pense que tu as raison. | Я думаю, що ти маєш рацію. | qu
+
+## work3 | Робота в команді | B1 | 1
+l'échéance | f | крайній строк | L'échéance est vendredi. | Крайній строк — п'ятниця. | an
+l'objectif | m | мета | Notre objectif est clair. | Наша мета зрозуміла. | j
+le chef de service | - | керівник відділу | Le chef de service est en réunion. | Керівник відділу на нараді. | final_pron
+la clientèle | - | клієнти, клієнтура | La clientèle est satisfaite. | Клієнти задоволені. | an
+le rapport | - | звіт | Je dois finir ce rapport. | Я маю закінчити цей звіт. | final
+le planning | - | графік | Le planning a encore changé. | Графік знову змінився. | -
+la collaboration | - | співпраця | Merci pour votre collaboration. | Дякую за співпрацю. | tion
+
+## it_systems | IT: сервери і мережа | B1 | 1
+le serveur informatique | - | комп'ютерний сервер | Le serveur informatique est en panne. | Сервер не працює. | qu
+le réseau local | - | локальна мережа | Le réseau local est lent. | Локальна мережа повільна. | au
+la base de données | - | база даних | La base de données est grande. | База даних велика. | e_muet
+l'accès | m | доступ | Je n'ai pas accès au dossier. | У мене немає доступу до папки. | e_grave
+la copie de sauvegarde | - | резервна копія | Fais une copie de sauvegarde. | Зроби резервну копію. | au
+la sécurité | - | безпека | La sécurité est notre priorité. | Безпека — наш пріоритет. | u
+le compte utilisateur | - | обліковий запис користувача | Mon compte utilisateur est nouveau. | Мій обліковий запис новий. | on
+
+## it_dev | IT: розробка | B1 | 1
+la fonction | - | функція | Cette fonction ne marche pas. | Ця функція не працює. | on
+la variable | - | змінна | La variable est vide. | Змінна порожня. | e_muet
+tester | - | тестувати | Il faut tester le code. | Треба протестувати код. | er
+la bibliothèque de code | - | бібліотека коду | J'utilise une bibliothèque de code. | Я використовую бібліотеку коду. | th
+le dépôt | - | репозиторій | Le code est dans le dépôt. | Код у репозиторії. | final
+la programmation | - | програмування | J'apprends la programmation. | Я вивчаю програмування. | tion
+programmer | - | програмувати | Elle aime programmer la nuit. | Вона любить програмувати вночі. | er
+
+## ai_tech | ШІ: як це працює | B1 | 1
+le jeu de données | - | набір даних | Ce jeu de données est petit. | Цей набір даних малий. | eu
+la précision | - | точність | La précision du modèle est bonne. | Точність моделі добра. | s_z
+l'agent | m | агент | L'agent fait la tâche tout seul. | Агент виконує завдання сам. | an
+créer | - | створювати | L'IA peut créer une image. | ШІ може створити зображення. | e_acute
+la sortie | - | вивід, вихід | La sortie du modèle est longue. | Вивід моделі довгий. | e_muet
+le modèle de langage | - | мовна модель | Un modèle de langage prédit les mots. | Мовна модель передбачає слова. | an
+l'intelligence artificielle | f | штучний інтелект | L'intelligence artificielle progresse vite. | Штучний інтелект швидко розвивається. | c_s
+
+## docs_read | Читаємо документацію | B1 | 1
+le prérequis | - | попередня вимога | Lis d'abord les prérequis. | Спершу прочитай вимоги. | final
+par défaut | - | за замовчуванням | Le français est la langue par défaut. | Французька — мова за замовчуванням. | au
+l'option | f | опція, параметр | Choisissez une option. | Виберіть опцію. | on
+prendre en charge | - | підтримувати | L'application peut prendre en charge le français. | Застосунок може підтримувати французьку. | an
+disponible | - | доступний | La version est disponible en ligne. | Версія доступна онлайн. | e_muet
+l'avertissement | m | попередження | Lisez bien l'avertissement. | Уважно прочитайте попередження. | ss
+la remarque | - | примітка | Il y a une remarque en bas. | Унизу є примітка. | qu

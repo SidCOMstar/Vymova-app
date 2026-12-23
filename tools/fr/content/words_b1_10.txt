@@ -1,0 +1,145 @@
+# B1 частина 10. Формат як у words_0_a1_1.txt.
+
+## meetings | Наради | B1 | 10
+l'ordre du jour | m | порядок денний | Voici l'ordre du jour. | Ось порядок денний. | j
+le compte rendu | - | протокол, звіт | Qui écrit le compte rendu ? | Хто пише протокол? | on
+la séance | - | засідання, сеанс | La séance est ouverte. | Засідання відкрито. | an
+repousser | - | переносити на пізніше | Il faut repousser la réunion. | Треба перенести нараду. | ou
+la prise de parole | - | виступ | Sa prise de parole était brève. | Його виступ був коротким. | s_z
+la salle de conférence | - | конференц-зала | La salle de conférence est au deuxième étage. | Конференц-зала на другому поверсі. | an
+l'animateur | m | ведучий | L'animateur pose des questions. | Ведучий ставить запитання. | oeu
+
+## running | Біг | B1 | 10
+le jogging | - | біг підтюпцем | Je fais du jogging le matin. | Вранці я бігаю підтюпцем. | -
+le marathon | - | марафон | Elle prépare un marathon. | Вона готується до марафону. | th
+les baskets | f | кросівки | Mes baskets sont neuves. | Мої кросівки нові. | final_pron
+le parcours | - | маршрут, траса | Le parcours fait dix kilomètres. | Траса — десять кілометрів. | ou
+l'endurance | f | витривалість | Il faut travailler l'endurance. | Треба розвивати витривалість. | an
+l'allure | f | темп | Garde la même allure. | Тримай той самий темп. | u
+le point de côté | - | коліка в боці | J'ai un point de côté. | У мене коле в боці. | oin
+
+## apologies | Вибачення | B1 | 10
+les excuses | id=les_excuses f | вибачення | Je vous présente mes excuses. | Прошу вибачення. | s_z
+être désolé | +être désolée | шкодувати, перепрошувати | Tu peux être désolé, c'est trop tard. | Можеш шкодувати, але вже пізно. | e_acute
+la négligence | - | недогляд | C'était une simple négligence. | Це був просто недогляд. | e_acute
+regretter | - | жалкувати, каятися | Tu vas le regretter. | Ти про це пожалкуєш. | er
+pardonner | - | пробачати | Je peux te pardonner. | Я можу тобі пробачити. | er
+gêné | +gênée | зніяковілий | Je suis un peu gêné. | Мені трохи ніяково. | e_grave
+se rattraper | - | виправлятися, надолужувати | Je vais me rattraper, promis. | Я виправлюся, обіцяю. | er
+
+## shipping | Доставка | B1 | 10
+l'expédition | f | відправлення | L'expédition se fait en deux jours. | Відправлення займає два дні. | tion
+expédier | - | надсилати, відправляти | Nous allons expédier votre commande. | Ми відправимо ваше замовлення. | er
+le livreur | - | кур'єр | Le livreur sonne à la porte. | Кур'єр дзвонить у двері. | oeu
+le transporteur | - | служба доставки | Quel est le transporteur ? | Яка служба доставки? | oeu
+le délai de livraison | - | термін доставки | Le délai de livraison est court. | Термін доставки короткий. | e_grave
+les frais de port | m | вартість доставки | Les frais de port sont offerts. | Доставка безкоштовна. | final
+le point relais | - | пункт видачі | Je récupère le colis au point relais. | Я забираю посилку в пункті видачі. | oin
+
+## eye_care | Догляд за очима | B1 | 10
+les lentilles | f | контактні лінзи | Je porte des lentilles. | Я ношу лінзи. | ill
+l'ophtalmo | m | окуліст | J'ai rendez-vous chez l'ophtalmo. | Я записаний до окуліста. | ph
+le test de vue | - | перевірка зору | Le test de vue est gratuit. | Перевірка зору безкоштовна. | u
+myope | - | короткозорий | Je suis myope depuis l'école. | Я короткозорий ще зі школи. | -
+hypermétrope | - | далекозорий | Mon père est hypermétrope. | Мій тато далекозорий. | h
+les lunettes de lecture | f | окуляри для читання | Où sont mes lunettes de lecture ? | Де мої окуляри для читання? | u
+les gouttes pour les yeux | f | очні краплі | Je mets des gouttes pour les yeux. | Я капаю очні краплі. | eu
+
+## remote_work | Віддалена робота | B1 | 10
+le télétravail | - | віддалена робота | Je suis en télétravail le vendredi. | У п'ятницю я працюю з дому. | ill
+la visioconférence | - | відеоконференція | La visioconférence commence dans cinq minutes. | Відеоконференція за п'ять хвилин. | an
+faire la navette | - | їздити туди й назад (на роботу) | Je dois faire la navette chaque jour. | Мені треба щодня їздити туди й назад. | e_muet
+flexible | - | гнучкий | Mes horaires sont flexibles. | У мене гнучкий графік. | -
+les horaires de travail | m | робочий час | Les horaires de travail ont changé. | Робочий час змінився. | h
+joignable | - | доступний, на зв'язку | Je suis joignable jusqu'à dix-huit heures. | Я на зв'язку до вісімнадцятої. | gn
+le bureau | - | письмовий стіл; офіс | Mon bureau est près de la fenêtre. | Мій стіл біля вікна. | au
+
+## phrasal10 | Корисні дієслова 10 | B1 | 10
+consentir | - | погоджуватися, давати згоду | Il a fini par consentir. | Він урешті погодився. | an
+couper la parole | - | перебивати (когось) | Il ne faut pas me couper la parole. | Не треба мене перебивати. | ou
+rattraper le retard | - | надолужувати | Je dois rattraper le retard. | Мені треба надолужити. | final
+mettre à l'essai | - | випробовувати | On va mettre à l'essai cette méthode. | Ми випробуємо цей метод. | e_grave
+tenir le coup | - | витримати | Il faut tenir le coup. | Треба витримати. | ou
+prendre du poids | - | набирати вагу | Je ne veux pas prendre du poids. | Я не хочу набирати вагу. | oi
+recharger | - | заряджати | Je dois recharger mon portable. | Мені треба зарядити мобільний. | j
+
+## sensations | Відчуття на дотик | B1 | 10
+lisse | - | гладкий | La table est bien lisse. | Стіл дуже гладкий. | ss
+glissant | +glissante | слизький | Attention, le sol est glissant. | Обережно, підлога слизька. | an
+rugueux | +rugueuse | шорсткий | Ce mur est rugueux. | Ця стіна шорстка. | eu
+dur | +dure | твердий | Ce lit est trop dur. | Це ліжко надто тверде. | u
+collant | id=collant_adj +collante | липкий | J'ai les doigts collants. | У мене липкі пальці. | an
+mouillé | +mouillée | мокрий | Mes cheveux sont mouillés. | Моє волосся мокре. | ill
+sec | +sèche | сухий | Le linge est sec. | Білизна суха. | final_pron
+
+## theatre | Театр | B1 | 10
+la représentation | - | вистава, показ | La représentation est à vingt heures. | Вистава о двадцятій. | tion
+la première | id=la_premiere | прем'єра | J'ai des billets pour la première. | У мене квитки на прем'єру. | e_grave
+les applaudissements | m | оплески | J'entends les applaudissements. | Я чую оплески. | an
+la pièce de théâtre | - | п'єса | C'est une pièce de théâtre moderne. | Це сучасна п'єса. | th
+le vestiaire | - | гардероб | Laisse ton manteau au vestiaire. | Залиш пальто в гардеробі. | e_grave
+le spectateur | - | глядач | Chaque spectateur reçoit un programme. | Кожен глядач отримує програмку. | oeu
+la répétition | - | репетиція; повторення | La répétition commence à dix heures. | Репетиція починається о десятій. | tion
+
+## home_safety | Безпека вдома | B1 | 10
+le détecteur de fumée | - | датчик диму | Le détecteur de fumée sonne. | Датчик диму дзвенить. | oeu
+l'extincteur | m | вогнегасник | L'extincteur est dans le couloir. | Вогнегасник у коридорі. | in
+l'issue de secours | f | запасний вихід | L'issue de secours est à gauche. | Запасний вихід ліворуч. | ss
+la trousse de secours | - | аптечка | Où est la trousse de secours ? | Де аптечка? | ou
+le risque d'incendie | - | небезпека пожежі | Le risque d'incendie est élevé. | Небезпека пожежі висока. | an
+l'alarme | f | сигналізація | L'alarme s'est déclenchée. | Спрацювала сигналізація. | e_muet
+le court-circuit | - | коротке замикання | C'est à cause d'un court-circuit. | Це через коротке замикання. | ui
+
+## rumours | Чутки | B1 | 10
+les potins | m | плітки | Elle adore les potins. | Вона обожнює плітки. | in
+le secret | - | таємниця | Tu sais garder un secret ? | Ти вмієш зберігати таємницю? | final
+paraît-il | - | кажуть, нібито | Il va se marier, paraît-il. | Він, кажуть, одружується. | e_grave
+répandre | - | поширювати | Il ne faut pas répandre de rumeurs. | Не треба поширювати чутки. | an
+le mensonge | - | брехня | C'est un gros mensonge. | Це велика брехня. | an
+la rumeur | - | чутка | C'est juste une rumeur. | Це лише чутка. | oeu
+la vérité | - | правда | Dis-moi la vérité. | Скажи мені правду. | e_acute
+
+## exams | Іспити | B1 | 10
+le contrôle écrit | - | письмова контрольна | Demain, on a un contrôle écrit. | Завтра в нас письмова контрольна. | final
+l'oral | m | усний іспит | L'oral dure vingt minutes. | Усний іспит триває двадцять хвилин. | final_pron
+l'écrit | m | письмовий іспит | J'ai réussi l'écrit. | Я склав письмовий. | final
+tricher | - | шахраювати, списувати | Il est interdit de tricher. | Списувати заборонено. | ch
+le trac | - | хвилювання (перед виступом) | J'ai le trac avant l'examen. | Я хвилююся перед іспитом. | final_pron
+réviser | - | повторювати (матеріал) | Je dois réviser ce soir. | Мені треба ввечері повторити. | s_z
+être reçu | +être reçue | скласти іспит, бути прийнятим | Il est fier d'être reçu. | Він пишається, що склав. | c_ced
+
+## it_printer | IT: принтер | B1 | 10
+la cartouche d'encre | - | картридж | La cartouche d'encre est vide. | Картридж порожній. | an
+le toner | - | тонер | Il faut changer le toner. | Треба замінити тонер. | -
+le bourrage papier | - | застрягання паперу | Encore un bourrage papier ! | Знову застряг папір! | j
+numériser | - | сканувати, оцифровувати | Tu peux numériser ce contrat ? | Можеш відсканувати цей договір? | er
+la copie papier | - | паперова копія | Il me faut une copie papier. | Мені потрібна паперова копія. | er
+recto verso | - | двосторонній (друк) | Imprime le texte recto verso. | Надрукуй текст із двох боків. | -
+la file d'impression | - | черга друку | Vide la file d'impression. | Очисти чергу друку. | in
+
+## it_chat | IT: чат | B1 | 10
+la discussion | - | чат; розмова | J'ouvre une nouvelle discussion. | Я відкриваю новий чат. | ss
+le groupe de discussion | - | груповий чат | On a un groupe de discussion. | У нас є груповий чат. | ou
+le message vocal | - | голосове повідомлення | Je t'envoie un message vocal. | Я надсилаю тобі голосове. | final_pron
+taper | - | набирати текст | Je préfère taper au clavier. | Мені краще набирати на клавіатурі. | er
+connecté | +connectée | онлайн, у мережі | Elle est encore connectée. | Вона ще онлайн. | e_acute
+déconnecté | +déconnectée | офлайн, не в мережі | Il est déconnecté depuis hier. | Його немає в мережі з учора. | e_acute
+l'accusé de lecture | m | позначка «прочитано» | Désactive l'accusé de lecture. | Вимкни позначку «прочитано». | e_acute
+
+## ai_limits | ШІ: обмеження | B1 | 10
+halluciner | - | галюцинувати, вигадувати | Le modèle peut halluciner. | Модель може галюцинувати. | h
+les connaissances du modèle | f | знання моделі | Les connaissances du modèle ont une limite. | Знання моделі обмежені. | ss
+la restriction | - | обмеження | Il n'y a aucune restriction. | Немає жодних обмежень. | tion
+la prudence | - | обережність | La prudence est nécessaire. | Обережність необхідна. | an
+le préjugé | - | упередження | C'est un vieux préjugé. | Це давнє упередження. | j
+erroné | +erronée | помилковий | Ce résultat est erroné. | Цей результат помилковий. | e_acute
+vérifier les faits | - | перевіряти факти | Il faut toujours vérifier les faits. | Завжди треба перевіряти факти. | e_grave
+
+## docs_errors | Документація: помилки | B1 | 10
+la cause | - | причина | On cherche la cause du problème. | Ми шукаємо причину проблеми. | au
+le plantage | - | збій, аварійне завершення | Ce plantage est rare. | Цей збій трапляється рідко. | an
+la solution temporaire | - | тимчасове рішення | Voici une solution temporaire. | Ось тимчасове рішення. | an
+connu | +connue | відомий | C'est un bug connu. | Це відома помилка. | u
+la résolution du problème | - | розв'язання проблеми | La résolution du problème prend du temps. | Розв'язання проблеми потребує часу. | e_grave
+le code d'erreur | - | код помилки | Note le code d'erreur. | Запиши код помилки. | oeu
+le fichier journal | - | файл журналу | Ouvre le fichier journal. | Відкрий файл журналу. | j

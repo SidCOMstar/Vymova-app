@@ -1,0 +1,145 @@
+# B1 частина 14. Формат як у words_0_a1_1.txt.
+
+## second_hand | Вживані речі | B1 | 14
+d'occasion | - | вживаний | J'ai acheté un vélo d'occasion. | Я купив вживаний велосипед. | s_z
+le marché aux puces | - | блошиний ринок | On va au marché aux puces. | Ми йдемо на блошиний ринок. | u
+la friperie | - | секонд-хенд | J'ai trouvé cette veste en friperie. | Я знайшов цю куртку в секонд-хенді. | e_muet
+la voiture d'occasion | - | вживане авто | Il vend une voiture d'occasion. | Він продає вживане авто. | oi
+la petite annonce | - | приватне оголошення | J'ai mis une petite annonce. | Я дав оголошення. | on
+comme neuf | +comme neuve | як новий | Le canapé est comme neuf. | Диван як новий. | oeu
+donner gratuitement | - | віддавати безкоштовно | Je vais donner gratuitement ces livres. | Я віддам ці книжки безкоштовно. | ui
+
+## podcasts | Подкасти | B1 | 14
+le podcast | - | подкаст | Ce podcast sort le lundi. | Цей подкаст виходить щопонеділка. | final_pron
+s'abonner | - | підписуватися | Tu peux t'abonner gratuitement. | Можеш підписатися безкоштовно. | er
+l'auditeur | m | слухач | Chaque auditeur peut poser une question. | Кожен слухач може поставити запитання. | au
+le livre audio | - | аудіокнига | J'écoute un livre audio. | Я слухаю аудіокнигу. | au
+le nouvel épisode | - | новий випуск | Le nouvel épisode est en ligne. | Новий випуск уже онлайн. | final_pron
+le présentateur | - | ведучий | Le présentateur est amusant. | Ведучий кумедний. | oeu
+la saison | - | сезон; пора року | La première saison est la meilleure. | Перший сезон найкращий. | s_z
+
+## tennis | Теніс | B1 | 14
+la raquette | - | ракетка | Ma raquette est cassée. | Моя ракетка зламана. | qu
+le service au tennis | - | подача в тенісі | Son service au tennis est très rapide. | Його подача дуже швидка. | c_s
+le set | - | сет | Elle a gagné le premier set. | Вона виграла перший сет. | final_pron
+le court de tennis | - | тенісний корт | Le court de tennis est libre. | Тенісний корт вільний. | ou
+le point gagnant | - | виграшний удар | Quel beau point gagnant ! | Який гарний виграшний удар! | gn
+le double | - | парна гра | On joue en double. | Ми граємо парами. | ou
+le simple | - | одиночна гра | Il préfère le simple. | Йому більше подобається одиночна гра. | in
+
+## retirement | Пенсія | B1 | 14
+le retraité | id=le_retraite | пенсіонер | Mon voisin est un retraité actif. | Мій сусід — активний пенсіонер. | e_acute
+prendre sa retraite | - | виходити на пенсію | Il va prendre sa retraite en mai. | У травні він іде на пенсію. | e_grave
+la pension | - | пенсія (виплата) | Sa pension est petite. | Його пенсія мала. | an
+la maison de retraite | - | будинок для літніх людей | Elle vit en maison de retraite. | Вона живе в будинку для літніх людей. | e_grave
+l'âge de la retraite | m | пенсійний вік | L'âge de la retraite a changé. | Пенсійний вік змінився. | j
+la vieillesse | - | старість | Il pense à sa vieillesse. | Він думає про свою старість. | ss
+à la retraite | - | на пенсії | Mes parents sont à la retraite. | Мої батьки на пенсії. | e_grave
+
+## petrol_station | Заправка | B1 | 14
+la pompe à essence | - | паливна колонка | La pompe à essence est en panne. | Паливна колонка не працює. | an
+le carburant | - | пальне | Le carburant est cher. | Пальне дороге. | u
+le diesel | - | дизель | Ma voiture roule au diesel. | Моя машина їздить на дизелі. | -
+faire le plein | - | заправляти повний бак | On doit faire le plein. | Треба заправити повний бак. | in
+la pression des pneus | - | тиск у шинах | Je vérifie la pression des pneus. | Я перевіряю тиск у шинах. | eu
+la station de lavage | - | автомийка | La station de lavage est ouverte. | Автомийка відчинена. | j
+la vidange | - | заміна мастила | Il faut faire la vidange. | Треба замінити мастило. | an
+
+## furniture | Меблі | B1 | 14
+la commode | - | комод | Mes pulls sont dans la commode. | Мої светри в комоді. | e_muet
+le fauteuil | - | крісло | Ce fauteuil est confortable. | Це крісло зручне. | ill
+la chaise de bureau | - | офісний стілець | Ma chaise de bureau est cassée. | Мій офісний стілець зламаний. | e_grave
+la table basse | - | журнальний столик | Le café est sur la table basse. | Кава на журнальному столику. | ss
+monter un meuble | - | збирати меблі | Tu sais monter un meuble ? | Ти вмієш збирати меблі? | oeu
+la bibliothèque du salon | - | книжкова шафа у вітальні | La bibliothèque du salon est pleine. | Книжкова шафа у вітальні повна. | th
+le magasin de meubles | - | меблевий магазин | On va au magasin de meubles. | Ми їдемо в меблевий магазин. | in
+
+## storytelling | Розповідь історій | B1 | 14
+raconter | - | розповідати | Mon papi aime raconter des histoires. | Мій дідусь любить розповідати історії. | on
+le conte de fées | - | казка | Lis-moi un conte de fées. | Почитай мені казку. | on
+le narrateur | - | оповідач | Le narrateur est un enfant. | Оповідач — дитина. | oeu
+la chute | - | розв'язка; падіння | La chute de l'histoire est drôle. | Розв'язка історії смішна. | ch
+l'imagination | f | уява, фантазія | Tu as beaucoup d'imagination. | У тебе багата уява. | tion
+le héros | - | герой | Le héros sauve le village. | Герой рятує село. | h_asp
+le suspense | - | напруга, інтрига | J'adore le suspense. | Обожнюю інтригу. | -
+
+## vet | Ветеринар | B1 | 14
+vacciner | - | щеплювати | Il faut vacciner le chien. | Собаку треба щепити. | er
+le collier du chien | - | нашийник | Le collier du chien est rouge. | Нашийник собаки червоний. | in
+stériliser | - | стерилізувати | On va stériliser la chatte. | Ми стерилізуємо кішку. | er
+l'antiparasitaire | m | засіб від паразитів | L'antiparasitaire marche bien. | Засіб від паразитів діє добре. | an
+la clinique vétérinaire | - | ветклініка | La clinique vétérinaire est loin. | Ветклініка далеко. | qu
+le vermifuge | - | засіб від глистів | Donne le vermifuge au chat. | Дай коту засіб від глистів. | j
+la race | - | порода | De quelle race est ce chien ? | Якої породи цей собака? | c_s
+
+## olympics | Олімпійські ігри | B1 | 14
+les Jeux olympiques | m | Олімпійські ігри | Je regarde les Jeux olympiques. | Я дивлюся Олімпійські ігри. | eu
+la médaille d'or | - | золота медаль | Elle a gagné la médaille d'or. | Вона виграла золоту медаль. | ill
+l'athlète | m | атлет | Cet athlète court très vite. | Цей атлет дуже швидко бігає. | th
+le record du monde | - | світовий рекорд | C'est un nouveau record du monde ! | Це новий світовий рекорд! | on
+la compétition | - | змагання | La compétition commence demain. | Змагання починаються завтра. | tion
+la remise des médailles | - | вручення медалей | On regarde la remise des médailles. | Ми дивимося вручення медалей. | ill
+la flamme olympique | - | олімпійський вогонь | La flamme olympique arrive à Paris. | Олімпійський вогонь прибуває до Парижа. | in
+
+## flatmates | Сусіди по квартирі | B1 | 14
+le colocataire | - | сусід по квартирі | Mon colocataire cuisine bien. | Мій сусід по квартирі добре готує. | e_grave
+la colocation | - | спільна оренда квартири | J'habite en colocation. | Я винаймаю квартиру разом з іншими. | tion
+le tour de ménage | - | черга прибирати | C'est mon tour de ménage. | Моя черга прибирати. | ou
+l'ordre | m | порядок | Il aime l'ordre. | Він любить порядок. | -
+la cuisine commune | - | спільна кухня | La cuisine commune est sale. | Спільна кухня брудна. | ui
+à tour de rôle | - | по черзі | On cuisine à tour de rôle. | Ми готуємо по черзі. | ou
+sous-louer | - | здавати в суборенду | Je veux sous-louer ma chambre. | Я хочу здати кімнату в суборенду. | ou
+
+## yoga | Йога | B1 | 14
+le yoga | - | йога | Je fais du yoga le mardi. | У вівторок я займаюся йогою. | -
+le tapis de yoga | - | килимок для йоги | J'ai acheté un tapis de yoga. | Я купив килимок для йоги. | final
+la respiration | - | дихання | Concentre-toi sur la respiration. | Зосередься на диханні. | tion
+la méditation | - | медитація | La méditation m'aide à dormir. | Медитація допомагає мені спати. | tion
+se détendre | - | розслаблятися | Il faut se détendre un peu. | Треба трохи розслабитися. | an
+la posture | - | поза, постава | Garde cette posture une minute. | Утримуй цю позу хвилину. | u
+l'équilibre | m | рівновага | J'ai perdu l'équilibre. | Я втратив рівновагу. | e_acute
+
+## circus | Цирк | B1 | 14
+le cirque | - | цирк | Le cirque arrive en ville. | До міста приїжджає цирк. | qu
+le clown | - | клоун | Le clown fait rire les enfants. | Клоун смішить дітей. | -
+l'acrobate | m | акробат | L'acrobate marche sur un fil. | Акробат іде по дроту. | e_muet
+le magicien | - | фокусник, чарівник | Le magicien sort un lapin du chapeau. | Фокусник дістає кролика з капелюха. | in
+le jongleur | - | жонглер | Le jongleur lance cinq balles. | Жонглер підкидає п'ять м'ячів. | oeu
+le chapiteau | - | шатро цирку | Le chapiteau est rouge et blanc. | Шатро червоно-біле. | au
+le trapèze | - | трапеція | Elle vole d'un trapèze à l'autre. | Вона перелітає з трапеції на трапецію. | e_grave
+
+## it_maps | IT: карти | B1 | 14
+la navigation | - | навігація | La navigation marche sans internet. | Навігація працює без інтернету. | tion
+l'itinéraire le plus court | m | найкоротший маршрут | Montre l'itinéraire le plus court. | Покажи найкоротший маршрут. | ou
+la position actuelle | - | поточне місце | Partage ta position actuelle. | Поділися своїм місцезнаходженням. | s_z
+la carte en ligne | - | онлайн-мапа | Ouvre la carte en ligne. | Відкрий онлайн-мапу. | gn
+la vue satellite | - | вигляд із супутника | Passe en vue satellite. | Перемкни на вигляд із супутника. | u
+le point d'intérêt | - | цікаве місце | Ajoute un point d'intérêt. | Додай цікаве місце. | oin
+zoomer | - | наближати, масштабувати | Tu peux zoomer avec deux doigts. | Можеш наблизити двома пальцями. | er
+
+## it_payments | IT: онлайн-оплата | B1 | 14
+sans contact | - | безконтактно | Je paie sans contact. | Я плачу безконтактно. | an
+le service de paiement | - | платіжний сервіс | Ce service de paiement est sûr. | Цей платіжний сервіс безпечний. | e_grave
+la transaction | - | транзакція | La transaction a échoué. | Транзакція не вдалася. | tion
+le moyen de paiement | - | спосіб оплати | Choisissez un moyen de paiement. | Виберіть спосіб оплати. | in
+le paiement | - | оплата | Le paiement est accepté. | Оплату прийнято. | e_grave
+la preuve de paiement | - | підтвердження оплати | Gardez la preuve de paiement. | Збережіть підтвердження оплати. | eu
+le code secret | - | PIN-код | Tapez votre code secret. | Введіть свій PIN-код. | final
+
+## ai_music | ШІ і музика | B1 | 14
+composer | - | складати музику | L'IA peut composer une chanson. | ШІ може скласти пісню. | er
+la mélodie | - | мелодія | Cette mélodie est très belle. | Ця мелодія дуже гарна. | e_acute
+le texte de la chanson | - | текст пісні | Le texte de la chanson est triste. | Текст пісні сумний. | an
+le compositeur | - | композитор | Le compositeur est ukrainien. | Композитор — українець. | oeu
+le son | - | звук, звучання | Le son est de mauvaise qualité. | Звук поганої якості. | on
+la compilation | - | збірка | J'écoute une compilation de jazz. | Я слухаю збірку джазу. | tion
+le morceau de musique | - | музичний твір | Joue ce morceau de musique. | Зіграй цей музичний твір. | au
+
+## docs_accessibility | Документація: доступність | B1 | 14
+l'accessibilité | f | доступність | L'accessibilité est obligatoire. | Доступність обов'язкова. | ss
+le lecteur d'écran | - | програма читання екрана | Le lecteur d'écran lit le texte. | Програма читання екрана читає текст. | oeu
+le contraste | - | контраст | Le contraste est trop faible. | Контраст заслабкий. | on
+la taille de police | - | розмір шрифту | Augmente la taille de police. | Збільш розмір шрифту. | ill
+le texte alternatif | - | альтернативний текст | Ajoute un texte alternatif à l'image. | Додай до зображення альтернативний текст. | final_pron
+le handicap visuel | - | порушення зору | Elle a un handicap visuel. | У неї порушення зору. | h_asp
+accessible | - | доступний | Le site est accessible à tous. | Сайт доступний усім. | ss

@@ -1,0 +1,145 @@
+# B1 частина 6. Формат як у words_0_a1_1.txt.
+
+## history | Історія | B1 | 6
+la guerre | - | війна | La guerre a duré quatre ans. | Війна тривала чотири роки. | e_grave
+la paix | - | мир | Nous voulons la paix. | Ми хочемо миру. | e_grave
+le roi | - | король | Le roi vivait dans ce château. | Король жив у цьому замку. | oi
+le Moyen Âge | - | середньовіччя | Cette église date du Moyen Âge. | Ця церква із середньовіччя. | payer
+la forteresse | - | фортеця | La forteresse est sur la colline. | Фортеця стоїть на пагорбі. | ss
+la décennie | - | десятиліття | On attend ça depuis une décennie. | Ми чекаємо на це ціле десятиліття. | e_acute
+la révolution | - | революція | La révolution a tout changé. | Революція все змінила. | tion
+
+## photos | Фотографії | B1 | 6
+photographier | - | фотографувати | J'aime photographier les oiseaux. | Я люблю фотографувати птахів. | ph
+l'appareil photo | m | фотоапарат | Mon appareil photo est vieux. | Мій фотоапарат старий. | e_grave
+le flash | - | спалах | Pas de flash dans le musée. | У музеї без спалаху. | -
+le format portrait | - | вертикальний формат | Prends la photo en format portrait. | Зніми у вертикальному форматі. | e_grave
+l'album photo | m | фотоальбом | On regarde l'album photo. | Ми дивимося фотоальбом. | ph
+le cliché | - | знімок; кліше | C'est un beau cliché. | Це гарний знімок. | e_acute
+l'arrière-plan | m | задній план | On voit la mer à l'arrière-plan. | На задньому плані видно море. | an
+
+## pet_care | Догляд за тваринами | B1 | 6
+le vétérinaire | - | ветеринар | Le vétérinaire examine le chat. | Ветеринар оглядає кота. | e_acute
+la laisse | - | повідець | Mets la laisse au chien. | Одягни собаці повідець. | ss
+nourrir | - | годувати | Tu peux nourrir le chat ? | Можеш нагодувати кота? | ou
+promener le chien | - | вигулювати собаку | Je vais promener le chien. | Я йду вигуляти собаку. | in
+le refuge | - | притулок | Ce chien vient d'un refuge. | Цей собака з притулку. | j
+la gamelle | - | миска (для тварини) | La gamelle est vide. | Миска порожня. | e_muet
+la litière | - | котячий туалет | Il faut changer la litière. | Треба змінити наповнювач у туалеті. | e_grave
+
+## body_lang | Мова тіла | B1 | 6
+le langage du corps | - | мова тіла | Le langage du corps dit beaucoup. | Мова тіла каже багато. | an
+le sourire | id=le_sourire | усмішка | Quel beau sourire ! | Яка гарна усмішка! | ou
+le regard | - | погляд | Son regard est froid. | Його погляд холодний. | final
+froncer les sourcils | - | хмурити брови | Arrête de froncer les sourcils. | Перестань хмурити брови. | on
+hausser les épaules | - | знизувати плечима | Il ne fait que hausser les épaules. | Він лише знизує плечима. | h_asp
+serrer dans ses bras | - | обіймати | Je veux te serrer dans mes bras. | Я хочу тебе обійняти. | er
+serrer la main | - | потиснути руку | Il vient me serrer la main. | Він підходить потиснути мені руку. | in
+
+## hiking | Піші походи | B1 | 6
+le sentier | - | стежка | Ce sentier monte au lac. | Ця стежка веде вгору до озера. | an
+le sommet | - | вершина | On voit tout du sommet. | З вершини все видно. | final
+les chaussures de marche | f | туристичні черевики | Mets tes chaussures de marche. | Взуй туристичні черевики. | ch
+la vue | - | краєвид, вид | La vue est superbe d'ici. | Звідси чудовий вид. | u
+la colline | - | пагорб | Le village est sur une colline. | Село на пагорбі. | e_muet
+la carte de randonnée | - | туристична карта | Prends la carte de randonnée. | Візьми туристичну карту. | an
+raide | - | крутий, стрімкий | La montée est très raide. | Підйом дуже крутий. | e_grave
+
+## delays | Затримки | B1 | 6
+être annulé | +être annulée | бути скасованим | Le vol risque d'être annulé. | Рейс можуть скасувати. | e_acute
+le bouchon | - | затор; корок | Il y a un gros bouchon. | Там великий затор. | on
+les travaux | m | дорожні роботи | Les travaux durent tout l'été. | Роботи тривають усе літо. | au
+la déviation | - | об'їзд | Suivez la déviation. | Їдьте в об'їзд. | tion
+la grève | - | страйк | Les trains sont en grève. | На залізниці страйк. | e_grave
+le temps d'attente | - | час очікування | Le temps d'attente est d'une heure. | Час очікування — година. | an
+la ponctualité | - | пунктуальність | La ponctualité est importante. | Пунктуальність важлива. | on
+
+## diet | Харчування | B1 | 6
+l'alimentation saine | f | здорове харчування | J'essaie d'avoir une alimentation saine. | Я намагаюся здорово харчуватися. | e_grave
+végan | +végane | веганський | Ce plat est végan. | Ця страва веганська. | an
+la calorie | - | калорія | Combien de calories y a-t-il ? | Скільки тут калорій? | e_muet
+la vitamine | - | вітамін | L'orange a beaucoup de vitamine C. | В апельсині багато вітаміну C. | e_muet
+la protéine | - | білок | Les œufs ont des protéines. | У яйцях є білок. | e_acute
+sans sucre | - | без цукру | Je bois mon café sans sucre. | Я п'ю каву без цукру. | an
+maigrir | - | худнути | Il veut maigrir avant l'été. | Він хоче схуднути до літа. | e_grave
+
+## phrasal6 | Корисні дієслова 6 | B1 | 6
+préparer | - | готувати | Je vais préparer le repas. | Я приготую їжу. | e_acute
+offrir | - | дарувати, пропонувати | Je veux lui offrir des fleurs. | Я хочу подарувати їй квіти. | -
+convenir | - | домовлятися; підходити | Lundi peut convenir ? | Понеділок підходить? | on
+noter | - | записувати | Tu devrais noter l'adresse. | Тобі варто записати адресу. | er
+accueillir | - | приймати, зустрічати | On va accueillir des amis. | Ми прийматимемо друзів. | ill
+réfléchir | - | розмірковувати | Laisse-moi réfléchir. | Дай мені подумати. | e_acute
+passer à | - | переходити до | On peut passer à la suite. | Можемо переходити далі. | ss
+
+## if_would | Якби: conditionnel | B1 | 6
+je voudrais | - | я хотів би | Je voudrais un café. | Я хотів би каву. | ou
+je serais | - | я був би | Je serais content de venir. | Я був би радий прийти. | e_grave
+j'aurais | - | я мав би, у мене було б | Avec lui, j'aurais moins peur. | Із ним мені було б не так страшно. | au
+je pourrais | - | я міг би | Je pourrais t'aider demain. | Я міг би допомогти тобі завтра. | ou
+tu devrais | - | тобі слід було б | Tu devrais dormir plus. | Тобі слід більше спати. | e_grave
+au cas où | - | у разі якщо, про всяк випадок | Prends un parapluie au cas où. | Візьми парасольку про всяк випадок. | ou
+à ta place | - | на твоєму місці | À ta place, je dirais non. | На твоєму місці я сказав би «ні». | c_s
+
+## promises | Обіцянки | B1 | 6
+la promesse | - | обіцянка | C'est une promesse. | Це обіцянка. | ss
+tenir parole | - | дотримати слова | Il sait tenir parole. | Він уміє дотримати слова. | e_muet
+rompre | - | порушувати, розривати | Je ne veux pas rompre ma promesse. | Я не хочу порушувати обіцянку. | on
+faire confiance | - | довіряти | Tu peux me faire confiance. | Можеш мені довіряти. | an
+la parole d'honneur | - | слово честі | Je te donne ma parole d'honneur. | Даю тобі слово честі. | h
+garantir | - | гарантувати | On ne peut rien garantir. | Нічого не можна гарантувати. | an
+décevoir | - | розчаровувати | Je ne veux pas te décevoir. | Я не хочу тебе розчарувати. | c_s
+
+## neighbours | Сусіди | B1 | 6
+le voisinage | - | сусідство, околиця | Le voisinage est calme. | В околиці тихо. | s_z
+le règlement intérieur | - | правила будинку | Lis le règlement intérieur. | Прочитай правила будинку. | e_grave
+faire du bruit | - | шуміти | Il ne faut pas faire du bruit la nuit. | Уночі не можна шуміти. | ui
+la cage d'escalier | - | сходова клітка | La cage d'escalier est propre. | Сходова клітка чиста. | j
+l'interphone | m | домофон | L'interphone est en panne. | Домофон не працює. | in
+déranger | - | турбувати, заважати | Je ne veux pas vous déranger. | Я не хочу вас турбувати. | an
+le palier | - | сходовий майданчик | On habite sur le même palier. | Ми живемо на одному поверсі. | er
+
+## space | Космос | B1 | 6
+l'espace | m | космос; простір | Elle rêve d'aller dans l'espace. | Вона мріє полетіти в космос. | e_muet
+la planète | - | планета | Mars est une planète rouge. | Марс — червона планета. | e_grave
+la fusée | - | ракета | La fusée décolle dans une minute. | Ракета злітає за хвилину. | s_z
+l'astronaute | m | астронавт | L'astronaute flotte dans la station. | Астронавт плаває по станції. | au
+le système solaire | - | Сонячна система | Il y a huit planètes dans le système solaire. | У Сонячній системі вісім планет. | e_grave
+le satellite | - | супутник | Le satellite tourne autour de la Terre. | Супутник обертається навколо Землі. | e_muet
+l'univers | m | всесвіт | L'univers est immense. | Всесвіт безмежний. | e_grave
+
+## it_network | IT: мережа | B1 | 6
+le routeur | - | роутер | Redémarre le routeur. | Перезапусти роутер. | oeu
+le wifi | - | вайфай | Le wifi marche mal ici. | Вайфай тут погано працює. | -
+la connexion | - | з'єднання | La connexion est coupée. | З'єднання розірвано. | on
+l'adresse IP | f | IP-адреса | Quelle est ton adresse IP ? | Яка твоя IP-адреса? | ss
+la bande passante | - | пропускна здатність | La bande passante est limitée. | Пропускна здатність обмежена. | an
+le pare-feu | - | брандмауер | Le pare-feu bloque le site. | Брандмауер блокує сайт. | eu
+la vitesse | - | швидкість | La vitesse de connexion est bonne. | Швидкість з'єднання добра. | ss
+
+## it_release | IT: випуск версії | B1 | 6
+la sortie d'une version | - | вихід версії | La sortie d'une version prend du temps. | Випуск версії потребує часу. | on
+déployer | - | розгортати | On va déployer ce soir. | Ми розгорнемо сьогодні ввечері. | payer
+sans erreur | - | без помилок | Le test passe sans erreur. | Тест проходить без помилок. | oeu
+la version bêta | - | бета-версія | J'essaie la version bêta. | Я пробую бета-версію. | e_grave
+les avis des utilisateurs | m | відгуки користувачів | Je lis les avis des utilisateurs. | Я читаю відгуки користувачів. | final
+annuler la mise à jour | - | відкотити оновлення | Il faut annuler la mise à jour. | Треба відкотити оновлення. | j
+stable | - | стабільний | Cette version est stable. | Ця версія стабільна. | e_muet
+
+## ai_code | ШІ пише код | B1 | 6
+la suggestion de code | - | пропозиція коду | La suggestion de code est utile. | Пропозиція коду корисна. | j
+la saisie automatique | - | автодоповнення | La saisie automatique me fait gagner du temps. | Автодоповнення заощаджує мені час. | au
+réorganiser | - | реорганізовувати, переробляти | Il faut réorganiser ce fichier. | Треба переробити цей файл. | e_acute
+commenter | - | коментувати | Pense à commenter ton code. | Не забудь прокоментувати код. | an
+la revue de code | - | перевірка коду | La revue de code est obligatoire. | Перевірка коду обов'язкова. | u
+expliquer le code | - | пояснити код | L'IA peut expliquer le code. | ШІ може пояснити код. | er
+le bout de code | - | фрагмент коду | Copie ce bout de code. | Скопіюй цей фрагмент коду. | ou
+
+## docs_tutorial | Документація: покрокові інструкції | B1 | 6
+le pas-à-pas | - | покрокова інструкція | Suivez le pas-à-pas. | Дотримуйтеся покрокової інструкції. | final
+l'exemple de code | m | приклад коду | L'exemple de code est court. | Приклад коду короткий. | an
+l'exercice | m | вправа | Cet exercice est facile. | Ця вправа легка. | c_s
+avancé | +avancée | просунутий | C'est un cours avancé. | Це курс для просунутих. | c_s
+le débutant | - | початківець | Je suis un débutant complet. | Я цілковитий початківець. | an
+l'étape suivante | f | наступний крок | Passe à l'étape suivante. | Переходь до наступного кроку. | ui
+la capture vidéo | - | відеозапис екрана | Regarde la capture vidéo. | Подивися відеозапис екрана. | e_acute
