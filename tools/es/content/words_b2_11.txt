@@ -1,0 +1,145 @@
+# B2 частина 11.
+
+## idioms10 | Ідіоми 10 | B2 | 11
+dejar las cosas claras | - | розставити крапки над «і» | Quiero dejar las cosas claras. | Я хочу розставити крапки над «і». | ~Дослівно: лишити речі ясними.
+salir por piernas | - | накивати п'ятами | Tuvimos que salir por piernas. | Нам довелося накивати п'ятами. | ~Дослівно: вийти ногами.
+ir a toda pastilla | - | мчати щодуху | Le gusta ir a toda pastilla. | Він любить мчати щодуху. | ll
+quedarse a dos velas | - | лишитися ні з чим | Vamos a quedarnos a dos velas. | Ми лишимося ні з чим. | ~Дослівно: лишитися при двох свічках.
+pagar los platos rotos | - | розхльобувати чужі наслідки | Siempre me toca pagar los platos rotos. | Розхльобувати завжди доводиться мені. | ~Дослівно: платити за розбиті тарілки.
+hacer la pelota | - | підлещуватися | No me gusta hacer la pelota al jefe. | Я не люблю підлещуватися до начальника. | ~Дослівно: робити м'яч.
+estar a tiempo de | - | ще встигати | Aún puedes estar a tiempo de cambiarlo. | Ти ще можеш встигнути це змінити. | ie
+
+## deduction | Здогадки про минуле | B2 | 11
+debió de ser | - | мабуть, це був | Debió de ser un error. | Мабуть, це була помилка. | acc
+no pudo ser | - | не могло бути | No pudo ser él, estaba en casa. | Це не міг бути він, він був удома. | -
+pudo haber sido | - | могло бути | Pudo haber sido peor. | Могло бути й гірше. | -
+con toda probabilidad | - | найімовірніше | Con toda probabilidad se ha perdido. | Найімовірніше, він заблукав. | d_fin
+estará en casa | - | він, мабуть, удома | No contesta, pero estará en casa. | Він не відповідає, але, мабуть, удома. | fut_prob
+por lo que se ve | - | як видно | Por lo que se ve, no hay nadie. | Як видно, нікого немає. | v
+a juzgar por | - | судячи з | A juzgar por su cara, ha ganado. | Судячи з обличчя, він виграв. | z
+
+## tenancy | Оренда житла | B2 | 11
+subarrendar | - | здавати в суборенду | No se puede subarrendar el piso. | Квартиру не можна здавати в суборенду. | rr
+la subida del alquiler | - | підвищення орендної плати | La subida del alquiler es legal. | Підвищення орендної плати законне. | qu
+el propietario del piso | - | власник квартири | El propietario del piso vive en Cuenca. | Власник квартири живе в Куенці. | -
+la entrega de llaves | - | передача ключів | La entrega de llaves es el viernes. | Передача ключів у п'ятницю. | ll
+el arreglo | - | (дрібний) ремонт | El casero paga el arreglo. | За ремонт платить власник. | rr
+el inventario | - | опис майна | Firmamos el inventario de los muebles. | Ми підписали опис меблів. | v
+la cláusula | - | пункт договору | Esta cláusula no me gusta. | Мені не подобається цей пункт. | acc
+
+## damp | Вологість у квартирі | B2 | 11
+ventilar | - | провітрювати | Hay que ventilar la casa cada mañana. | Дім треба провітрювати щоранку. | v
+la corriente de aire | - | протяг | Cierra, hay corriente de aire. | Зачини, протяг. | rr
+absorber la humedad | - | вбирати вологу | La sal puede absorber la humedad. | Сіль може вбирати вологу. | h
+la humedad | - | вологість | Hay mucha humedad en el baño. | У ванній дуже волого. | h
+la mancha de moho | - | пляма плісняви | Ha salido una mancha de moho. | З'явилася пляма плісняви. | h_mid
+la condensación | - | конденсат | Hay condensación en los cristales. | На шибках конденсат. | cion
+aislar | - | утеплювати, ізолювати | Queremos aislar las paredes. | Ми хочемо утеплити стіни. | inf
+
+## complaints2 | Офіційна скарга | B2 | 11
+la reclamación formal | - | офіційна претензія | Mandaron una reclamación formal. | Вони надіслали офіційну претензію. | stress_l
+poner un plazo | - | встановити строк | Les voy a poner un plazo de diez días. | Я дам їм строк — десять днів. | z
+contratar a un abogado | - | найняти адвоката | No quiero contratar a un abogado. | Я не хочу наймати адвоката. | alguien
+el arbitraje | - | досудове врегулювання | Lo resolvió el arbitraje de consumo. | Це вирішив споживчий арбітраж. | j
+la carta certificada | - | рекомендований лист (поштою) | Manda una carta certificada. | Надішли рекомендованого листа. | c_th
+el incumplimiento | - | невиконання (договору) | Es un incumplimiento del contrato. | Це невиконання договору. | ie
+la indemnización | - | відшкодування | Pidió una indemnización. | Він вимагав відшкодування. | cion
+
+## wellness | Відпочинок для тіла й душі | B2 | 11
+el balneario | - | курорт із термальними водами | Pasamos el sábado en un balneario. | Ми провели суботу на термальному курорті. | ee
+la sauna | - | сауна | La sauna está a ochenta grados. | У сауні вісімдесят градусів. | au
+el masaje | - | масаж | Necesito un masaje de espalda. | Мені потрібен масаж спини. | j
+el baño turco | - | турецька лазня | Me gusta el baño turco. | Мені подобається турецька лазня. | enye
+la escapada | - | коротка поїздка, втеча від буднів | Planeamos una escapada de dos días. | Ми плануємо поїздку на два дні. | sc_k
+la bañera de hidromasaje | - | джакузі | La bañera de hidromasaje está ocupada. | Джакузі зайняте. | enye
+la sala de descanso | - | кімната відпочинку | En la sala de descanso no se habla. | У кімнаті відпочинку не розмовляють. | -
+
+## productivity | Продуктивність | B2 | 11
+dejar todo para mañana | - | відкладати все на завтра | No puedes dejar todo para mañana. | Не можна все відкладати на завтра. | j
+la lista de pendientes | - | список справ | Mi lista de pendientes no se acaba. | Мій список справ не закінчується. | ie
+la gestión del tiempo | - | керування часом | La gestión del tiempo se aprende. | Керувати часом можна навчитися. | ge
+concentrado | +concentrada | зосереджений | Trabajo mejor cuando estoy concentrado. | Я краще працюю, коли зосереджений. | c_th
+el flujo de trabajo | - | робочий потік | Hemos cambiado el flujo de trabajo. | Ми змінили робочий потік. | j
+la pausa corta | - | коротка перерва | Cada hora hago una pausa corta. | Щогодини я роблю коротку перерву. | au
+hacer varias cosas a la vez | - | робити кілька справ одночасно | Me cuesta hacer varias cosas a la vez. | Мені важко робити кілька справ одночасно. | z
+
+## green_travel | Екологічні подорожі | B2 | 11
+el viaje en tren | - | подорож потягом | El viaje en tren es más cómodo. | Подорож потягом зручніша. | j
+el tren nocturno | - | нічний потяг | Vamos a Lisboa en el tren nocturno. | Ми їдемо до Лісабона нічним потягом. | -
+la huella de carbono | - | вуглецевий слід | Quiero reducir mi huella de carbono. | Я хочу зменшити свій вуглецевий слід. | ll
+respetuoso con el clima | +respetuosa con el clima | безпечний для клімату | Busco un viaje respetuoso con el clima. | Я шукаю подорож, безпечну для клімату. | r_ini
+el abono mensual | - | місячний проїзний | El abono mensual cuesta veinte euros. | Місячний проїзний коштує двадцять євро. | stress_l
+el coche compartido | - | спільна поїздка авто | Voy al trabajo en coche compartido. | Я їжджу на роботу спільним авто. | ch
+la ruta en bicicleta | - | велопохід | Hicimos una ruta en bicicleta. | Ми здійснили велопохід. | r_ini
+
+## conservation | Охорона природи | B2 | 11
+la conservación de especies | - | збереження видів | Se dedica a la conservación de especies. | Вона займається збереженням видів. | cion
+la reserva natural | - | заповідник | El humedal es una reserva natural. | Ці болота — заповідник. | r_ini
+en peligro de extinción | - | під загрозою зникнення | El lince estaba en peligro de extinción. | Рись була під загрозою зникнення. | cion
+reintroducir | - | повертати в природу | Van a reintroducir el lobo. | Вовка повернуть у природу. | inf
+la biodiversidad | - | біорізноманіття | Este bosque tiene gran biodiversidad. | У цьому лісі велике біорізноманіття. | d_fin
+la caza furtiva | - | браконьєрство | La caza furtiva es un delito. | Браконьєрство — це злочин. | z
+el hábitat | - | місце проживання (виду) | Protegemos el hábitat del oso. | Ми захищаємо місця проживання ведмедя. | h
+
+## languages | Вивчення мов | B2 | 11
+la primera lengua | - | перша мова | Mi primera lengua es el ucraniano. | Моя перша мова — українська. | gua
+el nativo | - | носій мови | Hablo con nativos cada semana. | Щотижня я розмовляю з носіями мови. | v
+bilingüe | - | двомовний | Mis hijos son bilingües. | Мої діти двомовні. | guino
+la lengua cooficial | - | друга офіційна мова (регіону) | El gallego es una lengua cooficial. | Галісійська — друга офіційна мова. | ~В Іспанії це каталанська, баскська та галісійська.
+el idioma oficial | - | офіційна мова | ¿Cuál es el idioma oficial? | Яка мова офіційна? | idioma
+el dominio del idioma | - | рівень володіння мовою | Se exige un buen dominio del idioma. | Потрібне добре володіння мовою. | -
+el intercambio de idiomas | - | мовний обмін | Los jueves hay intercambio de idiomas. | Щочетверга мовний обмін. | b
+
+## accents | Акценти й діалекти | B2 | 11
+la sílaba tónica | - | наголошений склад | ¿Cuál es la sílaba tónica? | Який склад наголошений? | acc
+la entonación | - | інтонація | La entonación cambia el sentido. | Інтонація змінює зміст. | cion
+el tono de voz | - | тон голосу | Baja el tono de voz. | Говори тихіше. | z
+hablar entre dientes | - | бурмотіти крізь зуби | No hace falta hablar entre dientes. | Не треба бурмотіти крізь зуби. | ie
+hablar claro | - | говорити чітко | Me gusta la gente que sabe hablar claro. | Мені подобаються люди, які вміють говорити прямо. | h
+el español de España | - | іспанська Іспанії | Aprendo el español de España. | Я вивчаю іспанську Іспанії. | enye
+el habla andaluza | f | андалуська говірка | Me encanta el habla andaluza. | Я обожнюю андалуську говірку. | el_aguila
+
+## insurance_claims | Страхові випадки | B2 | 11
+el perito | - | експерт-оцінювач | El perito viene el lunes. | Експерт прийде в понеділок. | r
+el siniestro | - | страховий випадок | Hay que declarar el siniestro. | Треба заявити про страховий випадок. | ie
+la aseguradora | - | страхова компанія | La aseguradora no quiere pagar. | Страхова не хоче платити. | g
+el seguro de hogar | - | страхування житла | Tenemos seguro de hogar. | У нас застраховане житло. | h
+el importe de los daños | - | розмір збитку | ¿Cuál es el importe de los daños? | Який розмір збитку? | enye
+el valor de reposición | - | вартість нової речі | Pagan el valor de reposición. | Виплачують вартість нової речі. | cion
+la franquicia | - | франшиза (у страховці) | La franquicia es de trescientos euros. | Франшиза — триста євро. | qu
+
+## it_memory | Пам'ять програми | B2 | 11
+la fuga de memoria | - | витік пам'яті | Hemos encontrado una fuga de memoria. | Ми знайшли витік пам'яті. | g
+la pila | - | стек; батарейка | Se ha llenado la pila. | Стек заповнився. | -
+el montón | - | купа | El objeto está en el montón. | Об'єкт лежить у купі. | acc
+liberar la memoria | - | звільнити пам'ять | Olvidó liberar la memoria. | Він забув звільнити пам'ять. | inf
+el puntero | - | вказівник | El puntero apunta a cero. | Вказівник вказує на нуль. | -
+la recolección de basura | - | збирання сміття | La recolección de basura es automática. | Збирання сміття автоматичне. | cion
+el desbordamiento | - | переповнення | Fue un desbordamiento de memoria. | Це було переповнення пам'яті. | ie
+
+## it_ui | Елементи інтерфейсу | B2 | 11
+el elemento de control | - | елемент керування | Falta un elemento de control. | Бракує елемента керування. | stress_l
+el botón de encendido | - | кнопка ввімкнення | Mantén pulsado el botón de encendido. | Тримай кнопку ввімкнення. | acc
+la animación | - | анімація | La animación es demasiado lenta. | Анімація заповільна. | cion
+el control deslizante | - | повзунок | Mueve el control deslizante. | Пересунь повзунок. | z
+la barra de navegación | - | панель навігації | La barra de navegación está abajo. | Панель навігації внизу. | cion
+la ventana emergente | - | спливне вікно | Cierra la ventana emergente. | Закрий спливне вікно. | ge
+el indicador de carga | - | індикатор завантаження | Muestra un indicador de carga. | Покажи індикатор завантаження. | -
+
+## ai_params | Налаштування моделі | B2 | 11
+ajustar los parámetros | - | налаштувати параметри | Hay que ajustar los parámetros. | Треба налаштувати параметри. | acc
+el límite de longitud | - | обмеження довжини | Pon un límite de longitud. | Постав обмеження довжини. | d_fin
+la semilla aleatoria | - | випадкове початкове число | Fija la semilla aleatoria. | Зафіксуй початкове число. | ll
+la instrucción inicial | - | початкова вказівка (системний промпт) | La instrucción inicial es muy larga. | Початкова вказівка дуже довга. | cc
+la señal de parada | - | сигнал зупинки | Añade una señal de parada. | Додай сигнал зупинки. | enye
+siempre igual | - | завжди однаковий | El resultado es siempre igual. | Результат завжди однаковий. | gua
+el azar | - | випадковість, випадок | No lo dejes al azar. | Не лишай цього на волю випадку. | z
+
+## docs_design | Проєктні документи | B2 | 11
+el documento de diseño | - | проєктний документ | El documento de diseño está aprobado. | Проєктний документ затверджено. | enye
+la base para decidir | - | підстава для рішення | Necesitamos una base para decidir. | Нам потрібна підстава для рішення. | inf
+la alternativa | - | альтернатива | No veo otra alternativa. | Я не бачу іншої альтернативи. | v
+los pros y los contras | - | за і проти | Analicemos los pros y los contras. | Проаналізуймо всі за і проти. | y
+la cuestión abierta | - | відкрите питання | Queda una cuestión abierta. | Лишилося відкрите питання. | ue
+la situación actual | - | поточна ситуація | Primero describe la situación actual. | Спершу опиши поточну ситуацію. | cion
+el enfoque | - | підхід | Me gusta tu enfoque. | Мені подобається твій підхід. | qu

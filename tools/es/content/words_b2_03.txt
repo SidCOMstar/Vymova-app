@@ -1,0 +1,145 @@
+# B2 частина 3.
+
+## idioms3 | Ідіоми 3 | B2 | 3
+buscarle tres pies al gato | - | шукати складнощі там, де їх нема | No hay que buscarle tres pies al gato. | Не треба шукати складнощів там, де їх нема. | ~Дослівно: шукати в кота три ноги.
+no perder el ánimo | - | не падати духом | Lo importante es no perder el ánimo. | Головне — не падати духом. | acc
+tener agujetas | - | мати крепатуру | Mañana voy a tener agujetas. | Завтра в мене буде крепатура. | j
+el miedo escénico | - | хвилювання перед виступом | Tengo miedo escénico. | Я боюся сцени. | sc
+estar en un aprieto | - | бути в скруті | No me gusta estar en un aprieto. | Я не люблю бути в скруті. | ie
+matar el tiempo | - | вбивати час | Leo para matar el tiempo. | Я читаю, щоб убити час. | ie
+la carta de despido | - | лист про звільнення | Recibió la carta de despido ayer. | Учора він отримав лист про звільнення. | -
+
+## collocations | Сталі вирази | B2 | 3
+tomar una decisión | - | ухвалити рішення | Hay que tomar una decisión ya. | Треба вже ухвалити рішення. | c_th
+estar disponible | - | бути доступним, вільним | Prometo estar disponible toda la tarde. | Обіцяю бути на зв'язку весь день. | -
+entrar en consideración | - | розглядатися | Esa opción no puede entrar en consideración. | Цей варіант не може розглядатися. | cion
+entrar en vigor | - | набирати чинності | La ley va a entrar en vigor en enero. | Закон набере чинності в січні. | v
+poner al corriente | - | увести в курс справи | Te voy a poner al corriente. | Я введу тебе в курс справи. | rr
+tener en cuenta | - | зважати на | Hay que tener en cuenta el clima. | Треба зважати на клімат. | ue
+hacer una crítica | - | критикувати | Quiero hacer una crítica constructiva. | Я хочу висловити конструктивну критику. | acc
+
+## modals2 | Шкода, що не… | B2 | 3
+debería haber | - | слід було | Debería haber llamado antes. | Мені слід було подзвонити раніше. | cond2
+no debería haber | - | не слід було | No debería haber dicho eso. | Не слід було мені цього казати. | cond2
+es una pena que | - | шкода, що | Es una pena que no vengas. | Шкода, що ти не прийдеш. | subj
+lamentar | - | шкодувати | Lo vas a lamentar. | Ти про це пошкодуєш. | inf
+habría sido mejor | - | краще було б | Habría sido mejor ir en tren. | Краще було б поїхати потягом. | cond2
+ojalá hubiera | - | якби ж я (тоді) | Ojalá hubiera estudiado más. | Якби ж я більше вчився. | cond2
+la oportunidad perdida | - | втрачена нагода | Fue una oportunidad perdida. | Це була втрачена нагода. | d_fin
+
+## news | Новини | B2 | 3
+el titular | - | заголовок (у газеті) | El titular es muy exagerado. | Заголовок дуже перебільшений. | stress_l
+la cobertura informativa | - | висвітлення подій | La cobertura informativa fue muy amplia. | Висвітлення подій було дуже широке. | v
+la última hora | - | термінова новина | Es una noticia de última hora. | Це термінова новина. | h
+el corresponsal | - | кореспондент | El corresponsal habla desde París. | Кореспондент говорить із Парижа. | rr
+según fuentes | - | за даними джерел | Según fuentes del gobierno, no hay riesgo. | За даними урядових джерел, ризику немає. | g
+de actualidad | - | актуальний | Es un tema de actualidad. | Це актуальна тема. | d_fin
+la noticia falsa | - | фейкова новина | Era una noticia falsa. | Це була фейкова новина. | c_th
+
+## feelings4 | Сильні емоції | B2 | 3
+la rabia | - | лють | Lloraba de rabia. | Він плакав від люті. | r_ini
+desesperado | +desesperada | у розпачі | La familia está desesperada. | Родина в розпачі. | s
+indignado | +indignada | обурений | Los vecinos están indignados. | Сусіди обурені. | -
+conmovido | +conmovida | зворушений | Me quedé conmovido con la carta. | Лист мене зворушив. | v
+asombrado | +asombrada | вражений | Estoy asombrado con el resultado. | Я вражений результатом. | b
+la ilusión | - | радісне очікування; ілюзія | Me hace mucha ilusión verte. | Я дуже радий, що побачу тебе. | ~Обережно: me hace ilusión означає «я дуже цьому радію».
+la envidia | - | заздрість | ¡Qué envidia me das! | Як я тобі заздрю! | v
+
+## finance | Особисті фінанси | B2 | 3
+el préstamo | - | позика, кредит | Hemos pedido un préstamo. | Ми взяли кредит. | acc
+la cuenta de ahorro | - | ощадний рахунок | Tengo una cuenta de ahorro. | У мене є ощадний рахунок. | h_mid
+ahorrar para la vejez | - | відкладати на старість | Nunca es pronto para ahorrar para la vejez. | Відкладати на старість ніколи не рано. | z
+los números rojos | - | мінус на рахунку | Estoy en números rojos. | У мене мінус на рахунку. | ~Дослівно: червоні числа.
+la entrega inicial | - | перший внесок | La entrega inicial es de mil euros. | Перший внесок — тисяча євро. | g
+invertir | - | вкладати (гроші) | Quiere invertir en energía verde. | Вона хоче вкласти гроші в зелену енергію. | v
+el asesor financiero | - | фінансовий консультант | Pregunta a tu asesor financiero. | Запитай свого фінансового консультанта. | c_th
+
+## complaints | Скарги | B2 | 3
+presentar una queja | - | подати скаргу | Quiero presentar una queja. | Я хочу подати скаргу. | j
+de mala calidad | - | неякісний | El producto es de mala calidad. | Товар неякісний. | d_fin
+la compensación | - | компенсація | Nos ofrecieron una compensación. | Нам запропонували компенсацію. | cion
+inaceptable | - | неприйнятний | El servicio fue inaceptable. | Обслуговування було неприйнятне. | c_th
+la atención recibida | - | обслуговування (яке отримали) | Estoy contento con la atención recibida. | Я задоволений обслуговуванням. | cion
+subsanar | - | усунути (недолік) | Tienen que subsanar el defecto. | Вони мають усунути дефект. | inf
+la hoja de reclamaciones | - | книга скарг | ¿Me da la hoja de reclamaciones? | Дасте мені книгу скарг? | h
+
+## sustainability | Сталий розвиток | B2 | 3
+sostenible | - | сталий, екологічний | Queremos un turismo sostenible. | Ми хочемо екологічного туризму. | -
+los recursos naturales | - | природні ресурси | Los recursos naturales son limitados. | Природні ресурси обмежені. | r_ini
+las emisiones | - | викиди | Hay que reducir las emisiones. | Треба скоротити викиди. | s
+renovable | - | відновлюваний | La energía eólica es renovable. | Вітрова енергія відновлювана. | r_ini
+la botella reutilizable | - | багаторазова пляшка | Llevo una botella reutilizable. | Я ношу багаторазову пляшку. | eu
+reutilizar | - | використовувати повторно | Es mejor reutilizar que tirar. | Краще використати знову, ніж викинути. | eu
+desperdiciar | - | марнувати | No hay que desperdiciar comida. | Не треба марнувати їжу. | c_th
+
+## leadership | Лідерство | B2 | 3
+el líder | - | лідер, керівник | Un buen líder sabe escuchar. | Хороший керівник уміє слухати. | acc
+motivar | - | мотивувати | ¿Cómo puedo motivar al equipo? | Як мені мотивувати команду? | v
+delegar | - | делегувати | Hay que aprender a delegar. | Треба вчитися делегувати. | inf
+dar ejemplo | - | подавати приклад | Los padres deben dar ejemplo. | Батьки мають подавати приклад. | j
+decidido | +decidida | рішучий | Es un hombre muy decidido. | Він дуже рішучий чоловік. | c_th
+el estilo de dirección | - | стиль керівництва | Me gusta su estilo de dirección. | Мені подобається її стиль керівництва. | cc
+fijar objetivos | - | ставити цілі | Vamos a fijar objetivos claros. | Поставмо чіткі цілі. | j
+
+## critical | Критичне мислення | B2 | 3
+cuestionar | - | ставити під сумнів | Hay que cuestionar las fuentes. | Джерела треба ставити під сумнів. | ue
+sacar conclusiones | - | робити висновки | Es pronto para sacar conclusiones. | Ще зарано робити висновки. | s
+creíble | - | правдоподібний | Su historia no es creíble. | Його історія неправдоподібна. | io
+precipitado | +precipitada | поспішний | Fue una decisión precipitada. | Це було поспішне рішення. | c_th
+la prueba concluyente | - | переконливий доказ | No hay ninguna prueba concluyente. | Переконливих доказів немає. | y
+objetivo | id=objetivo_adj;+objetiva | об'єктивний | Intenta ser más objetivo. | Спробуй бути об'єктивнішим. | j
+fuera de contexto | - | вирваний з контексту | Es una frase fuera de contexto. | Це фраза, вирвана з контексту. | x
+
+## wellbeing | Психологічне здоров'я | B2 | 3
+sentirse a gusto | - | почуватися добре | Es fácil sentirse a gusto aquí. | Тут легко почуватися добре. | refl
+la atención plena | - | усвідомленість | Practico la atención plena. | Я практикую усвідомленість. | cion
+equilibrado | +equilibrada | врівноважений | Es una persona equilibrada. | Це врівноважена людина. | qu
+la psicoterapia | - | психотерапія | La psicoterapia me ayudó mucho. | Психотерапія мені дуже допомогла. | ps
+cuidarse | - | дбати про себе | También hay que cuidarse. | Про себе теж треба дбати. | refl
+aguantar | - | витримувати | No puedo aguantar más presión. | Я більше не витримаю тиску. | gua
+poner límites | - | встановлювати межі | Hay que saber poner límites. | Треба вміти встановлювати межі. | acc
+
+## arts | Мистецтво | B2 | 3
+el comisario de arte | - | куратор (виставки) | El comisario de arte presentó la muestra. | Куратор представив виставку. | s
+el artista | - | митець | El artista vive en Granada. | Митець живе в Гранаді. | -
+el lienzo | - | полотно | Pinta sobre un lienzo enorme. | Він малює на величезному полотні. | ie
+la escultura | - | скульптура | La escultura es de mármol. | Скульптура з мармуру. | sc_k
+abstracto | +abstracta | абстрактний | No entiendo el arte abstracto. | Я не розумію абстрактного мистецтва. | b
+la obra maestra | - | шедевр | Esta novela es una obra maestra. | Цей роман — шедевр. | b
+la inauguración | - | відкриття (виставки) | Nos invitaron a la inauguración. | Нас запросили на відкриття. | au
+
+## it_perf | Швидкодія | B2 | 3
+el rendimiento | - | продуктивність | El rendimiento ha mejorado mucho. | Продуктивність значно покращилася. | r_ini
+la latencia | - | затримка | La latencia es muy baja. | Затримка дуже мала. | c_th
+el cuello de botella | - | вузьке місце | La base de datos es el cuello de botella. | Вузьке місце — база даних. | ~Дослівно: шийка пляшки.
+la memoria caché | - | кеш | Vacía la memoria caché. | Очисти кеш. | acc
+optimizar | - | оптимізувати | Tenemos que optimizar la consulta. | Нам треба оптимізувати запит. | z
+el tiempo de carga | - | час завантаження | El tiempo de carga es excesivo. | Час завантаження завеликий. | ie
+la sobrecarga | - | перевантаження | Hubo una sobrecarga del sistema. | Сталося перевантаження системи. | b
+
+## it_review | Код-рев'ю | B2 | 3
+revisar el código | - | перевіряти код | ¿Quién va a revisar el código? | Хто перевірятиме код? | acc
+el revisor de código | - | рецензент коду | El revisor de código pide cambios. | Рецензент просить внести зміни. | v
+la observación | - | зауваження | Tengo una pequeña observación. | У мене невелике зауваження. | cion
+legible | - | читабельний | El código es muy legible. | Код дуже читабельний. | ge
+aprobado | +aprobada | схвалено | El cambio está aprobado. | Зміну схвалено. | b
+retocar | - | підправити | Solo hay que retocar una línea. | Треба лише підправити один рядок. | inf
+el nombre de la función | - | назва функції | El nombre de la función es confuso. | Назва функції незрозуміла. | cion
+
+## ai_train | Навчання моделей | B2 | 3
+el preentrenamiento | - | попереднє навчання | El preentrenamiento dura semanas. | Попереднє навчання триває тижнями. | ee
+la época de entrenamiento | - | епоха навчання | Paramos en la tercera época de entrenamiento. | Ми зупинилися на третій епосі навчання. | acc
+la función de pérdida | - | функція втрат | La función de pérdida ya no baja. | Функція втрат більше не зменшується. | acc
+la tasa de aprendizaje | - | швидкість навчання | La tasa de aprendizaje es demasiado alta. | Швидкість навчання завелика. | z
+la validación | - | валідація | La validación ha salido bien. | Валідація пройшла добре. | cion
+el acelerador | - | прискорювач; педаль газу | Entrenamos con un acelerador potente. | Ми тренуємо на потужному прискорювачі. | c_th
+converger | - | збігатися (про навчання) | El modelo no logra converger. | Модель ніяк не збігається. | ge
+
+## docs_legal | Ліцензії та умови | B2 | 3
+la exención de responsabilidad | - | відмова від відповідальності | Lee la exención de responsabilidad. | Прочитай відмову від відповідальності. | cion
+la garantía legal | - | законна гарантія | La garantía legal dura tres años. | Законна гарантія діє три роки. | stress_l
+el derecho de uso | - | право використання | Solo compras el derecho de uso. | Ти купуєш лише право використання. | ch
+la licencia de código abierto | - | ліцензія відкритого коду | Tiene una licencia de código abierto. | Вона має ліцензію відкритого коду. | c_th
+la política de privacidad | - | політика конфіденційності | La política de privacidad ha cambiado. | Політика конфіденційності змінилася. | acc
+aceptar los términos | - | прийняти умови | Tienes que aceptar los términos. | Треба прийняти умови. | acc
+el derecho de desistimiento | - | право відмовитися від покупки | Tiene derecho de desistimiento. | Ви маєте право відмовитися від покупки. | s

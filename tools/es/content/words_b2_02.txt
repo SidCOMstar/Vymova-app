@@ -1,0 +1,145 @@
+# B2 частина 2.
+
+## idioms2 | Ідіоми 2 | B2 | 2
+dar gato por liebre | - | підсунути щось негідне замість доброго | En ese bar suelen dar gato por liebre. | У тому барі часто обманюють із якістю. | ~Дослівно: дати кота замість зайця.
+tener mucha suerte | - | мати везіння | Hay que tener mucha suerte para ganar. | Щоб виграти, треба мати велике везіння. | ue
+vía libre | - | шлях вільний, зелене світло | Ya tenemos vía libre para empezar. | Нам уже дали зелене світло, можна починати. | io
+tomar el pelo | - | дурити, жартувати з когось | ¿Me quieres tomar el pelo? | Ти хочеш мене розіграти? | ~Дослівно: брати за волосся.
+romperse la cabeza | - | ламати голову | No vale la pena romperse la cabeza. | Не варто ламати голову. | refl
+estar en las nubes | - | витати в хмарах | Deja de estar en las nubes. | Годі витати в хмарах. | ~Дослівно: бути в хмарах.
+pan comido | - | простіше простого | El examen fue pan comido. | Іспит був простіший простого. | ~Дослівно: з'їдений хліб.
+
+## phrasal2 | Дієслова з прийменником B2 | B2 | 2
+insistir en | - | наполягати на | Voy a insistir en este punto. | Я наполягатиму на цьому пункті. | inf
+renunciar a | - | відмовитися від | No quiero renunciar a mis vacaciones. | Я не хочу відмовлятися від відпустки. | c_th
+ceder | - | поступитися | Alguien tiene que ceder. | Хтось має поступитися. | c_th
+resultar ser | - | виявитися | El taxista podría resultar ser un actor. | Таксист може виявитися актором. | inf
+sopesar | - | зважувати | Hay que sopesar los riesgos. | Треба зважити ризики. | s
+retirar | - | відкликати, забрати | Van a retirar el producto. | Товар відкличуть. | r_ini
+tratar con | - | мати справу з | Sabe tratar con la gente. | Він уміє поводитися з людьми. | inf
+
+## hedging | Обережні формулювання | B2 | 2
+posiblemente | - | можливо | Posiblemente haya otra solución. | Можливо, є інше рішення. | mente
+al parecer | - | схоже, мабуть | Al parecer, no hay nadie en casa. | Схоже, вдома нікого немає. | c_th
+en cierto modo | - | певною мірою | En cierto modo tienes razón. | Певною мірою ти маєш рацію. | ie
+más bien | - | радше | Es más bien una pregunta. | Це радше запитання. | ie
+es de suponer | - | імовірно, треба гадати | Es de suponer que lo sabe. | Треба гадати, він це знає. | inf
+que yo sepa | - | наскільки я знаю | Que yo sepa, vive en Bilbao. | Наскільки я знаю, він живе в Більбао. | subj
+en determinadas circunstancias | - | за певних обставин | Solo pasa en determinadas circunstancias. | Це буває лише за певних обставин. | c_th
+
+## negotiation | Переговори | B2 | 2
+las negociaciones | - | переговори | Las negociaciones han fracasado. | Переговори провалилися. | c_th
+hacer una oferta | - | зробити пропозицію | Queremos hacer una oferta. | Ми хочемо зробити пропозицію. | h
+la concesión | - | поступка | Es una concesión importante. | Це важлива поступка. | c_th
+llegar a un acuerdo | - | дійти згоди | Al fin pudimos llegar a un acuerdo. | Нарешті ми змогли дійти згоди. | ue
+la condición | - | умова | Acepto con una condición. | Погоджуюся за однієї умови. | cion
+el margen de negociación | - | простір для переговорів | No hay margen de negociación. | Простору для переговорів немає. | ge
+la contraoferta | - | зустрічна пропозиція | Estamos esperando su contraoferta. | Ми чекаємо на вашу зустрічну пропозицію. | ee
+
+## relationships | Стосунки | B2 | 2
+la relación de pareja | - | стосунки (пари) | Su relación de pareja es muy estable. | У них дуже міцні стосунки. | j
+la relación a distancia | - | стосунки на відстані | Una relación a distancia no es fácil. | Стосунки на відстані — це нелегко. | c_th
+la ruptura | - | розставання, розрив | La ruptura fue muy dolorosa. | Розставання було дуже болісне. | r_ini
+irse a vivir juntos | - | з'їхатися | Han decidido irse a vivir juntos. | Вони вирішили з'їхатися. | refl
+la comprensión | - | розуміння | Gracias por tu comprensión. | Дякую за розуміння. | acc
+distanciarse | - | віддалитися | Los amigos pueden distanciarse. | Друзі можуть віддалитися. | refl
+los suegros | - | батьки чоловіка чи дружини | Comemos con mis suegros. | Ми обідаємо з батьками дружини. | ue
+
+## politics | Політика і новини | B2 | 2
+el gobierno | - | уряд | El gobierno ha aprobado la ley. | Уряд схвалив закон. | ie
+la oposición | - | опозиція | La oposición critica el plan. | Опозиція критикує план. | cion
+el diputado | - | депутат | El diputado no quiso contestar. | Депутат не захотів відповідати. | -
+la coalición | - | коаліція | Han formado una coalición. | Вони утворили коаліцію. | cion
+el proyecto de ley | - | законопроєкт | Hoy debaten el proyecto de ley. | Сьогодні обговорюють законопроєкт. | y
+el ministro | - | міністр | El ministro habló con la prensa. | Міністр поговорив із пресою. | -
+la democracia | - | демократія | La democracia necesita ciudadanos activos. | Демократії потрібні активні громадяни. | c_th
+
+## law2 | Закон і суд | B2 | 2
+la justicia | - | правосуддя; справедливість | Solo pedimos justicia. | Ми просимо лише справедливості. | c_th
+el juez | - | суддя | El juez escucha a los testigos. | Суддя слухає свідків. | z
+el fiscal | - | прокурор | El fiscal pide cinco años de cárcel. | Прокурор вимагає п'ять років в'язниці. | stress_l
+la sentencia | - | вирок, рішення суду | La sentencia se conocerá mañana. | Вирок стане відомий завтра. | c_th
+la demanda judicial | - | судовий позов | Presentaron una demanda judicial. | Вони подали позов до суду. | j
+el testigo | - | свідок | El testigo lo vio todo. | Свідок усе бачив. | g
+culpable | - | винний | Fue declarado culpable. | Його визнали винним. | -
+
+## economy | Економіка і фінанси | B2 | 2
+la economía | - | економіка | La economía se recupera poco a poco. | Економіка потроху відновлюється. | io
+el desempleo | - | безробіття | El desempleo ha bajado. | Безробіття знизилося. | ~В Іспанії частіше кажуть el paro.
+el impuesto | - | податок | Hay que pagar el impuesto en junio. | Податок треба сплатити в червні. | ue
+la crisis económica | - | економічна криза | Salimos de una crisis económica. | Ми виходимо з економічної кризи. | acc
+las cuentas públicas | - | державні фінанси | Las cuentas públicas no cuadran. | Державні фінанси не сходяться. | ue
+los intereses | - | відсотки (банківські) | El banco sube los intereses. | Банк підвищує відсотки. | s
+el crecimiento | - | зростання | El crecimiento es del dos por ciento. | Зростання становить два відсотки. | c_th
+
+## abroad2 | Життя за кордоном | B2 | 2
+emigrar | - | емігрувати | Mucha gente tuvo que emigrar. | Багатьом довелося емігрувати. | inf
+la nostalgia de casa | - | туга за домом | La nostalgia de casa llega en Navidad. | Туга за домом приходить на Різдво. | ge
+el choque cultural | - | культурний шок | Al principio sentí un choque cultural. | Спочатку в мене був культурний шок. | ch
+adaptarse | - | пристосовуватися | Es cuestión de adaptarse. | Треба просто пристосуватися. | refl
+obtener la nacionalidad | - | отримати громадянство | Quiere obtener la nacionalidad española. | Вона хоче отримати іспанське громадянство. | d_fin
+el permiso de estancia | - | дозвіл на перебування | Mi permiso de estancia caduca en mayo. | Мій дозвіл на перебування закінчується у травні. | c_th
+la gente del lugar | - | місцеві | La gente del lugar es muy abierta. | Місцеві дуже відкриті. | ge
+
+## writing | Письмо і стиль | B2 | 2
+formular | - | формулювати | Es difícil formular la pregunta. | Важко сформулювати запитання. | inf
+el primer borrador | - | перша чернетка | El primer borrador nunca es perfecto. | Перша чернетка ніколи не ідеальна. | primero
+revisar el estilo | - | вичитувати стиль | Tengo que revisar el estilo del texto. | Мені треба вичитати стиль тексту. | r_ini
+la estructura | - | структура, план | El texto necesita una estructura clara. | Тексту потрібна чітка структура. | r
+la forma de expresarse | - | манера висловлюватися | Me gusta su forma de expresarse. | Мені подобається його манера висловлюватися. | x
+la cita | id=cita_texto | цитата; зустріч | Empieza con una cita famosa. | Починається з відомої цитати. | c_th
+el signo de puntuación | - | розділовий знак | Falta un signo de puntuación. | Бракує розділового знака. | cion
+
+## presentation | Презентація | B2 | 2
+la charla | - | доповідь, бесіда | La charla dura media hora. | Доповідь триває пів години. | ch
+la diapositiva | - | слайд | La siguiente diapositiva es un mapa. | Наступний слайд — це карта. | v
+la audiencia | - | аудиторія, слухачі | La audiencia hizo muchas preguntas. | Слухачі поставили багато запитань. | au
+para terminar | - | наостанок | Para terminar, un pequeño ejemplo. | Наостанок маленький приклад. | inf
+ilustrar | - | наочно показувати | Voy a ilustrar esto con un gráfico. | Я покажу це на графіку. | inf
+el proyector | - | проєктор | El proyector no se enciende. | Проєктор не вмикається. | y
+el material impreso | - | роздатковий матеріал | He preparado material impreso. | Я підготував роздатковий матеріал. | s
+
+## it_devops | IT: випуск і підтримка | B2 | 2
+desplegar | - | розгортати | Vamos a desplegar la nueva versión. | Ми розгорнемо нову версію. | inf
+el mantenimiento | - | обслуговування | Hoy hacemos el mantenimiento. | Сьогодні ми проводимо обслуговування. | ie
+la supervisión | - | нагляд, моніторинг | La supervisión es automática. | Моніторинг автоматичний. | v
+el tiempo de inactividad | - | час простою | Queremos reducir el tiempo de inactividad. | Ми хочемо скоротити час простою. | d_fin
+la guardia | - | чергування | Esta semana estoy de guardia. | Цього тижня я чергую. | gua
+la automatización | - | автоматизація | La automatización evita errores. | Автоматизація запобігає помилкам. | cion
+el entorno de producción | - | робоче середовище (продакшн) | No pruebes nada en el entorno de producción. | Нічого не тестуй у продакшні. | cc
+
+## it_arch | IT: архітектура | B2 | 2
+el diseño del sistema | - | проєкт системи | El diseño del sistema es sencillo. | Проєкт системи простий. | enye
+el microservicio | - | мікросервіс | Cada microservicio tiene su base de datos. | Кожен мікросервіс має свою базу даних. | c_th
+el sistema monolítico | - | монолітна система | Era un sistema monolítico muy grande. | Це була дуже велика монолітна система. | acc
+dependiente de | id=dependiente_de | залежний від | No quiero ser dependiente de un solo proveedor. | Я не хочу залежати від одного постачальника. | ie
+separar | - | розділяти | Hay que separar los dos módulos. | Треба розділити ці два модулі. | inf
+la capa | - | шар | La primera capa recibe los datos. | Перший шар отримує дані. | -
+el reparto de carga | - | розподіл навантаження | El reparto de carga funciona bien. | Розподіл навантаження працює добре. | r_ini
+
+## ai_agents | ШІ: агенти й інструменти | B2 | 2
+el agente inteligente | - | ШІ-агент | El agente inteligente busca los vuelos. | ШІ-агент шукає рейси. | ge
+la llamada a una herramienta | - | виклик інструмента | Es una llamada a una herramienta externa. | Це виклик зовнішнього інструмента. | ll
+llevar a cabo | - | виконувати, здійснювати | Puede llevar a cabo tareas largas. | Він може виконувати довгі завдання. | ll
+el paso intermedio | - | проміжний крок | Muéstrame cada paso intermedio. | Покажи мені кожен проміжний крок. | s
+autónomo | +autónoma | автономний | El agente es bastante autónomo. | Агент доволі автономний. | au
+la aprobación | - | схвалення | Necesita mi aprobación. | Йому потрібне моє схвалення. | cion
+la lista de tareas | - | список завдань | Primero escribe una lista de tareas. | Спершу він складає список завдань. | -
+
+## ai_ethics | ШІ: безпека й етика | B2 | 2
+la ética | - | етика | La ética también es cosa de programadores. | Етика — це справа й програмістів. | acc
+responsable | - | відповідальний | ¿Quién es el responsable? | Хто відповідальний? | -
+la transparencia | - | прозорість | Exigimos transparencia. | Ми вимагаємо прозорості. | c_th
+la discriminación | - | дискримінація | El algoritmo puede causar discriminación. | Алгоритм може спричинити дискримінацію. | cion
+el abuso | - | зловживання | Hay que evitar el abuso de datos. | Треба запобігати зловживанню даними. | s
+rendir cuentas | - | звітувати, відповідати за свої дії | Las empresas deben rendir cuentas. | Компанії мають відповідати за свої дії. | r_ini
+la regulación | - | регулювання | Europa prepara una nueva regulación. | Європа готує нове регулювання. | g
+
+## docs_spec | Документація: специфікація | B2 | 2
+la especificación | - | специфікація | La especificación tiene cincuenta páginas. | Специфікація має п'ятдесят сторінок. | cion
+la exigencia | - | вимога | Es una exigencia del cliente. | Це вимога клієнта. | x
+vinculante | - | обов'язковий (юридично) | El contrato es vinculante. | Договір має обов'язкову силу. | v
+el criterio de aceptación | - | критерій приймання | Falta un criterio de aceptación. | Бракує критерію приймання. | cion
+el caso de uso | - | сценарій використання | Describe el caso de uso. | Опиши сценарій використання. | s
+el formato de datos | - | формат даних | El formato de datos ha cambiado. | Формат даних змінився. | -
+inequívoco | +inequívoca | однозначний | El texto debe ser inequívoco. | Текст має бути однозначним. | acc

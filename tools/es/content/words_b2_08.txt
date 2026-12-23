@@ -1,0 +1,145 @@
+# B2 частина 8.
+
+## idioms8 | Ідіоми 8 | B2 | 8
+ir a saco | - | пертися напролом | No conviene ir a saco. | Не варто пертися напролом. | -
+quedarse de brazos cruzados | - | сидіти склавши руки | No voy a quedarme de brazos cruzados. | Я не сидітиму склавши руки. | z
+poner de los nervios | - | діяти на нерви | Ese ruido me va a poner de los nervios. | Цей шум діє мені на нерви. | v
+estar en guardia | - | бути насторожі | Hay que estar siempre en guardia. | Треба завжди бути насторожі. | gua
+tomárselo al pie de la letra | - | сприймати буквально | No hay que tomárselo al pie de la letra. | Не треба сприймати це буквально. | ~Дослівно: до підніжжя літери.
+hacer de tripas corazón | - | зібратися з духом | Tuve que hacer de tripas corazón. | Мені довелося зібратися з духом. | ~Дослівно: зробити з кишок серце.
+sacar las cosas de quicio | - | перебільшувати | No hay que sacar las cosas de quicio. | Не треба перебільшувати. | qu
+
+## verb_patterns | Дієслово + дієслово | B2 | 8
+parecer estar | - | здаватися (якимось) | Puede parecer estar vacío, pero no lo está. | Може здатися порожнім, але він не порожній. | c_th
+amenazar con | - | загрожувати | No sirve amenazar con denunciarlo. | Погрожувати скаргою марно. | z
+estar acostumbrado a | +estar acostumbrada a | бути звиклим до | Hay que estar acostumbrado a madrugar. | Треба звикнути вставати рано. | b
+valer la pena | - | бути вартим того | Va a valer la pena esperar. | Почекати буде варто. | v
+dejar sin hacer | - | лишити незробленим | No quiero dejar nada sin hacer. | Не хочу нічого лишати незробленим. | j
+sin decir nada | - | нічого не кажучи | Se marchó sin decir nada. | Він пішов, нічого не сказавши. | c_th
+seguir haciendo | - | і далі робити | Quiero seguir haciendo deporte. | Я хочу й далі займатися спортом. | gerundio
+
+## emergency_care | Невідкладна допомога | B2 | 8
+la posición de seguridad | - | стабільне бокове положення | Ponlo en posición de seguridad. | Поклади його в стабільне бокове положення. | cion
+el masaje cardíaco | - | непрямий масаж серця | Empieza el masaje cardíaco. | Починай масаж серця. | acc
+el desfibrilador | - | дефібрилятор | Hay un desfibrilador en la entrada. | Біля входу є дефібрилятор. | -
+el servicio de urgencias | - | служба невідкладної допомоги | El servicio de urgencias llegó enseguida. | Швидка приїхала одразу. | ge
+inconsciente | - | непритомний | El hombre está inconsciente. | Чоловік непритомний. | sc
+la respiración artificial | - | штучне дихання | Aprendimos la respiración artificial. | Ми навчилися робити штучне дихання. | stress_l
+el socorro | - | допомога, порятунок | Alguien pide socorro. | Хтось кличе на допомогу. | rr
+
+## social_issues | Соціальні проблеми | B2 | 8
+vivir en la calle | - | жити на вулиці | Nadie debería vivir en la calle. | Ніхто не мав би жити на вулиці. | ll
+la adicción | - | залежність | La adicción al juego destruye familias. | Ігрова залежність руйнує родини. | cc
+la desigualdad | - | нерівність | La desigualdad crece cada año. | Нерівність щороку зростає. | gua
+la soledad | - | самотність | Muchos mayores sufren de soledad. | Багато літніх людей страждають від самотності. | d_fin
+la pobreza infantil | - | дитяча бідність | Luchan contra la pobreza infantil. | Вони борються з дитячою бідністю. | stress_l
+la ayuda social | - | соціальна допомога | Recibe una ayuda social. | Він отримує соціальну допомогу. | y
+el barrio marginal | - | неблагополучний район | Creció en un barrio marginal. | Він виріс у неблагополучному районі. | stress_l
+
+## schooling | Освітня система | B2 | 8
+la escuela primaria | - | початкова школа | La escuela primaria dura seis años. | Початкова школа триває шість років. | sc_k
+el instituto | - | середня школа | Mi hija va al instituto. | Моя донька вчиться в середній школі. | ~В Іспанії instituto — державна школа для дітей від 12 років.
+el bachillerato | - | старші класи (2 роки перед вишем) | Está en primero de bachillerato. | Він у передостанньому класі. | ll
+la formación profesional | - | професійна освіта | Eligió la formación profesional. | Він обрав професійну освіту. | stress_l
+el título de bachiller | - | атестат | Ya tiene el título de bachiller. | Він уже має атестат. | ch
+la enseñanza obligatoria | - | обов'язкова освіта | La enseñanza obligatoria acaba a los dieciséis. | Обов'язкова освіта закінчується в шістнадцять. | enye
+la escuela infantil | - | дошкільний заклад (0–6 років) | Llevo a mi hijo a la escuela infantil. | Я воджу сина в дошкільний заклад. | stress_l
+
+## adventure | Екстрим і пригоди | B2 | 8
+el paracaidismo | - | стрибки з парашутом | Practica paracaidismo desde joven. | Він стрибає з парашутом змолоду. | c_k
+el descenso de rápidos | - | рафтинг | Hicimos un descenso de rápidos. | Ми сплавлялися гірською річкою. | acc
+arriesgado | +arriesgada | ризикований | Es un viaje arriesgado. | Це ризикована подорож. | rr
+el reto | - | виклик | Me encantan los retos. | Обожнюю виклики. | r_ini
+la hazaña | - | подвиг, звершення | Subir allí fue una hazaña. | Піднятися туди було подвигом. | enye
+la adrenalina | - | адреналін | Busca la adrenalina. | Він шукає адреналіну. | -
+la tirolina | - | спуск на тросі, зіплайн | Bajamos al río en tirolina. | Ми спустилися до річки на тросі. | r
+
+## dating | Побачення | B2 | 8
+la aplicación de citas | - | застосунок для знайомств | Se conocieron en una aplicación de citas. | Вони познайомилися в застосунку. | c_th
+la primera cita | - | перше побачення | En la primera cita estaba nervioso. | На першому побаченні я нервував. | c_th
+ligar | - | фліртувати, знайомитися | Salen para ligar. | Вони виходять знайомитися. | inf
+el flechazo | - | кохання з першого погляду | Lo nuestro fue un flechazo. | У нас це було кохання з першого погляду. | ~Дослівно: удар стрілою.
+dar calabazas | - | дати гарбуза | Ella le va a dar calabazas. | Вона дасть йому гарбуза. | ~Точнісінько як в Україні: calabaza — гарбуз.
+estar colado por | +estar colada por | бути закоханим по вуха | Parece estar colado por ella. | Здається, він закоханий у неї по вуха. | -
+las mariposas en el estómago | - | метелики в животі | Siento mariposas en el estómago. | Я відчуваю метеликів у животі. | acc
+
+## digital_life | Цифрове життя | B2 | 8
+el tiempo de pantalla | - | екранний час | Limito el tiempo de pantalla. | Я обмежую екранний час. | ie
+el teléfono inteligente | - | смартфон | El teléfono inteligente lo cambió todo. | Смартфон змінив усе. | ge
+la desconexión digital | - | цифровий детокс | Necesito una desconexión digital. | Мені потрібен цифровий детокс. | x
+la dependencia del móvil | - | залежність від телефона | La dependencia del móvil es real. | Залежність від телефона справжня. | acc
+la vida privada | - | особисте життя | No publico mi vida privada. | Я не публікую особистого життя. | v
+el mensaje emergente | - | спливне повідомлення | Cierra ese mensaje emergente. | Закрий це спливне повідомлення. | ge
+desconectarse | - | вийти з мережі | Me gusta desconectarme los domingos. | Щонеділі я люблю бути офлайн. | refl
+
+## local_council | Місцева влада | B2 | 8
+el concejal | - | депутат міськради | La plaza la propuso un concejal. | Площу запропонував депутат міськради. | c_th
+la oficina de atención ciudadana | - | центр надання послуг | Ve a la oficina de atención ciudadana. | Іди в центр надання послуг. | cion
+la asamblea vecinal | - | збори мешканців | La asamblea vecinal es el jueves. | Збори мешканців у четвер. | stress_l
+el municipio | - | муніципалітет, громада | El municipio tiene cinco pueblos. | Громада має п'ять сіл. | c_th
+el pleno municipal | - | сесія міської ради | El pleno municipal es público. | Сесія міської ради відкрита. | stress_l
+la participación ciudadana | - | участь громадян | Fomentan la participación ciudadana. | Вони заохочують участь громадян. | cion
+los presupuestos municipales | - | бюджет міста | Votan los presupuestos municipales. | Голосують за бюджет міста. | ue
+
+## customer_service | Служба підтримки | B2 | 8
+la línea gratuita | - | безкоштовна лінія | Llame a nuestra línea gratuita. | Телефонуйте на нашу безкоштовну лінію. | acc
+la música de espera | - | музика під час очікування | Odio la música de espera. | Ненавиджу музику під час очікування. | acc
+el operador | - | оператор | El operador fue muy amable. | Оператор був дуже люб'язний. | -
+atender una llamada | - | відповісти на дзвінок | Nadie puede atender la llamada ahora. | Зараз ніхто не може відповісти на дзвінок. | ll
+la encuesta de satisfacción | - | опитування про якість | Rellene la encuesta de satisfacción. | Заповніть опитування про якість. | ue
+el número de referencia | - | номер звернення | Apunte el número de referencia. | Запишіть номер звернення. | c_th
+el empleado de soporte | - | працівник підтримки | Me ayudó un empleado de soporte. | Мені допоміг працівник підтримки. | -
+
+## expressions | Сталі вирази | B2 | 8
+barajar la posibilidad | - | розглядати можливість | Conviene barajar la posibilidad de mudarse. | Варто розглянути можливість переїзду. | j
+plantear una pregunta | - | поставити питання | Quiero plantear una pregunta. | Я хочу поставити питання. | inf
+hacer uso de | - | скористатися | Puede hacer uso de la piscina. | Ви можете користуватися басейном. | h
+expresar una opinión | - | висловити думку | Todos pueden expresar una opinión. | Кожен може висловити думку. | x
+tomar en consideración | - | брати до уваги | Lo voy a tomar en consideración. | Я візьму це до уваги. | cion
+despedirse de | - | прощатися з | Vino a despedirse de nosotros. | Він прийшов попрощатися з нами. | refl
+aprovechar la ocasión | - | скористатися нагодою | Quiero aprovechar la ocasión para dar las gracias. | Хочу скористатися нагодою, щоб подякувати. | s
+
+## pet_care2 | Улюбленці і ветеринар | B2 | 8
+el seguro para mascotas | - | страхування тварин | Tengo un seguro para mascotas. | У мене є страховка для тварини. | sc_k
+el cuidador de perros | - | доглядач собак | Busco un cuidador de perros. | Я шукаю доглядача для собаки. | rr
+el rascador | - | дряпка для кота | El gato no usa el rascador. | Кіт не користується дряпкою. | r_ini
+el adiestrador | - | дресирувальник | El adiestrador es muy paciente. | Дресирувальник дуже терплячий. | -
+el bozal | - | намордник | En el metro debe llevar bozal. | У метро він має бути в наморднику. | z
+la golosina | - | ласощі | Dale una golosina al perro. | Дай собаці ласощі. | s
+cepillar al gato | - | вичісувати кота | Hay que cepillar al gato. | Треба вичесати кота. | ll
+
+## it_scaling | Масштабування | B2 | 8
+escalar el sistema | - | масштабувати систему | Tenemos que escalar el sistema. | Нам треба масштабувати систему. | sc_k
+el balanceador de carga | - | балансувальник навантаження | El balanceador de carga reparte el tráfico. | Балансувальник розподіляє трафік. | c_th
+en horizontal | - | горизонтально | El servicio crece en horizontal. | Сервіс масштабується горизонтально. | h
+la réplica | - | репліка (копія) | Leemos los datos de la réplica. | Ми читаємо дані з репліки. | r_ini
+la elasticidad | - | еластичність | La nube ofrece elasticidad. | Хмара дає еластичність. | d_fin
+el nodo | - | вузол | Añadimos otro nodo. | Ми додаємо ще один вузол. | -
+el pico de carga | - | пік навантаження | El pico de carga es a mediodía. | Пік навантаження — опівдні. | c_k
+
+## it_checkout | Онлайн-платежі | B2 | 8
+la pasarela de pago | - | платіжний сервіс | La pasarela de pago no responde. | Платіжний сервіс не відповідає. | s
+la forma de pago | - | спосіб оплати | Elija la forma de pago. | Виберіть спосіб оплати. | -
+la confirmación del pedido | - | підтвердження замовлення | Ha llegado la confirmación del pedido. | Прийшло підтвердження замовлення. | cion
+devolver el importe | - | повернути суму | Vamos a devolver el importe completo. | Ми повернемо всю суму. | v
+el proceso de pago | - | процес оплати | El proceso de pago es sencillo. | Процес оплати простий. | c_th
+finalizar la compra | - | оформити покупку | Pulsa aquí para finalizar la compra. | Натисни тут, щоб оформити покупку. | z
+el pago confirmado | - | підтверджений платіж | El sistema muestra el pago confirmado. | Система показує підтверджений платіж. | -
+
+## ai_eval | Оцінювання ШІ | B2 | 8
+la evaluación | - | оцінювання | La evaluación dura toda la noche. | Оцінювання триває цілу ніч. | cion
+la prueba comparativa | - | порівняльний тест | Ganó en la prueba comparativa. | Вона перемогла в порівняльному тесті. | ue
+el conjunto de prueba | - | тестовий набір | El conjunto de prueba es secreto. | Тестовий набір секретний. | j
+la métrica | - | метрика | Elegimos una métrica sencilla. | Ми вибрали просту метрику. | acc
+el porcentaje de aciertos | - | частка влучань | El porcentaje de aciertos es alto. | Частка влучань висока. | c_th
+la valoración humana | - | людська оцінка | También hace falta una valoración humana. | Потрібна й людська оцінка. | h
+la ronda de evaluación | - | раунд оцінювання | Empieza otra ronda de evaluación. | Починається ще один раунд оцінювання. | r_ini
+
+## docs_runbook | Інструкція на випадок аварії | B2 | 8
+el plan de emergencia | - | план дій в аварії | Sigue el plan de emergencia. | Дій за аварійним планом. | ge
+el siguiente nivel | - | наступний рівень (ескалація) | Pásalo al siguiente nivel. | Передай це на наступний рівень. | gu
+el restablecimiento | - | відновлення | El restablecimiento tardó dos horas. | Відновлення тривало дві години. | c_th
+la interrupción del servicio | - | перебій у роботі | Hubo una interrupción del servicio. | Стався перебій у роботі сервісу. | rr
+el análisis posterior | - | розбір після інциденту | El análisis posterior es obligatorio. | Розбір після інциденту обов'язковий. | acc
+estar localizable | - | бути на зв'язку (для чергового) | Tengo que estar localizable toda la noche. | Мені треба бути на зв'язку всю ніч. | z
+limitar los daños | - | обмежити шкоду | Lo primero es limitar los daños. | Насамперед треба обмежити шкоду. | enye

@@ -1,0 +1,145 @@
+# B2 частина 4.
+
+## idioms4 | Ідіоми 4 | B2 | 4
+tantear el terreno | - | промацати ґрунт | Primero hay que tantear el terreno. | Спершу треба промацати ґрунт. | rr
+echar leña al fuego | - | підливати олії у вогонь | Deja de echar leña al fuego. | Годі підливати олії у вогонь. | ~Дослівно: підкидати дрова у вогонь.
+hay gato encerrado | - | тут щось нечисто | Creo que aquí hay gato encerrado. | Думаю, тут щось нечисто. | ~Дослівно: тут замкнений кіт.
+no armar un escándalo | - | не здіймати галасу | Prefiero no armar un escándalo. | Я волію не здіймати галасу. | acc
+largarse | - | забиратися геть | Es hora de largarse de aquí. | Час забиратися звідси. | refl
+estar al borde de | - | бути на межі | No quiero estar al borde de un ataque de nervios. | Не хочу бути на межі нервового зриву. | b
+a toda prisa | - | похапцем, стрімголов | Se vistió a toda prisa. | Він похапцем одягнувся. | s
+
+## phrasal5 | Дієслова B2: agotar, eludir | B2 | 4
+agotar | - | вичерпати | Vamos a agotar todas las opciones. | Ми вичерпаємо всі варіанти. | inf
+equipar | - | оснастити | Quieren equipar la cocina. | Вони хочуть обладнати кухню. | qu
+calar a alguien | - | розкусити когось | Es fácil calar a alguien así. | Таку людину легко розкусити. | alguien
+procurar | - | старатися, подбати | Voy a procurar no llegar tarde. | Я постараюся не запізнитися. | inf
+contenerse | - | стримуватися | No pudo contenerse. | Він не зміг стриматися. | refl
+eludir | - | ухилятися | No puedes eludir la pregunta. | Ти не можеш ухилитися від запитання. | inf
+disminuir | - | зменшуватися | El viento va a disminuir. | Вітер ослабне. | inf
+
+## wishes | Жаль і мрії | B2 | 4
+quién pudiera | - | от якби можна було | ¡Quién pudiera vivir junto al mar! | От якби можна було жити біля моря! | subj2
+las ganas de viajar | - | жага подорожей | Me han entrado ganas de viajar. | Мені закортіло подорожувати. | j
+sería estupendo que | - | було б чудово, якби | Sería estupendo que vinieras. | Було б чудово, якби ти приїхав. | subj2
+si yo fuera | - | якби я був | Si yo fuera rico, viajaría siempre. | Якби я був багатий, я б завжди подорожував. | subj2
+el deseo más profundo | - | найзаповітніше бажання | Es mi deseo más profundo. | Це моє найзаповітніше бажання. | s
+el sueño de mi vida | - | мрія мого життя | Tener un barco es el sueño de mi vida. | Мати корабель — мрія мого життя. | enye
+dejar pasar | - | прогавити (нагоду) | No la quiero dejar pasar. | Я не хочу її прогавити. | j
+
+## persuasion | Переконання | B2 | 4
+persuadir | - | умовляти, переконувати | Intenta persuadir a sus padres. | Вона намагається умовити батьків. | inf
+hacer cambiar de opinión | - | переконати змінити думку | Nadie me va a hacer cambiar de opinión. | Ніхто не змусить мене змінити думку. | h
+convincente | - | переконливий | Su explicación no es convincente. | Його пояснення непереконливе. | c_th
+animar a | id=animar_a | заохочувати до | Te quiero animar a participar. | Я хочу заохотити тебе взяти участь. | inf
+reconocer un error | - | визнати помилку | Es de sabios reconocer un error. | Визнати помилку — ознака мудрості. | rr
+la contrapropuesta | - | зустрічна пропозиція | Nos hicieron una contrapropuesta. | Нам зробили зустрічну пропозицію. | ue
+el motivo | - | мотив, причина | No entiendo el motivo. | Я не розумію причини. | v
+
+## media2 | Медіа і соцмережі | B2 | 4
+el alcance | - | охоплення, досяжність | El alcance de tu publicación es enorme. | Охоплення твого допису величезне. | c_th
+compartir una publicación | - | поділитися дописом | Voy a compartir una publicación. | Я поділюся дописом. | cion
+el discurso de odio | - | мова ворожнечі | El discurso de odio está prohibido. | Мову ворожнечі заборонено. | c_k
+la burbuja informativa | - | інформаційна бульбашка | Vivimos en una burbuja informativa. | Ми живемо в інформаційній бульбашці. | j
+la desinformación | - | дезінформація | La desinformación es peligrosa. | Дезінформація небезпечна. | cion
+el suscriptor | - | підписник | El canal tiene mil suscriptores. | Канал має тисячу підписників. | sc_k
+hacerse viral | - | стати вірусним | El vídeo puede hacerse viral. | Відео може стати вірусним. | refl
+
+## psychology | Психологія | B2 | 4
+el subconsciente | - | підсвідомість | El subconsciente nunca duerme. | Підсвідомість ніколи не спить. | sc
+reprimir | - | придушувати (почуття) | No es bueno reprimir las emociones. | Придушувати емоції недобре. | r_ini
+la autoestima | - | самооцінка | Tiene la autoestima muy baja. | У неї дуже низька самооцінка. | au
+el trauma | - | травма (психічна) | Superó un trauma de la infancia. | Він подолав дитячу травму. | idioma
+el comportamiento | - | поведінка | Su comportamiento es extraño. | Його поведінка дивна. | ie
+la percepción | - | сприйняття | Es solo tu percepción. | Це лише твоє сприйняття. | cion
+obsesivo | +obsesiva | нав'язливий | Tiene un miedo obsesivo a los gérmenes. | У нього нав'язливий страх мікробів. | v
+
+## innovation | Інновації | B2 | 4
+el gran avance | - | прорив | Es un gran avance para la medicina. | Це великий прорив для медицини. | v
+innovador | +innovadora | новаторський | Tienen un producto innovador. | У них новаторський продукт. | v
+el prototipo | - | прототип | El prototipo ya vuela. | Прототип уже літає. | -
+la patente | - | патент | Han solicitado la patente. | Вони подали заявку на патент. | -
+el pionero | - | першопроходець | Fue un pionero de la aviación. | Він був першопроходцем авіації. | -
+viable | - | здійсненний | El proyecto es viable. | Проєкт здійсненний. | v
+el ingenio | - | винахідливість | Lo arregló con mucho ingenio. | Він винахідливо це полагодив. | ge
+
+## urban | Місто майбутнього | B2 | 4
+el urbanismo | - | містобудування | Estudia urbanismo en Valencia. | Вона вивчає містобудування у Валенсії. | b
+la densidad de población | - | густота населення | La densidad de población es alta. | Густота населення висока. | d_fin
+la zona verde | - | зелена зона | Nuestro barrio tiene una zona verde. | У нашому районі є зелена зона. | z
+el espacio compartido | - | спільний простір | La plaza es un espacio compartido. | Площа — це спільний простір. | c_th
+el transporte urbano | - | міський транспорт | El transporte urbano es puntual. | Міський транспорт ходить вчасно. | b
+el límite del alquiler | - | обмеження орендної плати | Piden un límite del alquiler. | Вимагають обмежити орендну плату. | acc
+la ciudad inteligente | - | розумне місто | Es una ciudad inteligente. | Це розумне місто. | ge
+
+## marketing | Маркетинг | B2 | 4
+el público objetivo | - | цільова аудиторія | Los jóvenes son nuestro público objetivo. | Наша цільова аудиторія — молодь. | j
+la imagen de marca | - | імідж бренду | Cuidamos la imagen de marca. | Ми дбаємо про імідж бренду. | ge
+la campaña publicitaria | - | рекламна кампанія | La campaña publicitaria costó mucho. | Рекламна кампанія дорого коштувала. | enye
+el valor añadido | - | додана цінність | ¿Cuál es el valor añadido? | У чому додана цінність? | enye
+fidelizar clientes | - | утримувати клієнтів | Es difícil fidelizar clientes. | Утримувати клієнтів важко. | z
+el folleto publicitario | - | рекламна листівка | Reparten folletos publicitarios. | Роздають рекламні листівки. | ll
+el lema | - | гасло, слоган | El lema de la campaña es muy corto. | Гасло кампанії дуже коротке. | idioma
+
+## interview2 | Співбесіда 2 | B2 | 4
+las fortalezas y debilidades | - | сильні та слабкі сторони | Hábleme de sus fortalezas y debilidades. | Розкажіть про ваші сильні та слабкі сторони. | z
+las expectativas salariales | - | очікувана зарплата | ¿Cuáles son sus expectativas salariales? | Яку зарплату ви очікуєте? | x
+el sueldo bruto | - | зарплата до податків | El sueldo bruto es de dos mil euros. | Зарплата до податків — дві тисячі євро. | ue
+el periodo de prueba | - | випробувальний термін | El periodo de prueba dura tres meses. | Випробувальний термін триває три місяці. | ue
+el preaviso | - | попередження про звільнення (строк) | Hay que dar un preaviso de quince días. | Треба попередити за п'ятнадцять днів. | v
+el día de prueba | - | пробний день | Mañana tengo un día de prueba. | Завтра в мене пробний день. | dia
+el historial laboral | - | трудовий шлях | Tiene un historial laboral impecable. | У нього бездоганний трудовий шлях. | h
+
+## disputes | Суперечки і згода | B2 | 4
+dispuesto a negociar | +dispuesta a negociar | готовий до компромісу | Está dispuesto a negociar. | Він готовий домовлятися. | ue
+el motivo de disputa | - | предмет суперечки | El dinero fue el motivo de disputa. | Предметом суперечки були гроші. | v
+resolver el conflicto | - | залагодити конфлікт | Queremos resolver el conflicto. | Ми хочемо залагодити конфлікт. | v
+la diferencia de opinión | - | розбіжність думок | Es solo una diferencia de opinión. | Це лише розбіжність думок. | acc
+rencoroso | +rencorosa | злопам'ятний | No soy rencoroso. | Я не злопам'ятний. | r_ini
+el mediador | - | посередник | Necesitamos un mediador. | Нам потрібен посередник. | -
+ponerse en el lugar de | - | поставити себе на місце | Intenta ponerte en el lugar de ella. | Спробуй поставити себе на її місце. | refl
+
+## linkers4 | Зв'язки в тексті 4 | B2 | 4
+sobre todo porque | - | тим паче що | Me voy, sobre todo porque es tarde. | Я йду, тим паче що вже пізно. | porque
+aun así | - | проте, усе одно | Estaba enfermo; aun así, vino. | Він хворів, проте прийшов. | au
+por no hablar de | - | не кажучи вже про | Es caro, por no hablar de la gasolina. | Це дорого, не кажучи вже про бензин. | h
+a pesar de | - | незважаючи на | Salimos a pesar de la lluvia. | Ми вийшли, незважаючи на дощ. | s
+mientras que | - | тоді як | Él cocina, mientras que ella lee. | Він готує, тоді як вона читає. | ie
+con tal de que | - | за умови, що | Ven cuando quieras, con tal de que avises. | Приходь, коли хочеш, аби лише попередив. | subj
+en función de | - | залежно від | El precio cambia en función de la fecha. | Ціна змінюється залежно від дати. | cion
+
+## it_testing | Тестування | B2 | 4
+la cobertura de pruebas | - | покриття тестами | La cobertura de pruebas es del ochenta por ciento. | Покриття тестами — вісімдесят відсотків. | ue
+la prueba de regresión | - | регресійний тест | Falta una prueba de regresión. | Бракує регресійного тесту. | s
+el caso de prueba | - | тестовий випадок | Escribe un caso de prueba nuevo. | Напиши новий тестовий випадок. | ue
+fallar | - | не спрацьовувати, провалюватися | La prueba suele fallar de noche. | Тест часто провалюється вночі. | ll
+el objeto simulado | - | мок, імітований об'єкт | Usamos un objeto simulado. | Ми використовуємо мок. | j
+la prueba de carga | - | навантажувальний тест | Hacemos una prueba de carga. | Ми проводимо навантажувальний тест. | ue
+reproducible | - | відтворюваний | El fallo no es reproducible. | Збій не відтворюється. | r_ini
+
+## it_db | Бази даних | B2 | 4
+la consulta compleja | - | складний запит | Es una consulta compleja. | Це складний запит. | j
+la tabla de datos | - | таблиця даних | Crea una tabla de datos nueva. | Створи нову таблицю даних. | b
+la clave primaria | - | первинний ключ | Cada tabla tiene una clave primaria. | Кожна таблиця має первинний ключ. | v
+la clave externa | - | зовнішній ключ | Añade una clave externa. | Додай зовнішній ключ. | x
+revertir la operación | - | відкотити операцію | Hubo que revertir la operación. | Довелося відкотити операцію. | v
+el índice de la tabla | - | індекс таблиці | Falta el índice de la tabla. | Бракує індексу таблиці. | acc
+la migración de datos | - | перенесення даних | La migración de datos empieza hoy. | Перенесення даних починається сьогодні. | cion
+
+## ai_vision | ШІ: зображення і голос | B2 | 4
+el reconocimiento de imágenes | - | розпізнавання зображень | El reconocimiento de imágenes es muy preciso. | Розпізнавання зображень дуже точне. | c_th
+el reconocimiento facial | - | розпізнавання облич | No uso el reconocimiento facial. | Я не користуюся розпізнаванням облич. | stress_l
+el reconocimiento de voz | - | розпізнавання мовлення | El reconocimiento de voz entiende mi acento. | Розпізнавання мовлення розуміє мій акцент. | z
+la voz sintética | - | синтезований голос | La voz sintética suena natural. | Синтезований голос звучить природно. | z
+el pie de foto | - | підпис до фото | Escribe un pie de foto. | Напиши підпис до фото. | ie
+el píxel | - | піксель | Se ve cada píxel. | Видно кожен піксель. | x
+la detección de objetos | - | розпізнавання об'єктів | La detección de objetos funciona de noche. | Розпізнавання об'єктів працює вночі. | cc
+
+## docs_paper | Наукові статті | B2 | 4
+el resumen del artículo | - | анотація статті | Primero leo el resumen del artículo. | Спершу я читаю анотацію статті. | acc
+la revista científica | - | науковий журнал | Lo publicó una revista científica. | Це опублікував науковий журнал. | acc
+la revisión por pares | - | рецензування | El artículo pasó la revisión por pares. | Стаття пройшла рецензування. | v
+la bibliografía | - | список літератури | La bibliografía está al final. | Список літератури наприкінці. | io
+la muestra del estudio | - | вибірка дослідження | La muestra del estudio es pequeña. | Вибірка дослідження мала. | ue
+significativo | +significativa | значущий | El efecto es significativo. | Ефект значущий. | v
+la metodología | - | методологія | La metodología no está clara. | Методологія незрозуміла. | ge
