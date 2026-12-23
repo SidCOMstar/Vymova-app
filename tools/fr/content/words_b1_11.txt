@@ -1,0 +1,145 @@
+# B1 частина 11. Формат як у words_0_a1_1.txt.
+
+## lost_found | Бюро знахідок | B1 | 11
+la récompense | - | винагорода | Il offre une récompense. | Він пропонує винагороду. | an
+la perte | - | втрата | C'est une grosse perte. | Це велика втрата. | e_grave
+l'objet trouvé | m | знайдена річ | Je rends un objet trouvé. | Я повертаю знайдену річ. | j
+signaler | - | повідомляти | Je veux signaler une perte. | Я хочу повідомити про втрату. | gn
+le porte-monnaie | - | гаманець (для монет) | J'ai perdu mon porte-monnaie. | Я загубив гаманець. | e_grave
+rapporter | - | повертати, приносити назад | Merci de rapporter les clés. | Прохання повернути ключі. | er
+le trousseau de clés | - | зв'язка ключів | J'ai trouvé un trousseau de clés. | Я знайшов зв'язку ключів. | au
+
+## swimming | Плавання | B1 | 11
+la piscine couverte | - | критий басейн | La piscine couverte est chauffée. | Критий басейн підігрівається. | c_s
+le slip de bain | - | плавки | J'ai oublié mon slip de bain. | Я забув плавки. | in
+le maillot de bain | - | купальник | Elle a un maillot de bain rouge. | У неї червоний купальник. | ill
+la brasse | - | брас | Je nage la brasse. | Я плаваю брасом. | ss
+plonger | - | пірнати | On ne peut pas plonger ici. | Тут не можна пірнати. | on
+le bonnet de bain | - | шапочка для плавання | Le bonnet de bain est obligatoire. | Шапочка для плавання обов'язкова. | in
+les lunettes de natation | f | окуляри для плавання | Mets tes lunettes de natation. | Одягни окуляри для плавання. | tion
+
+## dentist | Стоматолог | B1 | 11
+la carie | - | карієс | Vous avez une carie. | У вас карієс. | e_muet
+la roulette du dentiste | - | бормашина | Il a peur de la roulette du dentiste. | Він боїться бормашини. | ou
+anesthésier | - | знеболювати | Je vais anesthésier la dent. | Я знеболю зуб. | th
+le détartrage | - | чистка зубів | Je fais un détartrage chaque année. | Я щороку роблю чистку зубів. | j
+la dent de sagesse | - | зуб мудрості | Ma dent de sagesse me fait mal. | У мене болить зуб мудрості. | an
+la couronne | - | коронка | La couronne coûte cher. | Коронка коштує дорого. | ou
+arracher | - | виривати | Il faut arracher cette dent. | Цей зуб треба вирвати. | ch
+
+## mountains | Гори | B1 | 11
+le chalet | - | гірський будиночок | On dort dans un chalet. | Ми ночуємо в гірському будиночку. | ch
+le téléphérique | - | канатна дорога | Le téléphérique monte au sommet. | Канатка піднімається на вершину. | ph
+l'altitude | f | висота над рівнем моря | On est à deux mille mètres d'altitude. | Ми на висоті дві тисячі метрів. | u
+grimper | - | лазити, дертися вгору | Il adore grimper aux arbres. | Він любить лазити по деревах. | in
+le glacier | - | льодовик | Le glacier fond chaque été. | Льодовик тане щоліта. | c_s
+l'alpiniste | m | альпініст | L'alpiniste est arrivé au sommet. | Альпініст дістався вершини. | e_muet
+l'avalanche | f | лавина | Il y a un risque d'avalanche. | Є небезпека лавини. | an
+
+## feedback | Відгук | B1 | 11
+le commentaire négatif | - | негативний відгук | J'ai reçu un commentaire négatif. | Я отримав негативний відгук. | final_pron
+la critique | - | критика | J'accepte la critique. | Я приймаю критику. | qu
+le compliment | - | комплімент, похвала | Merci pour le compliment ! | Дякую за комплімент! | an
+constructif | +constructive | конструктивний | C'est un avis constructif. | Це конструктивний відгук. | on
+l'idée d'amélioration | f | ідея для покращення | Tu as une idée d'amélioration ? | Маєш ідею, як покращити? | tion
+évaluer | - | оцінювати | On va évaluer le travail. | Ми оцінимо роботу. | e_acute
+la piste | - | підказка; доріжка | C'est une bonne piste. | Це добра підказка. | e_muet
+
+## reactions | Реакції | B1 | 11
+étonné | +étonnée | здивований | Je suis étonné de te voir. | Я здивований тебе бачити. | e_acute
+effrayé | +effrayée | наляканий | Le chat est effrayé. | Кіт наляканий. | payer
+déçu | +déçue | розчарований | Je suis un peu déçu. | Я трохи розчарований. | c_ced
+c'est dingue | - | це божевілля, неймовірно | C'est dingue ! | Це просто неймовірно! | in
+quel dommage | - | як шкода | Quel dommage ! | Як шкода! | j
+la vache ! | id=la_vache_excl | нічого собі! (розмовне) | La vache ! C'est cher ! | Нічого собі! Дорого! | ch
+n'importe quoi | - | дурниці | Tu dis n'importe quoi ! | Ти говориш дурниці! | oi
+
+## commute | Дорога на роботу | B1 | 11
+le banlieusard | - | мешканець передмістя | Les banlieusards prennent le train. | Мешканці передмістя їздять потягом. | an
+le pass mensuel | - | місячний проїзний | J'achète un pass mensuel. | Я купую місячний проїзний. | an
+le covoiturage | - | спільні поїздки авто | Je fais du covoiturage. | Я їжджу з попутниками. | oi
+le temps de trajet | - | час у дорозі | Mon temps de trajet est d'une heure. | Я годину в дорозі. | j
+le détour | - | об'їзд, гак | On a fait un détour. | Ми зробили гак. | ou
+changer de ligne | - | пересідати на іншу лінію | Il faut changer de ligne ici. | Тут треба пересісти на іншу лінію. | gn
+l'heure de pointe | f | година пік | Évite l'heure de pointe. | Уникай години пік. | oin
+
+## night_out | Вечір у місті | B1 | 11
+le bar | - | бар | On se retrouve au bar. | Зустрінемося в барі. | final_pron
+la boîte de nuit | - | нічний клуб | On va en boîte de nuit samedi. | У суботу ми йдемо в нічний клуб. | oi
+le videur | - | охоронець на вході | Le videur ne nous laisse pas entrer. | Охоронець нас не пускає. | oeu
+le cocktail | - | коктейль | Ce cocktail est très bon. | Цей коктейль дуже смачний. | -
+prendre un verre | - | випити по келиху | On va prendre un verre ? | Ходімо вип'ємо по келиху? | e_grave
+la vie nocturne | - | нічне життя | La vie nocturne est animée ici. | Тут жваве нічне життя. | u
+la piste de danse | - | танцпол | La piste de danse est pleine. | Танцпол повний. | an
+
+## budget | Бюджет | B1 | 11
+le budget | - | бюджет | Notre budget est petit. | Наш бюджет малий. | j
+le revenu | - | дохід | Son revenu a augmenté. | Його дохід зріс. | u
+le carnet de comptes | - | книга витрат | Je note tout dans un carnet de comptes. | Я записую все в книгу витрат. | e_grave
+les économies | f | заощадження | J'ai quelques économies. | У мене є трохи заощаджень. | e_acute
+économe | - | ощадливий | Elle est très économe. | Вона дуже ощадлива. | e_acute
+gaspiller | - | марнувати | Il ne faut pas gaspiller l'eau. | Не треба марнувати воду. | ill
+le devis | - | кошторис | Demandez un devis gratuit. | Попросіть безкоштовний кошторис. | final
+
+## shopping_mall | Торговий центр | B1 | 11
+l'escalator | m | ескалатор | L'escalator est en panne. | Ескалатор не працює. | final_pron
+le niveau moins un | - | поверх мінус один | Le parking est au niveau moins un. | Паркінг на поверсі мінус один. | oin
+le parking souterrain | - | підземний паркінг | Le parking souterrain est payant. | Підземний паркінг платний. | in
+la boutique | - | крамниця, бутик | Cette boutique est chère. | Ця крамниця дорога. | qu
+le grand magasin | - | універмаг | On va dans un grand magasin. | Ми йдемо в універмаг. | in
+faire du lèche-vitrines | - | розглядати вітрини | J'aime faire du lèche-vitrines. | Я люблю розглядати вітрини. | ch
+le commerce | - | магазин; торгівля | Il y a peu de commerces ici. | Тут мало магазинів. | e_grave
+
+## hospital | Лікарня | B1 | 11
+le service des urgences | - | приймальне відділення | Le service des urgences est ouvert la nuit. | Приймальне відділення працює вночі. | an
+le patient | id=le_patient | пацієнт | Le patient va mieux. | Пацієнтові краще. | an
+l'infirmière | f | медсестра | L'infirmière est très gentille. | Медсестра дуже мила. | e_grave
+l'aide-soignant | m | санітар, доглядальник | L'aide-soignant apporte le repas. | Санітар приносить їжу. | gn
+les heures de visite | f | години відвідування | Quelles sont les heures de visite ? | Які години відвідування? | s_z
+passer une radio | - | робити рентген | Vous devez passer une radio. | Вам треба зробити рентген. | ss
+la chirurgie | - | хірургія | Il travaille en chirurgie. | Він працює в хірургії. | j
+
+## laundry | Прання | B1 | 11
+le sèche-linge | - | сушильна машина | Le sèche-linge fait du bruit. | Сушарка шумить. | in
+la lessive liquide | - | рідкий засіб для прання | J'achète de la lessive liquide. | Я купую рідкий засіб для прання. | qu
+la corde à linge | - | мотузка для білизни | La corde à linge est dehors. | Мотузка для білизни надворі. | in
+l'adoucissant | m | ополіскувач | Je mets peu d'adoucissant. | Я додаю мало ополіскувача. | ss
+la tache | id=la_tache | пляма | Il y a une tache sur ta chemise. | У тебе на сорочці пляма. | ch
+étendre le linge | - | розвішувати білизну | Tu peux étendre le linge ? | Можеш розвісити білизну? | an
+le panier à linge | - | кошик для білизни | Le panier à linge est plein. | Кошик для білизни повний. | er
+
+## it_keyboard | IT: клавіатура | B1 | 11
+la barre d'espace | - | пробіл | Appuie sur la barre d'espace. | Натисни пробіл. | r
+la touche | id=touche_clavier | клавіша | Quelle touche faut-il presser ? | Яку клавішу натиснути? | ch
+le raccourci clavier | - | комбінація клавіш | C'est un raccourci clavier utile. | Це корисна комбінація клавіш. | c_s
+le pavé tactile | - | тачпад | Le pavé tactile ne répond pas. | Тачпад не реагує. | e_acute
+la touche Maj | - | клавіша Shift | Garde la touche Maj enfoncée. | Утримуй клавішу Shift. | j
+la majuscule | - | велика літера | Commence par une majuscule. | Почни з великої літери. | j
+la minuscule | - | мала літера | Écris tout en minuscules. | Пиши все малими літерами. | u
+
+## it_ticket | IT: заявки | B1 | 11
+la demande d'aide | - | запит до підтримки | J'ai envoyé une demande d'aide. | Я надіслав запит до підтримки. | an
+le statut | - | статус | Quel est le statut de ma demande ? | Який статус мого запиту? | u
+terminé | +terminée | завершено | Le travail est terminé. | Роботу завершено. | e_acute
+transmettre | - | передавати | Je vais transmettre votre message. | Я передам ваше повідомлення. | an
+en cours | - | в процесі | La réparation est en cours. | Ремонт триває. | ou
+le responsable | - | відповідальний | Qui est le responsable ? | Хто відповідальний? | on
+le suivi | - | відстеження, супровід | Le suivi est automatique. | Відстеження автоматичне. | ui
+
+## ai_privacy | ШІ і приватність | B1 | 11
+personnel | +personnelle | особистий | C'est mon avis personnel. | Це моя особиста думка. | final_pron
+anonyme | - | анонімний | Le message est anonyme. | Повідомлення анонімне. | -
+le consentement | - | згода | Il faut votre consentement. | Потрібна ваша згода. | an
+confidentiel | +confidentielle | конфіденційний | Ce document est confidentiel. | Цей документ конфіденційний. | an
+sensible | - | чутливий | Ce sont des données sensibles. | Це чутливі дані. | an
+la fuite de données | - | витік даних | Il y a eu une fuite de données. | Стався витік даних. | ui
+la vie privée | - | приватне життя | Respectez ma vie privée. | Поважайте моє приватне життя. | e_acute
+
+## docs_config | Документація: налаштування | B1 | 11
+configurer | - | налаштовувати | Il faut configurer le serveur. | Треба налаштувати сервер. | on
+le réglage | - | налаштування | Change ce réglage. | Зміни це налаштування. | j
+la valeur par défaut | - | значення за замовчуванням | La valeur par défaut est dix. | Значення за замовчуванням — десять. | oeu
+le fichier de configuration | - | файл налаштувань | Ouvre le fichier de configuration. | Відкрий файл налаштувань. | tion
+écraser | - | перезаписувати; розчавлювати | Tu vas écraser l'ancien fichier. | Ти перезапишеш старий файл. | s_z
+activer | - | вмикати | Il faut activer cette option. | Треба ввімкнути цю опцію. | er
+désactiver | - | вимикати | Tu peux désactiver le son. | Можеш вимкнути звук. | s_z

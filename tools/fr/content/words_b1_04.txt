@@ -1,0 +1,145 @@
+# B1 частина 4. Формат як у words_0_a1_1.txt.
+
+## crime | Злочин | B1 | 4
+le voleur | - | злодій | Le voleur s'est enfui. | Злодій утік. | oeu
+le vol à main armée | - | збройне пограбування | Il y a eu un vol à main armée. | Сталося збройне пограбування. | in
+cambrioler | - | грабувати (житло) | On a essayé de cambrioler la maison. | Дім намагалися пограбувати. | an
+la prison | - | в'язниця | Il est en prison depuis deux ans. | Він у в'язниці вже два роки. | s_z
+le suspect | - | підозрюваний | Le suspect ne dit rien. | Підозрюваний мовчить. | final
+le pickpocket | - | кишеньковий злодій | Attention aux pickpockets ! | Стережіться кишенькових злодіїв! | -
+le témoin | - | свідок | Le témoin a tout vu. | Свідок усе бачив. | oin
+
+## wedding | Весілля | B1 | 4
+la cérémonie | - | церемонія | La cérémonie commence à midi. | Церемонія починається опівдні. | c_s
+la mariée | - | наречена (на весіллі) | La mariée est magnifique. | Наречена чудова. | e_acute
+le témoin de mariage | - | свідок на весіллі | Mon frère est mon témoin de mariage. | Мій брат — мій свідок на весіллі. | j
+fiancé | +fiancée | заручений | Ils sont fiancés depuis un an. | Вони заручені вже рік. | an
+la demande en mariage | - | пропозиція руки | Sa demande en mariage était romantique. | Його пропозиція була романтичною. | an
+la lune de miel | - | медовий місяць | Ils sont en lune de miel. | У них медовий місяць. | u
+le discours | - | промова | Son discours était très drôle. | Його промова була дуже смішна. | ou
+
+## garden | Сад і город | B1 | 4
+la graine | - | насінина | Cette graine va devenir une fleur. | Ця насінина стане квіткою. | e_grave
+la terre | - | земля | La terre est trop sèche. | Земля надто суха. | e_grave
+la mauvaise herbe | - | бур'ян | J'arrache la mauvaise herbe. | Я вириваю бур'ян. | h
+la serre | id=serre_jardin | теплиця | Les tomates poussent dans la serre. | Помідори ростуть у теплиці. | e_grave
+la pelouse | - | газон | Le chat dort sur la pelouse. | Кіт спить на газоні. | ou
+le compost | - | компост | On jette les épluchures au compost. | Лушпиння ми кидаємо в компост. | on
+arroser | - | поливати | Il faut arroser les plantes. | Треба полити рослини. | s_z
+
+## appointments | Запис на прийом | B1 | 4
+déplacer | - | переносити, пересувати | Je voudrais déplacer mon rendez-vous. | Я хотів би перенести свій запис. | c_s
+le rappel | - | нагадування | J'ai mis un rappel. | Я поставив нагадування. | final_pron
+complet | +complète | повний, без вільних місць | L'hôtel est complet. | Готель повний. | on
+la liste d'attente | - | список очікування | Vous êtes sur la liste d'attente. | Ви в списку очікування. | an
+les heures d'ouverture | f | години роботи | Quelles sont les heures d'ouverture ? | Які години роботи? | oeu
+urgent | +urgente | терміновий | C'est très urgent. | Це дуже терміново. | an
+le bilan de santé | - | профілактичний огляд | Je fais un bilan de santé chaque année. | Я щороку проходжу огляд. | an
+
+## talk2 | Як ми говоримо | B1 | 4
+chuchoter | - | шепотіти | Il faut chuchoter ici. | Тут треба шепотіти. | ch
+hurler | - | горлати | Arrête de hurler ! | Годі горлати! | h_asp
+interrompre | - | перебивати | Désolé de t'interrompre. | Вибач, що перебиваю. | on
+le geste | - | жест | Ce geste est impoli. | Цей жест неввічливий. | j
+bavarder | - | балакати | Elles aiment bavarder au café. | Вони люблять балакати в кафе. | er
+le bavardage | - | балаканина | Assez de bavardage ! | Годі балаканини! | j
+marmonner | - | бурмотіти | Il ne fait que marmonner. | Він тільки бурмоче. | er
+
+## charity | Добрі справи | B1 | 4
+bénévole | - | волонтерський; волонтер | Je suis bénévole le week-end. | На вихідних я волонтер. | e_acute
+l'association | f | громадська організація | Cette association aide les enfants. | Ця організація допомагає дітям. | tion
+faire un don | - | робити пожертву | Vous pouvez faire un don en ligne. | Можете зробити пожертву онлайн. | on
+la collecte | - | збір | La collecte commence demain. | Збір починається завтра. | e_muet
+sans-abri | - | безпритульний | Il aide les sans-abri. | Він допомагає безпритульним. | an
+les personnes âgées | f | літні люди | Elle visite les personnes âgées. | Вона провідує літніх людей. | j
+la solidarité | - | солідарність | Merci pour votre solidarité. | Дякуємо за вашу солідарність. | e_acute
+
+## disasters | Стихійні лиха | B1 | 4
+le feu de forêt | - | лісова пожежа | Le feu de forêt avance vite. | Лісова пожежа швидко наближається. | eu
+évacuer | - | евакуювати | Il faut évacuer le village. | Треба евакуювати село. | e_acute
+les dégâts | m | збитки, руйнування | Les dégâts sont énormes. | Збитки величезні. | final
+le sauvetage | - | порятунок | Le sauvetage a duré toute la nuit. | Порятунок тривав усю ніч. | au
+l'ouragan | m | ураган | L'ouragan arrive ce soir. | Ураган прийде сьогодні ввечері. | an
+le volcan | - | вулкан | Ce volcan est encore actif. | Цей вулкан ще активний. | an
+survivre | - | вижити | Ils ont réussi à survivre. | Їм удалося вижити. | u
+
+## sleep | Сон | B1 | 4
+le rêve | - | сон, мрія | J'ai fait un rêve étrange. | Мені наснився дивний сон. | e_grave
+le cauchemar | - | жахіття | C'était un vrai cauchemar. | Це було справжнє жахіття. | au
+l'insomnie | f | безсоння | Elle souffre d'insomnie. | Вона страждає на безсоння. | in
+la sieste | - | денний сон | Je fais la sieste après le repas. | Після їжі я дрімаю. | e_muet
+bâiller | - | позіхати | Arrête de bâiller ! | Годі позіхати! | ill
+ronfler | - | хропіти | Mon mari n'arrête pas de ronfler. | Мій чоловік постійно хропе. | on
+faire la grasse matinée | - | довго спати вранці | Dimanche, je vais faire la grasse matinée. | У неділю я довго спатиму. | e_acute
+
+## phrasal4 | Корисні дієслова 4 | B1 | 4
+tomber sur | - | натрапити на | Je vais encore tomber sur lui. | Я знову на нього натраплю. | on
+rechercher | - | розшукувати | La police va rechercher l'homme. | Поліція розшукуватиме чоловіка. | ch
+surmonter | - | подолати | Il faut surmonter sa peur. | Треба подолати свій страх. | on
+s'effondrer | - | завалитися | Le pont a failli s'effondrer. | Міст мало не завалився. | on
+apparaître | - | з'являтися | Une image va apparaître. | З'явиться зображення. | e_grave
+se disputer | - | сваритися | Ils passent leur temps à se disputer. | Вони весь час сваряться. | u
+sembler | - | здаватися | Cela peut sembler facile. | Це може здаватися легким. | an
+
+## sequence | Послідовність подій | B1 | 4
+d'abord | - | спочатку | D'abord, lave-toi les mains. | Спочатку помий руки. | final
+soudain | - | раптом | Soudain, la lumière s'est éteinte. | Раптом світло згасло. | in
+ensuite | - | потім, далі | Ensuite, tourne à gauche. | Потім поверни ліворуч. | ui
+finalement | - | зрештою | Finalement, on est restés à la maison. | Зрештою ми лишилися вдома. | an
+à la fin | - | наприкінці | À la fin, ils se marient. | Наприкінці вони одружуються. | in
+après avoir | - | після того як (зробив) | Après avoir mangé, je dors. | Після того як поїм, я сплю. | oi
+avant de | - | перш ніж | Réfléchis avant de parler. | Подумай, перш ніж говорити. | an
+
+## music | Музика | B1 | 4
+le groupe | - | гурт, група | Mon groupe joue du rock. | Мій гурт грає рок. | ou
+les paroles | f | слова пісні | Je connais toutes les paroles. | Я знаю всі слова пісні. | e_muet
+le rythme | - | ритм | J'adore ce rythme. | Обожнюю цей ритм. | th
+l'instrument | m | інструмент | Tu joues d'un instrument ? | Ти граєш на якомусь інструменті? | in
+la chorale | - | хор | Elle chante dans une chorale. | Вона співає в хорі. | -
+le violoncelle | - | віолончель | Il apprend le violoncelle. | Він вчиться грати на віолончелі. | c_s
+la playlist | - | плейлист | Partage ta playlist avec moi. | Поділися зі мною плейлистом. | -
+
+## workday | Робочий графік | B1 | 4
+l'équipe de nuit | f | нічна зміна | Il travaille dans l'équipe de nuit. | Він працює в нічній зміні. | ui
+les heures supplémentaires | f | понаднормові години | Je fais souvent des heures supplémentaires. | Я часто працюю понаднормово. | oeu
+le jour de repos | - | вихідний день | Mon jour de repos est le lundi. | Мій вихідний — понеділок. | j
+l'arrêt maladie | m | лікарняний | Elle est en arrêt maladie. | Вона на лікарняному. | e_grave
+les congés payés | m | оплачувана відпустка | J'ai cinq semaines de congés payés. | У мене п'ять тижнів оплачуваної відпустки. | on
+la fiche de paie | - | розрахунковий лист | Garde ta fiche de paie. | Збережи свій розрахунковий лист. | e_grave
+la salle de réunion | - | переговорна | La salle de réunion est libre. | Переговорна вільна. | on
+
+## it_git | Git і версії коду | B1 | 4
+la gestion de versions | - | контроль версій | Git sert à la gestion de versions. | Git потрібен для контролю версій. | on
+la demande de fusion | - | запит на злиття | J'ai ouvert une demande de fusion. | Я відкрив запит на злиття. | on
+le message de commit | - | опис коміту | Écris un bon message de commit. | Напиши хороший опис коміту. | ss
+la différence | - | відмінність | Je ne vois pas la différence. | Я не бачу різниці. | an
+revenir en arrière | - | повертатися назад | On peut toujours revenir en arrière. | Завжди можна повернутися назад. | e_grave
+la modification | - | зміна | Cette modification est petite. | Ця зміна невелика. | tion
+le conflit | - | конфлікт | Il y a un conflit dans ce fichier. | У цьому файлі конфлікт. | on
+
+## it_mobile | Мобільний застосунок | B1 | 4
+synchroniser | - | синхронізувати | Je dois synchroniser mon téléphone. | Мені треба синхронізувати телефон. | in
+la boutique d'applications | - | магазин застосунків | Il est dans la boutique d'applications. | Він є в магазині застосунків. | ou
+la taille de l'écran | - | розмір екрана | La taille de l'écran varie. | Розмір екрана буває різний. | ill
+le mode avion | - | режим польоту | Active le mode avion. | Увімкни режим польоту. | on
+le widget | - | віджет | Ce widget montre la météo. | Цей віджет показує погоду. | -
+balayer | - | змахувати; підмітати | Il faut balayer vers la gauche. | Треба змахнути ліворуч. | payer
+vibrer | - | вібрувати | Mon portable n'arrête pas de vibrer. | Мій мобільний весь час вібрує. | er
+
+## ai_prompt | Як писати запит ШІ | B1 | 4
+le rôle | - | роль | Donne un rôle au modèle. | Дай моделі роль. | r
+étape par étape | - | крок за кроком | Explique-moi étape par étape. | Поясни мені крок за кроком. | e_acute
+la liste à puces | - | маркований список | Réponds avec une liste à puces. | Дай відповідь маркованим списком. | u
+la limite de mots | - | ліміт слів | La limite de mots est de cent. | Ліміт — сто слів. | e_muet
+formuler | - | формулювати | Tu peux mieux formuler ta question. | Можеш краще сформулювати запитання. | er
+affiner | - | уточнювати, вдосконалювати | On va affiner la requête. | Ми уточнимо запит. | er
+répéter | - | повторювати | Pouvez-vous répéter ? | Можете повторити? | e_acute
+
+## docs_setup | Документація: встановлення | B1 | 4
+le démarrage rapide | - | швидкий старт | Lis la page de démarrage rapide. | Прочитай сторінку швидкого старту. | j
+le fichier README | - | файл README | Tout est dans le fichier README. | Усе у файлі README. | -
+la mise en place | - | налаштування, запуск | La mise en place prend cinq minutes. | Запуск займає п'ять хвилин. | an
+la configuration | - | конфігурація | La configuration est dans ce fichier. | Конфігурація в цьому файлі. | tion
+la ligne de commande | - | командний рядок | J'utilise la ligne de commande. | Я користуюся командним рядком. | gn
+le chemin d'accès | - | шлях (до файлу) | Le chemin d'accès est faux. | Шлях до файлу неправильний. | in
+le dépannage | - | усунення несправностей | Lis la page de dépannage. | Прочитай сторінку усунення несправностей. | j

@@ -1,0 +1,145 @@
+# B1 частина 8. Формат як у words_0_a1_1.txt.
+
+## at_border | На кордоні | B1 | 8
+le poste-frontière | - | пункт пропуску | Le poste-frontière est fermé. | Пункт пропуску зачинено. | e_grave
+le contrôle des passeports | - | паспортний контроль | On attend au contrôle des passeports. | Ми чекаємо на паспортному контролі. | on
+la pièce d'identité | - | посвідчення особи | Montrez une pièce d'identité. | Покажіть посвідчення особи. | an
+le visa | - | віза | Mon visa finit en août. | Моя віза закінчується в серпні. | s_z
+fouiller | - | обшукувати | Ils vont fouiller la voiture. | Вони обшукають машину. | ill
+la sortie du territoire | - | виїзд із країни | La sortie du territoire est notée. | Виїзд із країни фіксують. | oi
+l'entrée dans le pays | f | в'їзд у країну | L'entrée dans le pays est libre. | В'їзд у країну вільний. | pays
+
+## stress2 | Стрес 2 | B1 | 8
+la pression | - | тиск | Il y a trop de pression au travail. | На роботі забагато тиску. | on
+débordé | +débordée | перевантажений | Je suis débordé cette semaine. | Цього тижня я завалений роботою. | e_acute
+épuisé | +épuisée | виснажений | Elle est complètement épuisée. | Вона повністю виснажена. | ui
+la détente | - | розслаблення, відпочинок | J'ai besoin de détente. | Мені потрібен відпочинок. | an
+le burn-out | - | вигорання | Il a fait un burn-out. | У нього було вигорання. | -
+le stress | - | стрес | Le stress est mauvais pour le cœur. | Стрес шкодить серцю. | ss
+décompresser | - | відпочивати, скидати напругу | J'ai besoin de décompresser. | Мені треба перепочити. | ss
+
+## advice | Порада | B1 | 8
+le conseil d'ami | - | дружня порада | C'est un conseil d'ami. | Це дружня порада. | on
+recommander | - | рекомендувати | Je peux recommander ce livre. | Можу порекомендувати цю книжку. | an
+la suggestion | - | пропозиція | Tu as une suggestion ? | Маєш якусь пропозицію? | j
+la consultation | - | консультація | La consultation est gratuite. | Консультація безкоштовна. | tion
+il vaut mieux | - | краще (зробити) | Il vaut mieux attendre. | Краще почекати. | eu
+la recommandation | - | рекомендація | Merci pour ta recommandation. | Дякую за рекомендацію. | tion
+déconseiller | - | відраджувати | Je dois te déconseiller cet hôtel. | Мушу відрадити тебе від цього готелю. | ill
+
+## phrasal8 | Корисні дієслова 8 | B1 | 8
+s'en aller | - | іти геть | Il veut s'en aller. | Він хоче піти. | an
+démarrer | - | рушати, заводитися | La voiture ne veut pas démarrer. | Машина не хоче заводитися. | er
+quitter | - | залишати, покидати | Je dois quitter Paris. | Я мушу покинути Париж. | qu
+accompagner | - | супроводжувати | Tu peux m'accompagner ? | Можеш піти зі мною? | gn
+suivre | - | іти слідом, стежити | Il faut suivre la rue. | Треба йти вздовж вулиці. | ui
+faire tomber | - | упустити, повалити | Attention à ne pas faire tomber le vase. | Обережно, не впусти вазу. | on
+refermer | - | зачиняти знову | Pense à refermer la porte. | Не забудь зачинити двері. | e_grave
+
+## decorating | Ремонт і декор | B1 | 8
+le papier peint | - | шпалери | Le papier peint est vieux. | Шпалери старі. | in
+peindre | - | фарбувати, малювати | On va peindre le mur en blanc. | Ми пофарбуємо стіну в білий. | in
+le pinceau | - | пензель | Il me faut un gros pinceau. | Мені потрібен великий пензель. | au
+le rouleau | - | валик; рулон | Prends le rouleau pour le plafond. | Візьми валик для стелі. | au
+le pot de peinture | - | банка фарби | Il reste un pot de peinture. | Лишилася банка фарби. | final
+percer | - | свердлити | Je dois percer un trou. | Мені треба просвердлити дірку. | c_s
+rénover | - | ремонтувати | Ils veulent rénover la cuisine. | Вони хочуть відремонтувати кухню. | e_acute
+
+## teamwork | Командна робота | B1 | 8
+l'esprit d'équipe | m | командний дух | Elle a l'esprit d'équipe. | У неї є командний дух. | final
+le collaborateur | - | співробітник | C'est mon collaborateur le plus proche. | Це мій найближчий співробітник. | oeu
+l'accord | m | домовленість, згода | Nous avons trouvé un accord. | Ми дійшли згоди. | final
+la responsabilité | - | відповідальність | C'est une grande responsabilité. | Це велика відповідальність. | on
+répartir | - | розподіляти | Il faut répartir les tâches. | Треба розподілити завдання. | e_acute
+en commun | - | спільно | On travaille en commun. | Ми працюємо спільно. | in
+coordonner | - | узгоджувати, координувати | Qui va coordonner le projet ? | Хто координуватиме проєкт? | er
+
+## formal_mail | Офіційний лист | B1 | 8
+Madame, Monsieur | - | Шановні пані та панове | Madame, Monsieur, je vous écris au sujet du poste. | Шановні пані та панове, пишу вам щодо посади. | eu
+cordialement | - | з повагою | Cordialement, Marie Dupont. | З повагою, Марі Дюпон. | an
+en annexe | - | у додатку | Vous trouverez le contrat en annexe. | Договір знайдете в додатку. | an
+au sujet de | - | щодо | J'écris au sujet de votre annonce. | Пишу щодо вашого оголошення. | j
+la formule de politesse | - | формула ввічливості | N'oublie pas la formule de politesse. | Не забудь формулу ввічливості. | ss
+ci-joint | - | додано, у вкладенні | Vous trouverez ci-joint mon CV. | У вкладенні моє резюме. | oin
+le destinataire | - | одержувач | Le destinataire est absent. | Одержувача немає. | e_grave
+
+## bike | Велосипед | B1 | 8
+la piste cyclable | - | велодоріжка | Prends la piste cyclable. | Їдь велодоріжкою. | c_s
+le casque de vélo | - | велошолом | Mets ton casque de vélo. | Одягни велошолом. | qu
+la selle | - | сідло | La selle est trop haute. | Сідло зависоке. | e_grave
+la pédale | - | педаль | Une pédale est cassée. | Одна педаль зламана. | e_acute
+la pompe | - | насос | Tu as une pompe ? | Маєш насос? | on
+l'antivol | m | велозамок | N'oublie pas l'antivol. | Не забудь велозамок. | final_pron
+le guidon | - | кермо (велосипеда) | Tiens bien le guidon. | Тримай міцно кермо. | on
+
+## returns | Повернення товару | B1 | 8
+le ticket de caisse | - | касовий чек | Vous avez le ticket de caisse ? | У вас є касовий чек? | ss
+le renvoi | - | повернення, відправлення назад | Le renvoi est gratuit. | Повернення безкоштовне. | oi
+le remboursement intégral | - | повне повернення коштів | J'ai eu un remboursement intégral. | Мені повернули всю суму. | an
+abîmé | +abîmée | пошкоджений | Le paquet est abîmé. | Пакунок пошкоджений. | e_acute
+le délai de retour | - | термін повернення | Le délai de retour est de quatorze jours. | Термін повернення — чотирнадцять днів. | e_acute
+rembourser | - | повертати гроші | Ils vont me rembourser. | Вони повернуть мені гроші. | an
+se plaindre au vendeur | - | поскаржитися продавцю | Je vais me plaindre au vendeur. | Я поскаржуся продавцю. | in
+
+## community | Громада | B1 | 8
+le citoyen | - | громадянин | Chaque citoyen peut voter. | Кожен громадянин може голосувати. | in
+le membre | - | член, учасник | Je suis membre du club. | Я член клубу. | an
+le don | - | пожертва; дар | Merci pour votre don. | Дякуємо за вашу пожертву. | on
+la communauté | - | громада, спільнота | La communauté est très active. | Спільнота дуже активна. | au
+le lieu de rencontre | - | місце зустрічі | Ce café est notre lieu de rencontre. | Це кафе — наше місце зустрічі. | an
+la voisine | - | сусідка | Ma voisine garde mon chat. | Моя сусідка доглядає мого кота. | s_z
+s'entraider | - | допомагати одне одному | Il faut s'entraider. | Треба допомагати одне одному. | an
+
+## recipes | Рецепти | B1 | 8
+la pincée | - | дрібка | Ajoute une pincée de sel. | Додай дрібку солі. | in
+la cuillère à soupe | - | столова ложка | Il faut une cuillère à soupe d'huile. | Потрібна столова ложка олії. | cuillere
+la cuillère à café | - | чайна ложка | Mets une cuillère à café de sucre. | Поклади чайну ложку цукру. | cuillere
+ajouter | - | додавати | Tu peux ajouter du lait. | Можеш додати молока. | j
+assaisonner | - | приправляти | Il faut assaisonner la salade. | Треба приправити салат. | e_grave
+la pâte | - | тісто | La pâte doit reposer une heure. | Тісто має постояти годину. | e_muet
+battre les œufs | - | збити яйця | Il faut battre les œufs. | Треба збити яйця. | oeuf
+
+## skills | Навички | B1 | 8
+le point fort | - | сильна сторона | La patience est mon point fort. | Терпіння — моя сильна сторона. | oin
+le point faible | - | слабка сторона | Les maths sont mon point faible. | Математика — моє слабке місце. | oin
+l'expérience | f | досвід | J'ai dix ans d'expérience. | У мене десять років досвіду. | an
+doué | +douée | обдарований | Elle est douée pour les langues. | Вона здібна до мов. | ou
+maîtriser | - | володіти, опанувати | Je veux maîtriser le français. | Я хочу опанувати французьку. | e_grave
+habile | - | вправний, спритний | Il est habile de ses mains. | У нього вправні руки. | h
+le talent | - | талант | Tu as du talent. | Ти маєш талант. | an
+
+## it_install | IT: встановлення | B1 | 8
+le programme d'installation | - | програма встановлення | Lance le programme d'installation. | Запусти програму встановлення. | tion
+l'installation | f | встановлення | L'installation est terminée. | Встановлення завершено. | tion
+la mise à niveau | - | оновлення, апгрейд | La mise à niveau est gratuite. | Оновлення безкоштовне. | au
+le redémarrage | - | перезапуск | Un redémarrage est nécessaire. | Потрібен перезапуск. | e_caduc
+la clé de licence | - | ліцензійний ключ | Entrez la clé de licence. | Введіть ліцензійний ключ. | an
+le fichier d'installation | - | файл встановлення | Télécharge le fichier d'installation. | Завантаж файл встановлення. | tion
+compatible | - | сумісний | Mon téléphone n'est pas compatible. | Мій телефон несумісний. | on
+
+## it_os | IT: операційна система | B1 | 8
+le système d'exploitation | - | операційна система | Quel est ton système d'exploitation ? | Яка в тебе операційна система? | oi
+l'interface graphique | f | графічний інтерфейс | L'interface graphique est belle. | Графічний інтерфейс гарний. | ph
+la mémoire vive | - | оперативна пам'ять | Il me faut plus de mémoire vive. | Мені потрібно більше оперативної пам'яті. | oi
+le processus | - | процес | Ce processus utilise trop de mémoire. | Цей процес забирає забагато пам'яті. | final_pron
+le panneau de configuration | - | панель керування | Ouvre le panneau de configuration. | Відкрий панель керування. | au
+la barre des tâches | - | панель завдань | L'icône est dans la barre des tâches. | Значок на панелі завдань. | ch
+le pilote d'imprimante | - | драйвер принтера | Installe le pilote d'imprimante. | Встанови драйвер принтера. | in
+
+## ai_translate | ШІ: переклад | B1 | 8
+la traduction automatique | - | машинний переклад | La traduction automatique fait des erreurs. | Машинний переклад робить помилки. | tion
+le traducteur | - | перекладач | Elle est mariée avec un traducteur. | Вона одружена з перекладачем. | oeu
+la langue source | - | мова оригіналу | La langue source est l'ukrainien. | Мова оригіналу — українська. | ou
+la langue cible | - | мова перекладу | Choisis la langue cible. | Вибери мову перекладу. | c_s
+mot à mot | - | дослівно | Ne traduis pas mot à mot. | Не перекладай дослівно. | final
+la signification | - | значення | Quelle est la signification de ce mot ? | Яке значення цього слова? | gn
+la tournure | - | мовний зворот | Cette tournure est rare. | Цей зворот рідкісний. | ou
+
+## docs_readme | Документація: README | B1 | 8
+l'introduction | f | вступ | Lis d'abord l'introduction. | Спершу прочитай вступ. | tion
+l'aperçu | m | огляд | Voici un aperçu du projet. | Ось огляд проєкту. | c_ced
+la description | - | опис | La description est trop courte. | Опис закороткий. | tion
+la dépendance | - | залежність | Il manque une dépendance. | Бракує залежності. | an
+contribuer | - | робити внесок | Tout le monde peut contribuer. | Долучитися може кожен. | u
+la licence | - | ліцензія | La licence est libre. | Ліцензія вільна. | an
+l'utilisation | f | використання | L'utilisation est très simple. | Використання дуже просте. | tion
