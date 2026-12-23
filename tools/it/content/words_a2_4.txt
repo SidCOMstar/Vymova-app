@@ -1,0 +1,145 @@
+# A2 частина 4. Формат як у words_0_a1_1.txt.
+
+## restaurant2 | Ресторан | A2 | 4
+prenotazione | la prenotazione | le prenotazioni | бронювання | Ho una prenotazione per due. | У мене бронювання на двох. | z
+antipasto | l'antipasto | gli antipasti | закуска | Come antipasto prendo le olive. | На закуску я візьму оливки. | -
+primo_piatto | il primo piatto | i primi piatti | перша страва (паста, рис) | Il primo piatto è una pasta al sugo. | Перша страва — паста із соусом. | r
+contorno | il contorno | i contorni | гарнір | Come contorno vorrei le patate. | На гарнір я хотів би картоплю. | r
+vegetariano | vegetariano | - | вегетаріанський | Il leone non è vegetariano. | Лев не вегетаріанець. | gi
+da_portare_via | da portare via | - | із собою (про їжу) | Un caffè da portare via. | Кава із собою. | r
+coperto | il coperto | i coperti | плата за сервірування | Il coperto costa due euro. | Плата за сервірування — два євро. | r
+
+## mail | Пошта | A2 | 4
+lettera | la lettera | le lettere | лист, буква | Ho ricevuto una lettera d'amore. | Я отримав любовного листа. | stress3
+busta | la busta | le buste | конверт, пакет | Apri la busta! | Відкрий конверт! | -
+francobollo | il francobollo | i francobolli | поштова марка | Un francobollo per l'Ucraina, per favore. | Марку до України, будь ласка. | doppie
+cartolina | la cartolina | le cartoline | листівка | Mando una cartolina da Venezia. | Я надсилаю листівку з Венеції. | r
+cassetta_postale | la cassetta postale | le cassette postali | поштова скринька | Nella cassetta postale c'è un gatto. | У поштовій скриньці кіт. | doppie
+pacco | il pacco | i pacchi | посилка | Il pacco è arrivato ieri. | Посилка прийшла вчора. | doppie
+mittente | il mittente | i mittenti | відправник | Non conosco il mittente. | Я не знаю відправника. | doppie
+
+## weekend2 | Відпочинок на природі | A2 | 4
+picnic | il picnic | i picnic | пікнік | Facciamo un picnic al lago. | Влаштуймо пікнік біля озера. | -
+grigliata | la grigliata | le grigliate | барбекю | Domenica c'è una grigliata. | У неділю барбекю. | gli
+tenda | la tenda | le tende | намет, штора | Dormiamo in tenda. | Ми спимо в наметі. | -
+sentiero | il sentiero | i sentieri | стежка | Il sentiero porta al lago. | Стежка веде до озера. | r
+pescare | pescare | - | рибалити | Mio nonno va a pescare. | Мій дідусь ходить рибалити. | -
+andare_in_bici | andare in bici | - | їздити на велосипеді | Mi piace andare in bici. | Я люблю їздити на велосипеді. | ci
+gita | la gita | le gite | поїздка, екскурсія | Facciamo una gita in montagna. | Ми їдемо на екскурсію в гори. | gi
+
+## hygiene | Гігієна | A2 | 4
+shampoo | lo shampoo | gli shampoo | шампунь | Lo shampoo è finito. | Шампунь закінчився. | art_lo
+dentifricio | il dentifricio | i dentifrici | зубна паста | Il dentifricio è alla menta. | Зубна паста м'ятна. | cia
+pettine | il pettine | i pettini | гребінець | Mio zio calvo compra un pettine. | Мій лисий дядько купує гребінець. | stress3
+rasoio | il rasoio | i rasoi | бритва | Il rasoio è nuovo. | Бритва нова. | s_z
+deodorante | il deodorante | i deodoranti | дезодорант | Ho dimenticato il deodorante. | Я забув дезодорант. | r
+carta_igienica | la carta igienica | - | туалетний папір | Non c'è più carta igienica! | Туалетного паперу більше немає! | gi
+lavarsi_i_denti | lavarsi i denti | - | чистити зуби | Prima di dormire devi lavarti i denti. | Перед сном треба почистити зуби. | -
+
+## materials | Матеріали | A2 | 4
+legno | il legno | - | деревина | Il tavolo è di legno. | Стіл дерев'яний. | gn
+metallo | il metallo | i metalli | метал | La porta è di metallo. | Двері металеві. | doppie
+cotone | il cotone | - | бавовна | Una maglietta di cotone. | Бавовняна футболка. | -
+lana | la lana | - | вовна | Il maglione è di lana. | Светр вовняний. | -
+cuoio | il cuoio | - | шкіра (матеріал) | Porta una cintura di cuoio. | Він носить шкіряний пасок. | -
+oro | l'oro | - | золото | L'anello è d'oro. | Каблучка із золота. | r
+plastica | la plastica | - | пластик | Usiamo meno plastica! | Використовуймо менше пластику! | stress3
+
+## shapes | Форми | A2 | 4
+cerchio | il cerchio | i cerchi | коло | Il bambino disegna un cerchio. | Дитина малює коло. | ch
+triangolo | il triangolo | i triangoli | трикутник | Una fetta di pizza è un triangolo. | Шматок піци — це трикутник. | stress3
+quadrato | il quadrato | i quadrati | квадрат | Il quadrato ha quattro lati. | Квадрат має чотири сторони. | qu
+linea | la linea | le linee | лінія | Prendiamo la linea rossa. | Ми їдемо червоною лінією. | stress3
+rotondo | rotondo | - | круглий | Un tavolo rotondo. | Круглий стіл. | r
+largo | largo | - | широкий | Il fiume è molto largo. | Річка дуже широка. | r
+stretto | stretto | - | вузький, тісний | La strada è stretta. | Вулиця вузька. | doppie
+
+## insects | Комахи | A2 | 4
+insetto | l'insetto | gli insetti | комаха | Che insetto strano! | Яка дивна комаха! | doppie
+ape | l'ape | le api | бджола | L'ape fa il miele. | Бджола робить мед. | art_l
+farfalla | la farfalla | le farfalle | метелик | Una farfalla sul mio naso! | Метелик на моєму носі! | doppie
+ragno | il ragno | i ragni | павук | C'è un ragno nella doccia. | У душі павук. | gn
+formica | la formica | le formiche | мураха | La formica lavora molto. | Мураха багато працює. | r
+zanzara | la zanzara | le zanzare | комар | Una zanzara mi ha svegliato. | Мене розбудив комар. | z_dz
+mosca | la mosca | le mosche | муха | C'è una mosca nella zuppa. | У супі муха. | -
+
+## directions | Сторони світу і дорога | A2 | 4
+nord | il nord | - | північ | A nord ci sono le montagne. | На півночі гори. | r
+sud | il sud | - | південь | Il sud è più caldo. | На півдні тепліше. | -
+est | l'est | - | схід | Il sole sorge a est. | Сонце сходить на сході. | art_l
+ovest | l'ovest | - | захід | Il vento viene da ovest. | Вітер дме із заходу. | -
+rotonda | la rotonda | le rotonde | кільце (на дорозі) | Alla rotonda prenda la prima uscita. | На кільці беріть перший з'їзд. | r
+girare | girare | - | повертати | Bisogna girare a sinistra. | Треба повернути ліворуч. | gi
+direzione | la direzione | le direzioni | напрямок | È la direzione sbagliata. | Це неправильний напрямок. | z
+
+## past5 | Минулий час 5 | A2 | 4
+corso2 | ho corso | - | я біг (correre → ha corso) | Ho corso cinque chilometri. | Я пробіг п'ять кілометрів. | r
+stato | stato | - | був (essere → è stato) | Sei mai stato a Roma? | Ти коли-небудь був у Римі? | -
+saputo | saputo | - | дізнався (sapere → ha saputo) | L'ho saputo ieri. | Я дізнався про це вчора. | -
+portato | portato | - | приніс (portare → ha portato) | Ho portato una torta. | Я приніс торт. | r
+pensato | pensato | - | думав (pensare → ha pensato) | Ho pensato a te. | Я думав про тебе. | -
+rimasto | rimasto | - | залишився (rimanere → è rimasto) | Sono rimasto a casa. | Я залишився вдома. | -
+morto | morto | - | помер (morire → è morto) | Il mio pesce è morto. | Моя рибка померла. | r
+
+## superlative | Найкращий і найгірший | A2 | 4
+il_migliore | il migliore | i migliori | найкращий | È il migliore gelato della città. | Це найкраще морозиво в місті. | gli
+il_peggiore | il peggiore | i peggiori | найгірший | È il peggiore hotel d'Italia. | Це найгірший готель в Італії. | gi
+soprattutto | soprattutto | - | насамперед, найбільше | Amo soprattutto l'estate. | Найбільше я люблю літо. | doppie
+bellissimo | bellissimo | - | дуже гарний, чудовий | Che panorama bellissimo! | Який чудовий краєвид! | doppie
+il_piu_grande | il più grande | i più grandi | найбільший | È il lago più grande d'Italia. | Це найбільше озеро Італії. | r
+il_piu_piccolo | il più piccolo | i più piccoli | найменший | Il criceto più piccolo si chiama Leone. | Найменшого хом'яка звуть Лев. | doppie
+buonissimo | buonissimo | - | дуже смачний | Il tiramisù è buonissimo! | Тірамісу дуже смачне! | doppie
+
+## life | Життєві події | A2 | 4
+nato | nato | - | народжений | Sono nato in Ucraina. | Я народився в Україні. | -
+divorziato | divorziato | - | розлучений | I miei vicini sono divorziati. | Мої сусіди розлучені. | z
+incinta | incinta | - | вагітна | Mia sorella è incinta. | Моя сестра вагітна. | ci
+pensione | la pensione | le pensioni | пенсія | Mio padre è in pensione. | Мій батько на пенсії. | -
+sposarsi | sposarsi | - | одружуватися | Vogliono sposarsi a maggio. | Вони хочуть одружитися в травні. | s_z
+trasferirsi | trasferirsi | - | переїжджати | Vuole trasferirsi a Bologna. | Він хоче переїхати до Болоньї. | r
+nascere | nascere | - | народжуватися | Il bambino deve nascere a giugno. | Дитина має народитися в червні. | sc
+
+## amounts | Міри й упаковки | A2 | 4
+chilo | il chilo | i chili | кілограм | Un chilo di mele, per favore. | Кілограм яблук, будь ласка. | ch
+litro | il litro | i litri | літр | Beviamo un litro d'acqua. | Ми п'ємо літр води. | r
+pacchetto | il pacchetto | i pacchetti | пачка | Un pacchetto di biscotti. | Пачка печива. | ch
+pezzo | il pezzo | i pezzi | шматок | Vuoi un pezzo di torta? | Хочеш шматок торта? | z
+grammo | il grammo | i grammi | грам | Duecento grammi di prosciutto. | Двісті грамів шинки. | doppie
+meta | la metà | - | половина | Mangio metà e metto via metà. | Половину з'їм, половину відкладу. | accento
+sacchetto | il sacchetto | i sacchetti | пакет, торбинка | Vuole un sacchetto? | Вам потрібен пакет? | ch
+
+## seaside | Біля моря | A2 | 4
+sabbia | la sabbia | - | пісок | La sabbia è molto calda. | Пісок дуже гарячий. | doppie
+conchiglia | la conchiglia | le conchiglie | мушля | Raccolgo le conchiglie. | Я збираю мушлі. | gli
+occhiali_da_sole | gli occhiali da sole | - | сонцезахисні окуляри | Il cane porta gli occhiali da sole. | Собака носить сонцезахисні окуляри. | ch
+crema_solare | la crema solare | le creme solari | сонцезахисний крем | Metti la crema solare! | Намастися сонцезахисним кремом! | r
+fare_il_bagno | fare il bagno | - | купатися | Andiamo a fare il bagno! | Ходімо купатися! | gn
+porto | il porto | i porti | порт | Il traghetto arriva in porto. | Пором прибуває в порт. | r
+bagnino | il bagnino | i bagnini | рятувальник (на пляжі) | Il bagnino non sa nuotare. | Рятувальник не вміє плавати. | gn
+
+## it_safe | IT: безпека в мережі | A2 | 4
+virus | il virus | i virus | вірус | Il computer ha un virus. | У комп'ютері вірус. | r
+spam | lo spam | - | спам | Ricevo troppo spam. | Я отримую забагато спаму. | art_lo
+hacker | l'hacker | gli hacker | хакер | Un hacker ha rubato i dati. | Хакер украв дані. | h
+truffa | la truffa | le truffe | шахрайство | Attenzione, è una truffa! | Обережно, це шахрайство! | doppie
+sicuro | sicuro | - | безпечний, упевнений | Questo sito è sicuro. | Цей сайт безпечний. | r
+bloccare | bloccare | - | блокувати | Puoi bloccare questo numero. | Ти можеш заблокувати цей номер. | doppie
+proteggere | proteggere | - | захищати | Dobbiamo proteggere i dati. | Ми маємо захищати дані. | stress3
+
+## it_office | IT: документи й таблиці | A2 | 4
+documento | il documento | i documenti | документ | Firma il documento qui. | Підпиши документ тут. | -
+tabella | la tabella | le tabelle | таблиця | La tabella ha dieci righe. | У таблиці десять рядків. | doppie
+copiare | copiare | - | копіювати | Non copiare i compiti! | Не списуй домашнє завдання! | -
+incollare | incollare | - | вставити, приклеїти | Ora puoi incollare il testo. | Тепер можеш вставити текст. | doppie
+annullare | annullare | - | скасувати | Come posso annullare? | Як скасувати? | doppie
+carattere | il carattere | i caratteri | шрифт, символ; характер | Il carattere è troppo piccolo. | Шрифт замалий. | stress3
+riga | la riga | le righe | рядок | Leggi la prima riga. | Прочитай перший рядок. | r
+
+## ai_daily | ШІ навколо нас | A2 | 4
+robot | il robot | i robot | робот | Il robot pulisce la cucina. | Робот прибирає кухню. | r
+intelligente | intelligente | - | розумний | Il pappagallo è molto intelligente. | Папуга дуже розумний. | gi
+telecamera | la telecamera | le telecamere | камера (відео) | La telecamera è accesa. | Камера ввімкнена. | r
+riconoscere | riconoscere | - | розпізнавати | Il telefono sa riconoscere la mia faccia. | Телефон уміє розпізнавати моє обличчя. | sc
+altoparlante | l'altoparlante | gli altoparlanti | динамік, колонка | L'altoparlante è troppo forte. | Динамік надто гучний. | r
+sensore | il sensore | i sensori | датчик | Il sensore vede il movimento. | Датчик бачить рух. | r
+automatico | automatico | - | автоматичний | La porta è automatica. | Двері автоматичні. | stress3

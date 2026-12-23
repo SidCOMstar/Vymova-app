@@ -1,0 +1,145 @@
+# A2 частина 3. Формат як у words_0_a1_1.txt.
+
+## events | Свята і події | A2 | 3
+matrimonio | il matrimonio | i matrimoni | весілля, шлюб | Al matrimonio ballano tutti. | На весіллі танцюють усі. | r
+anniversario | l'anniversario | gli anniversari | річниця | Oggi è il nostro anniversario. | Сьогодні наша річниця. | doppie
+festa | la festa | le feste | свято, вечірка | La festa comincia alle nove. | Свято починається о дев'ятій. | -
+candela | la candela | le candele | свічка | Accendi una candela! | Запали свічку! | -
+fuochi | i fuochi d'artificio | - | феєрверк | Il cane odia i fuochi d'artificio. | Собака ненавидить феєрверки. | ch
+auguri | gli auguri | - | вітання, побажання | Tanti auguri! | Найкращі вітання! | r
+pasqua | la Pasqua | - | Великдень | A Pasqua mangiamo la colomba. | На Великдень ми їмо коломбу. | qu
+
+## illness | У лікаря 2 | A2 | 3
+tosse | la tosse | - | кашель | Ho la tosse da una settimana. | Я кашляю вже тиждень. | doppie
+sciroppo | lo sciroppo | gli sciroppi | сироп | Lo sciroppo è molto dolce. | Сироп дуже солодкий. | sc
+starnutire | starnutire | - | чхати | Il pepe mi fa starnutire. | Від перцю я чхаю. | r
+cerotto | il cerotto | i cerotti | пластир | Metti un cerotto sul dito. | Наклей пластир на палець. | ci
+allergia | l'allergia | le allergie | алергія | Ho un'allergia ai gatti. | У мене алергія на котів. | accento_i
+ricetta | la ricetta | le ricette | рецепт | Il medico scrive la ricetta. | Лікар виписує рецепт. | ci
+ambulanza | l'ambulanza | le ambulanze | швидка допомога | Chiamate un'ambulanza! | Викличте швидку! | z
+
+## cooking | Готуємо їжу | A2 | 3
+friggere | friggere | - | смажити (в олії) | Voglio friggere le patate. | Я хочу посмажити картоплю. | stress3
+cuocere | cuocere | - | варити(ся), пекти(ся) | La pasta deve cuocere dieci minuti. | Паста має варитися десять хвилин. | stress3
+tagliare | tagliare | - | різати | Puoi tagliare il pane? | Можеш порізати хліб? | gli
+mescolare | mescolare | - | змішувати, помішувати | Bisogna mescolare le uova e la farina. | Треба змішати яйця й борошно. | -
+versare | versare | - | наливати | Puoi versare il vino? | Можеш налити вино? | r
+bollire | bollire | - | кипіти | L'acqua comincia a bollire. | Вода починає кипіти. | doppie
+ingrediente | l'ingrediente | gli ingredienti | інгредієнт | Manca un ingrediente. | Бракує одного інгредієнта. | r
+
+## money2 | Гроші 2 | A2 | 3
+moneta | la moneta | le monete | монета | Ho trovato una moneta antica. | Я знайшов старовинну монету. | -
+portafoglio | il portafoglio | i portafogli | гаманець | Il portafoglio è vuoto. | Гаманець порожній. | gli
+bancomat | il bancomat | i bancomat | банкомат | C'è un bancomat qui vicino? | Тут поблизу є банкомат? | -
+banconota | la banconota | le banconote | банкнота | Una banconota da venti euro. | Банкнота в двадцять євро. | -
+contanti | i contanti | - | готівка | Pago in contanti. | Я плачу готівкою. | -
+risparmiare | risparmiare | - | заощаджувати | Devo risparmiare per le vacanze. | Мені треба заощадити на відпустку. | r
+spendere | spendere | - | витрачати | Non voglio spendere troppo. | Я не хочу витрачати забагато. | stress3
+
+## jobs2 | Професії 2 | A2 | 3
+idraulico | l'idraulico | gli idraulici | сантехнік | L'idraulico arriva domani. | Сантехнік прийде завтра. | stress3
+elettricista | l'elettricista | gli elettricisti | електрик | Ho chiamato un elettricista. | Я викликав електрика. | ci
+pilota | il pilota | i piloti | пілот | Il pilota ha paura dei topi. | Пілот боїться мишей. | genere
+pompiere | il pompiere | i pompieri | пожежник | Da grande farò il pompiere. | Коли виросту, буду пожежником. | r
+meccanico | il meccanico | i meccanici | механік | Il meccanico ripara la moto. | Механік лагодить мотоцикл. | stress3
+giornalista | il giornalista | i giornalisti | журналіст | Il giornalista fa molte domande. | Журналіст ставить багато запитань. | cia
+falegname | il falegname | i falegnami | тесля, столяр | Il falegname fa un tavolo. | Столяр робить стіл. | gn
+
+## school2 | Навчання 2 | A2 | 3
+materia | la materia | le materie | предмет (у школі) | Qual è la tua materia preferita? | Який твій улюблений предмет? | r
+matematica | la matematica | - | математика | La matematica non è difficile. | Математика не складна. | stress3
+storia | la storia | le storie | історія | Mi racconti una storia? | Розкажеш мені історію? | r
+geografia | la geografia | - | географія | In geografia studiamo i fiumi. | На географії ми вивчаємо річки. | accento_i
+voto | il voto | i voti | оцінка | Ha preso un bel voto. | Він отримав гарну оцінку. | -
+pagella | la pagella | le pagelle | табель | La pagella è nello zaino. | Табель у рюкзаку. | doppie
+a_memoria | a memoria | - | напам'ять | So questa poesia a memoria. | Я знаю цей вірш напам'ять. | r
+
+## countries | Країни | A2 | 3
+estero | l'estero | - | закордон | Mio fratello lavora all'estero. | Мій брат працює за кордоном. | stress3
+straniero | straniero | - | іноземний, іноземець | Studio due lingue straniere. | Я вивчаю дві іноземні мови. | r
+cittadinanza | la cittadinanza | le cittadinanze | громадянство | Ha la cittadinanza ucraina. | Він має українське громадянство. | ci
+bandiera | la bandiera | le bandiere | прапор | La bandiera è verde, bianca e rossa. | Прапор зелено-біло-червоний. | r
+capitale | la capitale | le capitali | столиця | Roma è la capitale d'Italia. | Рим — столиця Італії. | -
+turista | il turista | i turisti | турист | Il turista cerca il Colosseo. | Турист шукає Колізей. | r
+italia | l'Italia | - | Італія | L'Italia sembra uno stivale. | Італія схожа на чобіт. | -
+
+## past4 | Минулий час 4 | A2 | 3
+cominciato | cominciato | - | почав (cominciare → ha cominciato) | Il film è già cominciato. | Фільм уже почався. | cia
+rotto | rotto | - | зламав, розбив (rompere → ha rotto) | Chi ha rotto il bicchiere? | Хто розбив склянку? | doppie
+scelto | scelto | - | вибрав (scegliere → ha scelto) | Hai scelto il vino? | Ти вибрав вино? | sc
+volato | volato | - | літав, полетів (volare → ha volato) | Non ho mai volato. | Я ніколи не літав. | -
+chiuso2 | ho chiuso | - | я зачинив (chiudere → ha chiuso) | Ho chiuso la porta a chiave. | Я замкнув двері на ключ. | ch
+sentito | sentito | - | почув (sentire → ha sentito) | Hai sentito quel rumore? | Ти чув той шум? | -
+venduto | venduto | - | продав (vendere → ha venduto) | Ha venduto la macchina. | Він продав машину. | -
+
+## time3 | Час 3 | A2 | 3
+stasera | stasera | - | сьогодні ввечері | Che fai stasera? | Що робиш сьогодні ввечері? | s_z
+giorno_feriale | il giorno feriale | i giorni feriali | робочий день | L'autobus passa solo nei giorni feriali. | Автобус їздить лише в робочі дні. | cia
+secolo | il secolo | i secoli | століття | La torre ha otto secoli. | Вежі вісім століть. | stress3
+momento | il momento | i momenti | момент, мить | Un momento, per favore. | Хвилинку, будь ласка. | -
+di_recente | di recente | - | нещодавно | L'ho visto di recente. | Я бачив його нещодавно. | ci
+dopodomani | dopodomani | - | післязавтра | Partiamo dopodomani. | Ми їдемо післязавтра. | -
+altroieri | altro ieri | - | позавчора | È tornato l'altro ieri. | Він повернувся позавчора. | r
+
+## sport2 | Спорт 2 | A2 | 3
+punteggio | il punteggio | i punteggi | рахунок (гри) | Il punteggio è due a uno. | Рахунок два один. | gi
+gol | il gol | i gol | гол | Che gol fantastico! | Який фантастичний гол! | -
+allenatore | l'allenatore | gli allenatori | тренер | L'allenatore grida sempre. | Тренер завжди кричить. | doppie
+arbitro | l'arbitro | gli arbitri | суддя (у спорті) | L'arbitro non ha visto niente. | Суддя нічого не бачив. | stress3
+campione | il campione | i campioni | чемпіон | Siamo i campioni! | Ми чемпіони! | -
+stadio | lo stadio | gli stadi | стадіон | Lo stadio è pieno. | Стадіон повний. | art_lo
+tifoso | il tifoso | i tifosi | уболівальник | I tifosi cantano. | Уболівальники співають. | s_z
+
+## repairs | Ремонт удома | A2 | 3
+cassetto | il cassetto | i cassetti | шухляда | Il cassetto non si apre. | Шухляда не відчиняється. | doppie
+scaletta | la scaletta | le scalette | драбинка | Mi serve una scaletta. | Мені потрібна драбинка. | doppie
+martello | il martello | i martelli | молоток | Dov'è il martello? | Де молоток? | doppie
+lampadina | la lampadina | le lampadine | лампочка | Devo cambiare la lampadina. | Мені треба замінити лампочку. | -
+rubinetto | il rubinetto | i rubinetti | кран | Chiudi il rubinetto! | Закрий кран! | doppie
+lavello | il lavello | i lavelli | кухонна мийка | Il lavello è pieno di piatti. | Мийка повна тарілок. | doppie
+riparare | riparare | - | лагодити | Puoi riparare la bicicletta? | Можеш полагодити велосипед? | r
+
+## nature2 | Природа 2 | A2 | 3
+oceano | l'oceano | gli oceani | океан | L'oceano è profondo. | Океан глибокий. | stress3
+deserto | il deserto | i deserti | пустеля | Nel deserto piove poco. | У пустелі мало дощів. | s_z
+valle | la valle | le valli | долина | Il paese è nella valle. | Село в долині. | doppie
+grotta | la grotta | le grotte | печера | Nella grotta fa freddo. | У печері холодно. | doppie
+costa | la costa | le coste | узбережжя | La costa è bellissima. | Узбережжя дуже гарне. | -
+onda | l'onda | le onde | хвиля | Oggi le onde sono alte. | Сьогодні хвилі високі. | art_l
+terremoto | il terremoto | i terremoti | землетрус | Il terremoto è durato un minuto. | Землетрус тривав хвилину. | r
+
+## adverbs | Як саме? | A2 | 3
+con_attenzione | con attenzione | - | обережно, уважно | Guida con attenzione! | Їдь обережно! | z
+chiaramente | chiaramente | - | чітко, ясно | Parla chiaramente, per favore. | Говори чітко, будь ласка. | ch
+facilmente | facilmente | - | легко | Si impara facilmente. | Це легко вивчити. | ci
+insieme | insieme | - | разом | Cuciniamo insieme! | Готуймо разом! | -
+da_solo | da solo | - | сам, на самоті | Vive da solo. | Він живе сам. | -
+subito | subito | - | негайно, одразу | Vengo subito! | Уже йду! | stress3
+esattamente | esattamente | - | точно, саме | Sono esattamente le tre. | Рівно третя година. | doppie
+
+## it_apps | IT: програми | A2 | 3
+notifica | la notifica | le notifiche | сповіщення | Ho una nuova notifica. | У мене нове сповіщення. | stress3
+collegamento | il collegamento | i collegamenti | ярлик, з'єднання | C'è un collegamento sullo schermo. | На екрані є ярлик. | doppie
+schermata | la schermata | le schermate | знімок екрана, екран | Mandami una schermata. | Надішли мені знімок екрана. | ch
+bloccarsi | bloccarsi | - | зависати | Il computer continua a bloccarsi. | Комп'ютер постійно зависає. | doppie
+riavviare | riavviare | - | перезапустити | Prova a riavviare il telefono. | Спробуй перезапустити телефон. | doppie
+memoria | la memoria | le memorie | пам'ять | La memoria è piena. | Пам'ять заповнена. | r
+allegato | l'allegato | gli allegati | вкладення | L'allegato non si apre. | Вкладення не відкривається. | doppie
+
+## it_team | IT: робота в команді | A2 | 3
+incarico | l'incarico | gli incarichi | завдання, доручення | Ho un nuovo incarico. | У мене нове завдання. | stress3
+gruppo | il gruppo | i gruppi | група | Il gruppo lavora bene. | Група добре працює. | doppie
+valutare | valutare | - | оцінювати | Dobbiamo valutare i rischi. | Ми маємо оцінити ризики. | -
+problema | il problema | i problemi | проблема | Nessun problema! | Без проблем! | genere
+presentazione | la presentazione | le presentazioni | презентація | La presentazione è pronta. | Презентація готова. | z
+scadenza | la scadenza | le scadenze | термін, дедлайн | La scadenza è venerdì. | Дедлайн у п'ятницю. | z
+collaudare | collaudare | - | тестувати | Domani iniziamo a collaudare l'app. | Завтра починаємо тестувати застосунок. | doppie
+
+## ai_chat | ШІ: розмова з асистентом | A2 | 3
+conversazione | la conversazione | le conversazioni | розмова | È stata una bella conversazione. | Це була гарна розмова. | z
+riscrivere | riscrivere | - | переписати | Puoi riscrivere questo testo? | Можеш переписати цей текст? | stress3
+fonte | la fonte | le fonti | джерело | Qual è la fonte? | Яке джерело? | -
+tono | il tono | i toni | тон | Il tono è troppo serio. | Тон надто серйозний. | -
+formato | il formato | i formati | формат | Che formato preferisci? | Якому формату віддаєш перевагу? | r
+lunghezza | la lunghezza | le lunghezze | довжина | La lunghezza non è importante. | Довжина не важлива. | z
+generare | generare | - | генерувати | L'IA può generare un'immagine. | ШІ може згенерувати зображення. | gi

@@ -56,7 +56,8 @@ def dart_str(s: str) -> str:
 # Рід іменників з l' без множини або з незвичною множиною (l'uovo — le uova).
 GENDER_L = {
     "l'acqua": 'f', "l'uovo": 'm', "l'orecchio": 'm', "l'olio": 'm', "l'aglio": 'm', "l'uva": 'f', "l'età": 'f',
-    "l'acqua frizzante": 'f',
+    "l'acqua frizzante": 'f', "l'abbigliamento": 'm', "l'estero": 'm', "l'Italia": 'f', "l'oro": 'm', "l'est": 'm',
+    "l'ovest": 'm', "l'eco": 'f', "l'ortografia": 'f', "l'argilla": 'f', "l'assistenza": 'f',
 }
 
 

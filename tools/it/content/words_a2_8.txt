@@ -1,0 +1,145 @@
+# A2 частина 8. Формат як у words_0_a1_1.txt.
+
+## birds | Птахи | A2 | 8
+piccione | il piccione | i piccioni | голуб | Il piccione mangia il mio panino. | Голуб їсть мій бутерброд. | cia
+gufo | il gufo | i gufi | сова | Il gufo lavora di notte. | Сова працює вночі. | -
+aquila | l'aquila | le aquile | орел | L'aquila vola molto in alto. | Орел літає дуже високо. | stress3
+cigno | il cigno | i cigni | лебідь | Il cigno è bello ma cattivo. | Лебідь гарний, але злий. | gn
+piuma | la piuma | le piume | перо | La piuma è leggera. | Перо легке. | -
+nido | il nido | i nidi | гніздо | C'è un nido sul balcone. | На балконі гніздо. | -
+ala | l'ala | le ali | крило | L'uccello ha un'ala rotta. | У пташки зламане крило. | art_l
+
+## bake_shop | У пекарні | A2 | 8
+pagnotta | la pagnotta | le pagnotte | буханець | Una pagnotta, per favore. | Буханець, будь ласка. | gn
+focaccia | la focaccia | le focacce | фокача | La focaccia è ancora calda. | Фокача ще тепла. | cia
+brioche | la brioche | le brioche | бріош, булочка | Una brioche e un cappuccino. | Бріош і капучино. | -
+ciambella | la ciambella | le ciambelle | пончик, бублик | Il poliziotto mangia una ciambella. | Поліцейський їсть пончик. | cia
+crostata | la crostata | le crostate | пиріг із джемом | La crostata è alla marmellata. | Пиріг із варенням. | r
+crosta | la crosta | le croste | скоринка | Mi piace la crosta del pane. | Я люблю скоринку хліба. | r
+integrale | integrale | - | цільнозерновий | Vorrei del pane integrale. | Я хотів би цільнозернового хліба. | r
+
+## fitting | Примірка одягу | A2 | 8
+camerino | il camerino | i camerini | примірочна | Il camerino è in fondo a destra. | Примірочна в кінці праворуч. | r
+medio | medio | - | середній | Porto la taglia media. | Я ношу середній розмір. | -
+troppo_stretto | troppo stretto | - | затісний | Il vestito è troppo stretto. | Сукня затісна. | doppie
+troppo_largo | troppo largo | - | завеликий, заширокий | Il cappotto è troppo largo. | Пальто завелике. | doppie
+misura | la misura | le misure | розмір, мірка | Non è la mia misura. | Це не мій розмір. | s_z
+stare_bene | stare bene | - | личити (mi sta bene) | Questo colore ti può stare bene. | Цей колір може тобі личити. | -
+reso | il reso | i resi | повернення (товару) | Il reso è gratuito. | Повернення безкоштовне. | r
+
+## plants | Дерева й квіти | A2 | 8
+quercia | la quercia | le querce | дуб | La quercia ha trecento anni. | Дубові триста років. | qu
+pino | il pino | i pini | сосна | Dormo sotto un pino. | Я сплю під сосною. | -
+betulla | la betulla | le betulle | береза | La betulla ha la corteccia bianca. | У берези біла кора. | doppie
+rosa2 | la rosa rossa | le rose rosse | червона троянда | Una rosa rossa per te. | Червона троянда для тебе. | r
+tulipano | il tulipano | i tulipani | тюльпан | Il tulipano è il mio fiore preferito. | Тюльпан — моя улюблена квітка. | -
+girasole | il girasole | i girasoli | соняшник | Il girasole guarda il sole. | Соняшник дивиться на сонце. | gi
+erba | l'erba | le erbe | трава | L'erba è bagnata. | Трава мокра. | r
+
+## zoo2 | У зоопарку | A2 | 8
+giraffa | la giraffa | le giraffe | жирафа | La giraffa ha mal di gola. | У жирафи болить горло. | gi
+zebra | la zebra | le zebre | зебра | La zebra è sempre in pigiama. | Зебра завжди в піжамі. | z_dz
+canguro | il canguro | i canguri | кенгуру | Il canguro salta la colazione. | Кенгуру пропускає сніданок. | gu
+pinguino | il pinguino | i pinguini | пінгвін | Il pinguino cammina come mio zio. | Пінгвін ходить, як мій дядько. | gu
+cammello | il cammello | i cammelli | верблюд | Il cammello non ha sete. | Верблюд не хоче пити. | doppie
+ippopotamo | l'ippopotamo | gli ippopotami | бегемот | L'ippopotamo ama l'acqua. | Бегемот любить воду. | stress3
+coccodrillo | il coccodrillo | i coccodrilli | крокодил | Il coccodrillo sembra dormire. | Крокодил, здається, спить. | doppie
+
+## forest_animals | Лісові тварини | A2 | 8
+scoiattolo | lo scoiattolo | gli scoiattoli | білка | Lo scoiattolo nasconde le noci. | Білка ховає горіхи. | stress3
+riccio2 | il riccio | i ricci | їжак | Il riccio dorme tutto l'inverno. | Їжак спить усю зиму. | cia
+cervo | il cervo | i cervi | олень | Un cervo attraversa la strada. | Олень переходить дорогу. | ci
+capriolo | il capriolo | i caprioli | косуля | Il capriolo è molto timido. | Косуля дуже полохлива. | r
+castoro | il castoro | i castori | бобер | Il castoro costruisce una casa. | Бобер будує дім. | r
+cinghiale | il cinghiale | i cinghiali | дикий кабан | A Roma ho visto un cinghiale. | У Римі я бачив дикого кабана. | ci
+picchio | il picchio | i picchi | дятел | Il picchio mi sveglia alle cinque. | Дятел будить мене о п'ятій. | ch
+
+## too_enough | Занадто й достатньо | A2 | 8
+troppo | troppo | - | занадто, забагато | Ho mangiato troppo. | Я переїв. | doppie
+abbastanza | abbastanza | - | достатньо, досить | Hai dormito abbastanza? | Ти достатньо спав? | z
+piuttosto | piuttosto | - | досить, доволі | Fa piuttosto freddo. | Доволі холодно. | doppie
+un_po | un po' | - | трохи | Parlo un po' d'italiano. | Я трохи говорю італійською. | -
+quasi | quasi | - | майже | Sono quasi pronto. | Я майже готовий. | qu
+molto | molto | - | дуже, багато | Ti voglio molto bene. | Я тебе дуже люблю. | -
+completamente | completamente | - | цілком, зовсім | Sono completamente bagnato. | Я зовсім мокрий. | -
+
+## crafts | Рукоділля | A2 | 8
+lavorare_a_maglia | lavorare a maglia | - | в'язати | Mio nonno sa lavorare a maglia. | Мій дідусь уміє в'язати. | gli
+cucire | cucire | - | шити | Voglio imparare a cucire. | Я хочу навчитися шити. | ci
+ago | l'ago | gli aghi | голка | Ho perso l'ago sul divano. | Я загубила голку на дивані. | art_l
+filo | il filo | i fili | нитка, дріт | Il filo è troppo corto. | Нитка закоротка. | -
+bottone | il bottone | i bottoni | ґудзик | Manca un bottone. | Бракує ґудзика. | doppie
+argilla | l'argilla | - | глина | Faccio una tazza di argilla. | Я роблю чашку з глини. | gi
+perla | la perla | le perle | перлина, намистина | La perla è bianca. | Перлина біла. | r
+
+## breakdown | Щось зламалося | A2 | 8
+perdita | la perdita | le perdite | протікання, втрата | C'è una perdita d'acqua in bagno. | У ванній протікає вода. | stress3
+guasto | guasto | - | несправний | L'ascensore è guasto. | Ліфт несправний. | gu
+blackout | il blackout | i blackout | відключення світла | Abbiamo cenato durante il blackout. | Ми вечеряли під час відключення світла. | -
+intasato | intasato | - | забитий (про трубу) | Il lavandino è intasato. | Раковина забита. | s_z
+incastrarsi | incastrarsi | - | застрягати, заїдати | La porta continua a incastrarsi. | Двері постійно заїдають. | r
+gocciolare | gocciolare | - | капати | Il rubinetto continua a gocciolare. | Кран постійно капає. | cia
+funzionare | funzionare | - | працювати (про техніку) | Non può funzionare senza batteria. | Без батареї воно не може працювати. | z
+
+## fast_food | Фастфуд | A2 | 8
+hot_dog | l'hot dog | gli hot dog | хот-дог | Il cane guarda il mio hot dog. | Собака дивиться на мій хот-дог. | h
+salsa | la salsa | le salse | соус | Vuole una salsa con le patatine? | Бажаєте соус до картоплі фрі? | -
+senape | la senape | - | гірчиця | La senape è piccante. | Гірчиця гостра. | stress3
+hamburger | l'hamburger | gli hamburger | бургер, котлета | Un hamburger senza cipolla. | Бургер без цибулі. | h
+trancio | il trancio | i tranci | шматок (піци) | Un trancio di pizza al volo. | Шматок піци на ходу. | cia
+piadina | la piadina | le piadine | п'ядина (тонкий корж) | Una piadina con il prosciutto. | П'ядина з шинкою. | -
+maionese | la maionese | - | майонез | Niente maionese, grazie. | Без майонезу, дякую. | s_z
+
+## holiday_plan | Плануємо відпустку | A2 | 8
+opuscolo | l'opuscolo | gli opuscoli | буклет | Prendi un opuscolo. | Візьми буклет. | stress3
+ostello | l'ostello | gli ostelli | хостел | Dormiamo in un ostello. | Ми спимо в хостелі. | doppie
+agenzia_viaggi | l'agenzia di viaggi | le agenzie di viaggi | турагенція | L'agenzia di viaggi è chiusa. | Турагенція зачинена. | accento_i
+crociera | la crociera | le crociere | круїз | La crociera dura una settimana. | Круїз триває тиждень. | ci
+destinazione | la destinazione | le destinazioni | місце призначення | La nostra destinazione è la Sardegna. | Ми їдемо на Сардинію. | z
+soggiorno | il soggiorno | i soggiorni | перебування; вітальня | Buon soggiorno a Roma! | Гарного перебування в Римі! | cia
+alloggio | l'alloggio | gli alloggi | житло (на час поїздки) | Cerchiamo un alloggio vicino al mare. | Ми шукаємо житло біля моря. | gi
+
+## small_talk | Коротка розмова | A2 | 8
+come_va | Come va? | - | Як справи? | Ciao, come va? | Привіт, як справи? | -
+non_ce_male | non c'è male | - | непогано | Non c'è male, grazie! | Непогано, дякую! | ci
+a_proposito | a proposito | - | до речі | A proposito, dov'è il gatto? | До речі, де кіт? | stress3
+non_importa | non importa | - | неважливо, дарма | Non importa, può succedere. | Дарма, буває. | r
+a_dopo | a dopo | - | до зустрічі (пізніше) | Devo andare, a dopo! | Мушу йти, до зустрічі! | -
+magari | magari | - | може; якби ж то! | Magari domani c'è il sole. | Може, завтра буде сонце. | r
+buona_giornata | Buona giornata! | - | Гарного дня! | Grazie, buona giornata! | Дякую, гарного дня! | cia
+
+## cleaning2 | Прибирання | A2 | 8
+straccio | lo straccio | gli stracci | ганчірка | Prendi lo straccio! | Візьми ганчірку! | cia
+secchio | il secchio | i secchi | відро | Il secchio è pieno d'acqua. | Відро повне води. | ch
+spugna | la spugna | le spugne | губка | La spugna è vecchia. | Губка стара. | gn
+spazzola | la spazzola | le spazzole | щітка | La spazzola del cane è sparita. | Собача щітка зникла. | stress3
+paletta | la paletta | le palette | совок | Mi serve la paletta. | Мені потрібен совок. | doppie
+detersivo | il detersivo | i detersivi | миючий засіб, порошок | Il detersivo è finito. | Порошок закінчився. | r
+asciugare | asciugare | - | витирати насухо, сушити | Puoi asciugare i piatti? | Можеш витерти тарілки? | sc
+
+## it_backup | IT: резервні копії | A2 | 8
+recuperare | recuperare | - | відновити, повернути | Posso recuperare le foto? | Чи можна відновити фото? | r
+cloud | il cloud | - | хмара (сховище) | Le foto sono nel cloud. | Фото у хмарі. | -
+file_zip | il file zip | i file zip | zip-архів | Apri il file zip. | Відкрий zip-архів. | -
+cestino | il cestino | i cestini | кошик | Il documento è nel cestino. | Документ у кошику. | ci
+disco_rigido | il disco rigido | i dischi rigidi | жорсткий диск | Il disco rigido è pieno. | Жорсткий диск заповнений. | stress3
+scheda_memoria | la scheda di memoria | le schede di memoria | карта пам'яті | La scheda di memoria è minuscola. | Карта пам'яті крихітна. | ch
+backup | il backup | i backup | резервна копія | Fai un backup ogni settimana. | Роби резервну копію щотижня. | -
+
+## it_help | IT: техпідтримка | A2 | 8
+lentezza | la lentezza | - | повільність | La lentezza del computer mi fa impazzire. | Повільність комп'ютера зводить мене з розуму. | z
+reinstallare | reinstallare | - | перевстановити | Bisogna reinstallare il programma. | Треба перевстановити програму. | doppie
+assistenza | l'assistenza | - | підтримка, допомога | Chiamo l'assistenza tecnica. | Я дзвоню в технічну підтримку. | z
+spina | la spina | le spine | вилка (електрична) | Hai inserito la spina? | Ти вставив вилку? | -
+presa | la presa | le prese | розетка | La presa è dietro il letto. | Розетка за ліжком. | r
+spento | spento | - | вимкнений | Il computer era spento! | Комп'ютер був вимкнений! | -
+acceso | acceso | - | увімкнений | Il telefono è acceso? | Телефон увімкнений? | ci
+
+## ai_voice | ШІ: голосові помічники | A2 | 8
+assistente_vocale | l'assistente vocale | gli assistenti vocali | голосовий помічник | L'assistente vocale capisce anche mio nonno. | Голосовий помічник розуміє навіть мого дідуся. | doppie
+cassa_smart | la cassa intelligente | le casse intelligenti | розумна колонка | La cassa intelligente suona da sola. | Розумна колонка грає сама. | gi
+comando | il comando | i comandi | команда | Il comando non funziona. | Команда не працює. | -
+timer | il timer | i timer | таймер | Metti il timer a dieci minuti. | Постав таймер на десять хвилин. | -
+dettare | dettare | - | диктувати | Voglio dettare un messaggio. | Я хочу надиктувати повідомлення. | doppie
+promemoria | il promemoria | i promemoria | нагадування | Crea un promemoria per domani. | Створи нагадування на завтра. | r
+mettere_la_sveglia | mettere la sveglia | - | поставити будильник | Puoi mettere la sveglia alle sette? | Можеш поставити будильник на сьому? | gli
