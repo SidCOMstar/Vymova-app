@@ -1,0 +1,145 @@
+# B1 частина 10.
+
+## meetings | Наради | B1 | 10
+el orden del día | - | порядок денний | Este es el orden del día. | Це порядок денний. | dia
+el acta | f | протокол | ¿Quién escribe el acta? | Хто веде протокол? | el_aguila
+el asistente a la reunión | - | учасник наради | Cada asistente a la reunión tiene un informe. | Кожен учасник наради має звіт. | r_ini
+moderar | - | вести (дискусію) | Ana va a moderar la reunión. | Ана вестиме нараду. | inf
+el punto del día | - | пункт порядку денного | Pasamos al segundo punto del día. | Переходимо до другого пункту. | dia
+el acuerdo final | - | остаточна домовленість | No hay acuerdo final. | Остаточної домовленості немає. | stress_l
+la votación | - | голосування | La votación es secreta. | Голосування таємне. | cion
+
+## running | Біг | B1 | 10
+el corredor | - | бігун; коридор | El corredor está cansado. | Бігун утомлений. | rr
+correr un maratón | - | бігти марафон | Sueño con correr un maratón. | Я мрію пробігти марафон. | acc
+las zapatillas de correr | - | кросівки для бігу | Uso zapatillas de correr. | Я ношу бігові кросівки. | ll
+la resistencia | - | витривалість | Me falta resistencia. | Мені бракує витривалості. | r_ini
+la zancada | - | крок (бігуна) | Tiene una zancada muy larga. | У нього дуже довгий крок. | z
+sin aliento | - | захеканий, без подиху | Llegó sin aliento. | Він прибіг захеканий. | ie
+la meta | - | фініш; мета | Ya veo la meta. | Я вже бачу фініш. | -
+
+## apologies | Вибачення | B1 | 10
+pedir perdón | - | просити вибачення | Quiero pedir perdón. | Я хочу попросити вибачення. | acc
+hacer un favor | - | зробити послугу | ¿Me puedes hacer un favor? | Можеш зробити мені послугу? | h
+fue culpa mía | - | це була моя провина | Lo siento, fue culpa mía. | Вибач, це була моя провина. | io
+arrepentirse | - | шкодувати, каятися | No quiero arrepentirme. | Я не хочу шкодувати. | refl
+no pasa nada | - | нічого страшного | Tranquilo, no pasa nada. | Спокійно, нічого страшного. | -
+la disculpa | - | вибачення | Acepto tu disculpa. | Я приймаю твої вибачення. | sc_k
+compensar | - | надолужити, відшкодувати | ¿Cómo lo puedo compensar? | Як я можу це надолужити? | inf
+
+## shipping | Доставка | B1 | 10
+el repartidor | - | кур'єр | El repartidor ha llamado a la puerta. | Кур'єр подзвонив у двері. | r_ini
+la entrega | - | доставка, вручення | La entrega es mañana por la tarde. | Доставка завтра по обіді. | g
+el plazo de entrega | - | термін доставки | El plazo de entrega es de tres días. | Термін доставки — три дні. | z
+a domicilio | - | (доставка) додому | Sirven a domicilio. | Вони доставляють додому. | c_th
+el almacén | - | склад | El paquete está en el almacén. | Посилка на складі. | c_th
+el embalaje | - | упаковка | El embalaje es de cartón. | Упаковка картонна. | j
+el punto de recogida | - | пункт видачі | Está en el punto de recogida. | Це в пункті видачі. | ge
+
+## eye_care | Зір | B1 | 10
+el oculista | - | окуліст | El oculista me mira los ojos. | Окуліст оглядає мені очі. | c_k
+las lentillas | - | контактні лінзи | Llevo lentillas. | Я ношу лінзи. | ll
+miope | - | короткозорий | Soy miope desde niño. | Я короткозорий з дитинства. | io
+la vista | - | зір; краєвид | Tengo buena vista. | У мене добрий зір. | v
+la revisión de la vista | - | перевірка зору | Mañana tengo una revisión de la vista. | Завтра в мене перевірка зору. | v
+las gafas para leer | - | окуляри для читання | Necesito gafas para leer. | Мені потрібні окуляри для читання. | ee
+la montura | - | оправа | La montura es de metal. | Оправа металева. | -
+
+## remote_work | Дистанційна робота | B1 | 10
+el teletrabajo | - | дистанційна робота | Me gusta el teletrabajo. | Мені подобається дистанційна робота. | j
+trabajar desde casa | - | працювати з дому | Prefiero trabajar desde casa. | Я волію працювати з дому. | j
+la reunión virtual | - | онлайн-нарада | La reunión virtual empieza ya. | Онлайн-нарада вже починається. | r_ini
+el horario flexible | - | гнучкий графік | Tenemos horario flexible. | У нас гнучкий графік. | x
+el espacio de trabajo | - | робоче місце | Mi espacio de trabajo es pequeño. | Моє робоче місце маленьке. | c_th
+estar conectado | - | бути онлайн | No hace falta estar conectado siempre. | Не обов'язково завжди бути онлайн. | c_k
+la zona horaria | - | часовий пояс | Vivimos en otra zona horaria. | Ми живемо в іншому часовому поясі. | z
+
+## phrasal10 | Дієслова: телефон | B1 | 10
+llamar más tarde | - | зателефонувати пізніше | ¿Puedo llamar más tarde? | Можна подзвонити пізніше? | -
+pasar con | - | з'єднати (телефоном) з | Le paso con la directora. | З'єдную вас із директоркою. | -
+coger el teléfono | - | брати слухавку | No quiere coger el teléfono. | Він не хоче брати слухавку. | coger
+ponerse al teléfono | - | підійти до телефону | No puede ponerse al teléfono. | Він не може підійти до телефону. | refl
+dejar un recado | - | залишити повідомлення | ¿Quiere dejar un recado? | Хочете залишити повідомлення? | j
+equivocarse de número | - | помилитися номером | Es fácil equivocarse de número. | Легко помилитися номером. | refl
+quedarse sin batería | - | розрядитися, лишитися без заряду | Voy a quedarme sin batería. | У мене зараз сяде телефон. | refl
+
+## sensations | Відчуття | B1 | 10
+el olor | - | запах | Me gusta el olor del pan. | Мені подобається запах хліба. | stress_l
+oler | - | пахнути; нюхати | Va a oler muy bien. | Пахнутиме дуже добре. | oler
+el tacto | - | дотик | Es suave al tacto. | Це м'яке на дотик. | c_k
+el sentido | - | чуття; сенс | El olfato es un sentido. | Нюх — це одне з чуттів. | ie
+áspero | +áspera | шорсткий | La tela es áspera. | Тканина шорстка. | acc
+liso | +lisa | гладкий | La mesa es lisa. | Стіл гладкий. | s
+el ruido fuerte | - | гучний шум | Me asusta el ruido fuerte. | Мене лякає гучний шум. | ue
+
+## theatre | Театр | B1 | 10
+la obra de teatro | - | п'єса, вистава | La obra de teatro es muy divertida. | Вистава дуже весела. | b
+el ensayo | - | репетиція | El ensayo es por la tarde. | Репетиція по обіді. | y
+el aplauso | - | оплески | Un aplauso para los actores. | Оплески акторам. | au
+el telón | - | завіса | Sube el telón. | Завіса підіймається. | acc
+la entrada de teatro | - | квиток у театр | Tengo dos entradas de teatro. | У мене два квитки в театр. | -
+el papel principal | - | головна роль | Tiene el papel principal. | У неї головна роль. | c_th
+el estreno | - | прем'єра | El estreno es esta noche. | Прем'єра сьогодні ввечері. | -
+
+## home_safety | Безпека вдома | B1 | 10
+la alarma | - | сигналізація | Ha sonado la alarma. | Спрацювала сигналізація. | r
+el detector de humo | - | датчик диму | Hay que cambiar el detector de humo. | Треба замінити датчик диму. | h
+la cerradura | - | замок (у дверях) | La cerradura es nueva. | Замок новий. | rr
+la fuga de gas | - | витік газу | Creo que hay una fuga de gas. | Здається, тут витік газу. | g
+el extintor | - | вогнегасник | El extintor está en el pasillo. | Вогнегасник у коридорі. | x
+la salida de emergencia | - | аварійний вихід | ¿Dónde está la salida de emergencia? | Де аварійний вихід? | ge
+venenoso | +venenosa | отруйний | Esta planta es venenosa. | Ця рослина отруйна. | v
+
+## rumours | Чутки | B1 | 10
+el secreto | - | секрет | Es un secreto. | Це секрет. | c_k
+guardar un secreto | - | зберігати таємницю | ¿Sabes guardar un secreto? | Умієш зберігати таємницю? | gua
+exagerar | - | перебільшувати | No hay que exagerar. | Не треба перебільшувати. | x
+la verdad | - | правда | Dime la verdad. | Скажи мені правду. | d_fin
+la mentira | - | брехня | Eso es una mentira. | Це брехня. | r
+mentir | - | брехати | No me gusta mentir. | Я не люблю брехати. | inf
+por lo visto | - | схоже, очевидно | Por lo visto, se casan. | Схоже, вони одружуються. | v
+
+## exams | Іспити | B1 | 10
+aprobar un examen | - | скласти іспит | Es difícil aprobar este examen. | Скласти цей іспит важко. | x
+suspender un examen | - | провалити іспит | No quiero suspender otra vez. | Я не хочу знову провалити. | x
+el examen final | - | підсумковий іспит | El examen final es en junio. | Підсумковий іспит у червні. | stress_l
+el examen oral | - | усний іспит | El examen oral es a las nueve. | Усний іспит о дев'ятій. | stress_l
+el examen escrito | - | письмовий іспит | El examen escrito es el lunes. | Письмовий іспит у понеділок. | x
+repasar | - | повторювати (матеріал) | Tengo que repasar los verbos. | Мені треба повторити дієслова. | r_ini
+copiar en un examen | - | списувати на іспиті | No se puede copiar en un examen. | Не можна списувати на іспиті. | x
+
+## it_printer | IT: принтер | B1 | 10
+el cartucho | - | картридж | Compra un cartucho negro. | Купи чорний картридж. | ch
+el atasco de papel | - | застрягання паперу | Hay un atasco de papel. | Застряг папір. | stress_l
+la tinta | - | чорнило | No queda tinta. | Чорнило закінчилося. | -
+el papel fotográfico | - | фотопапір | Necesito papel fotográfico. | Мені потрібен фотопапір. | acc
+imprimir en color | - | друкувати кольором | ¿Puedo imprimir en color? | Можна друкувати кольором? | -
+en blanco y negro | - | чорно-білий | Imprime el texto en blanco y negro. | Роздрукуй текст чорно-білим. | -
+a doble cara | - | двобічно | Imprime a doble cara. | Друкуй двобічно. | -
+
+## it_chat | IT: чати | B1 | 10
+el chat | - | чат | El grupo tiene un chat. | Група має чат. | ch
+el estado | - | статус, стан | Cambia tu estado. | Зміни свій статус. | -
+la encuesta rápida | - | швидке опитування | Haz una encuesta rápida en el grupo. | Зроби швидке опитування в групі. | ue
+el mensaje de voz | - | голосове повідомлення | Escucha mi mensaje de voz. | Послухай моє голосове. | z
+el grupo de chat | - | груповий чат | He salido del grupo de chat. | Я вийшов із групового чату. | ch
+mencionar a alguien | - | згадати, позначити когось | Puedes mencionar a alguien con la arroba. | Можеш позначити когось через «равлика». | alguien
+el correo basura | - | спам | Esto es correo basura. | Це спам. | rr
+
+## ai_limits | ШІ: межі можливостей | B1 | 10
+equivocarse | - | помилятися | La máquina también puede equivocarse. | Машина теж може помилитися. | refl
+poco fiable | - | ненадійний | Es una fuente poco fiable. | Це ненадійне джерело. | -
+el conocimiento limitado | - | обмежені знання | Tiene un conocimiento limitado. | Його знання обмежені. | c_th
+la fuente de información | - | джерело інформації | ¿Cuál es la fuente de información? | Яке джерело інформації? | ue
+la respuesta falsa | - | хибна відповідь | Es una respuesta falsa. | Це хибна відповідь. | ue
+el sentido común | - | здоровий глузд | Usa el sentido común. | Користуйся здоровим глуздом. | acc
+no sustituye a | - | не замінює | No sustituye a un médico. | Це не замінює лікаря. | y
+
+## docs_errors | Документація: помилки | B1 | 10
+el código de error | - | код помилки | Apunta el código de error. | Запиши код помилки. | acc
+la causa | - | причина | No sabemos la causa. | Ми не знаємо причини. | au
+no encontrado | +no encontrada | не знайдено | Archivo no encontrado. | Файл не знайдено. | -
+inesperado | +inesperada | неочікуваний | Error inesperado. | Неочікувана помилка. | -
+inválido | +inválida | неприпустимий | El valor es inválido. | Значення неприпустиме. | acc
+el informe de errores | - | звіт про помилки | Envía el informe de errores. | Надішли звіт про помилки. | rr
+volver a intentar | - | спробувати знову | Puede volver a intentarlo. | Можете спробувати знову. | v

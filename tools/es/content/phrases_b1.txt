@@ -1,0 +1,436 @@
+# Речення й діалоги B1 (частини 1–14). Формат як у phrases_0.txt.
+
+## ss3a_past | Коли я приїхав | Що сталося раніше за минуле | 1 | S | perfect,opinion,character
+- Cuando llegué a la estación, el autobús ya había salido. | Коли я прийшов на станцію, автобус уже поїхав.
+- Nunca había visto una ciudad tan bonita. | Я ніколи не бачив такого гарного міста.
+- Una mujer muy generosa me ayudó con la maleta. | Дуже щедра жінка допомогла мені з валізою.
+- Me parece que la gente aquí es muy curiosa. | Мені здається, люди тут дуже допитливі.
+- Al principio yo era bastante tímido. | Спочатку я був доволі сором'язливий.
+- Mi hermana y yo decidimos volver el año siguiente. | Ми із сестрою вирішили повернутися наступного року.
+## ss3a_money | Гроші й навчання | Як накопичити на курс | 1 | S | money,education,linkers2
+- Quiero hacer una formación, aunque es bastante cara. | Я хочу пройти навчання, хоча воно доволі дороге.
+- No me gusta tener deudas, así que ahorro cada mes. | Я не люблю боргів, тож щомісяця відкладаю.
+- Desayuno en casa en vez de ir a la cafetería. | Я снідаю вдома замість ходити в кав'ярню.
+- Mi hermano me ha prestado un poco de dinero. | Брат позичив мені трохи грошей.
+- El curso es difícil. Sin embargo, aprendo mucho. | Курс складний. Однак я багато вчуся.
+- Con este certificado voy a ganar más. | Із цим сертифікатом я зароблятиму більше.
+## sd3a_flat | Дивимося квартиру | Питаєш про оренду | 1 | D | home2,money,opinion
+P Pase, pase. Este es el salón. | Заходьте, заходьте. Це вітальня.
+- Es muy luminoso. ¿Los muebles están incluidos? | Дуже світла. Меблі входять у ціну?
+P Sí, y la calefacción es nueva. | Так, і опалення нове.
+- ¿Qué gastos de casa hay? | Які тут витрати на житло?
+P La luz y el agua, unos noventa euros al mes. | Світло й вода, близько дев'яноста євро на місяць.
+- ¿Y cuándo firmamos el contrato de alquiler? | А коли підпишемо договір оренди?
+P Si le gusta, mañana mismo. | Якщо вам подобається, то вже завтра.
+- Me gusta mucho, pero tengo que pensarlo. | Мені дуже подобається, але я маю подумати.
+## sd3a_server | Сервер не відповідає | Розмова з колегою | 1 | D | it_systems,work3,it_dev
+P Oye, ¿tú tienes acceso a la base de datos? | Слухай, ти маєш доступ до бази даних?
+- No, el servidor no responde desde las nueve. | Ні, сервер не відповідає з дев'ятої.
+P ¡Qué mal! La fecha límite es hoy. | Погано! Крайній термін сьогодні.
+- Creo que es un problema de la red. | Гадаю, це проблема з мережею.
+P ¿Has avisado al director? | Ти попередив директора?
+- Sí, y el programador ya lo está mirando. | Так, і програміст уже дивиться.
+P Vale, entonces preparo el informe. | Гаразд, тоді я готую звіт.
+## ss3b_plans | Мої плани | Що буде і що може бути | 2 | S | plans2,fitness,housing
+- Probablemente nos mudamos en otoño. | Мабуть, ми переїдемо восени.
+- Espero que el nuevo barrio sea tranquilo. | Сподіваюся, новий район буде спокійний.
+- Ya hemos pagado la fianza. | Ми вже заплатили заставу.
+- Tengo intención de ir andando al trabajo. | Я маю намір ходити на роботу пішки.
+- Así voy a estar en forma sin gimnasio. | Так я буду у формі без спортзалу.
+- Todo depende del contrato. | Усе залежить від договору.
+## ss3b_rules | Можна й не можна | Правила і хто що сказав | 2 | S | modals,reported,feelings3
+- En la oficina hay que llevar una tarjeta. | В офісі треба мати при собі картку.
+- Aquí está prohibido hacer fotos. | Тут заборонено фотографувати.
+- No hace falta llamar antes de venir. | Не потрібно дзвонити перед приходом.
+- Mi compañero admite que estaba impaciente. | Колега визнає, що був нетерплячий.
+- El jefe dice que se puede trabajar en casa. | Начальник каже, що можна працювати вдома.
+- Todos nos quedamos muy aliviados. | Нам усім дуже полегшало.
+## sd3b_return | Повертаю праску | Несправний товар | 2 | D | shopping2,services,feelings3
+P Buenas tardes, dígame. | Добрий день, слухаю вас.
+- Compré esta plancha ayer y está defectuosa. | Я купив цю праску вчора, а вона несправна.
+P Lo siento mucho. ¿Tiene el recibo? | Дуже шкода. Чек маєте?
+- Sí, aquí está. Quiero un reembolso, por favor. | Так, ось він. Я хочу повернути гроші, будь ласка.
+P Claro, está en garantía. Rellene este formulario. | Звісно, вона на гарантії. Заповніть цей бланк.
+- ¿Dónde pongo la firma? | Де поставити підпис?
+P Aquí abajo. El dinero llega en tres días. | Тут унизу. Гроші прийдуть за три дні.
+- Perfecto, me quedo más tranquilo. | Чудово, тепер мені спокійніше.
+## sd3b_api | Новий проєкт | Обговорюємо завдання | 2 | D | project,it_tools,docs_api
+P ¿Cómo va el proyecto? | Як просувається проєкт?
+- Bien, ya estamos en la segunda fase. | Добре, ми вже на другому етапі.
+P ¿Has fusionado la rama nueva? | Ти вже злив нову гілку?
+- Todavía no, el script da un error. | Ще ні, скрипт видає помилку.
+P ¿Has leído la documentación? | Ти читав документацію?
+- Sí, creo que falta un parámetro. | Так, гадаю, бракує одного параметра.
+P Pues lo miramos juntos después de comer. | То подивимося разом після обіду.
+## ss3c_road | Переїзд у грозу | Дорога, погода, коробки | 3 | S | driving,weather3,moving
+- El día de la mudanza hacía muy mal tiempo. | У день переїзду була дуже погана погода.
+- El pronóstico hablaba de lluvia y truenos. | Прогноз обіцяв дощ і грім.
+- Metimos las cajas de cartón en la furgoneta. | Ми поклали картонні коробки у фургон.
+- En la autopista había un accidente. | На автомагістралі сталася аварія.
+- Después no encontrábamos sitio para aparcar. | Потім ми не могли знайти місця, щоб припаркуватися.
+- Por suerte, las cosas frágiles llegaron bien. | На щастя, крихкі речі доїхали цілими.
+## ss3c_series | Вечір із серіалом | Раніше і тепер | 3 | S | series,flavour,used_to
+- Antes solía ir al cine cada semana. | Раніше я зазвичай ходив у кіно щотижня.
+- Hoy en día veo las series en casa. | Тепер я дивлюся серіали вдома.
+- Esta tiene un argumento muy bueno. | У цього дуже хороший сюжет.
+- Pongo los subtítulos en español. | Я вмикаю субтитри іспанською.
+- Ceno verdura y un poco de pan crujiente. | Я вечеряю овочами й шматочком хрусткого хліба.
+- Ya no me duermo delante de la televisión. | Я більше не засинаю перед телевізором.
+## sd3c_job | Співбесіда | Розповідаєш про себе | 3 | D | jobhunt,character2,it_web2
+P Buenos días. He leído su currículum. | Добрий день. Я прочитав ваше резюме.
+- Gracias. Me interesa mucho esta oferta de trabajo. | Дякую. Мене дуже цікавить ця вакансія.
+P ¿Tiene experiencia con el diseño web? | Ви маєте досвід у вебдизайні?
+- Sí, he hecho tres páginas para tiendas. | Так, я зробив три сайти для магазинів.
+P ¿Cómo es usted en el trabajo? | Який ви в роботі?
+- Soy servicial y un poco terco con los detalles. | Я готовий допомогти і трохи впертий щодо деталей.
+P ¿Busca un puesto a tiempo completo? | Шукаєте роботу на повний день?
+- Sí, y puedo empezar en marzo. | Так, і можу почати в березні.
+## sd3c_debug | Шукаємо збій | Програма не працює | 3 | D | it_debug,ai_check,docs_guide
+P ¿Está solucionado el fallo? | Збій уже усунено?
+- No, no puedo reproducir el error. | Ні, не можу відтворити помилку.
+P ¿Qué dice la inteligencia artificial? | А що каже штучний інтелект?
+- Su respuesta era inexacta. La he verificado. | Його відповідь була неточна. Я перевірив.
+P Entonces mira el registro de cambios. | Тоді подивися журнал змін.
+- Buena idea. Quizás hay una nota concreta. | Гарна думка. Може, там є конкретна примітка.
+P Y si no, hacemos una pausa y un café. | А якщо ні, зробимо перерву й вип'ємо кави.
+## ss3d_wedding | Весілля в саду | Святкуємо з друзями | 4 | S | wedding,garden,talk2
+- La ceremonia fue en un jardín precioso. | Церемонія була в чудовому саду.
+- La pareja había plantado un árbol allí. | Пара раніше посадила там дерево.
+- El padre de la novia dio un discurso corto. | Тато нареченої виголосив коротку промову.
+- Mi tía no dejaba de cotillear. | Моя тітка безперестанку пліткувала.
+- El novio me susurró que estaba nervioso. | Наречений прошепотів мені, що нервує.
+- Ahora están en Grecia de luna de miel. | Зараз вони в Греції на медовому місяці.
+## ss3d_help | Після бурі | Як люди допомагають | 4 | S | charity,disasters,sequence
+- De repente empezó un incendio forestal. | Раптом почалася лісова пожежа.
+- Primero tuvieron que evacuar a los mayores. | Спершу довелося евакуювати літніх людей.
+- Luego llegaron muchos voluntarios. | Потім прибуло багато волонтерів.
+- Nosotros donamos mantas y comida. | Ми пожертвували ковдри та їжу.
+- Al final no hubo heridos. | Зрештою ніхто не постраждав.
+- El pueblo es ahora más solidario que antes. | Село тепер дружніше, ніж раніше.
+## sd3d_doctor | Погано сплю | Записуєшся і розповідаєш | 4 | D | appointments,sleep,crime
+P Hola, ¿quería pedir cita? | Вітаю, ви хотіли записатися?
+- Sí, duermo muy mal desde hace un mes. | Так, я вже місяць дуже погано сплю.
+P ¿Ha pasado algo especial? | Сталося щось особливе?
+- Hubo un robo en mi casa y tengo pesadillas. | У мене вдома була крадіжка, і мені сняться жахіття.
+P Lo entiendo. ¿Es urgente? | Розумію. Це терміново?
+- No, puedo estar en la lista de espera. | Ні, можу побути в списку очікування.
+P Tengo un sitio el jueves a las once. | Є місце в четвер об одинадцятій.
+- Muy bien. ¿Me mandan un recordatorio? | Дуже добре. Ви надішлете нагадування?
+## sd3d_git | Конфлікт у коді | Просиш про допомогу | 4 | D | it_git,ai_prompt,docs_setup
+P ¿Qué te pasa con ese archivo? | Що в тебе з тим файлом?
+- Hay un conflicto y no sé qué cambio es el mío. | Тут конфлікт, і я не знаю, котра зміна моя.
+P Mira quién es el autor del cambio. | Подивися, хто автор зміни.
+- Los dos son míos. ¡Qué vergüenza! | Обидві мої. Який сором!
+P No pasa nada. Hazlo paso a paso. | Нічого страшного. Роби крок за кроком.
+- Voy a revertir el último. | Я скасую останню.
+P Y escribe una descripción más clara. | І напиши зрозуміліший опис.
+## ss3e_energy | Без світла | Як ми готуємося до зими | 5 | S | energy,inventions,traditions
+- Ayer estuvimos tres horas sin electricidad. | Учора ми три години були без світла.
+- Menos mal que tenemos un generador. | Добре, що в нас є генератор.
+- Con la batería externa cargo el móvil. | Павербанком я заряджаю телефон.
+- El vecino ha puesto una placa solar en el tejado. | Сусід поставив на даху сонячну панель.
+- Encendemos un farol, como antes. | Ми запалюємо ліхтар, як колись.
+- Para mis hijos ya es casi una tradición. | Для моїх дітей це вже майже традиція.
+## ss3e_office | Папери після травми | Довідки й друзі | 5 | S | paperwork,friendship,injuries
+- Me caí y tenía el tobillo muy hinchado. | Я впав, і щиколотка дуже набрякла.
+- Me hicieron una radiografía en el hospital. | У лікарні мені зробили рентген.
+- Un amigo íntimo me trajo las muletas. | Близький друг привіз мені милиці.
+- Ahora necesito un justificante para el trabajo. | Тепер мені потрібна довідка на роботу.
+- También tengo que rellenar una solicitud. | Ще мені треба заповнити заяву.
+- Por suerte, siempre puedo confiar en mis amigos. | На щастя, я завжди можу довіряти друзям.
+## sd3e_airport | Застрягли в аеропорту | Рейс перепродано | 5 | D | travel5,friendship,choices
+P Lo siento, hay sobreventa en este vuelo. | Вибачте, на цей рейс продано забагато квитків.
+- ¿Cómo? ¡Tengo una escala en Roma! | Як це? У мене пересадка в Римі!
+P Puede elegir: otro vuelo o el dinero. | Можете вибрати: інший рейс або гроші.
+- Prefiero otro vuelo. ¿Y mi maleta? | Краще інший рейс. А моя валіза?
+P Va a estar en la recogida de equipajes. | Вона буде на видачі багажу.
+- Quiero poner también una reclamación. | Я ще хочу подати скаргу.
+P Por supuesto. En el mostrador cinco. | Звісно. Біля стійки п'ять.
+- Bueno, un conocido me echa una mano aquí. | Гаразд, один знайомий мені тут допоможе.
+## sd3e_pc | Гарячий ноутбук | Чому шумить комп'ютер | 5 | D | it_hardware,ai_local,docs_faq
+P ¡Qué ruido hace tu ordenador! | Як твій комп'ютер шумить!
+- Es el ventilador. Estoy usando un modelo local. | Це вентилятор. Я користуюся локальною моделлю.
+P ¿Y funciona sin conexión? | І вона працює без інтернету?
+- Sí, pero el procesador se calienta mucho. | Так, але процесор дуже гріється.
+P ¿Has mirado las preguntas frecuentes? | Ти дивився часті запитання?
+- Dicen que necesito más memoria. | Там кажуть, що треба більше пам'яті.
+P Pues abre la ventana y pide una tarjeta gráfica nueva. | То відчини вікно й замов нову відеокарту.
+## ss3f_history | Старі фотографії | Родинна історія | 6 | S | history,photos,body_lang
+- Al fondo de la foto se ve una fortaleza. | На задньому плані світлини видно фортецю.
+- La sacaron unos años antes de la guerra. | Її зробили за кілька років до війни.
+- Mi bisabuelo no sonríe en ningún retrato. | Мій прадід не усміхається на жодному портреті.
+- Frunce el ceño y da la mano a un amigo. | Він хмуриться і тисне руку другові.
+- Guardamos estos álbumes como un tesoro. | Ми бережемо ці альбоми як скарб.
+- Ojalá mis nietos vivan siempre en paz. | Хай мої онуки завжди живуть у мирі.
+## ss3f_wish | Якби я міг | Мрії, обіцянки, харчування | 6 | S | if_would,promises,diet
+- Me gustaría comer mejor este año. | Цього року я хотів би краще харчуватися.
+- Sería bueno tomar el té sin azúcar. | Було б добре пити чай без цукру.
+- En tu lugar, yo dormiría más. | На твоєму місці я більше спав би.
+- Tendría más energía por las mañanas. | Я мав би більше енергії вранці.
+- He hecho una promesa y la quiero cumplir. | Я дав обіцянку й хочу її дотримати.
+- No puedo garantizar que sea fácil. | Не можу гарантувати, що буде легко.
+## sd3f_neighbour | Сусід і собака | Домовляємося спокійно | 6 | D | neighbours,pet_care,promises
+P Perdone, ¿es suyo el perro del tercero? | Вибачте, це ваш собака на третьому?
+- Sí, ¿hace mucho ruido? | Так, він дуже шумить?
+P Un poco, sobre todo por la noche. | Трохи, особливо вночі.
+- Lo siento. Hasta ahora vivía en un refugio de animales. | Вибачте. Досі він жив у притулку.
+P Pobrecito. ¿Lo saca usted mucho? | Бідолашний. Ви часто його вигулюєте?
+- Dos veces, pero puedo sacarlo una vez más. | Двічі, але можу вигулювати ще раз.
+P Estaría muy bien, gracias. | Було б дуже добре, дякую.
+- Se lo prometo. No quería molestar. | Обіцяю. Я не хотів заважати.
+## sd3f_release | Випуск версії | Чи все готово | 6 | D | it_release,ai_code,docs_tutorial
+P ¿Está listo el lanzamiento? | Випуск готовий?
+- Casi. Falta la revisión de código. | Майже. Лишилася перевірка коду.
+P ¿La versión de prueba es estable? | Тестова версія стабільна?
+- Sí, y hemos simplificado un algoritmo. | Так, і ми спростили один алгоритм.
+P ¡Qué bien! ¿Y el ejemplo para principiantes? | Як добре! А приклад для початківців?
+- Ya está en el primer capítulo. | Він уже в першому розділі.
+P Entonces publicamos el lunes. | Тоді публікуємо в понеділок.
+## ss3g_habits | Мої звички | Дитинство й сьогодні | 7 | S | habits,memories,parenting
+- De niño leía todas las noches. | У дитинстві я читав щовечора.
+- Mis padres no me dejaban ver la televisión. | Батьки не дозволяли мені дивитися телевізор.
+- Todavía recuerdo la voz de mi madre. | Я досі пам'ятаю мамин голос.
+- Ahora leo a diario con mi hijo. | Тепер я щодня читаю із сином.
+- De vez en cuando escribimos un diario juntos. | Час від часу ми разом ведемо щоденник.
+- Es un hábito muy fácil de mantener. | Це звичка, яку дуже легко підтримувати.
+## ss3g_relative | Той, що мені потрібен | Складні речення з que, donde | 7 | S | relative,fashion,medicine
+- La chaqueta que compré está pasada de moda. | Куртка, яку я купив, уже старомодна.
+- La farmacia donde trabajo cierra a las ocho. | Аптека, де я працюю, зачиняється о восьмій.
+- Eso es exactamente lo que necesito. | Це саме те, що мені потрібно.
+- La mujer que recetó este antibiótico es mi tía. | Жінка, яка виписала цей антибіотик, — моя тітка.
+- Todo lo que lleva Clara es elegante. | Усе, що носить Клара, елегантне.
+- Busco un libro cuyo título no recuerdo. | Шукаю книжку, назви якої не пам'ятаю.
+## sd3g_football | Після матчу | Сперечаємося про гру | 7 | D | football,conflict,festival
+P ¿Viste el partido de ayer? | Ти бачив учорашній матч?
+- Sí, ese penalti fue un error. | Так, той пенальті був помилкою.
+P ¡Qué va! Estaba clarísimo. | Та де! Усе було ясніше ясного.
+- El árbitro necesita gafas. | Судді потрібні окуляри.
+P Venga, no quiero una discusión por el fútbol. | Та годі, не хочу сваритися через футбол.
+- Tienes razón. Vamos a hacer las paces. | Маєш рацію. Мирімося.
+P ¿Vienes esta noche al festival? | Прийдеш увечері на фестиваль?
+- Claro, me han dicho que hay muy buen ambiente. | Звісно, кажуть, там чудова атмосфера.
+## sd3g_account | Не можу увійти | Дзвінок у підтримку | 7 | D | it_accounts,it_files,ai_data
+P Atención al cliente, ¿en qué puedo ayudarle? | Служба підтримки, чим можу допомогти?
+- He olvidado la contraseña y mi cuenta está bloqueada. | Я забув пароль, і мій акаунт заблоковано.
+P Le envío un código de seguridad. | Надсилаю вам код безпеки.
+- Ya lo tengo. ¿Y mis archivos? | Уже маю. А мої файли?
+P No se ha perdido nada. | Нічого не зникло.
+- ¿Usan ustedes mis datos para algo? | Ви якось використовуєте мої дані?
+P Solo para la estadística, y sin nombres. | Лише для статистики, і без імен.
+## ss3h_border | На кордоні | Нерви й добрі поради | 8 | S | at_border,stress2,advice
+- En el paso fronterizo había una cola enorme. | На пункті пропуску була величезна черга.
+- Llegamos agotados después de seis horas. | Ми доїхали виснажені після шести годин.
+- El policía miró el visado con atención. | Поліцейський уважно подивився на візу.
+- Mi amigo me aconsejó llevar agua y fruta. | Друг порадив мені взяти воду й фрукти.
+- Hice caso, y fue una buena idea. | Я послухався, і це була добра думка.
+- Más vale viajar de noche. | Краще їхати вночі.
+## ss3h_recipe | Бабусин рецепт | Готуємо разом | 8 | S | recipes,skills,decorating
+- Primero hay que batir tres huevos. | Спершу треба збити три яйця.
+- Después añadimos dos cucharadas de harina. | Потім додаємо дві столові ложки борошна.
+- Cocinar no es mi punto fuerte. | Готувати — не моя сильна сторона.
+- Pero mi abuela tiene mucho talento. | Але моя бабуся має великий талант.
+- Mientras tanto, mi abuelo pinta la cocina. | Тим часом дідусь фарбує кухню.
+- ¡Hay harina hasta en los azulejos! | Борошно навіть на кахлях!
+## sd3h_bike | Велосипед зламався | У майстерні громади | 8 | D | bike,returns,community
+P Hola, ¿qué le pasa a tu bici? | Привіт, що з твоїм велосипедом?
+- Tengo una rueda pinchada y el pedal roto. | У мене пробите колесо і зламана педаль.
+P ¿La has comprado hace poco? | Ти купив його нещодавно?
+- Sí, pero he perdido el tique de compra. | Так, але я загубив чек.
+P No importa. Aquí la reparamos gratis. | Не страшно. Тут ми лагодимо безкоштовно.
+- ¿De verdad? ¿Es una asociación? | Справді? Це громадська організація?
+P Sí, somos vecinos del barrio. | Так, ми сусіди з району.
+- Entonces quiero hacer una donación. | Тоді я хочу зробити пожертву.
+## sd3h_install | Не встановлюється | Допомога по телефону | 8 | D | it_install,it_os,docs_readme
+P ¿Has descargado el instalador? | Ти завантажив інсталятор?
+- Sí, está en el escritorio. | Так, він на робочому столі.
+P ¿Qué sistema operativo tienes? | Яка в тебе операційна система?
+- Uno bastante antiguo. ¿Es compatible? | Доволі стара. Вона сумісна?
+P Mira la introducción, allí lo explican. | Подивися вступ, там це пояснено.
+- Dice que falta una actualización. | Там сказано, що бракує оновлення.
+P Pues instálala y después haz un reinicio. | То встанови його, а потім перезапусти.
+## ss3i_time | Перший день | Робота, рахунки, час | 9 | S | time_mgmt,bills,first_day
+- En mi primer día me dieron una agenda. | У перший день мені дали щоденник.
+- La persona de contacto se llama Lucía. | Контактну особу звати Лусія.
+- Mi prioridad es conocer al equipo. | Мій пріоритет — познайомитися з командою.
+- Aprovecho la pausa para pagar una factura. | У перерві я оплачую рахунок.
+- El importe es más alto que el mes pasado. | Сума більша, ніж минулого місяця.
+- Tengo que planificar mejor mis gastos. | Мені треба краще планувати витрати.
+## ss3i_market | На ринку | Купуємо й торгуємося | 9 | S | market,intensifiers,sales
+- El mercadillo es especialmente bonito en verano. | Вуличний ринок особливо гарний улітку.
+- Las verduras de la zona son realmente buenas. | Місцеві овочі справді добрі.
+- Compré una caja de fruta increíblemente barata. | Я купив ящик фруктів неймовірно дешево.
+- Al comerciante le gusta regatear. | Торговець любить поторгуватися.
+- En las tiendas nadie hace eso. | У магазинах ніхто так не робить.
+- Vuelvo a casa totalmente feliz. | Я повертаюся додому цілком щасливий.
+## sd3i_hotel | Заселення в готель | Бронювання й авто | 9 | D | hotel2,travel_booking,car_rent
+P Bienvenido. ¿Tiene una reserva? | Ласкаво просимо. У вас є бронювання?
+- Sí, aquí está la confirmación. | Так, ось підтвердження.
+P ¿Con desayuno o con pensión completa? | Зі сніданком чи з повним пансіоном?
+- Con desayuno. ¿A qué hora abre el comedor? | Зі сніданком. О котрій відчиняється їдальня?
+P A las siete. Esta es la tarjeta de la habitación. | О сьомій. Ось ключ-картка від номера.
+- Gracias. ¿Dónde dejo el coche de alquiler? | Дякую. Де залишити орендоване авто?
+P En el garaje, es gratis para clientes. | У гаражі, для клієнтів безкоштовно.
+- ¡Estupendo! ¿Y hay minibar? | Чудово! А мінібар є?
+## sd3i_phone | Новий тариф | Обираєш мобільний зв'язок | 9 | D | phone_plan,it_browser,it_sheets
+P ¿Qué tarifa tiene ahora? | Який у вас зараз тариф?
+- Una muy cara, y no me quedan datos móviles. | Дуже дорогий, і мобільні дані закінчилися.
+P Esta tiene internet ilimitado. | Ось цей має безлімітний інтернет.
+- ¿Hay permanencia? | Є мінімальний термін договору?
+P No, puede cambiar de compañía cuando quiera. | Ні, можете змінити оператора, коли захочете.
+- Déjeme comparar los precios en una hoja de cálculo. | Дайте порівняю ціни в електронній таблиці.
+P Claro. Todo está en nuestra página. | Звісно. Усе є на нашому сайті.
+## ss3j_theatre | Вечір у театрі | Враження і відчуття | 10 | S | theatre,sensations,running
+- Llegamos corriendo y sin aliento. | Ми прибігли захекані.
+- El telón ya estaba subiendo. | Завіса вже підіймалася.
+- El papel principal lo hacía un actor joven. | Головну роль грав молодий актор.
+- Había un olor a madera vieja. | Пахло старим деревом.
+- El aplauso duró cinco minutos. | Оплески тривали п'ять хвилин.
+- El próximo estreno es en noviembre. | Наступна прем'єра в листопаді.
+## ss3j_exam | Іспит і чутки | Правда чи брехня | 10 | S | exams,rumours,apologies
+- Por lo visto, el examen oral es muy difícil. | Схоже, усний іспит дуже складний.
+- Mi amigo exagera un poco. | Мій друг трохи перебільшує.
+- He repasado los verbos toda la semana. | Я цілий тиждень повторював дієслова.
+- La verdad es que tengo miedo de suspender. | Правду кажучи, я боюся провалити.
+- El profesor pidió perdón por el retraso. | Викладач вибачився за затримку.
+- Al final aprobé, y sin copiar. | Зрештою я склав, і не списуючи.
+## sd3j_meeting | Онлайн-нарада | Мікрофон, план, рішення | 10 | D | meetings,remote_work,it_chat
+P ¿Me oís bien? Empezamos la reunión virtual. | Чуєте мене добре? Починаємо онлайн-нараду.
+- Sí, te oímos. ¿Cuál es el orden del día? | Так, чуємо. Який порядок денний?
+P Primero, el horario flexible. | Спершу гнучкий графік.
+- Yo prefiero trabajar desde casa los viernes. | Я волію щоп'ятниці працювати з дому.
+P ¿Hacemos una votación en el grupo de chat? | Проголосуємо в груповому чаті?
+- Buena idea. ¿Quién escribe el acta hoy? | Гарна думка. Хто сьогодні веде протокол?
+P Hoy te toca a ti. | Сьогодні твоя черга.
+- Vale, ya estoy conectado. | Гаразд, я вже онлайн.
+## sd3j_print | Принтер не друкує | Код помилки | 10 | D | it_printer,docs_errors,ai_limits
+P ¿Por qué no imprime? | Чому він не друкує?
+- Hay un atasco de papel. | Застряг папір.
+P Ya lo he quitado, y sigue igual. | Я вже його витягнув, а все так само.
+- ¿Qué código de error sale? | Який код помилки з'являється?
+P El siete. He preguntado a la inteligencia artificial. | Сім. Я запитав штучний інтелект.
+- Cuidado, también puede equivocarse. | Обережно, він теж може помилитися.
+P Es verdad. ¡Solo faltaba tinta! | Правда. Просто бракувало чорнила!
+## ss3k_lost | Загублений рюкзак | Дорога на роботу | 11 | S | lost_found,reactions,commute
+- Esta mañana perdí la mochila en el metro. | Сьогодні вранці я загубив рюкзак у метро.
+- La busqué por todas partes. | Я всюди його шукав.
+- Dentro estaban las llaves y el abono de transporte. | Усередині були ключі й проїзний.
+- ¡Qué horror, pensé! | Який жах, подумав я!
+- Una chica la encontró en un asiento libre. | Одна дівчина знайшла його на вільному місці.
+- No quiso aceptar ninguna recompensa. | Вона не схотіла брати винагороди.
+## ss3k_budget | Бюджет на місяць | Покупки, прання, заощадження | 11 | S | budget,laundry,shopping_mall
+- Este mes tengo un presupuesto muy justo. | Цього місяця в мене дуже скромний бюджет.
+- Mis gastos fijos son demasiado altos. | Мої постійні витрати зависокі.
+- Ya no voy a la tintorería, lavo en casa. | Я більше не ходжу в хімчистку, перу вдома.
+- En los grandes almacenes solo miro. | В універмазі я лише дивлюся.
+- No puedo permitirme otro abrigo. | Я не можу дозволити собі ще одне пальто.
+- Mis ahorros crecen poco a poco. | Мої заощадження потроху ростуть.
+## sd3k_dentist | У стоматолога | Болить зуб | 11 | D | dentist,hospital,feedback
+P Abra la boca, por favor. ¿Dónde le duele? | Відкрийте рота, будь ласка. Де болить?
+- Aquí, a la derecha. | Тут, праворуч.
+P Tiene una caries bastante grande. | У вас доволі великий карієс.
+- ¿Me tiene que sacar la muela? | Доведеться виривати зуб?
+P No, tranquilo. Le pongo anestesia. | Ні, спокійно. Я зроблю вам анестезію.
+- ¡Menos mal! Tengo mucho miedo. | Слава богу! Я дуже боюся.
+P Ya está. ¿Le ha dolido? | Готово. Боліло?
+- Nada. Le voy a escribir un comentario positivo. | Зовсім ні. Я напишу вам позитивний відгук.
+## sd3k_ticket | Заявка в техпідтримку | Проблема з доступом | 11 | D | it_ticket,docs_config,ai_privacy
+P He visto su incidencia. ¿Qué ocurre? | Я бачив вашу заявку. Що сталося?
+- No puedo habilitar el correo. | Не можу увімкнути пошту.
+P ¿Me da acceso remoto? | Дасте мені віддалений доступ?
+- Sí, pero hay documentos confidenciales. | Так, але тут є конфіденційні документи.
+P No se preocupe, la conexión está cifrada. | Не хвилюйтеся, з'єднання зашифроване.
+- De acuerdo, ya puede entrar. | Гаразд, можете заходити.
+P Era una preferencia. Está resuelto. | Це було одне налаштування. Вирішено.
+## ss3l_winter | Зима в горах | Поїздка автобудинком | 12 | S | winter_sports,allergies,road_trip
+- Este invierno viajamos en autocaravana. | Цієї зими ми подорожуємо в будинку на колесах.
+- Hicimos una pausa en un área de descanso. | Ми зробили перерву на місці відпочинку.
+- Los niños se llevaron el trineo. | Діти взяли із собою санки.
+- La pista de esquí estaba llena de gente. | На лижній трасі було повно людей.
+- Yo prefiero la pista de hielo. | Мені більше подобається ковзанка.
+- En la montaña no hay polen, ¡qué alivio! | У горах немає пилку, яке полегшення!
+## ss3l_hobby | Наші захоплення | Шиття, ігри, риболовля | 12 | S | sewing,board_games,fishing
+- Mi mujer ha comprado una máquina de coser. | Моя дружина купила швейну машинку.
+- Yo prefiero salir en barca con mi caña de pescar. | А я волію вийти човном зі своєю вудкою.
+- El sábado mi hijo pescó una trucha enorme. | У суботу мій син упіймав величезну форель.
+- Cuando llueve, jugamos al ajedrez. | Коли йде дощ, ми граємо в шахи.
+- Mi hija conoce todas las reglas del juego. | Донька знає всі правила гри.
+- A veces mi suegro hace trampa. | Іноді тесть шахраює.
+## sd3l_salon | У перукаря | Нова зачіска | 12 | D | salon,compliments,manners
+P Buenas tardes. ¿Cómo lo quiere? | Добрий день. Як вас підстригти?
+- Solo un poco más corto, por favor. | Лише трохи коротше, будь ласка.
+P ¿Quiere teñirse también? | Фарбувати теж будемо?
+- No, gracias. Me gusta mi color. | Ні, дякую. Мені подобається мій колір.
+P Es verdad, le queda muy bien. | І справді, вам дуже личить.
+- ¡Gracias por el cumplido! | Дякую за комплімент!
+P Podemos tutearnos, si quieres. | Можемо перейти на «ти», якщо хочеш.
+- Claro. ¡Qué peinado tan bonito, estoy encantado! | Звісно. Яка гарна зачіска, я в захваті!
+## sd3l_backup | Зникла презентація | Рятуємо файл | 12 | D | it_storage,it_edit,ai_work
+P ¿Qué te pasa? Estás pálido. | Що з тобою? Ти блідий.
+- He borrado la presentación. | Я видалив презентацію.
+P ¿Puedes recuperar el archivo? | Можеш відновити файл?
+- No lo sé. No hice una copia. | Не знаю. Я не зробив копії.
+P Mira en el disco externo. | Подивися на зовнішньому диску.
+- ¡Aquí está la primera versión! | Ось перша версія!
+P Menos mal. Ahora hay que rehacer solo el final. | Добре, що так. Тепер треба переробити лише кінець.
+## ss3m_uni | Перший рік в університеті | Навчання і страхи | 13 | S | university,library,fears
+- He conseguido una beca para estudiar en Sevilla. | Я отримав стипендію на навчання в Севільї.
+- Vivo en una residencia de estudiantes muy moderna. | Я живу в дуже сучасному гуртожитку.
+- Paso las tardes en la sala de lectura. | По обіді я сиджу в читальній залі.
+- La primera clase magistral me dio pánico. | Перша лекція нагнала на мене паніку.
+- Había que hablar delante de cien personas. | Треба було говорити перед сотнею людей.
+- Me enfrenté a mi miedo y salió bien. | Я подолав свій страх, і все вдалося.
+## ss3m_house | Старий будинок | Ремонт за ремонтом | 13 | S | house_problems,building,car_parts
+- En el dormitorio hay una gotera. | У спальні протікає стеля.
+- Han encontrado moho detrás del armario. | За шафою знайшли плісняву.
+- La casa es de ladrillo y tiene cien años. | Будинок цегляний, і йому сто років.
+- El arquitecto dice que los cimientos son buenos. | Архітектор каже, що фундамент добрий.
+- Llevamos el cemento en el asiento trasero. | Ми веземо цемент на задньому сидінні.
+- La obra va a durar todo el año. | Будівництво триватиме цілий рік.
+## sd3m_park | У парку розваг | Куди підемо спершу | 13 | D | amusement_park,park_day,food_review
+P ¿Subimos a la montaña rusa? | Покатаємося на американських гірках?
+- Ni loco. Prefiero la noria. | Нізащо. Краще оглядове колесо.
+P ¡Qué miedoso eres! | Який ти боягуз!
+- Es que acabo de comer. | Просто я щойно поїв.
+P Bueno, nos sentamos un rato a la sombra. | Гаразд, посидимо трохи в тіні.
+- Compro algodón de azúcar para los dos. | Я куплю солодкої вати на двох.
+P Dicen que aquí la calidad es excelente. | Кажуть, якість тут чудова.
+- Entonces hay que volver el año que viene. | Тоді треба приїхати й наступного року.
+## sd3m_form | Форма на сайті | Заповнюємо разом | 13 | D | it_forms,it_smart,docs_migration
+P ¿Te ayudo con el formulario? | Допомогти тобі з формою?
+- Sí, dice que está incompleto. | Так, пише, що вона неповна.
+P Falta tu fecha de nacimiento. | Бракує твоєї дати народження.
+- Ah, es un campo obligatorio. | А, це обов'язкове поле.
+P Y marca esa casilla de abajo. | І познач той прапорець унизу.
+- Hecho. Ahora puedo controlar la calefacción desde el móvil. | Готово. Тепер я можу керувати опаленням із телефону.
+P ¡Qué casa tan inteligente! | Який розумний дім!
+## ss3n_retire | Дідусь на пенсії | Нове життя | 14 | S | retirement,storytelling,yoga
+- Mi abuelo se ha jubilado este año. | Цього року мій дідусь вийшов на пенсію.
+- Tiene mucho más tiempo de ocio. | У нього значно більше дозвілля.
+- Hace yoga en una esterilla azul. | Він займається йогою на синьому килимку.
+- Su equilibrio es mejor que el mío. | Рівновагу він тримає краще за мене.
+- Por las noches cuenta cuentos a mis hijos. | Вечорами він розповідає моїм дітям казки.
+- El protagonista siempre se llama como él. | Головного героя завжди звати, як його.
+## ss3n_flat | Квартира на трьох | Співмешканці й меблі | 14 | S | flatmates,furniture,second_hand
+- Comparto piso con dos estudiantes. | Я винаймаю квартиру з двома студентами.
+- Cada semana cambia el turno de limpieza. | Щотижня змінюється черга прибирати.
+- Compramos un sillón de segunda mano. | Ми купили вживане крісло.
+- Estaba usado, pero parecía como nuevo. | Воно було ношене, але виглядало як нове.
+- Tardamos tres horas en montar la cómoda. | Ми три години збирали комод.
+- Al final sobraron dos piezas. | Наприкінці лишилися дві зайві деталі.
+## sd3n_vet | Цуценя у ветеринара | Дорога й перше щеплення | 14 | D | vet,petrol_station,circus
+P ¡Qué cachorro tan bonito! ¿Cómo se llama? | Яке гарне цуценя! Як його звати?
+- Se llama Payaso, porque nos hace reír. | Його звати Клоун, бо він нас смішить.
+P ¿Está vacunado? | Він щеплений?
+- Todavía no. Y creo que tiene pulgas. | Ще ні. І, здається, у нього блохи.
+P Le pongo la vacuna y el microchip. | Зроблю щеплення й поставлю мікрочип.
+- ¿Tarda mucho? Tengo que echar gasolina. | Це довго? Мені треба заправитися.
+P Diez minutos. Es un perro muy valiente. | Десять хвилин. Дуже сміливий пес.
+- ¡Más valiente que yo! | Сміливіший за мене!
+## sd3n_pay | Оплата в застосунку | Шукаємо кав'ярню | 14 | D | it_payments,it_maps,docs_accessibility
+P ¿Me mandas tu ubicación? | Надішлеш мені своє місцезнаходження?
+- Ya la tienes. Es la ruta más corta. | Уже маєш. Це найкоротший маршрут.
+P ¿Se puede pagar con el móvil allí? | Там можна платити телефоном?
+- Sí, pero ayer tuve un pago rechazado. | Так, але вчора мій платіж відхилили.
+P ¿No sería una estafa? | А це не було шахрайство?
+- No, no veía bien la pantalla. | Ні, я погано бачив екран.
+P Pues aumenta el tamaño de letra. | То збільш розмір шрифту.

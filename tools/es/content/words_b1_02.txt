@@ -1,0 +1,145 @@
+# B1 частина 2.
+
+## plans2 | Плани і ймовірність | B1 | 2
+probablemente | - | мабуть, імовірно | Probablemente llego tarde. | Мабуть, я запізнюся. | mente
+seguramente | - | напевно | Seguramente está en casa. | Напевно, він удома. | mente
+esperar que | - | сподіватися, що | Espero que estés bien. | Сподіваюся, у тебе все добре. | subj
+tener intención de | - | мати намір | No tengo intención de mudarme. | Я не маю наміру переїжджати. | cion
+aplazar | - | переносити, відкладати | Tenemos que aplazar la cita. | Нам треба перенести зустріч. | z
+ojalá | - | от якби, хоч би | ¡Ojalá haga sol mañana! | Хоч би завтра було сонячно! | ojala
+depende | - | залежить | Depende del tiempo. | Залежить від погоди. | -
+
+## shopping2 | Покупки і повернення | B1 | 2
+el reembolso | - | повернення грошей | Quiero pedir un reembolso. | Я хочу попросити повернення грошей. | ee
+el cambio de talla | - | обмін на інший розмір | ¿Es posible un cambio de talla? | Можна обміняти на інший розмір? | b
+la ganga | - | вигідна покупка | ¡Este abrigo es una ganga! | Це пальто — справжня знахідка! | g
+las rebajas | id=las_rebajas | розпродаж | En enero empiezan las rebajas. | У січні починаються розпродажі. | j
+la marca | - | марка, бренд | ¿De qué marca es tu móvil? | Якої марки твій телефон? | c_k
+defectuoso | +defectuosa | несправний, бракований | El aparato está defectuoso. | Прилад бракований. | s
+la garantía | - | гарантія | La garantía es de dos años. | Гарантія на два роки. | io
+
+## fitness | Спорт і форма | B1 | 2
+el músculo | - | м'яз | Me duelen todos los músculos. | У мене болять усі м'язи. | acc
+estar en forma | - | бути у формі | Corro para estar en forma. | Я бігаю, щоб бути у формі. | -
+la dieta | - | дієта | Desde el lunes estoy a dieta. | З понеділка я на дієті. | ie
+el peso | - | вага | He perdido peso. | Я схуд. | s
+estirar | - | розтягувати | Hay que estirar las piernas. | Треба розтягнути ноги. | inf
+respirar | - | дихати | Respira despacio. | Дихай повільно. | r_ini
+la costumbre | - | звичка; звичай | Tengo la costumbre de correr. | У мене є звичка бігати. | c_k
+
+## housing | Оренда житла | B1 | 2
+el casero | id=el_casero | власник житла (орендодавець) | El casero vive en el primero. | Власник житла живе на другому поверсі. | c_k
+la fianza | - | застава, депозит | La fianza es un mes de alquiler. | Застава — місячна оренда. | z
+el contrato | - | договір | He firmado el contrato. | Я підписав договір. | r
+el barrio | - | район | Es un barrio tranquilo. | Це спокійний район. | rr
+amueblado | +amueblada | мебльований | Busco un piso amueblado. | Я шукаю мебльовану квартиру. | ue
+la planta baja | - | перший поверх | Vivo en la planta baja. | Я живу на першому поверсі. | planta
+la inmobiliaria | - | агенція нерухомості | Trabajo en una inmobiliaria. | Я працюю в агенції нерухомості. | r
+
+## feelings3 | Емоції і стан | B1 | 2
+aliviado | +aliviada | той, кому полегшало | Me siento muy aliviado. | Мені дуже полегшало. | v
+impaciente | - | нетерплячий | Los niños están impacientes. | Діти нетерпляче чекають. | c_th
+irritado | +irritada | роздратований | ¿Por qué estás tan irritado? | Чому ти такий роздратований? | rr
+ansioso | +ansiosa | тривожний | Antes del examen estoy ansioso. | Перед іспитом я тривожуся. | s
+relajado | +relajada | розслаблений | Después del baño estoy relajado. | Після ванни я розслаблений. | j
+frustrado | +frustrada | розчарований (невдачею) | Está frustrado con su trabajo. | Він розчарований своєю роботою. | -
+entusiasmado | +entusiasmada | у захваті | Estoy entusiasmado con el viaje. | Я в захваті від поїздки. | s
+
+## travel4 | Аеропорт | B1 | 2
+cancelar | - | скасовувати | Tengo que cancelar el vuelo. | Мені треба скасувати рейс. | c_th
+la puerta de embarque | - | вихід на посадку | ¿Cuál es la puerta de embarque? | Який вихід на посадку? | ue
+la tarjeta de embarque | - | посадковий талон | Su tarjeta de embarque, por favor. | Ваш посадковий талон, будь ласка. | qu
+la aduana | - | митниця | Pasamos la aduana sin problemas. | Ми без проблем пройшли митницю. | -
+declarar | - | декларувати | ¿Tiene algo que declarar? | Маєте що декларувати? | inf
+el seguro | id=el_seguro | страховка | El seguro cubre todo el viaje. | Страховка покриває всю поїздку. | g
+la conexión | - | пересадка; з'єднання | He perdido mi conexión en Madrid. | Я пропустив свою пересадку в Мадриді. | x
+
+## phrasal | Дієслово + de, a, con | B1 | 2
+dejar de | - | переставати, кидати | Quiero dejar de fumar. | Я хочу кинути курити. | dejar
+volver a | - | робити ще раз | Voy a volver a leerlo. | Я перечитаю це ще раз. | volver
+acabar de | - | щойно щось зробити | Acabo de llegar a casa. | Я щойно прийшов додому. | acabar
+acordarse de | - | пам'ятати, згадати | No puedo acordarme de su nombre. | Не можу згадати його ім'я. | refl
+soñar con | - | мріяти про; бачити уві сні | Es normal soñar con el mar. | Мріяти про море — це нормально. | enye
+contar con | - | розраховувати на | Puedes contar con mi ayuda. | Можеш розраховувати на мою допомогу. | -
+encargarse de | - | займатися, брати на себе | Yo voy a encargarme de la cena. | Я візьму на себе вечерю. | refl
+
+## modals | Треба, можна, варто | B1 | 2
+deber | - | мусити, бути повинним | Debes dormir más. | Ти маєш більше спати. | inf
+tener que | - | мати щось зробити | Vamos a tener que esperar. | Нам доведеться почекати. | tener_que
+hay que | - | треба (взагалі) | Hay que tener paciencia. | Треба мати терпіння. | hay_que
+hace falta | - | потрібно | No hace falta gritar. | Не потрібно кричати. | h
+está prohibido | - | заборонено | Está prohibido fumar aquí. | Тут заборонено курити. | h_in
+se puede | - | можна | ¿Se puede pasar? | Можна зайти? | ue
+ser capaz de | - | бути здатним | Tienes que ser capaz de hacerlo. | Ти маєш бути здатний це зробити. | z
+
+## reported | Хто що сказав | B1 | 2
+mencionar | - | згадувати | No quiso mencionar su nombre. | Він не захотів назвати її ім'я. | c_th
+admitir | - | визнавати | Es difícil admitir un error. | Важко визнати помилку. | inf
+negar | - | заперечувати | No lo puedo negar. | Не можу цього заперечити. | inf
+quejarse | - | скаржитися | Mi vecino siempre se quiere quejar. | Мій сусід завжди хоче поскаржитися. | refl
+avisar | - | попереджати, повідомляти | Me puedes avisar por mensaje. | Можеш попередити мене повідомленням. | v
+describir | - | описувати | ¿Puedes describir al ladrón? | Можеш описати злодія? | inf
+afirmar | - | стверджувати | No puedo afirmar eso. | Я не можу цього стверджувати. | inf
+
+## culture | Культура і дозвілля | B1 | 2
+el concierto | - | концерт | El concierto empieza a las diez. | Концерт починається о десятій. | c_th
+el público | - | публіка | El público aplaude mucho. | Публіка гучно аплодує. | acc
+la actuación | - | виступ | Su actuación fue increíble. | Його виступ був неймовірний. | cion
+la galería | - | галерея | En la galería hay cuadros modernos. | У галереї є сучасні картини. | io
+el festival | - | фестиваль | El festival dura tres días. | Фестиваль триває три дні. | stress_l
+la cultura | - | культура | Me interesa la cultura española. | Мене цікавить іспанська культура. | r
+el evento | - | подія, захід | Es un evento para toda la familia. | Це захід для всієї родини. | v
+
+## services | Пошта і банк | B1 | 2
+entregar | - | вручати, доставляти | Van a entregar el paquete hoy. | Посилку доставлять сьогодні. | inf
+el formulario | - | бланк, форма | Rellene este formulario, por favor. | Заповніть цей бланк, будь ласка. | r
+la firma | - | підпис | Falta su firma aquí. | Тут бракує вашого підпису. | r
+hacer cola | - | стояти в черзі | Tuvimos que hacer cola una hora. | Нам довелося годину стояти в черзі. | h
+la comisión | - | комісія | El banco cobra una comisión. | Банк бере комісію. | s
+la ventanilla | - | віконце (каса) | Pregunte en la ventanilla tres. | Запитайте у третьому віконці. | ll
+el trámite | - | формальність, процедура | Es un trámite muy largo. | Це дуже довга процедура. | acc
+
+## project | Проєкт і завдання | B1 | 2
+el proyecto | - | проєкт | El proyecto termina en mayo. | Проєкт закінчується у травні. | y
+la fase | - | етап | Estamos en la última fase. | Ми на останньому етапі. | s
+la revisión | - | перевірка | La revisión es el jueves. | Перевірка в четвер. | r_ini
+aprobar el plan | - | затвердити план | El director tiene que aprobar el plan. | Директор має затвердити план. | inf
+asignar | - | призначати | Voy a asignar las tareas. | Я розподілю завдання. | g
+el progreso | - | прогрес | Veo un gran progreso. | Я бачу великий прогрес. | g
+la carga de trabajo | - | обсяг роботи | La carga de trabajo es demasiado alta. | Обсяг роботи завеликий. | j
+
+## it_data | IT: дані і таблиці | B1 | 2
+la consulta de datos | - | запит до даних | La consulta de datos es lenta. | Запит до даних повільний. | -
+la columna | - | стовпець | Añade una columna más. | Додай ще один стовпець. | -
+el campo de texto | - | текстове поле | El campo de texto está vacío. | Текстове поле порожнє. | x
+filtrar | - | фільтрувати | Puedes filtrar por fecha. | Можна фільтрувати за датою. | inf
+ordenar los datos | - | сортувати дані | Quiero ordenar los datos por nombre. | Я хочу відсортувати дані за іменем. | inf
+el esquema | - | схема | Dibuja un esquema sencillo. | Намалюй просту схему. | idioma
+el registro | - | запис; реєстрація | Hay un registro por cada cliente. | На кожного клієнта є запис. | r_ini
+
+## it_tools | IT: термінал і Git | B1 | 2
+el terminal | - | термінал | Abre el terminal. | Відкрий термінал. | stress_l
+el comando | - | команда (термінала) | Escribe el comando otra vez. | Введи команду ще раз. | c_k
+la rama | - | гілка | He creado una rama nueva. | Я створив нову гілку. | r_ini
+fusionar | - | злити (гілки) | Hoy vamos a fusionar los cambios. | Сьогодні ми зіллємо зміни. | inf
+clonar | - | клонувати | Primero hay que clonar el repositorio. | Спершу треба клонувати репозиторій. | inf
+el script | - | скрипт | El script tarda un minuto. | Скрипт працює хвилину. | eng
+ejecutar | - | запускати, виконувати | Tienes que ejecutar el programa. | Треба запустити програму. | j
+
+## ai_use | ШІ: як ставити завдання | B1 | 2
+el contexto | - | контекст | Dale más contexto. | Дай йому більше контексту. | x
+la opinión del usuario | - | відгук користувача | Nos importa la opinión del usuario. | Нам важлива думка користувача. | s
+la indicación | - | вказівка | Sigue las indicaciones. | Дотримуйся вказівок. | cion
+preciso | +precisa | точний | Tu pregunta no es precisa. | Твоє запитання неточне. | c_th
+la limitación | - | обмеження | El modelo tiene limitaciones. | Модель має обмеження. | cion
+la privacidad | - | приватність | La privacidad es importante. | Приватність важлива. | d_fin
+el historial | - | історія (розмов) | Borra el historial del chat. | Видали історію чату. | h
+
+## docs_api | Документація: API | B1 | 2
+la interfaz | - | інтерфейс | La interfaz es muy sencilla. | Інтерфейс дуже простий. | z
+el parámetro | - | параметр | Falta un parámetro. | Бракує одного параметра. | acc
+el método | - | метод | Este método devuelve un número. | Цей метод повертає число. | acc
+el valor | - | значення; цінність | El valor no puede ser negativo. | Значення не може бути від'ємним. | v
+opcional | - | необов'язковий | El segundo campo es opcional. | Друге поле необов'язкове. | c_th
+la sintaxis | - | синтаксис | Hay un error de sintaxis. | Тут синтаксична помилка. | x
+la documentación | - | документація | La documentación está en línea. | Документація є онлайн. | cion

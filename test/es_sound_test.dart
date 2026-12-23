@@ -70,6 +70,9 @@ void main() {
     expect(scorePronunciation('el gato', 'elgato').score, 100);
     expect(scorePronunciation('perro', 'pero').score, lessThan(85));
     expect(scorePronunciation('el gato', 'buenos').verdict, PronVerdict.bad);
+    // Скорочення, якими розпізнавач записує цілі слова.
+    expect(scorePronunciation('el kilómetro', 'El Km.').score, 100);
+    expect(scorePronunciation('el rúter', 'El Router.').score, 100);
     expect(scorePronunciation('gracias', '').score, 0);
   }, skip: isEs ? null : 'лише Vymova ES');
 }
