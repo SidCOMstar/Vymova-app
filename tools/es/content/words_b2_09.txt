@@ -1,0 +1,145 @@
+# B2 частина 9.
+
+## proverbs | Прислів'я | B2 | 9
+la práctica hace al maestro | - | повторення — мати навчання | Tranquilo, la práctica hace al maestro. | Спокійно, повторення — мати навчання. | acc
+a quien madruga Dios le ayuda | - | хто рано встає, тому Бог дає | Levántate: a quien madruga Dios le ayuda. | Вставай: хто рано встає, тому Бог дає. | y
+más vale tarde que nunca | - | краще пізно, ніж ніколи | Has venido: más vale tarde que nunca. | Ти прийшов: краще пізно, ніж ніколи. | v
+no es oro todo lo que reluce | - | не все золото, що блищить | Cuidado, no es oro todo lo que reluce. | Обережно, не все золото, що блищить. | r_ini
+bien está lo que bien acaba | - | усе добре, що добре закінчується | Ya sabes, bien está lo que bien acaba. | Сам знаєш: усе добре, що добре закінчується. | ie
+las paredes oyen | - | і стіни мають вуха | Más bajo, las paredes oyen. | Тихіше, і стіни мають вуха. | y
+ojos que no ven | - | очі не бачать — серце не болить | Ojos que no ven, corazón que no siente. | Очі не бачать — серце не болить. | j
+
+## formal_linkers | Книжні сполучники | B2 | 9
+con respecto al | - | стосовно | No hay cambios con respecto al horario. | Стосовно розкладу змін немає. | c_k
+teniendo en cuenta | - | з огляду на | Teniendo en cuenta la hora, me voy. | З огляду на час, я йду. | gerundio
+al respecto | - | щодо цього | No tengo nada que decir al respecto. | Мені нічого сказати щодо цього. | c_k
+de acuerdo con | - | згідно з | De acuerdo con la ley, es ilegal. | Згідно із законом, це незаконно. | ue
+según los datos | - | за даними | Según los datos, somos más felices. | За даними, ми щасливіші. | g
+por medio de | - | за допомогою | Avisaron por medio de una carta. | Попередили листом. | -
+en base a | - | на основі | Decidimos en base a los resultados. | Ми вирішуємо на основі результатів. | s
+
+## spoken_grammar | Розмовні конструкції | B2 | 9
+qué le vamos a hacer | - | що поробиш | Llueve, ¡qué le vamos a hacer! | Іде дощ, що поробиш! | acc_q
+eso es todo | - | от і все | Solo quería verte, eso es todo. | Я просто хотів тебе побачити, от і все. | -
+es que | - | річ у тім, що | Es que no tengo tiempo. | Річ у тім, що я не маю часу. | -
+de todas formas | - | все одно, так чи інакше | De todas formas, gracias. | Все одно дякую. | -
+a ver | - | ану, подивімося | A ver, ¿qué ha pasado? | Ану, що сталося? | v
+deben de ser | - | мабуть (близько) | Deben de ser las cinco. | Мабуть, уже п'ята. | ~deber de — здогад, а просто deber — обов'язок.
+no me digas que | - | невже | No me digas que lo has olvidado. | Невже ти забув? | g
+
+## eco_fashion | Свідома мода | B2 | 9
+la moda rápida | - | швидка мода | La moda rápida contamina mucho. | Швидка мода дуже забруднює. | acc
+la ropa usada | - | вживаний одяг | Vende su ropa usada. | Вона продає свій вживаний одяг. | s
+el intercambio de ropa | - | обмін одягом | Hoy hay un intercambio de ropa. | Сьогодні обмін одягом. | b
+el algodón orgánico | - | органічна бавовна | Es de algodón orgánico. | Це з органічної бавовни. | acc
+el comercio justo | - | справедлива торгівля | Compro café de comercio justo. | Я купую каву справедливої торгівлі. | j
+dar una segunda vida | - | дати друге життя | Me gusta dar una segunda vida a la ropa. | Я люблю давати одягу друге життя. | v
+el fondo de armario | - | базовий гардероб | Es un buen fondo de armario. | Це хороший базовий гардероб. | r
+
+## epidemics | Епідемії | B2 | 9
+la epidemia | - | епідемія | La epidemia empezó en invierno. | Епідемія почалася взимку. | -
+la pandemia | - | пандемія | Durante la pandemia trabajé en casa. | Під час пандемії я працював удома. | -
+el contagio | - | зараження | El riesgo de contagio es bajo. | Ризик зараження низький. | ge
+la cuarentena | - | карантин | Estuvimos en cuarentena. | Ми були на карантині. | cua
+el periodo de incubación | - | інкубаційний період | El periodo de incubación es corto. | Інкубаційний період короткий. | cion
+la inmunidad | - | імунітет | La vacuna da inmunidad. | Вакцина дає імунітет. | d_fin
+el brote | - | спалах (хвороби) | Hay un brote de gripe en la escuela. | У школі спалах грипу. | -
+
+## donation | Донорство | B2 | 9
+donar sangre | - | здавати кров | Voy a donar sangre cada año. | Щороку я здаю кров. | g
+la donación de órganos | - | донорство органів | España es líder en donación de órganos. | Іспанія — лідер у донорстві органів. | cion
+el carné de donante | - | картка донора | Llevo el carné de donante en la cartera. | Я ношу картку донора в гаманці. | acc
+la médula ósea | - | кістковий мозок | Necesita un trasplante de médula ósea. | Йому потрібна пересадка кісткового мозку. | acc
+el donante | - | донор | El donante es anónimo. | Донор анонімний. | -
+el trasplante | - | пересадка, трансплантація | El trasplante fue un éxito. | Пересадка пройшла успішно. | -
+el grupo sanguíneo | - | група крові | ¿Cuál es tu grupo sanguíneo? | Яка в тебе група крові? | gu
+
+## road_rules | На дорозі | B2 | 9
+la prioridad de paso | - | перевага в русі | Aquí tienes prioridad de paso. | Тут у тебе перевага. | d_fin
+el límite de velocidad | - | обмеження швидкості | El límite de velocidad es de treinta. | Обмеження — тридцять. | acc
+la multa de tráfico | - | штраф за порушення ПДР | Me ha llegado una multa de tráfico. | Мені прийшов штраф. | acc
+perder puntos | - | втратити бали (з прав) | No quiero perder puntos del carné. | Я не хочу втратити бали з прав. | ~В Іспанії права мають 12 балів, і за порушення їх знімають.
+la zona de obras | - | зона ремонту | Reduce la velocidad en la zona de obras. | Зменш швидкість у зоні ремонту. | b
+ceder el paso | - | дати дорогу | Aquí hay que ceder el paso. | Тут треба дати дорогу. | c_th
+el radar | - | камера контролю швидкості | Hay un radar después del túnel. | Після тунелю камера. | stress_l
+
+## celebrations | Свята і вечірки | B2 | 9
+las bodas de oro | - | золоте весілля | Mis abuelos celebran sus bodas de oro. | Мої дідусь і бабуся святкують золоте весілля. | r
+la fiesta mayor | - | головне свято міста | En agosto es la fiesta mayor del pueblo. | У серпні в селі головне свято. | y
+la fiesta de inauguración | - | новосілля | Estáis invitados a la fiesta de inauguración. | Запрошуємо вас на новосілля. | au
+las campanadas | - | удари годинника на Новий рік | Vemos las campanadas en la tele. | Ми дивимося новорічні удари годинника по телевізору. | uvas
+la despedida de soltero | - | парубоцька вечірка | Fue una despedida de soltero muy tranquila. | Це була дуже спокійна парубоцька вечірка. | -
+el bautizo | - | хрестини | El bautizo es el domingo. | Хрестини в неділю. | au
+la verbena | - | народне гуляння | Bailamos en la verbena hasta las tres. | Ми танцювали на гулянні до третьої. | v
+
+## mortgage | Іпотека | B2 | 9
+amortizar | - | погашати (кредит) | Quiero amortizar la hipoteca antes. | Я хочу погасити іпотеку раніше. | z
+el tipo fijo | - | фіксована ставка | Prefiero un tipo fijo. | Я волію фіксовану ставку. | j
+refinanciar | - | рефінансувати | Podemos refinanciar la deuda. | Ми можемо рефінансувати борг. | c_th
+la entrada del piso | - | перший внесок за квартиру | Ahorramos para la entrada del piso. | Ми збираємо на перший внесок за квартиру. | -
+el plazo de pago | - | строк виплати | El plazo de pago es de treinta años. | Строк виплати — тридцять років. | z
+el tipo variable | - | змінна ставка | El tipo variable me da miedo. | Змінна ставка мене лякає. | v
+la cuota mensual | - | щомісячний платіж | La cuota mensual es de setecientos euros. | Щомісячний платіж — сімсот євро. | cua
+
+## disasters2 | Стихійні лиха | B2 | 9
+el maremoto | - | цунамі | El maremoto destruyó el puerto. | Цунамі зруйнувало порт. | r
+la erupción volcánica | - | виверження вулкана | Vimos una erupción volcánica. | Ми бачили виверження вулкана. | acc
+el desprendimiento de tierra | - | зсув ґрунту | Un desprendimiento de tierra cortó la carretera. | Зсув ґрунту перекрив дорогу. | ie
+la crecida del río | - | паводок | La crecida del río fue muy rápida. | Паводок прийшов дуже швидко. | c_th
+el tornado | - | торнадо | El tornado arrancó varios árboles. | Торнадо вирвало кілька дерев. | -
+la evacuación | - | евакуація | La evacuación duró dos horas. | Евакуація тривала дві години. | cua
+la protección civil | - | цивільний захист | Protección civil avisó a los vecinos. | Цивільний захист попередив мешканців. | v
+
+## home_energy | Енергія вдома | B2 | 9
+la bomba de calor | - | тепловий насос | Hemos instalado una bomba de calor. | Ми встановили тепловий насос. | stress_l
+el contador de la luz | - | електролічильник | El contador de la luz es nuevo. | Електролічильник новий. | z
+el gasto de calefacción | - | витрати на опалення | El gasto de calefacción se ha doblado. | Витрати на опалення подвоїлися. | cc
+el certificado energético | - | енергетичний сертифікат | El piso tiene certificado energético. | Квартира має енергетичний сертифікат. | ge
+la compañía eléctrica | - | постачальник електроенергії | He cambiado de compañía eléctrica. | Я змінив постачальника електроенергії. | enye
+el autoconsumo | - | власне споживання (від своїх панелей) | Con el autoconsumo pago la mitad. | Із власною електрикою я плачу вдвічі менше. | au
+en espera | - | у режимі очікування | La tele en espera también gasta. | Телевізор у режимі очікування теж споживає. | -
+
+## photography2 | Фотографія | B2 | 9
+la exposición a la luz | - | експозиція | La exposición a la luz fue demasiado larga. | Експозиція була задовга. | x
+la apertura del diafragma | - | діафрагма (отвір) | Cambia la apertura del diafragma. | Зміни діафрагму. | -
+la distancia focal | - | фокусна відстань | La distancia focal es corta. | Фокусна відстань коротка. | stress_l
+el trípode | - | штатив | De noche necesito el trípode. | Уночі мені потрібен штатив. | acc
+el tiempo de exposición | - | витримка | Baja el tiempo de exposición. | Зменш витримку. | x
+el encuadre | - | кадрування | Me gusta el encuadre de esta foto. | Мені подобається кадрування цього фото. | cua
+la profundidad de campo | - | глибина різкості | La profundidad de campo es pequeña. | Глибина різкості мала. | d_fin
+
+## it_login | Вхід і акаунти | B2 | 9
+el inicio de sesión | - | вхід в акаунт | El inicio de sesión es obligatorio. | Вхід в акаунт обов'язковий. | c_th
+la contraseña de un solo uso | - | одноразовий пароль | Te envío una contraseña de un solo uso. | Надсилаю тобі одноразовий пароль. | enye
+restablecer la contraseña | - | скинути пароль | Quiero restablecer la contraseña. | Я хочу скинути пароль. | enye
+el intento de acceso | - | спроба входу | Hubo un intento de acceso desde otro país. | Була спроба входу з іншої країни. | cc
+la cuenta bloqueada | - | заблокований акаунт | Tengo la cuenta bloqueada. | Мій акаунт заблокований. | ue
+el acceso único | - | єдиний вхід | Con el acceso único entro en todo. | З єдиним входом я заходжу всюди. | acc
+la huella dactilar | - | відбиток пальця | Entro con la huella dactilar. | Я заходжу за відбитком пальця. | h
+
+## it_mail | Пошта і розсилки | B2 | 9
+el reenvío | - | переадресація | He activado el reenvío de correo. | Я увімкнув переадресацію пошти. | io
+la respuesta automática | - | автовідповідь | Recibí una respuesta automática. | Я отримав автовідповідь. | au
+la lista de correo | - | список розсилки | Apúntame a la lista de correo. | Додай мене до списку розсилки. | rr
+en copia | - | у копії | Pon a tu jefa en copia. | Постав начальницю в копію. | c_k
+la copia oculta | - | прихована копія | Lo mandé en copia oculta. | Я надіслав це прихованою копією. | c_k
+el envío masivo | - | масова розсилка | El envío masivo sale el lunes. | Масова розсилка вийде в понеділок. | io
+la bandeja de salida | - | вихідні (листи) | El mensaje sigue en la bandeja de salida. | Лист досі у вихідних. | j
+
+## ai_assistant | ШІ-помічник у коді | B2 | 9
+la función de autocompletar | - | автодоповнення | Me gusta la función de autocompletar. | Мені подобається автодоповнення. | au
+reestructurar el código | - | переструктурувати код | Es hora de reestructurar el código. | Час переструктурувати код. | ee
+el asistente de programación | - | помічник програміста | El asistente de programación propone cambios. | Помічник програміста пропонує зміни. | cion
+el código generado | - | згенерований код | Revisa siempre el código generado. | Завжди перевіряй згенерований код. | ge
+crear pruebas | - | створювати тести | El asistente puede crear pruebas. | Помічник може створювати тести. | ue
+comparar versiones | - | порівнювати версії | La herramienta permite comparar versiones. | Інструмент дозволяє порівнювати версії. | v
+aceptar la propuesta | - | прийняти пропозицію | Pulsa aquí para aceptar la propuesta. | Натисни тут, щоб прийняти пропозицію. | ue
+
+## docs_flags | Функції за прапорцем | B2 | 9
+la función opcional | - | функція за вибором | Es una función opcional. | Це функція за вибором. | cion
+activar para todos | - | увімкнути для всіх | Mañana lo vamos a activar para todos. | Завтра ми ввімкнемо це для всіх. | v
+el despliegue gradual | - | поетапне впровадження | Preferimos un despliegue gradual. | Ми воліємо поетапне впровадження. | gu
+el interruptor de emergencia | - | аварійний вимикач | Hay un interruptor de emergencia. | Є аварійний вимикач. | rr
+la prueba con dos versiones | - | тест двох версій | Hicimos una prueba con dos versiones. | Ми провели тест двох версій. | v
+desactivado por defecto | - | вимкнено за замовчуванням | Está desactivado por defecto. | За замовчуванням це вимкнено. | v
+el ensayo sin cambios | - | пробний запуск без змін | Primero haz un ensayo sin cambios. | Спершу зроби пробний запуск без змін. | y

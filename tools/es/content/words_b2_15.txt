@@ -1,0 +1,145 @@
+# B2 частина 15.
+
+## animal_idioms | Ідіоми про тварин | B2 | 15
+estar como pez en el agua | - | почуватися як риба у воді | Me gusta estar como pez en el agua. | Мені подобається почуватися як риба у воді. | z
+la gallina de los huevos de oro | - | курка, що несе золоті яйця | El turismo es la gallina de los huevos de oro. | Туризм — це курка, що несе золоті яйця. | ll
+la edad del pavo | - | підлітковий вік | Mi hijo está en la edad del pavo. | У мого сина підлітковий вік. | ~Дослівно: вік індика.
+tener memoria de elefante | - | мати чудову пам'ять | Hay que tener memoria de elefante. | Тут треба мати чудову пам'ять. | ~Дослівно: слоняча пам'ять.
+dormir como un lirón | - | спати як бабак | Suelo dormir como un lirón. | Я зазвичай сплю як бабак. | ~Дослівно: як соня (гризун).
+el pez gordo | - | велике цабе | Es un pez gordo de la política. | Він велике цабе в політиці. | ~Дослівно: товста риба.
+aburrirse como una ostra | - | нудитися до смерті | Vas a aburrirte como una ostra. | Ти знудишся до смерті. | ~Дослівно: нудитися як устриця.
+
+## mood_idioms | Ідіоми про настрій | B2 | 15
+no caber en sí de alegría | - | не тямитися з радості | Parece no caber en sí de alegría. | Здається, вона не тямиться з радості. | b
+estar de capa caída | - | бути пригніченим, занепадати | El negocio parece estar de capa caída. | Справа, здається, занепадає. | acc
+estar como un niño con zapatos nuevos | - | радіти як дитина | Va a estar como un niño con zapatos nuevos. | Він радітиме як дитина. | ~Дослівно: як дитина в нових черевиках.
+levantarse con el pie izquierdo | - | встати не з тієї ноги | Hoy debí de levantarme con el pie izquierdo. | Сьогодні я, мабуть, встав не з тієї ноги. | ie
+estar muerto de miedo | +estar muerta de miedo | бути до смерті наляканим | Parecía estar muerto de miedo. | Здавалося, він до смерті наляканий. | ue
+pasarlo en grande | - | чудово провести час | Vamos a pasarlo en grande. | Ми чудово проведемо час. | -
+tener el corazón en un puño | - | хвилюватися, аж серце стискається | Es horrible tener el corazón en un puño. | Жахливо, коли від хвилювання стискається серце. | ~Дослівно: мати серце в кулаці.
+
+## life_goals | Мета в житті | B2 | 15
+la meta vital | - | мета в житті | ¿Cuál es tu meta vital? | Яка твоя мета в житті? | stress_l
+el sentido de la vida | - | сенс життя | Busca el sentido de la vida. | Він шукає сенс життя. | v
+la autorrealización | - | самореалізація | El trabajo no es la única autorrealización. | Робота — не єдиний спосіб самореалізації. | rr
+el sueño de la infancia | - | мрія дитинства | Cumplí mi sueño de la infancia. | Я здійснив мрію дитинства. | enye
+perseguir un sueño | - | іти за мрією | Hay que perseguir los sueños. | Треба йти за своїми мріями. | gu
+la fuerza de voluntad | - | сила волі | Tiene una fuerza de voluntad enorme. | У неї величезна сила волі. | z
+renunciar a algo | - | відмовитися від чогось | No quiero renunciar a mi sueño. | Я не хочу відмовлятися від своєї мрії. | c_th
+
+## inner_critic | Внутрішній критик | B2 | 15
+la baja autoestima | - | низька самооцінка | Sufre de baja autoestima. | Він страждає від низької самооцінки. | j
+la autocrítica | - | самокритика | Un poco de autocrítica viene bien. | Трохи самокритики не завадить. | au
+el sentimiento de culpa | - | почуття провини | No tengo sentimiento de culpa. | Я не відчуваю провини. | ie
+perdonarse | - | пробачити собі | Le cuesta perdonarse. | Йому важко собі пробачити. | refl
+el perfeccionismo | - | перфекціонізм | El perfeccionismo agota. | Перфекціонізм виснажує. | cc
+las expectativas ajenas | - | чужі очікування | No vivo según las expectativas ajenas. | Я не живу за чужими очікуваннями. | j
+aceptarse a uno mismo | +aceptarse a una misma | прийняти себе | Lo difícil es aceptarse a uno mismo. | Важко — це прийняти себе. | refl
+
+## communication | Спілкування | B2 | 15
+el malentendido cultural | - | культурне непорозуміння | Fue un malentendido cultural. | Це було культурне непорозуміння. | stress_l
+leer entre líneas | - | читати між рядків | Hay que saber leer entre líneas. | Треба вміти читати між рядків. | acc
+escuchar de verdad | - | слухати по-справжньому | Poca gente sabe escuchar de verdad. | Мало хто вміє слухати по-справжньому. | d_fin
+hablar en primera persona | - | говорити від першої особи | Es mejor hablar en primera persona. | Краще говорити від першої особи. | h
+el doble sentido | - | подвійний зміст | La frase tiene doble sentido. | Фраза має подвійний зміст. | b
+no andarse con rodeos | - | говорити без манівців | Prefiero no andarme con rodeos. | Я волію говорити без манівців. | ee
+faltar al respeto | - | проявити неповагу | No te quería faltar al respeto. | Я не хотів виявити неповагу до тебе. | r_ini
+
+## divorce | Розлучення | B2 | 15
+separarse | - | розійтися, розлучитися | Decidieron separarse en enero. | Вони вирішили розійтися в січні. | refl
+la custodia compartida | - | спільна опіка | Tienen la custodia compartida. | У них спільна опіка. | c_k
+la pensión alimenticia | - | аліменти | Paga la pensión alimenticia cada mes. | Він щомісяця платить аліменти. | c_th
+el proceso de divorcio | - | процес розлучення | El proceso de divorcio fue rápido. | Розлучення пройшло швидко. | v
+en buenos términos | - | у добрих стосунках | Quedaron en buenos términos. | Вони лишилися в добрих стосунках. | acc
+el reparto de bienes | - | поділ майна | Discuten por el reparto de bienes. | Вони сваряться через поділ майна. | ie
+la familia monoparental | - | родина з одним із батьків | Es una familia monoparental. | Це родина з одним із батьків. | stress_l
+
+## household_money | Гроші в родині | B2 | 15
+el dinero para la casa | - | гроші на господарство | Este es el dinero para la casa. | Це гроші на господарство. | s
+el fondo para imprevistos | - | гроші на непередбачене | Tenemos un fondo para imprevistos. | Ми маємо гроші на непередбачене. | -
+la paga semanal | - | кишенькові гроші | Mi hija gasta su paga semanal en libros. | Донька витрачає кишенькові гроші на книжки. | g
+el gasto fijo | - | постійна витрата | El alquiler es un gasto fijo. | Оренда — постійна витрата. | j
+apretarse el cinturón | - | затягнути пасок | Nos toca apretarnos el cinturón. | Нам доведеться затягнути паски. | c_th
+los dos sueldos | - | дві зарплати | Vivimos de los dos sueldos. | Ми живемо на дві зарплати. | ue
+a medias | - | навпіл | Pagamos el piso a medias. | Ми платимо за квартиру навпіл. | -
+
+## debt | Борги | B2 | 15
+endeudarse | - | влізти в борги | Tuvo que endeudarse para operarse. | Йому довелося влізти в борги заради операції. | eu
+el cobrador | - | той, хто стягує борги | El cobrador llama cada día. | Збирач боргів телефонує щодня. | b
+la deuda pendiente | - | непогашений борг | Todavía tengo una deuda pendiente. | У мене ще є непогашений борг. | eu
+la bancarrota | - | банкрутство | La tienda está al borde de la bancarrota. | Крамниця на межі банкрутства. | rr
+moroso | +morosa | боржник, що не платить | Este cliente moroso nunca paga. | Цей боржник ніколи не платить. | s
+pagar a plazos | - | платити частинами | Se puede pagar a plazos. | Можна платити частинами. | z
+libre de deudas | - | без боргів | Por fin estoy libre de deudas. | Нарешті я не маю боргів. | eu
+
+## online_shopping2 | Покупки в інтернеті 2 | B2 | 15
+el cupón de descuento | - | купон на знижку | Tengo un cupón de descuento. | У мене є купон на знижку. | acc
+llegar en mal estado | - | прибути пошкодженим | El jarrón puede llegar en mal estado. | Ваза може прибути пошкодженою. | ll
+la etiqueta de devolución | - | етикетка для повернення | Imprime la etiqueta de devolución. | Роздрукуй етикетку для повернення. | qu
+el comparador de precios | - | сервіс порівняння цін | Busqué en un comparador de precios. | Я пошукав на сервісі порівняння цін. | c_th
+la compra con un clic | - | купівля одним натиском | La compra con un clic es peligrosa. | Купівля одним натиском небезпечна. | -
+comprar por impulso | - | купувати під впливом емоцій | Intento no comprar por impulso. | Я намагаюся не купувати імпульсивно. | c_k
+los gastos de devolución | - | вартість повернення | Los gastos de devolución son gratis. | Повернення безкоштовне. | cion
+
+## delivery | Доставка | B2 | 15
+la empresa de mensajería | - | кур'єрська служба | La empresa de mensajería perdió la caja. | Кур'єрська служба загубила коробку. | io
+el centro de reparto | - | сортувальний центр | El paquete está en el centro de reparto. | Посилка в сортувальному центрі. | c_th
+el transportista | - | перевізник, водій доставки | El transportista llamó al timbre. | Водій доставки подзвонив у двері. | -
+el acuse de recibo | - | підтвердження отримання | Mándalo con acuse de recibo. | Надішли з підтвердженням отримання. | c_th
+la hora de entrega | - | час доставки | Puedes elegir la hora de entrega. | Можеш вибрати час доставки. | h
+el justificante de entrega | - | квитанція про вручення | Guarda el justificante de entrega. | Збережи квитанцію про вручення. | j
+entregar a domicilio | - | доставити додому | Prometen entregar a domicilio en una hora. | Обіцяють доставити додому за годину. | c_th
+
+## gym2 | Спортзал | B2 | 15
+la pesa | - | гантель, гиря | Levanta una pesa de diez kilos. | Він піднімає гирю в десять кілограмів. | s
+las sentadillas | - | присідання | Hago cincuenta sentadillas al día. | Я роблю п'ятдесят присідань на день. | ll
+la flexión | - | віджимання | Haz una flexión más. | Зроби ще одне віджимання. | x
+la cinta de correr | - | бігова доріжка | Corro media hora en la cinta de correr. | Я бігаю пів години на доріжці. | rr
+la masa muscular | - | м'язова маса | Quiere ganar masa muscular. | Він хоче наростити м'язи. | stress_l
+el calentamiento previo | - | розминка перед вправами | No te saltes el calentamiento previo. | Не пропускай розминки. | ie
+el entrenador personal | - | персональний тренер | Tengo un entrenador personal. | У мене є персональний тренер. | stress_l
+
+## sports_injury | Спортивні травми | B2 | 15
+la rotura de ligamentos | - | розрив зв'язок | Tiene una rotura de ligamentos. | У нього розрив зв'язок. | r_ini
+la fractura | - | перелом | La fractura tardó en curarse. | Перелом довго загоювався. | c_k
+la venda elástica | - | еластичний бинт | Ponte una venda elástica. | Наклади еластичний бинт. | acc
+las agujetas | - | крепатура | Mañana tendré agujetas. | Завтра в мене буде крепатура. | ~Завжди в множині: tengo agujetas.
+el tirón muscular | - | розтягнення м'яза | Sufrió un tirón muscular. | Він розтягнув м'яз. | acc
+la hinchazón | - | набряк | Pon hielo para bajar la hinchazón. | Приклади лід, щоб зменшити набряк. | h
+lesionarse | - | травмуватися | Tiene miedo de lesionarse. | Вона боїться травмуватися. | refl
+
+## it_deploy2 | Випуск релізу | B2 | 15
+el plan de vuelta atrás | - | план відкату | ¿Tenemos un plan de vuelta atrás? | Ми маємо план відкату? | acc
+sin interrupción | - | без перерви в роботі | Lo publicamos sin interrupción. | Ми публікуємо це без перерви в роботі. | cion
+la corrección urgente | - | термінове виправлення | Sale una corrección urgente. | Виходить термінове виправлення. | cc
+el paso automático | - | автоматичний крок | Es un paso automático. | Це автоматичний крок. | au
+la congelación de cambios | - | заморожування змін | En Navidad hay congelación de cambios. | На Різдво зміни заморожують. | ge
+la versión candidata | - | кандидат на реліз | Probamos la versión candidata. | Ми тестуємо кандидата на реліз. | v
+antes de publicar | - | перед публікацією | Compruébalo antes de publicar. | Перевір це перед публікацією. | -
+
+## it_seo | Пошукові системи | B2 | 15
+el posicionamiento en buscadores | - | просування в пошуковиках | Trabaja en posicionamiento en buscadores. | Вона займається просуванням у пошуковиках. | c_th
+el enlace entrante | - | зовнішнє посилання на сайт | Cada enlace entrante ayuda. | Кожне зовнішнє посилання допомагає. | c_th
+indexar | - | індексувати | El buscador tarda en indexar la página. | Пошуковик довго індексує сторінку. | x
+el resultado de búsqueda | - | результат пошуку | Es el primer resultado de búsqueda. | Це перший результат пошуку. | qu
+la velocidad de carga | - | швидкість завантаження | Mejora la velocidad de carga. | Підвищ швидкість завантаження. | d_fin
+el tráfico de la web | - | відвідуваність сайту | El tráfico de la web se ha doblado. | Відвідуваність сайту подвоїлася. | acc
+sin anuncios | - | без реклами | Prefiero la versión sin anuncios. | Мені більше подобається версія без реклами. | c_th
+
+## ai_data_rights | Дані для ШІ і права | B2 | 15
+el titular de los derechos | - | правовласник | Pregunta al titular de los derechos. | Спитай правовласника. | ch
+la recogida de datos | - | збір даних | La recogida de datos fue legal. | Збір даних був законний. | ge
+la autoría | - | авторство | La autoría del texto no está clara. | Авторство тексту неясне. | io
+el uso justo | - | добросовісне використання | ¿Es esto un uso justo? | Чи це добросовісне використання? | j
+el contenido protegido | - | захищений контент | El modelo copió contenido protegido. | Модель скопіювала захищений контент. | ge
+la mención de la fuente | - | зазначення джерела | Falta la mención de la fuente. | Не зазначено джерела. | cion
+la indemnización al autor | - | компенсація авторові | Exigen una indemnización al autor. | Вимагають компенсації авторові. | cion
+
+## docs_metadata | Метадані документів | B2 | 15
+el encabezado | - | заголовок (шапка документа) | El encabezado incluye la fecha. | Шапка містить дату. | z
+los metadatos | - | метадані | Borra los metadatos de la foto. | Видали метадані фото. | -
+la clasificación por temas | - | поділ за темами | Me ayuda la clasificación por temas. | Мені допомагає поділ за темами. | cion
+la fecha de modificación | - | дата зміни | Mira la fecha de modificación. | Подивися дату зміни. | cion
+los artículos relacionados | - | пов'язані статті | Abajo están los artículos relacionados. | Унизу — пов'язані статті. | acc
+la abreviatura | - | скорочення | Explica cada abreviatura. | Поясни кожне скорочення. | b
+el autor del documento | - | автор документа | El autor del documento es Pablo. | Автор документа — Пабло. | au

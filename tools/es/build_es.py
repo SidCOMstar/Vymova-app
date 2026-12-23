@@ -20,6 +20,13 @@ HEADER = ('// ЗГЕНЕРОВАНО tools/es/build_es.py з tools/es/content/{}
           '// ignore_for_file: lines_longer_than_80_chars\n')
 
 TIPS = {
+    'se_pas': 'se + дієслово = «будується», «кажуть»: хто саме це робить, не важливо. Aquí se habla español.',
+    'ser_pas': 'fue + дієприкметник — дія («було винайдено»), está + дієприкметник — стан («відчинено»). Закінчення як у прикметника: fue abierta.',
+    'cond2': 'Про минуле, якого не сталося: si lo hubiera sabido, habría venido = якби знав, прийшов би.',
+    'subj2': 'Уявне зараз: після si та como si дієслово має форму fuera, tuviera, supiera: si yo fuera rico…',
+    'fut_prob': 'Майбутній час тут означає здогад про теперішнє: estará en casa = мабуть, він удома.',
+    'gerundio': 'Форма на -ando, -iendo = дія, що триває: riendo = сміючись, sigo trabajando = далі працюю.',
+    'ps': 'На початку слова ps- літеру p не чути: psicólogo = «сіколого».',
     'vowels': 'Голосних лише п\'ять: a, e, i, o, u. Вони завжди чіткі, навіть без наголосу: o не стає «а», e не стає «и».',
     'acc': 'Значок ´ показує, на який склад падає наголос. Сам звук не змінюється.',
     'stress_l': 'Слово кінчається на приголосну (не n і не s), тож наголос на останньому складі.',
@@ -230,7 +237,7 @@ def build_words():
         if len(cols) != 6:
             sys.exit(f'{f.name}:{n}: треба 6 колонок, є {len(cols)}')
         es, form, uk, sent, sent_uk, tip = cols
-        if tip != '-' and tip not in TIPS:
+        if tip != '-' and not tip.startswith('~') and tip not in TIPS:
             sys.exit(f'{f.name}:{n}: невідома підказка {tip}')
         wid, named = word_args(form)
         wid = wid or file_key(bare(es))
@@ -239,7 +246,10 @@ def build_words():
         seen.add(wid)
         args = [wid, es, ipa_word(es), uk, sent, sent_uk]
         out = [dart_str(a) for a in args]
-        if tip != '-':
+        if tip.startswith('~'):
+            # Підказка лише для одного слова, напр. дослівний зміст ідіоми.
+            out.append(f'tip: {dart_str(tip[1:].strip())}')
+        elif tip != '-':
             used.add(tip)
             out.append(f'tip: {cname(tip)}')
         out += [f'{k}: {dart_str(v)}' for k, v in named.items()]
