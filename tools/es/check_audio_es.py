@@ -27,7 +27,7 @@ AUDIO = ROOT / 'assets' / 'audio_es'
 ASR = ROOT / 'assets' / 'asr_es'
 MAX_HISS = -22.0  # дБ відносно голосної; «с» цього голосу — близько -20
 
-_RULES = [('ch', 'C'), ('h', ''), ('ll', 'y'), ('qu(?=[ei])', 'k'), ('gu(?=[ei])', 'G'), ('g(?=[ei])', 'j'),
+_RULES = [('^s(?=[ckpt])', 'es'), ('ck', 'k'), ('ch', 'C'), ('h', ''), ('ll', 'y'), ('qu(?=[ei])', 'k'), ('gu(?=[ei])', 'G'), ('g(?=[ei])', 'j'),
           ('c(?=[ei])', 's'), ('ü', 'u'), ('[cq]', 'k'), ('z', 's'), ('x', 'ks'), ('v', 'b'), ('y$', 'i'),
           ('ss', 's'), ('nn', 'n'), ('G', 'g')]
 _SHORT = {'prof': 'profesor', 'profra': 'profesora', 'dr': 'doctor', 'dra': 'doctora', 'sr': 'señor',
@@ -47,7 +47,8 @@ def _number(m: re.Match) -> str:
 
 def key(text: str) -> str:
     """Як esSound у lib/src/es/es_sound.dart."""
-    t = re.sub(r'\d+', _number, text.lower()).translate(str.maketrans('áéíóú', 'aeiou'))
+    t = re.sub(r'\bel no\.', 'el número ', text.lower()).replace('doctor guer', 'droguer')
+    t = re.sub(r'\d+', _number, t).translate(str.maketrans('áéíóú', 'aeiou'))
     out = ''
     for w in re.findall('[a-zñü]+', t):
         w = _SHORT.get(w, w)

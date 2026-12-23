@@ -1,0 +1,145 @@
+# A2 частина 6.
+
+## airport | В аеропорту 2 | A2 | 6
+facturar | - | здавати багаж | Tengo que facturar la maleta. | Мені треба здати валізу. | inf
+la tripulación | - | екіпаж | La tripulación es muy amable. | Екіпаж дуже привітний. | cion
+el asiento de pasillo | - | місце біля проходу | Prefiero un asiento de pasillo. | Я волію місце біля проходу. | ll
+el asiento de ventanilla | - | місце біля вікна | Quiero un asiento de ventanilla. | Я хочу місце біля вікна. | ll
+el despegue | - | зліт | El despegue es a las seis. | Зліт о шостій. | gu
+el aterrizaje | - | посадка (літака) | El aterrizaje ha sido suave. | Посадка була м'яка. | rr
+el equipaje de mano | - | ручна поклажа | Solo llevo equipaje de mano. | У мене лише ручна поклажа. | qu
+
+## teeth | У стоматолога | A2 | 6
+el empaste | - | пломба | Necesito un empaste. | Мені потрібна пломба. | -
+el dolor de muelas | - | зубний біль | Tengo dolor de muelas. | У мене болить зуб. | ue
+el aparato dental | - | брекети | Mi hija lleva aparato dental. | Моя донька носить брекети. | stress_l
+la encía | - | ясна | Me duele la encía. | У мене болять ясна. | io
+el hilo dental | - | зубна нитка | Uso hilo dental cada noche. | Щовечора я користуюся зубною ниткою. | h
+el analgésico | - | знеболювальне | ¿Tiene un analgésico? | У вас є знеболювальне? | ge
+la inyección | - | укол | La inyección no duele. | Укол не болить. | cc
+
+## books | Книги й бібліотека | A2 | 6
+el bibliotecario | - | бібліотекар | El bibliotecario busca el libro. | Бібліотекар шукає книжку. | b
+la novela | - | роман | Leo una novela de amor. | Я читаю роман про кохання. | v
+el autor | - | автор | ¿Quién es el autor? | Хто автор? | -
+el poema | - | вірш | Me gusta este poema. | Мені подобається цей вірш. | idioma
+el capítulo | - | розділ | El primer capítulo es corto. | Перший розділ короткий. | acc
+el diccionario | - | словник | Busco la palabra en el diccionario. | Я шукаю слово в словнику. | cc
+la revista | - | журнал | Leo una revista en el tren. | Я читаю журнал у потязі. | r_ini
+
+## hair | У перукарні | A2 | 6
+el corte de pelo | - | стрижка | Me gusta tu corte de pelo. | Мені подобається твоя стрижка. | r
+el flequillo | - | чубчик | Quiero flequillo. | Я хочу чубчик. | qu
+teñirse el pelo | id=tenirse | фарбувати волосся | Voy a teñirme el pelo de rojo. | Я пофарбую волосся в рудий. | refl
+las puntas | - | кінчики (волосся) | Solo las puntas, por favor. | Лише кінчики, будь ласка. | -
+la trenza | - | коса | La niña lleva una trenza. | У дівчинки коса. | z
+la coleta | - | хвостик (зачіска) | Hoy llevo coleta. | Сьогодні в мене хвостик. | c_k
+el secador | - | фен | ¿Hay secador en el hotel? | У готелі є фен? | d
+
+## camping | Кемпінг | A2 | 6
+la hoguera | - | вогнище | Nos sentamos junto a la hoguera. | Ми сідаємо біля вогнища. | gu
+la linterna | - | ліхтарик | Sin linterna no veo nada. | Без ліхтарика я нічого не бачу. | r
+el camping | - | кемпінг | El camping está junto al lago. | Кемпінг біля озера. | camping
+la brújula | - | компас | La brújula marca el norte. | Компас показує північ. | j
+la caravana | - | будинок на колесах | Viajamos en caravana. | Ми подорожуємо в будинку на колесах. | v
+el saco de dormir | - | спальний мішок | Mi saco de dormir es rojo. | Мій спальний мішок червоний. | c_k
+el arroyo | - | струмок | El agua del arroyo está fría. | Вода у струмку холодна. | rr
+
+## gifts | Подарунки | A2 | 6
+el regalo | - | подарунок | Tengo un regalo para ti. | У мене є для тебе подарунок. | r_ini
+envolver | - | загортати | ¿Lo puede envolver? | Можете це загорнути? | v
+regalar | - | дарувати | ¿Qué le vas a regalar? | Що ти йому подаруєш? | r_ini
+el papel de regalo | - | пакувальний папір | Necesito papel de regalo. | Мені потрібен пакувальний папір. | r_ini
+el lazo | - | бант, стрічка | El lazo es dorado. | Бант золотистий. | z
+la lista de deseos | - | список бажань | Escribo mi lista de deseos. | Я пишу свій список бажань. | ee
+felicidades | - | вітаю! | ¡Felicidades por tu cumpleaños! | Вітаю з днем народження! | c_th
+
+## bedroom | Спальня | A2 | 6
+la percha | - | вішак, плічка | Cuelga la camisa en una percha. | Повісь сорочку на плічка. | ch
+la cortina | - | штора | Cierra las cortinas, por favor. | Засунь штори, будь ласка. | r
+el edredón | - | ковдра (тепла) | El edredón es muy suave. | Ковдра дуже м'яка. | d
+las zapatillas de casa | - | капці | ¿Dónde están mis zapatillas de casa? | Де мої капці? | z
+la mesilla de noche | - | приліжкова тумбочка | El libro está en la mesilla de noche. | Книжка на тумбочці. | ll
+la sábana | - | простирадло | Las sábanas están limpias. | Простирадла чисті. | acc
+el colchón | - | матрац | El colchón es muy duro. | Матрац дуже твердий. | ch
+
+## ing_adj | Цікавий чи нудний | A2 | 6
+emocionante | - | захопливий | El partido ha sido emocionante. | Матч був захопливий. | c_th
+agotador | +agotadora | виснажливий | Ha sido un día agotador. | Це був виснажливий день. | g
+confuso | +confusa | заплутаний | El mapa es confuso. | Мапа заплутана. | -
+maravilloso | +maravillosa | чудовий | La vista es maravillosa. | Краєвид чудовий. | v
+molesto | +molesta | що дратує, набридливий | El ruido es muy molesto. | Шум дуже дратує. | -
+decepcionante | - | що розчаровує | El final es decepcionante. | Кінцівка розчаровує. | c_th
+asqueroso | +asquerosa | гидкий | ¡Este olor es asqueroso! | Цей запах гидкий! | qu
+
+## instruments | Музичні інструменти | A2 | 6
+el piano | - | піаніно | Mi hija toca el piano. | Моя донька грає на піаніно. | -
+el tambor | - | барабан | El niño toca el tambor. | Хлопчик грає на барабані. | -
+el violín | - | скрипка | El violín suena muy bien. | Скрипка звучить дуже гарно. | v
+la trompeta | - | труба | Mi vecino toca la trompeta. | Мій сусід грає на трубі. | -
+la flauta | - | флейта | Aprendo a tocar la flauta. | Я вчуся грати на флейті. | -
+la orquesta | - | оркестр | La orquesta toca en la plaza. | Оркестр грає на площі. | qu
+el músico | - | музикант | El músico toca en la calle. | Музикант грає на вулиці. | acc
+
+## car | Автомобіль | A2 | 6
+el motor | - | двигун | El motor hace un ruido raro. | Двигун дивно шумить. | r
+la rueda | - | колесо | Hay que cambiar la rueda. | Треба замінити колесо. | r_ini
+el maletero | - | багажник | El maletero está lleno. | Багажник повний. | r
+el claxon | - | клаксон | Toca el claxon. | Посигналь. | x
+el volante | - | кермо | Las manos en el volante. | Руки на кермо. | v
+el parabrisas | - | лобове скло | El parabrisas está sucio. | Лобове скло брудне. | b
+el carné de conducir | - | водійські права | Tengo carné de conducir. | У мене є права. | c_th
+
+## subjects | Предмети й оцінки | A2 | 6
+la biología | - | біологія | Me encanta la biología. | Я обожнюю біологію. | ge
+la química | - | хімія | Hoy tenemos química. | Сьогодні в нас хімія. | qu
+la física | - | фізика | La física es interesante. | Фізика цікава. | acc
+el arte | - | мистецтво | Me gusta el arte moderno. | Мені подобається сучасне мистецтво. | r
+la educación física | - | фізкультура | Hoy hay educación física. | Сьогодні фізкультура. | cion
+aprobar | - | скласти (іспит) | Quiero aprobar el examen. | Я хочу скласти іспит. | inf
+suspender | - | провалити (іспит) | No quiero suspender matemáticas. | Я не хочу провалити математику. | inf
+
+## cooking2 | Готуємо їжу 2 | A2 | 6
+picar | - | дрібно різати | Hay que picar el ajo. | Треба дрібно порізати часник. | inf
+remover | - | помішувати | Tienes que remover la sopa. | Треба помішувати суп. | r_ini
+la parrilla | - | гриль | Carne a la parrilla, por favor. | М'ясо на грилі, будь ласка. | rr
+pelar | - | чистити (овочі) | ¿Puedes pelar las patatas? | Можеш почистити картоплю? | inf
+los cereales | - | пластівці | Desayuno cereales con leche. | Я снідаю пластівцями з молоком. | ee
+el yogur | - | йогурт | Un yogur de fresa. | Полуничний йогурт. | y
+la especia | - | прянощі, спеція | Es una especia muy fuerte. | Це дуже гостра спеція. | c_th
+
+## verbs10 | Дієслова: позичити, пробачити | A2 | 6
+prestar | - | позичати (комусь) | ¿Me puedes prestar tu paraguas? | Можеш позичити мені парасольку? | inf
+aceptar | - | приймати | Quiero aceptar el trabajo. | Я хочу прийняти цю роботу. | c_th
+perdonar | - | пробачати | ¿Me puedes perdonar? | Можеш мені пробачити? | inf
+devolver | - | повертати (річ) | Tengo que devolver el libro. | Мені треба повернути книжку. | v
+recoger | - | забирати; прибирати | Voy a recoger a los niños. | Я заберу дітей. | ge
+adivinar | - | вгадувати | ¿Puedes adivinar mi edad? | Можеш угадати мій вік? | v
+recomendar | - | радити | ¿Qué me puede recomendar? | Що ви мені порадите? | r_ini
+
+## it_social | Соцмережі | A2 | 6
+el perfil | - | профіль | Tu perfil es muy bonito. | Твій профіль дуже гарний. | stress_l
+la etiqueta | - | хештег, позначка | Pon una etiqueta en la foto. | Постав на фото хештег. | qu
+el selfi | - | селфі | ¿Nos hacemos un selfi? | Зробимо селфі? | -
+el emoticono | - | смайлик | Me manda un emoticono triste. | Він надсилає мені сумний смайлик. | c_k
+el seguidor | - | підписник | Tiene mil seguidores. | У нього тисяча підписників. | gu
+las redes sociales | - | соцмережі | No uso las redes sociales. | Я не користуюся соцмережами. | r_ini
+compartir | - | ділитися, поширювати | Quiero compartir esta foto. | Я хочу поділитися цим фото. | inf
+
+## it_screen | Екран і принтер | A2 | 6
+deslizar | - | гортати (пальцем) | Tienes que deslizar el dedo. | Треба провести пальцем. | z
+ampliar | - | збільшувати | Quiero ampliar la foto. | Я хочу збільшити фото. | inf
+el icono | - | значок | Haz clic en el icono. | Клацни на значок. | c_k
+el cursor | - | курсор | El cursor no se mueve. | Курсор не рухається. | s
+cambiar el nombre | - | перейменувати | Quiero cambiar el nombre del archivo. | Я хочу перейменувати файл. | b
+imprimir | - | друкувати | Necesito imprimir el billete. | Мені треба надрукувати квиток. | inf
+el escáner | - | сканер | El escáner está roto. | Сканер зламаний. | sc_k
+
+## ai_write | ШІ допомагає писати | A2 | 6
+acortar | - | скоротити | ¿Puedes acortar el texto? | Можеш скоротити текст? | inf
+formal | - | офіційний | Es una carta formal. | Це офіційний лист. | stress_l
+informal | - | невимушений | El tono es informal. | Тон невимушений. | stress_l
+la frase | - | речення, фраза | Esta frase es muy larga. | Це речення дуже довге. | s
+revisar | - | перевірити, вичитати | Tengo que revisar la carta. | Мені треба перевірити лист. | r_ini
+la ortografía | - | правопис | Mi ortografía es mala. | У мене поганий правопис. | io
+el título | - | заголовок | Me gusta el título. | Мені подобається заголовок. | acc

@@ -1,0 +1,145 @@
+# A2 частина 8.
+
+## birds | Птахи | A2 | 8
+la paloma | - | голуб | Hay muchas palomas en la plaza. | На площі багато голубів. | -
+el búho | - | сова, пугач | El búho no duerme por la noche. | Сова вночі не спить. | h_mid
+el águila | f | орел | El águila vuela muy alto. | Орел літає дуже високо. | el_aguila
+el cisne | - | лебідь | Hay un cisne en el lago. | На озері лебідь. | c_th
+la pluma | - | перо | La pluma es blanca. | Перо біле. | -
+el nido | - | гніздо | Hay un nido en el árbol. | На дереві гніздо. | d
+el ala | f | крило | El pájaro tiene un ala rota. | У птаха зламане крило. | el_aguila
+
+## bake_shop | У пекарні | A2 | 8
+la barra de pan | - | багет, довга хлібина | Una barra de pan, por favor. | Один багет, будь ласка. | rr
+el churro | - | чурос | Tomamos churros con chocolate. | Ми їмо чуроси з шоколадом. | rr
+la magdalena | - | мадлен, кексик | Las magdalenas están recién hechas. | Кексики щойно спечені. | g
+el bollo | - | булочка | ¿Quieres un bollo con el café? | Хочеш булочку до кави? | ll
+la empanada | - | пиріг із начинкою | La empanada es de atún. | Пиріг із тунцем. | d
+la corteza | - | скоринка | Me gusta la corteza del pan. | Я люблю хлібну скоринку. | z
+el pan integral | - | цільнозерновий хліб | Prefiero el pan integral. | Я волію цільнозерновий хліб. | stress_l
+
+## fitting | Примірка одягу | A2 | 8
+el probador | - | примірочна | ¿Dónde está el probador? | Де примірочна? | b
+mediano | +mediana | середній (розмір) | Quiero la talla mediana. | Я хочу середній розмір. | d
+apretado | +apretada | тісний | El pantalón está muy apretado. | Штани дуже тісні. | d
+ancho de más | id=ancho_de_mas | завеликий, заширокий | El vestido me queda ancho de más. | Сукня мені заширока. | ch
+quedar bien | - | личити | Te va a quedar bien. | Тобі личитиме. | quedar
+la manga | - | рукав | La manga es muy larga. | Рукав дуже довгий. | g
+la devolución | - | повернення (товару) | Quiero hacer una devolución. | Я хочу повернути товар. | cion
+
+## plants | Дерева й квіти | A2 | 8
+el roble | - | дуб | El roble tiene cien años. | Дубу сто років. | r_ini
+el pino | - | сосна | Hay un pino en el jardín. | У саду сосна. | -
+el olivo | - | оливкове дерево | El olivo crece en el sur. | Олива росте на півдні. | v
+la rosa | id=rosa_flor | троянда | Te regalo una rosa. | Дарую тобі троянду. | r_ini
+el tulipán | - | тюльпан | Los tulipanes son amarillos. | Тюльпани жовті. | acc
+el girasol | - | соняшник | El girasol mira al sol. | Соняшник дивиться на сонце. | ge
+la hierba | - | трава | La hierba está mojada. | Трава мокра. | h
+
+## zoo2 | У зоопарку | A2 | 8
+la jirafa | - | жирафа | La jirafa tiene el cuello largo. | У жирафи довга шия. | j
+la cebra | - | зебра | La cebra es blanca y negra. | Зебра біло-чорна. | c_th
+el canguro | - | кенгуру | El canguro salta muy lejos. | Кенгуру стрибає дуже далеко. | g
+el pingüino | - | пінгвін | El pingüino no vuela. | Пінгвін не літає. | guino
+el camello | - | верблюд | El camello bebe mucha agua. | Верблюд п'є багато води. | ll
+el hipopótamo | - | бегемот | El hipopótamo vive en el río. | Бегемот живе в річці. | h
+el cocodrilo | - | крокодил | El cocodrilo tiene la boca abierta. | У крокодила роззявлена паща. | c_k
+
+## forest_animals | Лісові тварини | A2 | 8
+la ardilla | - | білка | La ardilla sube al árbol. | Білка лізе на дерево. | ll
+el erizo | - | їжак | El erizo sale por la noche. | Їжак виходить уночі. | z
+el ciervo | - | олень | He visto un ciervo en el bosque. | Я бачив у лісі оленя. | c_th
+el jabalí | - | дикий кабан | El jabalí busca comida. | Дикий кабан шукає їжу. | j
+el castor | - | бобер | El castor vive en el río. | Бобер живе в річці. | c_k
+la liebre | - | заєць | La liebre corre muy rápido. | Заєць дуже швидко бігає. | ie
+el pájaro carpintero | - | дятел | Oigo un pájaro carpintero. | Я чую дятла. | j
+
+## too_enough | Занадто й достатньо | A2 | 8
+demasiado | +demasiada | занадто, забагато | Es demasiado caro. | Це занадто дорого. | s
+bastante | - | досить, доволі | La sopa está bastante buena. | Суп доволі смачний. | -
+suficiente | - | достатньо | Tenemos tiempo suficiente. | У нас достатньо часу. | c_th
+un poco | - | трохи | Hablo un poco de inglés. | Я трохи говорю англійською. | c_k
+casi | - | майже | Son casi las doce. | Майже дванадцята. | s
+muy | - | дуже | Tu casa es muy bonita. | Твій дім дуже гарний. | muy
+nada | - | нічого, зовсім не | No entiendo nada. | Я нічого не розумію. | d
+
+## crafts | Рукоділля | A2 | 8
+hacer punto | - | в'язати (спицями) | Mi abuela sabe hacer punto. | Моя бабуся вміє в'язати. | h
+coser | - | шити | Quiero aprender a coser. | Я хочу навчитися шити. | s
+la aguja | - | голка | Necesito una aguja fina. | Мені потрібна тонка голка. | j
+el hilo | - | нитка | El hilo es blanco. | Нитка біла. | h
+la tela | - | тканина | Esta tela es muy suave. | Ця тканина дуже м'яка. | -
+el barro | - | глина; болото | El plato es de barro. | Тарілка глиняна. | rr
+las tijeras | - | ножиці | Necesito unas tijeras. | Мені потрібні ножиці. | j
+
+## breakdown | Щось зламалося | A2 | 8
+roto | +rota | зламаний, розбитий | El ascensor está roto. | Ліфт зламаний. | r_ini
+el apagón | - | відключення світла | Ayer hubo un apagón. | Учора вимкнули світло. | g
+atascado | +atascada | забитий, що застряг | El fregadero está atascado. | Мийка забилася. | sc_k
+gotear | - | капати, протікати | El grifo no deja de gotear. | Кран не перестає капати. | ee
+funcionar | - | працювати (про техніку) | El mando no quiere funcionar. | Пульт не хоче працювати. | c_th
+romperse | - | ламатися, розбиватися | El vaso se va a romper. | Склянка розіб'ється. | refl
+la avería | - | поломка | El coche tiene una avería. | У машині поломка. | io
+
+## fast_food | Фастфуд | A2 | 8
+la hamburguesa | - | гамбургер | Una hamburguesa con queso. | Гамбургер із сиром. | gu
+el kétchup | - | кетчуп | El kétchup está en la mesa. | Кетчуп на столі. | acc
+la mostaza | - | гірчиця | Sin mostaza, por favor. | Без гірчиці, будь ласка. | z
+el perrito caliente | - | хот-дог | Quiero un perrito caliente. | Я хочу хот-дог. | rr
+la mayonesa | - | майонез | La mayonesa está en la nevera. | Майонез у холодильнику. | y
+el bocadillo | - | бутерброд у багеті | Quiero un bocadillo de queso. | Я хочу бутерброд із сиром. | ll
+la ración | - | порція | Una ración de patatas. | Порцію картоплі. | cion
+
+## holiday_plan | Плануємо відпустку | A2 | 8
+el folleto | - | буклет | ¿Tiene un folleto en inglés? | У вас є буклет англійською? | ll
+el albergue | - | хостел | Dormimos en un albergue barato. | Ми ночуємо в дешевому хостелі. | gu
+la agencia de viajes | - | турагенція | Trabajo en una agencia de viajes. | Я працюю в турагенції. | ge
+el viaje organizado | - | організований тур | Es un viaje organizado de una semana. | Це організований тур на тиждень. | g
+la guía de viaje | - | путівник | Compro una guía de viaje. | Я купую путівник. | gu
+el seguro de viaje | - | туристична страховка | Necesito un seguro de viaje. | Мені потрібна туристична страховка. | g
+el alojamiento | - | житло (на час поїздки) | Busco alojamiento en el centro. | Я шукаю житло в центрі. | j
+
+## small_talk | Коротка розмова | A2 | 8
+qué tal | - | як справи? | Hola, ¿qué tal? | Привіт, як справи? | acc_q
+no está mal | - | непогано | El hotel no está mal. | Готель непоганий. | acc
+por cierto | - | до речі | Por cierto, ¿cómo te llamas? | До речі, як тебе звати? | c_th
+da igual | - | неважливо, однаково | Da igual, no te preocupes. | Неважливо, не хвилюйся. | gua
+hasta luego | - | до побачення, до зустрічі | ¡Hasta luego, Marta! | До зустрічі, Марто! | h
+bueno pues | - | ну що ж | Bueno, pues, me voy a casa. | Ну що ж, я йду додому. | ue
+que tengas un buen día | - | гарного дня! | ¡Que tengas un buen día! | Гарного дня! | qu
+
+## cleaning2 | Прибирання | A2 | 8
+la fregona | - | швабра | La fregona está en el baño. | Швабра у ванній. | g
+el cubo | - | відро | El cubo está lleno de agua. | Відро повне води. | b
+la esponja | - | губка | Lava el vaso con la esponja. | Помий склянку губкою. | j
+la escoba | - | мітла | ¿Dónde está la escoba? | Де мітла? | sc_k
+el recogedor | - | совок | Necesito la escoba y el recogedor. | Мені потрібні мітла й совок. | ge
+el trapo | - | ганчірка | Limpia la mesa con un trapo. | Протри стіл ганчіркою. | -
+el detergente | - | миючий засіб, порошок | No queda detergente. | Порошок закінчився. | ge
+
+## it_backup | IT: резервні копії | A2 | 8
+restaurar | - | відновити | Quiero restaurar los archivos. | Я хочу відновити файли. | r_ini
+el almacenamiento | - | сховище, пам'ять | No tengo más almacenamiento. | У мене більше немає місця в пам'яті. | c_th
+el archivo comprimido | - | архів (файл) | Te mando un archivo comprimido. | Я надішлю тобі архів. | ch
+la papelera | - | кошик | El archivo está en la papelera. | Файл у кошику. | r
+el disco duro | - | жорсткий диск | El disco duro está lleno. | Жорсткий диск повний. | sc_k
+la tarjeta de memoria | - | карта пам'яті | Compra una tarjeta de memoria. | Купи карту пам'яті. | j
+la copia de seguridad | - | резервна копія | Hago una copia de seguridad. | Я роблю резервну копію. | d_fin
+
+## it_help | IT: техпідтримка | A2 | 8
+congelarse | - | зависати («замерзати») | La pantalla suele congelarse. | Екран часто зависає. | refl
+reinstalar | - | перевстановити | Tienes que reinstalar el programa. | Треба перевстановити програму. | r_ini
+el soporte técnico | - | техпідтримка | Llama al soporte técnico. | Подзвони в техпідтримку. | acc
+enchufar | - | вставити в розетку | ¿Puedes enchufar el cargador? | Можеш увімкнути зарядку в розетку? | ch
+el enchufe | - | розетка | El enchufe está detrás de la cama. | Розетка за ліжком. | ch
+desconectar | - | від'єднати | Hay que desconectar el cable. | Треба від'єднати кабель. | inf
+conectar | - | під'єднати | No puedo conectar los auriculares. | Я не можу під'єднати навушники. | inf
+
+## ai_voice | ШІ: голосові помічники | A2 | 8
+el asistente de voz | - | голосовий помічник | Uso el asistente de voz en casa. | Я користуюся вдома голосовим помічником. | z
+el altavoz inteligente | - | розумна колонка | El altavoz inteligente pone música. | Розумна колонка вмикає музику. | z
+la palabra clave | - | ключове слово | Di la palabra clave. | Скажи ключове слово. | v
+el temporizador | - | таймер | Pon el temporizador, diez minutos. | Постав таймер на десять хвилин. | z
+dictar | - | диктувати | Puedo dictar el mensaje. | Я можу надиктувати повідомлення. | inf
+la orden | - | команда, наказ | El robot no entiende la orden. | Робот не розуміє команди. | r
+poner el despertador | - | поставити будильник | Tengo que poner el despertador. | Мені треба поставити будильник. | inf

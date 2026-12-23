@@ -11,6 +11,8 @@ import re
 
 FIX = {
     'jersey': 'xeɾˈsei̯', 'hámster': 'ˈxamsteɾ', 'pizza': 'ˈpitsa', 'web': 'web', 'wifi': 'ˈwifi',
+    'camping': 'ˈkampin', 'selfi': 'ˈselfi', 'récord': 'ˈrekoɾð', 'kétchup': 'ˈketʃup', 'clip': 'klip', 'clic': 'klik',
+    'club': 'kluβ', 'hielo': 'ˈʝelo', 'hierba': 'ˈʝeɾβa',
     'sándwich': 'ˈsanɡwitʃ', 'sándwiches': 'ˈsanɡwitʃes', 'y': 'i',
 }
 ACCENT = {'á': 'a', 'é': 'e', 'í': 'i', 'ó': 'o', 'ú': 'u'}
@@ -18,7 +20,8 @@ VOWELS = set('aeiou')
 # Два приголосні, що починають склад разом: li-bro, ha-blar.
 ONSETS = {a + b for a in 'pbfkɡβɣ' for b in 'ɾl'} | {'tɾ', 'dɾ', 'ðɾ'}
 # Слова без власного наголосу.
-CLITICS = {'el', 'la', 'los', 'las', 'de', 'del', 'a', 'al', 'por', 'y', 'en', 'con'}
+CLITICS = {'el', 'la', 'los', 'las', 'de', 'del', 'a', 'al', 'por', 'y', 'en', 'con',
+           'se', 'que', 'para', 'he', 'un', 'lo'}
 
 
 def _sounds(word: str) -> list[tuple[str, bool, bool]]:
@@ -64,6 +67,9 @@ def _word(word: str, prev: str, phrase: bool) -> str:
     phrase — чи слово стоїть у фразі."""
     if word in FIX:
         return FIX[word]
+    # Прислівники на -mente мають два наголоси, сильніший — на men.
+    if len(word) > 7 and word.endswith('mente'):
+        return _word(word[:-5], prev, phrase).replace('ˈ', 'ˌ') + 'ˈmente'
     raw = _sounds(word)
     # Слабкі i, u поруч з іншою голосною — частина того самого складу.
     snd: list[list] = [[s, v, a] for s, v, a in raw]

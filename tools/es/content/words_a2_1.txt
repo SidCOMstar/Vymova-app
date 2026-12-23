@@ -1,0 +1,145 @@
+# A2 частина 1. Формат як у words_0_a1_1.txt.
+
+## health | Здоров'я | A2 | 1
+la medicina | - | ліки; медицина | Toma la medicina después de comer. | Прийми ліки після їжі. | c_th
+el dolor | - | біль | Tengo un dolor fuerte en la pierna. | У мене сильний біль у нозі. | stress_l
+el dolor de cabeza | - | головний біль | Hoy tengo dolor de cabeza. | У мене сьогодні болить голова. | c_k
+el dentista | - | стоматолог | Mañana voy al dentista. | Завтра я йду до стоматолога. | -
+la fiebre | - | температура, жар | El niño tiene mucha fiebre. | У дитини висока температура. | ie
+la pastilla | - | таблетка | Toma una pastilla con agua. | Прийми таблетку з водою. | ll
+el resfriado | - | застуда | Tengo un resfriado muy fuerte. | У мене сильна застуда. | r_ini
+
+## feelings | Почуття | A2 | 1
+furioso | +furiosa | розлючений | ¿Por qué estás tan furioso? | Чому ти такий розлючений? | r
+infeliz | - | нещасливий | Es rico, pero infeliz. | Він багатий, але нещасливий. | z
+preocupado | +preocupada | стурбований | Mi madre está preocupada. | Моя мама стурбована. | c_k
+sorprendido | +sorprendida | здивований | Estoy muy sorprendido. | Я дуже здивований. | -
+orgulloso | +orgullosa | гордий | Estoy orgulloso de ti. | Я пишаюся тобою. | ll
+solo | +sola | сам, самотній | Sin amigos me siento solo. | Без друзів мені самотньо. | s
+emocionado | +emocionada | схвильований, у захваті | Los niños están emocionados. | Діти в захваті. | c_th
+
+## shopping | Покупки | A2 | 1
+el precio | - | ціна | El precio es bueno. | Ціна хороша. | c_th
+la talla | - | розмір (одягу) | ¿Qué talla tiene? | Який у вас розмір? | ll
+la caja registradora | - | касовий апарат | La caja registradora no funciona. | Касовий апарат не працює. | j
+el recibo | - | чек, квитанція | ¿Necesita el recibo? | Вам потрібен чек? | c_th
+el cliente | - | клієнт, покупець | El cliente espera en la caja. | Покупець чекає на касі. | ie
+la oferta | - | акція, пропозиція | Hoy hay una buena oferta. | Сьогодні хороша акція. | r
+el descuento | - | знижка | ¿Hay algún descuento? | Є якась знижка? | ue
+
+## nature | Природа | A2 | 1
+la playa | - | пляж | Estamos en la playa. | Ми на пляжі. | y
+la isla | - | острів | La isla es muy pequeña. | Острів дуже маленький. | s
+el prado | - | луг | Las vacas están en el prado. | Корови на лузі. | d
+el campo | - | поле; село | Mis abuelos viven en el campo. | Мої бабуся й дідусь живуть у селі. | c_k
+la naturaleza | - | природа | Me gusta mucho la naturaleza. | Мені дуже подобається природа. | z
+la hoja | - | листок | La hoja es amarilla. | Листок жовтий. | h
+la piedra | - | камінь | Esta piedra pesa mucho. | Цей камінь багато важить. | ie
+
+## sport | Спорт і хобі | A2 | 1
+la guitarra | - | гітара | Toco la guitarra. | Я граю на гітарі. | gu
+el entrenamiento | - | тренування | El entrenamiento empieza a las seis. | Тренування починається о шостій. | ie
+el club | - | клуб | Voy a un club de tenis. | Я ходжу в тенісний клуб. | -
+el jugador | - | гравець | Es el mejor jugador del equipo. | Він найкращий гравець команди. | j
+entrenar | - | тренуватися | Entreno tres veces por semana. | Я тренуюся тричі на тиждень. | inf
+perder | - | програвати; губити | No me gusta perder. | Я не люблю програвати. | inf
+el senderismo | - | піші походи | Hacemos senderismo en la montaña. | Ми ходимо в походи в горах. | r
+
+## past | Минулий час: he + дієслово | A2 | 1
+he ido | id=he_ido | я пішов, я їздив (ir) | Hoy he ido al banco. | Сьогодні я ходив у банк. | perf
+he comido | - | я поїв, я з'їв (comer) | He comido una pizza. | Я з'їв піцу. | perf
+he bebido | - | я випив (beber) | He bebido mucha agua. | Я випив багато води. | perf
+he comprado | - | я купив (comprar) | He comprado pan y leche. | Я купив хліб і молоко. | perf
+he hablado | - | я поговорив (hablar) | He hablado con mi jefe. | Я поговорив зі своїм начальником. | perf
+he trabajado | - | я попрацював (trabajar) | Hoy he trabajado mucho. | Сьогодні я багато працював. | perf
+he dormido | - | я поспав (dormir) | He dormido muy bien. | Я дуже добре спав. | perf
+
+## past2 | Минулий час: особливі форми | A2 | 1
+he hecho | - | я зробив (hacer) | He hecho los deberes. | Я зробив домашнє завдання. | part_irr
+he visto | - | я побачив (ver) | He visto una película buena. | Я подивився хороший фільм. | part_irr
+he escrito | - | я написав (escribir) | He escrito un correo. | Я написав листа. | part_irr
+he dicho | - | я сказав (decir) | He dicho la verdad. | Я сказав правду. | part_irr
+he puesto | - | я поклав (poner) | He puesto las llaves en la mesa. | Я поклав ключі на стіл. | part_irr
+he vuelto | - | я повернувся (volver) | He vuelto a casa tarde. | Я повернувся додому пізно. | part_irr
+he abierto | - | я відчинив (abrir) | He abierto la ventana. | Я відчинив вікно. | part_irr
+
+## plans | Плани | A2 | 1
+el plan | - | план | ¿Tienes algún plan para hoy? | У тебе є якісь плани на сьогодні? | -
+el fin de semana | - | вихідні | El fin de semana vamos al mar. | На вихідних ми їдемо на море. | -
+pronto | - | скоро | Pronto llega el verano. | Скоро прийде літо. | -
+más tarde | - | пізніше | Te llamo más tarde. | Я подзвоню тобі пізніше. | acc
+quizás | - | можливо | Quizás vamos al cine. | Можливо, ми підемо в кіно. | qu
+listo | +lista | готовий | ¿Estás listo? | Ти готовий? | listo
+la idea | - | ідея | ¡Es una buena idea! | Це хороша ідея! | ee
+
+## work2 | Робота | A2 | 1
+el jefe | - | начальник | Mi jefe es muy amable. | Мій начальник дуже привітний. | j
+la reunión | - | нарада, зустріч | La reunión es a las diez. | Нарада о десятій. | r_ini
+el compañero | - | колега, товариш | Mi compañero habla inglés. | Мій колега говорить англійською. | enye
+la entrevista | - | співбесіда | Mañana tengo una entrevista. | Завтра в мене співбесіда. | v
+ocupado | +ocupada | зайнятий | Ahora estoy ocupado. | Зараз я зайнятий. | c_k
+el sueldo | - | зарплата | El sueldo no es alto. | Зарплата невисока. | ue
+la empresa | - | фірма, компанія | Trabajo en una empresa grande. | Я працюю у великій компанії. | s
+
+## transport | Транспорт | A2 | 1
+el vuelo | - | рейс, політ | El vuelo dura tres horas. | Політ триває три години. | ue
+el equipaje | - | багаж | ¿Dónde está mi equipaje? | Де мій багаж? | qu
+el transporte público | - | громадський транспорт | Uso el transporte público. | Я користуюся громадським транспортом. | acc
+el tráfico | - | рух, затори | Hoy hay mucho tráfico. | Сьогодні великі затори. | acc
+la carretera | - | дорога, шосе | La carretera está cerrada. | Дорога закрита. | rr
+el casco | - | шолом | En moto siempre llevo casco. | На мотоциклі я завжди в шоломі. | c_k
+salir | - | виходити, вирушати | El tren va a salir ahora. | Потяг зараз вирушить. | inf
+
+## city2 | Дорога в місті | A2 | 1
+el cruce | - | перехрестя | En el cruce, a la izquierda. | На перехресті ліворуч. | c_th
+la acera | - | тротуар | Camina por la acera. | Іди тротуаром. | c_th
+el camino | - | дорога, шлях | ¿Conoces el camino? | Ти знаєш дорогу? | c_k
+el mapa | - | мапа | Necesito un mapa de la ciudad. | Мені потрібна мапа міста. | mapa
+enfrente | - | навпроти | El banco está enfrente. | Банк навпроти. | -
+al lado de | - | поруч із, біля | Vivo al lado de la escuela. | Я живу поруч зі школою. | -
+detrás de | - | за, позаду | El coche está detrás de la casa. | Машина за будинком. | acc
+
+## describe3 | Опис 3 | A2 | 1
+fácil | - | простий, легкий | El examen es fácil. | Іспит легкий. | acc
+difícil | - | складний | Esta palabra es difícil. | Це слово складне. | acc
+importante | - | важливий | Es una reunión importante. | Це важлива нарада. | r
+diferente | - | інакший, різний | Cada día es diferente. | Кожен день інакший. | -
+igual | - | однаковий | Tu bolso es igual que el mío. | Твоя сумка така сама, як моя. | gua
+interesante | - | цікавий | El libro es interesante. | Книжка цікава. | -
+peligroso | +peligrosa | небезпечний | Este camino es peligroso. | Ця дорога небезпечна. | g
+
+## linkers | Слова-зв'язки | A2 | 1
+porque | - | бо, тому що | Me voy porque es tarde. | Я йду, бо вже пізно. | porque
+pero | - | але | Es caro, pero bueno. | Це дорого, але якісно. | caro
+también | - | також | Yo también quiero un café. | Я теж хочу кави. | acc
+nunca | - | ніколи | Nunca bebo cerveza. | Я ніколи не п'ю пива. | c_k
+a menudo | - | часто | Llueve a menudo en otoño. | Восени часто йде дощ. | d
+normalmente | - | зазвичай | Normalmente ceno a las nueve. | Зазвичай я вечеряю о дев'ятій. | mente
+entonces | - | тоді, отже | Entonces, ¿vamos o no? | То що, йдемо чи ні? | c_th
+
+## it_basic | IT: основи | A2 | 1
+el programa | - | програма | El programa es nuevo. | Програма нова. | idioma
+la aplicación | - | застосунок | Esta aplicación es muy útil. | Цей застосунок дуже корисний. | cion
+la página web | - | вебсторінка | La página web no funciona. | Вебсторінка не працює. | ge
+los datos | - | дані | Los datos están en la nube. | Дані в хмарі. | d
+el portátil | - | ноутбук | Trabajo con un portátil. | Я працюю на ноутбуці. | acc
+el código | - | код | Escribe el código aquí. | Напиши код тут. | acc
+el teclado | - | клавіатура | El teclado es negro. | Клавіатура чорна. | d
+
+## it_code | IT: код і помилки | A2 | 1
+el mensaje de error | - | повідомлення про помилку | Veo un mensaje de error. | Я бачу повідомлення про помилку. | rr
+instalar | - | встановити | Quiero instalar la aplicación. | Я хочу встановити застосунок. | inf
+descargar | - | завантажити | Puedes descargar el archivo. | Ти можеш завантажити файл. | inf
+borrar | - | видалити, стерти | No quiero borrar las fotos. | Я не хочу видаляти фото. | rr
+guardar | - | зберегти | Tienes que guardar el archivo. | Тобі треба зберегти файл. | gua
+la versión | - | версія | Es la última versión. | Це остання версія. | v
+el archivo | - | файл | El archivo es muy grande. | Файл дуже великий. | ch
+
+## ai_docs | ШІ і документація | A2 | 1
+el modelo | - | модель | Este modelo es más rápido. | Ця модель швидша. | d
+la petición | - | запит, прохання | Escribe tu petición aquí. | Напиши свій запит тут. | cion
+el ejemplo | - | приклад | Dame un ejemplo, por favor. | Дай мені приклад, будь ласка. | j
+el paso | - | крок | El primer paso es fácil. | Перший крок простий. | s
+el usuario | - | користувач | El usuario pregunta algo. | Користувач щось запитує. | s
+las instrucciones | - | інструкція | Lee las instrucciones. | Прочитай інструкцію. | cc
+el resultado | - | результат | El resultado es correcto. | Результат правильний. | r_ini

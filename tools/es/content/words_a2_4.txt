@@ -1,0 +1,145 @@
+# A2 частина 4.
+
+## restaurant2 | Ресторан | A2 | 4
+la reserva | - | бронювання | Tengo una reserva para dos. | У мене заброньовано на двох. | r_ini
+el entrante | - | закуска | De entrante, una ensalada. | На закуску — салат. | -
+el plato principal | - | головна страва | El plato principal es pescado. | Головна страва — риба. | c_th
+la servilleta | - | серветка | ¿Me da una servilleta? | Дасте мені серветку? | ll
+vegetariano | +vegetariana | вегетаріанський | ¿Tienen platos vegetarianos? | У вас є вегетаріанські страви? | ge
+para llevar | - | із собою | Dos cafés para llevar. | Дві кави з собою. | ll
+la carta de vinos | - | винна карта | ¿Me trae la carta de vinos? | Принесете мені винну карту? | v
+
+## mail | Пошта | A2 | 4
+la carta | - | лист | Hoy he recibido una carta. | Сьогодні я отримав листа. | c_k
+el sobre | - | конверт | El sobre es blanco. | Конверт білий. | b
+el sello | - | поштова марка | Necesito un sello para Ucrania. | Мені потрібна марка для України. | ll
+el buzón | - | поштова скринька | El buzón es amarillo. | Поштова скринька жовта. | z
+el paquete | - | посилка, пакунок | Espero un paquete. | Я чекаю на посилку. | qu
+el remitente | - | відправник | ¿Quién es el remitente? | Хто відправник? | r_ini
+el código postal | - | поштовий індекс | ¿Cuál es el código postal? | Який поштовий індекс? | stress_l
+
+## weekend2 | Відпочинок на природі | A2 | 4
+el pícnic | - | пікнік | Hacemos un pícnic en el parque. | Ми влаштовуємо пікнік у парку. | acc
+la barbacoa | - | барбекю | El sábado hacemos una barbacoa. | У суботу ми робимо барбекю. | ee
+la tienda de campaña | - | намет | Dormimos en una tienda de campaña. | Ми спимо в наметі. | enye
+la excursión | - | екскурсія, поїздка | Vamos de excursión al lago. | Ми їдемо на екскурсію до озера. | x
+pescar | - | рибалити | Mi padre va a pescar al río. | Мій тато ходить рибалити на річку. | inf
+montar en bici | - | їздити на велосипеді | Me gusta montar en bici. | Я люблю їздити на велосипеді. | c_th
+relajarse | - | розслаблятися | Quiero relajarme en la playa. | Я хочу розслабитися на пляжі. | refl
+
+## hygiene | Гігієна | A2 | 4
+el champú | - | шампунь | No queda champú. | Шампуню не залишилося. | ch
+la pasta de dientes | - | зубна паста | Compra pasta de dientes. | Купи зубну пасту. | ie
+el peine | - | гребінець | ¿Tienes un peine? | У тебе є гребінець? | -
+la maquinilla de afeitar | - | бритва | La maquinilla de afeitar es nueva. | Бритва нова. | qu
+el desodorante | - | дезодорант | Uso desodorante todos los días. | Я щодня користуюся дезодорантом. | d
+el papel higiénico | - | туалетний папір | No hay papel higiénico. | Немає туалетного паперу. | ge
+cepillarse los dientes | - | чистити зуби | Me cepillo los dientes por la noche. | Я чищу зуби ввечері. | refl
+
+## materials | Матеріали | A2 | 4
+la madera | - | деревина | La mesa es de madera. | Стіл дерев'яний. | d
+el metal | - | метал | La silla es de metal. | Стілець металевий. | stress_l
+el algodón | - | бавовна | La camiseta es de algodón. | Футболка бавовняна. | g
+la lana | - | вовна | Llevo un jersey de lana. | На мені вовняний светр. | -
+el cuero | - | шкіра (матеріал) | Es un bolso de cuero. | Це шкіряна сумка. | ue
+el oro | - | золото | El reloj es de oro. | Годинник золотий. | r
+el plástico | - | пластик | La botella es de plástico. | Пляшка пластикова. | acc
+
+## shapes | Форми | A2 | 4
+el círculo | - | коло | Dibuja un círculo. | Намалюй коло. | c_th
+el triángulo | - | трикутник | Un triángulo tiene tres lados. | Трикутник має три сторони. | g
+el cuadrado | - | квадрат | El cuadrado es rojo. | Квадрат червоний. | cua
+la línea | - | лінія | Escribe el nombre en la línea. | Напиши ім'я на лінії. | acc
+redondo | +redonda | круглий | La mesa es redonda. | Стіл круглий. | r_ini
+ancho | +ancha | широкий | La calle es muy ancha. | Вулиця дуже широка. | ch
+estrecho | +estrecha | вузький | El pasillo es estrecho. | Коридор вузький. | ch
+
+## insects | Комахи | A2 | 4
+el insecto | - | комаха | El insecto tiene seis patas. | Комаха має шість лапок. | c_k
+la abeja | - | бджола | La abeja busca flores. | Бджола шукає квіти. | j
+la mariposa | - | метелик | La mariposa es de colores. | Метелик різнобарвний. | r
+la araña | - | павук | Tengo miedo de las arañas. | Я боюся павуків. | enye
+la hormiga | - | мураха | Hay hormigas en la cocina. | На кухні мурахи. | h
+el mosquito | - | комар | El mosquito no me deja dormir. | Комар не дає мені спати. | qu
+la mosca | - | муха | Hay una mosca en la sopa. | У супі муха. | c_k
+
+## directions | Сторони світу і дорога | A2 | 4
+el norte | - | північ | En el norte llueve mucho. | На півночі часто дощить. | r
+el sur | - | південь | Sevilla está en el sur. | Севілья на півдні. | r
+el este | - | схід | El sol sale por el este. | Сонце сходить на сході. | -
+el oeste | - | захід | El sol se va por el oeste. | Сонце сідає на заході. | ee
+la rotonda | - | кільце (на дорозі) | En la rotonda, a la derecha. | На кільці праворуч. | r_ini
+girar | - | повертати | Hay que girar a la izquierda. | Треба повернути ліворуч. | ge
+seguir | - | продовжувати, іти далі | Tienes que seguir todo recto. | Треба йти далі прямо. | gu
+
+## past5 | Як було раніше | A2 | 4
+era | - | я був, він був (ser) | Cuando era niño, vivía en el campo. | Коли я був малим, я жив у селі. | imperf_irr
+tenía | - | я мав, він мав (tener) | Antes tenía un perro. | Раніше в мене був собака. | imperf
+vivía | - | я жив, він жив (vivir) | Mi abuela vivía en Leópolis. | Моя бабуся жила у Львові. | imperf
+jugaba | - | я грав, він грав (jugar) | Jugaba al fútbol todos los días. | Я щодня грав у футбол. | imperf
+iba | - | я ходив, він ходив (ir) | Antes iba al trabajo a pie. | Раніше я ходив на роботу пішки. | imperf_irr
+estaba | - | я був, він був (де) (estar) | Ayer estaba muy cansado. | Учора я був дуже втомлений. | imperf
+había | - | було, були (hay) | Había mucha gente en la calle. | На вулиці було багато людей. | imperf
+
+## superlative | Найкращий і найгірший | A2 | 4
+el mejor | id=el_mejor | найкращий | Eres el mejor amigo. | Ти найкращий друг. | superl
+el peor | id=el_peor | найгірший | Es el peor día del año. | Це найгірший день року. | superl
+el más grande | id=el_mas_grande | найбільший | Mi hermano come el trozo más grande. | Мій брат їсть найбільший шматок. | superl
+el más pequeño | id=el_mas_pequeno | найменший | Este piso es el más pequeño. | Ця квартира найменша. | superl
+el mayor | id=el_mayor | найстарший | Soy el mayor de tres hermanos. | Я найстарший із трьох братів. | mayor
+buenísimo | +buenísima | дуже смачний, чудовий | Este pastel está buenísimo. | Це тістечко дуже смачне. | isimo
+muchísimo | +muchísima | дуже багато | Me gusta muchísimo. | Мені страшенно подобається. | isimo
+
+## life | Життєві події | A2 | 4
+nacer | - | народитися | Mi hijo va a nacer en abril. | Мій син народиться у квітні. | c_th
+divorciado | +divorciada | розлучений | Mi vecino está divorciado. | Мій сусід розлучений. | v
+embarazada | - | вагітна | Mi hermana está embarazada. | Моя сестра вагітна. | embarazada
+la jubilación | - | пенсія | La jubilación empieza a los sesenta y cinco años. | На пенсію йдуть у 65 років. | j
+casarse | - | одружуватися | Se casan en septiembre. | Вони одружуються у вересні. | refl
+mudarse | - | переїжджати | Quiero mudarme a otra ciudad. | Я хочу переїхати в інше місто. | refl
+morir | - | помирати | Nadie quiere morir. | Ніхто не хоче помирати. | inf
+
+## amounts | Міри й упаковки | A2 | 4
+el kilo | - | кілограм | Un kilo de tomates, por favor. | Кілограм помідорів, будь ласка. | -
+el litro | - | літр | Compra un litro de leche. | Купи літр молока. | -
+el bote | - | банка, баночка | Un bote de miel, por favor. | Баночку меду, будь ласка. | b
+el trozo | - | шматок | ¿Quieres un trozo de tarta? | Хочеш шматок торта? | z
+el gramo | - | грам | Cien gramos de queso. | Сто грамів сиру. | g
+la mitad | - | половина | Quiero solo la mitad. | Я хочу лише половину. | d_fin
+la bolsa | - | пакет | ¿Necesita una bolsa? | Вам потрібен пакет? | b
+
+## seaside | Біля моря | A2 | 4
+la arena | - | пісок | La arena está muy caliente. | Пісок дуже гарячий. | r
+la concha | - | мушля | He encontrado una concha. | Я знайшов мушлю. | ch
+las gafas de sol | - | сонцезахисні окуляри | ¿Dónde están mis gafas de sol? | Де мої сонцезахисні окуляри? | g
+la crema solar | - | сонцезахисний крем | No olvides la crema solar. | Не забудь сонцезахисний крем. | stress_l
+bañarse | - | купатися | Los niños quieren bañarse. | Діти хочуть купатися. | refl
+el puerto | - | порт, гавань | Los barcos están en el puerto. | Кораблі в порту. | ue
+el socorrista | - | рятувальник (на пляжі) | El socorrista mira el mar. | Рятувальник дивиться на море. | rr
+
+## it_safe | IT: безпека в мережі | A2 | 4
+el virus | - | вірус | Mi ordenador tiene un virus. | У моєму комп'ютері вірус. | v
+el correo no deseado | - | спам | Recibo mucho correo no deseado. | Мені приходить багато спаму. | rr
+el pirata informático | - | хакер | Un pirata informático roba datos. | Хакер краде дані. | r
+el engaño | - | обман | Este mensaje es un engaño. | Це повідомлення — обман. | enye
+seguro | +segura | безпечний; упевнений | Esta página es segura. | Ця сторінка безпечна. | g
+bloquear | - | блокувати | Voy a bloquear este número. | Я заблокую цей номер. | qu
+proteger | - | захищати | Hay que proteger los datos. | Треба захищати дані. | ge
+
+## it_office | IT: документи й таблиці | A2 | 4
+el documento | - | документ | Abre el documento. | Відкрий документ. | c_k
+la tabla | - | таблиця | La tabla tiene cinco columnas. | Таблиця має п'ять стовпців. | b
+copiar | - | копіювати | Puedes copiar el texto. | Ти можеш скопіювати текст. | inf
+pegar | - | вставити, приклеїти | Quiero pegar la imagen aquí. | Я хочу вставити картинку сюди. | inf
+deshacer | - | скасувати (дію) | ¿Cómo puedo deshacer esto? | Як це скасувати? | h_in
+el tipo de letra | - | шрифт | Cambia el tipo de letra. | Зміни шрифт. | -
+la fila | - | рядок; черга | Borra la última fila. | Видали останній рядок. | -
+
+## ai_daily | ШІ навколо нас | A2 | 4
+el robot | - | робот | El robot limpia la casa. | Робот прибирає дім. | r_ini
+inteligente | - | розумний | Tengo un reloj inteligente. | У мене розумний годинник. | ge
+la cámara | - | камера | La cámara del móvil es buena. | Камера телефону хороша. | acc
+reconocer | - | розпізнавати, впізнавати | El móvil puede reconocer mi cara. | Телефон може розпізнати моє обличчя. | c_th
+el altavoz | - | колонка, динамік | El altavoz no suena. | Колонка не грає. | z
+el sensor | - | датчик | La puerta tiene un sensor. | У дверях є датчик. | s
+automático | +automática | автоматичний | La puerta es automática. | Двері автоматичні. | acc
