@@ -23,6 +23,10 @@ void main() {
       ('las ocho', 'las 8'),
       ('la profesora', 'La Profra.'),
       ('el profesor', 'El Prof.'),
+      ('el número', 'El No.'),
+      ('la droguería', 'La doctor guería.'),
+      ('escáner', 'Scáner'),
+      ('claxon', 'Clackson'),
     ]) {
       expect(_key(a), _key(b), reason: '$a = $b');
     }

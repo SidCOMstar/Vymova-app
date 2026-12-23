@@ -1,0 +1,145 @@
+# A2 частина 2.
+
+## hotel | Готель | A2 | 2
+el ascensor | - | ліфт | El ascensor no funciona. | Ліфт не працює. | sc
+el huésped | - | гість (готелю) | El huésped llega por la noche. | Гість приїжджає ввечері. | h
+la noche de hotel | - | ніч у готелі | Una noche de hotel cuesta cien euros. | Ніч у готелі коштує сто євро. | ch
+la habitación individual | - | одномісний номер | Quiero una habitación individual. | Я хочу одномісний номер. | cion
+la habitación doble | - | двомісний номер | La habitación doble tiene balcón. | Двомісний номер має балкон. | cion
+reservar | - | бронювати | Quiero reservar una habitación. | Я хочу забронювати номер. | inf
+la media pensión | - | напівпансіон | El precio es con media pensión. | Ціна з напівпансіоном. | -
+
+## cafe2 | У кафе 2 | A2 | 2
+picante | - | гострий | La salsa es muy picante. | Соус дуже гострий. | c_k
+dulce | - | солодкий | El té está muy dulce. | Чай дуже солодкий. | c_th
+ácido | +ácida | кислий | El limón es ácido. | Лимон кислий. | c_th
+amargo | +amarga | гіркий | El café sin azúcar es amargo. | Кава без цукру гірка. | g
+fresco | +fresca | свіжий | El pan está fresco. | Хліб свіжий. | c_k
+salado | +salada | солоний | La sopa está salada. | Суп солоний. | d
+la propina | - | чайові | Dejamos una propina al camarero. | Ми лишаємо офіціантові чайові. | -
+
+## weather2 | Погода 2 | A2 | 2
+soleado | +soleada | сонячний | Hoy es un día soleado. | Сьогодні сонячний день. | ee
+nublado | +nublada | хмарний | El cielo está nublado. | Небо хмарне. | b
+llover | - | йти (про дощ) | Mañana va a llover. | Завтра йтиме дощ. | ll
+nevar | - | йти (про сніг) | En enero suele nevar. | У січні зазвичай іде сніг. | v
+el hielo | - | лід | Hay hielo en la carretera. | На дорозі лід. | h
+la temperatura | - | температура (повітря) | La temperatura es agradable. | Температура приємна. | r
+el grado | - | градус | Hace veinte grados. | Двадцять градусів. | g
+
+## phone | Телефон і зв'язок | A2 | 2
+la llamada | - | дзвінок | Tengo una llamada importante. | У мене важливий дзвінок. | ll
+el mensaje | - | повідомлення | Te mando un mensaje. | Я надішлю тобі повідомлення. | j
+la batería | - | акумулятор | No tengo batería. | У мене сіла батарея. | io
+el cargador | - | зарядка | ¿Tienes un cargador? | У тебе є зарядка? | c_k
+la cobertura | - | зв'язок, покриття | Aquí no hay cobertura. | Тут немає зв'язку. | b
+el número | - | номер, число | ¿Cuál es tu número? | Який у тебе номер? | acc
+el contacto | - | контакт | Guarda mi contacto. | Збережи мій контакт. | c_k
+
+## housework | Хатні справи | A2 | 2
+la ropa sucia | - | брудна білизна | La ropa sucia está en el baño. | Брудна білизна у ванній. | r_ini
+la plancha | - | праска | La plancha está caliente. | Праска гаряча. | ch
+el polvo | - | пил | Hay polvo en la estantería. | На полиці пил. | -
+pasar la aspiradora | - | пилососити | Voy a pasar la aspiradora. | Я буду пилососити. | s
+el lavavajillas | - | посудомийка | El lavavajillas está lleno. | Посудомийка повна. | ll
+ordenado | +ordenada | охайний, прибраний | Tu cuarto está ordenado. | Твоя кімната прибрана. | d
+barrer | - | підмітати | Tengo que barrer la cocina. | Мені треба підмести кухню. | rr
+
+## clothes2 | Одяг 2 | A2 | 2
+los vaqueros | - | джинси | Me gustan tus vaqueros. | Мені подобаються твої джинси. | qu
+las medias | - | колготки | Las medias son negras. | Колготки чорні. | -
+la ropa | - | одяг | La ropa está en el armario. | Одяг у шафі. | r_ini
+la ropa interior | id=ropa_interior | білизна (спідня) | La ropa interior es blanca. | Спідня білизна біла. | r_ini
+el pijama | - | піжама | Duermo en pijama. | Я сплю в піжамі. | idioma
+la sandalia | - | сандаля | En verano llevo sandalias. | Улітку я ношу сандалі. | -
+la zapatilla deportiva | - | кросівок | Corro con zapatillas deportivas. | Я бігаю в кросівках. | z
+
+## looks | Зовнішність | A2 | 2
+rizado | +rizada | кучерявий | Mi hija tiene el pelo rizado. | У моєї доньки кучеряве волосся. | z
+rubio | +rubia | світловолосий | Mi hermano es rubio. | Мій брат світловолосий. | r_ini
+moreno | +morena | темноволосий, смаглявий | Mi padre es moreno. | Мій тато темноволосий. | r
+delgado | +delgada | стрункий, худий | Es alto y delgado. | Він високий і худий. | g
+gordo | +gorda | товстий | El gato está muy gordo. | Кіт дуже товстий. | g
+calvo | +calva | лисий | Mi abuelo es calvo. | Мій дідусь лисий. | c_k
+guapo | +guapa | гарний, вродливий | ¡Qué guapo estás hoy! | Який ти сьогодні гарний! | gua
+
+## town | Місто 2 | A2 | 2
+el teatro | - | театр | El teatro está en el centro. | Театр у центрі. | ee
+la catedral | - | собор | La catedral es muy antigua. | Собор дуже давній. | stress_l
+el castillo | - | замок | Visitamos un castillo. | Ми відвідуємо замок. | ll
+el monumento | - | пам'ятник | Este monumento es famoso. | Цей пам'ятник відомий. | -
+el casco antiguo | - | старе місто | Paseamos por el casco antiguo. | Ми гуляємо старим містом. | guo
+la zona peatonal | - | пішохідна зона | Es una zona peatonal. | Це пішохідна зона. | z
+el centro comercial | - | торговий центр | El centro comercial abre a las diez. | Торговий центр відчиняється о десятій. | c_th
+
+## travel3 | У дорозі | A2 | 2
+el asiento | - | місце, сидіння | ¿Está libre este asiento? | Це місце вільне? | ie
+la frontera | - | кордон | Cruzamos la frontera. | Ми перетинаємо кордон. | r
+el pasajero | - | пасажир | El pasajero busca su asiento. | Пасажир шукає своє місце. | j
+el carné de identidad | - | посвідчення особи | ¿Tiene su carné de identidad? | У вас є посвідчення особи? | d_fin
+subir | - | підніматися, сідати (в транспорт) | Voy a subir al autobús. | Я сідаю в автобус. | inf
+el destino | - | місце призначення | ¿Cuál es su destino? | Куди ви прямуєте? | -
+hacer la maleta | - | складати валізу | Tengo que hacer la maleta. | Мені треба скласти валізу. | h
+
+## past3 | Минулий час: учора | A2 | 2
+compré | - | я купив (comprar) | Ayer compré una camisa. | Учора я купив сорочку. | indef
+trabajé | - | я працював (trabajar) | El lunes trabajé mucho. | У понеділок я багато працював. | indef
+llegué | - | я прийшов, приїхав (llegar) | Ayer llegué a casa tarde. | Учора я прийшов додому пізно. | indef
+comí | - | я їв (comer) | Ayer comí en un restaurante. | Учора я їв у ресторані. | indef
+viví | - | я жив (vivir) | Viví un año en Sevilla. | Я рік жив у Севільї. | indef
+salí | - | я вийшов (salir) | El sábado salí con amigos. | У суботу я гуляв із друзями. | indef
+perdí | - | я загубив, програв (perder) | Ayer perdí las llaves. | Учора я загубив ключі. | indef
+
+## compare | Порівняння | A2 | 2
+mejor | - | кращий, краще | Este hotel es mejor. | Цей готель кращий. | j
+peor | - | гірший, гірше | Hoy el tiempo es peor. | Сьогодні погода гірша. | ee
+más | - | більше | Quiero más café. | Я хочу ще кави. | comp
+menos | - | менше | Ahora trabajo menos. | Тепер я працюю менше. | -
+más grande | - | більший | Mi piso es más grande. | Моя квартира більша. | comp
+más barato | - | дешевший | El tren es más barato. | Потяг дешевший. | comp
+tan | - | такий, настільки | Soy tan alto como tú. | Я такий самий високий, як ти. | tan
+
+## often | Як часто | A2 | 2
+a veces | - | іноді | A veces como fuera. | Іноді я їм не вдома. | c_th
+casi nunca | - | майже ніколи | Casi nunca veo la tele. | Я майже ніколи не дивлюся телевізор. | c_k
+una vez | - | один раз | Voy al gimnasio una vez por semana. | Я ходжу в спортзал раз на тиждень. | z
+dos veces | - | двічі | Llamo a mi madre dos veces al día. | Я дзвоню мамі двічі на день. | c_th
+durante | - | під час, протягом | No hablamos durante la clase. | Ми не розмовляємо під час уроку. | r
+hasta | - | до, аж до | Trabajo hasta las seis. | Я працюю до шостої. | h
+antes de | - | перед, до | Me lavo las manos antes de comer. | Я мию руки перед їжею. | -
+
+## friends | Друзі і гості | A2 | 2
+invitar | - | запрошувати | Quiero invitar a mis amigos. | Я хочу запросити друзів. | inf
+celebrar | - | святкувати | Vamos a celebrar tu cumpleaños. | Ми святкуватимемо твій день народження. | inf
+presentar | - | знайомити, представляти | Te quiero presentar a Marta. | Хочу познайомити тебе з Мартою. | inf
+charlar | - | балакати | Nos gusta charlar en la cocina. | Ми любимо балакати на кухні. | ch
+prometer | - | обіцяти | No puedo prometer nada. | Я нічого не можу обіцяти. | inf
+quedar | - | домовлятися про зустріч | ¿Podemos quedar a las ocho? | Можемо зустрітися о восьмій? | quedar
+la invitación | - | запрошення | Gracias por la invitación. | Дякую за запрошення. | cion
+
+## it_devices | IT: файли і пристрої | A2 | 2
+la carpeta | - | папка | El archivo está en la carpeta. | Файл у папці. | c_k
+subir un archivo | - | вивантажити файл | Quiero subir un archivo. | Я хочу вивантажити файл. | ch
+la impresora | - | принтер | La impresora no tiene papel. | У принтері немає паперу. | s
+el cable | - | кабель | El cable es muy corto. | Кабель дуже короткий. | b
+hacer clic | - | клацати | Tienes que hacer clic aquí. | Треба клацнути тут. | h
+el enlace | - | посилання | Te mando el enlace. | Я надішлю тобі посилання. | c_th
+los ajustes | - | налаштування | Abre los ajustes del móvil. | Відкрий налаштування телефону. | j
+
+## it_web | IT: онлайн і акаунт | A2 | 2
+el navegador | - | браузер | Abre el navegador. | Відкрий браузер. | v
+iniciar sesión | - | увійти (в акаунт) | No puedo iniciar sesión. | Я не можу ввійти. | s
+el nombre de usuario | - | ім'я користувача | Escribe tu nombre de usuario. | Напиши своє ім'я користувача. | -
+actualizar | - | оновлювати | Tengo que actualizar la aplicación. | Мені треба оновити застосунок. | z
+la búsqueda | - | пошук | La búsqueda es muy rápida. | Пошук дуже швидкий. | qu
+la cuenta de usuario | - | акаунт | Quiero crear una cuenta de usuario. | Я хочу створити акаунт. | ue
+cerrar sesión | - | вийти (з акаунта) | No olvides cerrar sesión. | Не забудь вийти з акаунта. | rr
+
+## ai_basic | ШІ: перші кроки | A2 | 2
+la inteligencia artificial | - | штучний інтелект | Uso la inteligencia artificial en el trabajo. | Я користуюся штучним інтелектом на роботі. | ge
+el asistente | - | помічник | El asistente contesta rápido. | Помічник швидко відповідає. | s
+traducir | - | перекладати | ¿Puedes traducir este texto? | Можеш перекласти цей текст? | inf
+el resumen | - | короткий зміст | Necesito un resumen corto. | Мені потрібен короткий зміст. | r_ini
+la imagen | - | зображення | La imagen es muy bonita. | Зображення дуже гарне. | ge
+la voz | - | голос | Tienes una voz bonita. | У тебе гарний голос. | z
+comprobar | - | перевіряти | Tienes que comprobar los datos. | Треба перевірити дані. | inf

@@ -1,0 +1,145 @@
+# A2 частина 5.
+
+## shops2 | Магазини 2 | A2 | 5
+la carnicería | - | м'ясна крамниця | Compro la carne en la carnicería. | Я купую м'ясо в м'ясній крамниці. | io
+la droguería | - | побутова хімія (магазин) | Compro champú en la droguería. | Я купую шампунь у побутовій хімії. | gu
+la floristería | - | квіткова крамниця | Hay una floristería en la esquina. | На розі є квіткова крамниця. | io
+la joyería | - | ювелірна крамниця | Compró el anillo en una joyería. | Він купив каблучку в ювелірній крамниці. | j
+la óptica | - | оптика | Necesito gafas, voy a la óptica. | Мені потрібні окуляри, іду в оптику. | acc
+el quiosco | - | кіоск | En el quiosco venden revistas. | У кіоску продають журнали. | qu
+la lavandería | - | пральня | La lavandería abre a las ocho. | Пральня відчиняється о восьмій. | v
+
+## cinema2 | Кіно і театр | A2 | 5
+la actriz | - | акторка | La actriz es muy famosa. | Акторка дуже відома. | z
+el escenario | - | сцена | El cantante está en el escenario. | Співак на сцені. | sc
+las palomitas | - | попкорн | ¿Compramos palomitas? | Купимо попкорн? | -
+la comedia | - | комедія | Prefiero una comedia. | Я волію комедію. | d
+la película policíaca | - | детектив (фільм) | Es una película policíaca. | Це детектив. | io
+los dibujos animados | - | мультфільм | Los niños ven dibujos animados. | Діти дивляться мультфільми. | j
+la entrada | - | квиток (вхідний); вхід | He comprado dos entradas. | Я купив два квитки. | -
+
+## phone2 | Телефонна розмова | A2 | 5
+el buzón de voz | - | голосова пошта | Deja un mensaje en el buzón de voz. | Залиш повідомлення на голосовій пошті. | z
+marcar | - | набирати (номер) | Tienes que marcar este número. | Треба набрати цей номер. | inf
+la llamada perdida | - | пропущений дзвінок | Tengo una llamada perdida. | У мене пропущений дзвінок. | ll
+el tono de llamada | - | мелодія дзвінка | Me gusta tu tono de llamada. | Мені подобається твоя мелодія дзвінка. | ll
+colgar | - | покласти слухавку; повісити | No quiero colgar. | Я не хочу класти слухавку. | inf
+desconocido | +desconocida | невідомий, незнайомий | Es un número desconocido. | Це невідомий номер. | c_th
+devolver la llamada | - | передзвонити | Voy a devolver la llamada. | Я передзвоню. | v
+
+## farm2 | Ферма | A2 | 5
+el tractor | - | трактор | El tractor es verde. | Трактор зелений. | c_k
+el granero | - | комора, стодола | El heno está en el granero. | Сіно в стодолі. | r
+el agricultor | - | фермер | El agricultor se levanta temprano. | Фермер встає рано. | c_k
+el burro | - | віслюк | El burro come hierba. | Віслюк їсть траву. | rr
+el cordero | - | ягня | El cordero es muy pequeño. | Ягня дуже маленьке. | r
+la cosecha | - | урожай | La cosecha es buena este año. | Цього року добрий урожай. | ch
+la granja | - | ферма | Mis tíos tienen una granja. | У моїх дядька й тітки є ферма. | j
+
+## tools | Інструменти | A2 | 5
+el clavo | - | цвях | Necesito un clavo y un martillo. | Мені потрібні цвях і молоток. | v
+el destornillador | - | викрутка | ¿Tienes un destornillador? | У тебе є викрутка? | ll
+el taladro | - | дриль | El taladro hace mucho ruido. | Дриль дуже шумить. | -
+la cinta adhesiva | - | скотч | Pega el papel con cinta adhesiva. | Приклей папір скотчем. | h_in
+el tornillo | - | шуруп, гвинт | Falta un tornillo. | Бракує одного гвинта. | ll
+los alicates | - | плоскогубці | Los alicates están en la caja. | Плоскогубці в ящику. | c_k
+la herramienta | - | інструмент | Es una herramienta muy útil. | Це дуже корисний інструмент. | rr
+
+## emergency2 | Небезпека і допомога | A2 | 5
+herido | +herida | поранений, травмований | El conductor está herido. | Водій травмований. | h
+el humo | - | дим | Hay humo en la escalera. | На сходах дим. | h
+el incendio | - | пожежа | Hay un incendio en el bosque. | У лісі пожежа. | c_th
+los primeros auxilios | - | перша допомога | Hago un curso de primeros auxilios. | Я проходжу курс першої допомоги. | x
+la emergencia | - | надзвичайна ситуація | Es una emergencia, necesito ayuda. | Це надзвичайна ситуація, мені потрібна допомога. | ge
+los bomberos | - | пожежна служба | Hay que llamar a los bomberos. | Треба викликати пожежників. | b
+el peligro | - | небезпека | El peligro ha pasado. | Небезпека минула. | g
+
+## movement | Куди: рух | A2 | 5
+cruzar | - | переходити, перетинати | Vamos a cruzar la calle. | Перейдімо вулицю. | z
+a través de | - | крізь, через | Pasamos a través del túnel. | Ми проїжджаємо крізь тунель. | v
+a lo largo de | - | вздовж | Caminamos a lo largo de la costa. | Ми йдемо вздовж узбережжя. | g
+hacia | - | до, у напрямку | El perro corre hacia mí. | Собака біжить до мене. | h
+dentro | - | усередині | El gato está dentro de la caja. | Кіт у коробці. | -
+fuera | - | назовні, надворі | Fuera hace frío. | Надворі холодно. | ue
+entrar | - | заходити | ¿Puedo entrar? | Можна зайти? | inf
+
+## house6 | Будинок зсередини | A2 | 5
+bajar la escalera | - | спускатися сходами | Voy a bajar la escalera. | Я спущуся сходами. | j
+subir la escalera | - | підніматися сходами | El abuelo no puede subir la escalera. | Дідусь не може піднятися сходами. | b
+el timbre | - | дверний дзвінок | Suena el timbre. | Дзвонять у двері. | -
+la entrada de la casa | - | передпокій, вхід | Los zapatos están en la entrada de la casa. | Взуття стоїть у передпокої. | -
+el desván | - | горище | Hay cajas viejas en el desván. | На горищі старі коробки. | v
+el pasillo | - | коридор | El baño está al final del pasillo. | Ванна в кінці коридору. | ll
+el techo | - | стеля | El techo es blanco. | Стеля біла. | ch
+
+## sightseeing | Екскурсія містом | A2 | 5
+la visita guiada | - | екскурсія з гідом | La visita guiada dura dos horas. | Екскурсія триває дві години. | gu
+la estatua | - | статуя | La estatua está en la plaza. | Статуя на площі. | sua
+el lugar de interés | - | визначне місце | Es un lugar de interés para turistas. | Це цікаве місце для туристів. | g
+el palacio | - | палац | El palacio tiene cien habitaciones. | У палаці сто кімнат. | c_th
+el pozo | - | колодязь | El pozo tiene agua fría. | У колодязі холодна вода. | z
+la torre | - | вежа | Subimos a la torre. | Ми піднімаємося на вежу. | rr
+el guía | - | гід | El guía habla tres idiomas. | Гід говорить трьома мовами. | gu
+
+## character3 | Який він? | A2 | 5
+simpático | +simpática | приємний, симпатичний | Tu primo es muy simpático. | Твій двоюрідний брат дуже приємний. | acc
+serio | +seria | серйозний | ¿Por qué estás tan serio? | Чому ти такий серйозний? | s
+travieso | +traviesa | бешкетний | El niño es muy travieso. | Хлопчик дуже бешкетний. | ie
+estricto | +estricta | суворий | El profesor es estricto, pero justo. | Учитель суворий, але справедливий. | -
+trabajador | +trabajadora | працьовитий | Mi hermana es muy trabajadora. | Моя сестра дуже працьовита. | j
+perezoso | +perezosa | лінивий | Mi gato es perezoso. | Мій кіт лінивий. | z
+educado | +educada | вихований, ввічливий | Es un chico educado. | Він вихований хлопець. | d
+
+## party2 | Вечірка | A2 | 5
+la celebración | - | святкування | La celebración es en casa. | Святкування вдома. | cion
+el disfraz | - | костюм (маскарадний) | Llevo un disfraz de pirata. | На мені костюм пірата. | z
+la decoración | - | прикраси, декор | Me gusta la decoración. | Мені подобаються прикраси. | cion
+salud | - | будьмо!; здоров'я | ¡Salud y feliz año! | Будьмо, і щасливого року! | d_fin
+el anfitrión | - | господар (свята) | El anfitrión abre la puerta. | Господар відчиняє двері. | acc
+la sorpresa | - | сюрприз | ¡Qué sorpresa! | Який сюрприз! | r
+el globo | - | повітряна кулька | Los globos son de colores. | Кульки різнобарвні. | g
+
+## past6 | Минулий час: учора 3 | A2 | 5
+puse | - | я поклав (poner) | Puse el móvil en la mesa. | Я поклав телефон на стіл. | indef_irr
+pude | - | я зміг (poder) | Ayer no pude dormir. | Учора я не міг заснути. | indef_irr
+quise | - | я захотів (querer) | Quise ayudar, pero no pude. | Я хотів допомогти, але не зміг. | indef_irr
+traje | id=traje_verb | я приніс (traer) | Ayer traje una tarta. | Учора я приніс торт. | indef_irr
+di | - | я дав (dar) | Le di mi número. | Я дав йому свій номер. | indef_irr
+leí | - | я прочитав (leer) | El mes pasado leí tres libros. | Минулого місяця я прочитав три книжки. | indef
+gané | - | я виграв; заробив (ganar) | Ayer gané el partido. | Учора я виграв матч. | indef
+
+## language | Вчимо мову | A2 | 5
+practicar | - | практикувати(ся) | Quiero practicar mi español. | Я хочу практикувати іспанську. | inf
+la gramática | - | граматика | La gramática no es difícil. | Граматика не складна. | acc
+pronunciar | - | вимовляти | ¿Cómo se pronuncia esta palabra? | Як вимовляється це слово? | c_th
+el vocabulario | - | словниковий запас | Cada día aprendo vocabulario. | Щодня я вчу слова. | v
+con fluidez | - | вільно (про мову) | Habla español con fluidez. | Він вільно говорить іспанською. | z
+el acento | - | акцент; наголос | Tienes un acento bonito. | У тебе гарний акцент. | c_th
+corregir | - | виправляти | ¿Me puedes corregir? | Можеш мене виправляти? | ge
+
+## it_settings | IT: налаштування | A2 | 5
+el modo | - | режим | Activa el modo avión. | Увімкни режим польоту. | d
+el volumen | - | гучність | Baja el volumen, por favor. | Зменш гучність, будь ласка. | v
+el brillo | - | яскравість | La pantalla tiene poco brillo. | В екрана мала яскравість. | ll
+restablecer | - | скинути (налаштування) | Quiero restablecer los ajustes. | Я хочу скинути налаштування. | c_th
+el fondo de pantalla | - | шпалери (на екрані) | Cambio el fondo de pantalla. | Я змінюю шпалери. | ll
+desinstalar | - | видалити (програму) | Voy a desinstalar este juego. | Я видалю цю гру. | inf
+el idioma del sistema | - | мова системи | Cambia el idioma del sistema. | Зміни мову системи. | idioma
+
+## it_video | IT: відеодзвінок | A2 | 5
+el micrófono | - | мікрофон | Tu micrófono no funciona. | Твій мікрофон не працює. | acc
+silenciar | - | вимкнути звук | Puedes silenciar el móvil. | Можеш вимкнути звук телефону. | c_th
+los auriculares | - | навушники | Llevo los auriculares en la mochila. | Навушники в мене в рюкзаку. | -
+la cámara web | - | вебкамера | Mi cámara web es vieja. | Моя вебкамера стара. | acc
+el eco | - | відлуння | Hay eco en la llamada. | У дзвінку відлуння. | -
+el participante | - | учасник | Hay diez participantes. | Є десять учасників. | c_th
+la videollamada | - | відеодзвінок | La videollamada empieza a las dos. | Відеодзвінок починається о другій. | ll
+
+## ai_learn | ШІ: вчимося з ШІ | A2 | 5
+la clase particular | - | приватний урок | Tengo una clase particular hoy. | Сьогодні в мене приватний урок. | -
+el cuestionario | - | тест, опитувальник | El cuestionario tiene diez preguntas. | У тесті десять запитань. | cua
+la ficha | - | картка (для навчання) | Aprendo palabras con fichas. | Я вчу слова з картками. | ch
+la explicación | - | пояснення | Gracias por la explicación. | Дякую за пояснення. | cion
+simplificar | - | спростити | Quiero simplificar el texto. | Я хочу спростити текст. | inf
+el consejo | - | порада | Es un buen consejo. | Це хороша порада. | j
+el nivel | - | рівень | Mi nivel de español es básico. | Мій рівень іспанської базовий. | v
