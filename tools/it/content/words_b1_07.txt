@@ -1,0 +1,145 @@
+# B1 частина 7. Формат як у words_0_a1_1.txt.
+
+## fashion | Мода | B1 | 7
+moda | la moda | le mode | мода | Milano è la capitale della moda. | Мілан — столиця моди. | -
+alla_moda | alla moda | - | модний | La nonna è sempre alla moda. | Бабуся завжди модна. | doppie
+stile | lo stile | gli stili | стиль | Mi piace il tuo stile. | Мені подобається твій стиль. | art_lo
+fuori_moda | fuori moda | - | старомодний | I baffi non sono fuori moda. | Вуса не вийшли з моди. | r
+a_righe | a righe | - | смугастий | Porta una maglietta a righe. | Він носить смугасту футболку. | ch
+a_quadri | a quadri | - | картатий | Cerco una camicia a quadri. | Я шукаю картату сорочку. | qu
+stilista | lo stilista | gli stilisti | модельєр | Lo stilista disegna solo in nero. | Модельєр малює лише чорним. | art_lo
+
+## insurance | Страхування | B1 | 7
+assicurazione_sanitaria | l'assicurazione sanitaria | le assicurazioni sanitarie | медичне страхування | Ha un'assicurazione sanitaria? | У вас є медичне страхування? | z
+assicurato | assicurato | - | застрахований | La casa è assicurata. | Будинок застрахований. | doppie
+rata | la rata | le rate | внесок, платіж частинами | Pago una rata ogni mese. | Я щомісяця сплачую внесок. | r
+denuncia | la denuncia | le denunce | заява (про злочин, шкоду) | Ho fatto denuncia alla polizia. | Я подав заяву в поліцію. | cia
+polizza | la polizza | le polizze | страховий поліс | La polizza è scaduta. | Поліс закінчився. | stress3
+coprire | coprire | - | покривати | La polizza può coprire i danni. | Поліс може покрити збитки. | -
+responsabilita_civile | la responsabilità civile | - | цивільна відповідальність | La responsabilità civile è obbligatoria. | Страхування відповідальності обов'язкове. | accento
+
+## festival | Фестиваль | B1 | 7
+palco_principale | il palco principale | i palchi principali | головна сцена | Ci vediamo al palco principale. | Зустрінемося біля головної сцени. | ci
+braccialetto_d_ingresso | il braccialetto d'ingresso | i braccialetti d'ingresso | вхідний браслет | Non togliere il braccialetto d'ingresso! | Не знімай вхідного браслета! | cia
+atmosfera | l'atmosfera | le atmosfere | атмосфера | C'è una bella atmosfera. | Тут гарна атмосфера. | art_l
+folla | la folla | le folle | натовп | La folla canta insieme. | Натовп співає разом. | doppie
+esibizione | l'esibizione | le esibizioni | виступ | L'esibizione è durata un'ora. | Виступ тривав годину. | z
+stivali_di_gomma | gli stivali di gomma | - | гумові чоботи | Servono gli stivali di gomma. | Потрібні гумові чоботи. | doppie
+cantante | il cantante | i cantanti | співак | Il cantante ha perso la voce. | Співак втратив голос. | -
+
+## habits | Звички | B1 | 7
+vizio | il vizio | i vizi | погана звичка | Il caffè è il mio unico vizio. | Кава — моя єдина погана звичка. | z
+regolarmente | regolarmente | - | регулярно | Faccio sport regolarmente. | Я регулярно займаюся спортом. | -
+abituarsi | abituarsi | - | звикати | Mi sto abituando al freddo. | Я звикаю до холоду. | r
+routine | la routine | le routine | розпорядок, рутина | La mia routine è semplice. | Мій розпорядок простий. | -
+quotidiano | quotidiano | - | щоденний | È la mia passeggiata quotidiana. | Це моя щоденна прогулянка. | qu
+ogni_tanto | ogni tanto | - | час від часу | Ogni tanto mangio un hamburger. | Час від часу я їм бургер. | gn
+di_rado | di rado | - | рідко | Vado di rado in centro. | Я рідко буваю в центрі. | r
+
+## wildlife | Дика природа | B1 | 7
+animale_selvatico | l'animale selvatico | gli animali selvatici | дика тварина | La volpe è un animale selvatico. | Лисиця — дика тварина. | art_l
+habitat | l'habitat | gli habitat | середовище існування | Il loro habitat è il bosco. | Їхнє середовище — ліс. | stress3
+estinguersi | estinguersi | - | вимирати | Molte specie rischiano di estinguersi. | Багатьом видам загрожує вимирання. | stress3
+specie | la specie | le specie | вид (біологічний) | È una specie rara. | Це рідкісний вид. | ci
+cacciare | cacciare | - | полювати | È vietato cacciare nel parco. | У парку заборонено полювати. | cia
+parco_nazionale | il parco nazionale | i parchi nazionali | національний парк | Il parco nazionale è enorme. | Національний парк величезний. | z
+raro | raro | - | рідкісний | È un uccello molto raro. | Це дуже рідкісний птах. | -
+
+## medicine | Ліки | B1 | 7
+foglietto_illustrativo | il foglietto illustrativo | i foglietti illustrativi | інструкція до ліків | Leggi il foglietto illustrativo. | Прочитай інструкцію до ліків. | gli
+senza_ricetta | senza ricetta | - | без рецепта | Si vende senza ricetta. | Продається без рецепта. | z
+antibiotico | l'antibiotico | gli antibiotici | антибіотик | L'antibiotico non serve contro i virus. | Антибіотик не допомагає від вірусів. | stress3
+fare_effetto | fare effetto | - | діяти (про ліки) | Comincia a fare effetto. | Починає діяти. | doppie
+prescrivere | prescrivere | - | виписувати (ліки) | Il medico può prescrivere lo sciroppo. | Лікар може виписати сироп. | stress3
+farmacista | il farmacista | i farmacisti | аптекар | Il farmacista è molto gentile. | Аптекар дуже привітний. | ci
+farmaco | il farmaco | i farmaci | лікарський засіб | È un farmaco nuovo. | Це новий лікарський засіб. | stress3
+
+## relative | Підрядні речення | B1 | 7
+quale | il quale | i quali | який, котрий | L'amico con il quale vivo è cuoco. | Друг, з яким я живу, кухар. | qu
+cui | cui | - | якого, якому (після прийменника) | La casa in cui abito è vecchia. | Будинок, у якому я живу, старий. | -
+tutto_cio_che | tutto ciò che | - | усе, що | Ti dico tutto ciò che so. | Я скажу тобі все, що знаю. | ch
+quello_che | quello che | - | те, що | Quello che dici è vero. | Те, що ти кажеш, — правда. | qu
+chiunque | chiunque | - | будь-хто, хто б не | Chiunque può imparare. | Будь-хто може навчитися. | qu
+qualunque | qualunque | - | будь-який | Qualunque cosa va bene. | Підійде будь-що. | qu
+ognuno | ognuno | - | кожен | Ognuno ha i suoi gusti. | У кожного свої смаки. | gn
+
+## phrasal7 | Корисні дієслова 7 | B1 | 7
+rispondere_a_tono | rispondere a tono | - | відповісти влучно | Sa rispondere a tono. | Він уміє влучно відповісти. | r
+arrivare | arrivare | - | прибувати | Devo arrivare prima delle otto. | Мені треба прибути до восьмої. | doppie
+leggere_ad_alta_voce | leggere ad alta voce | - | читати вголос | Mi piace leggere ad alta voce. | Мені подобається читати вголос. | doppie
+riposarsi | riposarsi | - | відпочивати | Dopo pranzo mi riposo. | Після обіду я відпочиваю. | s_z
+sbrigarsi | sbrigarsi | - | поспішати | Dobbiamo sbrigarci! | Нам треба поспішати! | r
+fermarsi | fermarsi | - | зупинятися | L'autobus si ferma qui. | Автобус зупиняється тут. | -
+spaventarsi | spaventarsi | - | лякатися | Il gatto si è spaventato. | Кіт злякався. | r
+
+## conflict | Конфлікт | B1 | 7
+litigio | il litigio | i litigi | сварка | È stato un litigio stupido. | Це була дурна сварка. | cia
+scusarsi | scusarsi | - | вибачатися | Devi scusarti con lei. | Ти маєш перед нею вибачитися. | s_z
+fare_pace | fare pace | - | миритися | Dobbiamo fare pace! | Нам треба помиритися! | ci
+compromesso | il compromesso | i compromessi | компроміс | Abbiamo trovato un compromesso. | Ми знайшли компроміс. | doppie
+offendere | offendere | - | ображати | Non ti volevo offendere. | Я не хотів тебе образити. | stress3
+malinteso | il malinteso | i malintesi | непорозуміння | È solo un malinteso. | Це лише непорозуміння. | s_z
+avere_torto | avere torto | - | помилятися, не мати рації | Avete torto, mi dispiace. | Ви не маєте рації, вибачте. | -
+
+## football | Футбол | B1 | 7
+rigore | il rigore | i rigori | пенальті | L'arbitro ha dato un rigore. | Суддя призначив пенальті. | r
+portiere | il portiere | i portieri | воротар; швейцар | Il portiere è distratto. | Воротар неуважний. | -
+fuorigioco | il fuorigioco | - | офсайд | Nonna, ti spiego il fuorigioco. | Бабусю, я поясню тобі офсайд. | cia
+primo_tempo | il primo tempo | i primi tempi | перший тайм | Il primo tempo è finito. | Перший тайм закінчився. | -
+pareggio | il pareggio | i pareggi | нічия | È finita in pareggio. | Закінчилося нічиєю. | cia
+tempi_supplementari | i tempi supplementari | - | додатковий час | Ci sono i tempi supplementari. | Буде додатковий час. | doppie
+cartellino_rosso | il cartellino rosso | i cartellini rossi | червона картка | Ha preso un cartellino rosso. | Він отримав червону картку. | doppie
+
+## memories | Спогади | B1 | 7
+ricordo | il ricordo | i ricordi | спогад | È un bel ricordo. | Це гарний спогад. | -
+passato | il passato | - | минуле | Non pensare al passato. | Не думай про минуле. | doppie
+nostalgico | nostalgico | - | ностальгійний | Questa canzone mi rende nostalgico. | Від цієї пісні мене охоплює ностальгія. | stress3
+indimenticabile | indimenticabile | - | незабутній | È stata una vacanza indimenticabile. | Це була незабутня відпустка. | stress3
+commovente | commovente | - | зворушливий | Il film è commovente. | Фільм зворушливий. | doppie
+esperienza | l'esperienza | le esperienze | досвід | È stata un'esperienza unica. | Це був унікальний досвід. | z
+da_piccolo | da piccolo | - | у дитинстві | Da piccolo avevo paura del buio. | У дитинстві я боявся темряви. | doppie
+
+## parenting | Виховання дітей | B1 | 7
+educazione | l'educazione | - | виховання | L'educazione comincia a casa. | Виховання починається вдома. | z
+lodare | lodare | - | хвалити | Bisogna lodare i bambini. | Дітей треба хвалити. | -
+punire | punire | - | карати | Non è giusto punire tutti. | Несправедливо карати всіх. | r
+vietare | vietare | - | забороняти | Non si può vietare tutto. | Не можна все заборонити. | -
+permettere | permettere | - | дозволяти | Non lo posso permettere. | Я не можу цього дозволити. | stress3
+babysitter | la babysitter | le babysitter | няня | La babysitter arriva alle sette. | Няня приходить о сьомій. | doppie
+paghetta | la paghetta | le paghette | кишенькові гроші | Quanto prendi di paghetta? | Скільки кишенькових грошей ти отримуєш? | ch
+
+## it_files | IT: файли | B1 | 7
+nome_del_file | il nome del file | i nomi dei file | назва файлу | Il nome del file è troppo lungo. | Назва файлу задовга. | -
+comprimere | comprimere | - | стискати | Puoi comprimere le foto. | Можеш стиснути фото. | stress3
+dimensione_del_file | la dimensione del file | le dimensioni dei file | розмір файлу | Controlla la dimensione del file. | Перевір розмір файлу. | -
+in_sola_lettura | in sola lettura | - | лише для читання | Il file è in sola lettura. | Файл лише для читання. | doppie
+duplicato | il duplicato | i duplicati | дублікат | Cancella i duplicati. | Видали дублікати. | -
+trascinare | trascinare | - | перетягувати | Basta trascinare il file qui. | Досить перетягнути файл сюди. | sc
+copia | la copia | le copie | копія | Fammi una copia. | Зроби мені копію. | -
+
+## it_accounts | IT: облікові записи | B1 | 7
+registrarsi | registrarsi | - | зареєструватися | Bisogna registrarsi sul sito. | Треба зареєструватися на сайті. | gi
+password_dimenticata | password dimenticata | - | забули пароль | Clicca su «password dimenticata». | Натисни «Забули пароль». | doppie
+autenticazione | l'autenticazione | - | автентифікація | Attiva l'autenticazione a due fattori. | Увімкни двофакторну автентифікацію. | z
+codice_di_verifica | il codice di verifica | i codici di verifica | код підтвердження | Inserisci il codice di verifica. | Введи код підтвердження. | ci
+identita | l'identità | - | особа, ідентичність | Deve confermare la sua identità. | Ви маєте підтвердити свою особу. | accento
+eliminare | eliminare | - | видаляти | Vuoi eliminare l'account? | Хочеш видалити акаунт? | -
+personale | personale | - | особистий | È una domanda personale. | Це особисте запитання. | r
+
+## ai_data | ШІ і дані | B1 | 7
+dati_di_addestramento | i dati di addestramento | - | навчальні дані | I dati di addestramento sono pubblici. | Навчальні дані публічні. | doppie
+distorto | distorto | - | спотворений, упереджений | Il risultato è distorto. | Результат спотворений. | r
+rendere_anonimo | rendere anonimo | - | анонімізувати | Bisogna rendere anonimi i dati. | Дані треба анонімізувати. | -
+etichettatura | l'etichettatura | - | розмічування (даних) | L'etichettatura richiede tempo. | Розмічування потребує часу. | ch
+statistica | la statistica | le statistiche | статистика | La statistica non mente mai. Quasi. | Статистика ніколи не бреше. Майже. | stress3
+previsione | la previsione | le previsioni | прогноз, передбачення | La previsione era giusta. | Прогноз був правильний. | s_z
+quantita | la quantità | le quantità | кількість | La quantità non basta. | Кількості недостатньо. | accento
+
+## docs_changelog | Документація: журнал змін | B1 | 7
+aggiunto | aggiunto | - | додано | Aggiunto: modalità scura. | Додано: темний режим. | cia
+rimosso | rimosso | - | вилучено | Rimosso: vecchio menù. | Вилучено: старе меню. | doppie
+corretto | corretto | - | виправлено; правильний | Corretto: errore di stampa. | Виправлено: помилка друку. | doppie
+modificato | modificato | - | змінено | Modificato: colore del pulsante. | Змінено: колір кнопки. | -
+miglioramento | il miglioramento | i miglioramenti | покращення | C'è un grande miglioramento. | Є велике покращення. | gli
+obsoleto | obsoleto | - | застарілий | Questo metodo è obsoleto. | Цей метод застарілий. | -
+numero_di_versione | il numero di versione | i numeri di versione | номер версії | Controlla il numero di versione. | Перевір номер версії. | r

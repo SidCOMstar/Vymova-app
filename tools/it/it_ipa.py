@@ -90,7 +90,10 @@ def ipa_word(text: str) -> str:
     if fixed:
         return f'/{fixed}/'
     raw = ' '.join(p[0] for p in _e.get_phonemes(text))
-    out = ' '.join(_stress(_rules(w)) for w in raw.split())
+    parts, words = [_stress(_rules(w)) for w in raw.split()], text.split()
+    if len(words) > 1 and len(words) == len(parts):  # виправлені слова всередині фрази
+        parts = [FIXES.get(w, p) for w, p in zip(words, parts)]
+    out = ' '.join(parts)
     return '/' + unicodedata.normalize('NFC', out) + '/'
 
 

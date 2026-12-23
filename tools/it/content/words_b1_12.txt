@@ -1,0 +1,145 @@
+# B1 частина 12. Формат як у words_0_a1_1.txt.
+
+## maths | Математика | B1 | 12
+aritmetica | l'aritmetica | - | арифметика | L'aritmetica non è un'opinione. | Арифметика — це не думка. | stress3
+calcolare | calcolare | - | обчислювати | Prova a calcolare il totale. | Спробуй обчислити суму. | r
+sommare | sommare | - | додавати (числа) | Devi sommare i numeri. | Треба додати числа. | doppie
+moltiplicare | moltiplicare | - | множити | Impariamo a moltiplicare. | Ми вчимося множити. | r
+frazione | la frazione | le frazioni | дріб | Un mezzo è una frazione. | Одна друга — це дріб. | z
+percentuale | la percentuale | le percentuali | відсоток | La percentuale è bassa. | Відсоток низький. | ci
+equazione | l'equazione | le equazioni | рівняння | L'equazione ha due soluzioni. | Рівняння має два розв'язки. | qu
+
+## manners | Манери | B1 | 12
+buone_maniere | le buone maniere | - | гарні манери | Le buone maniere non costano niente. | Гарні манери нічого не коштують. | r
+comportamento | il comportamento | i comportamenti | поведінка | Il suo comportamento è strano. | Його поведінка дивна. | -
+rispetto | il rispetto | - | повага | Ci vuole rispetto. | Потрібна повага. | doppie
+salutare | salutare | - | вітатися, прощатися | È educato salutare tutti. | Ввічливо вітатися з усіма. | -
+galateo | il galateo | - | етикет | Il galateo vieta i gomiti sul tavolo. | Етикет забороняє лікті на столі. | -
+cortesia | la cortesia | le cortesie | люб'язність | Mi fai una cortesia? | Зробиш мені послугу? | accento_i
+rispettoso | rispettoso | - | шанобливий | È un ragazzo rispettoso. | Він шанобливий хлопець. | doppie
+
+## allergies | Алергії | B1 | 12
+allergico | allergico | - | алергічний | Sono allergico ai gatti. | У мене алергія на котів. | stress3
+raffreddore_da_fieno | il raffreddore da fieno | - | сінна лихоманка | In primavera ho il raffreddore da fieno. | Навесні в мене сінна лихоманка. | doppie
+polline | il polline | i pollini | пилок | C'è molto polline nell'aria. | У повітрі багато пилку. | stress3
+senza_lattosio | senza lattosio | - | без лактози | Avete un gelato senza lattosio? | У вас є морозиво без лактози? | z
+senza_glutine | senza glutine | - | без глютену | La pizza è senza glutine. | Піца без глютену. | z
+intolleranza | l'intolleranza | le intolleranze | непереносимість | Ha un'intolleranza al latte. | У нього непереносимість молока. | z
+prurito | il prurito | i pruriti | свербіж | Ho un prurito terribile. | У мене страшенно свербить. | -
+
+## road_trip | Подорож авто | B1 | 12
+area_di_servizio | l'area di servizio | le aree di servizio | зупинка на трасі, заправка | Ci fermiamo all'area di servizio. | Зупинімося на заправці. | z
+strada_statale | la strada statale | le strade statali | державна траса | La strada statale è panoramica. | Траса мальовнича. | -
+roulotte | la roulotte | le roulotte | причіп-дача | Partiamo con la roulotte. | Ми їдемо з причепом-дачею. | doppie
+itinerario | l'itinerario | gli itinerari | маршрут подорожі | L'itinerario passa per Siena. | Маршрут проходить через Сієну. | art_l
+pranzo_al_sacco | il pranzo al sacco | i pranzi al sacco | обід із собою | Portate il pranzo al sacco. | Візьміть обід із собою. | z_dz
+pedaggio | il pedaggio | i pedaggi | плата за дорогу | Il pedaggio costa dieci euro. | Проїзд трасою коштує десять євро. | cia
+soccorso_stradale | il soccorso stradale | - | техдопомога на дорозі | Chiama il soccorso stradale! | Виклич техдопомогу! | doppie
+
+## salon | Салон краси | B1 | 12
+salone_di_bellezza | il salone di bellezza | i saloni di bellezza | салон краси | Il salone di bellezza è chiuso il lunedì. | Салон краси зачинений у понеділок. | z
+asciugare_i_capelli | asciugare i capelli | - | сушити волосся | Devo asciugare i capelli. | Мені треба висушити волосся. | sc
+colpo_di_sole | il colpo di sole | i colpi di sole | мелірована прядка; сонячний удар | Vorrei i colpi di sole. | Я хотіла б мелірування. | -
+manicure | la manicure | le manicure | манікюр | Faccio la manicure ogni mese. | Я щомісяця роблю манікюр. | r
+smalto | lo smalto | gli smalti | лак для нігтів | Lo smalto è rosso. | Лак червоний. | art_lo
+ricci | i ricci | - | кучері | Mi piacciono i tuoi ricci. | Мені подобаються твої кучері. | doppie
+rasatura | la rasatura | le rasature | гоління | Una rasatura veloce, per favore. | Швидке гоління, будь ласка. | s_z
+
+## lab | Лабораторія | B1 | 12
+laboratorio | il laboratorio | i laboratori | лабораторія | Il laboratorio è al buio. | У лабораторії темно. | r
+esperimento | l'esperimento | gli esperimenti | експеримент | L'esperimento è riuscito. | Експеримент удався. | art_l
+provetta | la provetta | le provette | пробірка | La provetta è caduta. | Пробірка впала. | doppie
+microscopio | il microscopio | i microscopi | мікроскоп | Guarda nel microscopio! | Подивися в мікроскоп! | -
+ricercatore | il ricercatore | i ricercatori | дослідник | Il ricercatore beve caffè dalla provetta. | Дослідник п'є каву з пробірки. | ci
+ipotesi | l'ipotesi | le ipotesi | гіпотеза | È solo un'ipotesi. | Це лише гіпотеза. | stress3
+occhiali_protettivi | gli occhiali protettivi | - | захисні окуляри | Metti gli occhiali protettivi! | Одягни захисні окуляри! | ch
+
+## concert | Концерт | B1 | 12
+cantautore | il cantautore | i cantautori | автор-виконавець | È un cantautore famoso. | Це відомий автор-виконавець. | -
+bis | il bis | i bis | виступ на біс | Il pubblico vuole il bis. | Публіка хоче на біс. | -
+tournee | la tournée | le tournée | гастролі | La tournée comincia a Torino. | Гастролі починаються в Турині. | -
+chitarrista | il chitarrista | i chitarristi | гітарист | Il chitarrista suona a piedi nudi. | Гітарист грає босоніж. | ch
+cantare_in_coro | cantare in coro | - | співати хором | Mi piace cantare in coro. | Я люблю співати хором. | -
+gruppo_spalla | il gruppo spalla | i gruppi spalla | гурт на розігріві | Il gruppo spalla era migliore. | Гурт на розігріві був кращий. | doppie
+biglietto_del_concerto | il biglietto del concerto | i biglietti del concerto | квиток на концерт | Ho perso il biglietto del concerto. | Я загубив квиток на концерт. | gli
+
+## compliments | Компліменти | B1 | 12
+complimento | il complimento | i complimenti | комплімент | Grazie del complimento! | Дякую за комплімент! | -
+lusingare | lusingare | - | лестити | Mi vuoi lusingare? | Хочеш мені полестити? | s_z
+raffinato | raffinato | - | витончений | È un gusto raffinato. | Це витончений смак. | doppie
+affascinante | affascinante | - | чарівний | Tua zia è affascinante. | Твоя тітка чарівна. | sc
+ammirare | ammirare | - | захоплюватися | Mi fermo ad ammirare il tramonto. | Я зупиняюся помилуватися заходом сонця. | doppie
+di_buon_gusto | di buon gusto | - | зі смаком | La casa è di buon gusto. | Дім облаштований зі смаком. | -
+notevole | notevole | - | вражаючий, визначний | È un risultato notevole. | Це визначний результат. | stress3
+
+## sewing | Шиття | B1 | 12
+ago2 | l'ago | gli aghi | голка | Ho perso l'ago nel divano. | Я загубив голку в дивані. | art_l
+macchina_da_cucire | la macchina da cucire | le macchine da cucire | швейна машинка | La macchina da cucire è della nonna. | Швейна машинка бабусина. | ch
+tessuto | il tessuto | i tessuti | тканина | È un tessuto leggero. | Це легка тканина. | doppie
+rammendare | rammendare | - | церувати, латати | Devo rammendare i calzini. | Мені треба зацерувати шкарпетки. | doppie
+ditale | il ditale | i ditali | наперсток | Il ditale protegge il dito. | Наперсток захищає палець. | -
+cerniera | la cerniera | le cerniere | блискавка (застібка) | La cerniera è rotta. | Блискавка зламана. | ci
+orlo | l'orlo | gli orli | підгин, край | L'orlo è storto. | Підгин кривий. | art_l
+
+## board_games | Настільні ігри | B1 | 12
+gioco_da_tavolo | il gioco da tavolo | i giochi da tavolo | настільна гра | Ho un nuovo gioco da tavolo. | У мене нова настільна гра. | cia
+tirare_il_dado | tirare il dado | - | кидати кубик | Tocca a te tirare il dado. | Твоя черга кидати кубик. | -
+pedina | la pedina | le pedine | фішка | La mia pedina è verde. | Моя фішка зелена. | -
+scacchi | gli scacchi | - | шахи | Il nonno vince sempre a scacchi. | Дідусь завжди виграє в шахи. | ch
+regola_del_gioco | la regola del gioco | le regole del gioco | правило гри | Mi spieghi la regola del gioco? | Поясниш мені правило гри? | cia
+manche | la manche | le manche | раунд | Ho vinto la prima manche. | Я виграв перший раунд. | ch
+barare | barare | - | шахраювати (у грі) | Non barare! | Не шахруй! | r
+
+## winter_sports | Зимові види спорту | B1 | 12
+sciare | sciare | - | кататися на лижах | Non so sciare. | Я не вмію кататися на лижах. | sc
+snowboard | lo snowboard | - | сноуборд | Preferisco lo snowboard. | Мені більше подобається сноуборд. | art_lo
+pattini | i pattini | - | ковзани | I pattini sono stretti. | Ковзани тісні. | stress3
+slitta | la slitta | le slitte | санки | Andiamo in slitta! | Ходімо кататися на санках! | doppie
+pista_da_sci | la pista da sci | le piste da sci | лижна траса | La pista da sci è chiusa. | Лижна траса закрита. | sc
+skilift | lo skilift | gli skilift | підйомник | C'è coda allo skilift. | До підйомника черга. | art_lo
+sci_di_fondo | lo sci di fondo | - | бігові лижі | Lo sci di fondo è faticoso. | Бігові лижі виснажують. | art_lo
+
+## fishing | Риболовля | B1 | 12
+canna_da_pesca | la canna da pesca | le canne da pesca | вудка | Ho rotto la canna da pesca. | Я зламав вудку. | doppie
+esca | l'esca | le esche | наживка | Il pesce ha mangiato l'esca ed è scappato. | Риба з'їла наживку і втекла. | art_l
+amo | l'amo | gli ami | гачок | Il pesce guarda l'amo e ride. | Риба дивиться на гачок і сміється. | art_l
+abboccare | abboccare | - | клювати (про рибу) | I pesci non vogliono abboccare. | Риба не хоче клювати. | doppie
+licenza_di_pesca | la licenza di pesca | le licenze di pesca | дозвіл на риболовлю | Ha la licenza di pesca? | У вас є дозвіл на риболовлю? | z
+barca_a_remi | la barca a remi | le barche a remi | човен на веслах | Attraversiamo il lago in barca a remi. | Ми перепливаємо озеро човном на веслах. | -
+pescatore | il pescatore | i pescatori | рибалка | Il pescatore racconta una storia. | Рибалка розповідає історію. | r
+
+## it_edit | IT: редагування | B1 | 12
+modificare | modificare | - | редагувати, змінювати | Posso modificare il testo? | Можна редагувати текст? | -
+ritagliare | ritagliare | - | обрізати | Puoi ritagliare la foto. | Можеш обрізати фото. | gli
+font | il font | i font | шрифт | Il font è troppo piccolo. | Шрифт замалий. | -
+appunti_di_sistema | gli appunti di sistema | - | буфер обміну | Il testo è negli appunti di sistema. | Текст у буфері обміну. | doppie
+formattare | formattare | - | форматувати | Devo formattare la tabella. | Мені треба відформатувати таблицю. | doppie
+in_grassetto | in grassetto | - | жирним (шрифтом) | Scrivi il titolo in grassetto. | Напиши заголовок жирним. | doppie
+in_corsivo | in corsivo | - | курсивом | La nota è in corsivo. | Примітка курсивом. | -
+
+## it_storage | IT: зберігання даних | B1 | 12
+spazio_di_archiviazione | lo spazio di archiviazione | - | місце для зберігання | Lo spazio di archiviazione è finito. | Місце закінчилося. | art_lo
+chiavetta_usb | la chiavetta USB | le chiavette USB | флешка | Ho perso la chiavetta USB. | Я загубив флешку. | ch
+copia_di_riserva | la copia di riserva | le copie di riserva | запасна копія | Fai sempre una copia di riserva. | Завжди роби запасну копію. | s_z
+gigabyte | il gigabyte | i gigabyte | гігабайт | Mi serve un altro gigabyte. | Мені потрібен ще один гігабайт. | gi
+esterno | esterno | - | зовнішній | È un disco esterno. | Це зовнішній диск. | r
+sincronizzazione | la sincronizzazione | le sincronizzazioni | синхронізація | La sincronizzazione è lenta. | Синхронізація повільна. | z
+capienza | la capienza | - | місткість | La capienza è limitata. | Місткість обмежена. | z
+
+## ai_work | ШІ на роботі | B1 | 12
+flusso_di_lavoro | il flusso di lavoro | i flussi di lavoro | робочий процес | Il flusso di lavoro è cambiato. | Робочий процес змінився. | doppie
+automatizzare | automatizzare | - | автоматизувати | Possiamo automatizzare i rapporti. | Можемо автоматизувати звіти. | z_dz
+produttivita | la produttività | - | продуктивність | La produttività cresce dopo il caffè. | Після кави продуктивність зростає. | accento
+ripetitivo | ripetitivo | - | одноманітний | È un lavoro ripetitivo. | Це одноманітна робота. | r
+efficienza | l'efficienza | - | ефективність | L'efficienza è migliorata. | Ефективність покращилася. | z
+alleggerire | alleggerire | - | полегшувати, розвантажувати | Vuole alleggerire il lavoro. | Він хоче полегшити роботу. | doppie
+far_risparmiare_tempo | far risparmiare tempo | - | заощаджувати час | Ci può far risparmiare tempo. | Це може заощадити нам час. | -
+
+## docs_versions | Документація: версії | B1 | 12
+rilascio | il rilascio | i rilasci | випуск (версії) | Il rilascio è previsto a maggio. | Випуск заплановано на травень. | sc
+retrocompatibile | retrocompatibile | - | зворотно сумісний | Il formato è retrocompatibile. | Формат зворотно сумісний. | stress3
+supporto | il supporto | i supporti | підтримка | Il supporto termina a giugno. | Підтримка закінчується в червні. | doppie
+versione_principale | la versione principale | le versioni principali | основна версія | Usa la versione principale. | Користуйся основною версією. | ci
+precedente | precedente | - | попередній | Torna alla versione precedente. | Повернися до попередньої версії. | ci
+correzione_rapida | la correzione rapida | le correzioni rapide | швидке виправлення, патч | È uscita una correzione rapida. | Вийшло швидке виправлення. | z
+cronologia_delle_versioni | la cronologia delle versioni | - | історія версій | Guarda la cronologia delle versioni. | Подивися історію версій. | accento_i

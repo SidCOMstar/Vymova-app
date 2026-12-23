@@ -1,0 +1,145 @@
+# B1 частина 13. Формат як у words_0_a1_1.txt.
+
+## library | Бібліотека | B1 | 13
+tessera_della_biblioteca | la tessera della biblioteca | le tessere della biblioteca | читацький квиток | Ho la tessera della biblioteca. | У мене є читацький квиток. | doppie
+prendere_in_prestito | prendere in prestito | - | брати почитати, позичати | Vorrei prendere in prestito un libro. | Я хотів би взяти почитати книжку. | r
+rinnovare | rinnovare | - | продовжувати, оновлювати | Vorrei rinnovare il prestito. | Я хотів би продовжити термін. | doppie
+riportare | riportare | - | повертати, приносити назад | Devo riportare tre libri. | Мені треба повернути три книжки. | r
+sala_di_lettura | la sala di lettura | le sale di lettura | читальна зала | Silenzio in sala di lettura! | Тиша в читальній залі! | doppie
+saggio | il saggio | i saggi | есе, наукова книжка | Leggo un saggio sulle api. | Я читаю книжку про бджіл. | cia
+mora | la mora | - | пеня; ожина | Devo pagare la mora. | Мені треба сплатити пеню. | -
+
+## cruise | Круїз | B1 | 13
+nave_da_crociera | la nave da crociera | le navi da crociera | круїзний лайнер | La nave da crociera è enorme. | Круїзний лайнер величезний. | ci
+cabina | la cabina | le cabine | каюта, кабіна | La cabina è minuscola. | Каюта крихітна. | -
+ponte_della_nave | il ponte della nave | i ponti della nave | палуба | Ceniamo sul ponte della nave. | Ми вечеряємо на палубі. | doppie
+capitano | il capitano | i capitani | капітан | Il capitano ha il mal di mare. | У капітана морська хвороба. | -
+mal_di_mare | il mal di mare | - | морська хвороба | Soffro di mal di mare. | Мене заколисує на морі. | r
+giubbotto_di_salvataggio | il giubbotto di salvataggio | i giubbotti di salvataggio | рятувальний жилет | Indossa il giubbotto di salvataggio. | Одягни рятувальний жилет. | cia
+a_bordo | a bordo | - | на борту | Benvenuti a bordo! | Ласкаво просимо на борт! | r
+
+## building | Будівництво | B1 | 13
+gru | la gru | le gru | підйомний кран; журавель | La gru è altissima. | Кран дуже високий. | -
+muratore | il muratore | i muratori | муляр, будівельник | Il muratore canta tutto il giorno. | Муляр співає цілий день. | r
+edificio | l'edificio | gli edifici | будівля | L'edificio ha cent'anni. | Будівлі сто років. | cia
+mattone | il mattone | i mattoni | цегла | È una casa di mattoni. | Це цегляний будинок. | doppie
+cemento | il cemento | i cementi | цемент, бетон | Il cemento è ancora fresco. | Бетон іще свіжий. | ci
+architetto | l'architetto | gli architetti | архітектор | L'architetto ha dimenticato le scale. | Архітектор забув про сходи. | ch
+impalcatura | l'impalcatura | le impalcature | риштування | L'impalcatura copre la facciata. | Риштування закриває фасад. | art_l
+
+## voting | Вибори | B1 | 13
+votare | votare | - | голосувати | Domenica andiamo a votare. | У неділю йдемо голосувати. | r
+scheda_elettorale | la scheda elettorale | le schede elettorali | виборчий бюлетень | Piega la scheda elettorale. | Склади виборчий бюлетень. | ch
+seggio | il seggio | i seggi | виборча дільниця | Il seggio è nella scuola. | Дільниця у школі. | cia
+coalizione | la coalizione | le coalizioni | коаліція | Hanno formato una coalizione. | Вони утворили коаліцію. | z
+candidato | il candidato | i candidati | кандидат | Il candidato promette tutto. | Кандидат обіцяє все. | -
+elezioni | le elezioni | - | вибори | Chi ha vinto le elezioni? | Хто виграв вибори? | z
+campagna_elettorale | la campagna elettorale | le campagne elettorali | виборча кампанія | La campagna elettorale è lunga. | Виборча кампанія довга. | gn
+
+## park_day | День у парку | B1 | 13
+coperta_da_picnic | la coperta da picnic | le coperte da picnic | ковдра для пікніка | Le formiche amano la coperta da picnic. | Мурахам подобається наша ковдра для пікніка. | -
+fontanella | la fontanella | le fontanelle | питний фонтанчик | Bevo alla fontanella. | Я п'ю з питного фонтанчика. | doppie
+scivolo | lo scivolo | gli scivoli | гірка (дитяча) | Lo scivolo è altissimo. | Гірка дуже висока. | art_lo
+stagno | lo stagno | gli stagni | ставок | Nello stagno ci sono le rane. | У ставку є жаби. | art_lo
+sabbiera | la sabbiera | le sabbiere | пісочниця | I bambini giocano nella sabbiera. | Діти граються в пісочниці. | doppie
+grigliata2 | la grigliata | le grigliate | барбекю, страви на грилі | Domenica facciamo una grigliata. | У неділю робимо барбекю. | gli
+panchina | la panchina | le panchine | лавка (у парку) | La panchina è all'ombra. | Лавка в тіні. | ch
+
+## amusement_park | Парк розваг | B1 | 13
+parco_divertimenti | il parco divertimenti | i parchi divertimenti | парк розваг | Il parco divertimenti chiude a mezzanotte. | Парк розваг зачиняється опівночі. | r
+montagne_russe | le montagne russe | - | американські гірки | Mai più le montagne russe! | Більше ніколи ніяких американських гірок! | gn
+giostra | la giostra | le giostre | карусель | La giostra gira piano. | Карусель крутиться повільно. | cia
+ruota_panoramica | la ruota panoramica | le ruote panoramiche | оглядове колесо | Dalla ruota panoramica si vede il mare. | З оглядового колеса видно море. | -
+brivido | il brivido | i brividi | дрож, гострі відчуття | Cerco il brivido. | Я шукаю гострих відчуттів. | stress3
+casa_dei_fantasmi | la casa dei fantasmi | - | кімната жахів | Nella casa dei fantasmi ho riso. | У кімнаті жахів я сміявся. | s_z
+zucchero_filato | lo zucchero filato | - | цукрова вата | Lo zucchero filato è rosa. | Цукрова вата рожева. | art_lo
+
+## food_review | Відгук про їжу | B1 | 13
+critica_gastronomica | la critica gastronomica | - | ресторанна критика | Scrive di critica gastronomica. | Він пише ресторанну критику. | -
+speziato | speziato | - | пряний | Il riso è molto speziato. | Рис дуже пряний. | z
+scotto | scotto | - | переварений (про пасту) | Questo riso è scotto. | Цей рис переварений. | doppie
+gommoso | gommoso | - | гумовий, жорсткий | Il calamaro è gommoso. | Кальмар як гума. | doppie
+succoso | succoso | - | соковитий | L'hamburger è succoso. | Бургер соковитий. | doppie
+troppo_salato | troppo salato | - | пересолений | Il sugo è troppo salato. | Соус пересолений. | doppie
+da_leccarsi_i_baffi | da leccarsi i baffi | - | пальчики оближеш | Una carbonara da leccarsi i baffi! | Карбонара — пальчики оближеш! | doppie
+
+## fame | Слава | B1 | 13
+fama | la fama | - | слава | La fama è pericolosa. | Слава небезпечна. | -
+celebrita | la celebrità | le celebrità | знаменитість | È una celebrità locale. | Це місцева знаменитість. | accento
+stella_del_cinema | la stella del cinema | le stelle del cinema | кінозірка | Sogna di essere una stella del cinema. | Вона мріє бути кінозіркою. | doppie
+diventare_famoso | diventare famoso | - | стати відомим | Vuole diventare famoso. | Він хоче стати відомим. | s_z
+autografo | l'autografo | gli autografi | автограф | Mi fa un autografo? | Дасте мені автограф? | stress3
+paparazzo | il paparazzo | i paparazzi | папараці | Un paparazzo è salito sull'albero. | Один папараці заліз на дерево. | z
+intervista | l'intervista | le interviste | інтерв'ю | L'intervista è andata bene. | Інтерв'ю пройшло добре. | art_l
+
+## fears | Страхи | B1 | 13
+vertigini | le vertigini | - | запаморочення, страх висоти | Soffro di vertigini. | Я боюся висоти. | stress3
+panico | il panico | - | паніка | Niente panico! | Без паніки! | stress3
+temere | temere | - | боятися, побоюватися | Non devi temere niente. | Тобі нічого боятися. | -
+inquietante | inquietante | - | моторошний | La cantina è inquietante. | Підвал моторошний. | qu
+fobia | la fobia | le fobie | фобія | Ha la fobia dei clown. | У нього фобія клоунів. | accento_i
+claustrofobico | claustrofobico | - | клаустрофобний | L'ascensore è claustrofobico. | У ліфті страшенно тісно. | stress3
+pelle_d_oca | la pelle d'oca | - | гусяча шкіра | Mi viene la pelle d'oca. | У мене гусяча шкіра. | doppie
+
+## university | Університет | B1 | 13
+aula_magna | l'aula magna | le aule magne | актова зала | La festa è in aula magna. | Свято в актовій залі. | gn
+lezione_universitaria | la lezione universitaria | le lezioni universitarie | лекція | La lezione universitaria dura due ore. | Лекція триває дві години. | z
+seminario | il seminario | i seminari | семінар | Il seminario è interessante. | Семінар цікавий. | r
+semestre | il semestre | i semestri | семестр | Il semestre comincia a febbraio. | Семестр починається в лютому. | -
+tasse_universitarie | le tasse universitarie | - | плата за навчання | Le tasse universitarie sono aumentate. | Плата за навчання зросла. | doppie
+mensa | la mensa | le mense | студентська їдальня | In mensa oggi c'è il pesce. | В їдальні сьогодні риба. | -
+docente | il docente | i docenti | викладач | Il docente è in ritardo. | Викладач запізнюється. | ci
+
+## car_parts | Частини авто | B1 | 13
+tergicristallo | il tergicristallo | i tergicristalli | склоочисник | Il tergicristallo non funziona. | Склоочисник не працює. | doppie
+faro2 | il faro | i fari | фара; маяк | Un faro è rotto. | Одна фара розбита. | r
+frizione | la frizione | le frizioni | зчеплення | Premi la frizione! | Натисни зчеплення! | z
+acceleratore | l'acceleratore | gli acceleratori | педаль газу | Lascia l'acceleratore! | Відпусти газ! | doppie
+marmitta | la marmitta | le marmitte | вихлопна труба, глушник | La marmitta fa un rumore strano. | Глушник дивно шумить. | doppie
+cofano | il cofano | i cofani | капот | Il gatto dorme sul cofano. | Кіт спить на капоті. | stress3
+batteria_scarica | la batteria scarica | le batterie scariche | розряджений акумулятор | È colpa della batteria scarica. | Це через розряджений акумулятор. | accento_i
+
+## house_problems | Проблеми в домі | B1 | 13
+perdita_d_acqua | la perdita d'acqua | le perdite d'acqua | протікання води | C'è una perdita d'acqua in bagno. | У ванній протікає вода. | qu
+muffa | la muffa | le muffe | цвіль | C'è muffa sul muro. | На стіні цвіль. | doppie
+tubo | il tubo | i tubi | труба | Il tubo è bucato. | Труба дірява. | -
+gelare | gelare | - | замерзати | Qui si può gelare! | Тут можна замерзнути! | gi
+crepa | la crepa | le crepe | тріщина | C'è una crepa nel soffitto. | У стелі тріщина. | r
+umidita | l'umidità | - | вологість | L'umidità rovina i libri. | Вологість псує книжки. | accento
+scarafaggi | gli scarafaggi | - | таргани | Ho paura degli scarafaggi. | Я боюся тарганів. | doppie
+
+## it_forms | IT: онлайн-форми | B1 | 13
+campo_obbligatorio | il campo obbligatorio | i campi obbligatori | обов'язкове поле | È un campo obbligatorio. | Це обов'язкове поле. | doppie
+inviare | inviare | - | надсилати | Clicca per inviare il modulo. | Натисни, щоб надіслати форму. | r
+menu_a_tendina | il menù a tendina | i menù a tendina | спадне меню | Apri il menù a tendina. | Відкрий спадне меню. | accento
+casella | la casella | le caselle | клітинка, прапорець | Spunta la casella. | Постав галочку. | doppie
+campo_di_testo | il campo di testo | i campi di testo | поле введення | Clicca sul campo di testo. | Натисни на поле введення. | -
+asterisco | l'asterisco | gli asterischi | зірочка (*) | L'asterisco indica i campi obbligatori. | Зірочка позначає обов'язкові поля. | art_l
+non_valido | non valido | - | недійсний | Numero di carta non valido. | Недійсний номер картки. | -
+
+## it_smart | IT: розумні пристрої | B1 | 13
+orologio_intelligente | l'orologio intelligente | gli orologi intelligenti | розумний годинник | L'orologio intelligente conta i passi. | Розумний годинник рахує кроки. | cia
+robot_aspirapolvere | il robot aspirapolvere | i robot aspirapolvere | робот-пилосос | Il robot aspirapolvere ha paura del gatto. | Робот-пилосос боїться кота. | -
+connesso | connesso | - | підключений (до мережі) | Il telefono è connesso. | Телефон підключений. | doppie
+casa_intelligente | la casa intelligente | le case intelligenti | розумний дім | La casa intelligente non mi fa entrare. | Розумний дім мене не впускає. | doppie
+controllare_a_distanza | controllare a distanza | - | керувати на відстані | Posso controllare a distanza le luci. | Я можу керувати світлом на відстані. | z
+assistente_vocale2 | l'assistente vocale | gli assistenti vocali | голосовий помічник | L'assistente vocale non capisce il nonno. | Голосовий помічник не розуміє дідуся. | doppie
+comando_vocale | il comando vocale | i comandi vocali | голосова команда | Il nonno grida i comandi vocali. | Дідусь вигукує голосові команди. | -
+
+## ai_health | ШІ і здоров'я | B1 | 13
+diagnosi | la diagnosi | le diagnosi | діагноз | La diagnosi è chiara. | Діагноз зрозумілий. | stress3
+sintomo | il sintomo | i sintomi | симптом | Quali sono i sintomi? | Які симптоми? | stress3
+cartella_clinica | la cartella clinica | le cartelle cliniche | медична картка | La cartella clinica è digitale. | Медична картка цифрова. | doppie
+braccialetto_fitness | il braccialetto fitness | i braccialetti fitness | фітнес-браслет | Il braccialetto fitness dice di alzarsi. | Фітнес-браслет каже встати. | cia
+contapassi | il contapassi | i contapassi | крокомір | Il contapassi segna diecimila. | Крокомір показує десять тисяч. | doppie
+prevenzione | la prevenzione | - | профілактика | La prevenzione è importante. | Профілактика важлива. | z
+diagnosi_precoce | la diagnosi precoce | le diagnosi precoci | раннє виявлення | La diagnosi precoce salva la vita. | Раннє виявлення рятує життя. | gn
+
+## docs_migration | Документація: міграція | B1 | 13
+migrazione | la migrazione | le migrazioni | міграція | La migrazione dura un'ora. | Міграція триває годину. | z
+passare_al_nuovo_sistema | passare al nuovo sistema | - | перейти на нову систему | È ora di passare al nuovo sistema. | Час перейти на нову систему. | doppie
+trasferimento_dei_dati | il trasferimento dei dati | - | перенесення даних | Il trasferimento dei dati è finito. | Перенесення даних завершено. | r
+rimpiazzare | rimpiazzare | - | замінювати | Vogliono rimpiazzare il server. | Вони хочуть замінити сервер. | z
+vecchio_sistema | il vecchio sistema | i vecchi sistemi | стара система | Il vecchio sistema era lento. | Стара система була повільна. | ch
+transizione | la transizione | le transizioni | перехід | La transizione è graduale. | Перехід поступовий. | z
+intermedio | intermedio | - | проміжний, середній | Manca un passaggio intermedio. | Бракує проміжного кроку. | r

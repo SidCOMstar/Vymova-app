@@ -58,6 +58,12 @@ GENDER_L = {
     "l'acqua": 'f', "l'uovo": 'm', "l'orecchio": 'm', "l'olio": 'm', "l'aglio": 'm', "l'uva": 'f', "l'età": 'f',
     "l'acqua frizzante": 'f', "l'abbigliamento": 'm', "l'estero": 'm', "l'Italia": 'f', "l'oro": 'm', "l'est": 'm',
     "l'ovest": 'm', "l'eco": 'f', "l'ortografia": 'f', "l'argilla": 'f', "l'assistenza": 'f',
+    "l'inquinamento": 'm', "l'intelligenza artificiale": 'f', "l'afa": 'f', "l'infanzia": 'f', "l'hosting": 'm',
+    "l'affidabilità": 'f', "l'insonnia": 'f', "l'elettricità": 'f', "l'isolamento": 'm',
+    "l'ufficio oggetti smarriti": 'm', "l'alimentazione": 'f', "l'universo": 'm', "l'educazione": 'f',
+    "l'autenticazione": 'f', "l'identità": 'f', "l'etichettatura": 'f', "l'alta stagione": 'f', "l'ansia": 'f',
+    "l'affollamento": 'm', "l'aritmetica": 'f', "l'efficienza": 'f', "l'umidità": 'f', "l'età pensionabile": 'f',
+    "l'equilibrio": 'm', "l'accessibilità": 'f',
 }
 
 

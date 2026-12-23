@@ -1,0 +1,145 @@
+# B1 частина 4. Формат як у words_0_a1_1.txt.
+
+## crime | Злочин | B1 | 4
+ladro | il ladro | i ladri | злодій | Il ladro è entrato dalla finestra. | Злодій заліз через вікно. | -
+rubare | rubare | - | красти | Non si deve rubare. | Красти не можна. | r
+rapina | la rapina | le rapine | пограбування | C'è stata una rapina in banca. | Сталося пограбування банку. | -
+arrestare | arrestare | - | заарештувати | Vogliono arrestare il ladro. | Злодія хочуть заарештувати. | doppie
+prigione | la prigione | le prigioni | в'язниця | È in prigione da un anno. | Він рік у в'язниці. | cia
+sospetto | sospetto | - | підозрілий | Un uomo sospetto mangia un gelato. | Підозрілий чоловік їсть морозиво. | doppie
+borseggiatore | il borseggiatore | i borseggiatori | кишеньковий злодій | Attenti ai borseggiatori! | Обережно, кишенькові злодії! | cia
+
+## wedding | Весілля | B1 | 4
+nozze | le nozze | - | весілля, шлюб | Le nozze sono in chiesa. | Вінчання в церкві. | z
+sposa | la sposa | le spose | наречена (на весіллі) | La sposa è in ritardo. | Наречена запізнюється. | s_z
+sposo | lo sposo | gli sposi | наречений (на весіллі) | Lo sposo piange di gioia. | Наречений плаче від радості. | art_lo
+fidanzato | il fidanzato | i fidanzati | наречений, хлопець | Il mio fidanzato cucina bene. | Мій наречений добре готує. | z
+luna_di_miele | la luna di miele | - | медовий місяць | Andiamo in luna di miele a Capri. | Ми їдемо в медовий місяць на Капрі. | -
+discorso | il discorso | i discorsi | промова | Il discorso dello zio dura un'ora. | Промова дядька триває годину. | -
+testimone | il testimone | i testimoni | свідок | Il testimone ha perso gli anelli. | Свідок загубив обручки. | -
+
+## garden | Сад і город | B1 | 4
+seme | il seme | i semi | насінина | Pianto un seme nel vaso. | Я саджаю насінину в горщик. | -
+terra | la terra | le terre | земля, ґрунт | La terra è asciutta. | Земля суха. | doppie
+erbaccia | l'erbaccia | le erbacce | бур'ян | Il giardino è pieno di erbacce. | У саду повно бур'янів. | cia
+serra | la serra | le serre | теплиця | Nella serra crescono i pomodori. | У теплиці ростуть помідори. | doppie
+piantare | piantare | - | садити | Voglio piantare un albero. | Я хочу посадити дерево. | -
+orto | l'orto | gli orti | город | Nell'orto c'è una lepre. | На городі заєць. | art_l
+vaso | il vaso | i vasi | горщик, ваза | Il vaso è caduto dal balcone. | Горщик упав із балкона. | s_z
+
+## appointments | Запис на прийом | B1 | 4
+spostare | spostare | - | пересунути, перенести | Vorrei spostare l'appuntamento. | Я хотів би перенести зустріч. | r
+ricordare | ricordare | - | пам'ятати, нагадувати | Devo ricordare tutto io! | Я маю все пам'ятати сам! | -
+lista_d_attesa | la lista d'attesa | le liste d'attesa | список очікування | Siamo in lista d'attesa. | Ми в списку очікування. | doppie
+orario_di_visita | l'orario di visita | gli orari di visita | години прийому | L'orario di visita è finito. | Години прийому закінчилися. | s_z
+urgente | urgente | - | терміновий | È un caso urgente. | Це терміновий випадок. | gi
+visita_medica | la visita medica | le visite mediche | медичний огляд | Ho una visita medica alle otto. | У мене медогляд о восьмій. | s_z
+sala_d_attesa | la sala d'attesa | le sale d'attesa | зал очікування, приймальня | La sala d'attesa è piena. | Приймальня повна. | doppie
+
+## talk2 | Як ми говоримо | B1 | 4
+sussurrare | sussurrare | - | шепотіти | In biblioteca bisogna sussurrare. | У бібліотеці треба шепотіти. | doppie
+gridare | gridare | - | кричати | Smetti di gridare! | Перестань кричати! | r
+interrompere | interrompere | - | перебивати | Non mi interrompere! | Не перебивай мене! | stress3
+gesto | il gesto | i gesti | жест | Gli italiani usano molti gesti. | Італійці вживають багато жестів. | gi
+voce_di_corridoio | la voce di corridoio | le voci di corridoio | чутка | È solo una voce di corridoio. | Це лише чутка. | doppie
+spettegolare | spettegolare | - | пліткувати | Amano spettegolare al bar. | Вони люблять пліткувати в барі. | doppie
+borbottare | borbottare | - | бурмотіти | Il nonno continua a borbottare. | Дідусь усе бурмоче. | doppie
+
+## charity | Добрі справи | B1 | 4
+volontario | il volontario | i volontari | волонтер | Lavoro come volontario. | Я працюю волонтером. | r
+beneficenza | la beneficenza | - | благодійність | È un concerto di beneficenza. | Це благодійний концерт. | z
+donare | donare | - | жертвувати, дарувати | Vorrei donare i miei vestiti. | Я хотів би віддати свій одяг. | r
+raccolta_fondi | la raccolta fondi | le raccolte fondi | збір коштів | La raccolta fondi è online. | Збір коштів онлайн. | doppie
+senzatetto | il senzatetto | i senzatetto | безпритульний | Aiutiamo i senzatetto. | Ми допомагаємо безпритульним. | z
+anziani | gli anziani | - | літні люди | Gli anziani raccontano storie bellissime. | Літні люди розповідають чудові історії. | z
+solidale | solidale | - | солідарний, небайдужий | È un quartiere solidale. | Це небайдужий район. | -
+
+## disasters | Стихійні лиха | B1 | 4
+evacuare | evacuare | - | евакуювати | Devono evacuare la zona. | Район мають евакуювати. | -
+danno | il danno | i danni | шкода, збиток | Il danno è enorme. | Збитки величезні. | doppie
+soccorso | il soccorso | i soccorsi | порятунок, допомога | Il soccorso è arrivato subito. | Допомога прибула одразу. | doppie
+tempesta | la tempesta | le tempeste | буря | La tempesta è passata. | Буря минула. | -
+vulcano | il vulcano | i vulcani | вулкан | Il vulcano dorme da anni. | Вулкан спить уже роками. | -
+sopravvivere | sopravvivere | - | вижити | Come si può sopravvivere nel deserto? | Як вижити в пустелі? | stress3
+crollare | crollare | - | обвалитися | La casa può crollare. | Будинок може обвалитися. | doppie
+
+## sleep | Сон | B1 | 4
+sogno | il sogno | i sogni | сон, мрія | Ho fatto un sogno strano. | Мені наснився дивний сон. | gn
+incubo | l'incubo | gli incubi | жахіття | È stato un incubo. | Це було жахіття. | stress3
+insonnia | l'insonnia | - | безсоння | Soffro di insonnia. | Я страждаю на безсоння. | doppie
+pisolino | il pisolino | i pisolini | короткий сон | Dopo pranzo faccio un pisolino. | Після обіду я трохи сплю. | s_z
+russare | russare | - | хропіти | Mio marito russa come un trattore. | Мій чоловік хропе, як трактор. | doppie
+addormentarsi | addormentarsi | - | засинати | Non riesco ad addormentarmi. | Мені не вдається заснути. | doppie
+sognare | sognare | - | мріяти, бачити сни | È bello sognare. | Мріяти приємно. | gn
+
+## phrasal4 | Корисні дієслова 4 | B1 | 4
+superare2 | superare | - | долати, переживати (труднощі) | Dobbiamo superare questo momento. | Нам треба подолати цей момент. | -
+consultare | consultare | - | звірятися, радитися | Prova a consultare il dizionario. | Спробуй глянути в словник. | r
+rompersi | rompersi | - | ламатися | Le cose vecchie possono rompersi. | Старі речі можуть зламатися. | stress3
+apparire | apparire | - | з'являтися | Un gatto è apparso dal nulla. | Кіт з'явився нізвідки. | doppie
+litigare | litigare | - | сваритися | Non voglio litigare con te. | Я не хочу з тобою сваритися. | -
+assomigliare | assomigliare | - | бути схожим | Il cane assomiglia al padrone. | Собака схожий на господаря. | gli
+accorgersi | accorgersi | - | помічати | Non si è accorto di niente. | Він нічого не помітив. | stress3
+
+## sequence | Послідовність подій | B1 | 4
+all_inizio | all'inizio | - | спочатку | All'inizio era difficile. | Спочатку було важко. | z
+all_improvviso | all'improvviso | - | раптом | All'improvviso si è spenta la luce. | Раптом згасло світло. | doppie
+poi | poi | - | потім | Prima mangio, poi dormo. | Спершу я їм, потім сплю. | -
+finalmente | finalmente | - | нарешті | Finalmente sei arrivato! | Нарешті ти приїхав! | -
+alla_fine | alla fine | - | зрештою | Alla fine abbiamo riso tutti. | Зрештою ми всі сміялися. | doppie
+dopo_che | dopo che | - | після того як | Dopo che hai finito, chiamami. | Після того як закінчиш, подзвони мені. | ch
+prima_di | prima di | - | перш ніж, до | Prima di uscire, spegni la luce. | Перш ніж вийти, вимкни світло. | r
+
+## music | Музика | B1 | 4
+band | la band | le band | гурт | La band prova in garage. | Гурт репетирує в гаражі. | -
+testo_della_canzone | il testo della canzone | i testi delle canzoni | текст пісні | Non capisco il testo della canzone. | Я не розумію тексту пісні. | z
+ritmo | il ritmo | i ritmi | ритм | Il ballo ha un ritmo veloce. | Танець має швидкий ритм. | -
+strumento | lo strumento | gli strumenti | інструмент (музичний) | Suoni uno strumento? | Ти граєш на якомусь інструменті? | art_lo
+coro | il coro | i cori | хор | Canto in un coro. | Я співаю в хорі. | -
+batteria_elettronica | la batteria elettronica | le batterie elettroniche | електронна ударна установка | La batteria elettronica è silenziosa. | Електронна ударна установка тиха. | accento_i
+playlist | la playlist | le playlist | плейлист | Ascolta la mia playlist! | Послухай мій плейлист! | stress3
+
+## workday | Робочий графік | B1 | 4
+turno | il turno | i turni | зміна; черга | Ho il turno di notte. | У мене нічна зміна. | r
+straordinari | gli straordinari | - | понаднормові години | Faccio troppi straordinari. | Я працюю забагато понаднормово. | -
+giorno_libero | il giorno libero | i giorni liberi | вихідний день | Domani è il mio giorno libero. | Завтра в мене вихідний. | cia
+congedo | il congedo | i congedi | відпустка (офіційна) | È in congedo per malattia. | Він на лікарняному. | gi
+busta_paga | la busta paga | le buste paga | розрахунковий лист | La busta paga arriva il ventisette. | Розрахунковий лист приходить двадцять сьомого. | -
+sala_riunioni | la sala riunioni | le sale riunioni | переговорна | La sala riunioni è occupata. | Переговорна зайнята. | -
+pausa_pranzo | la pausa pranzo | le pause pranzo | обідня перерва | La pausa pranzo è sacra. | Обідня перерва — це святе. | z_dz
+
+## it_git | Git і версії коду | B1 | 4
+controllo_di_versione | il controllo di versione | - | контроль версій | Il controllo di versione ci salva. | Контроль версій нас рятує. | doppie
+differenza | la differenza | le differenze | різниця, відмінність | Qual è la differenza? | Яка різниця? | z
+modifica | la modifica | le modifiche | зміна (правка) | La modifica è piccola. | Зміна невелика. | stress3
+conflitto | il conflitto | i conflitti | конфлікт | C'è un conflitto tra i rami. | Між гілками конфлікт. | doppie
+ripristinare_la_versione | ripristinare la versione | - | відновити версію | Conviene ripristinare la versione vecchia. | Краще відновити стару версію. | -
+descrizione | la descrizione | le descrizioni | опис | La descrizione è troppo breve. | Опис закороткий. | z
+revisionare | revisionare | - | рецензувати, переглядати | Puoi revisionare il mio codice? | Можеш переглянути мій код? | s_z
+
+## it_mobile | Мобільний застосунок | B1 | 4
+sincronizzare | sincronizzare | - | синхронізувати | Devo sincronizzare i contatti. | Треба синхронізувати контакти. | z_dz
+negozio_di_app | il negozio di app | i negozi di app | магазин застосунків | Cerca nel negozio di app. | Пошукай у магазині застосунків. | z
+modalita_scura | la modalità scura | - | темний режим | Preferisco la modalità scura. | Я віддаю перевагу темному режиму. | accento
+widget | il widget | i widget | віджет | Il widget mostra il meteo. | Віджет показує погоду. | gi
+vibrare | vibrare | - | вібрувати | Sento vibrare il telefono. | Я чую, як вібрує телефон. | r
+toccare | toccare | - | торкатися | Basta toccare lo schermo. | Досить торкнутися екрана. | doppie
+smartphone | lo smartphone | gli smartphone | смартфон | Lo smartphone è caduto nella zuppa. | Смартфон упав у суп. | art_lo
+
+## ai_prompt | Як писати запит ШІ | B1 | 4
+ruolo | il ruolo | i ruoli | роль | Dai un ruolo all'assistente. | Дай помічникові роль. | -
+passo_dopo_passo | passo dopo passo | - | крок за кроком | Spiegami tutto passo dopo passo. | Поясни мені все крок за кроком. | doppie
+elenco_puntato | l'elenco puntato | gli elenchi puntati | маркований список | Scrivi un elenco puntato. | Напиши маркований список. | art_l
+riassumere | riassumere | - | коротко переказати | Puoi riassumere il testo? | Можеш коротко переказати текст? | stress3
+precisare | precisare | - | уточнювати | Vorrei precisare una cosa. | Я хотів би дещо уточнити. | ci
+ripetere | ripetere | - | повторювати | Può ripetere, per favore? | Можете повторити, будь ласка? | stress3
+tema | il tema | i temi | тема | Il tema è interessante. | Тема цікава. | -
+
+## docs_setup | Документація: встановлення | B1 | 4
+guida_rapida | la guida rapida | le guide rapide | швидкий старт | Comincia dalla guida rapida. | Почни зі швидкого старту. | gu
+configurazione | la configurazione | le configurazioni | конфігурація | La configurazione è semplice. | Конфігурація проста. | z
+riga_di_comando | la riga di comando | le righe di comando | командний рядок | Apri la riga di comando. | Відкрий командний рядок. | r
+percorso | il percorso | i percorsi | шлях, маршрут | Il percorso del file è sbagliato. | Шлях до файлу неправильний. | -
+avviare | avviare | - | запускати | Come si fa ad avviare il server? | Як запустити сервер? | doppie
+ambiente_di_sviluppo | l'ambiente di sviluppo | gli ambienti di sviluppo | середовище розробки | L'ambiente di sviluppo è pronto. | Середовище розробки готове. | doppie
+soluzione | la soluzione | le soluzioni | розв'язок, рішення | Ho trovato la soluzione! | Я знайшов розв'язок! | z
