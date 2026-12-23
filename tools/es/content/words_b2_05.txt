@@ -1,0 +1,145 @@
+# B2 частина 5.
+
+## idioms5 | Ідіоми 5 | B2 | 5
+sacar las castañas del fuego | - | витягти з халепи | Siempre me toca sacar las castañas del fuego. | Витягати всіх із халепи завжди доводиться мені. | ~Дослівно: діставати каштани з вогню.
+dar largas | - | тягнути час, відкладати | Deja de darme largas. | Годі тягнути час. | ~largas тут — «довгі»: довга відстрочка.
+tentar a la suerte | - | випробовувати долю | No conviene tentar a la suerte. | Не варто випробовувати долю. | ue
+poner las cartas sobre la mesa | - | викласти карти на стіл | Es hora de poner las cartas sobre la mesa. | Час викласти карти на стіл. | -
+sacar de quicio | - | виводити з себе | Ese ruido me va a sacar de quicio. | Цей шум виведе мене з себе. | qu
+ver fantasmas | - | бачити те, чого нема | No empieces a ver fantasmas. | Не вигадуй того, чого нема. | ~Дослівно: бачити привидів.
+llover sobre mojado | - | біда за бідою | Esto es llover sobre mojado. | Оце вже біда за бідою. | ~Дослівно: дощить на мокре.
+
+## inversion | Порядок слів для наголосу | B2 | 5
+nunca antes | - | ніколи раніше | Nunca antes había visto tanta nieve. | Ніколи раніше я не бачив стільки снігу. | -
+apenas | - | ледве; щойно | Apenas llegué, empezó a llover. | Щойно я прийшов, почався дощ. | -
+solo entonces | - | лише тоді | Solo entonces entendí la verdad. | Лише тоді я зрозумів правду. | -
+no solo sino también | - | не лише, а й | No solo canta, sino también baila. | Він не лише співає, а й танцює. | ie
+ni siquiera eso | - | навіть це не | Ni siquiera eso me sorprende. | Навіть це мене не дивує. | qu
+si bien | - | хоча й | Si bien es caro, vale la pena. | Хоч це й дорого, воно того варте. | ie
+ni mucho menos | - | аж ніяк | No es tonto, ni mucho menos. | Він аж ніяк не дурний. | ch
+
+## justice | Правосуддя | B2 | 5
+la apelación | - | апеляція | Han presentado una apelación. | Подали апеляцію. | cion
+el acusado | - | обвинувачений | El acusado guardó silencio. | Обвинувачений мовчав. | s
+la pena de cárcel | - | тюремне покарання | La pena de cárcel es de dos años. | Покарання — два роки в'язниці. | acc
+la libertad condicional | - | умовне звільнення | Está en libertad condicional. | Він умовно звільнений. | d_fin
+absolver | - | виправдати | El tribunal lo va a absolver. | Суд його виправдає. | v
+el jurado | - | присяжні; журі | El jurado aún no ha decidido. | Присяжні ще не вирішили. | j
+la presunción de inocencia | - | презумпція невинуватості | Existe la presunción de inocencia. | Існує презумпція невинуватості. | cion
+
+## journalism | Журналістика | B2 | 5
+el periodismo de investigación | - | журналістика розслідувань | Se dedica al periodismo de investigación. | Вона займається журналістикою розслідувань. | cion
+el editorial | - | редакційна стаття | El editorial critica al gobierno. | Редакційна стаття критикує уряд. | stress_l
+la libertad de prensa | - | свобода преси | Defendemos la libertad de prensa. | Ми захищаємо свободу преси. | d_fin
+el informante | - | інформатор | El informante pidió dinero. | Інформатор попросив грошей. | -
+la exclusiva | - | ексклюзив | El diario publicó una exclusiva. | Газета опублікувала ексклюзив. | x
+proteger las fuentes | - | захищати джерела | Un periodista debe proteger las fuentes. | Журналіст має захищати джерела. | ue
+el cierre de la edición | - | здача номера | El cierre de la edición es a medianoche. | Номер здають опівночі. | ie
+
+## real_estate | Нерухомість | B2 | 5
+el piso en propiedad | - | власна квартира | Tienen un piso en propiedad. | У них власна квартира. | d_fin
+el agente inmobiliario | - | рієлтор | El agente inmobiliario nos enseñó tres pisos. | Рієлтор показав нам три квартири. | ge
+los honorarios | - | гонорар, комісія | Los honorarios los paga el vendedor. | Комісію платить продавець. | h
+el terreno | - | земельна ділянка | Han comprado un terreno en la sierra. | Вони купили ділянку в горах. | rr
+la hipoteca | - | іпотека | Pagamos la hipoteca cada mes. | Щомісяця ми платимо іпотеку. | h
+el registro de la propiedad | - | реєстр нерухомості | Pide una nota en el registro de la propiedad. | Замов довідку в реєстрі нерухомості. | r_ini
+la visita al piso | - | огляд квартири | La visita al piso es a las seis. | Огляд квартири о шостій. | v
+
+## temperament | Темперамент | B2 | 5
+irascible | - | запальний | El director es un hombre irascible. | Директор — запальний чоловік. | sc
+impulsivo | +impulsiva | імпульсивний | No tomes decisiones impulsivas. | Не ухвалюй імпульсивних рішень. | v
+introvertido | +introvertida | інтровертний | Soy bastante introvertido. | Я доволі замкнений. | v
+extrovertido | +extrovertida | екстравертний | Su hermana es muy extrovertida. | Його сестра дуже товариська. | x
+caprichoso | +caprichosa | примхливий | Es un niño caprichoso. | Це примхлива дитина. | ch
+prudente | - | розважливий | Hay que ser prudente. | Треба бути розважливим. | -
+explosivo | +explosiva | вибуховий | Tiene un carácter explosivo. | У нього вибуховий характер. | x
+
+## healthcare | Медична система | B2 | 5
+la seguridad social | - | соціальне страхування | Lo cubre la seguridad social. | Це покриває соціальне страхування. | stress_l
+el médico de cabecera | - | сімейний лікар | Voy a mi médico de cabecera. | Я йду до свого сімейного лікаря. | acc
+el copago | - | доплата (за ліки) | El copago depende de los ingresos. | Доплата залежить від доходів. | g
+la tarjeta sanitaria | - | медична картка | ¿Me deja su tarjeta sanitaria? | Дасте вашу медичну картку? | j
+el centro de salud | - | поліклініка | El centro de salud está cerca. | Поліклініка поруч. | d_fin
+la baja por enfermedad | - | лікарняний | Lleva un mes con la baja por enfermedad. | Він уже місяць на лікарняному. | j
+el paciente privado | - | приватний пацієнт | Atienden también a pacientes privados. | Приймають і приватних пацієнтів. | v
+
+## climate | Клімат | B2 | 5
+el calentamiento global | - | глобальне потепління | El calentamiento global es un hecho. | Глобальне потепління — це факт. | ie
+el efecto invernadero | - | парниковий ефект | El gas aumenta el efecto invernadero. | Газ посилює парниковий ефект. | v
+el nivel del mar | - | рівень моря | El nivel del mar está subiendo. | Рівень моря підіймається. | v
+el cambio climático | - | зміна клімату | El cambio climático nos afecta a todos. | Зміна клімату стосується всіх нас. | acc
+la adaptación | - | адаптація | La adaptación cuesta dinero. | Адаптація коштує грошей. | cion
+el punto de no retorno | - | точка неповернення | Estamos cerca del punto de no retorno. | Ми близько до точки неповернення. | -
+la lluvia torrencial | - | злива | La lluvia torrencial inundó el metro. | Злива затопила метро. | stress_l
+
+## travel_trouble | Проблеми в подорожі | B2 | 5
+la cancelación del vuelo | - | скасування рейсу | Nos avisaron de la cancelación del vuelo. | Нас попередили про скасування рейсу. | cion
+la pérdida de equipaje | - | втрата багажу | El seguro cubre la pérdida de equipaje. | Страховка покриває втрату багажу. | acc
+cambiar el billete | - | поміняти квиток | ¿Puedo cambiar el billete? | Можна поміняти квиток? | ll
+el seguro de cancelación | - | страховка від скасування | Contraté un seguro de cancelación. | Я оформив страховку від скасування. | cion
+el alojamiento provisional | - | тимчасове житло | Nos dieron alojamiento provisional. | Нам дали тимчасове житло. | j
+la alerta de viaje | - | попередження про небезпеку подорожі | Hay una alerta de viaje para esa zona. | Для тієї зони діє попередження. | j
+la embajada | - | посольство | Fuimos a la embajada de Ucrania. | Ми пішли до посольства України. | j
+
+## workplace | Права працівника | B2 | 5
+el comité de empresa | - | рада працівників | El comité de empresa negocia hoy. | Рада працівників сьогодні веде переговори. | acc
+el convenio colectivo | - | колективний договір | El convenio colectivo regula el horario. | Колективний договір регулює графік. | v
+el derecho a vacaciones | - | право на відпустку | Todos tienen derecho a vacaciones. | Усі мають право на відпустку. | ch
+el sindicato | - | профспілка | El sindicato convoca una huelga. | Профспілка оголошує страйк. | -
+el salario mínimo | - | мінімальна зарплата | El salario mínimo sube este año. | Мінімальна зарплата цього року зросте. | acc
+la advertencia por escrito | - | письмова догана | Recibió una advertencia por escrito. | Він отримав письмову догану. | v
+el despido improcedente | - | незаконне звільнення | El juez declaró el despido improcedente. | Суддя визнав звільнення незаконним. | c_th
+
+## gastronomy | Гастрономія | B2 | 5
+la especialidad de la casa | - | фірмова страва | Pruebe la especialidad de la casa. | Скуштуйте фірмову страву. | d_fin
+el aroma | - | аромат | El aroma del café me despierta. | Аромат кави мене будить. | idioma
+el paladar | - | піднебіння; смак | Tiene un paladar muy fino. | У нього дуже вишуканий смак. | stress_l
+la alta cocina | - | висока кухня | No entiendo de alta cocina. | Я не розуміюся на високій кухні. | c_th
+el chef | - | шеф-кухар | El chef sale a saludar. | Шеф-кухар виходить привітатися. | ch
+la degustación | - | дегустація | Hoy hay degustación de quesos. | Сьогодні дегустація сирів. | cion
+la elaboración | - | приготування, виготовлення | La elaboración lleva dos días. | Приготування триває два дні. | cion
+
+## debate2 | Дебати | B2 | 5
+la tesis | - | теза; дисертація | Defiende una tesis muy atrevida. | Він захищає дуже сміливу тезу. | s
+refutar | - | спростувати | Nadie lo pudo refutar. | Ніхто не зміг цього спростувати. | r_ini
+la parte contraria | - | протилежна сторона | Escuchemos a la parte contraria. | Послухаймо протилежну сторону. | c_k
+el moderador | - | ведучий дискусії | El moderador da la palabra. | Ведучий надає слово. | -
+el turno de palabra | - | черга говорити | Respete el turno de palabra. | Дотримуйтеся черги, коли говорите. | b
+la conclusión final | - | підсумкове слово | Esta es mi conclusión final. | Це моє підсумкове слово. | c_k
+fundado | +fundada | обґрунтований | Es una crítica bien fundada. | Це добре обґрунтована критика. | -
+
+## it_api | API | B2 | 5
+el punto de acceso | - | точка доступу, ендпоінт | Añade un punto de acceso nuevo. | Додай новий ендпоінт. | cc
+el código de estado | - | код стану | El código de estado indica un error. | Код стану показує помилку. | acc
+el límite de peticiones | - | обмеження частоти запитів | Hemos superado el límite de peticiones. | Ми перевищили ліміт запитів. | c_th
+la clave de acceso | - | ключ доступу | Guarda la clave de acceso en un sitio seguro. | Зберігай ключ доступу в безпечному місці. | v
+la autenticación | - | автентифікація | La autenticación ha fallado. | Автентифікація не вдалася. | au
+el cuerpo de la petición | - | тіло запиту | El cuerpo de la petición está vacío. | Тіло запиту порожнє. | ue
+la paginación | - | посторінкова видача | La lista usa paginación. | Список розбито на сторінки. | cion
+
+## it_logs | Логи і моніторинг | B2 | 5
+la monitorización | - | моніторинг | La monitorización nunca se para. | Моніторинг ніколи не зупиняється. | cion
+la entrada del registro | - | запис у журналі | Busca la última entrada del registro. | Знайди останній запис у журналі. | r_ini
+el aviso | - | попередження, сповіщення | Es solo un aviso, no un error. | Це лише попередження, а не помилка. | v
+la alerta | - | сигнал тривоги | La alerta saltó a las tres. | Сигнал тривоги спрацював о третій. | -
+la tasa de errores | - | частка помилок | La tasa de errores ha subido. | Частка помилок зросла. | rr
+la marca de tiempo | - | мітка часу | Cada línea tiene una marca de tiempo. | Кожен рядок має мітку часу. | ie
+los registros antiguos | - | старі логи | Borramos los registros antiguos. | Ми видаляємо старі логи. | guo
+
+## ai_rag | ШІ шукає у документах | B2 | 5
+la representación numérica | - | числове подання (ембединг) | Cada frase tiene una representación numérica. | Кожне речення має числове подання. | acc
+el vector | - | вектор | El vector tiene mil valores. | Вектор має тисячу значень. | v
+la base de datos vectorial | - | векторна база даних | Usamos una base de datos vectorial. | Ми користуємося векторною базою даних. | stress_l
+la búsqueda por similitud | - | пошук за схожістю | La búsqueda por similitud es rápida. | Пошук за схожістю швидкий. | d_fin
+la base de conocimientos | - | база знань | Actualiza la base de conocimientos. | Онови базу знань. | c_th
+el fragmento de texto | - | уривок тексту | Encontró un fragmento de texto útil. | Він знайшов корисний уривок тексту. | x
+citar la fuente | - | посилатися на джерело | El modelo debe citar la fuente. | Модель має посилатися на джерело. | c_th
+
+## docs_policy | Політики і правила | B2 | 5
+la directriz | - | настанова | Es una directriz europea. | Це європейська настанова. | z
+el código de conducta | - | кодекс поведінки | Todos firman el código de conducta. | Усі підписують кодекс поведінки. | acc
+el plazo de conservación | - | строк зберігання | El plazo de conservación es de diez años. | Строк зберігання — десять років. | cion
+la obligación | - | обов'язок | Informar es una obligación. | Інформувати — це обов'язок. | cion
+el ámbito de aplicación | - | сфера дії | El ámbito de aplicación es muy amplio. | Сфера дії дуже широка. | acc
+la infracción | - | порушення | Cometió una infracción grave. | Він скоїв серйозне порушення. | cc
+el periodo de transición | - | перехідний період | Hay un periodo de transición de seis meses. | Є перехідний період — шість місяців. | cion

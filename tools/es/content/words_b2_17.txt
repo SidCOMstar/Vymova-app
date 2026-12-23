@@ -1,0 +1,145 @@
+# B2 частина 17.
+
+## idioms14 | Ідіоми 14 | B2 | 17
+ver la paja en el ojo ajeno | - | бачити скалку в чужому оці | Es fácil ver la paja en el ojo ajeno. | Легко бачити скалку в чужому оці. | j
+pasar la patata caliente | - | перекинути проблему на іншого | Quiere pasar la patata caliente. | Він хоче перекинути проблему на іншого. | ~Дослівно: передати гарячу картоплину.
+ahogarse en un vaso de agua | - | робити з мухи слона | No hay que ahogarse en un vaso de agua. | Не треба робити з мухи слона. | ~Дослівно: потонути у склянці води.
+ser el colmo | - | бути верхом усього | Esto ya parece ser el colmo. | Це вже переходить усі межі. | c_k
+tener enchufe | - | мати блат | Para eso hay que tener enchufe. | Для цього треба мати блат. | ch
+curarse en salud | - | підстрахуватися | Prefiero curarme en salud. | Я волію підстрахуватися. | ~Дослівно: лікуватися, поки здоровий.
+de pe a pa | - | від а до я | Se sabe el texto de pe a pa. | Він знає текст від а до я. | -
+
+## idioms15 | Ідіоми 15 | B2 | 17
+hacer la vista gorda | - | заплющити очі на щось | El profesor suele hacer la vista gorda. | Учитель часто заплющує на це очі. | ~Дослівно: робити товстий погляд.
+estar sin blanca | - | сидіти без копійки | A fin de mes suelo estar sin blanca. | Наприкінці місяця я зазвичай без копійки. | ~blanca — стара іспанська монета.
+tener la sartén por el mango | - | тримати все у своїх руках | Le gusta tener la sartén por el mango. | Він любить тримати все у своїх руках. | ~Дослівно: тримати сковорідку за ручку.
+darse por vencido | +darse por vencida | здатися | No quiere darse por vencido. | Він не хоче здаватися. | c_th
+estar hecho polvo | +estar hecha polvo | бути виснаженим | Después de la mudanza, dice estar hecho polvo. | Після переїзду він каже, що виснажений. | ~Дослівно: перетворитися на порох.
+la guinda del pastel | - | вишенька на торті | La foto es la guinda del pastel. | Це фото — вишенька на торті. | gu
+hacer su agosto | - | добряче заробити | Los hoteles van a hacer su agosto. | Готелі добряче зароблять. | ~Дослівно: зробити свій серпень.
+
+## binomials | Парні вирази | B2 | 17
+en cuerpo y alma | - | душею й тілом | Se dedica en cuerpo y alma a su trabajo. | Вона віддається роботі душею й тілом. | ue
+de cabo a rabo | - | від початку до кінця | Leí el libro de cabo a rabo. | Я прочитав книжку від початку до кінця. | r_ini
+tarde o temprano | - | рано чи пізно | Tarde o temprano lo sabrá. | Рано чи пізно він дізнається. | -
+a trancas y barrancas | - | сяк-так, через силу | Aprobé a trancas y barrancas. | Я сяк-так склав іспит. | rr
+sin pies ni cabeza | - | без жодного сенсу | Es una historia sin pies ni cabeza. | Це історія без жодного сенсу. | ie
+a diestro y siniestro | - | направо й наліво | Regala dinero a diestro y siniestro. | Він роздає гроші направо й наліво. | y
+contra viento y marea | - | попри всі перешкоди | Seguimos contra viento y marea. | Ми йдемо далі попри всі перешкоди. | ee
+
+## binomials2 | Парні вирази 2 | B2 | 17
+el tira y afloja | m | перетягування канату, торги | Fue un tira y afloja de meses. | Це було багатомісячне перетягування канату. | j
+de arriba abajo | - | згори донизу | Me miró de arriba abajo. | Він оглянув мене згори донизу. | rr
+gota a gota | - | крапля за краплею | El agua cae gota a gota. | Вода капає крапля за краплею. | g
+por las buenas o por las malas | - | по-доброму чи по-поганому | Lo hará por las buenas o por las malas. | Він це зробить по-доброму чи по-поганому. | ue
+de aquí para allá | - | туди-сюди | Llevo todo el día de aquí para allá. | Я весь день туди-сюди. | acc
+ni frío ni calor | - | ні холодно ні жарко | A mí ni frío ni calor. | Мені від цього ні холодно ні жарко. | io
+al fin y al cabo | - | зрештою | Al fin y al cabo, es tu vida. | Зрештою, це твоє життя. | y
+
+## road_trip2 | Подорож автомобілем | B2 | 17
+el carril de adelantamiento | - | смуга для обгону | Vuelve del carril de adelantamiento. | Повертайся зі смуги для обгону. | rr
+la carretera secundaria | - | другорядна дорога | Prefiero la carretera secundaria. | Я волію другорядну дорогу. | rr
+el maletero lleno | - | повний багажник | Salimos con el maletero lleno. | Ми виїхали з повним багажником. | ll
+el desvío por obras | - | об'їзд через ремонт | Hay un desvío por obras. | Об'їзд через ремонт. | io
+la operación salida | - | масовий виїзд на відпочинок | Hoy empieza la operación salida. | Сьогодні всі масово виїжджають на відпочинок. | cion
+el copiloto | - | пасажир поруч із водієм; другий пілот | El copiloto mira el mapa. | Пасажир спереду дивиться на карту. | -
+la viñeta | - | віньєтка (на авто) | En Austria hace falta una viñeta. | В Австрії потрібна віньєтка. | enye
+
+## car_trouble | Проблеми з авто | B2 | 17
+la batería descargada | - | розряджений акумулятор | Tengo la batería descargada. | У мене розряджений акумулятор. | sc_k
+las pinzas de la batería | - | дроти для прикурювання | ¿Tienes pinzas de la batería? | У тебе є дроти для прикурювання? | z
+quedarse tirado | +quedarse tirada | застрягнути посеред дороги | No quiero quedarme tirado en la autopista. | Не хочу застрягнути на автомагістралі. | refl
+el pinchazo | - | прокол шини | Tuvimos un pinchazo en la montaña. | Ми пробили колесо в горах. | ch
+la rueda de repuesto | - | запасне колесо | No hay rueda de repuesto. | Запасного колеса немає. | r_ini
+el testigo del aceite | - | лампочка масла | Se ha encendido el testigo del aceite. | Загорілася лампочка масла. | c_th
+la asistencia en carretera | - | допомога на дорозі | Llama a la asistencia en carretera. | Викликай допомогу на дорозі. | rr
+
+## cycling | Велосипед | B2 | 17
+el timbre de la bici | - | велосипедний дзвінок | Toca el timbre de la bici. | Подзвони у велосипедний дзвінок. | c_th
+la cadena de la bici | - | велосипедний ланцюг | Hay que engrasar la cadena de la bici. | Треба змастити ланцюг. | c_th
+la bomba de bici | - | велосипедний насос | ¿Tienes una bomba de bici? | У тебе є велосипедний насос? | b
+el chaleco reflectante | - | світловідбивний жилет | De noche lleva chaleco reflectante. | Уночі носи світловідбивний жилет. | ch
+dar pedales | - | крутити педалі | Me gusta dar pedales junto al río. | Я люблю крутити педалі біля річки. | -
+la bici de montaña | - | гірський велосипед | He alquilado una bici de montaña. | Я взяв напрокат гірський велосипед. | enye
+la bicicleta eléctrica | - | електровелосипед | Con la bicicleta eléctrica no sudo. | З електровелосипедом я не пітнію. | acc
+
+## fashion_industry | Світ моди | B2 | 17
+la pasarela | - | подіум | Desfiló en la pasarela de Milán. | Вона пройшла подіумом у Мілані. | s
+la colección de otoño | - | осіння колекція | Presentan la colección de otoño. | Презентують осінню колекцію. | cc
+el diseñador de moda | - | модельєр | El diseñador de moda es gallego. | Модельєр — галісієць. | enye
+estar pasado de moda | +estar pasada de moda | бути старомодним | Ese abrigo parece estar pasado de moda. | Це пальто, здається, старомодне. | s
+la sesión de fotos | - | фотосесія | La sesión de fotos es en la playa. | Фотосесія на пляжі. | s
+la alta costura | - | висока мода | Trabaja en la alta costura. | Вона працює у високій моді. | -
+marcar tendencia | - | задавати тренд | Esta marca suele marcar tendencia. | Цей бренд часто задає тренд. | c_th
+
+## dress_codes | Дрескод | B2 | 17
+ir de etiqueta | - | бути в урочистому вбранні | Hay que ir de etiqueta. | Треба бути в урочистому вбранні. | qu
+el esmoquin | - | смокінг | Alquiló un esmoquin. | Він узяв напрокат смокінг. | qu
+el traje de noche | - | вечірня сукня | Lleva un traje de noche negro. | Вона в чорній вечірній сукні. | j
+la pajarita | - | краватка-метелик | No sé atarme la pajarita. | Я не вмію зав'язувати метелика. | j
+ir en vaqueros | - | бути в джинсах | Allí no puedes ir en vaqueros. | Туди не можна в джинсах. | v
+ir de punta en blanco | - | бути вдягненим з голочки | Le gusta ir de punta en blanco. | Він любить бути вдягненим з голочки. | -
+adecuado para la ocasión | +adecuada para la ocasión | доречний для нагоди | ¿Es adecuado para la ocasión? | Це доречно для такої нагоди? | cua
+
+## medical_tests | Обстеження | B2 | 17
+el análisis de sangre | - | аналіз крові | Tengo un análisis de sangre mañana. | Завтра в мене аналіз крові. | acc
+la resonancia magnética | - | магнітно-резонансна томографія | Me hicieron una resonancia magnética. | Мені зробили МРТ. | r_ini
+la muestra de orina | - | зразок сечі | Traiga una muestra de orina. | Принесіть зразок сечі. | ue
+la revisión médica | - | профілактичний огляд | Paso la revisión médica en otoño. | Восени я проходжу медогляд. | s
+el electrocardiograma | m | електрокардіограма | El electrocardiograma es normal. | Електрокардіограма в нормі. | idioma
+la prueba de alergia | - | тест на алергію | Me toca la prueba de alergia. | У мене тест на алергію. | ue
+el resultado del análisis | - | результат аналізу | Llegó el resultado del análisis. | Прийшов результат аналізу. | acc
+
+## sales_events | Розпродажі | B2 | 17
+la liquidación total | - | повний розпродаж | Hay liquidación total por cierre. | Повний розпродаж через закриття. | cion
+la cola de las rebajas | - | черга на розпродаж | La cola de las rebajas llegaba a la calle. | Черга на розпродаж тягнулася аж на вулицю. | j
+la oferta especial | - | спеціальна пропозиція | Es una oferta especial de verano. | Це літня спеціальна пропозиція. | stress_l
+el tiempo limitado | - | обмежений час | Solo por tiempo limitado. | Лише протягом обмеженого часу. | ie
+hasta agotar existencias | - | доки є в наявності | La oferta vale hasta agotar existencias. | Пропозиція діє, доки є товар. | x
+la oferta relámpago | - | блискавична акція | La oferta relámpago dura una hora. | Блискавична акція триває годину. | ~Дослівно: акція-блискавка.
+dos por uno | - | два за ціною одного | Hoy hay dos por uno en pizzas. | Сьогодні дві піци за ціною однієї. | uno
+
+## virtual_reality | Віртуальна реальність | B2 | 17
+las gafas de realidad virtual | - | окуляри віртуальної реальності | Me probé unas gafas de realidad virtual. | Я приміряв окуляри віртуальної реальності. | stress_l
+la realidad aumentada | - | доповнена реальність | Es un juego de realidad aumentada. | Це гра з доповненою реальністю. | au
+la inmersión total | - | повне занурення | El juego ofrece una inmersión total. | Гра дає повне занурення. | s
+el mareo | - | запаморочення, нудота від руху | Con las gafas me entra mareo. | У цих окулярах мені стає млосно. | ee
+el mundo virtual | - | віртуальний світ | Pasa horas en un mundo virtual. | Він проводить години у віртуальному світі. | stress_l
+la simulación | - | симуляція | Practican con una simulación. | Вони тренуються на симуляції. | cion
+el avatar | - | аватар | Mi avatar tiene el pelo azul. | У мого аватара синє волосся. | stress_l
+
+## it_gpu | Відеокарти і продуктивність | B2 | 17
+la velocidad del reloj | - | тактова частота | La velocidad del reloj es alta. | Тактова частота висока. | reloj
+el consumo eléctrico | - | споживання електроенергії | El consumo eléctrico es enorme. | Споживання електроенергії величезне. | acc
+el sobrecalentamiento | - | перегрів | El sobrecalentamiento frena el equipo. | Перегрів сповільнює комп'ютер. | ie
+la prueba de rendimiento | - | тест продуктивності | Hice una prueba de rendimiento. | Я зробив тест продуктивності. | ie
+la refrigeración | - | охолодження | La refrigeración es líquida. | Охолодження рідинне. | ge
+el núcleo de cálculo | - | обчислювальне ядро | Tiene miles de núcleos de cálculo. | Він має тисячі обчислювальних ядер. | acc
+los cálculos en paralelo | - | паралельні обчислення | Sirve para cálculos en paralelo. | Він годиться для паралельних обчислень. | acc
+
+## ai_edge | ШІ на пристрої | B2 | 17
+en el propio dispositivo | - | на самому пристрої | Funciona en el propio dispositivo. | Це працює на самому пристрої. | s
+la traducción instantánea | - | миттєвий переклад | El móvil ofrece traducción instantánea. | Телефон дає миттєвий переклад. | cc
+el modelo compacto | - | компактна модель | Usamos un modelo compacto. | Ми використовуємо компактну модель. | c_k
+el consumo de batería | - | витрата батареї | El consumo de batería es bajo. | Витрата батареї низька. | io
+el chip | - | чип | El chip acelera el cálculo. | Чип прискорює обчислення. | ch
+el respeto a la privacidad | - | повага до приватності | Lo mejor es el respeto a la privacidad. | Найкраще — повага до приватності. | v
+instalar en local | - | встановити локально | Se puede instalar en local. | Це можна встановити локально. | stress_l
+
+## docs_diagrams | Технічні схеми | B2 | 17
+el diagrama de flujo | - | блок-схема | Dibuja un diagrama de flujo. | Намалюй блок-схему. | idioma
+la leyenda del dibujo | - | умовні позначення на схемі | Mira la leyenda del dibujo. | Подивися умовні позначення. | j
+la línea discontinua | - | пунктирна лінія | La línea discontinua marca el límite. | Пунктирна лінія позначає межу. | sc_k
+el recuadro | - | рамка, прямокутник | Cada recuadro es un servicio. | Кожен прямокутник — це сервіс. | cua
+la visión de conjunto | - | загальний огляд | Da una buena visión de conjunto. | Це дає добрий загальний огляд. | s
+apuntar a | - | вказувати на | La flecha tiene que apuntar a la derecha. | Стрілка має вказувати праворуч. | -
+simplificado | +simplificada | спрощений | Es un dibujo simplificado. | Це спрощений малюнок. | c_k
+
+## docs_help | Довідка для користувача | B2 | 17
+el centro de ayuda | - | довідковий центр | Busca en el centro de ayuda. | Пошукай у довідковому центрі. | y
+la captura con flechas | - | скриншот зі стрілками | Añade una captura con flechas. | Додай скриншот зі стрілками. | ch
+paso por paso | - | крок за кроком | Lo explica todo paso por paso. | Він пояснює все крок за кроком. | s
+¿sigue sin funcionar? | - | досі не працює? | ¿Sigue sin funcionar? Escríbanos. | Досі не працює? Напишіть нам. | gu
+ponerse en contacto | - | зв'язатися | Puede ponerse en contacto con nosotros. | Ви можете зв'язатися з нами. | refl
+el formulario de ayuda | - | форма звернення по допомогу | Rellene el formulario de ayuda. | Заповніть форму звернення. | y
+¿le ha sido útil? | - | це було корисно? | El artículo pregunta: ¿le ha sido útil? | Стаття питає: це було корисно? | acc

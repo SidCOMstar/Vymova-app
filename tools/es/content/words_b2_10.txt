@@ -1,0 +1,145 @@
+# B2 частина 10.
+
+## idioms9 | Ідіоми 9 | B2 | 10
+estar a la altura | - | бути на висоті | Espero estar a la altura. | Сподіваюся бути на висоті. | -
+quedarse con las ganas | - | лишитися ні з чим, не отримати бажаного | No quiero quedarme con las ganas. | Не хочу так і лишитися зі своїм бажанням. | refl
+mantener la calma | - | зберігати спокій | Hay que mantener la calma. | Треба зберігати спокій. | c_k
+hacer la cuenta de la vieja | - | рахувати на пальцях | Para sumar me gusta hacer la cuenta de la vieja. | Додаючи, я люблю рахувати на пальцях. | ~Дослівно: рахувати, як бабуся.
+jugárselo todo | - | поставити все на карту | Decidió jugárselo todo. | Він вирішив поставити все на карту. | j
+apostar por | - | робити ставку на | Hay que apostar por los jóvenes. | Треба робити ставку на молодь. | inf
+quedar en nada | - | закінчитися нічим | El plan puede quedar en nada. | План може закінчитися нічим. | -
+
+## negative_inversion | Сильне заперечення | B2 | 10
+en ningún caso | - | у жодному разі | En ningún caso abras la puerta. | У жодному разі не відчиняй дверей. | g
+por nada del mundo | - | ні за що на світі | No lo haría por nada del mundo. | Я не зробив би цього ні за що на світі. | -
+bajo ningún concepto | - | за жодних обставин | Bajo ningún concepto lo voy a firmar. | За жодних обставин я цього не підпишу. | c_th
+ni lo más mínimo | - | анітрохи | No me importa ni lo más mínimo. | Мене це анітрохи не обходить. | acc
+ni pizca | - | ні крихти | No tiene ni pizca de gracia. | Це анітрохи не смішно. | z
+ni siquiera | - | навіть не | Ni siquiera me saludó. | Він навіть не привітався. | qu
+ni de lejos | - | і близько не | No es ni de lejos tan bueno. | Він і близько не такий добрий. | j
+
+## diets | Особливі дієти | B2 | 10
+la comida cruda | - | сира їжа | Solo come comida cruda. | Він їсть лише сиру їжу. | d
+el ayuno intermitente | - | інтервальне голодування | Mi hermana hace ayuno intermitente. | Моя сестра практикує інтервальне голодування. | y
+bajo en grasa | +baja en grasa | з низьким вмістом жиру | Es un queso bajo en grasa. | Це сир із низьким вмістом жиру. | j
+apto para celíacos | - | без глютену, для хворих на целіакію | Este pan es apto para celíacos. | Цей хліб без глютену. | c_th
+la carne ecológica | - | органічне м'ясо | Compramos carne ecológica. | Ми купуємо органічне м'ясо. | acc
+comer de todo | - | їсти все | Lo mejor es comer de todo un poco. | Найкраще — їсти всього потроху. | -
+la dieta blanda | - | легка дієта | El médico me puso una dieta blanda. | Лікар призначив мені легку дієту. | ie
+
+## recruitment | Пошук роботи 2 | B2 | 10
+el cazatalentos | m | хедхантер | Me llamó un cazatalentos. | Мені подзвонив хедхантер. | ~Дослівно: мисливець за талантами.
+la carta de presentación | - | супровідний лист | Escribe una carta de presentación breve. | Напиши короткий супровідний лист. | cion
+la candidatura espontánea | - | резюме без вакансії | Envié una candidatura espontánea. | Я надіслав резюме без вакансії. | acc
+la carta de recomendación | - | рекомендаційний лист | Pídele una carta de recomendación. | Попроси в нього рекомендаційний лист. | cion
+la prueba de selección | - | відбірковий тест | Pasé la prueba de selección. | Я пройшов відбірковий тест. | cc
+el rechazo | - | відмова | Un rechazo no es el fin del mundo. | Одна відмова — це не кінець світу. | ch
+la vacante | - | вакантна посада | La vacante sigue libre. | Посада досі вільна. | v
+
+## startups | Стартапи | B2 | 10
+la empresa emergente | - | стартап | Trabajo en una empresa emergente. | Я працюю у стартапі. | ge
+el fundador | - | засновник | El fundador tiene veinte años. | Засновникові двадцять років. | -
+el inversor | - | інвестор | Buscan un inversor extranjero. | Вони шукають іноземного інвестора. | v
+la ronda de financiación | - | раунд фінансування | Cerraron una ronda de financiación. | Вони закрили раунд фінансування. | cion
+el modelo de negocio | - | бізнес-модель | El modelo de negocio es sencillo. | Бізнес-модель проста. | c_th
+el capital riesgo | - | венчурний капітал | Viven del capital riesgo. | Вони живуть за рахунок венчурного капіталу. | ie
+emprender | - | починати свою справу | Hace falta valor para emprender. | Щоб почати свою справу, потрібна сміливість. | inf
+
+## disability | Інвалідність і доступність | B2 | 10
+la discapacidad | - | інвалідність | Trabaja con personas con discapacidad. | Вона працює з людьми з інвалідністю. | d_fin
+la silla de ruedas | - | інвалідний візок | Se mueve en silla de ruedas. | Він пересувається на візку. | r_ini
+la rampa | - | пандус | El banco no tiene rampa. | У банку немає пандуса. | r_ini
+sordo | +sorda | глухий | Mi primo es sordo de nacimiento. | Мій двоюрідний брат глухий від народження. | -
+la lengua de signos | - | мова жестів | Aprendo lengua de signos. | Я вивчаю мову жестів. | gua
+la inclusión | - | інклюзія | La inclusión empieza en la escuela. | Інклюзія починається у школі. | s
+ciego | +ciega | незрячий | El perro guía ayuda a un señor ciego. | Собака-поводир допомагає незрячому чоловікові. | ie
+
+## gap_year | Рік за кордоном | B2 | 10
+el año sabático | - | рік перерви | Me tomé un año sabático. | Я взяв рік перерви. | acc
+el trabajo temporal | - | тимчасова робота | Encontré un trabajo temporal. | Я знайшов тимчасову роботу. | stress_l
+cuidar niños | - | доглядати дітей | Fui a Irlanda a cuidar niños. | Я поїхав в Ірландію доглядати дітей. | enye
+la familia de acogida | - | приймаюча родина | Mi familia de acogida era genial. | Моя приймаюча родина була чудова. | ge
+el intercambio escolar | - | шкільний обмін | Hicimos un intercambio escolar. | Ми їздили за шкільним обміном. | stress_l
+el curso de idiomas | - | мовний курс | Pagó el curso de idiomas con sus ahorros. | Вона оплатила мовний курс зі своїх заощаджень. | idioma
+la beca de movilidad | - | стипендія на навчання за кордоном | Pedí una beca de movilidad. | Я подав на стипендію для навчання за кордоном. | d_fin
+
+## airport_rules | Правила в аеропорту | B2 | 10
+el control de seguridad | - | контроль безпеки | El control de seguridad va lento. | Контроль безпеки йде повільно. | d_fin
+los líquidos | - | рідини | Ponga los líquidos en una bolsa. | Покладіть рідини в пакет. | acc
+el peso permitido | - | дозволена вага | Mi maleta supera el peso permitido. | Моя валіза перевищує дозволену вагу. | s
+la etiqueta del equipaje | - | багажна бирка | Se ha caído la etiqueta del equipaje. | Відпала багажна бирка. | qu
+la hora de embarque | - | час посадки | La hora de embarque ha cambiado. | Час посадки змінився. | qu
+el exceso de equipaje | - | надлишковий багаж | Pagué por exceso de equipaje. | Я доплатив за надлишковий багаж. | qu
+los objetos prohibidos | - | заборонені предмети | Hay una lista de objetos prohibidos. | Є список заборонених предметів. | h_in
+
+## people_idioms | Ідіоми про людей | B2 | 10
+la mosquita muerta | - | тихоня, що вдає невинність | No es ninguna mosquita muerta. | Вона не така вже й тихоня. | ~Дослівно: мертва мушка.
+tener buena estrella | - | народитися під щасливою зіркою | Hay que tener buena estrella. | Треба народитися під щасливою зіркою. | ll
+el gafe | - | той, хто приносить невдачу | Dicen que es un gafe. | Кажуть, він приносить невдачу. | g
+el aguafiestas | m | той, хто псує свято | No seas aguafiestas. | Не псуй свята. | ~Дослівно: той, хто розбавляє свята водою.
+el sabelotodo | - | всезнайко | Es un sabelotodo insoportable. | Він нестерпний всезнайко. | ~Дослівно: той, хто знає все.
+la oveja negra | - | біла ворона | Soy la oveja negra de la familia. | Я біла ворона в родині. | ~Дослівно: чорна вівця.
+el vago | - | ледар | Es un vago, pero simpático. | Він ледар, але симпатичний. | v
+
+## home_emergency | Аварії вдома | B2 | 10
+la tubería rota | - | прорвана труба | Tenemos una tubería rota en el baño. | У нас прорвало трубу у ванній. | r_ini
+el cerrajero | - | майстер по замках | El cerrajero abrió la puerta. | Майстер відчинив двері. | rr
+la llave de paso | - | вентиль води | Cierra la llave de paso. | Перекрий вентиль. | ll
+el cuadro eléctrico | - | електрощиток | El cuadro eléctrico está en la entrada. | Електрощиток біля входу. | cua
+la tubería atascada | - | засмічена труба | Es una tubería atascada. | Це засмічена труба. | sc_k
+el olor a gas | - | запах газу | El olor a gas es peligroso. | Запах газу небезпечний. | g
+el servicio de averías | - | аварійна служба | Llamé al servicio de averías. | Я подзвонив в аварійну службу. | io
+
+## cooking_skills | Кулінарні техніки | B2 | 10
+escaldar | - | обдати окропом | Primero hay que escaldar los tomates. | Спершу треба обдати помідори окропом. | sc_k
+cocer al vapor | - | готувати на пару | Me gusta cocer al vapor las verduras. | Я люблю готувати овочі на пару. | c_th
+sofreír | - | злегка обсмажити | Hay que sofreír la cebolla. | Треба злегка обсмажити цибулю. | io
+guisar | - | тушкувати | Mi padre sabe guisar carne. | Мій тато вміє тушкувати м'ясо. | gu
+el huevo pasado por agua | - | яйце некруто | Desayuno un huevo pasado por agua. | На сніданок у мене яйце некруто. | s
+dorar | - | підрум'янити | Hay que dorar el ajo. | Треба підрум'янити часник. | inf
+marinar | - | маринувати | Deja marinar el pollo dos horas. | Залиш курку маринуватися на дві години. | inf
+
+## legal_papers | Юридичні документи | B2 | 10
+el poder notarial | - | нотаріальна довіреність | Firmé un poder notarial. | Я підписав довіреність. | stress_l
+el testamento | - | заповіт | Mi abuelo dejó testamento. | Мій дідусь залишив заповіт. | -
+la copia compulsada | - | засвідчена копія | Piden una copia compulsada. | Просять засвідчену копію. | c_k
+el notario | - | нотаріус | El notario leyó el documento. | Нотаріус прочитав документ. | -
+la partida de nacimiento | - | свідоцтво про народження | Necesito mi partida de nacimiento. | Мені потрібне моє свідоцтво про народження. | c_th
+bajo juramento | - | під присягою | Declaró bajo juramento. | Він свідчив під присягою. | j
+el número de expediente | - | номер справи | Dígame el número de expediente. | Назвіть номер справи. | x
+
+## it_network2 | Мережа вдома й на роботі | B2 | 10
+la red privada virtual | - | приватна віртуальна мережа (VPN) | Me conecto por la red privada virtual. | Я під'єднуюся через VPN. | v
+el conmutador | - | комутатор | Compra un conmutador con ocho puertos. | Купи комутатор на вісім портів. | -
+la red interna | - | внутрішня мережа | Crea una red interna para la oficina. | Створи внутрішню мережу для офісу. | r_ini
+el punto de conexión | - | точка під'єднання | El punto de conexión está en el techo. | Точка під'єднання на стелі. | x
+abrir un puerto | - | відкрити порт | Para jugar hay que abrir un puerto. | Щоб грати, треба відкрити порт. | ue
+el servidor de nombres | - | сервер імен (DNS) | No responde el servidor de nombres. | Сервер імен не відповідає. | v
+la red de invitados | - | гостьова мережа | Usa la red de invitados. | Користуйся гостьовою мережею. | v
+
+## it_opensource | Відкритий код | B2 | 10
+bifurcar | - | створити форк | Puedes bifurcar el repositorio. | Можеш створити форк репозиторію. | inf
+el responsable del proyecto | - | супровідник проєкту | El responsable del proyecto aceptó el cambio. | Супровідник проєкту прийняв зміну. | y
+abrir una propuesta | - | створити пропозицію | Quiero abrir una propuesta. | Я хочу створити пропозицію. | ue
+el colaborador | - | учасник, помічник | El proyecto tiene cien colaboradores. | Проєкт має сто учасників. | -
+el dominio público | - | суспільне надбання | La imagen es de dominio público. | Зображення — суспільне надбання. | acc
+el proyecto comunitario | - | спільний проєкт | Es un proyecto comunitario. | Це спільний проєкт. | r
+de código abierto | - | з відкритим кодом | El programa es de código abierto. | Програма з відкритим кодом. | acc
+
+## ai_safety | Безпека ШІ | B2 | 10
+alinear con los valores | - | узгодити з цінностями | Hay que alinear el modelo con los valores humanos. | Модель треба узгодити з людськими цінностями. | v
+la medida de protección | - | захисний захід | Es una medida de protección. | Це захисний захід. | cc
+buscar puntos débiles | - | шукати слабкі місця | Les pagan por buscar puntos débiles. | Їм платять за пошук слабких місць. | acc
+negarse a contestar | - | відмовитися відповідати | El modelo puede negarse a contestar. | Модель може відмовитися відповідати. | refl
+saltarse los límites | - | обійти обмеження | Intentan saltarse los límites. | Вони намагаються обійти обмеження. | acc
+la norma de seguridad | - | правило безпеки | Es una norma de seguridad. | Це правило безпеки. | d_fin
+el mal uso | - | неправильне використання | Hay que evitar el mal uso. | Треба запобігати неправильному використанню. | s
+
+## ai_media | Дипфейки | B2 | 10
+el vídeo manipulado | - | змонтоване фальшиве відео | Es un vídeo manipulado. | Це фальшиве відео. | acc
+la manipulación | - | маніпуляція | La manipulación es evidente. | Маніпуляція очевидна. | cion
+la autenticidad | - | справжність | Dudo de su autenticidad. | Я сумніваюся в його справжності. | au
+la voz clonada | - | клонований голос | Me llamaron con una voz clonada. | Мені телефонували клонованим голосом. | z
+falsificado | +falsificada | підроблений | El documento estaba falsificado. | Документ був підроблений. | c_k
+la verificación de datos | - | перевірка фактів | La verificación de datos lleva tiempo. | Перевірка фактів потребує часу. | v
+el sello de origen | - | позначка походження | La foto lleva un sello de origen. | Фото має позначку походження. | ge

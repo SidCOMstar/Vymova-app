@@ -1,0 +1,145 @@
+# B2 частина 1. Формат як у words_0_a1_1.txt. Підказка з ~ — текст лише для цього слова.
+
+## idioms | Ідіоми | B2 | 1
+cruzar los dedos | - | тримати кулаки | Voy a cruzar los dedos por ti. | Я триматиму за тебе кулаки. | ~Дослівно: схрестити пальці.
+meter la pata | - | бовкнути щось недоречне, схибити | Siempre tengo miedo de meter la pata. | Я завжди боюся бовкнути щось недоречне. | ~Дослівно: встромити лапу.
+estar harto de | - | бути ситим по горло | Es normal estar harto de esperar. | Не дивно, що тобі набридло чекати. | h
+dar en el clavo | - | влучити в саму точку | Con esa idea puedes dar en el clavo. | Із цією ідеєю ти можеш влучити в точку. | ~Дослівно: влучити в цвях.
+andarse por las ramas | - | ходити околяса | No hace falta andarse por las ramas. | Не треба ходити околяса. | ~Дослівно: ходити по гілках.
+no tener pelos en la lengua | - | казати все прямо | Mi suegra no tiene pelos en la lengua. | Моя теща каже все прямо. | ~Дослівно: не мати волосся на язиці.
+costar un ojo de la cara | - | коштувати цілий статок | Va a costar un ojo de la cara. | Це коштуватиме цілий статок. | ~Дослівно: коштувати око з обличчя.
+
+## conditionals | Якби в минулому | B2 | 1
+si lo hubiera sabido | - | якби я це знав | Si lo hubiera sabido, habría venido. | Якби я знав, то прийшов би. | cond2
+habría podido | - | я міг би (тоді) | Habría podido ayudarte ayer. | Учора я міг би тобі допомогти. | cond2
+como si | - | ніби, наче | Habla como si lo supiera todo. | Він говорить так, ніби все знає. | subj2
+supongamos que | - | припустімо, що | Supongamos que tienes razón. | Припустімо, що ти маєш рацію. | -
+de lo contrario | - | інакше | Date prisa, de lo contrario perdemos el tren. | Поквапся, інакше ми не встигнемо на потяг. | c_k
+por poco | - | мало не | Por poco me caigo. | Я мало не впав. | -
+en realidad | - | насправді | En realidad no es tan difícil. | Насправді це не так уже й складно. | d_fin
+
+## passive | Пасив: se hace, fue hecho | B2 | 1
+se construye | - | будується | Aquí se construye un hospital. | Тут будується лікарня. | se_pas
+fue inventado | - | було винайдено | El teléfono fue inventado hace mucho. | Телефон винайшли давно. | ser_pas
+hay que repararlo | - | його треба відремонтувати | El tejado gotea, hay que repararlo. | Дах протікає, його треба відремонтувати. | hay_que
+está abierto | - | відчинено | El museo está abierto hasta las ocho. | Музей відчинено до восьмої. | ser_pas
+por el autor | - | автором (ким) | El libro fue firmado por el autor. | Книжку підписав автор. | ser_pas
+se dice que | - | кажуть, що | Se dice que va a dimitir. | Кажуть, що він піде у відставку. | se_pas
+se puede resolver | - | це можна вирішити | El conflicto se puede resolver hablando. | Конфлікт можна вирішити розмовою. | se_pas
+
+## discussion | Дискусія | B2 | 1
+el argumento principal | - | головний аргумент | ¿Cuál es tu argumento principal? | Який твій головний аргумент? | g
+el punto de vista | - | точка зору | Entiendo tu punto de vista. | Я розумію твою точку зору. | v
+la objeción | - | заперечення | Tengo una objeción. | У мене є заперечення. | cion
+contradecir | - | суперечити, заперечувати | No me gusta contradecir al jefe. | Я не люблю суперечити начальникові. | inf
+convencer | - | переконувати | Me vas a tener que convencer. | Тобі доведеться мене переконати. | c_th
+por un lado | - | з одного боку | Por un lado es barato, por otro es lento. | З одного боку, це дешево, з іншого — повільно. | -
+el contraargumento | - | контраргумент | No encuentro ningún contraargumento. | Я не бачу жодного контраргументу. | g
+
+## feelings2 | Почуття і стосунки | B2 | 1
+celoso | +celosa | ревнивий | Su novio es muy celoso. | Її хлопець дуже ревнивий. | c_th
+la añoranza | - | туга (за кимось) | Siento añoranza de mi pueblo. | Я сумую за своїм селом. | enye
+el cariño | - | ніжність, прихильність | Te lo digo con cariño. | Я кажу це тобі з любов'ю. | enye
+enamorado | +enamorada | закоханий | Está enamorado de su vecina. | Він закоханий у свою сусідку. | -
+la fidelidad | - | вірність | La fidelidad es importante para mí. | Вірність важлива для мене. | d_fin
+ofendido | +ofendida | ображений | ¿Por qué te sientes ofendido? | Чому ти почуваєшся ображеним? | -
+acogido | +acogida | той, кого тепло прийняли | Me sentí acogido desde el principio. | Мене від початку прийняли тепло. | ge
+
+## society | Суспільство | B2 | 1
+la sociedad | - | суспільство | La sociedad cambia muy deprisa. | Суспільство дуже швидко змінюється. | d_fin
+la igualdad | - | рівність | Luchan por la igualdad. | Вони борються за рівність. | gua
+la pobreza | - | бідність | La pobreza ha aumentado. | Бідність зросла. | z
+el bienestar | - | добробут; добре самопочуття | El bienestar de los niños es lo primero. | Добробут дітей — передусім. | ie
+la minoría | - | меншість, меншина | Solo una minoría votó en contra. | Проти голосувала лише меншість. | io
+el prejuicio | - | упередження | Todos tenemos algún prejuicio. | Усі ми маємо якісь упередження. | j
+la integración | - | інтеграція | El idioma ayuda a la integración. | Мова допомагає інтеграції. | cion
+
+## health2 | Здоров'я і лікар | B2 | 1
+el volante médico | - | направлення до фахівця | Necesito un volante médico para el especialista. | Мені потрібне направлення до фахівця. | v
+el especialista | - | лікар-фахівець | El especialista me atiende el lunes. | Фахівець прийме мене в понеділок. | -
+crónico | +crónica | хронічний | Tiene un dolor crónico. | У нього хронічний біль. | acc
+la tensión arterial | - | артеріальний тиск | Me han tomado la tensión arterial. | Мені поміряли тиск. | stress_l
+la interacción | - | взаємодія | Hay interacción entre los dos medicamentos. | Ці двоє ліків взаємодіють. | cc
+recuperarse | - | одужувати | Tardó un mes en recuperarse. | Він одужував місяць. | refl
+el reconocimiento médico | - | медичне обстеження | La empresa paga el reconocimiento médico. | Медогляд оплачує компанія. | c_th
+
+## science | Наука | B2 | 1
+la ciencia | - | наука | La ciencia avanza cada día. | Наука щодня рухається вперед. | c_th
+el estudio científico | - | наукове дослідження | Lo confirma un estudio científico. | Це підтверджує наукове дослідження. | acc
+el descubrimiento | - | відкриття | Es un descubrimiento histórico. | Це історичне відкриття. | sc_k
+la teoría | - | теорія | La teoría parece sencilla. | Теорія здається простою. | io
+la medición | - | вимірювання | Repetimos la medición tres veces. | Ми тричі повторили вимірювання. | cion
+la hipótesis | - | гіпотеза | La hipótesis era falsa. | Гіпотеза була хибна. | acc
+llegar a una conclusión | - | дійти висновку | Es pronto para llegar a una conclusión. | Ще рано робити висновок. | ll
+
+## career | Кар'єра і співбесіда | B2 | 1
+la trayectoria profesional | - | професійний шлях | Tiene una trayectoria profesional brillante. | У неї блискуча кар'єра. | y
+el ascenso | - | підвищення (на посаді) | Por fin me han dado un ascenso. | Мене нарешті підвищили. | sc
+negociar el sueldo | - | домовлятися про зарплату | Me cuesta negociar el sueldo. | Мені важко домовлятися про зарплату. | ue
+la titulación | - | диплом, кваліфікація | ¿Qué titulación tiene usted? | Яка у вас освіта? | cion
+la entrevista de trabajo | - | співбесіда | Mañana tengo una entrevista de trabajo. | Завтра в мене співбесіда. | v
+el candidato ideal | - | ідеальний кандидат | Usted es el candidato ideal. | Ви ідеальний кандидат. | stress_l
+la formación continua | - | підвищення кваліфікації | La empresa ofrece formación continua. | Компанія пропонує підвищення кваліфікації. | cion
+
+## business | Бізнес і нарада | B2 | 1
+el negocio | - | бізнес, справа | El negocio va muy bien. | Бізнес іде дуже добре. | c_th
+el beneficio | - | прибуток; користь | Este año hay más beneficios. | Цього року прибутки більші. | c_th
+las pérdidas | - | збитки | La tienda tiene pérdidas. | Магазин має збитки. | acc
+la estrategia | - | стратегія | Necesitamos otra estrategia. | Нам потрібна інша стратегія. | ge
+la competencia | - | конкуренція; конкуренти | La competencia es muy fuerte. | Конкуренція дуже сильна. | c_th
+el gerente | - | керівник, управитель | El gerente está de viaje. | Керівник у відрядженні. | ge
+poner en práctica | - | втілювати | Vamos a poner en práctica tu idea. | Ми втілимо твою ідею. | acc
+
+## formal | Діловий лист | B2 | 1
+por la presente | - | цим (листом) | Por la presente solicito una beca. | Цим листом я прошу про стипендію. | -
+tal como acordamos | - | як ми домовилися | Tal como acordamos, le envío el contrato. | Як ми домовилися, надсилаю вам договір. | -
+a la mayor brevedad | - | якнайшвидше | Le responderemos a la mayor brevedad. | Ми відповімо вам якнайшвидше. | v
+quedo a su disposición | - | я до ваших послуг | Quedo a su disposición para cualquier duda. | Я до ваших послуг, якщо виникнуть запитання. | cion
+en el plazo previsto | - | у строк | Entregamos todo en el plazo previsto. | Ми здали все в строк. | z
+le agradezco | - | я вам вдячний | Le agradezco su rápida respuesta. | Дякую вам за швидку відповідь. | c_k
+sin compromiso | - | без зобов'язань | Pida un presupuesto sin compromiso. | Замовте кошторис без зобов'язань. | compromiso
+
+## linkers3 | Слова-зв'язки 3 | B2 | 1
+no obstante | - | проте | Llovía; no obstante, salimos. | Ішов дощ, проте ми вийшли. | -
+por lo tanto | - | отже | No hay dinero; por lo tanto, no hay viaje. | Грошей немає, отже, і поїздки немає. | -
+además | - | до того ж, крім того | Es bonito y además barato. | Це гарно і до того ж дешево. | acc
+mediante | - | шляхом, за допомогою | Se paga mediante transferencia. | Платити треба переказом. | -
+mientras tanto | - | тим часом | Mientras tanto, preparo la cena. | Тим часом я готую вечерю. | ie
+siempre que | - | якщо тільки, щоразу як | Puedes venir siempre que quieras. | Можеш приходити, коли захочеш. | subj
+como consecuencia | - | внаслідок цього | Como consecuencia, cerraron la fábrica. | Внаслідок цього фабрику закрили. | c_th
+
+## it_cloud | IT: хмара і DevOps | B2 | 1
+el servicio en la nube | - | хмарний сервіс | Usamos un servicio en la nube. | Ми користуємося хмарним сервісом. | c_th
+el centro de datos | - | дата-центр | El centro de datos está en Madrid. | Дата-центр розташований у Мадриді. | c_th
+escalable | - | масштабований | Buscamos una solución escalable. | Ми шукаємо масштабоване рішення. | sc_k
+tolerante a fallos | - | відмовостійкий | El sistema es tolerante a fallos. | Система відмовостійка. | ll
+el despliegue | - | розгортання | El despliegue tardó una hora. | Розгортання тривало годину. | gu
+la infraestructura | - | інфраструктура | La infraestructura es antigua. | Інфраструктура застаріла. | r
+la máquina virtual | - | віртуальна машина | Creo una máquina virtual para cada prueba. | Для кожного тесту я створюю віртуальну машину. | acc
+
+## it_security | IT: безпека | B2 | 1
+la vulnerabilidad | - | вразливість | Han encontrado una vulnerabilidad grave. | Знайшли серйозну вразливість. | d_fin
+el cifrado | id=el_cifrado | шифрування | El cifrado protege los mensajes. | Шифрування захищає повідомлення. | c_th
+el ataque | - | атака | El ataque empezó de madrugada. | Атака почалася вдосвіта. | qu
+el programa malicioso | - | шкідлива програма | El archivo contiene un programa malicioso. | Файл містить шкідливу програму. | c_th
+la suplantación de identidad | - | видавання себе за іншого | Cuidado con la suplantación de identidad. | Обережно: шахраї видають себе за інших. | cion
+las credenciales | - | дані для входу | No compartas tus credenciales. | Не передавай нікому дані для входу. | c_th
+el parche de seguridad | - | оновлення безпеки, латка | Instala el parche de seguridad. | Встанови оновлення безпеки. | ch
+
+## ai_models | ШІ: моделі і навчання | B2 | 1
+la red neuronal | - | нейронна мережа | La red neuronal tiene muchas capas. | Нейронна мережа має багато шарів. | eu
+reajustar el modelo | - | донавчити модель | Podemos reajustar el modelo con más datos. | Ми можемо донавчити модель на більшій кількості даних. | j
+el peso del modelo | - | вага моделі (параметр) | Cada peso del modelo es un número. | Кожна вага моделі — це число. | s
+el sobreajuste | - | перенавчання | El sobreajuste es un problema frecuente. | Перенавчання — часта проблема. | j
+los datos de prueba | - | тестові дані | Separa los datos de prueba. | Відокрем тестові дані. | ue
+la inferencia | - | виведення (робота моделі) | La inferencia necesita poca memoria. | Для виведення треба мало пам'яті. | c_th
+el número de parámetros | - | кількість параметрів | El número de parámetros es enorme. | Кількість параметрів величезна. | acc
+
+## docs_deep | Документація глибше | B2 | 1
+la arquitectura del sistema | - | архітектура системи | El documento explica la arquitectura del sistema. | Документ пояснює архітектуру системи. | qu
+el componente | - | компонент | Cada componente tiene su función. | Кожен компонент має свою функцію. | -
+la descripción de la interfaz | - | опис інтерфейсу | Lee la descripción de la interfaz. | Прочитай опис інтерфейсу. | z
+el caso límite | - | граничний випадок | Hemos olvidado un caso límite. | Ми забули про граничний випадок. | acc
+las limitaciones conocidas | - | відомі обмеження | Aquí están las limitaciones conocidas. | Ось відомі обмеження. | c_th
+la retrocompatibilidad | - | зворотна сумісність | Mantenemos la retrocompatibilidad. | Ми зберігаємо зворотну сумісність. | r_ini
+la nota al pie | - | виноска | Mira la nota al pie. | Подивися виноску. | ie

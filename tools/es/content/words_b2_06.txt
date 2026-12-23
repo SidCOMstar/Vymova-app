@@ -1,0 +1,145 @@
+# B2 частина 6.
+
+## idioms6 | Ідіоми 6 | B2 | 6
+cantar las cuarenta | - | сказати всю правду в очі | Le voy a cantar las cuarenta. | Я скажу йому все, що думаю. | ~Дослівно: проспівати сорок (з гри в карти).
+tirarse de los pelos | - | рвати на собі волосся | Estoy para tirarme de los pelos. | Я ладен рвати на собі волосся. | refl
+tirar la toalla | - | здатися, опустити руки | No es momento de tirar la toalla. | Не час здаватися. | ~Дослівно: кинути рушник (з боксу).
+quedarse de piedra | - | остовпіти | Con esa noticia va a quedarse de piedra. | Від цієї новини він остовпіє. | ~Дослівно: стати кам'яним.
+negro sobre blanco | - | чорним по білому | Lo quiero ver negro sobre blanco. | Хочу бачити це чорним по білому. | g
+barrer debajo de la alfombra | - | замести під килим | No sirve barrer debajo de la alfombra. | Замітати проблеми під килим марно. | rr
+echar una bronca | - | насварити | Mi madre me va a echar una bronca. | Мама мене насварить. | ch
+
+## cleft | Наголос: lo que… es | B2 | 6
+lo que necesito es | - | що мені потрібно, то це | Lo que necesito es descansar. | Що мені потрібно, то це відпочити. | que_rel
+lo único que | - | єдине, що | Lo único que quiero es dormir. | Єдине, чого я хочу, — спати. | que_rel
+lo que importa | - | те, що важливо | Lo que importa es la salud. | Головне — здоров'я. | que_rel
+la razón por la que | - | причина, чому | Es la razón por la que estoy aquí. | Це причина, чому я тут. | que_rel
+fue él quien | - | саме він | Fue él quien rompió la ventana. | Саме він розбив вікно. | quien_rel
+con lo que sueño | - | про що я мрію | Con lo que sueño es con una casa. | Про що я мрію, то це про дім. | enye
+lo que me molesta | - | що мене дратує | Lo que me molesta es el ruido. | Що мене дратує, то це шум. | que_rel
+
+## immigration | Еміграція | B2 | 6
+la inmigración | - | імміграція | La inmigración cambia las ciudades. | Імміграція змінює міста. | cion
+el curso de integración | - | інтеграційний курс | Me apunté a un curso de integración. | Я записався на інтеграційний курс. | cion
+la oficina de extranjería | - | відділ у справах іноземців | Tengo cita en la oficina de extranjería. | Я записаний у відділ у справах іноземців. | x
+homologar el título | - | визнати диплом | Tardé un año en homologar el título. | Визнання диплома забрало в мене рік. | h
+el refugiado | - | біженець | El refugiado llegó con su familia. | Біженець приїхав із родиною. | r_ini
+la deportación | - | депортація | El abogado evitó la deportación. | Адвокат не допустив депортації. | cion
+el permiso de trabajo | - | дозвіл на роботу | Ya tengo el permiso de trabajo. | Я вже маю дозвіл на роботу. | j
+
+## investing | Інвестиції | B2 | 6
+la acción | - | акція (цінний папір); дія | Compré una acción de esa empresa. | Я купив акцію тієї компанії. | cc
+la rentabilidad | - | дохідність | La rentabilidad fue del cinco por ciento. | Дохідність становила п'ять відсотків. | r_ini
+el dividendo | - | дивіденд | La empresa paga un dividendo anual. | Компанія платить щорічний дивіденд. | v
+el fondo de inversión | - | інвестиційний фонд | Metí el dinero en un fondo de inversión. | Я вклав гроші в інвестиційний фонд. | v
+la cartera de valores | - | портфель цінних паперів | Su cartera de valores es variada. | Його портфель різноманітний. | r
+la bolsa | id=la_bolsa_b2 | біржа | La bolsa ha caído hoy. | Сьогодні біржа впала. | ~la bolsa — це і торбинка, і біржа.
+repartir el riesgo | - | розподіляти ризик | Es prudente repartir el riesgo. | Розподіляти ризик розумно. | r_ini
+
+## architecture | Архітектура | B2 | 6
+la fachada | - | фасад | Están pintando la fachada. | Фарбують фасад. | ch
+el plano | - | план (креслення) | Enséñame el plano del piso. | Покажи мені план квартири. | -
+la obra nueva | - | новобудова | Buscan un piso de obra nueva. | Вони шукають квартиру в новобудові. | b
+el edificio histórico | - | історична будівля | Vivimos en un edificio histórico. | Ми живемо в історичній будівлі. | h
+el patrimonio | - | спадщина | El puente es patrimonio de la humanidad. | Міст — спадщина людства. | -
+el permiso de obra | - | дозвіл на будівництво | Falta el permiso de obra. | Бракує дозволу на будівництво. | b
+la bóveda | - | склепіння | La bóveda tiene pinturas antiguas. | На склепінні старовинні розписи. | acc
+
+## consumerism | Споживання | B2 | 6
+el consumo | - | споживання | El consumo de carne ha bajado. | Споживання м'яса знизилося. | c_k
+de usar y tirar | - | одноразовий | Son platos de usar y tirar. | Це одноразові тарілки. | r
+la compra impulsiva | - | імпульсивна покупка | Fue una compra impulsiva. | Це була імпульсивна покупка. | v
+la adicción a las compras | - | залежність від покупок | La adicción a las compras existe. | Залежність від покупок існує. | cc
+renunciar al lujo | - | відмовитися від розкоші | No me cuesta renunciar al lujo. | Мені не важко відмовитися від розкоші. | j
+el consumidor | - | споживач | El consumidor tiene derechos. | Споживач має права. | c_k
+la obsesión por las marcas | - | гонитва за брендами | No entiendo la obsesión por las marcas. | Я не розумію гонитви за брендами. | s
+
+## ageing | Старіння і довголіття | B2 | 6
+la esperanza de vida | - | тривалість життя | La esperanza de vida es alta en España. | В Іспанії висока тривалість життя. | z
+la residencia de ancianos | - | будинок для літніх людей | Visita a su tía en la residencia de ancianos. | Вона відвідує тітку в будинку для літніх людей. | c_th
+la demencia | - | деменція | La demencia afecta a toda la familia. | Деменція зачіпає всю родину. | c_th
+vital | - | життєрадісний; життєво важливий | A sus noventa años es muy vital. | У свої дев'яносто він дуже бадьорий. | v
+la dependencia de otros | - | залежність від інших | Teme la dependencia de otros. | Він боїться залежати від інших. | c_th
+entre generaciones | - | між поколіннями | Hay diálogo entre generaciones. | Між поколіннями є діалог. | ge
+el piso tutelado | - | житло з доглядом | Vive en un piso tutelado. | Він живе в житлі з доглядом. | -
+
+## filmmaking | Кіновиробництво | B2 | 6
+el guion | - | сценарій | El guion es muy original. | Сценарій дуже оригінальний. | gu
+el papel protagonista | - | головна роль (у фільмі) | Le dieron el papel protagonista. | Йому дали головну роль. | g
+el lugar de rodaje | - | місце зйомок | El lugar de rodaje era un desierto. | Місцем зйомок була пустеля. | j
+el montaje | - | монтаж | El montaje duró tres meses. | Монтаж тривав три місяці. | j
+los créditos | - | титри | Me quedo hasta los créditos. | Я лишаюся до титрів. | acc
+la fotografía de la película | - | операторська робота | La fotografía de la película es preciosa. | Операторська робота у фільмі чудова. | io
+rodar | - | знімати (фільм) | Van a rodar en mi pueblo. | У моєму селі зніматимуть кіно. | r_ini
+
+## nutrition | Харчування | B2 | 6
+la fibra | - | клітковина | Las verduras tienen mucha fibra. | В овочах багато клітковини. | b
+los hidratos de carbono | - | вуглеводи | El pan tiene hidratos de carbono. | У хлібі є вуглеводи. | h
+la malnutrición | - | неповноцінне харчування | La malnutrición afecta a muchos niños. | Багато дітей недоїдають. | cion
+el nutriente | - | поживна речовина | Es rico en nutrientes. | Це багате на поживні речовини. | ie
+calórico | +calórica | калорійний | Este postre es muy calórico. | Цей десерт дуже калорійний. | acc
+el alimento integral | - | цільнозерновий продукт | El alimento integral tiene más fibra. | У цільнозерновому продукті більше клітковини. | stress_l
+el edulcorante | - | цукрозамінник | Tomo el té con edulcorante. | Я п'ю чай із цукрозамінником. | -
+
+## fraud | Шахрайство | B2 | 6
+el estafador | - | шахрай | Detuvieron al estafador. | Шахрая затримали. | -
+la falsificación | - | підробка | El cuadro es una falsificación. | Картина — підробка. | cion
+engañar | - | обманювати | No te dejes engañar. | Не дай себе обманути. | enye
+el timo | - | дрібне шахрайство, розводка | Ese negocio es un timo. | Цей бізнес — розводка. | -
+el robo de identidad | - | крадіжка особистих даних | Fue víctima de un robo de identidad. | Він став жертвою крадіжки особистих даних. | r_ini
+el blanqueo de dinero | - | відмивання грошей | Investigan un caso de blanqueo de dinero. | Розслідують справу про відмивання грошей. | qu
+la estafa piramidal | - | фінансова піраміда | Era una estafa piramidal. | Це була фінансова піраміда. | stress_l
+
+## volunteering | Волонтерство | B2 | 6
+el voluntariado | - | волонтерство | Hago voluntariado con niños. | Я волонтерю з дітьми. | v
+la fundación | - | фонд, фундація | La fundación ayuda a los refugiados. | Фонд допомагає біженцям. | cion
+el servicio social | - | соціальна служба | Trabaja en un servicio social. | Вона працює в соціальній службі. | c_th
+la ayuda vecinal | - | сусідська допомога | La ayuda vecinal funciona muy bien. | Сусідська допомога чудово працює. | stress_l
+colaborar | - | співпрацювати, допомагати | ¿Te gustaría colaborar? | Хотів би ти долучитися? | inf
+el compromiso social | - | громадянська активність | Admiro su compromiso social. | Я захоплююся її громадянською активністю. | compromiso
+la recogida de fondos | - | збір коштів | Organizan una recogida de fondos. | Вони організовують збір коштів. | ge
+
+## strong_feelings | Сильні емоції | B2 | 6
+la desesperación | - | відчай | Gritó de desesperación. | Він закричав від відчаю. | cion
+la indignación | - | обурення | La noticia causó indignación. | Новина викликала обурення. | cion
+perplejo | +perpleja | спантеличений | Su respuesta me dejó perplejo. | Його відповідь мене спантеличила. | j
+los celos | - | ревнощі | Los celos lo estropean todo. | Ревнощі все псують. | c_th
+la euforia | - | ейфорія | Pasada la euforia, empezó el trabajo. | Ейфорія минула, і почалася робота. | eu
+el asco | - | огида | Me da asco ese olor. | Мені гидко від цього запаху. | sc_k
+la melancolía | - | світлий сум | La lluvia me da melancolía. | Дощ навіває на мене сум. | io
+
+## cars_ev | Електромобілі | B2 | 6
+el coche eléctrico | - | електромобіль | El coche eléctrico no hace ruido. | Електромобіль не шумить. | acc
+la estación de carga | - | зарядна станція | Busco una estación de carga. | Я шукаю зарядну станцію. | cion
+híbrido | +híbrida | гібридний | Conduce un coche híbrido. | Він їздить гібридним авто. | h
+la carga rápida | - | швидка зарядка | La carga rápida tarda veinte minutos. | Швидка зарядка триває двадцять хвилин. | acc
+la autonomía | - | запас ходу; автономія | La autonomía es de cuatrocientos kilómetros. | Запас ходу — чотириста кілометрів. | au
+el motor de combustión | - | двигун внутрішнього згоряння | El motor de combustión contamina. | Двигун внутрішнього згоряння забруднює довкілля. | acc
+el punto de carga doméstico | - | домашня зарядка | Tengo un punto de carga doméstico. | У мене є домашня зарядка. | acc
+
+## it_containers | Контейнери | B2 | 6
+el contenedor | - | контейнер | El contenedor no arranca. | Контейнер не запускається. | -
+la imagen del contenedor | - | образ контейнера | La imagen del contenedor pesa mucho. | Образ контейнера важкий. | ge
+la orquestación | - | оркестрація | La orquestación es complicada. | Оркестрація складна. | qu
+el nodo del clúster | - | вузол кластера | Se ha caído un nodo del clúster. | Упав один вузол кластера. | acc
+el volumen de datos | - | том для даних; обсяг даних | Conecta el volumen de datos. | Під'єднай том для даних. | v
+el registro de imágenes | - | реєстр образів | Sube la imagen al registro de imágenes. | Завантаж образ у реєстр. | r_ini
+arrancar | - | запускати(ся) | El servicio tarda en arrancar. | Сервіс довго запускається. | rr
+
+## ai_finetune | Донавчання ШІ | B2 | 6
+el ajuste fino | - | тонке налаштування | El ajuste fino necesita buenos datos. | Для тонкого налаштування потрібні якісні дані. | j
+el modelo base | - | базова модель | Partimos de un modelo base. | Ми починаємо з базової моделі. | s
+los pesos | - | ваги (моделі) | Los pesos están publicados. | Ваги опубліковано. | s
+la ejecución | - | запуск, виконання | La ejecución falló dos veces. | Запуск двічі не вдався. | cion
+el adaptador | - | адаптер | Cargamos solo el adaptador. | Ми завантажуємо лише адаптер. | -
+la preparación de datos | - | підготовка даних | La preparación de datos es lo más lento. | Підготовка даних — найповільніше. | cion
+los datos de validación | - | валідаційні дані | Revisa los datos de validación. | Перевір валідаційні дані. | cion
+
+## docs_rfc | Стандарти і RFC | B2 | 6
+el estándar | - | стандарт | El navegador sigue el estándar. | Браузер дотримується стандарту. | acc
+de obligado cumplimiento | - | обов'язковий до виконання | Es una norma de obligado cumplimiento. | Ця норма обов'язкова до виконання. | ie
+el grupo de trabajo | - | робоча група | El grupo de trabajo se reúne los martes. | Робоча група збирається щовівторка. | j
+la propuesta de cambio | - | пропозиція змін | He leído tu propuesta de cambio. | Я прочитав твою пропозицію змін. | ue
+cumplir la norma | - | відповідати нормі | El producto debe cumplir la norma. | Продукт має відповідати нормі. | inf
+la norma técnica | - | технічний стандарт | Lo dice la norma técnica. | Так сказано в технічному стандарті. | acc
+la nueva redacción | - | нова редакція (тексту) | Prefiero la nueva redacción. | Мені більше подобається нова редакція. | cc

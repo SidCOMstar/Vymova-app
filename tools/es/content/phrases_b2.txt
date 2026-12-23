@@ -1,0 +1,578 @@
+# Речення й діалоги B2 (частини 1–18). Формат як у phrases_0.txt.
+
+## ss4a_if | Якби тоді… | Нереальне минуле й пасив | 1 | S | conditionals,passive,idioms
+- Si lo hubiera sabido, habría cruzado los dedos. | Якби я знав, то схрестив би пальці.
+- Ayer metí la pata delante de todos. | Учора я схибив у всіх на очах.
+- Habría podido callarme, pero no lo hice. | Я міг би промовчати, але не промовчав.
+- Se dice que el puente fue construido en un año. | Кажуть, що міст збудували за рік.
+- Se puede resolver, aunque cueste un ojo de la cara. | Це можна вирішити, хоч і коштуватиме шалені гроші.
+- Supongamos que mañana todo está abierto. | Припустімо, що завтра все відчинено.
+## ss4a_debate | Моя позиція | Дискусія і суспільство | 1 | S | discussion,society,linkers3
+- Mi argumento principal es muy sencillo. | Мій головний аргумент дуже простий.
+- Por un lado, la sociedad necesita igualdad. | З одного боку, суспільству потрібна рівність.
+- Por otro, cada minoría tiene sus derechos. | З іншого — кожна меншина має свої права.
+- No obstante, entiendo tu punto de vista. | Проте я розумію твою точку зору.
+- Los prejuicios nacen de la falta de contacto. | Упередження народжуються через брак спілкування.
+- Por lo tanto, la integración es cosa de todos. | Отже, інтеграція — справа кожного.
+## sd4a_interview | Співбесіда | Кар'єра і бізнес | 1 | D | career,business,formal
+P Hábleme de su trayectoria profesional. | Розкажіть про свій професійний шлях.
+- Empecé como ayudante y ahora dirijo un equipo pequeño. | Я починав помічником, а тепер керую невеликою командою.
+P ¿Por qué quiere cambiar de empresa? | Чому ви хочете змінити компанію?
+- Busco un ascenso y una formación continua de calidad. | Я шукаю підвищення і якісне постійне навчання.
+P Nuestro negocio crece, pero la competencia es fuerte. | Наш бізнес росте, але конкуренція сильна.
+- Por eso me interesa su estrategia. | Саме тому мене цікавить ваша стратегія.
+P ¿Quiere negociar el sueldo ahora? | Хочете обговорити зарплату зараз?
+- Sí, y quedo a su disposición para otra entrevista. | Так, і я готовий до ще однієї співбесіди.
+## sd4a_cloud | Хмара впала | Хмара, безпека і моделі | 1 | D | it_cloud,it_security,ai_models
+P El servicio en la nube no responde. | Хмарний сервіс не відповідає.
+- ¿Es un ataque o un fallo del centro de datos? | Це атака чи збій у центрі даних?
+P Parece un ataque: han robado unas credenciales. | Схоже на атаку: викрали облікові дані.
+- Entonces cambiemos todas las contraseñas ahora mismo. | Тоді негайно змінюймо всі паролі.
+P ¿Y el parche de seguridad? | А латка безпеки?
+- Lo instalo en la máquina virtual en diez minutos. | За десять хвилин поставлю на віртуальну машину.
+P ¿Los datos de prueba del modelo están bien? | Тестові дані моделі цілі?
+- Sí, el cifrado los ha protegido. | Так, шифрування їх захистило.
+## ss4b_careful | Обережно кажучи | Обережні формулювання і стосунки | 2 | S | hedging,relationships,idioms2
+- Al parecer, viven una relación a distancia. | Схоже, у них стосунки на відстані.
+- Que yo sepa, todavía no se han ido a vivir juntos. | Наскільки я знаю, вони ще не з'їхалися.
+- Es de suponer que la ruptura fue difícil. | Треба гадати, розрив був важким.
+- En cierto modo, los suegros también influyen. | Певною мірою впливають і свекри з тестями.
+- Él está en las nubes y ella se rompe la cabeza. | Він витає у хмарах, а вона сушить собі голову.
+- Posiblemente les falta un poco de comprensión. | Можливо, їм бракує трохи розуміння.
+## ss4b_news | Політика й закон | Політика, суд і економіка | 2 | S | politics,law2,economy
+- El gobierno quiere bajar un impuesto. | Уряд хоче знизити один із податків.
+- La oposición habla de crisis económica. | Опозиція говорить про економічну кризу.
+- Un diputado tuvo que hablar ante el juez. | Одному депутатові довелося говорити перед суддею.
+- El fiscal pidió una sentencia rápida. | Прокурор просив швидкого вироку.
+- El testigo no estaba seguro de nada. | Свідок ні в чому не був певен.
+- El desempleo baja, pero los intereses suben. | Безробіття падає, але відсотки ростуть.
+## sd4b_deal | Переговори | Переговори і презентація | 2 | D | negotiation,presentation,writing
+P Gracias por la charla. La última diapositiva era muy clara. | Дякую за доповідь. Останній слайд був дуже зрозумілий.
+- Gracias. ¿Quiere hacernos una oferta? | Дякую. Хочете зробити нам пропозицію?
+P Sí, pero con una condición: entregar en junio. | Так, але за однієї умови: здати в червні.
+- En junio es difícil. Nuestra contraoferta es septiembre. | У червні важко. Наша зустрічна пропозиція — вересень.
+P ¿No hay margen de negociación? | Простору для торгу немає?
+- Podemos hacer una concesión: julio, por el mismo precio. | Можемо поступитися: липень за тією ж ціною.
+P De acuerdo. ¿Quién escribe el primer borrador? | Згода. Хто пише першу чернетку?
+- Yo. Mañana lo tiene en su correo. | Я. Завтра вона буде у вашій пошті.
+## sd4b_agent | Агент і реліз | ШІ-агенти і випуск | 2 | D | ai_agents,it_devops,ai_ethics
+P El agente inteligente quiere desplegar la versión nueva. | Розумний агент хоче розгорнути нову версію.
+- ¿En el entorno de producción? ¿Sin aprobación? | У робочому середовищі? Без схвалення?
+P No, espera tu respuesta. | Ні, він чекає на твою відповідь.
+- Bien. Muéstrame primero su lista de tareas. | Добре. Спершу покажи його список завдань.
+P Son cuatro pasos y uno de mantenimiento. | Чотири кроки й один на обслуговування.
+- ¿Y quién es responsable si algo sale mal? | А хто відповідальний, якщо щось піде не так?
+P Nosotros. La transparencia es importante. | Ми. Прозорість важлива.
+- Entonces adelante, pero con supervisión. | Тоді вперед, але під наглядом.
+## ss4c_wish | Шкода, що… | Жаль, новини і сильні емоції | 3 | S | modals2,news,feelings4
+- Debería haber leído la noticia hasta el final. | Мені слід було дочитати новину до кінця.
+- Es una pena que nadie dijera la verdad. | Шкода, що ніхто не сказав правди.
+- Según fuentes de la policía, no hubo heridos. | За даними поліції, постраждалих не було.
+- La gente está indignada con ese titular. | Люди обурені тим заголовком.
+- Habría sido mejor esperar una hora. | Краще було б почекати годину.
+- Me dio mucha rabia, pero también envidia. | Мене взяла лють, але й заздрість.
+## ss4c_money | Мої гроші | Фінанси і сталий розвиток | 3 | S | finance,sustainability,critical
+- Pedí un préstamo para arreglar el tejado. | Я взяв кредит, щоб полагодити дах.
+- Desde enero estoy en números rojos. | Із січня я в мінусі.
+- El asesor financiero me pareció creíble. | Фінансовий консультант здався мені надійним.
+- No quiero desperdiciar ni agua ni dinero. | Я не хочу марнувати ні води, ні грошей.
+- La energía renovable ahorra emisiones. | Відновлювана енергія зменшує викиди.
+- No saques conclusiones sin ver los números. | Не роби висновків, не побачивши цифр.
+## sd4c_complaint | Скарга в готелі | Скарги і психологічне здоров'я | 3 | D | complaints,wellbeing,leadership
+- Buenas tardes. Quiero presentar una queja. | Добрий день. Я хочу подати скаргу.
+P Lo siento mucho. ¿Qué ha pasado? | Мені дуже прикро. Що сталося?
+- El ruido de la calle es inaceptable. No he dormido. | Шум із вулиці неприпустимий. Я не спав.
+P Lo entiendo. Descansar es muy importante. | Розумію. Відпочинок дуже важливий.
+- Vine aquí para cuidarme, no para aguantar motos. | Я приїхав сюди подбати про себе, а не терпіти мотоцикли.
+P Podemos darle otra habitación y una compensación. | Можемо дати вам інший номер і компенсацію.
+- Gracias. ¿Me trae también la hoja de reclamaciones? | Дякую. Принесете ще й бланк скарг?
+P Por supuesto, aquí la tiene. | Звісно, ось він.
+## sd4c_review | Код-рев'ю | Рев'ю, швидкодія, ліцензії | 3 | D | it_review,it_perf,docs_legal
+P He terminado de revisar el código. | Я закінчив перевіряти код.
+- ¿Y qué tal? ¿Está aprobado? | І як? Схвалено?
+P Casi. Tengo una observación sobre el rendimiento. | Майже. Маю зауваження щодо швидкодії.
+- ¿Dónde está el cuello de botella? | Де вузьке місце?
+P En la lectura de datos. Usa la memoria caché. | У читанні даних. Використай кеш.
+- Vale, lo retoco esta tarde. ¿Algo más? | Гаразд, поправлю сьогодні. Ще щось?
+P Falta la licencia de código abierto. | Бракує ліцензії відкритого коду.
+- La añado ahora mismo. | Зараз додам.
+## ss4d_dream | Мрії і переконання | Жаль, мрії і переконання | 4 | S | wishes,persuasion,psychology
+- Si yo fuera más joven, estudiaría música. | Якби я був молодший, я б учився музики.
+- Sería estupendo que me acompañaras. | Було б чудово, якби ти пішов зі мною.
+- Mi hermana me animó a probarlo. | Сестра заохотила мене спробувати.
+- Su argumento no era muy convincente. | Його аргумент був не дуже переконливий.
+- Me hizo cambiar de opinión una canción. | Одна пісня змусила мене змінити думку.
+- Reconocer un error no daña la autoestima. | Визнати помилку не шкодить самооцінці.
+## ss4d_city | Місто майбутнього | Інновації і місто | 4 | S | urban,innovation,media2
+- Nuestra ciudad necesita más zonas verdes. | Нашому місту треба більше зелених зон.
+- El urbanismo decide cómo vivimos. | Містобудування визначає, як ми живемо.
+- Un ingeniero joven enseñó un prototipo innovador. | Молодий інженер показав новаторський прототип.
+- El vídeo se hizo viral en un solo día. | Відео стало вірусним за один день.
+- También había mucha desinformación. | Було й багато дезінформації.
+- El transporte urbano será eléctrico muy pronto. | Міський транспорт дуже скоро стане електричним.
+## sd4d_conflict | Суперечка в команді | Суперечки і маркетинг | 4 | D | disputes,marketing,interview2
+P No me gusta el lema de la campaña. | Мені не подобається гасло кампанії.
+- Es solo una diferencia de opinión. ¿Qué propones? | Це лише різниця в думках. Що пропонуєш?
+P Algo más corto para nuestro público objetivo. | Щось коротше для нашої цільової аудиторії.
+- Ponte en mi lugar: el folleto ya está impreso. | Постав себе на моє місце: буклет уже надруковано.
+P Entonces cambiemos solo la página web. | Тоді змінімо лише сайт.
+- Me parece justo. ¿Conflicto resuelto? | Справедливо. Конфлікт вичерпано?
+P Resuelto. No soy rencoroso. | Вичерпано. Я не злопам'ятний.
+- Yo tampoco. Vamos a tomar un café. | Я теж. Ходімо на каву.
+## sd4d_test | Тести не проходять | Тести і бази даних | 4 | D | it_testing,it_db,ai_vision
+P La prueba de regresión acaba de fallar. | Регресійний тест щойно не пройшов.
+- ¿Es un error reproducible? | Помилка відтворюється?
+P Sí, siempre después de la migración de datos. | Так, завжди після міграції даних.
+- Quizá falta la clave externa en una tabla. | Можливо, в таблиці бракує зовнішнього ключа.
+P Lo compruebo. Tienes razón, no está. | Перевіряю. Твоя правда, його немає.
+- Entonces hay que revertir la operación. | Тоді треба відкотити операцію.
+P ¿Y el reconocimiento de imágenes? | А розпізнавання зображень?
+- Eso funciona bien, no lo toques. | Воно добре працює, не чіпай.
+## ss4e_court | Суд і журналістика | Правосуддя і журналістика | 5 | S | justice,journalism,inversion
+- Nunca antes había visto un juicio así. | Ніколи раніше я не бачив такого суду.
+- El acusado no dijo ni una palabra. | Обвинувачений не сказав ані слова.
+- No solo habló el jurado, sino también la prensa. | Говорили не лише присяжні, а й преса.
+- La periodista protegió a su informante. | Журналістка захистила свого інформатора.
+- Apenas salió la noticia, sonó el teléfono. | Щойно вийшла новина, задзвонив телефон.
+- Sin libertad de prensa no hay justicia. | Без свободи преси немає правосуддя.
+## ss4e_flat | Квартира і клімат | Нерухомість і клімат | 5 | S | real_estate,climate,temperament
+- Buscamos un terreno lejos del mar. | Ми шукаємо ділянку подалі від моря.
+- El nivel del mar sube por el cambio climático. | Рівень моря росте через зміну клімату.
+- El agente inmobiliario era demasiado impulsivo. | Ріелтор був надто імпульсивний.
+- Mi mujer es más prudente que yo. | Моя дружина обачніша за мене.
+- Primero hay que mirar el registro de la propiedad. | Спершу треба глянути в реєстр нерухомості.
+- La hipoteca nos quita el sueño. | Іпотека не дає нам спати.
+## sd4e_trip | Рейс скасували | Проблеми в подорожі | 5 | D | travel_trouble,workplace,healthcare
+P Lamentamos la cancelación del vuelo. | Нам прикро, що рейс скасовано.
+- ¿Puedo cambiar el billete para mañana? | Можна поміняти квиток на завтра?
+P Sí, hay plazas a las siete de la mañana. | Так, є місця о сьомій ранку.
+- ¿Y dónde duermo esta noche? | А де мені сьогодні спати?
+P Le ofrecemos un alojamiento provisional cerca de aquí. | Пропонуємо тимчасове житло неподалік.
+- Bien. Además, ha habido una pérdida de equipaje. | Добре. До того ж загубився багаж.
+P Rellene este papel, por favor. | Заповніть цей папір, будь ласка.
+- Menos mal que llevo la tarjeta sanitaria conmigo. | Добре, що медична картка в мене з собою.
+## sd4e_api | Ліміт запитів | Запити, журнали і пошук у документах | 5 | D | it_api,it_logs,ai_rag
+P Tengo una alerta: la tasa de errores es altísima. | Маю тривогу: частка помилок зависока.
+- ¿Qué dicen los registros? | Що кажуть журнали?
+P Hemos pasado el límite de peticiones. | Ми перевищили ліміт запитів.
+- ¿Quién pregunta tanto? | Хто так багато запитує?
+P La base de conocimientos, cada segundo. | База знань, щосекунди.
+- Pues bloquea su clave de acceso un momento. | То заблокуй на мить її ключ доступу.
+P Hecho. ¿Y después? | Зроблено. А далі?
+- Después buscamos por fragmentos, no todo a la vez. | Далі шукатимемо фрагментами, а не все одразу.
+## ss4f_move | Переїзд в іншу країну | Еміграція і споживання | 6 | S | immigration,consumerism,ageing
+- Tardé meses en conseguir el permiso de trabajo. | Я місяцями домагався дозволу на роботу.
+- Quiero homologar el título este otoño. | Восени я хочу визнати диплом.
+- En el curso de integración conocí a mi mejor amiga. | На інтеграційному курсі я познайомився з найкращою подругою.
+- Lo único que traje fue una maleta. | Єдине, що я привіз, — одна валіза.
+- Aprendí a vivir sin compras impulsivas. | Я навчився жити без імпульсивних покупок.
+- Mi vecina tiene noventa años y es muy vital. | Моїй сусідці дев'яносто років, і вона дуже бадьора.
+## ss4f_film | Кіно й харчування | Кіно, харчування, шахрайство | 6 | S | filmmaking,nutrition,fraud
+- El guion cuenta la vida de un estafador. | Сценарій розповідає про життя шахрая.
+- El papel protagonista lo tiene una actriz joven. | Головну роль грає молода акторка.
+- Van a rodar en un pueblo de Soria. | Зніматимуть у селі провінції Сорія.
+- Durante el rodaje solo comían verdura y fibra. | На зйомках їли тільки овочі та клітковину.
+- No te dejes engañar: ese zumo es muy calórico. | Не дай себе обдурити: цей сік дуже калорійний.
+- Nos quedamos en la sala hasta los créditos. | Ми лишилися в залі до титрів.
+## sd4f_invest | Інвестиції | Інвестиції і волонтерство | 6 | D | investing,volunteering,architecture
+P ¿En qué has invertido tus ahorros? | У що ти вклав заощадження?
+- En un fondo de inversión y en una acción. | В інвестиційний фонд і в одну акцію.
+P ¿Y da buena rentabilidad? | І добра дохідність?
+- De momento sí, pero prefiero repartir el riesgo. | Поки що так, але я волію розподіляти ризик.
+P Yo doy el dinero a una fundación. | А я даю гроші фонду.
+- Qué bien. ¿Qué hace esa fundación? | Як добре. Що робить цей фонд?
+P Arregla edificios históricos de la ciudad. | Відновлює історичні будівлі міста.
+- Me gustaría colaborar con vosotros. | Я хотів би долучитися до вас.
+## sd4f_container | Контейнер не стартує | Контейнери і донавчання | 6 | D | it_containers,ai_finetune,docs_rfc
+P El contenedor no quiere arrancar. | Контейнер не хоче запускатися.
+- ¿Has probado con otra imagen? | Ти пробував з іншим образом?
+P Sí, y falla igual. | Так, і так само падає.
+- Entonces mira el volumen de datos. | Тоді глянь на том із даними.
+P Está lleno. Son los pesos del modelo. | Він повний. Це ваги моделі.
+- Borra los del último ajuste fino. | Видали ті, що з останнього налаштування.
+P Ahora sí arranca. ¿Lo escribimos en el manual? | Тепер запускається. Запишемо в посібник?
+- Claro, haz una propuesta de cambio. | Звісно, зроби пропозицію змін.
+## ss4g_travel | Туризм і генетика | Туризм, наука, ціни | 7 | S | tourism,genetics,inflation
+- En agosto la playa está masificada. | У серпні пляж переповнений туристами.
+- Prefiero viajar en temporada baja. | Я волію подорожувати в низький сезон.
+- Los precios de los hoteles están por las nubes. | Ціни в готелях захмарні.
+- La inflación también se nota en los billetes. | Інфляція помітна й у цінах на квитки.
+- He heredado los ojos verdes de mi abuela. | Я успадкував зелені очі від бабусі.
+- Un gen no lo decide todo en la vida. | Один ген не визначає всього в житті.
+## ss4g_mind | Психічне здоров'я | Психічне здоров'я і соцмережі | 7 | S | mental_health,influencers,participles
+- La ansiedad no se ve, pero existe. | Тривожність не видно, але вона існує.
+- Al llegar a casa, apago el móvil. | Прийшовши додому, я вимикаю телефон.
+- El grupo de apoyo me ayuda mucho. | Група підтримки мені дуже допомагає.
+- El número de seguidores no da la felicidad. | Кількість підписників не дає щастя.
+- Aquel vídeo era, mejor dicho, un anuncio. | Те відео було, точніше кажучи, рекламою.
+- Hablar de la depresión rompe el estigma. | Розмови про депресію ламають стигму.
+## sd4g_return | Права покупця | Повернення товару | 7 | D | consumer_rights,office_politics,football_fan
+- Buenos días. Esta camiseta tiene un defecto de fábrica. | Добрий день. У цієї футболки заводський дефект.
+P ¿Tiene el justificante de compra? | Маєте підтвердження покупки?
+- Sí, aquí está. La compré el lunes. | Так, ось воно. Я купив її в понеділок.
+P Vaya, y es del líder de la liga. | Отакої, та ще й лідера чемпіонату.
+- Sí, pero el número está torcido. | Так, але номер кривий.
+P Tiene derecho a devolución o a otra igual. | Маєте право на повернення або на таку саму.
+- Prefiero otra igual, por favor. | Краще таку саму, будь ласка.
+P Un momento, voy a buscarla. | Хвилинку, зараз пошукаю.
+## sd4g_build | Збірка впала | Конвеєр збірки і доступність | 7 | D | it_pipeline,it_accessibility,ai_speech
+P La compilación ha fallado otra vez. | Збірка знову впала.
+- ¿En qué etapa? | На якому етапі?
+P En la última, la de accesibilidad. | На останньому, де доступність.
+- ¿Falta algún texto alternativo? | Бракує якогось опису зображення?
+P Sí, en dos imágenes. Y la transcripción del vídeo. | Так, у двох зображень. І розшифровки відео.
+- Eso lo hace el dictado automático. | Це зробить автоматичне диктування.
+P Vale. ¿Hay que vaciar la caché? | Гаразд. Треба очистити кеш?
+- No, basta con repetir la etapa. | Ні, досить повторити етап.
+## ss4h_try | Що я намагаюся | Дієслово + дієслово і пригоди | 8 | S | verb_patterns,adventure,dating
+- Sigo buscando a alguien para viajar. | Я далі шукаю когось для подорожей.
+- No estoy acostumbrado a tanta adrenalina. | Я не звик до такого адреналіну.
+- Valió la pena hacer el descenso de rápidos. | Сплав гірською річкою був того вартий.
+- En la primera cita hablamos de paracaidismo. | На першому побаченні ми говорили про стрибки з парашутом.
+- Se marchó sin decir nada y no volvió a llamar. | Вона пішла, нічого не сказавши, і більше не дзвонила.
+- Mi amigo dice que me dieron calabazas. | Друг каже, що мені дали гарбуза.
+## ss4h_school | Освіта і суспільство | Освітня система і соціальні проблеми | 8 | S | schooling,social_issues,local_council
+- Mi hijo mayor ya va al instituto. | Мій старший син уже вчиться в середній школі.
+- La pequeña está en la escuela infantil. | Молодша ходить у дошкільний заклад.
+- Muchos eligen la formación profesional. | Багато хто обирає професійну освіту.
+- La desigualdad empieza en la escuela primaria. | Нерівність починається в початковій школі.
+- El municipio paga los libros a las familias pobres. | Громада оплачує книжки бідним родинам.
+- El concejal escuchó a los padres en la asamblea. | Депутат міськради вислухав батьків на зборах.
+## sd4h_112 | Виклик швидкої | Невідкладна допомога | 8 | D | emergency_care,pet_care2,expressions
+P Emergencias, dígame. | Екстрена служба, слухаю.
+- Hay un hombre inconsciente en el parque. | У парку непритомний чоловік.
+P ¿Respira con normalidad? | Він нормально дихає?
+- Sí, pero no contesta. Su perro no se aparta de él. | Так, але не відповідає. Його собака від нього не відходить.
+P Póngalo en posición de seguridad. | Покладіть його в бокове положення.
+- Ya está. ¿Necesito el desfibrilador? | Готово. Мені потрібен дефібрилятор?
+P No, si respira, no. La ambulancia está llegando. | Ні, якщо дихає, то ні. Швидка вже під'їжджає.
+- Gracias. Yo me quedo con el perro. | Дякую. Я побуду із собакою.
+## sd4h_pay | Оплата не проходить | Платежі і служба підтримки | 8 | D | it_checkout,customer_service,it_scaling
+P Servicio de atención al cliente, buenos días. | Служба підтримки, добрий день.
+- Hola. No puedo finalizar la compra. | Вітаю. Не можу оформити покупку.
+P ¿Qué forma de pago ha elegido? | Який спосіб оплати ви вибрали?
+- La tarjeta, pero me la han cobrado dos veces. | Картку, але гроші зняли двічі.
+P Lo siento. Hoy hay un pico de carga. | Перепрошую. Сьогодні пік навантаження.
+- ¿Me van a devolver el importe? | Ви повернете мені гроші?
+P Sí, en tres días. Apunte el número de referencia. | Так, за три дні. Запишіть номер звернення.
+- Un segundo, busco un bolígrafo. | Секунду, шукаю ручку.
+## ss4i_saying | Прислів'я і мова | Прислів'я і книжні сполучники | 9 | S | proverbs,formal_linkers,spoken_grammar
+- Mi abuela decía: no es oro todo lo que reluce. | Бабуся казала: не все золото, що блищить.
+- Es que las paredes oyen, habla más bajo. | Річ у тім, що й стіни мають вуха, говори тихіше.
+- De todas formas, más vale tarde que nunca. | Все одно краще пізно, ніж ніколи.
+- Teniendo en cuenta tu edad, hablas muy bien. | З огляду на твій вік, ти говориш дуже добре.
+- No tengo nada nuevo con respecto al viaje. | Щодо подорожі в мене нічого нового.
+- No me digas que ya has terminado. | Невже ти вже закінчив?
+## ss4i_party | Свято і фото | Свята, фото, енергія вдома | 9 | S | celebrations,photography2,home_energy
+- Mis padres celebran sus bodas de oro en mayo. | Мої батьки святкують золоте весілля в травні.
+- Bailamos en la verbena toda la noche. | Ми танцювали на гулянні всю ніч.
+- Hice la foto con un trípode viejo. | Я зробив фото зі старим штативом.
+- De noche hace falta más tiempo de exposición. | Уночі потрібна довша витримка.
+- La nueva bomba de calor no hace ruido. | Новий тепловий насос не шумить.
+- El contador de la luz corre como un loco. | Електролічильник крутиться як шалений.
+## sd4i_bank | Іпотека | Кредит на квартиру | 9 | D | mortgage,road_rules,disasters2
+P ¿Prefiere un tipo fijo o variable? | Хочете фіксовану чи змінну ставку?
+- El fijo. No me gustan las sorpresas. | Фіксовану. Не люблю сюрпризів.
+P ¿Tiene dinero para la entrada del piso? | Маєте гроші на перший внесок?
+- Sí, he ahorrado durante ocho años. | Так, я збирав вісім років.
+P Muy bien. La cuota mensual sería de seiscientos euros. | Дуже добре. Щомісячний платіж був би шістсот євро.
+- ¿Y puedo amortizar antes? | А можна погасити раніше?
+P Sí, sin coste. ¿El piso está cerca del río? | Так, безкоштовно. Квартира біля річки?
+- Sí, pero nunca ha habido una crecida. | Так, але паводків ніколи не було.
+## sd4i_login | Не можу увійти | Вхід, пошта, прапорці | 9 | D | it_login,it_mail,docs_flags
+- Tengo la cuenta bloqueada desde ayer. | Мій акаунт заблоковано з учора.
+P ¿Has olvidado la contraseña? | Ти забув пароль?
+- No, hubo un intento de acceso desde otro país. | Ні, була спроба входу з іншої країни.
+P Entonces tienes que restablecerla. | Тоді треба його скинути.
+- No me llega el correo. | Мені не приходить лист.
+P Mira si tienes activado el reenvío. | Глянь, чи не ввімкнена переадресація.
+- Es verdad, iba a otra dirección. | Справді, він ішов на іншу адресу.
+P Pon también la huella dactilar. Es más seguro. | Постав ще й відбиток пальця. Так безпечніше.
+## ss4j_never | Ніколи раніше | Сильне заперечення і дієти | 10 | S | negative_inversion,diets,cooking_skills
+- En ningún caso voy a dejar el pan. | У жодному разі я не відмовлюся від хліба.
+- No comería carne cruda por nada del mundo. | Я б нізащо не їв сирого м'яса.
+- Ni siquiera sé cocer un huevo. | Я навіть яйця зварити не вмію.
+- Mi hermano hace ayuno intermitente desde enero. | Мій брат із січня практикує інтервальне голодування.
+- Primero hay que dorar el ajo a fuego lento. | Спершу треба підрум'янити часник на малому вогні.
+- Las verduras al vapor son bajas en grasa. | В овочах на пару мало жиру.
+## ss4j_start | Стартап | Стартапи і пошук роботи | 10 | S | startups,recruitment,gap_year
+- Después de un año sabático quiero trabajar. | Після року перерви я хочу працювати.
+- Escribí una carta de presentación muy corta. | Я написав дуже короткий супровідний лист.
+- Me contrató una empresa emergente de Málaga. | Мене взяв на роботу стартап із Малаги.
+- El fundador era más joven que yo. | Засновник був молодший за мене.
+- Todavía buscan un inversor para crecer. | Вони досі шукають інвестора, щоб рости.
+- Emprender es más difícil de lo que parece. | Почати свою справу важче, ніж здається.
+## sd4j_water | Прорвало трубу | Аварія вдома | 10 | D | home_emergency,legal_papers,airport_rules
+- ¡Socorro! Tengo una tubería rota en la cocina. | Рятуйте! У мене в кухні прорвало трубу.
+P Tranquilo. ¿Ha cerrado la llave de paso? | Спокійно. Ви перекрили воду?
+- No sé dónde está. | Я не знаю, де вентиль.
+P Casi siempre está debajo del fregadero. | Майже завжди він під мийкою.
+- ¡Ya la veo! Cerrada. ¿Cuándo pueden venir? | Бачу! Перекрив. Коли зможете приїхати?
+P En media hora. ¿Hay agua cerca del cuadro eléctrico? | За пів години. Біля електрощитка є вода?
+- No, solo en el suelo. | Ні, тільки на підлозі.
+P Perfecto. Haga fotos para el seguro. | Чудово. Зробіть фото для страхової.
+## sd4j_fake | Це дипфейк? | Дипфейки і відкритий код | 10 | D | ai_media,ai_safety,it_opensource
+P Mira, el alcalde canta en este vídeo. | Дивись, мер співає в цьому відео.
+- Me parece un vídeo manipulado. | Мені здається, відео підроблене.
+P ¿Cómo lo sabes? Su voz es igual. | Звідки ти знаєш? Голос такий самий.
+- Puede ser una voz clonada. Mira los labios. | Голос може бути клонований. Дивись на губи.
+P Tienes razón. ¿Hay algún programa para comprobarlo? | Твоя правда. Є програма, щоб це перевірити?
+- Sí, uno de código abierto. | Так, є одна з відкритим кодом.
+P ¿Y es fiable? | І вона надійна?
+- Bastante, pero no hace milagros. | Доволі, але чудес не творить.
+## ss4k_guess | Мабуть, так було | Здогадки про минуле і мови | 11 | S | deduction,languages,accents
+- Por su entonación, debe de ser andaluza. | Судячи з інтонації, вона, мабуть, андалуска.
+- No contesta: estará en clase de idiomas. | Не відповідає: мабуть, на мовному занятті.
+- Debió de crecer en una familia bilingüe. | Він, мабуть, виріс у двомовній родині.
+- Mi primera lengua es el ucraniano. | Моя рідна мова — українська.
+- No pudo ser un nativo, hablaba demasiado claro. | Це не міг бути носій мови, він говорив надто чітко.
+- El español de España me suena más familiar. | Іспанська Іспанії звучить для мене звичніше.
+## ss4k_eco | Екологічні подорожі | Подорожі і природа | 11 | S | green_travel,conservation,wellness
+- El viaje en tren reduce la huella de carbono. | Подорож потягом зменшує вуглецевий слід.
+- Hicimos una escapada a una reserva natural. | Ми з'їздили в заповідник.
+- Vimos un lince, que estaba en peligro de extinción. | Ми бачили рись, яка була під загрозою зникнення.
+- Después nos dimos un baño en el balneario. | Потім ми купалися на термальному курорті.
+- El masaje me quitó el dolor de espalda. | Масаж зняв мені біль у спині.
+- Volvimos a casa en el tren nocturno. | Додому ми поверталися нічним потягом.
+## sd4k_mould | Пліснява в квартирі | Оренда і вологість | 11 | D | damp,tenancy,complaints2
+- Hay una mancha de moho en el dormitorio. | У спальні пляма плісняви.
+P ¿Ventila la casa todos los días? | Ви щодня провітрюєте?
+- Sí, cada mañana. El problema es la pared. | Так, щоранку. Проблема у стіні.
+P Quizá sea la condensación. | Можливо, це конденсат.
+- No, la humedad viene de fuera. Hay que aislar. | Ні, волога йде ззовні. Треба утеплити.
+P Eso es caro. ¿Puede esperar al verano? | Це дорого. Зможете почекати до літа?
+- Lo siento, le voy a poner un plazo de un mes. | Вибачте, я даю вам строк — один місяць.
+P De acuerdo, mañana mando a un técnico. | Гаразд, завтра пришлю майстра.
+## sd4k_memory | Програма їсть пам'ять | Пам'ять програми і налаштування моделі | 11 | D | it_memory,ai_params,it_ui
+P La aplicación se cierra después de una hora. | Застосунок закривається через годину.
+- Parece una fuga de memoria. | Схоже на витік пам'яті.
+P ¿Cómo la encuentro? | Як його знайти?
+- Mira qué objetos no se borran nunca. | Подивися, які об'єкти ніколи не видаляються.
+P Son las ventanas emergentes. | Це спливні вікна.
+- Claro, alguien olvidó liberar la memoria. | Звісно, хтось забув звільнити пам'ять.
+P ¿Y por qué el modelo contesta tan despacio? | А чому модель так повільно відповідає?
+- Pon un límite de longitud y verás. | Постав обмеження довжини, і побачиш.
+## ss4l_rights | Свободи і весілля | Громадянські свободи і весілля | 12 | S | civil_liberties,wedding_plan,purpose
+- La libertad de expresión tiene límites. | Свобода слова має межі.
+- Nadie puede impedir una reunión pacífica. | Ніхто не може завадити мирним зборам.
+- Mis primos prefieren una boda civil. | Мої двоюрідні брат із сестрою воліють цивільну церемонію.
+- Hice una lista de invitados para no olvidar a nadie. | Я склав список гостей, щоб нікого не забути.
+- El padrino perdió las alianzas en el taxi. | Дружба загубив обручки в таксі.
+- Lleva un paraguas por si acaso. | Візьми парасольку про всяк випадок.
+## ss4l_baby | Малюк | Вагітність і догляд за немовлям | 12 | S | pregnancy,baby_care,city_transport
+- Mi hermana dio a luz anoche. | Моя сестра вчора ввечері народила.
+- El parto fue rápido y sin problemas. | Пологи були швидкі й без проблем.
+- La matrona fue muy cariñosa. | Акушерка була дуже ласкава.
+- He aprendido a cambiar un pañal en un minuto. | Я навчився міняти підгузок за хвилину.
+- No es fácil subir el cochecito al autobús. | Непросто підняти візок в автобус.
+- El bebé solo se duerme con el chupete. | Малюк засинає тільки з пустушкою.
+## sd4l_space | Космос | Астрономія і космос | 12 | D | astronomy,space_exploration,team_events
+P ¿Vienes esta noche a mirar las estrellas? | Прийдеш сьогодні ввечері дивитися на зорі?
+- ¡Claro! ¿Tienes un telescopio? | Звісно! У тебе є телескоп?
+P Sí, me lo regalaron mis compañeros en la cena de Navidad. | Так, колеги подарували на різдвяній вечері.
+- ¿Se puede ver la estación espacial? | Можна побачити космічну станцію?
+P Sí, pasa sobre las diez. Parece una estrella rápida. | Так, вона пролітає близько десятої. Схожа на швидку зірку.
+- ¿Y qué constelación es aquella? | А що то за сузір'я?
+P La Osa Mayor. Es la más fácil. | Велика Ведмедиця. Вона найлегша.
+- Me encantaría vivir una semana en ingravidez. | Я б залюбки пожив тиждень у невагомості.
+## sd4l_sprint | Ретроспектива | Гнучка робота і приватність даних | 12 | D | agile,it_privacy,it_charts
+P Empezamos la retrospectiva. ¿Qué ha ido bien? | Починаємо ретроспективу. Що пішло добре?
+- La demostración gustó mucho al cliente. | Показ результатів дуже сподобався клієнтові.
+P ¿Y qué ha ido mal? | А що пішло погано?
+- La reunión diaria dura demasiado. | Щоденна зустріч триває задовго.
+P Mira el gráfico de barras: media hora de media. | Глянь на діаграму: в середньому пів години.
+- Además, faltaba anonimizar los datos. | До того ж ми не знеособили дані.
+P Eso va a la lista de prioridades. | Це йде у список пріоритетів.
+- Perfecto. Lo hago en el próximo ciclo. | Чудово. Зроблю в наступному циклі.
+## ss4m_market | Біржа і криптовалюти | Біржа і торгівля | 13 | S | markets,crypto,world_trade
+- La cotización cayó en una sola mañana. | Курс упав за один ранок.
+- Mi cuñado perdió mucho con las criptomonedas. | Мій зять багато втратив на криптовалютах.
+- Para mí es pura especulación. | Для мене це чиста спекуляція.
+- El acuerdo comercial ayuda a la exportación. | Торговельна угода допомагає експорту.
+- El arancel encarece la fruta. | Мито робить фрукти дорожчими.
+- Por más que lo leo, no lo entiendo. | Хоч скільки я це читаю, не розумію.
+## ss4m_life | Важливі події | Важливі події і втрата | 13 | S | milestones,grief,life_phrases
+- En mi graduación lloró hasta mi padre. | На моєму випускному плакав навіть тато.
+- Se independizó con su primer empleo. | Вона почала жити окремо з першою роботою.
+- Al funeral vinieron todos los vecinos. | На похорон прийшли всі сусіди.
+- Cada uno vive el duelo a su manera. | Кожен переживає втрату по-своєму.
+- Echo en falta las bromas de mi abuelo. | Мені бракує дідусевих жартів.
+- Solo se vive una vez, así que baila. | Живемо лише раз, тож танцюй.
+## sd4m_thesis | Курсова робота | Академічне письмо і сон | 13 | D | academic,writing_tools,sleep2
+P Tienes mala cara. ¿Has dormido? | Кепський маєш вигляд. Ти спав?
+- Pasé la noche en vela con el trabajo de curso. | Я всю ніч просидів над курсовою.
+P ¿Cuánto te falta? | Скільки тобі лишилося?
+- La conclusión y el corrector ortográfico. | Висновки й перевірка правопису.
+P ¿Has citado todas las fuentes? | Ти зазначив усі джерела?
+- Sí, no quiero problemas de plagio. | Так, не хочу проблем із плагіатом.
+P Entonces échate una cabezada. | Тоді подрімай трохи.
+- Buena idea. Despiértame en una hora. | Гарна думка. Розбуди мене за годину.
+## sd4m_cost | Скільки коштує ШІ | Швидкість і ціна ШІ | 13 | D | ai_costs,ai_memory,docs_sla
+P La factura del modelo se ha doblado. | Рахунок за модель подвоївся.
+- ¿Tenemos algún límite de gasto? | У нас є ліміт витрат?
+P No, y además guarda todo el historial. | Ні, і до того ж він зберігає всю історію.
+- Eso cuesta mucho. Usemos la memoria a corto plazo. | Це дорого. Берімо короткочасну пам'ять.
+P También podemos procesar en bloque por la noche. | Ще можна обробляти пакетами вночі.
+- Sí, el tiempo de reacción no es tan importante. | Так, час реакції не такий важливий.
+P ¿Lo permite el acuerdo de servicio? | Це дозволяє угода про сервіс?
+- Lo he leído dos veces, y sí. | Я прочитав її двічі, дозволяє.
+## ss4n_talk | Виступ | Публічні виступи і прийоми промовця | 14 | S | public_speaking,speech_tricks,contrast_linkers
+- Antes de hablar respiro tres veces. | Перед виступом я тричі вдихаю.
+- El ensayo general fue un desastre. | Генеральна репетиція була катастрофою.
+- La charla, en cambio, salió muy bien. | А от доповідь пройшла дуже добре.
+- Empecé con una anécdota de mi pueblo. | Я почав із кумедної історії про своє село.
+- Un silencio largo despierta a la gente. | Довга мовчанка будить людей.
+- Por un momento me quedé en blanco. | На мить я все забув.
+## ss4n_green | Енергетичний перехід | Енергія і відходи | 14 | S | energy_transition,waste,green_policy
+- Desde mi casa se ve un parque eólico. | З мого дому видно вітропарк.
+- La transición energética cuesta dinero. | Енергетичний перехід коштує грошей.
+- Hay una subvención para placas solares. | Є субсидія на сонячні панелі.
+- El vidrio va al contenedor verde. | Скло — у зелений контейнер.
+- Llevé el horno viejo al punto limpio. | Я відвіз стару піч у пункт прийому.
+- El objetivo es llegar a cero emisiones. | Мета — дійти до нульових викидів.
+## sd4n_balance | Робота і життя | Баланс роботи й життя | 14 | D | work_life,friendship_idioms,work_idioms2
+P Te noto cansada. ¿Todo bien? | Бачу, ти втомлена. Усе гаразд?
+- No consigo conciliar el trabajo y los niños. | Мені не вдається поєднувати роботу й дітей.
+P ¿Has pensado en una reducción de jornada? | Ти думала про скорочений робочий день?
+- Sí, pero es un tema delicado con mi jefa. | Так, але це делікатна тема з начальницею.
+P Alguien tiene que dar el primer paso. | Хтось має зробити перший крок.
+- Tienes razón. Hablaré con ella mañana. | Маєш рацію. Завтра поговорю з нею.
+P Y el sábado cuido yo a tus hijos. | А в суботу з твоїми дітьми посиджу я.
+- Eres una amiga de verdad. | Ти справжня подруга.
+## sd4n_attack | Програма-вимагач | Кіберзагрози і захист | 14 | D | cyber_threats,it_security2,it_mobile2
+P No puedo abrir ningún archivo. | Я не можу відкрити жодного файлу.
+- ¿Te piden dinero en la pantalla? | На екрані просять гроші?
+P Sí, quieren mil euros. | Так, хочуть тисячу євро.
+- Es un secuestro de datos. No pagues. | Це викрадення даних. Не плати.
+P ¿Y qué hago ahora? | І що мені зараз робити?
+- Apaga el ordenador y activa el modo avión del móvil. | Вимкни комп'ютер і ввімкни на телефоні режим польоту.
+P Tengo una copia de seguridad de ayer. | У мене є вчорашня резервна копія.
+- ¡Menos mal! Entonces no has perdido nada. | Слава Богу! Тоді ти нічого не втратив.
+## ss4o_mood | Настрій | Ідіоми про настрій і цілі | 15 | S | mood_idioms,life_goals,inner_critic
+- Hoy me he levantado con el pie izquierdo. | Сьогодні я встав не з тієї ноги.
+- Ayer, en cambio, lo pasé en grande. | А вчора я чудово провів час.
+- Mi hija está muerta de miedo por el examen. | Донька до смерті боїться іспиту.
+- Me cuesta perdonarme los errores. | Мені важко пробачати собі помилки.
+- Con fuerza de voluntad cumplirás tu sueño. | Маючи силу волі, ти здійсниш свою мрію.
+- El sentido de la vida no está en un libro. | Сенс життя не знайдеш у книжці.
+## ss4o_budget | Сімейний бюджет | Бюджет і борги | 15 | S | household_money,debt,divorce
+- Pagamos todos los gastos a medias. | Усі витрати ми ділимо навпіл.
+- El alquiler es nuestro mayor gasto fijo. | Оренда — наша найбільша постійна витрата.
+- Este mes toca apretarse el cinturón. | Цього місяця доведеться затягнути паски.
+- La nevera la pagamos en tres plazos. | За холодильник ми заплатили трьома частинами.
+- Desde junio estamos libres de deudas. | Із червня ми не маємо боргів.
+- Mis tíos se separaron en buenos términos. | Мої дядько з тіткою розійшлися по-доброму.
+## sd4o_parcel | Де посилка? | Доставка і знижки | 15 | D | delivery,online_shopping2,communication
+- Hola. Mi paquete tenía que llegar el lunes. | Вітаю. Моя посилка мала прийти в понеділок.
+P A ver. Está en el centro de reparto. | Подивімося. Вона в сортувальному центрі.
+- ¿Otra vez? Me dijeron lo mismo ayer. | Знову? Учора мені казали те саме.
+P El transportista no encontró a nadie en casa. | Водій нікого не застав удома.
+- Sin rodeos: ¿cuándo llega? | Без манівців: коли вона буде?
+P Mañana. Puede elegir la hora de entrega. | Завтра. Можете вибрати час доставки.
+- Entre las cinco y las seis. | Між п'ятою і шостою.
+P Hecho. Y le mandamos un cupón de descuento. | Готово. І надсилаємо вам купон на знижку.
+## sd4o_gym | Травма в спортзалі | Спортзал і травми | 15 | D | gym2,sports_injury,it_deploy2
+P ¿Por qué caminas así? | Чому ти так ходиш?
+- Tengo agujetas. Ayer hice cien sentadillas. | У мене крепатура. Учора я зробив сто присідань.
+P ¡Qué exagerado! ¿Con el entrenador personal? | Ну ти й даєш! З персональним тренером?
+- No, solo. Y sin calentamiento previo. | Ні, сам. І без розминки.
+P Así acabarás con un tirón muscular. | Так ти дограєшся до розтягнення.
+- Ya lo sé. Mañana solo la cinta de correr. | Знаю. Завтра тільки бігова доріжка.
+P Mañana no, tenemos que publicar la versión nueva. | Завтра ні, нам треба випустити нову версію.
+- Es verdad. Entonces, el viernes. | Справді. Тоді у п'ятницю.
+## ss4p_press | Вибори | Вибори і парламент | 16 | S | elections,parliament,press
+- La campaña electoral empieza el viernes. | Виборча кампанія починається в п'ятницю.
+- Metí la papeleta en la urna a las nueve. | Я кинув бюлетень в урну о дев'ятій.
+- El recuento de votos duró toda la noche. | Підрахунок голосів тривав цілу ніч.
+- Ningún partido tiene mayoría absoluta. | Жодна партія не має абсолютної більшості.
+- El Congreso rechazó la enmienda. | Конгрес відхилив поправку.
+- Salió en la primera plana de todos los diarios. | Це було на першій шпальті всіх газет.
+## ss4p_art | Мистецтво | Театр, живопис і аукціони | 16 | S | performing_arts,visual_art,auctions
+- La puesta en escena me dejó sin palabras. | Постановка лишила мене без слів.
+- Entre bastidores todos estaban nerviosos. | За лаштунками всі нервували.
+- Pinta acuarelas los domingos por la tarde. | Щонеділі пополудні вона малює акварелі.
+- Vendieron su autorretrato en una subasta. | Його автопортрет продали на аукціоні.
+- La última puja sorprendió a todo el mundo. | Остання ставка всіх здивувала.
+- Me gusta más una naturaleza muerta que un retrato. | Натюрморт мені подобається більше, ніж портрет.
+## sd4p_job | Новий договір | Види зайнятості | 16 | D | work_contracts,diplomacy,archaeology
+P ¡Enhorabuena! ¿Te han dado el contrato indefinido? | Вітаю! Тобі дали безстроковий договір?
+- Sí, por fin. Se acabaron los contratos temporales. | Так, нарешті. Кінець тимчасовим договорам.
+P ¿Y dónde vas a trabajar? | І де ти працюватимеш?
+- En una excavación cerca de Mérida. | На розкопках біля Мериди.
+P ¡Qué suerte! ¿Cuántos días de vacaciones tienes? | Як пощастило! Скільки в тебе днів відпустки?
+- Veintidós, y pagan las horas extra. | Двадцять два, і оплачують понаднормові.
+P Si haces un hallazgo, avísame. | Якщо щось знайдеш, дай мені знати.
+- Serás el primero en saberlo. | Ти дізнаєшся першим.
+## sd4p_ux | Користувачі губляться | Зручність і аналітика | 16 | D | it_ux,it_analytics,ai_attacks
+P La tasa de abandono ha subido este mes. | Частка відтоку цього місяця зросла.
+- ¿En qué punto se va la gente? | На якому етапі йдуть люди?
+P En el registro. El menú no es intuitivo. | На реєстрації. Меню неінтуїтивне.
+- Hagamos una entrevista con usuarios. | Проведімо інтерв'ю з користувачами.
+P Ya hablé con cinco. Todos dicen lo mismo. | Я вже говорив із п'ятьма. Усі кажуть те саме.
+- Entonces quitemos dos pasos. | Тоді приберімо два кроки.
+P ¿Y los filtros contra las entradas maliciosas? | А фільтри проти шкідливих запитів?
+- Esos se quedan, son necesarios. | Вони лишаються, вони потрібні.
+## ss4q_road | Подорож автом | Подорож автом і велоспорт | 17 | S | road_trip2,cycling,binomials
+- Tomamos la carretera secundaria para ver el mar. | Ми поїхали другорядною дорогою, щоб побачити море.
+- Mi copiloto se durmió en cinco minutos. | Мій пасажир заснув за п'ять хвилин.
+- El maletero lleno no se podía cerrar. | Повний багажник не зачинявся.
+- Prefiero la bici de montaña al coche. | Гірський велосипед мені миліший за авто.
+- De noche ponte el chaleco reflectante. | Уночі одягай світловідбивний жилет.
+- Tarde o temprano llegaremos a la costa. | Рано чи пізно ми дістанемося узбережжя.
+## ss4q_doctor | Обстеження | Медичні обстеження і дрескод | 17 | S | medical_tests,dress_codes,fashion_industry
+- Para el análisis de sangre hay que ir en ayunas. | На аналіз крові треба йти натще.
+- La resonancia magnética hace mucho ruido. | Апарат МРТ дуже шумить.
+- El resultado del análisis llegó el martes. | Результат аналізу прийшов у вівторок.
+- Al teatro no hace falta ir de etiqueta. | У театр не треба йти в урочистому вбранні.
+- Mi abuelo siempre va de punta en blanco. | Мій дідусь завжди вдягнений з голочки.
+- Ese esmoquin está pasado de moda. | Той смокінг старомодний.
+## sd4q_breakdown | Поломка на трасі | Проблеми з авто | 17 | D | car_trouble,sales_events,virtual_reality
+P Asistencia en carretera, dígame. | Допомога на дорозі, слухаю.
+- Me he quedado tirado cerca de Burgos. | Я застряг посеред дороги біля Бургоса.
+P ¿Es un pinchazo? | Пробите колесо?
+- No, creo que es la batería descargada. | Ні, здається, сів акумулятор.
+P ¿Lleva pinzas de la batería? | Маєте дроти для прикурювання?
+- No, solo una rueda de repuesto. | Ні, тільки запасне колесо.
+P Mando un mecánico. Llega en cuarenta minutos. | Посилаю механіка. Буде за сорок хвилин.
+- Gracias. Espero fuera, detrás de la valla. | Дякую. Чекатиму надворі, за огорожею.
+## sd4q_local | ШІ на телефоні | ШІ на пристрої і залізо | 17 | D | ai_edge,it_gpu,docs_help
+P ¿Este traductor funciona sin internet? | Цей перекладач працює без інтернету?
+- Sí, el modelo está en el propio dispositivo. | Так, модель на самому пристрої.
+P ¿Y no gasta mucha batería? | А батарею не дуже їсть?
+- No, es un modelo compacto. | Ні, це компактна модель.
+P ¿En el ordenador va más rápido? | На комп'ютері швидше?
+- Claro, allí tienes una tarjeta gráfica. | Звісно, там є відеокарта.
+P ¿Cómo lo instalo? | Як його встановити?
+- En el centro de ayuda lo explican paso por paso. | У довідковому центрі пояснюють крок за кроком.
+## ss4r_money | Гроші | Ідіоми про гроші і причина | 18 | S | money_idioms,money_people,cause_linkers
+- Llegamos justos a fin de mes. | Ми ледве зводимо кінці з кінцями.
+- Mi tío nada en la abundancia, pero es tacaño. | Дядько купається в грошах, але скнара.
+- Compré esta mesa por cuatro duros. | Я купив цей стіл за копійки.
+- Puesto que no tengo efectivo, pago con tarjeta. | Оскільки в мене немає готівки, плачу карткою.
+- Dado que somos ahorradores, viajamos cada año. | Оскільки ми ощадливі, то щороку подорожуємо.
+- El que algo quiere, algo le cuesta. | Без труда нема плода.
+## ss4r_home | Розумний дім | Опалення і розумний дім | 18 | S | heating,smart_home,gardening2
+- El detector de movimiento asusta al gato. | Датчик руху лякає кота.
+- Apago las luces a distancia desde la oficina. | Я вимикаю світло дистанційно з офісу.
+- En invierno encendemos la estufa de leña. | Узимку ми топимо дров'яну піч.
+- El recibo del gas ha bajado un poco. | Рахунок за газ трохи зменшився.
+- Hay que trasplantar las rosas en otoño. | Троянди треба пересаджувати восени.
+- La plaga no llegó a mis tomates. | Шкідники не дісталися моїх помідорів.
+## sd4r_allotment | Город за містом | Город і алергія | 18 | D | allotment,allergies2,neighbourhood
+P ¿Me ayudas el domingo en el huerto urbano? | Допоможеш мені в неділю на городі?
+- Sí, pero tengo fiebre del heno. | Так, але в мене сінна гарячка.
+P Ya no hay mucho polen. ¿Traes la carretilla? | Пилку вже небагато. Привезеш тачку?
+- Está en la caseta del vecino. | Вона в будці сусіда.
+P Entonces pintamos la valla y regamos. | Тоді фарбуємо паркан і поливаємо.
+- ¿Y ese espantapájaros con mi sombrero? | А що то за опудало в моєму капелюсі?
+P Es nuevo. ¿No te gusta? | Воно нове. Тобі не подобається?
+- Le queda mejor que a mí. | Йому пасує більше, ніж мені.
+## sd4r_eval | Оцінка моделі | Оцінювання моделей | 18 | D | ai_eval2,ai_internals,online_learning
+P Nuestro modelo es segundo en la tabla de clasificación. | Наша модель друга в таблиці лідерів.
+- ¡Genial! ¿Y el margen de error? | Чудово! А похибка?
+P Medio punto. Puede ser casualidad. | Пів бала. Може бути випадковість.
+- ¿Has mirado si hay contaminación de datos? | Ти дивився, чи немає забруднення даних?
+P Sí, todo está limpio. | Так, усе чисто.
+- Hagamos también otra prueba ciega. | Зробімо ще й сліпий тест.
+P Buena idea. ¿Dónde aprendiste todo esto? | Гарна ідея. Де ти всього цього навчився?
+- En un curso a distancia, a mi ritmo. | На дистанційному курсі, у своєму темпі.

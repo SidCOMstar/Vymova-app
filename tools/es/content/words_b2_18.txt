@@ -1,0 +1,145 @@
+# B2 частина 18.
+
+## idioms16 | Ідіоми 16 | B2 | 18
+poner el dedo en la llaga | - | влучити у болюче місце | Acabas de poner el dedo en la llaga. | Ти щойно влучив у болюче місце. | ll
+cruzársele los cables | - | поїхав дах, перемкнуло | Se le cruzaron los cables y gritó. | Його перемкнуло, і він закричав. | ~Дослівно: схрестилися дроти.
+la rutina de siempre | - | звична рутина | Vuelvo a la rutina de siempre. | Я повертаюся до звичної рутини. | r_ini
+sudar la gota gorda | - | добряче попотіти | Me hizo sudar la gota gorda. | Він змусив мене добряче попотіти. | ~Дослівно: потіти товстою краплею.
+darle la vuelta a la tortilla | - | повернути справу на свою користь | El equipo quiere darle la vuelta a la tortilla. | Команда хоче переламати гру. | ~Дослівно: перевернути омлет.
+estar entre la espada y la pared | - | бути між молотом і ковадлом | No me gusta estar entre la espada y la pared. | Не люблю бути між молотом і ковадлом. | ~Дослівно: між шпагою і стіною.
+meterse en camisa de once varas | - | лізти не у свою справу | No quiero meterme en camisa de once varas. | Не хочу лізти не у свою справу. | ~Дослівно: влізти в сорочку завдовжки в одинадцять ліктів.
+
+## money_idioms | Гроші в ідіомах | B2 | 18
+nadar en la abundancia | - | купатися в грошах | Parece nadar en la abundancia. | Він, здається, купається в грошах. | c_th
+llegar justo a fin de mes | - | ледве зводити кінці з кінцями | Es duro llegar justo a fin de mes. | Важко ледве зводити кінці з кінцями. | j
+dinero contante y sonante | - | готівка, живі гроші | Quiere dinero contante y sonante. | Він хоче живих грошей. | y
+estar forrado | +estar forrada | бути при грошах | Con ese coche, debe de estar forrado. | З таким авто він, мабуть, при грошах. | rr
+por cuatro duros | - | за копійки | Compró la casa por cuatro duros. | Він купив будинок за копійки. | ~duro — стара монета в п'ять песет.
+ser una ganga | - | бути вигідною покупкою | A ese precio parece ser una ganga. | За такої ціни це, здається, вигідна покупка. | g
+el que algo quiere algo le cuesta | - | без труда нема плода | Ya sabes, el que algo quiere algo le cuesta. | Сам знаєш: без труда нема плода. | ue
+
+## money_people | Люди і гроші | B2 | 18
+ahorrador | +ahorradora | ощадливий | Mi marido es muy ahorrador. | Мій чоловік дуже ощадливий. | h_mid
+el derrochador | - | марнотрат | De joven era un derrochador. | Замолоду він був марнотратом. | rr
+adinerado | +adinerada | заможний | Viene de una familia adinerada. | Вона із заможної родини. | -
+de pocos recursos | - | небагатий, малозабезпечений | Ayudan a familias de pocos recursos. | Допомагають малозабезпеченим родинам. | r_ini
+el tacaño | - | скнара | No seas tacaño, invítame a un café. | Не будь скнарою, пригости мене кавою. | enye
+la tarjeta de débito | - | дебетова картка | Pago todo con tarjeta de débito. | Я за все плачу дебетовою карткою. | acc
+presumir de dinero | - | хизуватися грошима | Es feo presumir de dinero. | Хизуватися грошима негарно. | s
+
+## cause_linkers | Причина й наслідок | B2 | 18
+puesto que | - | оскільки | Puesto que llueve, me quedo. | Оскільки йде дощ, я лишаюся. | ue
+a raíz de | - | внаслідок | A raíz del accidente, vendió la moto. | Після аварії він продав мотоцикл. | acc
+a causa de | - | через (причину) | Cerraron a causa de la nieve. | Закрили через сніг. | au
+dado que | - | з огляду на те, що | Dado que es tarde, terminamos aquí. | Оскільки вже пізно, на цьому закінчимо. | -
+por lo que | - | тому, через що | Perdí el tren, por lo que llegué tarde. | Я спізнився на потяг, тому прийшов пізно. | -
+provocar | - | спричиняти | El tabaco puede provocar cáncer. | Тютюн може спричиняти рак. | v
+a menos que | - | хіба що, якщо тільки не | Iré, a menos que llueva. | Я піду, хіба що дощитиме. | subj
+
+## heating | Опалення | B2 | 18
+el recibo del gas | - | рахунок за газ | Ha llegado el recibo del gas. | Прийшов рахунок за газ. | c_th
+purgar los radiadores | - | випустити повітря з батарей | Hay que purgar los radiadores. | Треба випустити повітря з батарей. | g
+la caldera | - | котел | Hay que revisar la caldera. | Треба перевірити котел. | -
+la calefacción por suelo | - | тепла підлога | La calefacción por suelo es cómoda. | Тепла підлога — це зручно. | cc
+la estufa de leña | - | дров'яна піч | En el pueblo tenemos una estufa de leña. | У селі в нас дров'яна піч. | enye
+la calefacción central | - | центральне опалення | El edificio tiene calefacción central. | У будинку центральне опалення. | stress_l
+entrar en calor | - | зігрітися | Salta un poco para entrar en calor. | Пострибай трохи, щоб зігрітися. | stress_l
+
+## smart_home | Розумний дім | B2 | 18
+la bombilla regulable | - | лампочка з регулюванням яскравості | La bombilla regulable crea ambiente. | Лампочка з регулюванням створює настрій. | ll
+la domótica | - | технології розумного дому | La domótica ahorra energía. | Розумний дім заощаджує енергію. | acc
+programar la calefacción | - | запрограмувати опалення | Puedo programar la calefacción desde el trabajo. | Я можу запрограмувати опалення з роботи. | cc
+la persiana automática | - | автоматична ролета | La persiana automática baja a las diez. | Автоматична ролета опускається о десятій. | au
+el detector de movimiento | - | датчик руху | El detector de movimiento enciende la luz. | Датчик руху вмикає світло. | ie
+la cerradura electrónica | - | електронний замок | La cerradura electrónica pide un código. | Електронний замок просить код. | acc
+a distancia | - | дистанційно | Apago la calefacción a distancia. | Я вимикаю опалення дистанційно. | c_th
+
+## gardening2 | Садівництво | B2 | 18
+abonar la tierra | - | удобрювати землю | En otoño hay que abonar la tierra. | Восени треба удобрити землю. | ie
+el macizo de flores | - | клумба | Planté un macizo de flores. | Я посадив клумбу. | z
+el compost | - | компост | Echa las cáscaras al compost. | Кинь лушпиння в компост. | c_k
+las tijeras de podar | - | секатор | Déjame las tijeras de podar. | Дай мені секатор. | j
+trasplantar | - | пересаджувати | Es hora de trasplantar el olivo. | Час пересадити оливу. | -
+el semillero | - | розсадник, лоток для розсади | Riega el semillero cada día. | Щодня поливай розсаду. | ll
+la plaga | - | навала шкідників | La plaga acabó con las rosas. | Шкідники знищили троянди. | g
+
+## allotment | Ділянка й город | B2 | 18
+el huerto urbano | - | міський город | Tenemos un huerto urbano en el barrio. | У нас у районі є міський город. | h
+la caseta | - | садова будка | Guardo las palas en la caseta. | Лопати я тримаю в будці. | s
+la valla | - | паркан | Pintamos la valla de verde. | Ми пофарбували паркан у зелений. | ll
+la carretilla | - | тачка | Trae la carretilla con la tierra. | Привези тачку із землею. | ll
+el espantapájaros | m | опудало | El espantapájaros lleva mi sombrero. | Опудало в моєму капелюсі. | ~Дослівно: той, хто лякає птахів.
+la parcela | - | ділянка землі | La parcela mide cien metros. | Ділянка має сто метрів. | c_th
+la manguera | - | садовий шланг | Riego con la manguera. | Я поливаю зі шланга. | gu
+
+## allergies2 | Алергії | B2 | 18
+la fiebre del heno | - | сінна гарячка | En mayo tengo fiebre del heno. | У травні в мене сінна гарячка. | ie
+la época de polen | - | сезон пилку | La época de polen empieza pronto. | Сезон пилку починається рано. | acc
+el ácaro del polvo | - | пиловий кліщ | Es alérgica al ácaro del polvo. | У неї алергія на пилових кліщів. | acc
+el sarpullido | - | висипка | Me ha salido un sarpullido en el brazo. | У мене на руці з'явилася висипка. | ll
+estornudar sin parar | - | безперестанку чхати | Me hace estornudar sin parar. | Від цього я безперестанку чхаю. | -
+el picor de ojos | - | свербіж очей | No soporto el picor de ojos. | Не можу терпіти свербежу в очах. | j
+la nariz tapada | - | закладений ніс | Duermo mal con la nariz tapada. | Я погано сплю із закладеним носом. | z
+
+## idioms17 | Ідіоми 17 | B2 | 18
+coger el toro por los cuernos | - | взяти бика за роги | Hay que coger el toro por los cuernos. | Треба взяти бика за роги. | coger
+ser harina de otro costal | - | бути зовсім іншою справою | Eso ya parece ser harina de otro costal. | Це вже зовсім інша справа. | ~Дослівно: борошно з іншого мішка.
+aguantar el tipo | - | триматися гідно | Intentó aguantar el tipo. | Він намагався триматися гідно. | gua
+sacar en claro | - | з'ясувати, збагнути | No pude sacar nada en claro. | Я не зміг нічого з'ясувати. | -
+tomar cartas en el asunto | - | втрутитися у справу | La policía va a tomar cartas en el asunto. | Поліція втрутиться у справу. | s
+poner pegas | - | чіплятися, шукати вади | Siempre tiene que poner pegas. | Йому завжди треба до чогось причепитися. | g
+ni fu ni fa | - | ні те ні се | La película, ni fu ni fa. | Фільм — ні те ні се. | -
+
+## neighbourhood | Життя в будинку | B2 | 18
+el presidente de la comunidad | - | голова будинкового комітету | Este año soy el presidente de la comunidad. | Цього року я голова будинкового комітету. | ~В Іспанії мешканці будинку по черзі керують comunidad de vecinos.
+la junta de vecinos | - | збори мешканців будинку | La junta de vecinos acabó en pelea. | Збори мешканців закінчилися сваркою. | j
+el patio de luces | - | внутрішній дворик-колодязь | La cocina da al patio de luces. | Кухня виходить у внутрішній дворик. | ~Сюди в іспанських будинках виходять вікна кухонь, і тут сушать білизну.
+la zona ajardinada | - | озеленена територія | Los niños juegan en la zona ajardinada. | Діти граються на озелененій території. | j
+las normas de convivencia | - | правила співжиття | Lee las normas de convivencia. | Прочитай правила співжиття. | v
+la buena vecindad | - | добросусідство | Lo hago por buena vecindad. | Я роблю це по-сусідськи. | c_th
+el cartel de la entrada | - | оголошення біля входу | Lo pone en el cartel de la entrada. | Так написано в оголошенні біля входу. | c_k
+
+## online_learning | Онлайн-навчання | B2 | 18
+el curso a distancia | - | дистанційний курс | Hago un curso a distancia. | Я проходжу дистанційний курс. | c_th
+la plataforma educativa | - | освітня платформа | El tema está en la plataforma educativa. | Тема на освітній платформі. | v
+el aprendizaje mixto | - | змішане навчання | El aprendizaje mixto funciona bien. | Змішане навчання добре працює. | x
+la autoevaluación | - | самоперевірка | Haz la autoevaluación del tema. | Пройди самоперевірку з теми. | au
+la clase grabada | - | записане заняття | Veo la clase grabada por la noche. | Увечері я дивлюся записане заняття. | -
+el diploma del curso | - | диплом про закінчення курсу | Colgué el diploma del curso. | Я повісив диплом про закінчення курсу. | idioma
+a mi ritmo | - | у своєму темпі | Prefiero estudiar a mi ritmo. | Я волію вчитися у своєму темпі. | r_ini
+
+## it_ops2 | Чергування і звіти | B2 | 18
+estar de guardia | - | чергувати | Este fin de semana me toca estar de guardia. | Цими вихідними я чергую. | gua
+el relevo del turno | - | передача зміни | El relevo del turno es a las ocho. | Передача зміни о восьмій. | r_ini
+la causa raíz | - | першопричина | Aún buscamos la causa raíz. | Ми досі шукаємо першопричину. | acc
+el informe del incidente | - | звіт про інцидент | Escribe el informe del incidente. | Напиши звіт про інцидент. | c_th
+la página de estado | - | сторінка стану сервісу | Consulta la página de estado. | Глянь на сторінку стану. | acc
+la planificación de capacidad | - | планування потужностей | La planificación de capacidad es anual. | Планування потужностей щорічне. | c_th
+avisar al turno siguiente | - | попередити наступну зміну | Hay que avisar al turno siguiente. | Треба попередити наступну зміну. | gu
+
+## ai_eval2 | Оцінювання моделей 2 | B2 | 18
+el juez automático | - | автоматичний суддя | El juez automático dio un siete. | Автоматичний суддя поставив сім. | j
+la tabla de clasificación | - | таблиця лідерів | Es tercera en la tabla de clasificación. | Вона третя в таблиці лідерів. | cion
+la regresión | - | погіршення порівняно з попередньою версією | La prueba detectó una regresión. | Тест виявив погіршення. | s
+la clave de respuestas | - | ключ із правильними відповідями | Compáralo con la clave de respuestas. | Порівняй із ключем відповідей. | v
+la contaminación de datos | - | забруднення даних | Sospechan una contaminación de datos. | Підозрюють забруднення даних. | cion
+el margen de error | - | похибка | El margen de error es pequeño. | Похибка мала. | rr
+la prueba a ciegas | - | сліпий тест | La prueba a ciegas fue más justa. | Сліпий тест був справедливіший. | ie
+
+## ai_internals | Як влаштована модель | B2 | 18
+el mecanismo de atención | - | механізм уваги | Explica el mecanismo de atención. | Поясни механізм уваги. | cion
+la capa oculta | - | прихований шар | Cada capa oculta aprende algo. | Кожен прихований шар чогось навчається. | c_k
+la representación vectorial | - | векторне подання | La palabra tiene una representación vectorial. | Слово має векторне подання. | r_ini
+el procesamiento en paralelo | - | паралельна обробка | El procesamiento en paralelo es más rápido. | Паралельна обробка швидша. | c_th
+la probabilidad de la palabra | - | імовірність слова | Calcula la probabilidad de la palabra. | Він обчислює ймовірність слова. | d_fin
+la ventana de texto | - | вікно тексту (контекст) | La ventana de texto es enorme. | Вікно тексту величезне. | x
+la función de activación | - | функція активації | Elige otra función de activación. | Вибери іншу функцію активації. | cion
+
+## docs_governance | Порядок з документами | B2 | 18
+el responsable del documento | - | відповідальний за документ | ¿Quién es el responsable del documento? | Хто відповідальний за документ? | r_ini
+la revisión anual | - | щорічна перевірка | Toca la revisión anual. | Час щорічної перевірки. | s
+desactualizado | +desactualizada | застарілий | El manual está desactualizado. | Посібник застарів. | z
+la copia en papel | - | паперова копія | Guarda una copia en papel. | Зберігай паперову копію. | c_k
+la aprobación final | - | остаточне затвердження | Falta la aprobación final. | Бракує остаточного затвердження. | stress_l
+el flujo de aprobación | - | порядок затвердження | El flujo de aprobación tiene tres pasos. | Порядок затвердження має три кроки. | cion
+el índice de documentos | - | покажчик документів | Búscalo en el índice de documentos. | Пошукай у покажчику документів. | acc

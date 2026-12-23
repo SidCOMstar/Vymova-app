@@ -1,0 +1,145 @@
+# B2 частина 7.
+
+## idioms7 | Ідіоми 7 | B2 | 7
+vivir a lo grande | - | жити на широку ногу | Le gusta vivir a lo grande. | Він любить жити на широку ногу. | v
+buscar una aguja en un pajar | - | шукати голку в сіні | Es como buscar una aguja en un pajar. | Це як шукати голку в сіні. | j
+con los ojos cerrados | - | із заплющеними очима, легко | Lo hago con los ojos cerrados. | Я зроблю це із заплющеними очима. | j
+meter las narices | - | пхати носа | No tienes que meter las narices en todo. | Не треба всюди пхати носа. | ~Дослівно: засовувати ніздрі.
+gastar una broma | - | розіграти когось | Le quiero gastar una broma. | Я хочу його розіграти. | inf
+a solas | - | наодинці | Prefiero hablarlo a solas. | Я волію поговорити про це наодинці. | -
+estar en ascuas | - | сидіти як на голках | No me gusta estar en ascuas. | Не люблю сидіти як на голках. | ~Дослівно: бути на жаринах.
+
+## participles | Звороти: al llegar, dicho esto | B2 | 7
+al llegar | - | прийшовши, коли прийшов | Al llegar a casa, me quité los zapatos. | Прийшовши додому, я зняв черевики. | ll
+mejor dicho | - | точніше кажучи | Es mi amigo o, mejor dicho, mi hermano. | Він мій друг, точніше кажучи, брат. | part_irr
+aparte de eso | - | окрім того | Aparte de eso, todo va bien. | Окрім того, все гаразд. | -
+en el fondo | - | по суті, у глибині душі | En el fondo es buena persona. | У глибині душі він добра людина. | -
+estrictamente hablando | - | строго кажучи | Estrictamente hablando, no es un río. | Строго кажучи, це не річка. | mente
+riendo | - | сміючись | Entró riendo en la sala. | Він, сміючись, зайшов до зали. | gerundio
+recién pintado | +recién pintada | щойно пофарбований | Cuidado, está recién pintado. | Обережно, щойно пофарбовано. | acc
+
+## mental_health | Психічне здоров'я | B2 | 7
+la depresión | - | депресія | La depresión es una enfermedad. | Депресія — це хвороба. | s
+la ansiedad | - | тривожність | La ansiedad no me deja dormir. | Тривожність не дає мені спати. | d_fin
+la terapia | - | терапія | Voy a terapia una vez por semana. | Раз на тиждень я ходжу на терапію. | -
+el grupo de apoyo | - | група підтримки | El grupo de apoyo se reúne aquí. | Група підтримки збирається тут. | y
+el ataque de pánico | - | панічна атака | Tuvo un ataque de pánico en el metro. | У неї була панічна атака в метро. | acc
+la fortaleza mental | - | психологічна стійкість | Admiro su fortaleza mental. | Я захоплююся її стійкістю. | stress_l
+el estigma | - | стигма, тавро | Hay que romper el estigma. | Треба подолати стигму. | idioma
+
+## influencers | Блогери і соцмережі | B2 | 7
+el creador de contenido | - | автор контенту | Es creador de contenido y vive de ello. | Він автор контенту і з цього живе. | -
+la colaboración pagada | - | платна співпраця | Este vídeo es una colaboración pagada. | Це відео — платна співпраця. | g
+patrocinado | +patrocinada | спонсорований | Es un anuncio patrocinado. | Це спонсорована реклама. | c_th
+el número de seguidores | - | кількість підписників | El número de seguidores no lo es todo. | Кількість підписників — це не все. | gu
+avisar de la publicidad | - | позначати рекламу | Es obligatorio avisar de la publicidad. | Позначати рекламу обов'язково. | d_fin
+el contenido | - | контент, вміст | Su contenido es muy original. | Його контент дуже оригінальний. | -
+la comunidad en línea | - | онлайн-спільнота | Tiene una comunidad en línea muy fiel. | У неї дуже віддана онлайн-спільнота. | acc
+
+## tourism | Туризм | B2 | 7
+el turismo de masas | - | масовий туризм | El turismo de masas cansa a los vecinos. | Масовий туризм утомлює місцевих. | s
+masificado | +masificada | переповнений туристами | El centro está masificado en agosto. | У серпні центр переповнений туристами. | s
+la tasa turística | - | туристичний збір | La tasa turística es de dos euros. | Туристичний збір — два євро. | acc
+el visitante de un día | - | одноденний турист | El visitante de un día gasta poco. | Одноденний турист витрачає мало. | v
+el turoperador | - | туроператор | El turoperador canceló el viaje. | Туроператор скасував поїздку. | stress_l
+la temporada baja | - | низький сезон | Viajamos en temporada baja. | Ми подорожуємо в низький сезон. | j
+en plena temporada | - | у розпал сезону | En plena temporada no hay sitio. | У розпал сезону немає місць. | -
+
+## agriculture | Сільське господарство | B2 | 7
+el ganadero | - | тваринник | El ganadero tiene cien vacas. | Тваринник має сто корів. | g
+el abono | - | добриво | Usa abono natural. | Він використовує природне добриво. | b
+la ganadería | - | тваринництво | La región vive de la ganadería. | Регіон живе з тваринництва. | io
+el cultivo | - | вирощування; культура | El cultivo de olivos es antiguo. | Вирощування олив — давня справа. | v
+la agricultura ecológica | - | органічне землеробство | Apoyo la agricultura ecológica. | Я підтримую органічне землеробство. | acc
+el trigo | - | пшениця | El trigo ya está maduro. | Пшениця вже дозріла. | g
+la mala cosecha | - | неврожай | Fue un año de mala cosecha. | Це був неврожайний рік. | ch
+
+## graphic_design | Графічний дизайн | B2 | 7
+el matiz | - | відтінок | Me gusta ese matiz de azul. | Мені подобається цей відтінок синього. | z
+la plantilla | - | шаблон | Usa esta plantilla. | Скористайся цим шаблоном. | ll
+el logotipo | - | логотип | El logotipo es demasiado grande. | Логотип завеликий. | g
+la tipografía | - | типографіка, шрифт | La tipografía es elegante. | Шрифт елегантний. | io
+el espacio en blanco | - | вільний простір | Deja más espacio en blanco. | Лиши більше вільного простору. | c_th
+la cuadrícula | - | модульна сітка | Alinea el texto con la cuadrícula. | Вирівняй текст за сіткою. | cua
+la gama de colores | - | палітра кольорів | La gama de colores es cálida. | Палітра кольорів тепла. | g
+
+## football_fan | Вболівальник | B2 | 7
+la camiseta del equipo | - | футболка команди | Lleva la camiseta del equipo. | Він у футболці команди. | qu
+la grada | - | трибуна | Toda la grada cantaba. | Уся трибуна співала. | g
+la temporada | - | сезон | La temporada acaba en mayo. | Сезон закінчується в травні. | r
+el descenso | - | виліт з ліги; спуск | El equipo evitó el descenso. | Команда уникла вильоту. | sc
+el abono de temporada | - | сезонний абонемент | Mi padre tiene un abono de temporada. | У мого тата сезонний абонемент. | b
+jugar fuera de casa | - | грати на виїзді | Nos toca jugar fuera de casa. | Нам грати на виїзді. | ue
+el líder de la liga | - | лідер чемпіонату | Somos el líder de la liga. | Ми лідер чемпіонату. | acc
+
+## consumer_rights | Права покупця | B2 | 7
+el derecho a devolución | - | право на повернення | Tiene derecho a devolución. | Ви маєте право на повернення. | cion
+la oficina del consumidor | - | центр захисту споживачів | Llama a la oficina del consumidor. | Подзвони в центр захисту споживачів. | c_th
+el defecto de fábrica | - | заводський дефект | Tiene un defecto de fábrica. | Це заводський дефект. | acc
+la letra pequeña | - | дрібний шрифт у договорі | Lee siempre la letra pequeña. | Завжди читай дрібний шрифт. | enye
+la renovación automática | - | автоматичне продовження | Cancela la renovación automática. | Скасуй автоматичне продовження. | r_ini
+el justificante de compra | - | підтвердження покупки | Guarda el justificante de compra. | Збережи підтвердження покупки. | j
+la protección del consumidor | - | захист споживача | La protección del consumidor es un derecho. | Захист споживача — це право. | cc
+
+## genetics | Генетика | B2 | 7
+el gen | - | ген | Este gen decide el color de los ojos. | Цей ген визначає колір очей. | ge
+la enfermedad hereditaria | - | спадкова хвороба | Es una enfermedad hereditaria. | Це спадкова хвороба. | h
+heredar | - | успадкувати | Se puede heredar el pelo rizado. | Кучеряве волосся можна успадкувати. | h
+transmitir | - | передавати | Los padres pueden transmitir ese gen. | Батьки можуть передати цей ген. | inf
+la mutación | - | мутація | Es una mutación muy rara. | Це дуже рідкісна мутація. | cion
+la célula | - | клітина | La célula se divide en dos. | Клітина ділиться на дві. | c_th
+la ingeniería genética | - | генна інженерія | Investiga en ingeniería genética. | Вона досліджує генну інженерію. | ge
+
+## inflation | Інфляція і ціни | B2 | 7
+la inflación | - | інфляція | La inflación no deja de subir. | Інфляція не перестає зростати. | cion
+encarecer | - | робити дорожчим | El transporte va a encarecer la fruta. | Через перевезення фрукти подорожчають. | c_th
+el poder adquisitivo | - | купівельна спроможність | Perdemos poder adquisitivo. | Ми втрачаємо купівельну спроможність. | v
+la subida de precios | - | зростання цін | La subida de precios preocupa a todos. | Зростання цін турбує всіх. | c_th
+el tipo de interés | - | процентна ставка | El banco sube el tipo de interés. | Банк підвищує процентну ставку. | acc
+el coste de la vida | - | вартість життя | El coste de la vida es alto. | Вартість життя висока. | ~У Латинській Америці кажуть costo.
+por las nubes | - | захмарний (про ціни) | Los precios están por las nubes. | Ціни захмарні. | ~Дослівно: біля хмар.
+
+## office_politics | Офісні інтриги | B2 | 7
+la intriga | - | інтрига | Hay mucha intriga en la oficina. | В офісі багато інтриг. | g
+el cotilleo | - | плітка | No me interesa el cotilleo. | Плітки мене не цікавлять. | ll
+el enchufado | - | той, хто влаштувався по блату | Todos saben que es un enchufado. | Усі знають, що він тут по блату. | ~Дослівно: «увімкнений у розетку».
+el chivo expiatorio | - | цап-відбувайло | Buscan un chivo expiatorio. | Шукають цапа-відбувайла. | v
+la lucha de poder | - | боротьба за владу | Es una lucha de poder. | Це боротьба за владу. | ch
+el pelota | m | підлабузник | Es el pelota de la clase. | Він підлабузник у класі. | ~Чоловічий рід, хоч і кінчається на -a: el pelota.
+hacer la vida imposible | - | отруювати комусь життя | Me quiere hacer la vida imposible. | Він хоче отруїти мені життя. | h
+
+## it_accessibility | Доступність застосунків | B2 | 7
+el narrador de pantalla | - | екранний диктор | Activa el narrador de pantalla. | Увімкни екранного диктора. | rr
+el manejo con teclado | - | керування з клавіатури | Falta el manejo con teclado. | Бракує керування з клавіатури. | j
+sin barreras | - | безбар'єрний | Queremos una web sin barreras. | Ми хочемо безбар'єрний сайт. | rr
+el contraste de color | - | колірний контраст | El contraste de color es insuficiente. | Колірний контраст недостатній. | -
+el texto alternativo | - | опис зображення | Cada imagen tiene un texto alternativo. | Кожне зображення має опис. | v
+la subtitulación | - | субтитрування | La subtitulación es automática. | Субтитрування автоматичне. | cion
+la ampliación | - | збільшення | La ampliación llega al doble. | Збільшення сягає двох разів. | cion
+
+## it_pipeline | Конвеєр збірки | B2 | 7
+la cadena de montaje | - | конвеєр | La cadena de montaje se ha parado. | Конвеєр зупинився. | j
+la compilación | - | збірка, компіляція | La compilación dura diez minutos. | Збірка триває десять хвилин. | cion
+el artefacto | - | артефакт збірки | Guarda el artefacto una semana. | Зберігай артефакт тиждень. | c_k
+la etapa | - | етап | Falla en la segunda etapa. | Падає на другому етапі. | -
+fallido | +fallida | невдалий | Hay un intento fallido. | Є одна невдала спроба. | ll
+el ejecutor | - | виконавець завдань (раннер) | El ejecutor está ocupado. | Раннер зайнятий. | j
+vaciar la caché | - | очистити кеш | A veces basta con vaciar la caché. | Іноді досить очистити кеш. | acc
+
+## ai_speech | Розпізнавання мови | B2 | 7
+la transcripción | - | розшифровка | La transcripción está lista. | Розшифровка готова. | cion
+el dialecto | - | діалект | El modelo no entiende este dialecto. | Модель не розуміє цього діалекту. | c_k
+identificar al hablante | - | розпізнати мовця | El programa puede identificar al hablante. | Програма може розпізнати мовця. | h
+la palabra errónea | - | неправильно розпізнане слово | Corrige cada palabra errónea. | Виправ кожне хибне слово. | rr
+el dictado | - | диктант, диктування | Uso el dictado para los mensajes. | Я диктую повідомлення голосом. | c_k
+la grabación | - | запис (звуку) | La grabación tiene mala calidad. | Запис поганої якості. | cion
+el ruido de fondo | - | фоновий шум | Hay demasiado ruido de fondo. | Забагато фонового шуму. | r_ini
+
+## docs_onboarding | Інструкція для новачка | B2 | 7
+el acceso al sistema | - | доступ до системи | Pide el acceso al sistema. | Попроси доступ до системи. | cc
+la lista de comprobación | - | контрольний список | Sigue la lista de comprobación. | Іди за контрольним списком. | cion
+el tutor | - | наставник | Tu tutor te lo explica todo. | Твій наставник усе пояснить. | -
+la guía breve | - | коротка інструкція | He escrito una guía breve. | Я написав коротку інструкцію. | gu
+el paquete de bienvenida | - | вітальний набір | El paquete de bienvenida incluye una taza. | У вітальному наборі є чашка. | ie
+el recién llegado | - | новачок | Ayudamos al recién llegado. | Ми допомагаємо новачкові. | ll
+la fase de adaptación | - | період адаптації | La fase de adaptación dura un mes. | Період адаптації триває місяць. | cion
