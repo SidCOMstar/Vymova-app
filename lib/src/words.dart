@@ -13,6 +13,8 @@ import 'es/es_levels.dart';
 import 'es/es_words.dart';
 import 'fr/fr_levels.dart';
 import 'fr/fr_words.dart';
+import 'it/it_levels.dart';
+import 'it/it_words.dart';
 import 'us_english.dart';
 
 class Word {
@@ -33,7 +35,7 @@ class Word {
        // ignore: prefer_initializing_formals
        _gender = gender;
 
-  /// Множина іменника (Vymova DE): «die Katzen». У Vymova FR — лише
+  /// Множина іменника (Vymova DE і IT): «die Katzen», «i gatti». У Vymova FR — лише
   /// особлива: «les yeux».
   final String? plural;
 
@@ -41,10 +43,10 @@ class Word {
   final String? feminine;
 
   /// Рід, коли артикль його не показує: l'eau, les gens (Vymova FR),
-  /// el agua (Vymova ES).
+  /// el agua (Vymova ES), l'acqua (Vymova IT).
   final String? _gender;
 
-  /// Рід іменника за артиклем (Vymova DE, FR і ES): 'm', 'f', 'n' або null.
+  /// Рід іменника за артиклем (Vymova DE, FR, ES і IT): 'm', 'f', 'n' або null.
   String? get gender => isFr
       ? _gender ??
             (_en.startsWith('le ')
@@ -57,6 +59,13 @@ class Word {
             (_en.startsWith(RegExp('(el|los) '))
                 ? 'm'
                 : _en.startsWith(RegExp('las? '))
+                ? 'f'
+                : null)
+      : isIt
+      ? _gender ??
+            (RegExp(r'^(il|lo|i|gli|un) ').hasMatch(_en)
+                ? 'm'
+                : RegExp(r'^(la|le|una) ').hasMatch(_en)
                 ? 'f'
                 : null)
       : !isDe
@@ -138,6 +147,8 @@ List<Level> get levels => isDe
     ? frLevels
     : isEs
     ? esLevels
+    : isIt
+    ? itLevels
     : _enLevels;
 
 const _enLevels = <Level>[
@@ -561,6 +572,8 @@ List<WordGroup> get groups => isDe
     ? frGroups
     : isEs
     ? esGroups
+    : isIt
+    ? itGroups
     : _enGroups;
 
 const _enGroups = <WordGroup>[

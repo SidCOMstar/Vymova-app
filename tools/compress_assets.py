@@ -22,6 +22,7 @@ AUDIO_US = ROOT / 'assets' / 'audio_us'
 AUDIO_DE = ROOT / 'assets' / 'audio_de'
 AUDIO_FR = ROOT / 'assets' / 'audio_fr'
 AUDIO_ES = ROOT / 'assets' / 'audio_es'
+AUDIO_IT = ROOT / 'assets' / 'audio_it'
 IMAGES = ROOT / 'assets' / 'images'
 BITRATE = '24k'
 WEBP_QUALITY = '80'
@@ -55,6 +56,7 @@ def main() -> int:
     audio = [p for p in sorted(AUDIO.glob('*.ogg')) + sorted(AUDIO_US.glob('*.ogg'))
              + sorted(AUDIO_DE.glob('*.ogg')) + sorted(AUDIO_FR.glob('*.ogg'))
              + sorted(AUDIO_ES.glob('*.ogg'))
+             + sorted(AUDIO_IT.glob('*.ogg'))
              if is_vorbis(p)]
     images = sorted(p for p in IMAGES.iterdir()
                     if p.suffix.lower() in ('.jpg', '.jpeg', '.png'))

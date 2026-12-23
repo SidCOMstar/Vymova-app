@@ -20,6 +20,9 @@ import 'pron_score.dart';
 /// У Vymova ES — іспанська NeMo FastConformer (~136 МБ) в assets/asr_es,
 /// працює так само, як німецька.
 ///
+/// У Vymova IT — багатомовна NeMo FastConformer (~138 МБ) в assets/asr_it,
+/// теж без підказок. Вона може відповісти кирилицею (див. it_sound.dart).
+///
 /// Два проходи: спершу розпізнавач слухає без підказки (так, як почув би
 /// носій мови), а якщо не почув слово, то ще раз із підказкою очікуваного
 /// слова. Упізнав лише з підказкою = «майже».
@@ -27,7 +30,7 @@ import 'pron_score.dart';
 /// Усе працює на телефоні, без інтернету. Запис нікуди не передається.
 class PronunciationChecker {
   /// Моделі NVIDIA NeMo: інший тип, без підказок.
-  static const _isNemo = isDe || isEs;
+  static const _isNemo = isDe || isEs || isIt;
 
   static const _suffix = isFr ? '.onnx' : '.int8.onnx';
   static const _files = [
@@ -43,6 +46,8 @@ class PronunciationChecker {
       ? 'assets/asr_fr'
       : isEs
       ? 'assets/asr_es'
+      : isIt
+      ? 'assets/asr_it'
       : 'assets/asr';
 
   so.OfflineRecognizer? _recognizer;
@@ -88,7 +93,8 @@ class PronunciationChecker {
           numThreads: 2,
           debug: false,
         ),
-        decodingMethod: 'modified_beam_search',
+        // Модель Vymova IT перевірено саме з greedy_search.
+        decodingMethod: isIt ? 'greedy_search' : 'modified_beam_search',
         hotwordsScore: 4,
       );
       _recognizer = await so.OfflineRecognizer.createAsync(config);
@@ -200,8 +206,8 @@ class PronunciationChecker {
     String target,
     String other,
   ) async {
-    // У Vymova FR і ES тренажера звуків ще нема.
-    if (isFr || isEs || !await warmUp()) return null;
+    // У Vymova FR, ES і IT тренажера звуків ще нема.
+    if (isFr || isEs || isIt || !await warmUp()) return null;
     final recognizer = _recognizer!;
     final address = recognizer.ptr.address;
     final config = recognizer.config;
@@ -267,8 +273,10 @@ LoadedAudio? loadSamples(String wavPath) {
   }
   final gain = peak > 0.01 && peak < 0.5 ? 0.5 / peak : 1.0;
   // Тиша на краях (0,25 с і 0,5 с) допомагає з короткими словами.
-  final pre = rate ~/ 4;
-  final out = Float32List(s.length + pre * 3);
+  // Модель Vymova IT без секунди тиші з обох боків губить окремі слова.
+  final pre = isIt ? rate : rate ~/ 4;
+  final post = isIt ? rate : pre * 2;
+  final out = Float32List(pre + s.length + post);
   for (var i = 0; i < s.length; i++) {
     out[pre + i] = s[i] * gain;
   }

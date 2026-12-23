@@ -1,0 +1,145 @@
+# A1 частина 4.
+
+## kitchen2 | Посуд 2 | A1 | 4
+padella | la padella | le padelle | сковорідка | L'uovo è nella padella. | Яйце на сковорідці. | doppie
+fornello | il fornello | i fornelli | конфорка, плита | La pentola è sul fornello. | Каструля на плиті. | r
+forno | il forno | i forni | духовка | La pizza è nel forno. | Піца в духовці. | r
+ciotola | la ciotola | le ciotole | миска | Il gatto dorme nella ciotola. | Кіт спить у мисці. | stress3
+tovagliolo | il tovagliolo | i tovaglioli | серветка | Mi dai un tovagliolo? | Даси мені серветку? | gli
+lavandino | il lavandino | i lavandini | мийка, умивальник | I piatti sono nel lavandino. | Посуд у мийці. | -
+barattolo | il barattolo | i barattoli | банка | Un barattolo di miele. | Банка меду. | stress3
+
+## treats | Солодощі й напої | A1 | 4
+cioccolato | il cioccolato | - | шоколад | Mi piace il cioccolato nero. | Я люблю чорний шоколад. | cia
+gelato | il gelato | i gelati | морозиво | Un gelato al limone, per favore. | Лимонне морозиво, будь ласка. | gi
+biscotto | il biscotto | i biscotti | печиво | Il cane vuole un biscotto. | Собака хоче печиво. | doppie
+caramella | la caramella | le caramelle | цукерка | Il bambino mangia una caramella. | Дитина їсть цукерку. | doppie
+miele | il miele | - | мед | Bevo il tè con il miele. | Я п'ю чай з медом. | -
+birra | la birra | le birre | пиво | Una birra piccola, per favore. | Маленьке пиво, будь ласка. | r
+vino | il vino | i vini | вино | Il vino bianco è freddo. | Біле вино холодне. | -
+
+## vegetables | Овочі | A1 | 4
+carota | la carota | le carote | морква | Il coniglio mangia una carota. | Кролик їсть моркву. | r
+cavolo | il cavolo | i cavoli | капуста | La capra ama il cavolo. | Коза любить капусту. | stress3
+peperone | il peperone | i peperoni | болгарський перець | Il peperone è giallo. | Перець жовтий. | r
+insalata | l'insalata | le insalate | салат | Prendo un'insalata. | Я візьму салат. | art_l
+aglio | l'aglio | - | часник | La pasta con aglio e olio. | Паста з часником та олією. | gli
+fagiolo | il fagiolo | i fagioli | квасоля | Una zuppa di fagioli, per favore. | Квасоляний суп, будь ласка. | cia
+fungo | il fungo | i funghi | гриб | Una pizza ai funghi. | Піца з грибами. | -
+
+## fruit2 | Фрукти 2 | A1 | 4
+fragola | la fragola | le fragole | полуниця | Le fragole sono dolci. | Полуниці солодкі. | stress3
+ciliegia | la ciliegia | le ciliegie | вишня, черешня | La ciliegia è rossa. | Вишня червона. | cia
+limone | il limone | i limoni | лимон | Un tè al limone, per favore. | Чай з лимоном, будь ласка. | vocali
+uva | l'uva | - | виноград | L'uva bianca è dolce. | Білий виноград солодкий. | art_l
+pesca | la pesca | le pesche | персик | La pesca è un frutto estivo. | Персик літній фрукт. | -
+anguria | l'anguria | le angurie | кавун | L'anguria è molto grande. | Кавун дуже великий. | gu
+frutta | la frutta | - | фрукти | Mangio frutta a colazione. | Я їм фрукти на сніданок. | doppie
+
+## body3 | Тіло 3 | A1 | 4
+faccia | la faccia | le facce | обличчя | Mi lavo la faccia. | Я вмиваю обличчя. | cia
+collo | il collo | i colli | шия | La giraffa ha il collo lungo. | У жирафа довга шия. | doppie
+gola | la gola | le gole | горло | Mi fa male la gola. | У мене болить горло. | vocali
+spalla | la spalla | le spalle | плече | Mi fa male una spalla. | У мене болить плече. | doppie
+ginocchio | il ginocchio | le ginocchia | коліно | Il ginocchio fa male. | Коліно болить. | ch
+cuore | il cuore | i cuori | серце | Ha un cuore grande. | У неї велике серце. | r
+pelle | la pelle | - | шкіра | La pelle è secca. | Шкіра суха. | doppie
+
+## clothes4 | Одяг 4 | A1 | 4
+camicetta | la camicetta | le camicette | блузка | La camicetta è elegante. | Блузка елегантна. | ci
+cravatta | la cravatta | le cravatte | краватка | Il lupo porta la cravatta. | Вовк носить краватку. | doppie
+cintura | la cintura | le cinture | пасок | Cerco una cintura nera. | Я шукаю чорний пасок. | ci
+costume | il costume | i costumi | купальник; костюм | Ho il costume nella borsa. | Купальник у мене в сумці. | vocali
+zaino | lo zaino | gli zaini | рюкзак | Lo zaino è pesante. | Рюкзак важкий. | art_lo
+orologio | l'orologio | gli orologi | годинник | L'orologio è vecchio. | Годинник старий. | cia
+ombrello | l'ombrello | gli ombrelli | парасолька | Piove, prendi l'ombrello! | Дощить, візьми парасольку! | art_l
+
+## sport3 | Спорт 3 | A1 | 4
+sport | lo sport | gli sport | спорт | Faccio sport due volte a settimana. | Я займаюся спортом двічі на тиждень. | art_lo
+palla | la palla | le palle | м'яч | Il cane prende la palla. | Собака хапає м'яч. | doppie
+squadra | la squadra | le squadre | команда | La mia squadra vince sempre. | Моя команда завжди виграє. | qu
+piscina | la piscina | le piscine | басейн | La piscina è chiusa. | Басейн зачинений. | sc
+palestra | la palestra | le palestre | спортзал | Vado in palestra il lunedì. | Я ходжу в спортзал щопонеділка. | r
+tennis | il tennis | - | теніс | Il tennis è difficile. | Теніс складний. | doppie
+vincere | vincere | - | вигравати | Vogliamo vincere! | Ми хочемо виграти! | stress3
+
+## jobs3 | Професії 3 | A1 | 4
+poliziotto | il poliziotto | i poliziotti | поліцейський | Il poliziotto parla con l'autista. | Поліцейський говорить з водієм. | z
+cameriere | il cameriere | i camerieri | офіціант | Il cameriere porta il menù. | Офіціант приносить меню. | r
+parrucchiere | il parrucchiere | i parrucchieri | перукар | Vado dal parrucchiere. | Я йду до перукаря. | ch
+infermiere | l'infermiere | gli infermieri | медбрат | L'infermiere lavora di notte. | Медбрат працює вночі. | r
+ingegnere | l'ingegnere | gli ingegneri | інженер | Mia moglie è ingegnere. | Моя дружина інженерка. | gn
+operaio | l'operaio | gli operai | робітник | L'operaio comincia alle sei. | Робітник починає о шостій. | art_l
+avvocato | l'avvocato | gli avvocati | адвокат | Cerco un avvocato. | Я шукаю адвоката. | doppie
+
+## state | Самопочуття | A1 | 4
+fame | la fame | - | голод | Ho fame! | Я хочу їсти! | vocali
+sete | la sete | - | спрага | Il cavallo ha sete. | Кінь хоче пити. | vocali
+sonno | il sonno | - | сон, сонливість | Ho sonno, vado a letto. | Я хочу спати, іду в ліжко. | doppie
+febbre | la febbre | - | температура, гарячка | Il bambino ha la febbre. | У дитини температура. | doppie
+sto_bene | sto bene | - | у мене все добре | Grazie, sto bene. | Дякую, у мене все добре. | -
+felice | felice | - | щасливий | Oggi sono felice. | Сьогодні я почуваюся щасливо. | ci
+triste | triste | - | сумний | Perché sei triste? | Чому тобі сумно? | r
+
+## verbs6 | Рухи | A1 | 4
+sedersi | sedersi | - | сідати | Vuole sedersi qui? | Хочете сісти тут? | r
+camminare | camminare | - | ходити пішки | Camminiamo lungo il fiume. | Ми йдемо вздовж річки. | doppie
+entrare | entrare | - | заходити | Posso entrare? | Можна зайти? | r
+uscire | uscire | - | виходити | Stasera voglio uscire. | Сьогодні ввечері я хочу кудись піти. | sc
+saltare | saltare | - | стрибати | La capra salta sul letto. | Коза стрибає на ліжко. | -
+volare | volare | - | літати | Il maiale vuole volare. | Свиня хоче літати. | -
+portare | portare | - | приносити; носити | Porto io il vino. | Вино принесу я. | r
+
+## verbs7 | Дієслова 7 | A1 | 4
+conoscere | conoscere | - | знати (когось, місце) | Conosco un buon ristorante. | Я знаю хороший ресторан. | sc
+sapere | sapere | - | знати (щось), уміти | Vorrei sapere il prezzo. | Я хочу дізнатися ціну. | -
+pensare | pensare | - | думати | Penso di sì. | Думаю, що так. | -
+credere | credere | - | вірити; вважати | Non ci credo! | Не вірю! | stress3
+dire | dire | - | казати | Che cosa vuoi dire? | Що ти хочеш сказати? | r
+mostrare | mostrare | - | показувати | Mi mostra la camera? | Покажете мені номер? | r
+spiegare | spiegare | - | пояснювати | Mi puoi spiegare questa parola? | Можеш пояснити мені це слово? | -
+
+## verbs8 | Дієслова 8 | A1 | 4
+restare | restare | - | залишатися | Oggi resto a casa. | Сьогодні я залишаюся вдома. | r
+visitare | visitare | - | відвідувати | Visitiamo il museo. | Ми відвідуємо музей. | s_z
+incontrare | incontrare | - | зустрічати | Incontro un amico in centro. | Я зустрічаюся з другом у центрі. | r
+chiamare | chiamare | - | телефонувати; кликати | Ti chiamo domani. | Я подзвоню тобі завтра. | ch
+mandare | mandare | - | надсилати | Ti mando un messaggio. | Я надішлю тобі повідомлення. | -
+dimenticare | dimenticare | - | забувати | Dimentico sempre le chiavi. | Я завжди забуваю ключі. | -
+cominciare | cominciare | - | починати | La lezione comincia alle nove. | Урок починається о дев'ятій. | cia
+
+## house4 | Дім 4 | A1 | 4
+scala | la scala | le scale | сходи | La scala è alta. | Сходи високі. | -
+tetto | il tetto | i tetti | дах | La mucca è sul tetto. | Корова на даху. | doppie
+parete | la parete | le pareti | стіна (в кімнаті) | La foto è sulla parete. | Фото на стіні. | r
+pavimento | il pavimento | i pavimenti | підлога | Il pavimento è pulito. | Підлога чиста. | -
+balcone | il balcone | i balconi | балкон | Beviamo il caffè sul balcone. | Ми п'ємо каву на балконі. | -
+cantina | la cantina | le cantine | підвал, льох | Il vino è in cantina. | Вино в підвалі. | -
+affitto | l'affitto | gli affitti | орендна плата | L'affitto è caro. | Оренда дорога. | doppie
+
+## places2 | Місця 2 | A1 | 4
+ristorante | il ristorante | i ristoranti | ресторан | Il ristorante apre alle sette. | Ресторан відчиняється о сьомій. | r
+cinema | il cinema | i cinema | кінотеатр | Stasera andiamo al cinema. | Сьогодні ввечері ми йдемо в кіно. | genere
+museo | il museo | i musei | музей | Il museo è gratis la domenica. | У неділю музей безкоштовний. | s_z
+panetteria | la panetteria | le panetterie | хлібна крамниця | La panetteria apre alle sei. | Хлібна крамниця відчиняється о шостій. | accento_i
+aeroporto | l'aeroporto | gli aeroporti | аеропорт | Andiamo all'aeroporto in taxi. | Ми їдемо в аеропорт на таксі. | r
+polizia | la polizia | - | поліція | Chiamo la polizia! | Я викликаю поліцію! | accento_i
+asilo | l'asilo | gli asili | дитячий садок | Mia figlia va all'asilo. | Моя донька ходить у дитячий садок. | s_z
+
+## school3 | Клас | A1 | 4
+lavagna | la lavagna | le lavagne | дошка | La parola è sulla lavagna. | Слово на дошці. | gn
+classe | la classe | le classi | клас | Nella mia classe ci sono dieci studenti. | У моєму класі десять студентів. | doppie
+pausa | la pausa | le pause | перерва | Facciamo una pausa! | Зробімо перерву! | s_z
+esame | l'esame | gli esami | іспит | L'esame è venerdì. | Іспит у п'ятницю. | s_z
+errore | l'errore | gli errori | помилка | C'è un errore nel conto. | У рахунку помилка. | r
+pagina | la pagina | le pagine | сторінка | Aprite il libro a pagina dieci. | Відкрийте книжку на десятій сторінці. | stress3
+carta | la carta | le carte | папір; картка | Paga con la carta? | Ви платите карткою? | r
+
+## family3 | Сім'я 3 | A1 | 4
+nonni | i nonni | - | дідусь і бабуся | I nonni abitano in campagna. | Дідусь і бабуся живуть у селі. | doppie
+zio | lo zio | gli zii | дядько | Mio zio ha tre cani. | У мого дядька три собаки. | art_lo
+zia | la zia | le zie | тітка | Mia zia vive a Napoli. | Моя тітка живе в Неаполі. | z
+cugino | il cugino | i cugini | двоюрідний брат | Mio cugino studia a Bologna. | Мій двоюрідний брат навчається в Болоньї. | gi
+nipote | il nipote | i nipoti | онук; племінник | Il nipote aiuta la nonna. | Онук допомагає бабусі. | vocali
+gemelli | i gemelli | - | близнюки | I gemelli hanno sei anni. | Близнюкам шість років. | gi
+sposato | sposato | - | одружений | Marco è sposato. | Марко одружений. | s_z

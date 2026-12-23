@@ -1,0 +1,69 @@
+# Італійська абетка для розділу «Букви» (Vymova IT).
+# Буква:  ## буква | назва в абетці (IPA)
+# Звук:   звук | правило українською | слова через кому
+## A | a
+/a/ | Завжди чітке «а», навіть без наголосу. | casa, acqua, banana
+## B | bi
+/b/ | Як «б». Подвоєне bb вимовляй довше. | bello, bambino, febbre
+## C | tʃi
+/k/ | Перед a, o, u і приголосними — «к». | casa, conto, cuore
+/tʃ/ ce, ci | Перед e та i — «ч». | cena, cinque, città
+/tʃ/ cia, cio, ciu | Тут i не читається, вона лише робить c звуком «ч»: ciao — «чао». | ciao, cioccolato, bacio
+/k/ ch | ch — завжди «к»: h «захищає» звук. | chi, chiave, perché
+## D | di
+/d/ | Як «д», навіть у кінці слова дзвінко. | dove, due, freddo
+## E | e
+/e/, /ɛ/ | «Е», закрите або відкрите. Без наголосу не перетворюється на «и». | sera, bello, pane
+/ɛ/ è | Наголошене відкрите «е» в кінці слова. | caffè, bignè
+## F | ˈɛffe
+/f/ | Як «ф». | film, fame, caffè
+## G | dʒi
+/ɡ/ | Перед a, o, u і приголосними — «ґ» (не «г»!). | gatto, gola, grande
+/dʒ/ ge, gi | Перед e та i — «дж» одним звуком. | gelato, giro, oggi
+/dʒ/ gia, gio, giu | Тут i не читається: giorno — «джорно». | giorno, giallo, giusto
+/ɡ/ gh | gh — завжди «ґ». | spaghetti, funghi, ghiaccio
+/ʎ/ gli | gli читається як м'яке довге «льї». | famiglia, figlio, moglie
+/ɲ/ gn | gn читається як «нь». | bagno, montagna, gnocchi
+## H | ˈakka
+мовчазна h | h ніколи не читається: ho — «о», hotel — «отель». | ho, hanno, hotel
+## I | i
+/i/ | Чітке «і». | vino, libro, primo
+/j/ | Перед іншою голосною — коротке «й». | ieri, piede, bianco
+## J | i ˈlunɡa
+/dʒ/, /j/ | Лише в чужих словах та іменах. | jeans, jazz
+## K | ˈkappa
+/k/ | Лише в чужих словах. | kiwi, koala
+## L | ˈɛlle
+/l/ | Світле «л», ближче до «ль». | latte, luna, sole
+## M | ˈɛmme
+/m/ | Як «м». | mare, mamma, uomo
+## N | ˈɛnne
+/n/ | Як «н». Подвоєне nn довше: nonno. | naso, nonno, nove
+## O | ɔ
+/o/, /ɔ/ | «О», закрите або відкрите. Без наголосу лишається «о». | sole, notte, uomo
+## P | pi
+/p/ | Як «п», без видиху. | pane, pizza, cappello
+## Q | ku
+/kw/ qu | qu читається як «ку» перед голосною, швидко й разом. | quando, quattro, acqua
+## R | ˈɛrre
+/r/ | Дзвінке «р» кінчиком язика, як в українській. Подвоєне rr — довге. | Roma, birra, treno
+## S | ˈɛsse
+/s/ | На початку слова перед голосною та подвоєне ss — «с». | sale, rosso, scuola
+/z/ | Між голосними та перед дзвінкими — зазвичай «з». | rosa, musica, sveglia
+/ʃ/ sce, sci | Перед e та i sc читається як «ш». | pesce, piscina, sciarpa
+## T | ti
+/t/ | Як «т», без видиху. | tavolo, tutto, tempo
+## U | u
+/u/ | Чітке «у». | uva, luna, uno
+/w/ | Перед іншою голосною — коротке «ў», як в англійському w. | uovo, buono, scuola
+## V | vu
+/v/ | Як «в», але завжди чітке, не «у». | vino, vento, neve
+## W | ˌdoppja ˈvu
+/w/, /v/ | Лише в чужих словах. | web, weekend
+## X | iks
+/ks/ | Лише в чужих словах. | taxi, extra
+## Y | ˈipsilon
+/i/, /j/ | Лише в чужих словах. | hobby, yogurt
+## Z | ˈdzɛta
+/ts/ | Часто «ц»: grazie — «ґраціє». | grazie, pizza, piazza
+/dz/ | Часом «дз», зазвичай на початку слова. | zero, zaino, mezzo

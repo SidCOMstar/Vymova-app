@@ -102,6 +102,8 @@ void main() {
           ? 'fr'
           : isEs
           ? 'es'
+          : isIt
+          ? 'it'
           : 'en',
       'saved': '2026-12-21T10:00:00.000',
       'data': <String, Object?>{},
@@ -148,6 +150,8 @@ void main() {
           ? 'fr'
           : isEs
           ? 'es'
+          : isIt
+          ? 'it'
           : 'en',
       'saved': '2026-12-21',
       'data': data,

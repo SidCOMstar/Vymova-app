@@ -34,6 +34,8 @@ class Backup {
       ? 'fr'
       : isEs
       ? 'es'
+      : isIt
+      ? 'it'
       : 'en';
 
   static String fileName(DateTime now) =>

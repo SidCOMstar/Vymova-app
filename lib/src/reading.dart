@@ -167,7 +167,7 @@ String _bareDe(String s) =>
 /// Словничок читання поточного видання.
 List<Gloss> get readingGlossary => isDe
     ? deReadingGlossary
-    : isFr || isEs
+    : isFr || isEs || isIt
     ? const []
     : _enReadingGlossary;
 
