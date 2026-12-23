@@ -48,6 +48,11 @@ const _short = {
   'sra': 'señora',
   'ud': 'usted',
   'uds': 'ustedes',
+  'km': 'kilómetro',
+  'arq': 'arquitecto',
+  'router': 'rúter',
+  'ticket': 'tique',
+  'confidential': 'confidencial',
 };
 
 /// Те саме, але скорочення видно лише з сусідніх слів: «El No.» — це

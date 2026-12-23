@@ -1,0 +1,145 @@
+# B1 частина 4.
+
+## crime | Злочин | B1 | 4
+el ladrón | - | злодій | El ladrón entró por la ventana. | Злодій заліз через вікно. | acc
+robar | - | красти | Intentaron robar un coche. | Вони намагалися вкрасти машину. | r_ini
+el robo | - | крадіжка | Quiero denunciar un robo. | Я хочу заявити про крадіжку. | r_ini
+detener | - | затримувати, заарештовувати | La policía va a detener al ladrón. | Поліція затримає злодія. | inf
+la cárcel | - | в'язниця | Pasó tres años en la cárcel. | Він провів у в'язниці три роки. | c_th
+el sospechoso | - | підозрюваний | El sospechoso no dice nada. | Підозрюваний нічого не каже. | ch
+el carterista | - | кишеньковий злодій | Cuidado con los carteristas. | Обережно з кишеньковими злодіями. | r
+
+## wedding | Весілля | B1 | 4
+la ceremonia | - | церемонія | La ceremonia es a las doce. | Церемонія о дванадцятій. | c_th
+la novia | - | наречена; дівчина | La novia lleva un vestido blanco. | Наречена в білій сукні. | v
+el novio | - | наречений; хлопець | El novio está muy nervioso. | Наречений дуже нервує. | v
+la pareja | - | пара; партнер | Hacen una pareja preciosa. | З них чудова пара. | j
+pedir matrimonio | - | освідчитися, просити руки | Le quiere pedir matrimonio. | Він хоче освідчитися їй. | inf
+la luna de miel | - | медовий місяць | Vamos a Italia de luna de miel. | Ми їдемо в Італію на медовий місяць. | ie
+el discurso | - | промова | Su padre dio un discurso. | Її тато виголосив промову. | c_k
+
+## garden | Сад і город | B1 | 4
+la semilla | - | насінина | Planta las semillas en abril. | Посади насіння у квітні. | ll
+la tierra | - | земля | La tierra está muy seca. | Земля дуже суха. | rr
+la mala hierba | - | бур'ян | Hay que quitar la mala hierba. | Треба прибрати бур'ян. | h
+el invernadero | - | теплиця | Los tomates crecen en el invernadero. | Помідори ростуть у теплиці. | v
+el césped | - | газон | No pise el césped. | По газону не ходити. | c_th
+regar | - | поливати | Tengo que regar las plantas. | Мені треба полити рослини. | r_ini
+plantar | - | садити | Quiero plantar un árbol. | Я хочу посадити дерево. | inf
+
+## appointments | Запис на прийом | B1 | 4
+pedir cita | - | записатися на прийом | Quiero pedir cita con el médico. | Я хочу записатися до лікаря. | c_th
+el recordatorio | - | нагадування | He recibido un recordatorio. | Я отримав нагадування. | r_ini
+la lista de espera | - | список очікування | Estoy en la lista de espera. | Я в списку очікування. | -
+la sala de espera | - | зала очікування | Espere en la sala de espera. | Почекайте в залі очікування. | -
+urgente | - | терміновий | ¿Es urgente? | Це терміново? | ge
+la consulta médica | - | прийом у лікаря | La consulta médica es a las tres. | Прийом у лікаря о третій. | acc
+el chequeo | - | медогляд | Me hago un chequeo cada año. | Щороку я проходжу медогляд. | ee
+
+## talk2 | Як ми говоримо | B1 | 4
+susurrar | - | шепотіти | No hace falta susurrar. | Не треба шепотіти. | rr
+interrumpir | - | перебивати | No me gusta interrumpir a la gente. | Я не люблю перебивати людей. | rr
+el gesto | - | жест | Es un gesto muy amable. | Це дуже люб'язний жест. | ge
+el rumor | - | чутка | Es solo un rumor. | Це лише чутка. | r_ini
+cotillear | - | пліткувати | A mis vecinas les gusta cotillear. | Мої сусідки люблять пліткувати. | ll
+murmurar | - | бурмотіти | Lo oí murmurar algo. | Я чув, як він щось бурмотів. | inf
+en voz alta | - | вголос | Lee el texto en voz alta. | Прочитай текст уголос. | z
+
+## charity | Добрі справи | B1 | 4
+el voluntario | - | волонтер | Trabajo de voluntario los sábados. | Щосуботи я працюю волонтером. | v
+la organización benéfica | - | благодійна організація | Es una organización benéfica. | Це благодійна організація. | cion
+donar | - | жертвувати | Voy a donar ropa. | Я віддам одяг на благодійність. | inf
+la recaudación | - | збір (коштів) | La recaudación es para el hospital. | Збір коштів — для лікарні. | cion
+la persona sin hogar | - | безпритульна людина | Ayudamos a las personas sin hogar. | Ми допомагаємо безпритульним. | h
+los mayores | - | літні люди | Hay que respetar a los mayores. | Треба поважати літніх людей. | mayor
+solidario | +solidaria | солідарний, небайдужий | Es un barrio muy solidario. | Це дуже небайдужий район. | r
+
+## disasters | Стихійні лиха | B1 | 4
+el incendio forestal | - | лісова пожежа | El incendio forestal sigue activo. | Лісова пожежа триває. | c_th
+evacuar | - | евакуювати | Tuvieron que evacuar el pueblo. | Довелося евакуювати село. | cua
+el daño | - | шкода | La tormenta causó muchos daños. | Буря завдала багато шкоди. | enye
+el rescate | - | порятунок | El rescate duró toda la noche. | Рятувальна операція тривала всю ніч. | sc_k
+el huracán | - | ураган | El huracán llega mañana. | Ураган прийде завтра. | h
+el volcán | - | вулкан | El volcán está dormido. | Вулкан спить. | acc
+sobrevivir | - | вижити | Todos lograron sobrevivir. | Усім удалося вижити. | v
+
+## sleep | Сон | B1 | 4
+el sueño profundo | - | глибокий сон | El niño tiene un sueño profundo. | Дитина міцно спить. | enye
+la pesadilla | - | жахіття | Esta noche tuve una pesadilla. | Цієї ночі мені наснилося жахіття. | ll
+el insomnio | - | безсоння | Sufro de insomnio. | Я страждаю на безсоння. | -
+la siesta | - | сієста, денний сон | Mi abuelo duerme la siesta. | Мій дідусь спить удень. | ie
+bostezar | - | позіхати | No puedo dejar de bostezar. | Не можу перестати позіхати. | z
+roncar | - | хропіти | Mi marido no para de roncar. | Мій чоловік безперестанку хропе. | r_ini
+quedarse dormido | - | заснути; проспати | Es fácil quedarse dormido aquí. | Тут легко заснути. | refl
+
+## phrasal4 | Дієслово + de, a, con 3 | B1 | 4
+darse cuenta de | - | усвідомити, помітити | Tardé en darme cuenta de mi error. | Я не одразу помітив свою помилку. | refl
+echar de menos | - | сумувати за | Voy a echar de menos esta ciudad. | Я сумуватиму за цим містом. | ch
+superar | - | подолати | Quiero superar mis miedos. | Я хочу подолати свої страхи. | inf
+aparecer | - | з'являтися | Las llaves van a aparecer. | Ключі знайдуться. | c_th
+parecerse a | - | бути схожим на | Dicen que me parezco a mi padre. | Кажуть, я схожий на тата. | refl
+pelearse | - | битися, сваритися | Los hermanos suelen pelearse. | Брати часто сваряться. | refl
+fijarse en | - | звертати увагу на | Tienes que fijarte en los detalles. | Треба звертати увагу на деталі. | refl
+
+## sequence | Послідовність подій | B1 | 4
+al principio | - | спочатку | Al principio no entendía nada. | Спочатку я нічого не розумів. | c_th
+de repente | - | раптом | De repente se fue la luz. | Раптом зникло світло. | r_ini
+luego | - | потім | Luego fuimos a cenar. | Потім ми пішли вечеряти. | ue
+al final | - | зрештою, наприкінці | Al final todo salió bien. | Зрештою все вийшло добре. | stress_l
+por fin | - | нарешті | Por fin tengo vacaciones. | Нарешті в мене відпустка. | -
+después de que | - | після того як | Llamó después de que te fuiste. | Він подзвонив, після того як ти пішов. | acc
+antes de que | - | перш ніж | Vamos antes de que cierren. | Ходімо, поки не зачинили. | subj
+
+## music | Музика | B1 | 4
+el grupo de música | - | гурт | Toco en un grupo de música. | Я граю в гурті. | acc
+la letra de la canción | - | текст пісні | No recuerdo la letra de la canción. | Я не пам'ятаю тексту пісні. | cion
+el ritmo | - | ритм | Me gusta el ritmo de esta canción. | Мені подобається ритм цієї пісні. | r_ini
+el instrumento | - | інструмент (музичний) | ¿Tocas algún instrumento? | Ти граєш на якомусь інструменті? | -
+el coro | - | хор | Mi madre canta en un coro. | Моя мама співає в хорі. | r
+la batería musical | - | ударна установка | Toca la batería musical muy bien. | Він дуже добре грає на ударних. | io
+la lista de reproducción | - | плейлист | He hecho una lista de reproducción. | Я склав плейлист. | cc
+
+## workday | Робочий графік | B1 | 4
+el turno | - | зміна; черга | Hoy tengo turno de noche. | Сьогодні в мене нічна зміна. | r
+las horas extra | - | понаднормові | Este mes hago horas extra. | Цього місяця я працюю понаднормово. | x
+el día libre | - | вихідний день | Mañana es mi día libre. | Завтра мій вихідний. | b
+la baja médica | - | лікарняний | Estoy de baja médica. | Я на лікарняному. | j
+la nómina | - | розрахунковий лист, зарплата | Recibo la nómina a fin de mes. | Я отримую зарплату наприкінці місяця. | acc
+la sala de reuniones | - | переговорна | La sala de reuniones está ocupada. | Переговорна зайнята. | r_ini
+la jornada laboral | - | робочий день (тривалість) | Mi jornada laboral es de ocho horas. | Мій робочий день — вісім годин. | j
+
+## it_git | Git і версії коду | B1 | 4
+el control de versiones | - | контроль версій | Usamos un control de versiones. | Ми користуємося контролем версій. | v
+el cambio de código | - | зміна в коді | Es un cambio de código pequeño. | Це невелика зміна в коді. | acc
+la descripción | - | опис | Escribe una descripción clara. | Напиши зрозумілий опис. | cion
+la diferencia | - | відмінність | No veo la diferencia. | Я не бачу різниці. | c_th
+revertir | - | скасувати (зміну) | Tenemos que revertir el cambio. | Нам треба скасувати зміну. | v
+el conflicto | - | конфлікт | Hay un conflicto en este archivo. | У цьому файлі конфлікт. | c_k
+el autor del cambio | - | автор зміни | ¿Quién es el autor del cambio? | Хто автор зміни? | au
+
+## it_mobile | Мобільний застосунок | B1 | 4
+sincronizar | - | синхронізувати | Quiero sincronizar mis contactos. | Я хочу синхронізувати контакти. | z
+la tienda de aplicaciones | - | магазин застосунків | Búscala en la tienda de aplicaciones. | Пошукай у магазині застосунків. | ie
+el tamaño de la pantalla | - | розмір екрана | ¿Cuál es el tamaño de la pantalla? | Який розмір екрана? | enye
+el modo oscuro | - | темний режим | Prefiero el modo oscuro. | Я волію темний режим. | sc_k
+el atajo | - | швидке посилання; короткий шлях | Conozco un atajo. | Я знаю коротший шлях. | j
+tocar la pantalla | - | торкнутися екрана | Tienes que tocar la pantalla. | Треба торкнутися екрана. | ll
+vibrar | - | вібрувати | El móvil no para de vibrar. | Телефон безперестанку вібрує. | v
+
+## ai_prompt | Як писати запит ШІ | B1 | 4
+el papel de experto | - | роль експерта | Dale el papel de experto. | Дай йому роль експерта. | x
+paso a paso | - | крок за кроком | Explícalo paso a paso. | Поясни це крок за кроком. | s
+la lista de puntos | - | список пунктів | Quiero una lista de puntos. | Я хочу список пунктів. | -
+el límite de palabras | - | ліміт слів | Hay un límite de palabras. | Є ліміт слів. | acc
+expresar | - | висловлювати | No sé cómo expresar esto. | Не знаю, як це висловити. | x
+concretar | - | уточнювати | ¿Puedes concretar un poco más? | Можеш трохи уточнити? | c_k
+repetir | - | повторювати | ¿Puede repetir, por favor? | Можете повторити, будь ласка? | r_ini
+
+## docs_setup | Документація: встановлення | B1 | 4
+el inicio rápido | - | швидкий старт | Empieza por el inicio rápido. | Почни зі швидкого старту. | acc
+la instalación | - | встановлення | La instalación tarda cinco minutos. | Встановлення триває п'ять хвилин. | cion
+la configuración | - | конфігурація | Revisa la configuración. | Перевір конфігурацію. | cion
+la línea de comandos | - | командний рядок | Se usa desde la línea de comandos. | Нею користуються з командного рядка. | acc
+la ruta del archivo | - | шлях до файлу | La ruta del archivo no es correcta. | Шлях до файлу неправильний. | r_ini
+la solución de problemas | - | усунення несправностей | Lee la solución de problemas. | Прочитай про усунення несправностей. | cion
+el paquete de instalación | - | інсталяційний пакет | Descarga el paquete de instalación. | Завантаж інсталяційний пакет. | qu
