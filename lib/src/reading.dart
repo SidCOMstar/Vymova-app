@@ -6,6 +6,7 @@ library;
 
 import 'de/de_reading.dart';
 import 'edition.dart';
+import 'es/es_reading.dart';
 import 'us_english.dart';
 import 'words.dart';
 
@@ -51,8 +52,8 @@ class ReadEntry {
 }
 
 /// Ім’я файлу озвучки для слова словничка.
-String glossAsset(String en) => isDe
-    ? 'assets/audio/g_${fileKey(en)}.ogg'
+String glossAsset(String en) => isDe || isEs
+    ? 'assets/audio/g_${accentKey(en)}.ogg'
     : 'assets/audio/g_${en.toLowerCase().replaceAll(RegExp('[^a-z0-9-]'), '_')}.ogg';
 
 /// Шматок речення: слово (можна торкнутися) або розділові знаки.
@@ -66,8 +67,8 @@ class ReadToken {
   String get key => normalizeWord(text);
 }
 
-/// Літери слова: у Vymova DE також умлаути й ß.
-const _letters = 'A-Za-zÄÖÜäöüß';
+/// Літери слова: у Vymova DE також умлаути й ß, у Vymova ES — á, ñ тощо.
+const _letters = 'A-Za-zÄÖÜäöüßÁÉÍÓÚÑáéíóúñ';
 
 String normalizeWord(String raw) => raw
     .replaceAll('’', "'")
@@ -93,6 +94,7 @@ List<ReadToken> tokenize(String sentence) {
 /// Можливі основні форми: спершу саме слово, потім довші основи.
 List<String> wordVariants(String w) {
   if (isDe) return _deVariants(w);
+  if (isEs) return _esVariants(w);
   final v = <String>[];
   void add(String s) {
     if (s.length >= 2 && !v.contains(s)) v.add(s);
@@ -160,6 +162,31 @@ List<String> _deVariants(String w) {
   return [w, ...v];
 }
 
+/// Іспанські закінчення: archivos → archivo, veces → vez, nueva → nuevo,
+/// condiciones → condición. Форми дієслів записано у словничку читання.
+List<String> _esVariants(String w) {
+  final v = <String>[];
+  const rules = [
+    ('ciones', 'ción'),
+    ('siones', 'sión'),
+    ('ces', 'z'),
+    ('s', ''),
+    ('es', ''),
+    ('as', 'o'),
+    ('a', 'o'),
+  ];
+  for (final (suf, rep) in rules) {
+    if (!w.endsWith(suf) || w.length - suf.length < 2) continue;
+    final base = w.substring(0, w.length - suf.length) + rep;
+    if (!v.contains(base)) v.add(base);
+  }
+  return [w, ...v];
+}
+
+/// Слово з words.dart без артикля: «el gato» → «gato».
+String _bareEs(String s) =>
+    s.toLowerCase().replaceFirst(RegExp(r'^(el|la|los|las) '), '');
+
 /// Слово з words.dart без артикля: «der Hund» → «hund».
 String _bareDe(String s) =>
     s.toLowerCase().replaceFirst(RegExp(r'^(der|die|das|sich) '), '');
@@ -167,7 +194,9 @@ String _bareDe(String s) =>
 /// Словничок читання поточного видання.
 List<Gloss> get readingGlossary => isDe
     ? deReadingGlossary
-    : isFr || isEs || isIt
+    : isEs
+    ? esReadingGlossary
+    : isFr || isIt
     ? const []
     : _enReadingGlossary;
 
@@ -183,6 +212,8 @@ final Map<String, Word> _wordByEn = () {
         map.putIfAbsent(_bareDe(w.en), () => w);
         final pl = w.plural;
         if (pl != null && pl != '-') map.putIfAbsent(_bareDe(pl), () => w);
+      } else if (isEs) {
+        map.putIfAbsent(_bareEs(w.en), () => w);
       } else {
         map.putIfAbsent(w.en.toLowerCase(), () => w);
       }

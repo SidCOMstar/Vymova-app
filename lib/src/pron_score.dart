@@ -195,9 +195,16 @@ enum PairHeard { target, other, unclear }
 /// Точний збіг важить найбільше; інакше переможець має бути
 /// схожим (≥ 0,75) і помітно ближчим за суперника.
 PairHeard classifyPair(String heard, String target, String other) {
-  final h = splitWords(heard);
-  final t = target.toLowerCase().replaceAll('ß', 'ss');
-  final o = other.toLowerCase().replaceAll('ß', 'ss');
+  // У Vymova ES порівнюємо звуки з наголосом: vaca = «baca», але papa ≠ papá.
+  final h = isEs
+      ? splitWords(heard).map(esPairSound).toList()
+      : splitWords(heard);
+  final t = isEs
+      ? esPairSound(target)
+      : target.toLowerCase().replaceAll('ß', 'ss');
+  final o = isEs
+      ? esPairSound(other)
+      : other.toLowerCase().replaceAll('ß', 'ss');
   if (h.contains(t)) return PairHeard.target;
   if (h.contains(o)) return PairHeard.other;
   var st = 0.0;

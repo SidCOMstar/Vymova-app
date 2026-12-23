@@ -9,6 +9,7 @@ library;
 
 import 'de/de_reading.dart';
 import 'edition.dart';
+import 'es/es_reading.dart';
 import 'us_english.dart';
 
 /// Одне речення тексту з перекладом.
@@ -63,7 +64,9 @@ class ReadText {
 /// Тексти поточного видання (у Vymova FR, ES і IT текстів ще нема).
 List<ReadText> get readTexts => isDe
     ? deReadTexts
-    : isFr || isEs || isIt
+    : isEs
+    ? esReadTexts
+    : isFr || isIt
     ? const []
     : _enReadTexts;
 

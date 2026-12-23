@@ -59,6 +59,12 @@ def key(text: str) -> str:
     return out
 
 
+def pair_key(text: str) -> str:
+    """Для слів тренажера важливий і наголос (papa ≠ papá), як esPairSound."""
+    return ' '.join(key(w) + ("'" if re.search('[áéíóú][ns]?$', w) else '')
+                    for w in re.findall('[a-záéíóúüñ]+', text.lower()))
+
+
 def to16k(a: np.ndarray, rate: int) -> np.ndarray:
     g = gcd(rate, 16000)
     return resample_poly(a, 16000 // g, rate // g).astype(np.float32)
@@ -88,7 +94,7 @@ def hiss(a: np.ndarray) -> float:
 
 def only_theta(name: str, text: str) -> bool:
     t = text.lower()
-    return (name[0] in 'wx' and bool(re.search('z|c[eiéí]', t))
+    return (name[0] in 'wxmg' and bool(re.search('z|c[eiéí]', t))
             and not re.search('s|ch|x|j|t|g[eiéí]', t))
 
 
@@ -108,7 +114,8 @@ def main() -> None:
         def judge(audio: np.ndarray, rate: int) -> tuple[float, str, float]:
             a = to16k(audio, rate)
             heard, h = hear(rec, a), hiss(a) if only_theta(name, text) else -99.0
-            want, got = key(text), key(heard)
+            k_ = pair_key if name[0] == 'm' else key
+            want, got = k_(text), k_(heard)
             miss = 0.0 if want == got else 1.2 - SequenceMatcher(None, want, got).ratio()
             return miss + max(0.0, h - MAX_HISS) / 100, heard, h
 
@@ -121,7 +128,7 @@ def main() -> None:
             if partner not in voices:
                 voices[partner] = Supertonic(ROOT / 'build' / 'voices', PARTNER_SID if partner else MAIN_SID)
             v = voices[partner]
-            take = finish(v.say(text, name[0] in 'wx'), v.rate)
+            take = finish(v.say(text, name[0] in 'wxmg'), v.rate)
             j = judge(take, v.rate)
             if j[0] < best[0]:
                 best, keep, rate = j, take, v.rate

@@ -38,6 +38,9 @@ _STR = r"'((?:[^'\\]|\\.)*)'"
 _WORD = re.compile(r"Word\(" + r",\s*".join([_STR] * 5))
 _SAY = re.compile(r"Say\(" + r",\s*".join([_STR] * 3) + r"(, partner: true)?")
 _LETTER_WORD = re.compile(r"LetterWord\(" + _STR)
+_MIN_PAIR = re.compile(r"MinPair\(" + r",\s*".join([_STR] * 4))
+_READ_LINE = re.compile(r"ReadLine\(" + r",\s*".join([_STR] * 2))
+_GLOSS = re.compile(r"Gloss\(" + _STR)
 
 
 def unescape(s: str) -> str:
@@ -51,6 +54,11 @@ def file_key(word: str) -> str:
     return re.sub('[^a-z0-9]', '_', w)
 
 
+def accent_key(word: str) -> str:
+    """Як accentKey у lib/src/edition.dart: papá → papa1."""
+    return file_key(re.sub('[áéíóú]', lambda m: file_key(m[0]) + '1', word.lower()))
+
+
 def jobs() -> list[tuple[str, str, bool]]:
     """(файл, текст, чи це співрозмовник)."""
     out = {}
@@ -61,6 +69,15 @@ def jobs() -> list[tuple[str, str, bool]]:
         out[f'p_{m[1]}.ogg'] = (unescape(m[2]), bool(m[4]))
     for m in _LETTER_WORD.finditer((SRC / 'es_letters.dart').read_text(encoding='utf-8')):
         out[f'x_{file_key(unescape(m[1]))}.ogg'] = (unescape(m[1]) + '.', False)
+    sounds = (SRC / 'es_sounds.dart').read_text(encoding='utf-8')
+    for m in _MIN_PAIR.finditer(sounds):
+        for w in (m[1], m[3]):
+            out[f'm_{accent_key(w)}.ogg'] = (w + '.', False)
+    reading = (SRC / 'es_reading.dart').read_text(encoding='utf-8')
+    for m in _READ_LINE.finditer(reading):
+        out[f'r_{m[1]}.ogg'] = (unescape(m[2]), False)
+    for m in _GLOSS.finditer(reading):
+        out[f'g_{accent_key(m[1])}.ogg'] = (m[1] + '.', False)
     return [(k, *v) for k, v in out.items()]
 
 
@@ -123,7 +140,7 @@ def main() -> None:
         if partner not in voices:
             voices[partner] = Supertonic(args.voices, PARTNER_SID if partner else MAIN_SID)
         v = voices[partner]
-        audio = finish(v.say(text, name[0] in 'wx'), v.rate)
+        audio = finish(v.say(text, name[0] in 'wxmg'), v.rate)
         sf.write(args.out / name, audio, v.rate, format='OGG', subtype='VORBIS')
 
 
