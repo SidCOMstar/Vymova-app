@@ -1,0 +1,145 @@
+# B1 частина 6. Формат як у words_0_a1_1.txt.
+
+## history | Історія | B1 | 6
+guerra | la guerra | le guerre | війна | La guerra è finita. | Війна закінчилася. | gu
+pace | la pace | - | мир | Vogliamo la pace. | Ми хочемо миру. | ci
+re | il re | i re | король | Il re aveva dieci cavalli. | У короля було десять коней. | -
+medioevo | il Medioevo | - | середньовіччя | La torre è del Medioevo. | Вежа із середньовіччя. | -
+fortezza | la fortezza | le fortezze | фортеця | La fortezza è sulla collina. | Фортеця на пагорбі. | z
+decennio | il decennio | i decenni | десятиліття | È cambiato molto in un decennio. | За десятиліття багато змінилося. | doppie
+rivoluzione | la rivoluzione | le rivoluzioni | революція | È stata una rivoluzione. | Це була революція. | z
+
+## photos | Фотографії | B1 | 6
+fotografare | fotografare | - | фотографувати | Mi piace fotografare la gente. | Мені подобається фотографувати людей. | r
+macchina_fotografica | la macchina fotografica | le macchine fotografiche | фотоапарат | Ho comprato una macchina fotografica. | Я купив фотоапарат. | ch
+flash | il flash | i flash | спалах | Spegni il flash! | Вимкни спалах! | -
+album | l'album | gli album | альбом | L'album della nonna è pesante. | Бабусин альбом важкий. | art_l
+scatto | lo scatto | gli scatti | знімок | È uno scatto perfetto. | Це ідеальний знімок. | art_lo
+sfondo_sfocato | lo sfondo sfocato | gli sfondi sfocati | розмитий фон | Mi piace lo sfondo sfocato. | Мені подобається розмитий фон. | art_lo
+in_primo_piano | in primo piano | - | на передньому плані | In primo piano c'è un gatto. | На передньому плані кіт. | r
+
+## pet_care | Догляд за тваринами | B1 | 6
+veterinario | il veterinario | i veterinari | ветеринар | Il veterinario ama gli animali. | Ветеринар любить тварин. | -
+guinzaglio | il guinzaglio | i guinzagli | повідець | Il cane porta il guinzaglio. | Собака на повідку. | gli
+dare_da_mangiare | dare da mangiare | - | годувати | Devi dare da mangiare al gatto. | Треба погодувати кота. | cia
+portare_a_spasso | portare a spasso | - | вигулювати | Chi vuole portare a spasso il cane? | Хто хоче вигуляти собаку? | doppie
+canile | il canile | i canili | притулок для собак | L'abbiamo preso al canile. | Ми взяли його з притулку. | -
+ciotola_del_cane | la ciotola del cane | le ciotole del cane | собача миска | La ciotola del cane è vuota. | Собача миска порожня. | cia
+lettiera | la lettiera | le lettiere | котячий туалет | Bisogna pulire la lettiera. | Треба почистити котячий туалет. | doppie
+
+## body_lang | Мова тіла | B1 | 6
+linguaggio_del_corpo | il linguaggio del corpo | - | мова тіла | Il linguaggio del corpo dice tutto. | Мова тіла каже все. | gu
+sorridere | sorridere | - | усміхатися | Prova a sorridere! | Спробуй усміхнутися! | stress3
+sguardo | lo sguardo | gli sguardi | погляд | Ha uno sguardo dolce. | У нього ніжний погляд. | art_lo
+aggrottare_la_fronte | aggrottare la fronte | - | супити чоло | Non aggrottare la fronte! | Не супся! | doppie
+alzare_le_spalle | alzare le spalle | - | знизувати плечима | Sa solo alzare le spalle. | Він лише знизує плечима. | z
+abbracciare | abbracciare | - | обіймати | Ti voglio abbracciare! | Я хочу тебе обійняти! | cia
+stringere_la_mano | stringere la mano | - | тиснути руку | È educato stringere la mano. | Ввічливо потиснути руку. | gi
+
+## hiking | Піші походи | B1 | 6
+vetta | la vetta | le vette | вершина | Siamo arrivati in vetta. | Ми дійшли до вершини. | doppie
+scarponi | gli scarponi | - | туристичні черевики | I miei scarponi sono bagnati. | Мої черевики мокрі. | r
+panorama | il panorama | i panorami | краєвид | Il panorama è fantastico. | Краєвид фантастичний. | -
+ripido | ripido | - | крутий | Il sentiero è ripido. | Стежка крута. | stress3
+salita | la salita | le salite | підйом | La salita è lunga. | Підйом довгий. | -
+discesa | la discesa | le discese | спуск | La discesa è pericolosa. | Спуск небезпечний. | sc
+borraccia | la borraccia | le borracce | фляга | Riempi la borraccia! | Наповни флягу! | cia
+
+## delays | Затримки | B1 | 6
+annullato | annullato | - | скасований | Il treno è stato annullato. | Потяг скасовано. | doppie
+ingorgo | l'ingorgo | gli ingorghi | затор | Siamo fermi in un ingorgo. | Ми стоїмо в заторі. | art_l
+lavori_in_corso | i lavori in corso | - | дорожні роботи | Attenzione, lavori in corso! | Увага, дорожні роботи! | r
+deviazione | la deviazione | le deviazioni | об'їзд | C'è una deviazione. | Тут об'їзд. | z
+sciopero | lo sciopero | gli scioperi | страйк | Oggi c'è sciopero dei treni. | Сьогодні страйк на залізниці. | art_lo
+attesa | l'attesa | le attese | очікування | L'attesa è di un'ora. | Чекати годину. | doppie
+puntualita | la puntualità | - | пунктуальність | La puntualità non è il suo forte. | Пунктуальність — не його сильна сторона. | accento
+
+## diet | Харчування | B1 | 6
+alimentazione | l'alimentazione | - | харчування | Un'alimentazione sana è importante. | Здорове харчування важливе. | z
+vegano | vegano | - | веганський | Il menù ha un piatto vegano. | У меню є веганська страва. | -
+caloria | la caloria | le calorie | калорія | Non conto le calorie. | Я не рахую калорій. | accento_i
+proteina | la proteina | le proteine | білок (поживна речовина) | I fagioli hanno molte proteine. | У квасолі багато білка. | r
+senza_zucchero | senza zucchero | - | без цукру | Bevo il caffè senza zucchero. | Я п'ю каву без цукру. | ch
+dimagrire | dimagrire | - | худнути | Il gatto deve dimagrire. | Котові треба схуднути. | r
+sano_ed_equilibrato | sano ed equilibrato | - | здоровий і збалансований | Un pranzo sano ed equilibrato. | Здоровий і збалансований обід. | qu
+
+## phrasal6 | Корисні дієслова 6 | B1 | 6
+prepararsi | prepararsi | - | готуватися | Mi preparo per l'esame. | Я готуюся до іспиту. | r
+offrire | offrire | - | пропонувати, пригощати | Ti offro un caffè. | Я пригощу тебе кавою. | doppie
+prendere_nota | prendere nota | - | записувати | Puoi prendere nota? | Можеш записати? | r
+accogliere | accogliere | - | приймати, вітати | Ci hanno accolto con un sorriso. | Нас зустріли з усмішкою. | stress3
+riflettere | riflettere | - | розмірковувати | Devo riflettere un momento. | Мені треба хвилинку подумати. | stress3
+passare_a | passare a | - | переходити на | Passiamo a un altro argomento. | Перейдімо до іншої теми. | doppie
+aggiungere | aggiungere | - | додавати | Vuoi aggiungere qualcosa? | Хочеш щось додати? | stress3
+
+## if_would | Якби: condizionale | B1 | 6
+sarei | sarei | - | я був би (essere) | Con te sarei felice. | З тобою я був би щасливий. | -
+avrei | avrei | - | я мав би (avere) | Senza figli avrei più tempo. | Без дітей я мав би більше часу. | r
+potrei | potrei | - | я міг би (potere) | Potrei venire domani. | Я міг би прийти завтра. | -
+farei | farei | - | я зробив би (fare) | Io non lo farei. | Я б цього не робив. | r
+andrei | andrei | - | я пішов би (andare) | Andrei a piedi, ma piove. | Я пішов би пішки, але йде дощ. | -
+nel_caso | nel caso | - | у разі якщо | Prendi l'ombrello, nel caso piova. | Візьми парасольку, раптом піде дощ. | s_z
+al_posto_tuo | al posto tuo | - | на твоєму місці | Al posto tuo resterei a casa. | На твоєму місці я лишився б удома. | -
+
+## promises | Обіцянки | B1 | 6
+promessa | la promessa | le promesse | обіцянка | Una promessa è una promessa. | Обіцянка є обіцянка. | doppie
+mantenere | mantenere | - | дотримувати | Bisogna mantenere la parola. | Треба дотримувати слова. | -
+fiducia | la fiducia | - | довіра | Ho fiducia in te. | Я тобі довіряю. | cia
+parola_d_onore | la parola d'onore | le parole d'onore | слово честі | Ti do la mia parola d'onore. | Даю тобі слово честі. | -
+garantire | garantire | - | гарантувати | Non posso garantire niente. | Я нічого не можу гарантувати. | r
+deludere | deludere | - | розчаровувати | Non ti voglio deludere. | Я не хочу тебе розчарувати. | stress3
+giurare | giurare | - | клястися | Lo giuro, non sono stato io! | Клянуся, це не я! | cia
+
+## neighbours | Сусіди | B1 | 6
+vicinato | il vicinato | - | сусідство, сусіди | Il vicinato è tranquillo. | Сусідство спокійне. | ci
+condominio | il condominio | i condomini | багатоквартирний будинок | Nel condominio vivono dieci famiglie. | У будинку живе десять родин. | -
+regolamento | il regolamento | i regolamenti | правила | Il regolamento vieta la musica di notte. | Правила забороняють музику вночі. | -
+citofono | il citofono | i citofoni | домофон | Il citofono non funziona. | Домофон не працює. | stress3
+fare_rumore | fare rumore | - | шуміти | Non fare rumore, dormono! | Не шуми, вони сплять! | -
+pianerottolo | il pianerottolo | i pianerottoli | сходовий майданчик | Ci vediamo sul pianerottolo. | Бачимося на сходовому майданчику. | stress3
+portineria | la portineria | le portinerie | консьєржна | Il pacco è in portineria. | Посилка в консьєржа. | accento_i
+
+## space | Космос | B1 | 6
+spazio | lo spazio | gli spazi | космос, простір | Vorrei volare nello spazio. | Я хотів би полетіти в космос. | art_lo
+pianeta | il pianeta | i pianeti | планета | Il nostro pianeta è blu. | Наша планета блакитна. | -
+razzo | il razzo | i razzi | ракета | Il razzo parte tra un minuto. | Ракета стартує за хвилину. | z_dz
+astronauta | l'astronauta | gli astronauti | астронавт | L'astronauta saluta la Terra. | Астронавт вітає Землю. | stress3
+sistema_solare | il sistema solare | - | Сонячна система | Il sistema solare ha otto pianeti. | У Сонячній системі вісім планет. | r
+satellite | il satellite | i satelliti | супутник | La luna è un satellite. | Місяць — це супутник. | stress3
+universo | l'universo | - | всесвіт | L'universo è infinito. | Всесвіт нескінченний. | art_l
+
+## it_network | IT: мережа | B1 | 6
+router | il router | i router | роутер | Riavvia il router. | Перезапусти роутер. | -
+wi_fi | il Wi-Fi | - | Wi-Fi | Qual è la password del Wi-Fi? | Який пароль від Wi-Fi? | -
+connessione | la connessione | le connessioni | з'єднання | La connessione è instabile. | З'єднання нестабільне. | doppie
+indirizzo_ip | l'indirizzo IP | gli indirizzi IP | IP-адреса | L'indirizzo IP è cambiato. | IP-адреса змінилася. | z
+banda_larga | la banda larga | - | широкосмуговий інтернет | In paese non c'è la banda larga. | У селі немає швидкого інтернету. | -
+firewall | il firewall | i firewall | брандмауер | Il firewall blocca il sito. | Брандмауер блокує сайт. | stress3
+modem | il modem | i modem | модем | Il modem è sotto il divano. | Модем під диваном. | -
+
+## it_release | IT: випуск версії | B1 | 6
+lancio | il lancio | i lanci | запуск, випуск | Il lancio è domani. | Випуск завтра. | cia
+distribuire | distribuire | - | розповсюджувати, розгортати | Possiamo distribuire la nuova versione. | Можемо випустити нову версію. | -
+senza_errori | senza errori | - | без помилок | Il test è finito senza errori. | Тест завершився без помилок. | z
+versione_beta | la versione beta | le versioni beta | бета-версія | Provo la versione beta. | Я пробую бета-версію. | -
+stabile | stabile | - | стабільний | Questa versione è stabile. | Ця версія стабільна. | stress3
+tornare_indietro | tornare indietro | - | повернутися назад | Non si può più tornare indietro. | Назад уже не повернешся. | -
+funzionalita | la funzionalità | le funzionalità | функціональність, можливість | È una nuova funzionalità. | Це нова можливість. | accento
+
+## ai_code | ШІ пише код | B1 | 6
+suggerimento | il suggerimento | i suggerimenti | підказка, пропозиція | Accetto il suggerimento. | Я приймаю пропозицію. | doppie
+completamento | il completamento | i completamenti | доповнення, автодоповнення | Il completamento del codice è comodo. | Автодоповнення коду зручне. | -
+ristrutturare | ristrutturare | - | перебудувати, рефакторити | È ora di ristrutturare il codice. | Час рефакторити код. | doppie
+commentare | commentare | - | коментувати | Ricordati di commentare il codice. | Не забувай коментувати код. | doppie
+revisione | la revisione | le revisioni | рецензія, перевірка | La revisione è finita. | Перевірка закінчена. | s_z
+frammento | il frammento | i frammenti | фрагмент | Copia questo frammento. | Скопіюй цей фрагмент. | doppie
+sbagliare | sbagliare | - | помилятися | Anche l'IA può sbagliare. | ШІ теж може помилятися. | gli
+
+## docs_tutorial | Документація: покрокові інструкції | B1 | 6
+esercizio | l'esercizio | gli esercizi | вправа | L'esercizio è facile. | Вправа легка. | z
+principiante | il principiante | i principianti | початківець | Il corso è per principianti. | Курс для початківців. | ci
+avanzato | avanzato | - | просунутий | È un livello avanzato. | Це просунутий рівень. | z
+passaggio_successivo | il passaggio successivo | i passaggi successivi | наступний крок | Vai al passaggio successivo. | Перейди до наступного кроку. | cia
+seguire | seguire | - | дотримуватися, іти за | Devi seguire le istruzioni. | Треба дотримуватися інструкції. | gu
+dettagliato | dettagliato | - | детальний | La guida è molto dettagliata. | Посібник дуже детальний. | gli
+pratica | la pratica | le pratiche | практика | Serve molta pratica. | Потрібно багато практики. | stress3

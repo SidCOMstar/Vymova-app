@@ -1,0 +1,145 @@
+# B1 частина 8. Формат як у words_0_a1_1.txt.
+
+## at_border | На кордоні | B1 | 8
+controllo_passaporti | il controllo passaporti | i controlli passaporti | паспортний контроль | C'è coda al controllo passaporti. | На паспортному контролі черга. | doppie
+frontiera | la frontiera | le frontiere | кордон, пункт пропуску | Aspettiamo alla frontiera da ore. | Ми годинами чекаємо на кордоні. | r
+visto_d_ingresso | il visto d'ingresso | i visti d'ingresso | в'їзна віза | Non serve il visto d'ingresso. | В'їзна віза не потрібна. | doppie
+ingresso_nel_paese | l'ingresso nel paese | gli ingressi nel paese | в'їзд у країну | L'ingresso nel paese è gratuito. | В'їзд у країну безкоштовний. | doppie
+documentazione_necessaria | la documentazione necessaria | - | потрібні документи | Ha la documentazione necessaria? | У вас є потрібні документи? | z
+scaduto | scaduto | - | прострочений | Il passaporto è scaduto. | Паспорт прострочений. | -
+funzionario | il funzionario | i funzionari | службовець | Il funzionario fa molte domande. | Службовець ставить багато запитань. | z
+
+## stress2 | Стрес 2 | B1 | 8
+pressione | la pressione | le pressioni | тиск | Lavora sotto pressione. | Він працює під тиском. | doppie
+sovraccarico | sovraccarico | - | перевантажений | Sono sovraccarico di lavoro. | Я перевантажений роботою. | stress3
+esausto | esausto | - | виснажений | Sono esausto! | Я виснажений! | stress3
+relax | il relax | - | розслаблення, відпочинок | Domenica solo relax. | У неділю лише відпочинок. | -
+stress | lo stress | - | стрес | Lo stress fa male. | Стрес шкодить. | art_lo
+staccare_la_spina | staccare la spina | - | відключитися, відпочити | Ho bisogno di staccare la spina. | Мені треба відключитися від справ. | doppie
+tensione | la tensione | le tensioni | напруження | Sento la tensione. | Я відчуваю напруження. | -
+
+## advice | Порада | B1 | 8
+consigliare | consigliare | - | радити | Che cosa mi può consigliare? | Що ви можете мені порадити? | gli
+raccomandare | raccomandare | - | рекомендувати, наполегливо радити | Ti posso raccomandare un ristorante. | Можу порекомендувати тобі ресторан. | doppie
+proposta | la proposta | le proposte | пропозиція | È una proposta interessante. | Це цікава пропозиція. | -
+consulenza | la consulenza | le consulenze | консультація | La consulenza è gratuita. | Консультація безкоштовна. | z
+sconsigliare | sconsigliare | - | відраджувати | Lo devo sconsigliare. | Мушу це відрадити. | gli
+piuttosto_che | piuttosto che | - | краще ніж | Piuttosto che cucinare, digiuno. | Краще поголодую, ніж готуватиму. | ch
+convincere | convincere | - | переконувати | Non mi puoi convincere. | Ти мене не переконаєш. | stress3
+
+## phrasal8 | Корисні дієслова 8 | B1 | 8
+andarsene | andarsene | - | іти геть | È ora di andarsene. | Час іти. | stress3
+scendere | scendere | - | виходити (з транспорту), спускатися | Devo scendere alla prossima. | Мені виходити на наступній. | stress3
+accompagnare | accompagnare | - | супроводжувати | Ti posso accompagnare a casa. | Можу провести тебе додому. | gn
+cadere | cadere | - | падати | Attento a non cadere! | Обережно, не впади! | -
+attraversare | attraversare | - | переходити (дорогу) | Guarda prima di attraversare. | Подивися, перш ніж переходити. | doppie
+scappare | scappare | - | тікати | Il criceto vuole scappare. | Хом'як хоче втекти. | doppie
+raggiungere | raggiungere | - | наздоганяти, досягати | Vi raggiungo dopo. | Я приєднаюся до вас пізніше. | stress3
+
+## decorating | Ремонт і декор | B1 | 8
+carta_da_parati | la carta da parati | - | шпалери | La carta da parati è a fiori. | Шпалери в квітах. | -
+dipingere | dipingere | - | фарбувати, малювати | Vogliamo dipingere la cucina. | Ми хочемо пофарбувати кухню. | stress3
+pennello | il pennello | i pennelli | пензель | Il pennello è sporco. | Пензель брудний. | doppie
+vernice | la vernice | le vernici | фарба, лак | Attenzione, vernice fresca! | Обережно, пофарбовано! | ci
+rullo | il rullo | i rulli | валик | Con il rullo si fa prima. | Валиком швидше. | doppie
+ristrutturazione | la ristrutturazione | le ristrutturazioni | ремонт | La ristrutturazione dura mesi. | Ремонт триває місяці. | z
+cantiere | il cantiere | i cantieri | будмайданчик | La casa è un cantiere. | Дім — суцільний будмайданчик. | -
+
+## teamwork | Командна робота | B1 | 8
+spirito_di_squadra | lo spirito di squadra | - | командний дух | Abbiamo un ottimo spirito di squadra. | У нас чудовий командний дух. | art_lo
+accordo | l'accordo | gli accordi | домовленість, угода | Abbiamo un accordo. | У нас домовленість. | doppie
+responsabilita | la responsabilità | le responsabilità | відповідальність | È una grande responsabilità. | Це велика відповідальність. | accento
+dividere | dividere | - | ділити, розподіляти | Possiamo dividere il lavoro. | Можемо розподілити роботу. | stress3
+collaborare | collaborare | - | співпрацювати | È un piacere collaborare con voi. | Приємно з вами співпрацювати. | doppie
+coordinare | coordinare | - | координувати | Chi deve coordinare il gruppo? | Хто має координувати групу? | -
+affidare | affidare | - | доручати | Ti voglio affidare un compito. | Я хочу доручити тобі завдання. | doppie
+
+## formal_mail | Офіційний лист | B1 | 8
+gentile_signora | Gentile signora | - | Шановна пані | Gentile signora, le scrivo per un'informazione. | Шановна пані, пишу вам, щоб дещо дізнатися. | gn
+cordiali_saluti | Cordiali saluti | - | З повагою | Cordiali saluti, Marco Rossi. | З повагою, Марко Россі. | r
+in_allegato | in allegato | - | у вкладенні | In allegato trova il curriculum. | У вкладенні ви знайдете резюме. | doppie
+riguardo_a | riguardo a | - | щодо | Le scrivo riguardo a un problema. | Пишу вам щодо однієї проблеми. | gu
+in_attesa_di | in attesa di | - | в очікуванні на | In attesa di una risposta, la saluto. | Чекаю на відповідь, з повагою. | doppie
+richiesta_formale | la richiesta formale | le richieste formali | офіційний запит | È una richiesta formale. | Це офіційний запит. | ch
+egregio_dottore | Egregio dottore | - | Вельмишановний пане докторе | Egregio dottore, la ringrazio. | Вельмишановний пане докторе, дякую вам. | cia
+
+## bike | Велосипед | B1 | 8
+pista_ciclabile | la pista ciclabile | le piste ciclabili | велодоріжка | La pista ciclabile è nuova. | Велодоріжка нова. | ci
+casco | il casco | i caschi | шолом | Metti il casco! | Одягни шолом! | -
+sellino | il sellino | i sellini | сідло (велосипеда) | Il sellino è troppo alto. | Сідло зависоке. | doppie
+pedale | il pedale | i pedali | педаль | Ho rotto un pedale. | Я зламав педаль. | -
+pompa | la pompa | le pompe | насос | Hai una pompa? | У тебе є насос? | -
+lucchetto | il lucchetto | i lucchetti | навісний замок | Il lucchetto non si apre. | Замок не відчиняється. | ch
+manubrio | il manubrio | i manubri | кермо (велосипеда) | Tieni il manubrio! | Тримай кермо! | r
+
+## returns | Повернення товару | B1 | 8
+restituzione | la restituzione | le restituzioni | повернення (речі) | La restituzione è facile. | Повернути легко. | z
+danneggiato | danneggiato | - | пошкоджений | Il pacco è danneggiato. | Посилка пошкоджена. | cia
+reclamo | il reclamo | i reclami | скарга, рекламація | Vorrei fare un reclamo. | Я хотів би подати скаргу. | -
+rimborsare | rimborsare | - | відшкодувати | Mi devono rimborsare il biglietto. | Мені мають відшкодувати квиток. | r
+entro_trenta_giorni | entro trenta giorni | - | протягом тридцяти днів | Si può cambiare entro trenta giorni. | Можна обміняти протягом тридцяти днів. | cia
+qualita | la qualità | le qualità | якість | La qualità è scarsa. | Якість погана. | accento
+venditore | il venditore | i venditori | продавець | Il venditore non risponde. | Продавець не відповідає. | -
+
+## community | Громада | B1 | 8
+cittadino | il cittadino | i cittadini | громадянин, мешканець | Ogni cittadino può votare. | Кожен громадянин може голосувати. | doppie
+membro | il membro | i membri | член (групи) | Sono membro del coro. | Я член хору. | -
+donazione | la donazione | le donazioni | пожертва | Grazie per la donazione. | Дякуємо за пожертву. | z
+comunita | la comunità | le comunità | громада | La comunità ucraina è grande. | Українська громада велика. | accento
+punto_d_incontro | il punto d'incontro | i punti d'incontro | місце зустрічі | Il bar è il nostro punto d'incontro. | Бар — наше місце зустрічі. | r
+vicina_di_casa | la vicina di casa | le vicine di casa | сусідка | La vicina di casa mi porta i biscotti. | Сусідка приносить мені печиво. | ci
+unito | unito | - | об'єднаний, згуртований | Siamo un quartiere unito. | Ми згуртований район. | -
+
+## recipes | Рецепти | B1 | 8
+pizzico | un pizzico | - | дрібка | Un pizzico di sale. | Дрібка солі. | stress3
+cucchiaino | il cucchiaino | i cucchiaini | чайна ложка | Un cucchiaino di zucchero. | Чайна ложка цукру. | ch
+impasto | l'impasto | gli impasti | тісто | L'impasto deve riposare. | Тісто має постояти. | art_l
+condire | condire | - | заправляти, приправляти | Devi condire l'insalata. | Треба заправити салат. | r
+scolare | scolare | - | зціджувати | È ora di scolare la pasta. | Час зцідити пасту. | -
+a_fuoco_lento | a fuoco lento | - | на малому вогні | Il sugo cuoce a fuoco lento. | Соус вариться на малому вогні. | -
+grattugiare | grattugiare | - | терти на тертці | Puoi grattugiare il formaggio? | Можеш натерти сир? | cia
+
+## skills | Навички | B1 | 8
+punto_forte | il punto forte | i punti forti | сильна сторона | La pazienza è il mio punto forte. | Терпіння — моя сильна сторона. | r
+punto_debole | il punto debole | i punti deboli | слабка сторона | I dolci sono il mio punto debole. | Солодке — моя слабкість. | -
+dotato | dotato | - | обдарований | È un bambino molto dotato. | Це дуже обдарована дитина. | -
+abile | abile | - | вправний | È un cuoco abile. | Він вправний кухар. | stress3
+talento | il talento | i talenti | талант | Hai talento per le lingue. | У тебе талант до мов. | -
+competente | competente | - | компетентний | Il meccanico è competente. | Механік компетентний. | -
+essere_capace | essere capace | - | уміти, бути здатним | Bisogna essere capaci di ascoltare. | Треба вміти слухати. | doppie
+
+## it_install | IT: встановлення | B1 | 8
+installazione | l'installazione | le installazioni | встановлення | L'installazione dura un minuto. | Встановлення триває хвилину. | z
+aggiornamento | l'aggiornamento | gli aggiornamenti | оновлення | C'è un aggiornamento. | Є оновлення. | cia
+riavvio | il riavvio | i riavvii | перезапуск | È necessario un riavvio. | Потрібен перезапуск. | doppie
+chiave_di_licenza | la chiave di licenza | le chiavi di licenza | ліцензійний ключ | Dov'è la chiave di licenza? | Де ліцензійний ключ? | ch
+compatibilita | la compatibilità | - | сумісність | Verifica la compatibilità. | Перевір сумісність. | accento
+annulla | annulla | - | скасувати (кнопка) | Premi «annulla». | Натисни «скасувати». | doppie
+gratis | gratis | - | безкоштовно | L'app è gratis. | Застосунок безкоштовний. | -
+
+## it_os | IT: операційна система | B1 | 8
+sistema_operativo | il sistema operativo | i sistemi operativi | операційна система | Che sistema operativo usi? | Якою операційною системою користуєшся? | r
+memoria_ram | la memoria RAM | - | оперативна пам'ять | La memoria RAM non basta. | Оперативної пам'яті не вистачає. | -
+processo | il processo | i processi | процес | Il processo è bloccato. | Процес завис. | doppie
+pannello_di_controllo | il pannello di controllo | i pannelli di controllo | панель керування | Apri il pannello di controllo. | Відкрий панель керування. | doppie
+barra_delle_applicazioni | la barra delle applicazioni | - | панель завдань | La barra delle applicazioni è in basso. | Панель завдань унизу. | z
+driver | il driver | i driver | драйвер | Manca il driver della stampante. | Немає драйвера принтера. | stress3
+finestra_attiva | la finestra attiva | le finestre attive | активне вікно | Chiudi la finestra attiva. | Закрий активне вікно. | doppie
+
+## ai_translate | ШІ: переклад | B1 | 8
+traduzione_automatica | la traduzione automatica | le traduzioni automatiche | машинний переклад | La traduzione automatica è migliorata. | Машинний переклад покращився. | z
+traduttore | il traduttore | i traduttori | перекладач | Il traduttore ha tradotto male. | Перекладач погано переклав. | doppie
+lingua_di_partenza | la lingua di partenza | le lingue di partenza | мова оригіналу | Scegli la lingua di partenza. | Вибери мову оригіналу. | gu
+lingua_d_arrivo | la lingua d'arrivo | le lingue d'arrivo | мова перекладу | La lingua d'arrivo è l'italiano. | Мова перекладу — італійська. | gu
+alla_lettera | alla lettera | - | дослівно | Non tradurre alla lettera! | Не перекладай дослівно! | doppie
+significato | il significato | i significati | значення | Qual è il significato? | Яке значення? | gn
+modo_di_dire | il modo di dire | i modi di dire | ідіома | È un modo di dire. | Це ідіома. | -
+
+## docs_readme | Документація: README | B1 | 8
+introduzione | l'introduzione | le introduzioni | вступ | L'introduzione è breve. | Вступ короткий. | z
+panoramica | la panoramica | le panoramiche | огляд | Ecco una panoramica del progetto. | Ось огляд проєкту. | stress3
+dipendenza | la dipendenza | le dipendenze | залежність | Installa le dipendenze. | Встанови залежності. | z
+contribuire | contribuire | - | робити внесок | Tutti possono contribuire. | Кожен може зробити внесок. | -
+licenza | la licenza | le licenze | ліцензія | La licenza è libera. | Ліцензія вільна. | z
+uso | l'uso | gli usi | використання | L'uso è semplice. | Користуватися просто. | s_z
+breve | breve | - | короткий | Una breve descrizione. | Короткий опис. | r

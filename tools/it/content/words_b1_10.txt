@@ -1,0 +1,145 @@
+# B1 частина 10. Формат як у words_0_a1_1.txt.
+
+## meetings | Наради | B1 | 10
+ordine_del_giorno | l'ordine del giorno | gli ordini del giorno | порядок денний | L'ordine del giorno è lungo. | Порядок денний довгий. | cia
+verbale | il verbale | i verbali | протокол | Chi scrive il verbale? | Хто пише протокол? | r
+seduta | la seduta | le sedute | засідання | La seduta è aperta. | Засідання відкрито. | -
+posticipare | posticipare | - | переносити на пізніше | Possiamo posticipare la riunione? | Можемо перенести нараду? | ci
+sala_conferenze | la sala conferenze | le sale conferenze | конференц-зала | La sala conferenze è al terzo piano. | Конференц-зала на четвертому поверсі. | z
+moderatore | il moderatore | i moderatori | модератор | Il moderatore guarda l'orologio. | Модератор дивиться на годинник. | r
+prendere_la_parola | prendere la parola | - | брати слово | Posso prendere la parola? | Можна мені слово? | -
+
+## running | Біг | B1 | 10
+maratona | la maratona | le maratone | марафон | Corro la maratona di Roma. | Я біжу Римський марафон. | r
+scarpe_da_corsa | le scarpe da corsa | - | кросівки для бігу | Le scarpe da corsa sono nuove. | Кросівки нові. | -
+distanza | la distanza | le distanze | відстань | La distanza è breve. | Відстань невелика. | z
+resistenza | la resistenza | - | витривалість | Ci vuole molta resistenza. | Потрібна велика витривалість. | z
+passo_veloce | il passo veloce | - | швидкий темп | Mantieni un passo veloce. | Тримай швидкий темп. | doppie
+crampo | il crampo | i crampi | судома | Ho un crampo alla gamba. | У мене судома в нозі. | -
+sudare | sudare | - | пітніти | Comincio a sudare. | Я починаю пітніти. | r
+
+## apologies | Вибачення | B1 | 10
+chiedere_scusa | chiedere scusa | - | просити вибачення | Vorrei chiedere scusa. | Я хотів би вибачитися. | ch
+mi_dispiace | mi dispiace | - | мені шкода | Mi dispiace per il ritardo. | Мені шкода, що я запізнився. | ci
+svista | la svista | le sviste | недогляд | È stata una svista. | Це був недогляд. | -
+pentirsi | pentirsi | - | каятися, шкодувати | Non mi pento di niente. | Я ні про що не шкодую. | r
+vergogna | la vergogna | - | сором | Che vergogna! | Який сором! | gn
+rimediare | rimediare | - | виправити (провину) | Come posso rimediare? | Як мені це виправити? | r
+non_fa_niente | non fa niente | - | нічого страшного | Non fa niente, tranquillo! | Нічого страшного, спокійно! | -
+
+## shipping | Доставка | B1 | 10
+spedizione | la spedizione | le spedizioni | відправлення, доставка | La spedizione costa cinque euro. | Доставка коштує п'ять євро. | z
+spedire | spedire | - | надсилати | Devo spedire un regalo. | Мені треба надіслати подарунок. | -
+corriere | il corriere | i corrieri | кур'єр | Il corriere non trova mai la casa. | Кур'єр ніколи не знаходить будинку. | doppie
+tempi_di_consegna | i tempi di consegna | - | терміни доставки | I tempi di consegna sono lunghi. | Терміни доставки довгі. | gn
+spese_di_spedizione | le spese di spedizione | - | вартість доставки | Le spese di spedizione sono incluse. | Вартість доставки включено. | z
+punto_di_ritiro | il punto di ritiro | i punti di ritiro | пункт видачі | Il punto di ritiro è in edicola. | Пункт видачі в газетному кіоску. | -
+ritirare | ritirare | - | забирати (посилку) | Devo ritirare il pacco. | Мені треба забрати посилку. | r
+
+## eye_care | Догляд за очима | B1 | 10
+lenti_a_contatto | le lenti a contatto | - | контактні лінзи | Porto le lenti a contatto. | Я ношу контактні лінзи. | doppie
+oculista | l'oculista | gli oculisti | окуліст | L'oculista controlla la vista. | Окуліст перевіряє зір. | art_l
+vista | la vista | - | зір; вид | Ho una buona vista. | У мене добрий зір. | -
+miope | miope | - | короткозорий | Il mio cane è miope. | Мій собака короткозорий. | stress3
+presbite | presbite | - | далекозорий (з віком) | A cinquant'anni sono presbite. | У п'ятдесят років я далекозорий. | stress3
+occhiali_da_lettura | gli occhiali da lettura | - | окуляри для читання | Ho perso gli occhiali da lettura. | Я загубив окуляри для читання. | ch
+collirio | il collirio | i colliri | очні краплі | Uso il collirio ogni sera. | Я щовечора користуюся очними краплями. | doppie
+
+## remote_work | Віддалена робота | B1 | 10
+lavorare_da_casa | lavorare da casa | - | працювати з дому | Mi piace lavorare da casa. | Мені подобається працювати з дому. | s_z
+videoconferenza | la videoconferenza | le videoconferenze | відеоконференція | Ho una videoconferenza in pigiama. | У мене відеоконференція в піжамі. | z
+fare_il_pendolare | fare il pendolare | - | їздити на роботу | Sono stanco di fare il pendolare. | Я втомився їздити на роботу. | r
+flessibile | flessibile | - | гнучкий | L'orario è flessibile. | Графік гнучкий. | stress3
+orario_di_lavoro | l'orario di lavoro | gli orari di lavoro | робочий час | L'orario di lavoro è cambiato. | Робочий час змінився. | art_l
+reperibile | reperibile | - | доступний (на зв'язку) | Non sono reperibile la sera. | Увечері я не на зв'язку. | stress3
+scrivania | la scrivania | le scrivanie | письмовий стіл | Sulla scrivania dorme il gatto. | На письмовому столі спить кіт. | accento_i
+
+## phrasal10 | Корисні дієслова 10 | B1 | 10
+disturbare | disturbare | - | турбувати | Non vorrei disturbare. | Не хотів би турбувати. | -
+recuperare_il_tempo | recuperare il tempo | - | надолужити час | Dobbiamo recuperare il tempo perso. | Треба надолужити втрачений час. | r
+resistere | resistere | - | витримати, встояти | Non riesco a resistere alla pizza. | Я не можу встояти перед піцою. | stress3
+ingrassare | ingrassare | - | набирати вагу | Non voglio ingrassare. | Я не хочу набирати вагу. | doppie
+disdire_un_impegno | disdire un impegno | - | скасувати зустріч | Ho dovuto disdire un impegno. | Мені довелося скасувати зустріч. | gn
+sperimentare | sperimentare | - | експериментувати, випробовувати | Mi piace sperimentare in cucina. | Я люблю експериментувати на кухні. | r
+occuparsi | occuparsi | - | займатися, дбати | Io mi occupo della cena. | Я займуся вечерею. | doppie
+
+## sensations | Відчуття на дотик | B1 | 10
+liscio | liscio | - | гладкий | La pietra è liscia. | Камінь гладкий. | sc
+scivoloso | scivoloso | - | слизький | Attenzione, il pavimento è scivoloso! | Обережно, підлога слизька! | sc
+ruvido | ruvido | - | шорсткий | La lingua del gatto è ruvida. | Язик у кота шорсткий. | stress3
+morbido | morbido | - | м'який | Il cuscino è morbido. | Подушка м'яка. | stress3
+duro | duro | - | твердий | Il pane di ieri è duro. | Учорашній хліб твердий. | r
+appiccicoso | appiccicoso | - | липкий | Le mani sono appiccicose di miele. | Руки липкі від меду. | doppie
+bagnato | bagnato | - | мокрий | Il cane è bagnato e felice. | Собака мокрий і щасливий. | gn
+
+## theatre | Театр | B1 | 10
+rappresentazione | la rappresentazione | le rappresentazioni | вистава | La rappresentazione è finita tardi. | Вистава закінчилася пізно. | z
+prima | la prima | le prime | прем'єра | Stasera c'è la prima. | Сьогодні прем'єра. | r
+applauso | l'applauso | gli applausi | оплески | Un applauso per gli attori! | Оплески акторам! | stress3
+opera | l'opera | le opere | опера; твір | L'opera dura quattro ore. | Опера триває чотири години. | stress3
+guardaroba_del_teatro | il guardaroba del teatro | - | театральний гардероб | Il guardaroba del teatro chiude presto. | Гардероб театру зачиняється рано. | gu
+spettatore | lo spettatore | gli spettatori | глядач | Uno spettatore si è addormentato. | Один глядач заснув. | art_lo
+prove | le prove | - | репетиції | Le prove sono ogni sera. | Репетиції щовечора. | -
+
+## home_safety | Безпека вдома | B1 | 10
+rilevatore_di_fumo | il rilevatore di fumo | i rilevatori di fumo | датчик диму | Il rilevatore di fumo suona quando cucino. | Датчик диму дзвонить, коли я готую. | r
+estintore | l'estintore | gli estintori | вогнегасник | L'estintore è in corridoio. | Вогнегасник у коридорі. | art_l
+uscita_di_emergenza | l'uscita di emergenza | le uscite di emergenza | запасний вихід | Dov'è l'uscita di emergenza? | Де запасний вихід? | sc
+cassetta_del_pronto_soccorso | la cassetta del pronto soccorso | - | аптечка | Prendi la cassetta del pronto soccorso! | Візьми аптечку! | doppie
+allarme | l'allarme | gli allarmi | сигналізація | L'allarme suona da un'ora. | Сигналізація виє вже годину. | doppie
+cortocircuito | il cortocircuito | i cortocircuiti | коротке замикання | È stato un cortocircuito. | Це було коротке замикання. | stress3
+serratura | la serratura | le serrature | замок (у дверях) | Ho cambiato la serratura. | Я замінив замок. | doppie
+
+## rumours | Чутки | B1 | 10
+pettegolezzo | il pettegolezzo | i pettegolezzi | плітка | È solo un pettegolezzo. | Це лише плітка. | z
+segreto | il segreto | i segreti | таємниця | Ti dico un segreto. | Скажу тобі таємницю. | r
+diffondere | diffondere | - | поширювати | Non diffondere bugie! | Не поширюй брехні! | stress3
+bugia | la bugia | le bugie | брехня | È una bugia! | Це брехня! | accento_i
+verita | la verità | le verità | правда | Dimmi la verità. | Скажи мені правду. | accento
+a_quanto_pare | a quanto pare | - | нібито, як видно | A quanto pare si sposano. | Нібито вони одружуються. | qu
+segretamente | segretamente | - | таємно | Si vedono segretamente. | Вони таємно зустрічаються. | -
+
+## exams | Іспити | B1 | 10
+orale | orale | - | усний | L'esame orale è domani. | Усний іспит завтра. | r
+scritto_a_mano | scritto a mano | - | написаний від руки | Un testo scritto a mano. | Текст, написаний від руки. | doppie
+prova_scritta | la prova scritta | le prove scritte | письмова робота | La prova scritta dura tre ore. | Письмова робота триває три години. | doppie
+bigliettino | il bigliettino | i bigliettini | шпаргалка, записка | Il professore ha trovato il bigliettino. | Професор знайшов шпаргалку. | gli
+ansia | l'ansia | - | тривога, хвилювання | L'ansia passa con la pratica. | Хвилювання минає з практикою. | art_l
+promosso | promosso | - | той, хто склав іспит | Promosso con il massimo dei voti! | Склав на найвищий бал! | doppie
+ripassare | ripassare | - | повторювати (матеріал) | Devo ripassare i verbi. | Мені треба повторити дієслова. | doppie
+
+## it_printer | IT: принтер | B1 | 10
+cartuccia | la cartuccia | le cartucce | картридж | La cartuccia è finita. | Картридж закінчився. | cia
+toner | il toner | i toner | тонер | Il toner costa molto. | Тонер дорогий. | r
+inceppato | inceppato | - | застряглий (про папір) | La carta è inceppata. | Папір застряг. | doppie
+scansionare | scansionare | - | сканувати | Devo scansionare il contratto. | Мені треба відсканувати договір. | r
+fronte_e_retro | fronte e retro | - | двосторонній (друк) | Stampa fronte e retro. | Друкуй з обох боків. | -
+stampa | la stampa | le stampe | друк; преса | La stampa è a colori. | Друк кольоровий. | -
+a_colori | a colori | - | кольоровий | Vorrei una stampa a colori. | Я хотів би кольоровий друк. | -
+
+## it_chat | IT: чат | B1 | 10
+chat | la chat | le chat | чат | La chat di famiglia non dorme mai. | Сімейний чат ніколи не спить. | ch
+chat_di_gruppo | la chat di gruppo | le chat di gruppo | груповий чат | È nella chat di gruppo. | Це є в груповому чаті. | ch
+messaggio_vocale | il messaggio vocale | i messaggi vocali | голосове повідомлення | Il messaggio vocale dura dieci minuti! | Голосове повідомлення триває десять хвилин! | cia
+in_linea | in linea | - | онлайн, на зв'язку | È in linea, ma non risponde. | Він онлайн, але не відповідає. | -
+conferma_di_lettura | la conferma di lettura | le conferme di lettura | позначка «прочитано» | Ho disattivato la conferma di lettura. | Я вимкнув позначку «прочитано». | doppie
+sta_scrivendo | sta scrivendo | - | друкує (у чаті) | Sta scrivendo da cinque minuti. | Він друкує вже п'ять хвилин. | -
+silenzioso | silenzioso | - | тихий, без звуку | Il telefono è silenzioso. | Телефон без звуку. | z
+
+## ai_limits | ШІ: обмеження | B1 | 10
+allucinazione | l'allucinazione | le allucinazioni | галюцинація | È un'allucinazione del modello. | Це галюцинація моделі. | z
+limitazione | la limitazione | le limitazioni | обмеження | Ogni modello ha delle limitazioni. | Кожна модель має обмеження. | z
+cautela | la cautela | - | обережність | Usalo con cautela. | Користуйся обережно. | -
+pregiudizio | il pregiudizio | i pregiudizi | упередження | Il modello può avere pregiudizi. | Модель може мати упередження. | cia
+errato | errato | - | помилковий | La data è errata. | Дата помилкова. | doppie
+ricontrollare | ricontrollare | - | перевіряти ще раз | È meglio ricontrollare. | Краще перевірити ще раз. | doppie
+aggiornato | aggiornato | - | оновлений, актуальний | I dati non sono aggiornati. | Дані неактуальні. | cia
+
+## docs_errors | Документація: помилки | B1 | 10
+causa | la causa | le cause | причина, спричинення | Qual è la causa del guasto? | Яка причина несправності? | stress3
+arresto_anomalo | l'arresto anomalo | gli arresti anomali | аварійне завершення | C'è stato un arresto anomalo. | Сталося аварійне завершення. | doppie
+soluzione_temporanea | la soluzione temporanea | le soluzioni temporanee | тимчасове рішення | È solo una soluzione temporanea. | Це лише тимчасове рішення. | z
+codice_di_errore | il codice di errore | i codici di errore | код помилки | Annota il codice di errore. | Запиши код помилки. | doppie
+registro | il registro | i registri | журнал, реєстр | L'errore è nel registro. | Помилка в журналі. | gi
+imprevisto | imprevisto | - | непередбачений | Errore imprevisto. | Непередбачена помилка. | -
+fallito | fallito | - | невдалий | Tentativo fallito, riprova. | Невдала спроба, спробуй ще. | doppie

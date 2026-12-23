@@ -8,4 +8,5 @@ const itLevels = <Level>[
   Level('0', 'Рівень 0', 'Перші 50 слів'),
   Level('A1', 'Рівень A1', 'Слова на кожен день'),
   Level('A2', 'Рівень A2', 'Passato prossimo, плани, робота і IT'),
+  Level('B1', 'Рівень B1', 'Imperfetto, condizionale, побут, робота і ШІ'),
 ];
