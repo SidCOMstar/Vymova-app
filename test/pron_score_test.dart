@@ -6,8 +6,9 @@ import 'package:repeat/src/pron_score.dart';
 import 'package:repeat/src/pronunciation.dart';
 import 'package:sherpa_onnx/sherpa_onnx.dart' as so;
 
-// Vymova FR порівнює звуки, а не літери: її правила в fr_sound_test.dart.
-const _letters = isFr ? 'Vymova FR порівнює звуки' : null;
+// Vymova FR і IT порівнюють звуки, а не літери: їхні правила
+// в fr_sound_test.dart та it_sound_test.dart.
+const _letters = isFr || isIt ? 'Vymova FR і IT порівнюють звуки' : null;
 
 void main() {
   test('exact word is 100', () {

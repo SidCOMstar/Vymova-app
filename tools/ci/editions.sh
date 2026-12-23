@@ -1,10 +1,10 @@
 #!/usr/bin/env bash
-# Які видання збирати: друкує, наприклад, "de" або "uk usa de fr".
+# Які видання збирати: друкує, наприклад, "de" або "uk usa de fr it".
 # Використання: editions.sh <базовий коміт>
 # Якщо змінено лише файли одного видання — збираємо тільки його.
 # Спільний код (або невідома база) — збираємо всі.
 set -u
-ALL="uk usa de fr"
+ALL="uk usa de fr it"
 base="${1:-}"
 if [ -z "$base" ] || ! git cat-file -e "$base^{commit}" 2>/dev/null; then
   echo "$ALL"; exit 0
@@ -21,6 +21,7 @@ while IFS= read -r f; do
   case "$f" in
     lib/src/de/*|assets/audio_de/*|assets/asr_de/*|tools/de/*|android/app/src/de/*) add de ;;
     lib/src/fr/*|assets/audio_fr/*|assets/asr_fr/*|tools/fr/*|android/app/src/fr/*) add fr ;;
+    lib/src/it/*|assets/audio_it/*|assets/asr_it/*|tools/it/*|android/app/src/it/*) add it ;;
     lib/src/us_english.dart|assets/audio_us/*|tools/usa/*|android/app/src/usa/*) add usa ;;
     assets/audio/*|android/app/src/uk/*|tools/kokoro/*) add uk ;;
     tools/ci/*|*.md) ;;

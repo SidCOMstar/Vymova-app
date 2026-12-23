@@ -1,0 +1,185 @@
+"""Збирає lib/src/it/*.dart (слова, букви, речення й діалоги Vymova IT)
+з tools/it/content/*.txt.
+
+Запуск (потрібен piper-tts для транскрипції):  python3 tools/it/build_it.py
+"""
+from __future__ import annotations
+
+import re
+import sys
+from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).parent))
+from it_ipa import ipa_word  # noqa: E402
+
+ROOT = Path(__file__).resolve().parents[2]
+CONTENT = Path(__file__).parent / 'content'
+OUT = ROOT / 'lib' / 'src' / 'it'
+HEADER = ('// ЗГЕНЕРОВАНО tools/it/build_it.py з tools/it/content/{} — не редагуй вручну.\n'
+          '// ignore_for_file: lines_longer_than_80_chars\n')
+
+TIPS = {
+    'doppie': 'Подвоєна приголосна звучить довше, ніби на ній коротка зупинка: gatto — «ґат-то», nonna — «нон-на». Від цього залежить зміст: penna — ручка, pena — жаль.',
+    'vocali': 'Кожну голосну вимовляй чітко, навіть без наголосу: o лишається «о», e лишається «е».',
+    'ci': 'c перед e та i читається як «ч»: cena, cinque.',
+    'gi': 'g перед e та i читається як «дж» одним звуком: gelato, oggi.',
+    'ch': 'ch читається як «к», а gh — як «ґ»: chiave, ghiaccio. h тут лише «захищає» твердий звук.',
+    'cia': 'У cia, cio, gia, gio літера i не читається, вона лише пом\'якшує c та g: ciao — «чао», giorno — «джорно».',
+    'gli': 'gli читається як м\'яке довге «льї»: figlio — «фільльо». Не «ґлі».',
+    'gn': 'gn читається як м\'яке довге «нь»: bagno — «баньньо».',
+    'gu': 'gu перед голосною читається як «ґу» разом з нею: guidare — «ґуїдаре», guancia — «ґуанча».',
+    'sc': 'sc перед e та i читається як «ш»: pesce — «пеш-ше».',
+    'z': 'z тут читається як «ц»: grazie — «ґраціє», pizza — «піцца».',
+    'z_dz': 'z тут читається як «дз»: zero — «дзеро», mezzo — «меддзо».',
+    's_z': 'Одне s між голосними зазвичай читається як «з»: casa — «каза». На півдні Італії почуєш і «каса».',
+    'r': 'r дзвінке, кінчиком язика, як українське «р». Подвоєне rr — довге: birra.',
+    'h': 'h ніколи не читається: hotel — «отель», hobby — «обі».',
+    'qu': 'qu читається як «ку» разом з наступною голосною: quattro — «кваттро», acqua — «аккуа».',
+    'accento': 'Значок над останньою голосною показує наголос: читай її сильно й коротко — caffè, città, lunedì.',
+    'accento_i': 'Наголос на i: farmacia — «фармачІя», polizia — «поліцІя».',
+    'stress3': 'Наголос на третьому складі від кінця. На письмі його не видно, тож запам\'ятай на слух: tavolo — «тАволо», telefono — «телЕфоно».',
+    'art_lo': 'Перед z, ps, gn та s з приголосною артикль il стає lo, а i — gli: lo zucchero, gli studenti.',
+    'art_l': 'Перед голосною артикль скорочується до l\' і читається разом зі словом: l\'acqua — «лаккуа».',
+    'genere': 'Закінчення обманює: la mano, la foto, la moto — жіночий рід, а il cinema — чоловічий.',
+}
+
+
+def cname(key: str) -> str:
+    a, *rest = key.split('_')
+    return '_' + a + ''.join(x.capitalize() for x in rest)
+
+
+def dart_str(s: str) -> str:
+    return "'" + s.replace('\\', '\\\\').replace("'", "\\'") + "'"
+
+
+# Рід іменників з l' без множини або з незвичною множиною (l'uovo — le uova).
+GENDER_L = {
+    "l'acqua": 'f', "l'uovo": 'm', "l'orecchio": 'm', "l'olio": 'm', "l'aglio": 'm', "l'uva": 'f', "l'età": 'f',
+    "l'acqua frizzante": 'f',
+}
+
+
+def rows(pattern: str):
+    """(файл, № рядка, рядок) без порожніх і коментарів."""
+    for f in sorted(CONTENT.glob(pattern)):
+        for n, line in enumerate(f.read_text(encoding='utf-8').splitlines(), 1):
+            line = line.strip()
+            if line and not line.startswith('# '):
+                yield f, n, line
+
+
+def gender_l(it: str, plural: str) -> str | None:
+    """Рід слова з l': за списком або за артиклем множини."""
+    if it in GENDER_L:
+        return GENDER_L[it]
+    return 'm' if plural.startswith('gli ') else 'f' if plural.startswith('le ') else None
+
+
+def build_words():
+    groups, seen, used = [], set(), set()
+    for f, n, line in rows('words_*.txt'):
+        if line.startswith('## '):
+            gid, title, level, part = [x.strip() for x in line[3:].split('|')]
+            groups.append((gid, title, level, int(part), []))
+            continue
+        cols = [x.strip() for x in line.split('|')]
+        if len(cols) != 7:
+            sys.exit(f'{f.name}:{n}: треба 7 колонок, є {len(cols)}')
+        wid, it, plural, uk, sent, sent_uk, tip = cols
+        if tip != '-' and tip not in TIPS:
+            sys.exit(f'{f.name}:{n}: невідома підказка {tip}')
+        if not re.fullmatch('[a-z0-9_]+', wid) or wid in seen:
+            sys.exit(f'{f.name}:{n}: поганий id або повтор: {wid}')
+        seen.add(wid)
+        named = {} if plural == '-' else {'plural': plural}
+        if it.startswith("l'"):
+            gender = gender_l(it, plural)
+            if not gender:
+                sys.exit(f'{f.name}:{n}: не вказано рід {it}')
+            named['gender'] = gender
+        args = [wid, it, ipa_word(it), uk, sent, sent_uk]
+        out = [dart_str(a) for a in args]
+        if tip != '-':
+            used.add(tip)
+            out.append(f'tip: {cname(tip)}')
+        out += [f'{k}: {dart_str(v)}' for k, v in named.items()]
+        groups[-1][4].append('    Word(' + ', '.join(out) + '),')
+    lines = [HEADER.format('words_*.txt') + "import '../words.dart';", '']
+    lines += [f'const {cname(t)} = {dart_str(TIPS[t])};' for t in sorted(used)]
+    lines += ['', 'const itGroups = <WordGroup>[']
+    for gid, title, level, part, words in groups:
+        extra = (f', level: {dart_str(level)}' if level != '0' else '') + (f', part: {part}' if part != 1 else '')
+        lines += [f'  WordGroup({dart_str(gid)}, {dart_str(title)}{extra}, [', *words, '  ]),']
+    lines.append('];')
+    write('it_words.dart', lines, f'{len(groups)} груп, {len(seen)} слів')
+
+
+def build_letters():
+    lines = [HEADER.format('letters.txt') + "import '../letters.dart';", '', 'const itLetters = <Letter>[']
+    count = 0
+    for f, n, line in rows('letters.txt'):
+        if line.startswith('## '):
+            ch, name = [x.strip() for x in line[3:].split('|')]
+            if count:
+                lines.append('  ]),')
+            count += 1
+            lines.append(f"  Letter({dart_str(ch)}, {dart_str('/' + name + '/')}, [")
+            continue
+        cols = [x.strip() for x in line.split('|')]
+        if len(cols) != 3:
+            sys.exit(f'{f.name}:{n}: треба 3 колонки')
+        sound, rule, words = cols
+        ws = ', '.join(f'LetterWord({dart_str(w)}, {dart_str(ipa_word(w))})'
+                       for w in (x.strip() for x in words.split(',')))
+        lines.append(f'    LetterSound({dart_str(sound)}, {dart_str(rule)}, [{ws}]),')
+    lines += ['  ]),', '];']
+    write('it_letters.dart', lines, f'{count} букв')
+
+
+def build_phrases():
+    talks = []
+    for f, n, line in rows('phrases_*.txt'):
+        if line.startswith('##'):
+            cols = [x.strip() for x in line[2:].split('|')]
+            if len(cols) != 6 or cols[4] not in ('S', 'D'):
+                sys.exit(f'{f.name}:{n}: поганий заголовок')
+            talks.append(dict(id=cols[0], title=cols[1], about=cols[2], part=int(cols[3]), dialogue=cols[4] == 'D',
+                              groups=[g.strip() for g in cols[5].split(',')],
+                              level=f.stem.split('_')[1].upper(), lines=[]))
+            continue
+        it, uk = [x.strip() for x in line[1:].split('|')]
+        partner = line[0] == 'P'
+        if line[0] not in 'P-' or (partner and not talks[-1]['dialogue']):
+            sys.exit(f'{f.name}:{n}: поганий рядок')
+        talks[-1]['lines'].append((it, uk, partner))
+    if len({t['id'] for t in talks}) != len(talks):
+        sys.exit('Повтор id у фразах')
+    lines = [HEADER.format('phrases_*.txt') + "import '../phrases.dart';", '']
+    for name, dialogue in (('itSentenceSets', False), ('itDialogues', True)):
+        lines.append(f'const {name} = <Talk>[')
+        for t in talks:
+            if t['dialogue'] != dialogue:
+                continue
+            gs = ', '.join(dart_str(g) for g in t['groups'])
+            lines.append(f"  Talk({dart_str(t['id'])}, {dart_str(t['title'])}, {dart_str(t['about'])},"
+                         f" level: '{t['level']}', part: {t['part']}, groups: [{gs}],"
+                         + (' isDialogue: true,' if dialogue else '') + ' [')
+            for i, (it, uk, partner) in enumerate(t['lines'], 1):
+                lines.append(f"    Say({dart_str(t['id'] + str(i))}, {dart_str(it)}, {dart_str(uk)}"
+                             + (', partner: true' if partner else '') + '),')
+            lines.append('  ]),')
+        lines += ['];', '']
+    write('it_phrases.dart', lines, f"{len(talks)} наборів і діалогів, {sum(len(t['lines']) for t in talks)} реплік")
+
+
+def write(name: str, lines: list[str], what: str):
+    OUT.mkdir(parents=True, exist_ok=True)
+    (OUT / name).write_text('\n'.join(lines).rstrip('\n') + '\n', encoding='utf-8')
+    print(f'lib/src/it/{name}: {what}')
+
+
+if __name__ == '__main__':
+    build_words()
+    build_letters()
+    build_phrases()

@@ -41,7 +41,12 @@ void main() {
       await show(TalkListScreen(audio: audio, progress: p));
       await tester.tap(find.text('Діалоги'));
       await tester.pumpAndSettle();
-      expect(find.text(isDe ? 'У пекарні' : 'У кафе'), findsOneWidget);
+      final first = isDe
+          ? 'У пекарні'
+          : isIt
+          ? 'У барі'
+          : 'У кафе';
+      expect(find.text(first), findsOneWidget);
       await show(LevelTestListScreen(audio: audio, progress: p));
       for (final l in levels) {
         await show(LevelTestScreen(level: l, audio: audio, progress: p));

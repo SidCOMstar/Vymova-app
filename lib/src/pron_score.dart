@@ -7,6 +7,7 @@ library;
 
 import 'edition.dart';
 import 'fr/fr_sound.dart';
+import 'it/it_sound.dart';
 
 enum PronVerdict { good, close, bad }
 
@@ -34,8 +35,14 @@ class PronResult {
       : PronVerdict.bad;
 }
 
-List<String> splitWords(String text) =>
-    isFr ? frWords(text) : _splitLatin(text);
+/// Vymova FR і IT порівнюють звуки, а не літери.
+const _bySound = isFr || isIt;
+
+List<String> splitWords(String text) => isFr
+    ? frWords(text)
+    : isIt
+    ? itWords(text)
+    : _splitLatin(text);
 
 List<String> _splitLatin(String text) => text
     .toLowerCase()
@@ -73,8 +80,8 @@ double wordSimilarity(String target, String heard) {
       1 -
       _levenshtein(target, heard) /
           (target.length > heard.length ? target.length : heard.length);
-  // У французькій порівнюємо звуки, а не літери: хвостик — уже інший звук.
-  if (isFr) return base;
+  // Порівнюємо звуки, а не літери: хвостик — уже інший звук.
+  if (_bySound) return base;
   // «dog» → «doggy», «fast» → «faster»: основа слова вимовлена.
   if (target.length >= 3 && heard.startsWith(target)) {
     if (_usualTail(target, heard.substring(target.length))) {
@@ -102,9 +109,9 @@ bool _usualTail(String target, String tail) {
   return isDe && target.length == 4 && const {'e', 'en', 'n'}.contains(t);
 }
 
-/// Слова або (Vymova FR) їхні звукові ключі: mère і mer звучать однаково.
-List<String> _soundWords(String text) => isFr
-    ? [for (final w in splitWords(text)) frSound(w)]
+/// Слова або (Vymova FR і IT) їхні звукові ключі: mère і mer звучать однаково.
+List<String> _soundWords(String text) => _bySound
+    ? [for (final w in splitWords(text)) isIt ? itSound(w) : frSound(w)]
           .where((k) => k.isNotEmpty)
           .toList()
     : splitWords(text);
@@ -116,7 +123,7 @@ PronResult scorePronunciation(String target, String heard) {
   if (t.isEmpty) return PronResult(heard: heard, score: 0);
   if (h.isEmpty) return const PronResult(heard: '', score: 0);
   // Ті самі звуки, лише інакше поділені на слова: «loiseau», «la mère».
-  if (isFr && t.join() == h.join()) {
+  if (_bySound && t.join() == h.join()) {
     return PronResult(heard: heard.trim(), score: 100);
   }
   // Кандидати: кожне почуте слово і пари сусідніх, склеєні

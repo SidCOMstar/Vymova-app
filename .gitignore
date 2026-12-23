@@ -58,3 +58,4 @@ tools/kokoro/letters.dart
 assets/asr/*.onnx
 assets/asr_de/*.onnx
 assets/asr_fr/*.onnx
+assets/asr_it/*.onnx

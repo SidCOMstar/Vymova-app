@@ -18,6 +18,9 @@ import 'pron_score.dart';
 /// У Vymova FR — французька Kroko (~68 МБ) в assets/asr_fr: потокова
 /// модель (OnlineRecognizer), теж без підказок.
 ///
+/// У Vymova IT — багатомовна NeMo FastConformer (~138 МБ) в assets/asr_it,
+/// теж без підказок. Вона може відповісти кирилицею (див. it_sound.dart).
+///
 /// Два проходи: спершу розпізнавач слухає без підказки (так, як почув би
 /// носій мови), а якщо не почув слово, то ще раз із підказкою очікуваного
 /// слова. Упізнав лише з підказкою = «майже».
@@ -36,7 +39,12 @@ class PronunciationChecker {
       ? 'assets/asr_de'
       : isFr
       ? 'assets/asr_fr'
+      : isIt
+      ? 'assets/asr_it'
       : 'assets/asr';
+
+  /// Моделі NeMo: інший тип і без підказок.
+  static const _isNemo = isDe || isIt;
 
   so.OfflineRecognizer? _recognizer;
 
@@ -77,11 +85,12 @@ class PronunciationChecker {
             joiner: paths['joiner$_suffix']!,
           ),
           tokens: paths['tokens.txt']!,
-          modelType: isDe ? 'nemo_transducer' : '',
+          modelType: _isNemo ? 'nemo_transducer' : '',
           numThreads: 2,
           debug: false,
         ),
-        decodingMethod: 'modified_beam_search',
+        // Модель Vymova IT перевірено саме з greedy_search.
+        decodingMethod: isIt ? 'greedy_search' : 'modified_beam_search',
         hotwordsScore: 4,
       );
       _recognizer = await so.OfflineRecognizer.createAsync(config);
@@ -156,7 +165,7 @@ class PronunciationChecker {
     final recognizer = _recognizer!;
     final address = recognizer.ptr.address;
     final config = recognizer.config;
-    final hotword = isDe ? null : toHotword(target, _tokens);
+    final hotword = _isNemo ? null : toHotword(target, _tokens);
     try {
       // Розпізнавання займає частку секунди, але робимо його не в
       // головному потоці, щоб інтерфейс не підвисав.
@@ -193,8 +202,8 @@ class PronunciationChecker {
     String target,
     String other,
   ) async {
-    // У Vymova FR тренажера звуків ще нема.
-    if (isFr || !await warmUp()) return null;
+    // У Vymova FR і IT тренажера звуків ще нема.
+    if (isFr || isIt || !await warmUp()) return null;
     final recognizer = _recognizer!;
     final address = recognizer.ptr.address;
     final config = recognizer.config;
@@ -260,8 +269,10 @@ LoadedAudio? loadSamples(String wavPath) {
   }
   final gain = peak > 0.01 && peak < 0.5 ? 0.5 / peak : 1.0;
   // Тиша на краях (0,25 с і 0,5 с) допомагає з короткими словами.
-  final pre = rate ~/ 4;
-  final out = Float32List(s.length + pre * 3);
+  // Модель Vymova IT без секунди тиші з обох боків губить окремі слова.
+  final pre = isIt ? rate : rate ~/ 4;
+  final post = isIt ? rate : pre * 2;
+  final out = Float32List(pre + s.length + post);
   for (var i = 0; i < s.length; i++) {
     out[pre + i] = s[i] * gain;
   }

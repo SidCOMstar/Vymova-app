@@ -5,23 +5,27 @@ import 'package:flutter/services.dart' show appFlavor;
 ///   flutter build apk --flavor usa   → Vymova USA (американська вимова)
 ///   flutter build apk --flavor de    → Vymova DE (німецька мова)
 ///   flutter build apk --flavor fr    → Vymova FR (французька мова)
+///   flutter build apk --flavor it    → Vymova IT (італійська мова)
 /// Код і екрани спільні. UK і USA мають спільні слова й картинки (USA —
-/// з американськими замінами), а у Vymova DE і Vymova FR свій вміст
-/// (lib/src/de/, lib/src/fr/), свої звуки й модель розпізнавання.
-/// VYMOVA_USA / VYMOVA_DE / VYMOVA_FR — щоб перевірити видання тестами:
+/// з американськими замінами), а у Vymova DE, FR і IT свій вміст
+/// (lib/src/de/, lib/src/fr/, lib/src/it/), свої звуки й модель розпізнавання.
+/// VYMOVA_USA / VYMOVA_DE / VYMOVA_FR / VYMOVA_IT — щоб перевірити видання тестами:
 /// flutter test --dart-define=VYMOVA_USA=true
 const bool isUsa = appFlavor == 'usa' || bool.fromEnvironment('VYMOVA_USA');
 const bool isDe = appFlavor == 'de' || bool.fromEnvironment('VYMOVA_DE');
 const bool isFr = appFlavor == 'fr' || bool.fromEnvironment('VYMOVA_FR');
+const bool isIt = appFlavor == 'it' || bool.fromEnvironment('VYMOVA_IT');
 
 /// Англійські видання: спільні слова, картинки й прогрес.
-const bool isEnglish = !isDe && !isFr;
+const bool isEnglish = !isDe && !isFr && !isIt;
 
 /// Назва застосунку, як її бачить користувач.
 const String appName = isDe
     ? 'Vymova DE'
     : isFr
     ? 'Vymova FR'
+    : isIt
+    ? 'Vymova IT'
     : isUsa
     ? 'Vymova USA'
     : 'Vymova';
@@ -31,6 +35,8 @@ const String ttsLanguage = isDe
     ? 'de-DE'
     : isFr
     ? 'fr-FR'
+    : isIt
+    ? 'it-IT'
     : isUsa
     ? 'en-US'
     : 'en-GB';
@@ -40,26 +46,31 @@ const String langName = isDe
     ? 'німецька'
     : isFr
     ? 'французька'
+    : isIt
+    ? 'італійська'
     : 'англійська';
 const String langInstr = isDe
     ? 'німецькою'
     : isFr
     ? 'французькою'
+    : isIt
+    ? 'італійською'
     : 'англійською';
 
 /// Папка зі звуками: британські в assets/audio, американські в
 /// assets/audio_us, німецькі в assets/audio_de, французькі
-/// в assets/audio_fr (кожна лише у своєму виданні).
+/// в assets/audio_fr, італійські в assets/audio_it (кожна лише у своєму виданні).
 String audioAsset(String asset) {
   if (!asset.startsWith('assets/audio/')) return asset;
   final name = asset.substring('assets/audio/'.length);
   if (isDe) return 'assets/audio_de/$name';
   if (isFr) return 'assets/audio_fr/$name';
+  if (isIt) return 'assets/audio_it/$name';
   if (isUsa) return 'assets/audio_us/$name';
   return asset;
 }
 
-/// Ім'я файлу зі слова: лише a-z, 0-9 і _ (ä → ae, ß → ss; у Vymova FR
+/// Ім'я файлу зі слова: лише a-z, 0-9 і _ (ä → ae, ß → ss; у Vymova FR і IT
 /// ще é → e. У Vymova DE файли з é вже названо через _: x_caf_.ogg).
 String fileKey(String word) {
   final w = word
@@ -68,16 +79,16 @@ String fileKey(String word) {
       .replaceAll('ö', 'oe')
       .replaceAll('ü', 'ue')
       .replaceAll('ß', 'ss');
-  return (isFr ? foldAccents(w) : w).replaceAll(RegExp('[^a-z0-9]'), '_');
+  return (isFr || isIt ? foldAccents(w) : w).replaceAll(RegExp('[^a-z0-9]'), '_');
 }
 
-/// Французькі літери без значків: é → e, ç → c, œ → oe (малі літери).
+/// Французькі й італійські літери без значків: é → e, ç → c, œ → oe (малі літери).
 String foldAccents(String s) => s
     .replaceAll(RegExp('[àâ]'), 'a')
     .replaceAll('ç', 'c')
     .replaceAll(RegExp('[éèêë]'), 'e')
-    .replaceAll(RegExp('[îï]'), 'i')
-    .replaceAll('ô', 'o')
+    .replaceAll(RegExp('[îïì]'), 'i')
+    .replaceAll(RegExp('[ôò]'), 'o')
     .replaceAll('œ', 'oe')
     .replaceAll(RegExp('[ùû]'), 'u')
     .replaceAll('’', "'");
@@ -108,11 +119,22 @@ String frText(String uk) => uk
     .replaceAll('британськ', 'французьк')
     .replaceAll('Британ', 'Франц');
 
+/// Текст українською для Vymova IT: «англійською» → «італійською» тощо.
+String itText(String uk) => uk
+    .replaceAll('по-англійськи', 'по-італійськи')
+    .replaceAll('по-британськи', 'по-італійськи')
+    .replaceAll('англійськ', 'італійськ')
+    .replaceAll('британці', 'італійці')
+    .replaceAll('британськ', 'італійськ')
+    .replaceAll('Британ', 'Італ');
+
 /// Текст для поточного видання.
 String edText(String uk) => isDe
     ? deText(uk)
     : isFr
     ? frText(uk)
+    : isIt
+    ? itText(uk)
     : isUsa
     ? usText(uk)
     : uk;
