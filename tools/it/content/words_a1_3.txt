@@ -1,0 +1,136 @@
+# A1 частина 3.
+
+## colours2 | Кольори 2 | A1 | 3
+marrone | marrone | - | коричневий | L'orso è marrone. | Ведмідь коричневий. | r
+grigio | grigio | - | сірий | Il cielo è grigio. | Небо сіре. | cia
+rosa | rosa | - | рожевий | Il maiale è rosa. | Свиня рожева. | s_z
+viola | viola | - | фіолетовий | Porto una gonna viola. | Я ношу фіолетову спідницю. | -
+azzurro | azzurro | - | блакитний | Oggi il cielo è azzurro. | Сьогодні небо блакитне. | z_dz
+chiaro | chiaro | - | світлий; зрозумілий | La stanza è chiara. | Кімната світла. | ch
+scuro | scuro | - | темний | Il pane scuro è buono. | Темний хліб смачний. | r
+
+## food3 | Продукти | A1 | 3
+pasta | la pasta | - | паста, макарони | Mangio la pasta ogni giorno. | Я їм пасту щодня. | -
+prosciutto | il prosciutto | i prosciutti | шинка | Un panino con il prosciutto. | Бутерброд із шинкою. | sc
+sale | il sale | - | сіль | Mi passi il sale? | Передаси мені сіль? | vocali
+pepe | il pepe | - | перець (чорний) | Senza pepe, per favore. | Без перцю, будь ласка. | vocali
+farina | la farina | - | борошно | Per la pizza serve la farina. | Для піци потрібне борошно. | -
+olio | l'olio | - | олія | L'olio d'oliva è buono. | Оливкова олія смачна. | art_l
+succo | il succo | i succhi | сік | Un succo d'arancia, per favore. | Апельсиновий сік, будь ласка. | doppie
+
+## transport2 | Транспорт 2 | A1 | 3
+bicicletta | la bicicletta | le biciclette | велосипед | Vado al lavoro in bicicletta. | Я їжджу на роботу велосипедом. | ci
+taxi | il taxi | i taxi | таксі | Prendiamo un taxi! | Візьмімо таксі! | -
+tram | il tram | i tram | трамвай | Il tram è pieno. | Трамвай повний. | r
+metro | la metro | le metro | метро | La metro arriva tra un minuto. | Метро прийде за хвилину. | genere
+fermata | la fermata | le fermate | зупинка | Dov'è la fermata dell'autobus? | Де автобусна зупинка? | r
+nave | la nave | le navi | корабель | La nave è molto grande. | Корабель дуже великий. | vocali
+barca | la barca | le barche | човен | Il pesce guida la barca. | Риба керує човном. | r
+
+## home3 | Дім 3 | A1 | 3
+armadio | l'armadio | gli armadi | шафа | La giacca è nell'armadio. | Куртка в шафі. | art_l
+divano | il divano | i divani | диван | Il cane dorme sul divano. | Собака спить на дивані. | -
+lampada | la lampada | le lampade | лампа | La lampada è rotta. | Лампа зламана. | stress3
+scaffale | lo scaffale | gli scaffali | полиця | I libri sono sullo scaffale. | Книжки на полиці. | art_lo
+tappeto | il tappeto | i tappeti | килим | Il tappeto è rosso. | Килим червоний. | doppie
+specchio | lo specchio | gli specchi | дзеркало | Il gatto guarda lo specchio. | Кіт дивиться в дзеркало. | art_lo
+frigorifero | il frigorifero | i frigoriferi | холодильник | Il latte è nel frigorifero. | Молоко в холодильнику. | stress3
+
+## city3 | Місто 3 | A1 | 3
+piazza | la piazza | le piazze | площа | Ci vediamo in piazza. | Побачимося на площі. | z
+ponte | il ponte | i ponti | міст | Il ponte è vecchio. | Міст старий. | -
+chiesa | la chiesa | le chiese | церква | La chiesa è in centro. | Церква в центрі. | ch
+mercato | il mercato | i mercati | ринок | Compro la frutta al mercato. | Я купую фрукти на ринку. | r
+semaforo | il semaforo | i semafori | світлофор | Il semaforo è rosso. | На світлофорі червоне. | stress3
+angolo | l'angolo | gli angoli | ріг, кут | Il bar è all'angolo. | Бар на розі. | stress3
+citta | la città | le città | місто | Roma è una bella città. | Рим гарне місто. | accento
+
+## outside | Природа навколо | A1 | 3
+albero | l'albero | gli alberi | дерево | L'albero è alto. | Дерево високе. | stress3
+fiore | il fiore | i fiori | квітка | Questo fiore è per te. | Ця квітка для тебе. | r
+bosco | il bosco | i boschi | ліс | Nel bosco c'è un lupo. | У лісі є вовк. | -
+lago | il lago | i laghi | озеро | Il lago è freddo. | Озеро холодне. | -
+mare | il mare | i mari | море | Mi piace il mare. | Я люблю море. | r
+montagna | la montagna | le montagne | гора | La montagna è alta. | Гора висока. | gn
+fiume | il fiume | i fiumi | річка | Il fiume è lungo. | Річка довга. | -
+
+## clothes3 | Одяг 3 | A1 | 3
+cappotto | il cappotto | i cappotti | пальто | Il cappotto è caldo. | Пальто тепле. | doppie
+maglione | il maglione | i maglioni | светр | Questo maglione è troppo grande. | Цей светр завеликий. | gli
+calzino | il calzino | i calzini | шкарпетка | Dov'è il mio calzino? | Де моя шкарпетка? | z
+guanto | il guanto | i guanti | рукавичка | Ho perso un guanto. | Я не можу знайти рукавичку. | gu
+sciarpa | la sciarpa | le sciarpe | шарф | La giraffa cerca una sciarpa. | Жираф шукає шарф. | sc
+stivale | lo stivale | gli stivali | чобіт | L'Italia sembra uno stivale. | Італія схожа на чобіт. | art_lo
+maglietta | la maglietta | le magliette | футболка | La maglietta è bianca. | Футболка біла. | gli
+
+## hobbies | Хобі | A1 | 3
+musica | la musica | - | музика | Ascolto musica italiana. | Я слухаю італійську музику. | stress3
+film | il film | i film | фільм | Il film è bello. | Фільм гарний. | -
+foto | la foto | le foto | фото | Facciamo una foto! | Зробімо фото! | genere
+calcio | il calcio | - | футбол | Il calcio è molto popolare. | Футбол дуже популярний. | cia
+canzone | la canzone | le canzoni | пісня | Questa canzone è allegra. | Ця пісня весела. | z
+gioco | il gioco | i giochi | гра | È un gioco facile. | Це легка гра. | cia
+hobby | l'hobby | gli hobby | хобі | Il mio hobby è la cucina. | Моє хобі кулінарія. | h
+
+## verbs5 | Дії 6 | A1 | 3
+correre | correre | - | бігати | La mattina corro nel parco. | Уранці я бігаю в парку. | r
+nuotare | nuotare | - | плавати | Nuoto in piscina. | Я плаваю в басейні. | -
+ballare | ballare | - | танцювати | Ti piace ballare? | Ти любиш танцювати? | doppie
+cantare | cantare | - | співати | Il cane canta sotto la doccia. | Собака співає в душі. | -
+disegnare | disegnare | - | малювати | Il bambino disegna una casa. | Дитина малює дім. | gn
+ridere | ridere | - | сміятися | Mi fai ridere. | Ти мене смішиш. | stress3
+viaggiare | viaggiare | - | подорожувати | Mi piace viaggiare in treno. | Я люблю подорожувати потягом. | cia
+
+## routine | Мій день | A1 | 3
+svegliarsi | svegliarsi | - | прокидатися | Mi sveglio alle sette. | Я прокидаюся о сьомій. | gli
+alzarsi | alzarsi | - | вставати | Domenica mi alzo tardi. | У неділю я встаю пізно. | z
+lavarsi | lavarsi | - | умиватися | Mi lavo i denti. | Я чищу зуби. | -
+vestirsi | vestirsi | - | одягатися | Mi vesto in cinque minuti. | Я одягаюся за п'ять хвилин. | r
+doccia | la doccia | le docce | душ | Faccio la doccia la sera. | Я приймаю душ увечері. | cia
+spesa | la spesa | - | покупки (продукти) | Oggi fai tu la spesa? | Сьогодні ти йдеш по продукти? | s_z
+pulire | pulire | - | прибирати, чистити | Sabato puliamo la casa. | У суботу ми прибираємо вдома. | -
+
+## likes | Що я люблю | A1 | 3
+piacere | piacere | - | подобатися | Ti può piacere questo film. | Тобі може сподобатися цей фільм. | ci
+amare | amare | - | кохати, любити | Mia nonna ama cantare. | Моя бабуся любить співати. | -
+volentieri | volentieri | - | охоче | Vengo volentieri! | Прийду з радістю! | -
+preferito | preferito | - | улюблений | È il mio colore preferito. | Це мій улюблений колір. | r
+divertente | divertente | - | веселий, кумедний | Il gioco è divertente. | Гра весела. | r
+delizioso | delizioso | - | дуже смачний | Il dolce è delizioso. | Десерт дуже смачний. | z
+fantastico | fantastico | - | чудовий | È un'idea fantastica! | Це чудова ідея! | stress3
+
+## calendar | Календар | A1 | 3
+gennaio | gennaio | - | січень | A gennaio fa freddo. | У січні холодно. | gi
+febbraio | febbraio | - | лютий | Febbraio è corto. | Лютий короткий. | doppie
+marzo | marzo | - | березень | A marzo comincia la primavera. | У березні починається весна. | z
+aprile | aprile | - | квітень | Ad aprile piove spesso. | У квітні часто йде дощ. | r
+maggio | maggio | - | травень | A maggio fa caldo. | У травні тепло. | cia
+appuntamento | l'appuntamento | gli appuntamenti | зустріч, запис | Ho un appuntamento alle tre. | У мене зустріч о третій. | doppie
+data | la data | le date | дата | Che data è oggi? | Яка сьогодні дата? | -
+
+## where | Де це? | A1 | 3
+qui | qui | - | тут | Abito qui. | Я живу тут. | qu
+la_adv | là | - | там | Il bagno è là. | Туалет там. | accento
+sinistra | a sinistra | - | ліворуч | Gira a sinistra. | Поверни ліворуч. | r
+destra | a destra | - | праворуч | La banca è a destra. | Банк праворуч. | r
+dritto | dritto | - | прямо | Vada sempre dritto. | Ідіть весь час прямо. | doppie
+sopra | sopra | - | над, зверху | Il gatto è sopra l'armadio. | Кіт на шафі. | r
+sotto | sotto | - | під, знизу | Le scarpe sono sotto il letto. | Черевики під ліжком. | doppie
+
+## animals3 | Дикі тварини | A1 | 3
+orso | l'orso | gli orsi | ведмідь | L'orso ama il miele. | Ведмідь любить мед. | art_l
+lupo | il lupo | i lupi | вовк | Il lupo va al supermercato. | Вовк іде в супермаркет. | -
+volpe | la volpe | le volpi | лисиця | La volpe è furba. | Лисиця хитра. | -
+scimmia | la scimmia | le scimmie | мавпа | La scimmia balla sul tavolo. | Мавпа танцює на столі. | sc
+leone | il leone | i leoni | лев | Il leone dorme sotto l'albero. | Лев спить під деревом. | vocali
+elefante | l'elefante | gli elefanti | слон | L'elefante prende l'ascensore. | Слон їде ліфтом. | art_l
+serpente | il serpente | i serpenti | змія | Il serpente è lungo. | Змія довга. | r
+
+## describe5 | Опис 5 | A1 | 3
+giovane | giovane | - | молодий | Il professore è giovane. | Викладач молодий. | stress3
+simpatico | simpatico | - | приємний (про людину) | Il tuo amico è simpatico. | Твій друг приємний. | stress3
+rumoroso | rumoroso | - | гучний, шумний | Il bar è rumoroso. | У барі шумно. | r
+tranquillo | tranquillo | - | тихий, спокійний | Il parco è tranquillo. | У парку тихо. | qu
+malato | malato | - | хворий | Mio figlio è malato. | Мій син хворий. | -
+sano | sano | - | здоровий | La mela è un cibo sano. | Яблуко здорова їжа. | vocali
+gentile | gentile | - | привітний, чемний | Lei è molto gentile. | Ви дуже люб'язні. | gi

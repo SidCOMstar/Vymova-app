@@ -26,6 +26,16 @@ void main() {
     });
     return;
   }
+  if (isIt) {
+    test('італійська: слово з артиклем і без, значки необов\'язкові', () {
+      final citta = _find('la città');
+      expect(wordMatches(citta, 'città'), isTrue);
+      expect(wordMatches(citta, 'citta'), isTrue);
+      expect(wordMatches(citta, 'міст'), isTrue);
+      expect(wordMatches(citta, 'xyzq'), isFalse);
+    });
+    return;
+  }
   final dog = _find('dog');
   test('english and ukrainian', () {
     expect(wordMatches(dog, 'Dog'), isTrue);

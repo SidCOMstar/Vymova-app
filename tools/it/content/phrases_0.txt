@@ -1,0 +1,26 @@
+# Речення рівня 0. Формат:
+# ## id | Назва | Про що | part | S або D | група,група
+# - італійською | українською      (твоя репліка / речення)
+# P італійською | українською      (співрозмовник, лише в діалогах)
+
+## is0_zoo | Смішні тварини | Тварини роблять дивні речі | 1 | S | animals,colours,actions
+- Il gatto è nero. | Кіт чорний.
+- Il mio cane sa cantare. | Мій собака вміє співати.
+- Il topo mangia il formaggio. | Миша їсть сир.
+- Il cavallo dorme nel letto. | Кінь спить у ліжку.
+- Il pesce beve il latte. | Риба п'є молоко.
+- Un uccello bianco legge il giornale. | Білий птах читає газету.
+## is0_home | Вдома | Сім'я, їжа і дім | 1 | S | home,family,food
+- Mia madre è a casa. | Моя мама вдома.
+- La porta è rossa. | Двері червоні.
+- Mio fratello mangia una mela. | Мій брат їсть яблуко.
+- Mio padre beve l'acqua. | Мій тато п'є воду.
+- Il bambino dorme. | Дитина спить.
+- Il formaggio è sulla sedia. | Сир на стільці.
+## is0_city | У місті | Вулиця, парк і вокзал | 1 | S | city,describe
+- L'autobus è nuovo. | Автобус новий.
+- Il parco è bello. | Парк гарний.
+- La stazione è grande. | Вокзал великий.
+- La macchina è vecchia. | Машина стара.
+- Il negozio è piccolo. | Крамниця маленька.
+- La strada è lunga. | Вулиця довга.

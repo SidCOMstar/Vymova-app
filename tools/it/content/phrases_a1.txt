@@ -1,0 +1,352 @@
+# Речення й діалоги A1. Формат як у phrases_0.txt.
+
+## is1_me | Про себе | Розповідаєш, хто ти | 1 | S | verbs,polite,jobs
+- Mi chiamo Olena. | Мене звати Олена.
+- Vengo dall'Ucraina. | Я з України.
+- Abito a Milano. | Я живу в Мілані.
+- Sono insegnante. | Я вчителька.
+- Parlo un po' di italiano. | Я трохи говорю італійською.
+- Studio ogni giorno. | Я вчуся щодня.
+## is1_day | Мій день | Час, погода і плани | 1 | S | time,weather,numbers
+- Oggi fa freddo. | Сьогодні холодно.
+- Mi alzo alle sette. | Я встаю о сьомій.
+- L'autobus arriva alle otto. | Автобус приходить о восьмій.
+- Lavoro fino alle cinque. | Я працюю до п'ятої.
+- Domani c'è il sole. | Завтра буде сонячно.
+- La sera leggo un libro. | Увечері я читаю книжку.
+## is1_city | Справи в місті | Аптека, банк і пошта | 1 | S | places,things,verbs2
+- Devo andare in farmacia. | Мені треба в аптеку.
+- La banca è vicino alla posta. | Банк поруч із поштою.
+- Compro il pane al supermercato. | Я купую хліб у супермаркеті.
+- Dov'è la mia chiave? | Де мій ключ?
+- Ho un appuntamento in comune. | У мене запис в адміністрації.
+- La mia borsa è sul tavolo. | Моя сумка на столі.
+## id1_cafe | У барі | Замовляєш каву і круасан | 1 | D | cafe,polite,numbers
+P Buongiorno! Che cosa prende? | Добрий день! Що бажаєте?
+- Buongiorno! Un cappuccino, per favore. | Добрий день! Капучино, будь ласка.
+P Qualcosa da mangiare? | Щось поїсти?
+- Sì, un cornetto. | Так, круасан.
+P Al banco o al tavolo? | Біля стійки чи за столиком?
+- Al tavolo, grazie. Quanto costa? | За столиком, дякую. Скільки це коштує?
+P Quattro euro, per favore. | Чотири євро, будь ласка.
+- Ecco. Grazie! | Ось, прошу. Дякую!
+## id1_meet | Знайомство | Знайомишся на вечірці | 1 | D | polite,questions,verbs
+P Ciao! Come ti chiami? | Привіт! Як тебе звати?
+- Ciao, mi chiamo Olena. E tu? | Привіт, мене звати Олена. А тебе?
+P Io sono Marco. Di dove sei? | Я Марко. Звідки ти?
+- Sono ucraina. E tu, dove abiti? | Я українка. А ти де живеш?
+P Abito a Torino. Che lavoro fai? | Я живу в Турині. Ким ти працюєш?
+- Lavoro in un ristorante. | Я працюю в ресторані.
+P Parli bene l'italiano! | Ти добре говориш італійською!
+- Grazie, studio ogni giorno. | Дякую, я вчуся щодня.
+## id1_station | На вокзалі | Купуєш квиток | 1 | D | travel,questions,numbers
+P Buongiorno, mi dica. | Добрий день, слухаю вас.
+- Buongiorno. Un biglietto per Firenze, per favore. | Добрий день. Квиток до Флоренції, будь ласка.
+P Solo andata o andata e ritorno? | В один бік чи туди й назад?
+- Solo andata. Quando parte il treno? | В один бік. Коли відходить потяг?
+P Alle dieci e venti. | О десятій двадцять.
+- Quanto costa il biglietto? | Скільки коштує квиток?
+P Trenta euro. | Тридцять євро.
+- Va bene. Ecco la carta. | Добре. Ось картка.
+## id1_doctor | У лікаря | Розповідаєш, що болить | 1 | D | body,questions,time
+P Buongiorno. Che cosa si sente? | Добрий день. Що вас турбує?
+- Mi fa male la testa. | У мене болить голова.
+P Da quando? | Відколи?
+- Da ieri. | Від учора.
+P Ha anche la febbre? | Температура теж є?
+- No, ma sono molto stanco. | Ні, але я дуже втомлений.
+P Beva molta acqua e dorma. | Пийте багато води і спіть.
+- Grazie, dottore. | Дякую, лікарю.
+
+## is1b_week | Мій тиждень | Дні, час і плани | 2 | S | days,time2
+- Lunedì vado al corso. | У понеділок я йду на курс.
+- Venerdì non ho tempo. | У п'ятницю в мене немає часу.
+- La lezione comincia alle nove. | Урок починається о дев'ятій.
+- Aspetto da venti minuti. | Я чекаю вже двадцять хвилин.
+- Domenica dormo a lungo. | У неділю я довго сплю.
+- Adesso sono le otto di sera. | Зараз восьма вечора.
+## is1b_food | На кухні | Їжа і посуд | 2 | S | fruit,breakfast,kitchen
+- La banana è sul piatto. | Банан на тарілці.
+- Bevo il tè dalla tazza. | Я п'ю чай із чашки.
+- La zuppa è nella pentola. | Суп у каструлі.
+- A colazione mangio pane e burro. | На сніданок я їм хліб з маслом.
+- Dov'è il mio cucchiaio? | Де моя ложка?
+- Le patate sono calde. | Картопля гаряча.
+## is1b_home | Моя квартира | Кімнати й сусіди | 2 | S | rooms,people,family2
+- Il mio appartamento ha tre stanze. | У моїй квартирі три кімнати.
+- La cucina è piccola, ma bella. | Кухня маленька, але гарна.
+- Mio figlio gioca in giardino. | Мій син грається в саду.
+- Il nostro vicino è molto gentile. | Наш сусід дуже привітний.
+- I bambini dormono in camera. | Діти сплять у спальні.
+- I miei genitori abitano a Kyiv. | Мої батьки живуть у Києві.
+## is1b_farm | Смішна ферма | Тварини роблять дивні речі | 2 | S | animals2,verbs3,verbs4
+- La mucca cucina la zuppa. | Корова варить суп.
+- Il maiale cerca il cappello. | Свиня шукає капелюха.
+- La lepre aiuta l'anatra. | Заєць допомагає качці.
+- La pecora apre la porta. | Вівця відчиняє двері.
+- La capra aspetta l'autobus. | Коза чекає на автобус.
+- La gallina paga con la carta. | Курка платить карткою.
+## is1b_school | На курсі | Урок італійської | 2 | S | school,describe4,body2
+- Il professore fa una domanda. | Викладач ставить запитання.
+- La risposta è giusta. | Відповідь правильна.
+- Scrivo la parola nel quaderno. | Я пишу слово в зошит.
+- Il compito è corto. | Домашнє завдання коротке.
+- Mi fa male la schiena. | У мене болить спина.
+- Il bicchiere è vuoto. | Склянка порожня.
+## id1b_market | На ринку | Купуєш овочі й фрукти | 2 | D | fruit,verbs3
+P Buongiorno! Che cosa desidera? | Доброго ранку! Що бажаєте?
+- Vorrei dei pomodori e una cipolla. | Я хочу помідори й цибулину.
+P Quanti pomodori? | Скільки помідорів?
+- Sei, per favore. E un chilo di patate. | Шість, будь ласка. І кілограм картоплі.
+P Altro? | Ще щось?
+- No, grazie. Quant'è? | Ні, дякую. Скільки з мене?
+P Sette euro. | Сім євро.
+- Ecco a lei. Buona giornata! | Ось, будь ласка. Гарного дня!
+## id1b_flat | Оглядаю квартиру | Ти дивишся квартиру | 2 | D | rooms,describe4,people
+P Buongiorno! Prego, entri. | Добрий день! Прошу, заходьте.
+- Grazie. Quante stanze ci sono? | Дякую. Скільки тут кімнат?
+P Due stanze, la cucina e il bagno. | Дві кімнати, кухня і ванна.
+- Il salotto è bello e grande. | Вітальня гарна і велика.
+P Sì, e questa è la camera. | Так, а це спальня.
+- C'è un giardino? | Тут є сад?
+P No, ma c'è un parco qui vicino. | Ні, але поруч є парк.
+- Va bene. Prendo l'appartamento. | Добре. Я беру цю квартиру.
+## id1b_date | Домовляємось про зустріч | Коли ти маєш час? | 2 | D | days,time2,verbs4
+P Sei libera martedì? | Ти вільна у вівторок?
+- No, martedì lavoro. | Ні, у вівторок я працюю.
+P E mercoledì? | А в середу?
+- Mercoledì va bene. A che ora? | У середу можна. О котрій?
+P Alle sette di sera? | О сьомій вечора?
+- Perfetto. Aspetto davanti alla stazione. | Чудово. Я чекатиму перед вокзалом.
+P Benissimo, a mercoledì! | Чудово, до середи!
+- A presto! | До зустрічі!
+## id1b_class | Перший урок | Знайомишся з викладачем | 2 | D | school,people,verbs3
+P Buongiorno! È nuova nel corso? | Добрий день! Ви нова на курсі?
+- Sì, oggi è la mia prima lezione. | Так, сьогодні мій перший урок.
+P Benvenuta! Ha un quaderno? | Ласкаво просимо! У вас є зошит?
+- Sì, ma non trovo la penna. | Так, але я не знаходжу ручку.
+P Nessun problema, ecco una penna. | Нічого страшного, ось ручка.
+- Grazie. Posso fare una domanda? | Дякую. Можна поставити запитання?
+P Certo! | Звичайно!
+- Che cosa significa questa parola? | Що означає це слово?
+
+## is1c_city | Мій район | Транспорт і місто | 3 | S | transport2,city3,where
+- La fermata è a destra. | Зупинка праворуч.
+- Vado al mercato in bicicletta. | Я їду на ринок велосипедом.
+- La chiesa è in piazza. | Церква на площі.
+- Al semaforo giri a sinistra. | На світлофорі поверніть ліворуч.
+- Il ponte è molto vecchio. | Міст дуже старий.
+- Il tram passa qui ogni dieci minuti. | Трамвай ходить тут кожні десять хвилин.
+## is1c_day | Мій ранок | Звичайний день | 3 | S | routine,clothes3,colours2
+- Mi sveglio alle sei e mezza. | Я прокидаюся о пів на сьому.
+- Faccio la doccia e mi vesto. | Я приймаю душ і одягаюся.
+- Oggi porto un maglione grigio. | Сьогодні я в сірому светрі.
+- Dov'è la mia sciarpa rosa? | Де мій рожевий шарф?
+- Faccio la spesa dopo il lavoro. | Я купую продукти після роботи.
+- Sabato pulisco la casa. | У суботу я прибираю вдома.
+## is1c_hobby | Що я люблю | Хобі й улюблені речі | 3 | S | hobbies,likes,verbs5
+- Mi piace la musica italiana. | Мені подобається італійська музика.
+- La mia canzone preferita è allegra. | Моя улюблена пісня весела.
+- Mia sorella balla molto bene. | Моя сестра дуже добре танцює.
+- D'estate nuoto nel mare. | Улітку я плаваю в морі.
+- Viaggiare è fantastico. | Подорожувати чудово.
+- Questo gioco è divertente. | Ця гра весела.
+## is1c_wild | Дикі тварини | Тварини роблять дивні речі | 3 | S | animals3,outside,describe5
+- L'orso nuota nel lago. | Ведмідь плаває в озері.
+- La scimmia è troppo rumorosa. | Мавпа надто галаслива.
+- Il lupo compra un fiore. | Вовк купує квітку.
+- Il leone è molto gentile. | Лев дуже чемний.
+- L'elefante dorme sotto l'albero. | Слон спить під деревом.
+- La volpe legge nel bosco. | Лисиця читає в лісі.
+## is1c_plans | Плани й покупки | Місяці, зустрічі й продукти | 3 | S | calendar,food3
+- A maggio andiamo in Italia. | У травні ми їдемо до Італії.
+- Il mio compleanno è a marzo. | Мій день народження в березні.
+- Ho un appuntamento alle tre. | У мене зустріч о третій.
+- Per la pasta serve il sale. | Для пасти потрібна сіль.
+- Prendo un succo d'arancia. | Я візьму апельсиновий сік.
+- Compriamo olio e farina. | Ми купуємо олію й борошно.
+## id1c_way | Як пройти? | Питаєш дорогу | 3 | D | where,city3,transport2
+- Scusi, dov'è il museo? | Вибачте, де музей?
+P Vada sempre dritto fino al ponte. | Ідіть весь час прямо до мосту.
+- E poi? | А потім?
+P Poi giri a sinistra. | Потім поверніть ліворуч.
+- È lontano? | Це далеко?
+P No, dieci minuti a piedi. | Ні, десять хвилин пішки.
+- C'è anche un autobus? | А автобус теж є?
+P Sì, la fermata è qui a destra. | Так, зупинка тут праворуч.
+- Grazie mille! | Щиро дякую!
+## id1c_shop | Купую одяг | У магазині одягу | 3 | D | clothes3,colours2
+P Buongiorno, posso aiutarla? | Добрий день, вам допомогти?
+- Sì, cerco un maglione. | Так, я шукаю светр.
+P Di che colore? | Якого кольору?
+- Grigio o marrone. | Сірий або коричневий.
+P Che taglia porta? | Який у вас розмір?
+- La media. Posso provarlo? | Середній. Можна приміряти?
+P Certo, il camerino è là. | Звичайно, примірочна там.
+- È perfetto. Lo prendo! | Ідеально. Я беру його!
+## id1c_free | Вихідні | Що робиш у вільний час? | 3 | D | hobbies,likes,routine
+P Che cosa fai sabato? | Що ти робиш у суботу?
+- La mattina faccio la spesa. | Уранці я купую продукти.
+P E la sera? | А ввечері?
+- La sera guardo un film. | Увечері я дивлюся фільм.
+P Ti piace ballare? | Ти любиш танцювати?
+- Sì, moltissimo! | Так, дуже!
+P Allora andiamo a ballare insieme! | Тоді ходімо танцювати разом!
+- Volentieri! | Із задоволенням!
+## id1c_booking | Запис до лікаря | Телефонуєш у поліклініку | 3 | D | calendar,where
+P Studio medico, buongiorno. | Лікарський кабінет, добрий день.
+- Buongiorno, vorrei un appuntamento. | Добрий день, я хочу записатися на прийом.
+P Va bene lunedì alle nove? | Понеділок о дев'ятій підходить?
+- No, lunedì lavoro. | Ні, у понеділок я працюю.
+P Allora giovedì alle quattro? | Тоді в четвер о четвертій?
+- Sì, va bene. Dov'è lo studio? | Так, підходить. Де ваш кабінет?
+P In piazza, sopra la farmacia. | На площі, над аптекою.
+- Grazie, a giovedì. | Дякую, до четверга.
+
+## is1d_kitchen | Готуємо вечерю | Кухня і продукти | 4 | S | kitchen2,vegetables,treats
+- La pizza è nel forno. | Піца в духовці.
+- Taglio le carote e l'aglio. | Я ріжу моркву й часник.
+- L'insalata è nella ciotola. | Салат у мисці.
+- I funghi sono nella padella. | Гриби на сковорідці.
+- Dopo cena mangiamo il gelato. | Після вечері ми їмо морозиво.
+- Vuoi un biscotto al cioccolato? | Хочеш шоколадне печиво?
+## is1d_body | У лікаря | Тіло й самопочуття | 4 | S | body3,state,jobs3
+- Mi fa male il ginocchio. | У мене болить коліно.
+- Il bambino ha la febbre. | У дитини температура.
+- Ho sete, vorrei dell'acqua. | Я хочу пити, дайте, будь ласка, води.
+- L'infermiere è molto gentile. | Медбрат дуже привітний.
+- Ho sonno, vado a dormire. | Я хочу спати, іду до ліжка.
+- Adesso sto bene, grazie. | Тепер у мене все добре, дякую.
+## is1d_sport | Спорт | Спорт і одяг | 4 | S | sport3,clothes4,verbs6
+- La mia squadra gioca domenica. | Моя команда грає в неділю.
+- Vado in piscina con lo zaino. | Я йду в басейн із рюкзаком.
+- Il cane salta e prende la palla. | Собака стрибає й хапає м'яч.
+- Piove, prendo l'ombrello. | Дощить, я беру парасольку.
+- Camminiamo fino alla palestra. | Ми йдемо пішки до спортзалу.
+- Il costume è nella borsa. | Купальник у сумці.
+## is1d_family | Моя родина | Родичі й гості | 4 | S | family3,verbs7,verbs8
+- Mio zio è sposato. | Мій дядько одружений.
+- Visitiamo i nonni la domenica. | Щонеділі ми відвідуємо дідуся й бабусю.
+- Conosci mia zia? | Ти знаєш мою тітку?
+- Ti chiamo stasera. | Я подзвоню тобі сьогодні ввечері.
+- Mio cugino resta a cena. | Мій двоюрідний брат залишається на вечерю.
+- Penso che sia una buona idea. | Думаю, це гарна ідея.
+## is1d_town | Місця | Місто і школа | 4 | S | places2,house4,school3
+- L'aeroporto è lontano dal centro. | Аеропорт далеко від центру.
+- Il ristorante è al primo piano. | Ресторан на другому поверсі.
+- L'esame è domani mattina. | Іспит завтра вранці.
+- Facciamo una pausa sul balcone. | Зробімо перерву на балконі.
+- L'affitto è troppo caro. | Оренда надто дорога.
+- C'è un errore a pagina due. | На другій сторінці помилка.
+## id1d_restaurant | У ресторані | Замовляєш вечерю | 4 | D | treats,vegetables,places2
+P Buonasera! Avete prenotato? | Добрий вечір! Ви бронювали?
+- Sì, un tavolo per due. | Так, столик на двох.
+P Prego. Che cosa prendete? | Прошу. Що замовите?
+- Una pizza ai funghi e un'insalata. | Піцу з грибами і салат.
+P E da bere? | А пити?
+- Una bottiglia d'acqua e un vino rosso. | Пляшку води й червоне вино.
+P Volete un dolce? | Бажаєте десерт?
+- Sì, un gelato al cioccolato. | Так, шоколадне морозиво.
+P Benissimo, arrivo subito. | Чудово, я зараз повернуся.
+- Grazie, e poi il conto. | Дякую, а потім рахунок.
+## id1d_sick | Мені погано | Розмова з медбратом | 4 | D | body3,state,jobs3
+P Buongiorno, come sta? | Добрий день, як ви почуваєтеся?
+- Non sto bene. Mi fa male la gola. | Мені погано. У мене болить горло.
+P Ha la febbre? | У вас температура?
+- Sì, da due giorni. | Так, уже два дні.
+P Ha fame? | Вам хочеться їсти?
+- No, ma ho molta sete. | Ні, але дуже хочеться пити.
+P Beva tè caldo con miele. | Пийте гарячий чай з медом.
+- Va bene, grazie. | Добре, дякую.
+## id1d_gym | У спортзалі | Записуєшся в спортзал | 4 | D | sport3,clothes4,verbs6
+P Ciao! È la tua prima volta qui? | Привіт! Ти тут уперше?
+- Sì. Quanto costa la palestra? | Так. Скільки коштує спортзал?
+P Quaranta euro al mese. | Сорок євро на місяць.
+- C'è anche la piscina? | Басейн теж є?
+P Sì, è aperta fino alle nove. | Так, він відчинений до дев'ятої.
+- Che cosa devo portare? | Що мені треба взяти з собою?
+P Il costume e un asciugamano. | Купальник і рушник.
+- Perfetto, comincio domani! | Чудово, починаю завтра!
+## id1d_visit | У гостях | Ти в гостях у тітки | 4 | D | family3,verbs7,house4
+P Ciao! Entra, entra! | Привіт! Заходь, заходь!
+- Ciao, zia! Come stai? | Привіт, тітко! Як ти?
+P Bene, grazie. Vuoi un caffè? | Добре, дякую. Хочеш кави?
+- Sì, volentieri. Dove sono i cugini? | Так, охоче. А де двоюрідні брати?
+P Sono sul balcone con il nonno. | Вони на балконі з дідусем.
+- Che bella foto sulla parete! | Яке гарне фото на стіні!
+P È la casa dei miei genitori. | Це дім моїх батьків.
+- È molto bella. | Він дуже гарний.
+
+## is1e_meet | Про мене | Ім'я, вік і адреса | 5 | S | meet,opposites
+- Il mio cognome è Kovalenko. | Моє прізвище Коваленко.
+- Ho venticinque anni. | Мені двадцять п'ять років.
+- Il mio indirizzo è via Roma, tre. | Моя адреса: вулиця Рома, три.
+- Parlo due lingue. | Я говорю двома мовами.
+- La mia casa è qui vicino. | Мій дім тут поруч.
+- Mi alzo presto e lavoro fino a tardi. | Я рано встаю і працюю допізна.
+## is1e_pets | Домашні улюбленці | Тварини вдома | 5 | S | pets,toys,feelings5
+- Il mio pappagallo è allegro. | Мій папуга веселий.
+- Il gattino gioca con il dado. | Кошеня грається кубиком.
+- La tartaruga ha paura del coniglio. | Черепаха боїться кролика.
+- Il criceto dorme nella bambola. | Хом'як спить у ляльці.
+- Questo giocattolo è un regalo. | Ця іграшка подарунок.
+- Il cane è contento e muove la coda. | Собака задоволений і махає хвостом.
+## is1e_chores | Справи вдома | Прибирання і час | 5 | S | chores,clock,house5
+- La sveglia suona alle sette e mezza. | Будильник дзвонить о пів на восьму.
+- Porto fuori la spazzatura. | Я виношу сміття.
+- La lavatrice è in bagno. | Пральна машина у ванній.
+- A mezzogiorno annaffio i fiori. | Опівдні я поливаю квіти.
+- Dov'è l'asciugamano pulito? | Де чистий рушник?
+- Non mi piace stirare. | Я не люблю прасувати.
+## is1e_trip | У дорозі | Небо і транспорт | 5 | S | sky,transport3,food4
+- Il treno parte dal binario due. | Потяг відходить з другої колії.
+- L'arrivo è a mezzanotte. | Прибуття опівночі.
+- C'è una nuvola grande nel cielo. | На небі велика хмара.
+- Il volo è in ritardo per la nebbia. | Рейс затримується через туман.
+- In treno mangio un panino. | У потязі я їм бутерброд.
+- La moto è senza benzina. | Мотоцикл без бензину.
+## is1e_drinks | Напої та місця | Бар, центр і пляж | 5 | S | drinks2,places3,verbs9
+- Vorrei una limonata con ghiaccio. | Я хочу лимонад із льодом.
+- Quanto costa la spremuta? | Скільки коштує свіжий сік?
+- La biblioteca è in centro. | Бібліотека в центрі.
+- Passeggiamo sulla spiaggia. | Ми гуляємо пляжем.
+- Il parcheggio è pieno. | Парковка заповнена.
+- Voglio prenotare una camera. | Я хочу забронювати номер.
+## id1e_reception | На рецепції | Заселяєшся в готель | 5 | D | meet,places3
+P Buonasera! Ha una prenotazione? | Добрий вечір! У вас є бронювання?
+- Sì, il mio cognome è Kovalenko. | Так, моє прізвище Коваленко.
+P Un documento, per favore. | Документ, будь ласка.
+- Ecco il passaporto. | Ось паспорт.
+P La camera è al secondo piano. | Номер на третьому поверсі.
+- A che ora è la colazione? | О котрій сніданок?
+P Dalle sette alle dieci. | Від сьомої до десятої.
+- C'è un parcheggio? | Тут є парковка?
+P Sì, dietro l'albergo. | Так, за готелем.
+- Grazie, buona notte! | Дякую, на добраніч!
+## id1e_train | Потяг запізнюється | На вокзалі | 5 | D | transport3,clock,sky
+- Scusi, il treno per Venezia è in ritardo? | Вибачте, потяг до Венеції запізнюється?
+P Sì, di venti minuti. | Так, на двадцять хвилин.
+- Perché? | Чому?
+P C'è un temporale. | Там гроза.
+- Da quale binario parte? | З якої колії він відходить?
+P Dal binario cinque. | З п'ятої колії.
+- E a che ora arriva? | А о котрій прибуває?
+P Alle tre e un quarto. | О чверть на четверту.
+## id1e_cafe | Обід у кафе | Замовляєш обід | 5 | D | drinks2,food4,feelings5
+P Ciao, che cosa ti porto? | Привіт, що тобі принести?
+- Vorrei un panino e una limonata. | Я хочу бутерброд і лимонад.
+P Con ghiaccio? | З льодом?
+- No, senza ghiaccio. | Ні, без льоду.
+P Il panino con pollo o formaggio? | Бутерброд із куркою чи з сиром?
+- Con formaggio, per favore. | Із сиром, будь ласка.
+P Vuoi anche un dolce? | Десерт теж хочеш?
+- Sì, sono molto contento oggi! | Так, сьогодні я дуже радий!
+## id1e_chores | Хто що робить? | Ділите справи вдома | 5 | D | chores,house5,verbs9
+P La casa è un disastro! | Вдома жахливий безлад!
+- Hai ragione. Io riordino la camera. | Ти маєш рацію. Я приберу в спальні.
+P E io porto fuori la spazzatura. | А я винесу сміття.
+- Dov'è l'aspirapolvere? | Де пилосос?
+P È sotto la scala. | Він під сходами.
+- Chi pulisce il bagno? | Хто прибере у ванній?
+P Lo facciamo insieme. | Зробімо це разом.
+- E dopo ordiniamo una pizza! | А потім замовимо піцу!

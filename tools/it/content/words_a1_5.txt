@@ -1,0 +1,136 @@
+# A1 частина 5.
+
+## meet | Знайомство | A1 | 5
+nome | il nome | i nomi | ім'я | Il mio nome è Olena. | Моє ім'я Олена. | vocali
+cognome | il cognome | i cognomi | прізвище | Qual è il suo cognome? | Яке ваше прізвище? | gn
+eta | l'età | - | вік | Abbiamo la stessa età. | Ми однакового віку. | accento
+indirizzo | l'indirizzo | gli indirizzi | адреса | Mi dai il tuo indirizzo? | Даси мені свою адресу? | z
+numero | il numero | i numeri | номер, число | Qual è il tuo numero di telefono? | Який твій номер телефону? | stress3
+paese | il paese | i paesi | країна; село | L'Ucraina è un paese grande. | Україна велика країна. | s_z
+lingua | la lingua | le lingue | мова; язик | Parlo tre lingue. | Я говорю трьома мовами. | gu
+
+## opposites | Протилежності | A1 | 5
+aperto | aperto | - | відчинений | Il museo è aperto. | Музей відчинений. | r
+chiuso | chiuso | - | зачинений | Il bar è chiuso. | Бар зачинений. | ch
+vicino_adv | vicino | - | близько, поруч | La farmacia è qui vicino. | Аптека тут поруч. | ci
+lontano | lontano | - | далеко | Il mare è lontano. | Море далеко. | -
+presto | presto | - | рано; скоро | Mi alzo presto. | Я встаю рано. | r
+tardi | tardi | - | пізно | È tardi, andiamo a casa. | Пізно, ходімо додому. | r
+pulito | pulito | - | чистий | Il bagno è pulito. | Ванна чиста. | -
+
+## face | Обличчя | A1 | 5
+labbro | il labbro | le labbra | губа | Mi fa male il labbro. | У мене болить губа. | doppie
+fronte | la fronte | le fronti | лоб | La fronte è calda. | Лоб гарячий. | r
+guancia | la guancia | le guance | щока | Un bacio sulla guancia. | Поцілунок у щоку. | gu
+barba | la barba | le barbe | борода | Mio zio ha la barba lunga. | У мого дядька довга борода. | r
+mento | il mento | i menti | підборіддя | Ha la barba sul mento. | У нього борода на підборідді. | -
+baffi | i baffi | - | вуса | Il gatto ha i baffi bianchi. | У кота білі вуса. | doppie
+sorriso | il sorriso | i sorrisi | усмішка | Che bel sorriso! | Яка гарна усмішка! | r
+
+## drinks2 | Напої 2 | A1 | 5
+cioccolata | la cioccolata calda | le cioccolate calde | гарячий шоколад | Una cioccolata calda con panna. | Гарячий шоколад із вершками. | cia
+limonata | la limonata | le limonate | лимонад | La limonata è fresca. | Лимонад прохолодний. | -
+acqua_frizzante | l'acqua frizzante | - | газована вода | Acqua frizzante o naturale? | Воду газовану чи негазовану? | z
+spremuta | la spremuta | le spremute | свіжовичавлений сік | Una spremuta d'arancia, per favore. | Свіжий апельсиновий сік, будь ласка. | r
+panna | la panna | - | вершки | Le fragole con la panna sono buone. | Полуниці з вершками смачні. | doppie
+ghiaccio | il ghiaccio | - | лід | Senza ghiaccio, grazie. | Без льоду, дякую. | ch
+bevanda | la bevanda | le bevande | напій | Che bevanda preferisci? | Який напій тобі більше подобається? | -
+
+## pets | Домашні улюбленці | A1 | 5
+animale | l'animale | gli animali | тварина | Hai un animale a casa? | У тебе вдома є тварина? | -
+pappagallo | il pappagallo | i pappagalli | папуга | Il pappagallo parla italiano. | Папуга говорить італійською. | doppie
+criceto | il criceto | i criceti | хом'як | Il criceto dorme di giorno. | Хом'як спить удень. | ci
+tartaruga | la tartaruga | le tartarughe | черепаха | La tartaruga guida lentamente. | Черепаха їде повільно. | r
+coniglio | il coniglio | i conigli | кролик | Il coniglio è bianco. | Кролик білий. | gli
+gattino | il gattino | i gattini | кошеня | Il gattino gioca con la palla. | Кошеня грається м'ячем. | doppie
+coda | la coda | le code | хвіст; черга | Il cane muove la coda. | Собака махає хвостом. | vocali
+
+## toys | Іграшки й ігри | A1 | 5
+bambola | la bambola | le bambole | лялька | La bambola ha i capelli blu. | У ляльки сине волосся. | stress3
+giocattolo | il giocattolo | i giocattoli | іграшка | Dov'è il mio giocattolo? | Де моя іграшка? | stress3
+orsacchiotto | l'orsacchiotto | gli orsacchiotti | плюшевий ведмедик | L'orsacchiotto dorme con me. | Плюшевий ведмедик спить зі мною. | ch
+puzzle | il puzzle | i puzzle | пазл | Facciamo un puzzle insieme. | Складімо пазл разом. | -
+regalo | il regalo | i regali | подарунок | Questo regalo è per te. | Цей подарунок для тебе. | r
+dado | il dado | i dadi | кубик (гральний) | Tira il dado! | Кидай кубик! | vocali
+altalena | l'altalena | le altalene | гойдалка | Il nonno è sull'altalena. | Дідусь на гойдалці. | art_l
+
+## verbs9 | Дієслова 9 | A1 | 5
+ordinare | ordinare | - | замовляти | Vorrei ordinare una pizza. | Я хочу замовити піцу. | r
+costare | costare | - | коштувати | Quanto costano le scarpe? | Скільки коштують черевики? | -
+prenotare | prenotare | - | бронювати | Vorrei prenotare un tavolo. | Я хочу забронювати столик. | r
+affittare | affittare | - | орендувати, винаймати | Vogliamo affittare una casa. | Ми хочемо винайняти дім. | doppie
+cambiare | cambiare | - | міняти, змінювати | Devo cambiare treno. | Мені треба пересісти на інший потяг. | -
+vivere | vivere | - | жити | Vivere al mare è bello. | Жити біля моря гарно. | stress3
+passeggiare | passeggiare | - | гуляти | Passeggiamo in centro. | Ми гуляємо центром. | cia
+
+## chores | Справи вдома | A1 | 5
+riordinare | riordinare | - | прибирати, наводити лад | Devo riordinare la stanza. | Мені треба прибрати в кімнаті. | r
+stirare | stirare | - | прасувати | Non mi piace stirare. | Я не люблю прасувати. | r
+spazzatura | la spazzatura | - | сміття | Porta fuori la spazzatura! | Винеси сміття! | z
+aspirapolvere | l'aspirapolvere | gli aspirapolvere | пилосос | Il gatto odia l'aspirapolvere. | Кіт ненавидить пилосос. | stress3
+lavatrice | la lavatrice | le lavatrici | пральна машина | La lavatrice è rotta. | Пральна машина зламана. | ci
+scopa | la scopa | le scope | мітла | Prendi la scopa, per favore. | Візьми мітлу, будь ласка. | vocali
+annaffiare | annaffiare | - | поливати | Annaffio i fiori la sera. | Я поливаю квіти ввечері. | doppie
+
+## clock | Котра година | A1 | 5
+mezza | e mezza | - | і пів (на наступну) | Sono le tre e mezza. | Пів на четверту. | z_dz
+quarto | il quarto | i quarti | чверть | Sono le sei e un quarto. | Чверть на сьому. | qu
+che_ore_sono | Che ore sono? | - | Котра година? | Scusi, che ore sono? | Вибачте, котра година? | ch
+mezzogiorno | mezzogiorno | - | полудень | Mangiamo a mezzogiorno. | Ми їмо опівдні. | z_dz
+mezzanotte | mezzanotte | - | північ (опівночі) | Il film finisce a mezzanotte. | Фільм закінчується опівночі. | z_dz
+orario | l'orario | gli orari | розклад, години роботи | Ha l'orario dei treni? | У вас є розклад потягів? | r
+puntuale | puntuale | - | пунктуальний, вчасний | Il treno è puntuale. | Потяг прибуває вчасно. | -
+
+## sky | Небо | A1 | 5
+cielo | il cielo | i cieli | небо | Il cielo è blu. | Небо синє. | ci
+luna | la luna | - | місяць (на небі) | La luna è piena. | Місяць повний. | vocali
+stella | la stella | le stelle | зірка | Vedo una stella nel cielo. | Я бачу зірку в небі. | doppie
+nuvola | la nuvola | le nuvole | хмара | La nuvola sembra una pecora. | Хмара схожа на вівцю. | stress3
+temporale | il temporale | i temporali | гроза | Arriva un temporale. | Насувається гроза. | r
+nebbia | la nebbia | - | туман | A Milano c'è la nebbia. | У Мілані туман. | doppie
+arcobaleno | l'arcobaleno | gli arcobaleni | веселка | Guarda, un arcobaleno! | Дивись, веселка! | r
+
+## transport3 | Транспорт 3 | A1 | 5
+moto | la moto | le moto | мотоцикл | La moto è rumorosa. | Мотоцикл гучний. | genere
+camion | il camion | i camion | вантажівка | Il camion è lento. | Вантажівка повільна. | stress3
+binario | il binario | i binari | колія, платформа | Il treno parte dal binario tre. | Потяг відходить з третьої колії. | -
+partenza | la partenza | le partenze | відправлення | La partenza è alle dieci. | Відправлення о десятій. | z
+arrivo | l'arrivo | gli arrivi | прибуття | L'arrivo è previsto alle otto. | Прибуття очікується о восьмій. | r
+ritardo | il ritardo | i ritardi | запізнення | Scusa il ritardo! | Вибач за запізнення! | r
+benzina | la benzina | - | бензин | La benzina è cara. | Бензин дорогий. | z_dz
+
+## food4 | Обід і вечеря | A1 | 5
+pollo | il pollo | i polli | курка (страва) | Il pollo è nel forno. | Курка в духовці. | doppie
+pizza | la pizza | le pizze | піца | Una pizza margherita, per favore. | Піцу «Маргарита», будь ласка. | z
+patatine | le patatine | - | картопля фрі; чипси | I bambini amano le patatine. | Діти люблять картоплю фрі. | -
+sugo | il sugo | i sughi | соус (до пасти) | Il sugo è al pomodoro. | Соус томатний. | -
+dolce | il dolce | i dolci | десерт | Come dolce prendo il tiramisù. | На десерт я візьму тирамісу. | ci
+panino | il panino | i panini | бутерброд, булочка | Un panino con il formaggio. | Бутерброд із сиром. | -
+risotto | il risotto | i risotti | різото | Il risotto ai funghi è delizioso. | Різото з грибами дуже смачне. | doppie
+
+## house5 | Речі вдома | A1 | 5
+asciugamano | l'asciugamano | gli asciugamani | рушник | L'asciugamano è pulito. | Рушник чистий. | sc
+sapone | il sapone | i saponi | мило | Non c'è sapone in bagno. | У ванній немає мила. | vocali
+cuscino | il cuscino | i cuscini | подушка | Il cuscino è morbido. | Подушка м'яка. | sc
+coperta | la coperta | le coperte | ковдра | Ho freddo, dammi la coperta. | Мені холодно, дай мені ковдру. | r
+spazzolino | lo spazzolino | gli spazzolini | зубна щітка | Lo spazzolino è verde. | Зубна щітка зелена. | art_lo
+televisore | il televisore | i televisori | телевізор | Il televisore è in salotto. | Телевізор у вітальні. | s_z
+sveglia | la sveglia | le sveglie | будильник | La sveglia suona alle sei. | Будильник дзвонить о шостій. | gli
+
+## feelings5 | Настрій | A1 | 5
+allegro | allegro | - | веселий | Mio zio è sempre allegro. | Мій дядько завжди веселий. | doppie
+arrabbiato | arrabbiato | - | сердитий | Perché sei arrabbiato? | Чому ти сердишся? | r
+calmo | calmo | - | спокійний | Il mare è calmo. | Море спокійне. | -
+nervoso | nervoso | - | знервований | Sono nervoso prima dell'esame. | Я нервую перед іспитом. | r
+contento | contento | - | задоволений | Il cuoco è contento. | Кухар задоволений. | -
+noioso | noioso | - | нудний | Il libro è noioso. | Книжка нудна. | -
+paura | la paura | le paure | страх | L'elefante ha paura del topo. | Слон боїться миші. | r
+
+## places3 | Місця в місті | A1 | 5
+municipio | il municipio | i municipi | ратуша | Il municipio è in piazza. | Ратуша на площі. | ci
+biblioteca | la biblioteca | le biblioteche | бібліотека | In biblioteca c'è silenzio. | У бібліотеці тихо. | -
+reception | la reception | le reception | рецепція | La reception è a sinistra. | Рецепція ліворуч. | -
+distributore | il distributore | i distributori | заправка; автомат | Cerco un distributore di benzina. | Я шукаю заправку. | r
+parcheggio | il parcheggio | i parcheggi | парковка | Il parcheggio è gratis. | Парковка безкоштовна. | ch
+centro | il centro | i centri | центр | Il mercato è in centro. | Ринок у центрі. | ci
+spiaggia | la spiaggia | le spiagge | пляж | Domenica andiamo in spiaggia. | У неділю ми йдемо на пляж. | cia

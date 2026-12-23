@@ -1,6 +1,7 @@
 /// Букви англійської абетки та їхні звуки (британська вимова).
 /// У Vymova DE — німецька абетка з lib/src/de/de_letters.dart,
-/// у Vymova FR — французька з lib/src/fr/fr_letters.dart.
+/// у Vymova FR — французька з lib/src/fr/fr_letters.dart,
+/// у Vymova IT — італійська з lib/src/it/it_letters.dart.
 ///
 /// Для кожної букви: як вона називається і як читається в словах.
 /// Якщо буква читається по-різному, кожен звук іде окремою групою з правилом.
@@ -9,6 +10,7 @@ library;
 import 'de/de_letters.dart';
 import 'edition.dart';
 import 'fr/fr_letters.dart';
+import 'it/it_letters.dart';
 
 class LetterWord {
   const LetterWord(this.en, this.ipa);
@@ -46,6 +48,8 @@ List<Letter> get letters => isDe
     ? deLetters
     : isFr
     ? frLetters
+    : isIt
+    ? itLetters
     : _enLetters;
 
 const _enLetters = <Letter>[

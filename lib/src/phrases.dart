@@ -9,6 +9,7 @@ import 'de/de_phrases.dart';
 import 'de/de_phrases_more.dart';
 import 'edition.dart';
 import 'fr/fr_phrases.dart';
+import 'it/it_phrases.dart';
 import 'us_english.dart';
 
 class Say {
@@ -64,6 +65,8 @@ List<Talk> get sentenceSets => isDe
     ? const [...deSentenceSets, ...deSentenceSetsMore]
     : isFr
     ? frSentenceSets
+    : isIt
+    ? itSentenceSets
     : _enSentenceSets;
 
 const _enSentenceSets = <Talk>[
@@ -10795,6 +10798,8 @@ List<Talk> get dialogues => isDe
     ? const [...deDialogues, ...deDialoguesMore]
     : isFr
     ? frDialogues
+    : isIt
+    ? itDialogues
     : _enDialogues;
 
 const _enDialogues = <Talk>[

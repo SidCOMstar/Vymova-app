@@ -34,7 +34,7 @@ bool wordMatches(Word w, String query) {
     w.sentenceUk.toLowerCase(),
   ];
   if (variants.any((v) => fields.any((f) => f.contains(v)))) return true;
-  // Vymova FR: «ecole» знаходить «école».
-  return isFr &&
+  // Vymova FR і IT: «ecole» знаходить «école», «citta» — «città».
+  return (isFr || isIt) &&
       variants.any((v) => fields.any((f) => foldAccents(f).contains(v)));
 }

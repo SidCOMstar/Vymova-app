@@ -347,77 +347,85 @@ class _LessonScreenState extends State<LessonScreen>
                         elevation: 2,
                         child: Padding(
                           padding: const EdgeInsets.all(20),
-                          child: Column(
-                            mainAxisAlignment: MainAxisAlignment.center,
-                            crossAxisAlignment: CrossAxisAlignment.stretch,
-                            children: [
-                              if (!isSentence) ...[
-                                Text(
-                                  word.en,
-                                  textAlign: TextAlign.center,
-                                  style: theme.textTheme.displayMedium
-                                      ?.copyWith(color: genderColor(word)),
-                                ),
-                                if (word.gender != null ||
-                                    word.plural != null ||
-                                    word.feminine != null) ...[
-                                  const SizedBox(height: 4),
-                                  Text(
-                                    [
-                                      ?genderName(word),
-                                      if (word.plural != null)
-                                        'множина: ${word.plural}',
-                                      if (word.feminine != null)
-                                        'жіночий рід: ${word.feminine}',
-                                    ].join(' · '),
-                                    textAlign: TextAlign.center,
-                                    style: theme.textTheme.bodyMedium,
-                                  ),
+                          // Довга підказка на низькому екрані гортається.
+                          child: Center(
+                            child: SingleChildScrollView(
+                              child: Column(
+                                mainAxisAlignment: MainAxisAlignment.center,
+                                crossAxisAlignment: CrossAxisAlignment.stretch,
+                                children: [
+                                  if (!isSentence) ...[
+                                    Text(
+                                      word.en,
+                                      textAlign: TextAlign.center,
+                                      style: theme.textTheme.displayMedium
+                                          ?.copyWith(color: genderColor(word)),
+                                    ),
+                                    if (word.gender != null ||
+                                        word.plural != null ||
+                                        word.feminine != null) ...[
+                                      const SizedBox(height: 4),
+                                      Text(
+                                        [
+                                          ?genderName(word),
+                                          if (word.plural != null)
+                                            'множина: ${word.plural}',
+                                          if (word.feminine != null)
+                                            'жіночий рід: ${word.feminine}',
+                                        ].join(' · '),
+                                        textAlign: TextAlign.center,
+                                        style: theme.textTheme.bodyMedium,
+                                      ),
+                                    ],
+                                    const SizedBox(height: 8),
+                                    Text(
+                                      word.ipa,
+                                      textAlign: TextAlign.center,
+                                      style: theme.textTheme.titleLarge,
+                                    ),
+                                    const SizedBox(height: 8),
+                                    Text(
+                                      word.uk,
+                                      textAlign: TextAlign.center,
+                                      style: theme.textTheme.titleMedium,
+                                    ),
+                                  ] else ...[
+                                    Text(
+                                      'Тепер у реченні',
+                                      textAlign: TextAlign.center,
+                                      style: theme.textTheme.labelLarge,
+                                    ),
+                                    const SizedBox(height: 12),
+                                    Text(
+                                      word.sentence,
+                                      textAlign: TextAlign.center,
+                                      style: theme.textTheme.headlineMedium,
+                                    ),
+                                    const SizedBox(height: 8),
+                                    Text(
+                                      word.sentenceUk,
+                                      textAlign: TextAlign.center,
+                                      style: theme.textTheme.titleMedium,
+                                    ),
+                                  ],
+                                  if (_checking || _result != null) ...[
+                                    const SizedBox(height: 16),
+                                    HeardLine(
+                                      checking: _checking,
+                                      result: _result,
+                                    ),
+                                  ],
+                                  if (word.tip != null) ...[
+                                    const SizedBox(height: 16),
+                                    Text(
+                                      'Підказка: ${word.tip}',
+                                      textAlign: TextAlign.center,
+                                      style: theme.textTheme.bodyMedium,
+                                    ),
+                                  ],
                                 ],
-                                const SizedBox(height: 8),
-                                Text(
-                                  word.ipa,
-                                  textAlign: TextAlign.center,
-                                  style: theme.textTheme.titleLarge,
-                                ),
-                                const SizedBox(height: 8),
-                                Text(
-                                  word.uk,
-                                  textAlign: TextAlign.center,
-                                  style: theme.textTheme.titleMedium,
-                                ),
-                              ] else ...[
-                                Text(
-                                  'Тепер у реченні',
-                                  textAlign: TextAlign.center,
-                                  style: theme.textTheme.labelLarge,
-                                ),
-                                const SizedBox(height: 12),
-                                Text(
-                                  word.sentence,
-                                  textAlign: TextAlign.center,
-                                  style: theme.textTheme.headlineMedium,
-                                ),
-                                const SizedBox(height: 8),
-                                Text(
-                                  word.sentenceUk,
-                                  textAlign: TextAlign.center,
-                                  style: theme.textTheme.titleMedium,
-                                ),
-                              ],
-                              if (_checking || _result != null) ...[
-                                const SizedBox(height: 16),
-                                HeardLine(checking: _checking, result: _result),
-                              ],
-                              if (word.tip != null) ...[
-                                const SizedBox(height: 16),
-                                Text(
-                                  'Підказка: ${word.tip}',
-                                  textAlign: TextAlign.center,
-                                  style: theme.textTheme.bodyMedium,
-                                ),
-                              ],
-                            ],
+                              ),
+                            ),
                           ),
                         ),
                       ),
@@ -582,7 +590,8 @@ class HeardLine extends StatelessWidget {
 }
 
 /// Колір роду іменника (Vymova DE): der — синій, die —
-/// червоний, das — зелений. У Vymova FR: le — синій, la — червоний.
+/// червоний, das — зелений. У Vymova FR і IT: чоловічий — синій,
+/// жіночий — червоний.
 /// Так рід запам'ятовується разом зі словом.
 Color? genderColor(Word w) => switch (w.gender) {
   'm' => const Color(0xFF1E5BB8),
@@ -592,8 +601,18 @@ Color? genderColor(Word w) => switch (w.gender) {
 };
 
 String? genderName(Word w) => switch (w.gender) {
-  'm' => isFr ? 'чоловічий рід (un)' : 'der — чоловічий рід',
-  'f' => isFr ? 'жіночий рід (une)' : 'die — жіночий рід',
+  'm' =>
+    isIt
+        ? 'чоловічий рід'
+        : isFr
+        ? 'чоловічий рід (un)'
+        : 'der — чоловічий рід',
+  'f' =>
+    isIt
+        ? 'жіночий рід'
+        : isFr
+        ? 'жіночий рід (une)'
+        : 'die — жіночий рід',
   'n' => 'das — середній рід',
   _ => null,
 };

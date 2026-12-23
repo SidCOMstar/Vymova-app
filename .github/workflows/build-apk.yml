@@ -11,9 +11,9 @@ on:
         type: boolean
         default: false
       editions:
-        description: 'Які видання збирати (через пробіл): uk usa de fr'
+        description: 'Які видання збирати (через пробіл): uk usa de fr it'
         type: string
-        default: 'uk usa de fr'
+        default: 'uk usa de fr it'
 
 permissions:
   contents: write
@@ -41,7 +41,7 @@ jobs:
           BASE: ${{ github.event.pull_request.base.sha || github.event.before }}
         run: |
           if [ "$EVENT" = workflow_dispatch ]; then
-            ed="${INPUT_EDITIONS:-uk usa de fr}"
+            ed="${INPUT_EDITIONS:-uk usa de fr it}"
           else
             if [ -n "$BASE" ] && [ "$BASE" != 0000000000000000000000000000000000000000 ]; then
               git fetch -q --depth=1 origin "$BASE" || true
@@ -74,6 +74,7 @@ jobs:
               usa) flutter test --dart-define=VYMOVA_USA=true ;;
               de) flutter test --dart-define=VYMOVA_DE=true ;;
               fr) flutter test --dart-define=VYMOVA_FR=true ;;
+              it) flutter test --dart-define=VYMOVA_IT=true ;;
               *) flutter test ;;
             esac
           done
@@ -108,7 +109,7 @@ jobs:
           else
             gh release create "$tag" "${files[@]}" --prerelease \
               --target "$GITHUB_SHA" --title "Vymova $v (тест)" \
-              --notes "Тестова збірка $v для перевірки на телефоні: vymova-$v.apk — британська, vymova-usa-$v.apk — американська, vymova-de-$v.apk — німецька (Vymova DE), vymova-fr-$v.apk — французька (Vymova FR). Збираються лише видання, які змінилися."
+              --notes "Тестова збірка $v для перевірки на телефоні: vymova-$v.apk — британська, vymova-usa-$v.apk — американська, vymova-de-$v.apk — німецька (Vymova DE), vymova-fr-$v.apk — французька (Vymova FR), vymova-it-$v.apk — італійська (Vymova IT). Збираються лише видання, які змінилися."
           fi
       - name: Build signed .aab for Google Play
         if: github.event_name == 'workflow_dispatch' && inputs.aab
