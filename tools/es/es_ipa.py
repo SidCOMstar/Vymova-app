@@ -12,6 +12,8 @@ import re
 FIX = {
     'jersey': 'xeɾˈsei̯', 'hámster': 'ˈxamsteɾ', 'pizza': 'ˈpitsa', 'web': 'web', 'wifi': 'ˈwifi',
     'camping': 'ˈkampin', 'selfi': 'ˈselfi', 'récord': 'ˈrekoɾð', 'kétchup': 'ˈketʃup', 'clip': 'klip', 'clic': 'klik',
+    'software': 'ˈsofweɾ', 'stock': 'esˈtok', 'cookies': 'ˈkukis', 'flash': 'ˈflaʃ', 'script': 'esˈkɾipt',
+    'usb': 'uˌeseˈβe',
     'club': 'kluβ', 'hielo': 'ˈʝelo', 'hierba': 'ˈʝeɾβa',
     'sándwich': 'ˈsanɡwitʃ', 'sándwiches': 'ˈsanɡwitʃes', 'y': 'i',
 }

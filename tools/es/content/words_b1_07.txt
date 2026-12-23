@@ -1,0 +1,145 @@
+# B1 частина 7.
+
+## fashion | Мода | B1 | 7
+la moda | - | мода | No sigo la moda. | Я не стежу за модою. | d
+moderno | +moderna | сучасний | Es un diseño muy moderno. | Це дуже сучасний дизайн. | r
+elegante | - | елегантний | Estás muy elegante hoy. | Ти сьогодні дуже елегантний. | g
+pasado de moda | - | старомодний | Este abrigo está pasado de moda. | Це пальто вийшло з моди. | -
+de rayas | - | смугастий | Llevo una camisa de rayas. | На мені смугаста сорочка. | y
+de cuadros | - | картатий | Busco una falda de cuadros. | Я шукаю картату спідницю. | cua
+el diseñador | - | дизайнер | Es un diseñador famoso. | Це відомий дизайнер. | enye
+
+## insurance | Страхування | B1 | 7
+el seguro médico | - | медичне страхування | El seguro médico es caro. | Медична страховка дорога. | acc
+el seguro de coche | - | страхування авто | Pago el seguro de coche en enero. | Я плачу за автострахування в січні. | ch
+asegurado | +asegurada | застрахований | La casa está asegurada. | Будинок застрахований. | g
+la cuota | - | внесок | La cuota sube cada año. | Внесок щороку зростає. | cua
+el parte de accidente | - | заява про аварію | Hay que rellenar el parte de accidente. | Треба заповнити заяву про аварію. | cc
+la póliza | - | страховий поліс | Aquí está el número de la póliza. | Ось номер поліса. | z
+la cobertura del seguro | - | страхове покриття | ¿Cuál es la cobertura del seguro? | Яке покриття страховки? | b
+
+## festival | Фестиваль | B1 | 7
+el escenario principal | - | головна сцена | Toca en el escenario principal. | Він грає на головній сцені. | sc
+la zona de acampada | - | наметове містечко | La zona de acampada está llena. | Наметове містечко заповнене. | z
+la pulsera de entrada | - | браслет учасника | No pierdas la pulsera de entrada. | Не загуби вхідний браслет. | s
+el ambiente | - | атмосфера | El ambiente es fantástico. | Атмосфера чудова. | ie
+la multitud | - | натовп | Me pierdo entre la multitud. | Я гублюся в натовпі. | d_fin
+el espectáculo | - | шоу, видовище | El espectáculo dura dos horas. | Шоу триває дві години. | acc
+las botas de agua | - | гумові чоботи | Trae las botas de agua. | Візьми гумові чоботи. | gua
+
+## habits | Звички | B1 | 7
+el hábito | - | звичка | Es un mal hábito. | Це погана звичка. | h
+regularmente | - | регулярно | Hago deporte regularmente. | Я регулярно займаюся спортом. | mente
+acostumbrarse a | - | звикнути до | Es difícil acostumbrarse al frío. | Важко звикнути до холоду. | refl
+quitarse el hábito | - | позбутися звички | Quiero quitarme el hábito de fumar. | Я хочу позбутися звички курити. | refl
+la rutina | - | розпорядок, рутина | Mi rutina es sencilla. | Мій розпорядок простий. | r_ini
+a diario | - | щодня | Leo a diario. | Я читаю щодня. | r
+de vez en cuando | - | час від часу | Como dulces de vez en cuando. | Час від часу я їм солодке. | cua
+
+## wildlife | Дика природа | B1 | 7
+el animal salvaje | - | дика тварина | El lobo es un animal salvaje. | Вовк — дика тварина. | j
+el entorno | - | середовище, довкілля | Es su entorno natural. | Це його природне середовище. | r
+extinguirse | - | вимирати | Esta especie puede extinguirse. | Цей вид може вимерти. | gu
+la protección | - | захист, охорона | Los osos necesitan protección. | Ведмедям потрібен захист. | cc
+cazar | - | полювати | Aquí está prohibido cazar. | Тут заборонено полювати. | z
+el parque nacional | - | національний парк | Visitamos el parque nacional. | Ми відвідуємо національний парк. | stress_l
+la especie | - | вид (біологічний) | Es una especie muy rara. | Це дуже рідкісний вид. | c_th
+
+## medicine | Ліки | B1 | 7
+el prospecto | - | інструкція до ліків | Lee bien el prospecto. | Уважно прочитай інструкцію до ліків. | c_k
+sin receta | - | без рецепта | Lo venden sin receta. | Це продають без рецепта. | c_th
+el antibiótico | - | антибіотик | Tomo un antibiótico cada ocho horas. | Я приймаю антибіотик що вісім годин. | acc
+hacer efecto | - | діяти (про ліки) | Tarda una hora en hacer efecto. | Починає діяти за годину. | h
+recetar | - | виписувати (ліки) | Me va a recetar unas gotas. | Він випише мені краплі. | c_th
+el farmacéutico | - | фармацевт | Pregunta al farmacéutico. | Запитай фармацевта. | eu
+el comprimido | - | таблетка, пігулка | Un comprimido antes de dormir. | Одна пігулка перед сном. | -
+
+## relative | Підрядні речення | B1 | 7
+que | id=que_rel | який; що | Es el libro que te gusta. | Це книжка, яка тобі подобається. | que_rel
+quien | id=quien_rel | той, хто | Quien busca, encuentra. | Хто шукає, той знаходить. | quien_rel
+donde | id=donde_rel | де (сполучник) | Es la casa donde nací. | Це дім, де я народився. | quien_rel
+lo que | - | те, що | Haz lo que quieras. | Роби, що хочеш. | que_rel
+todo lo que | - | усе, що | Es todo lo que sé. | Це все, що я знаю. | que_rel
+el cual | - | котрий | Es el motivo por el cual llamo. | Це причина, з якої я телефоную. | cua
+cuyo | +cuya | чий, якого | Es un autor cuyo libro me encanta. | Це автор, книжку якого я обожнюю. | y
+
+## phrasal7 | Дієслова: заснути, вимкнути | B1 | 7
+responder | - | відповідати | Voy a responder a tu correo. | Я відповім на твій лист. | r_ini
+desenchufar | - | вийняти з розетки | Tienes que desenchufar la plancha. | Треба вимкнути праску з розетки. | ch
+dormirse | - | засинати | No consigo dormirme. | Не можу заснути. | refl
+alejarse | - | віддалятися | No hay que alejarse de la costa. | Не треба віддалятися від берега. | refl
+acercarse | - | наближатися | Puedes acercarte más. | Можеш підійти ближче. | refl
+llegar a tiempo | - | прийти вчасно | Quiero llegar a tiempo. | Я хочу прийти вчасно. | ie
+marcharse | - | іти геть, від'їжджати | Tengo que marcharme ya. | Мені вже час іти. | refl
+
+## conflict | Конфлікт | B1 | 7
+la discusión | - | сварка, суперечка | Tuvimos una discusión. | Ми посварилися. | s
+disculparse | - | вибачатися | Quiero disculparme contigo. | Я хочу перед тобою вибачитися. | refl
+hacer las paces | - | помиритися | Es hora de hacer las paces. | Час миритися. | c_th
+el compromiso | - | зобов'язання; домовленість | Tengo un compromiso esta tarde. | Сьогодні в мене є домовленість. | compromiso
+ofender | - | ображати | No quería ofender a nadie. | Я не хотів нікого образити. | inf
+la solución | - | рішення, розв'язок | Hay una solución para todo. | На все є рішення. | cion
+el enfado | - | злість | Ya se le pasó el enfado. | Він уже не сердиться. | d
+
+## football | Футбол | B1 | 7
+el penalti | - | пенальті | Han marcado de penalti. | Забили з пенальті. | -
+el guardameta | - | воротар | El guardameta ha parado el balón. | Воротар зупинив м'яч. | gua
+el fuera de juego | - | офсайд | Es fuera de juego. | Це офсайд. | ue
+la primera parte | - | перший тайм | La primera parte ha sido aburrida. | Перший тайм був нудний. | r
+el empate | - | нічия | El partido terminó en empate. | Матч закінчився внічию. | -
+la prórroga | - | додатковий час | Ganaron en la prórroga. | Вони виграли в додатковий час. | rr
+la tarjeta roja | - | червона картка | El árbitro sacó la tarjeta roja. | Суддя показав червону картку. | j
+
+## memories | Спогади | B1 | 7
+recordar | - | пам'ятати, згадувати | No puedo recordar su cara. | Не можу згадати його обличчя. | r_ini
+el pasado | - | минуле | El pasado ya no importa. | Минуле вже не має значення. | s
+la nostalgia | - | ностальгія | Siento nostalgia de mi país. | Я сумую за своєю країною. | ge
+inolvidable | - | незабутній | Fue un viaje inolvidable. | Це була незабутня подорож. | v
+el diario | - | щоденник | Escribo un diario desde los doce. | Я веду щоденник із дванадцяти років. | r
+el momento feliz | - | щаслива мить | Es un momento feliz. | Це щаслива мить. | z
+la experiencia | - | досвід | Fue una experiencia única. | Це був унікальний досвід. | x
+
+## parenting | Виховання дітей | B1 | 7
+la crianza | - | виховання (дітей) | La crianza no es fácil. | Виховувати дітей непросто. | z
+felicitar por | - | хвалити, вітати з | Hay que felicitar por el esfuerzo. | Треба хвалити за старання. | c_th
+castigar | - | карати | No quiero castigar al niño. | Я не хочу карати дитину. | inf
+prohibir | - | забороняти | No lo voy a prohibir. | Я цього не забороню. | h_in
+dejar | - | дозволяти; лишати | Mis padres no me van a dejar. | Батьки мені не дозволять. | j
+la niñera | - | няня | La niñera llega a las seis. | Няня приходить о шостій. | enye
+la paga | - | кишенькові гроші | Mi hijo recibe su paga los domingos. | Мій син отримує кишенькові гроші в неділю. | g
+
+## it_files | IT: файли | B1 | 7
+el nombre del archivo | - | назва файлу | El nombre del archivo es muy largo. | Назва файлу дуже довга. | ch
+mover | - | перемістити | Quiero mover las fotos a otra carpeta. | Я хочу перемістити фото в іншу папку. | v
+arrastrar | - | перетягувати | Puedes arrastrar el archivo aquí. | Можеш перетягнути файл сюди. | rr
+el tamaño | - | розмір | El tamaño máximo es diez megas. | Максимальний розмір — десять мегабайтів. | enye
+compartir la carpeta | - | надати доступ до папки | Voy a compartir la carpeta contigo. | Я відкрию тобі доступ до папки. | inf
+solo lectura | - | лише для читання | El archivo es de solo lectura. | Файл лише для читання. | c_k
+el duplicado | - | дублікат | Borra los duplicados. | Видали дублікати. | -
+
+## it_accounts | IT: облікові записи | B1 | 7
+registrarse | - | реєструватися | Tienes que registrarte primero. | Спершу треба зареєструватися. | refl
+olvidar la contraseña | - | забути пароль | Es fácil olvidar la contraseña. | Легко забути пароль. | enye
+la verificación | - | перевірка, підтвердження | La verificación es en dos pasos. | Перевірка у два кроки. | v
+el código de seguridad | - | код безпеки | Te enviamos un código de seguridad. | Ми надсилаємо тобі код безпеки. | d_fin
+bloqueado | +bloqueada | заблокований | Mi cuenta está bloqueada. | Мій акаунт заблоковано. | ee
+el permiso | - | дозвіл | La aplicación pide permiso. | Застосунок просить дозвіл. | r
+darse de alta | - | зареєструватися (в сервісі) | Quiero darme de alta. | Я хочу зареєструватися. | refl
+
+## ai_data | ШІ і дані | B1 | 7
+los datos de entrenamiento | - | навчальні дані | Faltan datos de entrenamiento. | Бракує навчальних даних. | ie
+parcial | - | упереджений; частковий | La respuesta me parece parcial. | Відповідь здається мені упередженою. | stress_l
+ocultar los nombres | - | приховати імена | Tenemos que ocultar los nombres. | Нам треба приховати імена. | inf
+la etiqueta de datos | - | мітка даних | Cada foto tiene una etiqueta de datos. | Кожне фото має мітку. | qu
+el patrón | - | шаблон, закономірність | El modelo busca un patrón. | Модель шукає закономірність. | acc
+la estadística | - | статистика | Estudio estadística. | Я вивчаю статистику. | acc
+la predicción | - | прогноз, передбачення | La predicción fue exacta. | Прогноз був точний. | cc
+
+## docs_changelog | Документація: журнал змін | B1 | 7
+añadido | +añadida | додано | Botón añadido en el menú. | Додано кнопку в меню. | enye
+eliminado | +eliminada | вилучено | Campo eliminado del formulario. | Вилучено поле з форми. | -
+corregido | +corregida | виправлено | Error corregido. | Помилку виправлено. | ge
+modificado | +modificada | змінено | Archivo modificado ayer. | Файл змінено вчора. | -
+mejorado | +mejorada | покращено | Diseño mejorado. | Дизайн покращено. | j
+obsoleto | +obsoleta | застарілий | Este método está obsoleto. | Цей метод застарілий. | s
+el número de versión | - | номер версії | ¿Cuál es el número de versión? | Який номер версії? | v

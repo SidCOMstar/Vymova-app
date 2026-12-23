@@ -1,0 +1,145 @@
+# B1 частина 9.
+
+## time_mgmt | Керування часом | B1 | 9
+la prioridad | - | пріоритет | Mi prioridad es la familia. | Мій пріоритет — родина. | d_fin
+la falta de tiempo | - | брак часу | Mi problema es la falta de tiempo. | Моя проблема — брак часу. | ie
+planificar | - | планувати | Me gusta planificar la semana. | Я люблю планувати тиждень. | inf
+la agenda | - | щоденник, розклад | Lo apunto en mi agenda. | Я записую це у свій щоденник. | ge
+la distracción | - | відволікання | El móvil es una gran distracción. | Телефон дуже відволікає. | cc
+eficaz | - | ефективний | Es un método eficaz. | Це ефективний метод. | z
+aprovechar | - | використати, скористатися | Hay que aprovechar el buen tiempo. | Треба скористатися гарною погодою. | ch
+
+## online_study | Онлайн-навчання | B1 | 9
+la educación a distancia | - | дистанційна освіта | Prefiero la educación a distancia. | Я волію дистанційну освіту. | c_th
+el curso en línea | - | онлайн-курс | Hago un curso en línea. | Я проходжу онлайн-курс. | acc
+el seminario web | - | вебінар | El seminario web es gratuito. | Вебінар безкоштовний. | r
+la plataforma | - | онлайн-платформа | La plataforma es muy cómoda. | Платформа дуже зручна. | r
+el módulo | - | модуль | He terminado el primer módulo. | Я закінчив перший модуль. | acc
+entregar la tarea | - | здати завдання | Tengo que entregar la tarea hoy. | Мені треба здати завдання сьогодні. | ee
+por mi cuenta | - | самостійно | Aprendo por mi cuenta. | Я вчуся самостійно. | ue
+
+## travel_booking | Бронювання подорожі | B1 | 9
+anular | - | скасувати | Quiero anular la reserva. | Я хочу скасувати бронювання. | inf
+la confirmación | - | підтвердження | Espero la confirmación del hotel. | Я чекаю на підтвердження готелю. | cion
+la disponibilidad | - | наявність (місць) | No hay disponibilidad en agosto. | У серпні немає вільних місць. | d_fin
+con antelación | - | заздалегідь | Reserva con antelación. | Бронюй заздалегідь. | cion
+la temporada alta | - | високий сезон | En temporada alta es más caro. | У високий сезон дорожче. | r
+la penalización | - | штраф (за скасування) | No hay penalización. | Штрафу немає. | cion
+los documentos de viaje | - | документи на подорож | Llevo los documentos de viaje. | Я беру документи на подорож. | j
+
+## sales | Продажі | B1 | 9
+rebajado | +rebajada | знижений у ціні | Este bolso está rebajado. | На цю сумку знижка. | j
+la venta | - | продаж | La casa está en venta. | Будинок продається. | v
+las ventas | id=las_ventas | продажі | Las ventas han subido. | Продажі зросли. | v
+el cajero | - | касир | El cajero me dio el cambio. | Касир дав мені решту. | j
+el escaparate | - | вітрина | Hay un vestido rojo en el escaparate. | У вітрині червона сукня. | sc_k
+el dependiente | - | продавець | El dependiente es muy atento. | Продавець дуже уважний. | ie
+la atención al cliente | - | служба підтримки клієнтів | Pregunta en atención al cliente. | Запитай у службі підтримки. | cion
+
+## hotel2 | Готель 2 | B1 | 9
+la pensión completa | - | повний пансіон | Quiero pensión completa. | Я хочу повний пансіон. | s
+el servicio de habitaciones | - | обслуговування в номері | Llamo al servicio de habitaciones. | Я дзвоню в обслуговування номерів. | c_th
+la tarjeta de la habitación | - | ключ-картка | He perdido la tarjeta de la habitación. | Я загубив ключ-картку. | j
+el minibar | - | мінібар | El minibar está vacío. | Мінібар порожній. | stress_l
+dejar la habitación | - | виселятися | Hay que dejar la habitación a las once. | Виселитися треба об одинадцятій. | j
+el recepcionista | - | адміністратор (на рецепції) | El recepcionista habla ucraniano. | Адміністратор говорить українською. | c_th
+el comedor | - | їдальня | El comedor está en la planta baja. | Їдальня на першому поверсі. | -
+
+## car_rent | Оренда авто | B1 | 9
+el coche de alquiler | - | орендоване авто | Recogemos el coche de alquiler aquí. | Ми забираємо орендоване авто тут. | qu
+el seguro a todo riesgo | - | повне страхування | Quiero el seguro a todo riesgo. | Я хочу повне страхування. | r_ini
+el depósito lleno | - | повний бак | Devuélvalo con el depósito lleno. | Поверніть його з повним баком. | ll
+el kilómetro | - | кілометр | Faltan diez kilómetros. | Лишилося десять кілометрів. | acc
+el cambio automático | - | автоматична коробка | ¿Tiene cambio automático? | Там автоматична коробка? | au
+el cambio manual | - | механічна коробка | Prefiero el cambio manual. | Я волію механічну коробку. | stress_l
+el navegador del coche | - | автонавігатор | El navegador del coche habla español. | Автонавігатор говорить іспанською. | v
+
+## phrasal9 | Дієслова: замкнути, зберегти | B1 | 9
+anotar | - | записувати | Voy a anotar la dirección. | Я запишу адресу. | inf
+cerrar con llave | - | замикати | No olvides cerrar con llave. | Не забудь замкнути. | ll
+fregar los platos | - | мити посуд | Hoy te toca fregar los platos. | Сьогодні твоя черга мити посуд. | inf
+apartar | - | відкладати, відсувати | ¿Puedes apartar la silla? | Можеш відсунути стілець? | inf
+levantar | - | піднімати | No puedo levantar esta caja. | Не можу підняти цю коробку. | v
+conservar | - | зберігати | Hay que conservar el recibo. | Треба зберігати чек. | v
+secar | - | сушити, витирати насухо | Voy a secar los vasos. | Я витру склянки. | inf
+
+## intensifiers | Підсилювальні слова | B1 | 9
+totalmente | - | цілком | Estoy totalmente seguro. | Я цілком упевнений. | mente
+realmente | - | справді | Es realmente difícil. | Це справді складно. | mente
+sumamente | - | надзвичайно | Es sumamente importante. | Це надзвичайно важливо. | mente
+especialmente | - | особливо | Me gusta especialmente el postre. | Особливо мені подобається десерт. | mente
+increíblemente | - | неймовірно | Es increíblemente barato. | Це неймовірно дешево. | mente
+sobre todo | - | насамперед, особливо | Leo sobre todo novelas. | Я читаю переважно романи. | b
+en absoluto | - | зовсім ні | No me molesta en absoluto. | Мені це зовсім не заважає. | en_abs
+
+## first_day | Перший робочий день | B1 | 9
+el primer día | - | перший день | Hoy es mi primer día. | Сьогодні мій перший день. | primero
+la incorporación | - | вихід на роботу | La incorporación es el uno de abril. | Вихід на роботу — першого квітня. | cion
+el puesto de trabajo | - | робоче місце; посада | Este es tu puesto de trabajo. | Це твоє робоче місце. | ue
+la bienvenida | - | привітання, радий прийом | Me dieron la bienvenida. | Мене тепло привітали. | ie
+el empleado | - | працівник | La empresa tiene treinta empleados. | У компанії тридцять працівників. | ee
+el uniforme | - | форма, уніформа | El uniforme es azul. | Форма синя. | r
+la persona de contacto | - | контактна особа | ¿Quién es la persona de contacto? | Хто контактна особа? | c_k
+
+## bills | Рахунки | B1 | 9
+la domiciliación | - | автосписання | Pago la luz por domiciliación. | За світло я плачу автосписанням. | c_th
+el aviso de pago | - | нагадування про оплату | He recibido un aviso de pago. | Я отримав нагадування про оплату. | v
+el pago mensual | - | щомісячний платіж | El pago mensual es de veinte euros. | Щомісячний платіж — двадцять євро. | stress_l
+la factura | - | рахунок (документ) | La factura llega por correo. | Рахунок приходить поштою. | c_k
+la factura de la luz | - | рахунок за світло | La factura de la luz ha subido. | Рахунок за світло зріс. | z
+el importe | - | сума (до сплати) | El importe total es cien euros. | Загальна сума — сто євро. | r
+pendiente | id=pendiente_adj | що чекає, неоплачений | Tengo un pago pendiente. | У мене є неоплачений рахунок. | ie
+
+## market | Ринок | B1 | 9
+el mercadillo | - | вуличний ринок | El mercadillo es los martes. | Вуличний ринок щовівторка. | ll
+el puesto del mercado | - | ринковий прилавок | Tiene un puesto en el mercado. | У неї є прилавок на ринку. | ue
+de la zona | - | місцевий, з околиць | Son tomates de la zona. | Це місцеві помідори. | z
+el comerciante | - | торговець | El comerciante me conoce. | Торговець мене знає. | c_th
+regatear | - | торгуватися | Aquí se puede regatear. | Тут можна торгуватися. | r_ini
+la caja de fruta | - | ящик фруктів | Compro una caja de fruta. | Я купую ящик фруктів. | j
+el manojo | - | пучок | Un manojo de perejil, por favor. | Пучок петрушки, будь ласка. | j
+
+## phone_plan | Мобільний тариф | B1 | 9
+la tarifa | - | тариф | Mi tarifa es muy barata. | Мій тариф дуже дешевий. | r
+los datos móviles | - | мобільні дані | No me quedan datos móviles. | У мене закінчилися мобільні дані. | acc
+ilimitado | +ilimitada | безлімітний | Tengo internet ilimitado. | У мене безлімітний інтернет. | -
+la tarjeta de prepago | - | передплачена картка | Uso una tarjeta de prepago. | Я користуюся передплаченою карткою. | j
+la tarjeta del móvil | - | SIM-картка | Cambia la tarjeta del móvil. | Заміни сім-картку. | acc
+la permanencia | - | мінімальний термін договору | El contrato es sin permanencia. | Договір без мінімального терміну. | c_th
+la compañía | - | компанія; оператор | He cambiado de compañía. | Я змінив оператора. | enye
+
+## it_browser | IT: браузер | B1 | 9
+el marcador | - | закладка; рахунок (матчу) | Guarda la página como marcador. | Збережи сторінку як закладку. | c_k
+la pestaña | - | вкладка; вія | Tengo veinte pestañas abiertas. | У мене відкрито двадцять вкладок. | enye
+la barra de direcciones | - | адресний рядок | Escribe en la barra de direcciones. | Пиши в адресному рядку. | rr
+el buscador | - | пошукова система | Lo encontré con el buscador. | Я знайшов це через пошуковик. | sc_k
+la extensión del navegador | - | розширення браузера | Instala la extensión del navegador. | Встанови розширення браузера. | x
+la ventana privada | - | приватне вікно | Abre una ventana privada. | Відкрий приватне вікно. | v
+el anuncio | - | реклама, оголошення | Hay demasiados anuncios. | Забагато реклами. | c_th
+
+## it_sheets | IT: таблиці | B1 | 9
+la celda | - | клітинка | La celda está vacía. | Клітинка порожня. | c_th
+la fórmula | - | формула | La fórmula tiene un error. | У формулі помилка. | acc
+el gráfico | - | діаграма, графік | El gráfico es muy claro. | Діаграма дуже зрозуміла. | acc
+la suma | - | сума (додавання) | La suma no es correcta. | Сума неправильна. | s
+la hoja de cálculo | - | електронна таблиця | Abre la hoja de cálculo. | Відкрий електронну таблицю. | h
+el promedio | - | середнє значення | Calcula el promedio. | Обчисли середнє значення. | d
+seleccionar | - | виділяти, вибирати | Tienes que seleccionar toda la fila. | Треба виділити весь рядок. | cc
+
+## ai_summary | ШІ: стислий виклад | B1 | 9
+resumir | - | підсумовувати | Necesito resumir el artículo. | Мені треба коротко викласти статтю. | r_ini
+la idea principal | - | головна думка | ¿Cuál es la idea principal? | Яка головна думка? | c_th
+el párrafo | - | абзац | El primer párrafo es largo. | Перший абзац довгий. | rr
+esencial | - | суттєвий, необхідний | Solo quiero lo esencial. | Я хочу лише найважливіше. | stress_l
+en detalle | - | детально | Explícalo en detalle. | Поясни це детально. | ll
+el punto clave | - | ключовий пункт | Este es el punto clave. | Це ключовий пункт. | v
+en pocas palabras | - | коротко кажучи | En pocas palabras, no funciona. | Коротко кажучи, не працює. | c_k
+
+## docs_license | Документація: ліцензія | B1 | 9
+los derechos de autor | - | авторське право | Respeta los derechos de autor. | Поважай авторське право. | ch
+las condiciones de uso | - | умови використання | Lee las condiciones de uso. | Прочитай умови використання. | cion
+permitido | +permitida | дозволено | Está permitido copiar el texto. | Дозволено копіювати текст. | -
+prohibido | +prohibida | заборонено | Está prohibido venderlo. | Заборонено це продавати. | h_in
+comercial | - | комерційний | No es para uso comercial. | Це не для комерційного використання. | c_th
+el código fuente | - | вихідний код | El código fuente es abierto. | Вихідний код відкритий. | ue
+libre | - | вільний | Es un programa libre. | Це вільна програма. | b

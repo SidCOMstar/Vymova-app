@@ -1,0 +1,145 @@
+# B1 частина 1. Формат як у words_0_a1_1.txt.
+
+## opinion | Думка і розмова | B1 | 1
+la opinión | - | думка | ¿Cuál es tu opinión? | Яка твоя думка? | acc
+estar de acuerdo | - | погоджуватися | No puedo estar de acuerdo contigo. | Я не можу з тобою погодитися. | ue
+la razón | - | причина; рація | Tienes toda la razón. | Ти маєш цілковиту рацію. | razon
+proponer | - | пропонувати | Quiero proponer otra cosa. | Я хочу запропонувати дещо інше. | inf
+discutir | - | сперечатися, обговорювати | No quiero discutir contigo. | Я не хочу з тобою сперечатися. | discutir
+decidir | - | вирішувати | Tenemos que decidir hoy. | Ми маємо вирішити сьогодні. | c_th
+me parece que | - | мені здається, що | Me parece que va a llover. | Мені здається, що буде дощ. | c_th
+
+## perfect | Раніше за минуле: había + дієслово | B1 | 1
+había visto | - | я бачив раніше (ver) | Nunca había visto el mar. | Я ніколи до того не бачив моря. | plus
+había dicho | - | я сказав раніше (decir) | Ya te lo había dicho. | Я ж тобі вже казав. | plus
+había estado | - | я бував раніше (estar) | Nunca había estado en España. | Я ніколи до того не був в Іспанії. | plus
+había comido | - | я поїв раніше (comer) | No tenía hambre, ya había comido. | Я не був голодний, бо вже поїв. | plus
+había salido | - | він пішов раніше (salir) | Cuando llegué, el tren ya había salido. | Коли я прийшов, потяг уже поїхав. | plus
+había terminado | - | закінчився раніше (terminar) | La película ya había terminado. | Фільм уже закінчився. | plus
+había olvidado | - | я забув раніше (olvidar) | Había olvidado su nombre. | Я забув його ім'я. | plus
+
+## character | Характер | B1 | 1
+paciente | id=paciente_adj | терплячий | Mi madre es muy paciente. | Моя мама дуже терпляча. | c_th
+honesto | +honesta | чесний | Quiero ser honesto contigo. | Я хочу бути з тобою чесним. | h
+tímido | +tímida | сором'язливий | De niño era muy tímido. | У дитинстві я був дуже сором'язливий. | acc
+generoso | +generosa | щедрий | Mi abuelo es generoso con todos. | Мій дідусь щедрий до всіх. | ge
+seguro de sí mismo | +segura de sí misma | упевнений у собі | Pablo es muy seguro de sí mismo. | Пабло дуже впевнений у собі. | g
+fiable | - | надійний | Es una persona fiable. | Це надійна людина. | -
+curioso | +curiosa | допитливий | Los gatos son muy curiosos. | Коти дуже допитливі. | s
+
+## home2 | Дім і побут | B1 | 1
+los gastos de casa | - | витрати на житло | Pagamos juntos los gastos de casa. | Ми разом платимо за житло. | -
+el mueble | - | меблі, предмет меблів | Hemos comprado un mueble para el salón. | Ми купили меблі для вітальні. | ue
+el hogar | - | дім, домівка | Este piso ya es mi hogar. | Ця квартира вже стала моєю домівкою. | h
+el inquilino | - | орендар | El inquilino paga el uno de cada mes. | Орендар платить першого числа щомісяця. | qu
+el portero | - | консьєрж; воротар | El portero me ha dado el paquete. | Консьєрж віддав мені посилку. | r
+la calefacción | - | опалення | La calefacción no funciona. | Опалення не працює. | cc
+el contrato de alquiler | - | договір оренди | Hoy firmamos el contrato de alquiler. | Сьогодні ми підписуємо договір оренди. | qu
+
+## travel2 | Подорожі 2 | B1 | 1
+el recorrido | - | маршрут | El recorrido dura dos horas. | Маршрут триває дві години. | rr
+el recuerdo | - | сувенір; спогад | Compro un recuerdo para mi hija. | Я купую сувенір для доньки. | ue
+la estancia | - | перебування | Disfrute de su estancia. | Приємного перебування. | c_th
+descansar | - | відпочивати | Necesito descansar unos días. | Мені треба відпочити кілька днів. | inf
+retrasado | +retrasada | із запізненням | El vuelo sale retrasado. | Рейс вилітає із запізненням. | r_ini
+el itinerario | - | план подорожі | Tenemos un itinerario para cada día. | У нас є план на кожен день. | r
+la aventura | - | пригода | Este viaje es una aventura. | Ця подорож — справжня пригода. | v
+
+## food2 | Їжа і ресторан | B1 | 1
+el sabor | - | смак | Me gusta el sabor del ajo. | Мені подобається смак часнику. | stress_l
+el ingrediente | - | інгредієнт | ¿Qué ingredientes lleva? | Які там інгредієнти? | ie
+casero | +casera | домашній | Es un postre casero. | Це домашній десерт. | r
+sabroso | +sabrosa | смачний | El pescado está muy sabroso. | Риба дуже смачна. | s
+el pescado | - | риба (страва) | Los viernes comemos pescado. | Щоп'ятниці ми їмо рибу. | pescado
+probar la comida | - | куштувати їжу | Tienes que probar la comida de aquí. | Ти маєш скуштувати тутешню їжу. | b
+el marisco | - | морепродукти | Este arroz lleva marisco. | Цей рис із морепродуктами. | r
+
+## media | Новини і соцмережі | B1 | 1
+las noticias | - | новини | Veo las noticias por la noche. | Увечері я дивлюся новини. | c_th
+el artículo | - | стаття | He leído un artículo interesante. | Я прочитав цікаву статтю. | acc
+el comentario | - | коментар | Has escrito un buen comentario. | Ти написав хороший коментар. | r
+la publicación | - | допис, публікація | Tu publicación tiene muchas visitas. | У твого допису багато переглядів. | cion
+el canal | - | канал | Sigo un canal de cocina. | Я стежу за кулінарним каналом. | stress_l
+el periódico | - | газета | Mi padre lee el periódico. | Мій тато читає газету. | acc
+el periodista | - | журналіст | El periodista hace muchas preguntas. | Журналіст ставить багато запитань. | -
+
+## money | Гроші | B1 | 1
+ganar dinero | - | заробляти гроші | Quiero ganar dinero con mi trabajo. | Я хочу заробляти гроші своєю роботою. | inf
+pedir prestado | - | позичати (в когось) | No me gusta pedir prestado. | Я не люблю позичати гроші. | prestar
+la tarjeta de crédito | - | кредитна картка | Pago con tarjeta de crédito. | Я плачу кредитною карткою. | j
+la rebaja | - | знижка | Me han hecho una rebaja. | Мені зробили знижку. | j
+la deuda | - | борг | Ya no tengo deudas. | Я більше не маю боргів. | eu
+el gasto | - | витрата | Es un gasto muy grande. | Це дуже велика витрата. | g
+gratis | - | безкоштовно | La entrada es gratis los domingos. | Щонеділі вхід безкоштовний. | gratis
+
+## environment | Довкілля | B1 | 1
+el medio ambiente | - | довкілля | Hay que cuidar el medio ambiente. | Треба дбати про довкілля. | ie
+el clima | - | клімат | El clima cambia muy rápido. | Клімат змінюється дуже швидко. | idioma
+la energía | - | енергія | El sol nos da energía. | Сонце дає нам енергію. | ge
+reciclar | - | переробляти, сортувати | Es importante reciclar el vidrio. | Важливо здавати скло на переробку. | r_ini
+la contaminación | - | забруднення | En la ciudad hay contaminación. | У місті забруднене повітря. | cion
+el planeta | - | планета | Este planeta es nuestra casa. | Ця планета — наш дім. | idioma
+el cubo de basura | - | смітник | ¿Dónde está el cubo de basura? | Де смітник? | b
+
+## education | Навчання | B1 | 1
+el conocimiento | - | знання | Leer nos da conocimiento. | Читання дає нам знання. | c_th
+mejorar | - | покращувати | Quiero mejorar mi pronunciación. | Я хочу покращити свою вимову. | j
+la capacidad | - | здатність; місткість | Tienes capacidad para aprender. | Ти маєш здатність до навчання. | d_fin
+la educación | - | освіта; вихованість | La educación es muy importante. | Освіта дуже важлива. | cion
+la formación | - | (професійне) навчання | Hago una formación de dos meses. | Я проходжу двомісячне навчання. | cion
+participar | - | брати участь | ¿Quieres participar en el curso? | Хочеш узяти участь у курсі? | c_th
+el certificado | - | сертифікат | Al final recibimos un certificado. | Наприкінці ми отримуємо сертифікат. | c_th
+
+## linkers2 | Слова-зв'язки 2 | B1 | 1
+aunque | - | хоча | Salgo aunque hace frío. | Я виходжу, хоча й холодно. | au
+sin embargo | - | однак | Es caro. Sin embargo, me gusta. | Це дорого. Однак мені подобається. | -
+así que | - | тож, отже | Llueve, así que me quedo en casa. | Іде дощ, тож я лишаюся вдома. | acc
+en vez de | - | замість | Tomo té en vez de café. | Я п'ю чай замість кави. | z
+en cuanto | - | щойно (сполучник) | Te llamo en cuanto llego. | Я дзвоню тобі, щойно приходжу. | cua
+mientras | - | поки, тоді як | Escucho música mientras cocino. | Я слухаю музику, поки готую. | ie
+para que | - | щоб | Te lo digo para que lo sepas. | Кажу тобі це, щоб ти знав. | subj
+
+## work3 | Робота в команді | B1 | 1
+la fecha límite | - | крайній термін | La fecha límite es el martes. | Крайній термін — вівторок. | ch
+el objetivo | - | мета | Nuestro objetivo es claro. | Наша мета зрозуміла. | j
+el director | - | директор | El director quiere hablar contigo. | Директор хоче поговорити з тобою. | r
+el informe | - | звіт | Tengo que escribir el informe. | Мені треба написати звіт. | -
+el calendario | - | календар, графік | Mira el calendario del equipo. | Подивися на графік команди. | r
+la colaboración | - | співпраця | Gracias por su colaboración. | Дякуємо за співпрацю. | cion
+organizar | - | організовувати | Voy a organizar una reunión. | Я організую нараду. | z
+
+## it_systems | IT: сервери і мережа | B1 | 1
+el servidor | - | сервер | El servidor no responde. | Сервер не відповідає. | v
+la red | - | мережа | La red funciona muy lenta. | Мережа працює дуже повільно. | r_ini
+la base de datos | - | база даних | Los clientes están en la base de datos. | Клієнти є в базі даних. | s
+el acceso | - | доступ | No tengo acceso a la carpeta. | Я не маю доступу до папки. | cc
+la seguridad | - | безпека | La seguridad es lo primero. | Безпека — передусім. | d_fin
+el sistema | - | система | El sistema se actualiza solo. | Система оновлюється сама. | idioma
+el dispositivo | - | пристрій | Conecta el dispositivo a internet. | Під'єднай пристрій до інтернету. | v
+
+## it_dev | IT: розробка | B1 | 1
+la función | - | функція | Esta función no hace nada. | Ця функція нічого не робить. | cion
+la variable | - | змінна | Cambia el nombre de la variable. | Зміни назву змінної. | v
+la prueba | - | тест, перевірка | La prueba ha salido bien. | Тест пройшов добре. | ue
+el software | - | програмне забезпечення | Este software es gratuito. | Це програмне забезпечення безкоштовне. | eng
+el repositorio | - | репозиторій | El código está en el repositorio. | Код у репозиторії. | r_ini
+el programador | - | програміст | Mi novio es programador. | Мій хлопець програміст. | g
+programar | - | програмувати | Aprendo a programar. | Я вчуся програмувати. | inf
+
+## ai_tech | ШІ: як це працює | B1 | 1
+el conjunto de datos | - | набір даних | Es un conjunto de datos enorme. | Це величезний набір даних. | j
+la precisión | - | точність | La precisión del modelo es alta. | Точність моделі висока. | c_th
+el agente | - | агент | El agente hace varias tareas. | Агент виконує кілька завдань. | ge
+producir texto | - | створювати текст | Este programa puede producir texto. | Ця програма може створювати текст. | c_th
+el modelo de lenguaje | - | мовна модель | El modelo de lenguaje contesta preguntas. | Мовна модель відповідає на запитання. | gua
+el aprendizaje automático | - | машинне навчання | Estudio aprendizaje automático. | Я вивчаю машинне навчання. | z
+el entrenamiento del modelo | - | навчання моделі | El entrenamiento del modelo dura días. | Навчання моделі триває кілька днів. | ie
+
+## docs_read | Читаємо документацію | B1 | 1
+el requisito | - | вимога | Es un requisito obligatorio. | Це обов'язкова вимога. | r_ini
+por defecto | - | за замовчуванням | Por defecto, el idioma es inglés. | За замовчуванням мова англійська. | -
+la opción | - | опція, варіант | Elige la primera opción. | Вибери перший варіант. | cion
+permitir | - | дозволяти | Tienes que permitir el acceso. | Треба дозволити доступ. | inf
+disponible | - | доступний | La aplicación está disponible en ucraniano. | Застосунок доступний українською. | -
+la advertencia | - | попередження | Lee la advertencia antes de seguir. | Прочитай попередження, перш ніж продовжити. | c_th
+el manual | - | посібник, інструкція | El manual tiene cien páginas. | У посібнику сто сторінок. | stress_l

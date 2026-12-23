@@ -1,0 +1,145 @@
+# B1 частина 3.
+
+## health3 | Лікування | B1 | 3
+el tratamiento | - | лікування | El tratamiento dura dos semanas. | Лікування триває два тижні. | ie
+la operación | - | операція | La operación ha salido bien. | Операція пройшла добре. | cion
+las urgencias | - | відділення невідкладної допомоги | Vamos a urgencias ahora mismo. | Їдьмо в невідкладну просто зараз. | ge
+curarse | - | одужувати, гоїтися | La herida tarda en curarse. | Рана довго гоїться. | refl
+sangrar | - | кровоточити | La nariz no deja de sangrar. | Ніс не перестає кровоточити. | inf
+la vacuna | - | щеплення, вакцина | Me han puesto la vacuna. | Мені зробили щеплення. | v
+la herida | - | рана | Limpia bien la herida. | Добре промий рану. | h
+
+## driving | За кермом | B1 | 3
+la gasolina | - | бензин | No nos queda gasolina. | У нас закінчився бензин. | g
+el accidente | - | аварія | Ha habido un accidente. | Сталася аварія. | cc
+el freno | - | гальмо | El freno no funciona bien. | Гальмо погано працює. | r
+el cinturón de seguridad | - | ремінь безпеки | Ponte el cinturón de seguridad. | Пристебни ремінь безпеки. | d_fin
+aparcar | - | паркувати(ся) | Aquí es imposible aparcar. | Тут неможливо припаркуватися. | inf
+adelantar | - | обганяти | No puedes adelantar en la curva. | На повороті не можна обганяти. | inf
+la autopista | - | автомагістраль | La autopista es de pago. | Автомагістраль платна. | au
+
+## weather3 | Прогноз і стихія | B1 | 3
+el pronóstico | - | прогноз | El pronóstico dice que va a nevar. | За прогнозом буде сніг. | acc
+el trueno | - | грім | El perro tiene miedo del trueno. | Собака боїться грому. | ue
+el relámpago | - | блискавка | He visto un relámpago. | Я побачив блискавку. | r_ini
+la inundación | - | повінь | La inundación ha dañado muchas casas. | Повінь пошкодила багато будинків. | cion
+la sequía | - | посуха | La sequía dura ya tres años. | Посуха триває вже три роки. | io
+la ola de calor | - | хвиля спеки | Hay una ola de calor en el sur. | На півдні хвиля спеки. | stress_l
+la helada | - | мороз, заморозки | La helada ha dañado las flores. | Мороз пошкодив квіти. | h
+
+## shop_online | Покупки онлайн | B1 | 3
+el envío | - | доставка, відправлення | El envío es gratuito. | Доставка безкоштовна. | io
+la cesta | - | кошик (для покупок) | Tengo tres libros en la cesta. | У мене в кошику три книжки. | c_th
+el pedido | - | замовлення | Mi pedido no ha llegado. | Моє замовлення не прийшло. | d
+en stock | - | у наявності | Este modelo no está en stock. | Цієї моделі немає в наявності. | eng
+el seguimiento | - | відстеження | Aquí tiene el número de seguimiento. | Ось номер для відстеження. | gu
+el cupón | - | купон | Tengo un cupón de diez euros. | У мене є купон на десять євро. | acc
+la suscripción | - | підписка | Quiero cancelar mi suscripción. | Я хочу скасувати підписку. | cion
+
+## character2 | Характер 2 | B1 | 3
+egoísta | - | егоїстичний | No seas tan egoísta. | Не будь таким егоїстом. | io
+maleducado | +maleducada | невихований | Es un hombre maleducado. | Він невихований чоловік. | d
+valiente | - | сміливий | Los bomberos son muy valientes. | Пожежники дуже сміливі. | v
+terco | +terca | упертий | Mi abuelo es muy terco. | Мій дідусь дуже впертий. | r
+ambicioso | +ambiciosa | амбітний | Es un plan ambicioso. | Це амбітний план. | c_th
+servicial | - | готовий допомогти | El camarero es muy servicial. | Офіціант дуже послужливий. | stress_l
+gracioso | +graciosa | кумедний, дотепний | Tu primo es muy gracioso. | Твій двоюрідний брат дуже кумедний. | c_th
+
+## moving | Переїзд | B1 | 3
+la mudanza | - | переїзд | La mudanza es este sábado. | Переїзд цієї суботи. | z
+empaquetar | - | пакувати | Tenemos que empaquetar los libros. | Нам треба спакувати книжки. | qu
+la caja de cartón | - | картонна коробка | Necesito una caja de cartón. | Мені потрібна картонна коробка. | j
+la furgoneta | - | фургон | Hemos alquilado una furgoneta. | Ми орендували фургон. | g
+frágil | - | крихкий | Cuidado, es muy frágil. | Обережно, це дуже крихке. | ge
+el cambio de dirección | - | зміна адреси | He avisado del cambio de dirección. | Я повідомив про зміну адреси. | cc
+instalarse | - | оселитися, влаштуватися | Queremos instalarnos en Valencia. | Ми хочемо оселитися у Валенсії. | refl
+
+## jobhunt | Пошук роботи | B1 | 3
+el currículum | - | резюме | Te mando mi currículum. | Надсилаю тобі своє резюме. | rr
+la oferta de trabajo | - | вакансія | He visto una oferta de trabajo. | Я побачив вакансію. | j
+contratar | - | наймати | La empresa va a contratar a diez personas. | Компанія найме десятьох людей. | inf
+despedir | - | звільняти | No quieren despedir a nadie. | Вони не хочуть нікого звільняти. | inf
+el contrato de trabajo | - | трудовий договір | Mi contrato de trabajo es de un año. | Мій трудовий договір на рік. | j
+a tiempo completo | - | повний робочий день | Trabajo a tiempo completo. | Я працюю повний день. | ie
+a tiempo parcial | - | неповний робочий день | Busco un empleo a tiempo parcial. | Я шукаю роботу на неповний день. | stress_l
+
+## phrasal3 | Дієслово + de, a, con 2 | B1 | 3
+cuidar de | - | піклуватися про | Tengo que cuidar de mi abuela. | Мені треба піклуватися про бабусю. | -
+llevarse bien | - | ладнати | Es importante llevarse bien. | Важливо ладнати між собою. | refl
+tropezar con | - | спіткнутися; наштовхнутися | Es fácil tropezar con la alfombra. | Легко спіткнутися об килим. | z
+encontrarse con | - | зустрітися з | Quiero encontrarme con Ana. | Я хочу зустрітися з Аною. | refl
+irse de casa | - | піти з дому | Mi hijo quiere irse de casa. | Мій син хоче жити окремо. | refl
+negarse a | - | відмовлятися | No puedes negarte a ayudar. | Ти не можеш відмовитися допомогти. | refl
+conseguir | - | досягати, діставати | Vas a conseguir ese trabajo. | Ти отримаєш цю роботу. | gu
+
+## used_to | Раніше і тепер | B1 | 3
+antes | - | раніше | Antes vivía en Odesa. | Раніше я жив в Одесі. | -
+ya no | - | більше не | Ya no fumo. | Я більше не курю. | y
+hoy en día | - | нині, у наш час | Hoy en día todos usan el móvil. | Нині всі користуються телефоном. | dia
+la infancia | - | дитинство | Mi infancia fue feliz. | Моє дитинство було щасливе. | c_th
+soler | - | мати звичку | Antes solía leer por la noche. | Раніше я зазвичай читав увечері. | soler
+crecer | - | рости, виростати | Los niños van a crecer muy rápido. | Діти дуже швидко виростуть. | c_th
+en aquella época | - | у той час | En aquella época no había internet. | У той час не було інтернету. | ll
+
+## flavour | Смак і продукти | B1 | 3
+crudo | +cruda | сирий | El pescado está crudo. | Риба сира. | d
+congelado | +congelada | заморожений | Compro verdura congelada. | Я купую заморожені овочі. | ge
+grasiento | +grasienta | жирний (про їжу) | La salsa es demasiado grasienta. | Соус занадто жирний. | g
+crujiente | - | хрусткий | Me gusta el pan crujiente. | Я люблю хрусткий хліб. | j
+tierno | +tierna | ніжний, м'який | La carne está muy tierna. | М'ясо дуже ніжне. | ie
+la verdura | - | овочі | Como verdura todos los días. | Я щодня їм овочі. | v
+soso | +sosa | несолоний, прісний | Este arroz está soso. | Цей рис прісний. | s
+
+## series | Кіно і серіали | B1 | 3
+la serie | - | серіал | ¿Has visto esta serie? | Ти бачив цей серіал? | -
+el capítulo de la serie | - | серія | Vemos un capítulo de la serie cada noche. | Щовечора ми дивимося одну серію. | acc
+el actor | - | актор | El actor es muy joven. | Актор дуже молодий. | c_k
+el argumento | - | сюжет; аргумент | El argumento es bastante simple. | Сюжет доволі простий. | g
+la escena | - | сцена (у фільмі) | Es mi escena favorita. | Це моя улюблена сцена. | sc
+los subtítulos | - | субтитри | Veo películas con subtítulos. | Я дивлюся фільми із субтитрами. | acc
+el director de cine | - | режисер | Quiere ser director de cine. | Він хоче стати режисером. | c_th
+
+## city4 | Життя в місті | B1 | 3
+abarrotado | +abarrotada | переповнений | Este autobús va abarrotado. | Цей автобус переповнений. | rr
+la hora punta | - | година пік | En hora punta no hay sitio. | У годину пік немає місця. | h
+el paso de peatones | - | пішохідний перехід | Cruza por el paso de peatones. | Переходь по пішохідному переходу. | ee
+el centro de la ciudad | - | центр міста | Vivo en el centro de la ciudad. | Я живу в центрі міста. | d_fin
+las afueras | - | передмістя | Tienen una casa en las afueras. | Вони мають дім у передмісті. | ue
+el habitante | - | мешканець | El pueblo tiene mil habitantes. | У селі тисяча мешканців. | h
+el edificio | - | будівля | Es un edificio muy alto. | Це дуже висока будівля. | c_th
+
+## it_web2 | IT: сайти | B1 | 3
+el dominio | - | домен | He comprado un dominio. | Я купив домен. | d
+el alojamiento web | - | хостинг | Pago el alojamiento web cada año. | Я плачу за хостинг щороку. | j
+el diseño | - | дизайн | Me gusta el diseño de la página. | Мені подобається дизайн сторінки. | enye
+la página de inicio | - | головна сторінка | Vuelve a la página de inicio. | Повернися на головну сторінку. | ge
+las cookies | - | файли cookie | ¿Acepta las cookies? | Ви приймаєте файли cookie? | eng
+el menú desplegable | - | випадне меню | Abre el menú desplegable. | Відкрий випадне меню. | acc
+el botón | - | кнопка; ґудзик | Pulsa el botón verde. | Натисни зелену кнопку. | acc
+
+## it_debug | IT: шукаємо помилку | B1 | 3
+depurar | - | налагоджувати (код) | Llevo dos horas para depurar esto. | Я вже дві години це налагоджую. | inf
+el punto de parada | - | точка зупинки | Pon un punto de parada aquí. | Постав тут точку зупинки. | -
+la excepción | - | виняток | El programa lanza una excepción. | Програма видає виняток. | x
+reproducir el error | - | відтворити помилку | No puedo reproducir el error. | Не можу відтворити помилку. | rr
+solucionar | - | вирішувати, усувати | Vamos a solucionar el problema. | Ми вирішимо проблему. | c_th
+el tiempo de espera | - | час очікування | El tiempo de espera es largo. | Час очікування довгий. | ie
+el fallo | - | збій, помилка | He encontrado un fallo. | Я знайшов збій. | ll
+
+## ai_check | ШІ: перевіряємо відповіді | B1 | 3
+verificar | - | перевіряти (факти) | Siempre hay que verificar la información. | Завжди треба перевіряти інформацію. | v
+el hecho | - | факт | Es un hecho conocido. | Це відомий факт. | h
+anticuado | +anticuada | застарілий | Los datos están anticuados. | Дані застарілі. | cua
+la cita textual | - | дослівна цитата | Es una cita textual del libro. | Це дослівна цитата з книжки. | x
+la fiabilidad | - | надійність | Dudo de la fiabilidad del texto. | Я сумніваюся в надійності тексту. | d_fin
+concreto | +concreta | конкретний | Dame un ejemplo concreto. | Дай мені конкретний приклад. | c_k
+inexacto | +inexacta | неточний | La respuesta es inexacta. | Відповідь неточна. | x
+
+## docs_guide | Документація: посібники | B1 | 3
+el tutorial | - | навчальний посібник | Este tutorial es para principiantes. | Цей посібник для початківців. | stress_l
+la guía de uso | - | посібник користувача | Busco la guía de uso en español. | Я шукаю посібник іспанською. | gu
+el registro de cambios | - | журнал змін | Lee el registro de cambios. | Прочитай журнал змін. | r_ini
+el apartado | - | розділ, пункт | Mira el apartado cuatro. | Подивися пункт чотири. | -
+el índice | - | зміст | El índice está en la primera página. | Зміст на першій сторінці. | acc
+el glosario | - | глосарій | Al final hay un glosario. | Наприкінці є глосарій. | r
+el término | - | термін, поняття | No conozco este término. | Я не знаю цього терміна. | acc

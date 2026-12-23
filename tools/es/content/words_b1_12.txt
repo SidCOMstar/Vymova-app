@@ -1,0 +1,145 @@
+# B1 частина 12.
+
+## maths | Математика | B1 | 12
+sumar | - | додавати (числа) | Aprende a sumar. | Він вчиться додавати. | inf
+restar | - | віднімати | Ahora tienes que restar tres. | Тепер треба відняти три. | r_ini
+multiplicar | - | множити | Hay que multiplicar por dos. | Треба помножити на два. | inf
+dividir | - | ділити | Vamos a dividir la cuenta. | Розділімо рахунок. | v
+el porcentaje | - | відсоток | ¿Qué porcentaje es? | Який це відсоток? | j
+el doble | - | удвічі більше | Ahora cuesta el doble. | Тепер це коштує вдвічі дорожче. | b
+el ángulo | - | кут (геометричний) | Este ángulo es recto. | Цей кут прямий. | acc
+
+## manners | Манери | B1 | 12
+los modales | - | манери | Tiene buenos modales. | У нього добрі манери. | stress_l
+bien educado | - | вихований | Es un niño bien educado. | Це вихована дитина. | ie
+el respeto | - | повага | Hay que hablar con respeto. | Треба говорити з повагою. | r_ini
+tratar de usted | - | звертатися на «ви» | ¿La tengo que tratar de usted? | Мені звертатися до вас на «ви»? | d_fin
+tutearse | - | бути на «ти» | ¿Podemos tutearnos? | Можемо перейти на «ти»? | refl
+ceder el asiento | - | поступитися місцем | Hay que ceder el asiento. | Треба поступатися місцем. | c_th
+inapropiado | +inapropiada | недоречний | Fue un comentario inapropiado. | Це був недоречний коментар. | -
+
+## allergies | Алергії | B1 | 12
+el polen | - | пилок | Soy alérgico al polen. | У мене алергія на пилок. | -
+la reacción alérgica | - | алергічна реакція | Es una reacción alérgica. | Це алергічна реакція. | cc
+el picor | - | свербіж | Tengo picor en los ojos. | У мене сверблять очі. | c_k
+la erupción | - | висип | Me ha salido una erupción. | У мене з'явився висип. | cion
+la intolerancia | - | непереносимість | Mi hija tiene intolerancia al gluten. | У моєї доньки непереносимість глютену. | c_th
+los frutos secos | - | горіхи | No puedo comer frutos secos. | Мені не можна горіхів. | c_k
+el gluten | - | глютен | ¿Lleva gluten? | Там є глютен? | g
+
+## road_trip | Автоподорож | B1 | 12
+la autocaravana | - | будинок на колесах | Viajamos en una autocaravana. | Ми подорожуємо в будинку на колесах. | au
+el área de descanso | f | місце відпочинку (при дорозі) | Paramos en un área de descanso. | Ми зупиняємося на місці відпочинку. | el_aguila
+la salida de la autopista | - | з'їзд з автомагістралі | Toma la próxima salida de la autopista. | Зверни на наступному з'їзді з автомагістралі. | au
+el mapa de carreteras | - | карта доріг | Llevo un mapa de carreteras. | Я беру карту доріг. | mapa
+por el camino | - | дорогою, по дорозі | Compramos agua por el camino. | Воду купимо дорогою. | -
+el peaje | - | плата за проїзд | Hay que pagar el peaje. | Треба заплатити за проїзд. | j
+la pista de tierra | - | ґрунтова дорога | Es una pista de tierra. | Це ґрунтова дорога. | rr
+
+## salon | Салон краси | B1 | 12
+cortarse el pelo | - | підстригтися | Quiero cortarme el pelo. | Я хочу підстригтися. | refl
+la raíz del pelo | - | корінь волосся | Se me ve la raíz del pelo. | У мене видно відрослі корені. | acc
+el tinte | - | фарба для волосся | Este tinte es natural. | Це натуральна фарба для волосся. | -
+hacerse mechas | - | мелірувати волосся | Quiero hacerme mechas. | Я хочу зробити мелірування. | refl
+la manicura | - | манікюр | Me hago la manicura. | Я роблю манікюр. | r
+el esmalte | - | лак для нігтів | Quiero un esmalte rojo. | Я хочу червоний лак. | s
+el peinado | - | зачіска | Me gusta tu peinado. | Мені подобається твоя зачіска. | -
+
+## lab | Лабораторія | B1 | 12
+el laboratorio | - | лабораторія | Trabajo en un laboratorio. | Я працюю в лабораторії. | r
+el experimento | - | експеримент | El experimento ha fallado. | Експеримент не вдався. | x
+el microscopio | - | мікроскоп | Míralo en el microscopio. | Подивися на це в мікроскоп. | io
+la muestra | - | зразок | Necesitan una muestra. | Їм потрібен зразок. | ue
+el científico | - | науковець | La reunión es para científicos. | Зустріч для науковців. | acc
+la investigación | - | дослідження | La investigación dura años. | Дослідження триває роками. | cion
+demostrar | - | доводити | No lo puedo demostrar. | Я не можу цього довести. | inf
+
+## concert | Концерт | B1 | 12
+en directo | - | наживо | Tocan en directo. | Вони грають наживо. | c_k
+la gira | - | гастролі, тур | El grupo está de gira. | Гурт на гастролях. | ge
+el equipo de sonido | - | звукова апаратура | El equipo de sonido es nuevo. | Звукова апаратура нова. | qu
+las entradas agotadas | - | квитки розпродано | Entradas agotadas, qué pena. | Квитки розпродано, шкода. | g
+la primera fila | - | перший ряд | Estamos en la primera fila. | Ми в першому ряду. | primero
+el cantante | - | співак | El cantante saluda al público. | Співак вітає публіку. | -
+el bis | - | біс (виступ на біс) | Tocaron dos canciones de bis. | Вони зіграли дві пісні на біс. | b
+
+## compliments | Компліменти | B1 | 12
+te queda bien | - | тобі личить | Ese color te queda bien. | Цей колір тобі личить. | quedar
+el cumplido | - | комплімент | Gracias por el cumplido. | Дякую за комплімент. | -
+encantador | +encantadora | чарівний | Es una persona encantadora. | Це чарівна людина. | c_k
+admirar | - | захоплюватися | Hay mucho que admirar en ella. | У ній є чим захоплюватися. | inf
+impresionante | - | вражаючий | Es un trabajo impresionante. | Це вражаюча робота. | s
+buen gusto | - | добрий смак | Tienes muy buen gusto. | У тебе дуже добрий смак. | g
+estar orgulloso de | - | пишатися | Puedes estar orgulloso de tu hijo. | Можеш пишатися своїм сином. | ll
+
+## sewing | Шиття | B1 | 12
+el ovillo de lana | - | клубок вовни | Compra un ovillo de lana roja. | Купи клубок червоної вовни. | ll
+el dobladillo | - | підгин, поділ | Hay que coser el dobladillo. | Треба підшити поділ. | ll
+el alfiler | - | шпилька (швацька) | Cuidado con ese alfiler. | Обережно з тією шпилькою. | stress_l
+la máquina de coser | - | швейна машинка | Uso la máquina de coser. | Я користуюся швейною машинкою. | acc
+el tejido | - | тканина, матерія | Este tejido es muy fino. | Ця тканина дуже тонка. | j
+el patrón de costura | - | викрійка | Corto el patrón de costura. | Я вирізаю викрійку. | acc
+el ganchillo | - | в'язання гачком | Mi abuela hace ganchillo. | Моя бабуся в'яже гачком. | ll
+
+## board_games | Настільні ігри | B1 | 12
+la casilla del tablero | - | клітинка на дошці | Avanza tres casillas. | Пройди три клітинки вперед. | ll
+el tablero | - | ігрова дошка | Pon el tablero en la mesa. | Поклади дошку на стіл. | -
+las reglas del juego | - | правила гри | ¿Conoces las reglas del juego? | Знаєш правила гри? | ue
+te toca a ti | - | твоя черга | Ahora te toca a ti. | Тепер твоя черга. | -
+las cartas | - | (гральні) карти | Jugamos a las cartas. | Ми граємо в карти. | -
+hacer trampa | - | шахраювати | No vale hacer trampa. | Шахраювати нечесно. | h
+el ajedrez | - | шахи | Juego al ajedrez con mi padre. | Я граю в шахи з татом. | j
+
+## winter_sports | Зимовий спорт | B1 | 12
+la pista de esquí | - | лижна траса | La pista de esquí está abierta. | Лижна траса відкрита. | acc
+el trineo | - | санки | Los niños bajan en trineo. | Діти з'їжджають на санках. | ee
+los patines | - | ковзани; ролики | Me he comprado unos patines. | Я купив собі ковзани. | -
+el bastón de esquí | - | лижна палиця | He perdido un bastón de esquí. | Я загубив лижну палицю. | acc
+el telesilla | - | крісельний витяг | Hay cola en el telesilla. | На витяг черга. | ll
+la tabla de nieve | - | сноуборд | Prefiero la tabla de nieve. | Я віддаю перевагу сноуборду. | ie
+la pista de hielo | - | ковзанка | Vamos a la pista de hielo. | Ходімо на ковзанку. | hielo
+
+## fishing | Риболовля | B1 | 12
+el pescador | - | рибалка (людина) | El pescador sale muy temprano. | Рибалка виходить дуже рано. | sc_k
+la caña de pescar | - | вудка | Tengo una caña de pescar nueva. | У мене нова вудка. | enye
+el anzuelo | - | гачок (рибальський) | Pon el cebo en el anzuelo. | Насади наживку на гачок. | z
+el cebo | - | наживка | Uso pan como cebo. | За наживку в мене хліб. | c_th
+la trucha | - | форель | He pescado una trucha. | Я впіймав форель. | ch
+morder el anzuelo | - | клювати, заковтнути гачок | Hoy nadie quiere morder el anzuelo. | Сьогодні ніхто не клює. | z
+la barca | - | човен | Salimos en barca. | Ми виходимо в море човном. | b
+
+## it_edit | IT: редагування | B1 | 12
+el editor de texto | - | текстовий редактор | Abre el editor de texto. | Відкрий текстовий редактор. | x
+cortar y pegar | - | вирізати й вставити | Es fácil cortar y pegar. | Вирізати й вставити легко. | inf
+rehacer | - | повторити; переробити | Tengo que rehacer el trabajo. | Мені треба переробити роботу. | h_mid
+la negrita | - | жирний шрифт | Pon el título en negrita. | Зроби заголовок жирним. | g
+la fuente | id=la_fuente_b1 | шрифт | Cambia la fuente del texto. | Зміни шрифт тексту. | ue
+recortar | - | обрізати | ¿Puedes recortar la foto? | Можеш обрізати фото? | r_ini
+insertar | - | вставляти | Voy a insertar una imagen. | Я вставлю зображення. | inf
+
+## it_storage | IT: зберігання | B1 | 12
+el tipo de archivo | - | тип файлу | ¿Qué tipo de archivo es? | Який це тип файлу? | ch
+el disco externo | - | зовнішній диск | Guardo las fotos en un disco externo. | Я зберігаю фото на зовнішньому диску. | x
+el lápiz de memoria | - | флешка | He perdido el lápiz de memoria. | Я загубив флешку. | z
+el espacio libre | - | вільне місце (на диску) | No hay espacio libre. | Немає вільного місця. | c_th
+hacer una copia | - | зробити копію | Tienes que hacer una copia. | Треба зробити копію. | io
+liberar espacio | - | звільнити місце | Necesito liberar espacio. | Мені треба звільнити місце. | c_th
+recuperar | - | відновити | ¿Puedo recuperar el archivo? | Можна відновити файл? | r_ini
+
+## ai_work | ШІ на роботі | B1 | 12
+automatizar | - | автоматизувати | Queremos automatizar las facturas. | Ми хочемо автоматизувати рахунки. | au
+ahorrar tiempo | - | економити час | Me ayuda a ahorrar tiempo. | Це допомагає мені економити час. | h_mid
+corregir el texto | - | виправити текст | Le pido corregir el texto. | Я прошу його виправити текст. | rr
+la primera versión | - | перша версія, чернетка | Es solo la primera versión. | Це лише перша версія. | v
+reemplazar | - | замінювати | La máquina no va a reemplazar a todos. | Машина не замінить усіх. | z
+la productividad | - | продуктивність | La productividad ha subido. | Продуктивність зросла. | d_fin
+la tarea repetitiva | - | одноманітне завдання | Es una tarea repetitiva. | Це одноманітне завдання. | r_ini
+
+## docs_versions | Документація: версії | B1 | 12
+la última versión | - | остання версія | Descarga la última versión. | Завантаж останню версію. | v
+la versión anterior | - | попередня версія | Vuelve a la versión anterior. | Повернися до попередньої версії. | r
+actualizado | +actualizada | оновлений | El manual está actualizado. | Посібник оновлено. | cua
+la compatibilidad hacia atrás | - | зворотна сумісність | No hay compatibilidad hacia atrás. | Зворотної сумісності немає. | acc
+ya no se admite | - | більше не підтримується | Este formato ya no se admite. | Цей формат більше не підтримується. | -
+la fecha de publicación | - | дата випуску | Mira la fecha de publicación. | Подивися на дату випуску. | cion
+a partir de | - | починаючи з | A partir de mañana cambia todo. | Від завтра все зміниться. | -

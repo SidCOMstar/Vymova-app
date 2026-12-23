@@ -21,7 +21,7 @@ while IFS= read -r f; do
   case "$f" in
     lib/src/de/*|assets/audio_de/*|assets/asr_de/*|tools/de/*|android/app/src/de/*) add de ;;
     lib/src/fr/*|assets/audio_fr/*|assets/asr_fr/*|tools/fr/*|android/app/src/fr/*) add fr ;;
-    lib/src/es/*|assets/audio_es/*|assets/asr_es/*|tools/es/*|android/app/src/es/*) add es ;;
+    test/es_*|lib/src/es/*|assets/audio_es/*|assets/asr_es/*|tools/es/*|android/app/src/es/*) add es ;;
     test/it_*|lib/src/it/*|assets/audio_it/*|assets/asr_it/*|tools/it/*|android/app/src/it/*) add it ;;
     lib/src/us_english.dart|assets/audio_us/*|tools/usa/*|android/app/src/usa/*) add usa ;;
     assets/audio/*|android/app/src/uk/*|tools/kokoro/*) add uk ;;

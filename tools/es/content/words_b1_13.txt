@@ -1,0 +1,145 @@
+# B1 частина 13.
+
+## library | Бібліотека | B1 | 13
+el carné de biblioteca | - | читацький квиток | Necesito un carné de biblioteca. | Мені потрібен читацький квиток. | acc
+sacar un libro | - | взяти книжку (в бібліотеці) | Quiero sacar un libro. | Я хочу взяти книжку. | inf
+el lector | - | читач | Es un lector muy rápido. | Він дуже швидко читає. | c_k
+la multa por retraso | - | штраф за прострочення | Hay una multa por retraso. | За прострочення штраф. | r_ini
+la novela histórica | - | історичний роман | Leo una novela histórica. | Я читаю історичний роман. | h
+la sala de lectura | - | читальна зала | La sala de lectura está en silencio. | У читальній залі тиша. | c_k
+el catálogo | - | каталог | Búscalo en el catálogo. | Пошукай у каталозі. | acc
+
+## cruise | Круїз | B1 | 13
+el crucero | - | круїз; круїзний лайнер | Hacemos un crucero por el Mediterráneo. | Ми вирушаємо в круїз Середземним морем. | c_th
+el camarote | - | каюта | El camarote no tiene ventana. | У каюті немає вікна. | r
+la cubierta | - | палуба | Tomamos el sol en cubierta. | Ми засмагаємо на палубі. | b
+el capitán | - | капітан | El capitán saluda a los pasajeros. | Капітан вітає пасажирів. | acc
+mareado | +mareada | кого нудить, запаморочений | Estoy un poco mareado. | Мене трохи нудить. | ee
+la excursión en tierra | - | екскурсія на березі | Hay una excursión en tierra. | Є екскурсія на березі. | x
+a bordo | - | на борту | Bienvenidos a bordo. | Ласкаво просимо на борт. | b
+
+## building | Будівництво | B1 | 13
+la obra | - | будівництво; твір | La obra termina en junio. | Будівництво закінчиться в червні. | b
+el ladrillo | - | цегла | La casa es de ladrillo. | Будинок із цегли. | ll
+el cemento | - | цемент | El cemento está fresco. | Цемент ще свіжий. | c_th
+el arquitecto | - | архітектор | El arquitecto dibuja los planos. | Архітектор креслить плани. | qu
+los cimientos | - | фундамент | Los cimientos ya están hechos. | Фундамент уже готовий. | c_th
+la grúa | - | підіймальний кран | La grúa es altísima. | Кран височенний. | io
+el andamio | - | риштування | Hay un andamio en la fachada. | На фасаді риштування. | io
+
+## voting | Вибори | B1 | 13
+votar | - | голосувати | Hoy voy a votar. | Сьогодні я йду голосувати. | v
+las elecciones | - | вибори | Las elecciones son en mayo. | Вибори у травні. | cc
+el partido político | - | політична партія | Es un partido político nuevo. | Це нова політична партія. | acc
+el candidato | - | кандидат | El candidato da un discurso. | Кандидат виголошує промову. | -
+el alcalde | - | мер | El alcalde ha hablado hoy. | Мер сьогодні виступав. | -
+la mayoría | - | більшість | La mayoría está a favor. | Більшість — за. | io
+el voto | - | голос (на виборах) | Cada voto cuenta. | Кожен голос важливий. | v
+
+## park_day | День у парку | B1 | 13
+el banco del parque | - | лавка в парку | Me siento en un banco del parque. | Я сідаю на лавку в парку. | qu
+dar de comer a los patos | - | годувати качок | Aquí se puede dar de comer a los patos. | Тут можна годувати качок. | -
+la sombra | - | тінь | Nos sentamos a la sombra. | Ми сідаємо в тіні. | b
+la cometa | - | повітряний змій | Volamos una cometa. | Ми запускаємо повітряного змія. | -
+el columpio | - | гойдалка | Mi hijo quiere ir al columpio. | Мій син хоче на гойдалку. | io
+la manta de picnic | - | плед для пікніка | He traído la manta de picnic. | Я взяв плед для пікніка. | -
+tumbarse en la hierba | - | лягти на траву | Me encanta tumbarme en la hierba. | Обожнюю лежати на траві. | refl
+
+## amusement_park | Парк розваг | B1 | 13
+la montaña rusa | - | американські гірки | No subo a la montaña rusa. | Я не катаюся на американських гірках. | r_ini
+la noria | - | оглядове колесо | Desde la noria se ve todo. | З оглядового колеса видно все. | io
+la atracción | - | атракціон | Es la mejor atracción. | Це найкращий атракціон. | cc
+el algodón de azúcar | - | солодка вата | Quiero algodón de azúcar. | Я хочу солодкої вати. | acc
+el parque acuático | - | аквапарк | En verano vamos al parque acuático. | Улітку ми їздимо в аквапарк. | cua
+el tiovivo | - | карусель | Mi hija adora el tiovivo. | Моя донька обожнює карусель. | v
+la casa del terror | - | кімната жахів | Tengo miedo de la casa del terror. | Я боюся кімнати жахів. | rr
+
+## food_review | Відгук про заклад | B1 | 13
+exquisito | +exquisita | вишуканий, дуже смачний | El arroz está exquisito. | Рис надзвичайно смачний. | x
+la cantidad | - | кількість | La cantidad es enorme. | Кількість величезна. | d_fin
+el trato | - | обслуговування, ставлення | El trato es muy amable. | Обслуговування дуже люб'язне. | -
+insípido | +insípida | несмачний, прісний | La sopa estaba insípida. | Суп був несмачний. | acc
+la calidad | - | якість | La calidad es excelente. | Якість чудова. | d_fin
+volver al restaurante | - | прийти в ресторан знову | Queremos volver al restaurante. | Ми хочемо прийти в цей ресторан знову. | v
+la relación calidad precio | - | співвідношення ціни й якості | Tiene buena relación calidad precio. | Добре співвідношення ціни та якості. | d_fin
+
+## fame | Слава | B1 | 13
+el famoso | - | знаменитість | Vi a un famoso en el tren. | Я бачив знаменитість у потязі. | s
+la rueda de prensa | - | пресконференція | La rueda de prensa dura una hora. | Пресконференція триває годину. | r_ini
+el fan | - | фанат | Sus fans la esperan. | Фанати чекають на неї. | -
+el autógrafo | - | автограф | ¿Me da un autógrafo? | Дасте автограф? | au
+la alfombra roja | - | червона доріжка | Pasó por la alfombra roja. | Вона пройшла червоною доріжкою. | j
+la fama | - | слава | La fama no lo es todo. | Слава — це не все. | -
+el éxito | - | успіх | La película fue un éxito. | Фільм мав успіх. | exito
+
+## fears | Страхи | B1 | 13
+la oscuridad | - | темрява | La oscuridad me da miedo. | Темрява мене лякає. | d_fin
+el miedo a las alturas | - | страх висоти | Tiene miedo a las alturas. | Він боїться висоти. | ie
+asustarse | - | злякатися | No hay que asustarse. | Не треба лякатися. | refl
+el pánico | - | паніка | Le entró el pánico. | Його охопила паніка. | acc
+el fantasma | - | привид | No creo en los fantasmas. | Я не вірю в привидів. | idioma
+temblar | - | тремтіти | Empecé a temblar. | Я почав тремтіти. | inf
+enfrentarse a | - | протистояти, дивитися в очі | Quiero enfrentarme a mis miedos. | Я хочу протистояти своїм страхам. | refl
+
+## university | Університет | B1 | 13
+la carrera | - | навчання в університеті, фах; кар'єра | Estudio la carrera de Derecho. | Я вчуся на юридичному. | caro
+la matrícula | - | запис на навчання; плата за навчання | La matrícula es cara. | Плата за навчання висока. | acc
+la beca | - | стипендія | He conseguido una beca. | Я отримав стипендію. | c_k
+la clase magistral | - | лекція | La clase magistral es a las diez. | Лекція о десятій. | stress_l
+el trabajo de fin de grado | - | дипломна робота | Escribo el trabajo de fin de grado. | Я пишу дипломну роботу. | j
+la residencia de estudiantes | - | гуртожиток | Vivo en una residencia de estudiantes. | Я живу в гуртожитку. | c_th
+el apunte | - | конспект | ¿Me dejas tus apuntes? | Даси мені свої конспекти? | -
+
+## car_parts | Частини авто | B1 | 13
+la matrícula del coche | - | номерний знак | Apunta la matrícula del coche. | Запиши номер машини. | acc
+el limpiaparabrisas | - | склоочисник | El limpiaparabrisas no funciona. | Склоочисник не працює. | b
+el faro | - | фара; маяк | Un faro no funciona. | Одна фара не працює. | r
+el asiento trasero | - | заднє сидіння | Las bolsas están en el asiento trasero. | Сумки на задньому сидінні. | ie
+el neumático | - | шина | Cambia el neumático. | Заміни шину. | eu
+el espejo retrovisor | - | дзеркало заднього виду | Mira por el espejo retrovisor. | Дивись у дзеркало заднього виду. | j
+el embrague | - | зчеплення | Pisa el embrague. | Натисни на зчеплення. | gu
+
+## house_problems | Проблеми в домі | B1 | 13
+la gotera | - | протікання (стелі) | Hay una gotera en el techo. | Стеля протікає. | r
+el atasco del fregadero | - | засмічення раковини | Tenemos un atasco en el fregadero. | У нас засмітилася раковина. | sc_k
+el moho | - | пліснява | Hay moho en la pared. | На стіні пліснява. | h_mid
+la tubería | - | труба (водопровідна) | La tubería es muy vieja. | Труба стара. | io
+la chapuza | - | халтура; дрібний ремонт | Este arreglo es una chapuza. | Цей ремонт — халтура. | z
+el corte de luz | - | відключення світла | Hubo un corte de luz. | Було відключення світла. | z
+la grieta | - | тріщина | Hay una grieta en la pared. | У стіні тріщина. | ie
+
+## it_forms | IT: форми на сайтах | B1 | 13
+la casilla | - | прапорець, клітинка (у формі) | Marca la casilla. | Познач прапорець. | ll
+el campo obligatorio | - | обов'язкове поле | Es un campo obligatorio. | Це обов'язкове поле. | r
+aceptar las condiciones | - | прийняти умови | Hay que aceptar las condiciones. | Треба прийняти умови. | c_th
+el menú de opciones | - | меню варіантів | Abre el menú de opciones. | Відкрий меню варіантів. | cion
+la fecha de nacimiento | - | дата народження | Escribe tu fecha de nacimiento. | Введи дату народження. | c_th
+confirmar | - | підтверджувати | Falta confirmar el correo. | Лишилося підтвердити пошту. | inf
+incompleto | +incompleta | неповний | El formulario está incompleto. | Форма заповнена не повністю. | -
+
+## it_smart | IT: розумний дім | B1 | 13
+la casa inteligente | - | розумний дім | Vivo en una casa inteligente. | Я живу в розумному домі. | ge
+el robot aspirador | - | робот-пилосос | El robot aspirador limpia solo. | Робот-пилосос прибирає сам. | r_ini
+encender a distancia | - | вмикати на відстані | Puedo encender la calefacción a distancia. | Я можу ввімкнути опалення на відстані. | c_th
+el enchufe inteligente | - | розумна розетка | He comprado un enchufe inteligente. | Я купив розумну розетку. | ch
+la cámara de seguridad | - | камера спостереження | Hay una cámara de seguridad. | Тут камера спостереження. | d_fin
+controlar | - | керувати, контролювати | Puedo controlar la luz desde el móvil. | Я можу керувати світлом з телефону. | inf
+la bombilla inteligente | - | розумна лампочка | La bombilla inteligente cambia de color. | Розумна лампочка змінює колір. | ll
+
+## ai_health | ШІ і здоров'я | B1 | 13
+el diagnóstico | - | діагноз | Solo el médico da el diagnóstico. | Діагноз ставить лише лікар. | acc
+el reloj inteligente | - | розумний годинник | Mi reloj inteligente cuenta los pasos. | Мій розумний годинник рахує кроки. | reloj
+el ritmo cardíaco | - | серцевий ритм | Mide el ritmo cardíaco. | Він вимірює серцевий ритм. | acc
+la prevención | - | профілактика | La prevención salva vidas. | Профілактика рятує життя. | v
+la salud mental | - | психічне здоров'я | Cuida tu salud mental. | Дбай про своє психічне здоров'я. | stress_l
+el análisis | - | аналіз | El análisis está bien. | Аналіз добрий. | acc
+la segunda opinión | - | думка іншого фахівця | Quiero una segunda opinión. | Я хочу почути думку іншого лікаря. | gu
+
+## docs_migration | Документація: перехід | B1 | 13
+migrar | - | переносити (дані), мігрувати | Tenemos que migrar los datos. | Нам треба перенести дані. | inf
+la guía de migración | - | посібник з переходу | Lee la guía de migración. | Прочитай посібник з переходу. | gu
+antes de actualizar | - | перед оновленням | Haz una copia antes de actualizar. | Зроби копію перед оновленням. | cua
+sustituir | - | замінювати | Hay que sustituir la función antigua. | Треба замінити стару функцію. | inf
+el cambio importante | - | важлива зміна | Es un cambio importante. | Це важлива зміна. | b
+automáticamente | - | автоматично | Se actualiza automáticamente. | Оновлюється автоматично. | mente
+manualmente | - | вручну | Tienes que hacerlo manualmente. | Треба зробити це вручну. | mente

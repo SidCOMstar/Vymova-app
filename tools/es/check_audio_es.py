@@ -31,7 +31,8 @@ _RULES = [('^s(?=[ckpt])', 'es'), ('ck', 'k'), ('ch', 'C'), ('h', ''), ('ll', 'y
           ('c(?=[ei])', 's'), ('ü', 'u'), ('[cq]', 'k'), ('z', 's'), ('x', 'ks'), ('v', 'b'), ('y$', 'i'),
           ('ss', 's'), ('nn', 'n'), ('G', 'g')]
 _SHORT = {'prof': 'profesor', 'profra': 'profesora', 'dr': 'doctor', 'dra': 'doctora', 'sr': 'señor',
-          'sra': 'señora', 'ud': 'usted', 'uds': 'ustedes'}
+          'sra': 'señora', 'ud': 'usted', 'uds': 'ustedes', 'km': 'kilometro',
+          'arq': 'arquitecto', 'router': 'ruter', 'ticket': 'tique', 'confidential': 'confidencial'}
 _SMALL = ('cero uno dos tres cuatro cinco seis siete ocho nueve diez once doce trece catorce quince dieciséis '
           'diecisiete dieciocho diecinueve veinte').split()
 _ROUND = {30: 'treinta', 40: 'cuarenta', 50: 'cincuenta', 60: 'sesenta', 70: 'setenta', 80: 'ochenta',

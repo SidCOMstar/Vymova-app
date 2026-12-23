@@ -1,0 +1,145 @@
+# B1 частина 6.
+
+## history | Історія | B1 | 6
+la guerra | - | війна | La guerra lo cambia todo. | Війна змінює все. | gu
+la paz | - | мир | Queremos vivir en paz. | Ми хочемо жити в мирі. | z
+el rey | - | король | El rey vivía en este palacio. | Король жив у цьому палаці. | r_ini
+la Edad Media | - | Середньовіччя | El castillo es de la Edad Media. | Замок — із Середньовіччя. | -
+la fortaleza | - | фортеця | La fortaleza está en la montaña. | Фортеця на горі. | z
+la década | - | десятиліття | Fue una década difícil. | Це було важке десятиліття. | acc
+la revolución | - | революція | La revolución empezó en la plaza. | Революція почалася на площі. | cion
+
+## photos | Фотографії | B1 | 6
+sacar una foto | - | сфотографувати | ¿Nos puede sacar una foto? | Можете нас сфотографувати? | foto
+la cámara de fotos | - | фотоапарат | He traído la cámara de fotos. | Я взяв фотоапарат. | acc
+el flash | - | спалах | Aquí no se puede usar el flash. | Тут не можна вмикати спалах. | eng
+el retrato | - | портрет | Es un retrato de mi abuela. | Це портрет моєї бабусі. | r_ini
+el álbum | - | альбом | Miramos un álbum viejo. | Ми гортаємо старий альбом. | acc
+el paisaje | - | краєвид | El paisaje es impresionante. | Краєвид вражає. | j
+al fondo | - | на задньому плані; у глибині | Al fondo se ve el mar. | На задньому плані видно море. | -
+
+## pet_care | Догляд за тваринами | B1 | 6
+el veterinario | - | ветеринар | Llevo el gato al veterinario. | Я везу кота до ветеринара. | v
+la correa | - | повідець | El perro va con correa. | Собака йде на повідку. | rr
+dar de comer | - | годувати | Tengo que dar de comer al gato. | Мені треба нагодувати кота. | inf
+sacar al perro | - | вигулювати собаку | Hoy me toca sacar al perro. | Сьогодні моя черга вигулювати собаку. | rr
+el refugio de animales | - | притулок для тварин | Es de un refugio de animales. | Він із притулку для тварин. | ge
+el comedero | - | годівниця, миска | El comedero está vacío. | Миска порожня. | r
+la arena para gatos | - | наповнювач для котячого туалету | Compra arena para gatos. | Купи наповнювач для котячого туалету. | r
+
+## body_lang | Мова тіла | B1 | 6
+el lenguaje corporal | - | мова тіла | Su lenguaje corporal dice mucho. | Його мова тіла багато каже. | gua
+sonreír | - | усміхатися | Me haces sonreír. | Ти змушуєш мене усміхатися. | io
+el contacto visual | - | зоровий контакт | Evita el contacto visual. | Він уникає зорового контакту. | v
+fruncir el ceño | - | хмуритися | No tienes que fruncir el ceño. | Не треба хмуритися. | enye
+encogerse de hombros | - | знизувати плечима | Mi hijo suele encogerse de hombros. | Мій син часто знизує плечима. | refl
+abrazar | - | обіймати | Quiero abrazar a mis padres. | Я хочу обійняти батьків. | z
+dar la mano | - | потиснути руку | Me va a dar la mano. | Він потисне мені руку. | mano
+
+## hiking | Піші походи | B1 | 6
+la ruta de senderismo | - | піший маршрут | Es una ruta de senderismo fácil. | Це легкий піший маршрут. | r_ini
+la cima | - | вершина | Hemos llegado a la cima. | Ми дійшли до вершини. | c_th
+las botas de montaña | - | туристичні черевики | Necesitas botas de montaña. | Тобі потрібні туристичні черевики. | enye
+la vista panorámica | - | панорама | Hay una vista panorámica preciosa. | Тут чудова панорама. | acc
+la colina | - | пагорб | La iglesia está en una colina. | Церква на пагорбі. | -
+el sendero | - | стежка | El sendero va por el bosque. | Стежка йде лісом. | r
+empinado | +empinada | крутий (схил) | El camino es muy empinado. | Дорога дуже крута. | -
+
+## delays | Затримки | B1 | 6
+cancelado | +cancelada | скасований | El tren está cancelado. | Потяг скасовано. | c_th
+el atasco | - | затор | Hay un atasco en la salida. | На виїзді затор. | sc_k
+las obras | - | ремонтні роботи | Hay obras en mi calle. | На моїй вулиці ремонт. | b
+el desvío | - | об'їзд | Sigue el desvío. | Їдь в об'їзд. | io
+la huelga | - | страйк | Hoy hay huelga de metro. | Сьогодні страйк метро. | h
+la espera | - | очікування | La espera ha sido larga. | Очікування було довгим. | r
+la puntualidad | - | пунктуальність | La puntualidad es importante. | Пунктуальність важлива. | d_fin
+
+## diet | Харчування | B1 | 6
+la alimentación | - | харчування | Cuido mi alimentación. | Я стежу за своїм харчуванням. | cion
+vegano | +vegana | веганський | Este queso es vegano. | Цей сир веганський. | g
+la caloría | - | калорія | Tiene muchas calorías. | У цьому багато калорій. | io
+la vitamina | - | вітамін | La fruta tiene muchas vitaminas. | У фруктах багато вітамінів. | v
+la proteína | - | білок | El huevo tiene mucha proteína. | У яйці багато білка. | acc
+sin azúcar | - | без цукру | Tomo el café sin azúcar. | Я п'ю каву без цукру. | z
+adelgazar | - | худнути | Quiero adelgazar un poco. | Я хочу трохи схуднути. | z
+
+## phrasal6 | Дієслова: домовитися, запропонувати | B1 | 6
+prepararse | - | готуватися | Tengo que prepararme para el examen. | Мені треба підготуватися до іспиту. | refl
+ofrecer | - | пропонувати (комусь щось) | ¿Le puedo ofrecer un café? | Можу запропонувати вам каву? | c_th
+ponerse de acuerdo | - | домовитися | Tenemos que ponernos de acuerdo. | Нам треба домовитися. | refl
+apuntar | - | записувати | Voy a apuntar tu número. | Я запишу твій номер. | inf
+apuntarse a | - | записатися на | Quiero apuntarme a un curso. | Я хочу записатися на курс. | refl
+reflexionar | - | розмірковувати | Necesito reflexionar un momento. | Мені треба хвилинку поміркувати. | x
+unirse a | - | приєднатися | ¿Quieres unirte a nosotros? | Хочеш до нас приєднатися? | refl
+
+## if_would | Якби: sería, tendría | B1 | 6
+sería | - | було б (ser) | Sería una buena idea. | Це була б хороша ідея. | cond
+tendría | - | мав би (tener) | Con más tiempo, tendría un perro. | Якби був час, я мав би собаку. | cond
+podría | - | міг би (poder) | ¿Podría ayudarme? | Не могли б ви мені допомогти? | cond
+debería | - | слід було б (deber) | Debería dormir más. | Мені слід було б більше спати. | cond
+me gustaría | - | я хотів би (gustar) | Me gustaría vivir en el campo. | Я хотів би жити в селі. | cond
+en caso de | - | у разі | En caso de incendio, salga. | У разі пожежі виходьте. | -
+en tu lugar | - | на твоєму місці | Yo, en tu lugar, no iría. | Я на твоєму місці не пішов би. | cond
+
+## promises | Обіцянки | B1 | 6
+la promesa | - | обіцянка | Es una promesa. | Це обіцянка. | s
+cumplir | - | дотримуватися, виконувати | Tienes que cumplir tu palabra. | Ти маєш дотримати слова. | inf
+romper una promesa | - | порушити обіцянку | No voy a romper una promesa. | Я не порушу обіцянки. | r_ini
+la confianza | - | довіра | Gracias por tu confianza. | Дякую за довіру. | z
+la palabra de honor | - | слово честі | Te doy mi palabra de honor. | Даю тобі слово честі. | h
+garantizar | - | гарантувати | No puedo garantizar nada. | Не можу нічого гарантувати. | z
+decepcionar | - | розчаровувати | No te quiero decepcionar. | Не хочу тебе розчарувати. | c_th
+
+## neighbours | Сусіди | B1 | 6
+el vecindario | - | сусідство, околиця | Es un vecindario tranquilo. | Це спокійна околиця. | c_th
+las normas | - | правила | Las normas son para todos. | Правила — для всіх. | r
+el portal | - | під'їзд | Te espero en el portal. | Я чекаю на тебе в під'їзді. | stress_l
+el telefonillo | - | домофон | El telefonillo no funciona. | Домофон не працює. | ll
+hacer ruido | - | шуміти | No hay que hacer ruido por la noche. | Не треба шуміти вночі. | r_ini
+la comunidad de vecinos | - | об'єднання мешканців | Hoy se reúne la comunidad de vecinos. | Сьогодні збори мешканців. | d_fin
+molestar | - | заважати, турбувати | Perdón, no quería molestar. | Вибачте, я не хотів турбувати. | inf
+
+## space | Космос | B1 | 6
+el espacio | - | космос; простір | El cohete vuela al espacio. | Ракета летить у космос. | c_th
+la nave espacial | - | космічний корабель | La nave espacial ha despegado. | Космічний корабель злетів. | v
+el cohete | - | ракета | El cohete ya está listo. | Ракета вже готова. | h_in
+el astronauta | - | астронавт | De niño quería ser astronauta. | У дитинстві я хотів бути астронавтом. | au
+el sistema solar | - | Сонячна система | El sistema solar tiene ocho planetas. | У Сонячній системі вісім планет. | stress_l
+el satélite | - | супутник | La luna es un satélite. | Місяць — це супутник. | acc
+el universo | - | всесвіт | El universo es infinito. | Всесвіт безмежний. | v
+
+## it_network | IT: мережа | B1 | 6
+el rúter | - | роутер | Reinicia el rúter. | Перезапусти роутер. | r_ini
+la red inalámbrica | - | бездротова мережа | ¿Cómo se llama la red inalámbrica? | Як називається бездротова мережа? | acc
+la dirección de red | - | мережева адреса | Cambia la dirección de red. | Зміни мережеву адресу. | cc
+el ancho de banda | - | пропускна здатність | Necesitamos más ancho de banda. | Нам потрібна більша пропускна здатність. | ch
+el cortafuegos | - | брандмауер | El cortafuegos bloquea la página. | Брандмауер блокує сторінку. | ue
+la velocidad | - | швидкість | La velocidad es muy baja. | Швидкість дуже низька. | d_fin
+la señal | - | сигнал | Aquí la señal es débil. | Тут слабкий сигнал. | enye
+
+## it_release | IT: випуск версії | B1 | 6
+el lanzamiento | - | запуск, випуск | El lanzamiento es el lunes. | Випуск у понеділок. | z
+publicar la versión | - | випустити версію | Vamos a publicar la versión nueva. | Ми випустимо нову версію. | v
+sin errores | - | без помилок | El programa funciona sin errores. | Програма працює без помилок. | rr
+la versión de prueba | - | тестова версія | Tengo la versión de prueba. | У мене тестова версія. | ue
+la valoración | - | оцінка, відгук | La valoración media es alta. | Середня оцінка висока. | cion
+la mejora | - | покращення | Hay muchas mejoras. | Є багато покращень. | j
+estable | - | стабільний | Esta versión es más estable. | Ця версія стабільніша. | -
+
+## ai_code | ШІ пише код | B1 | 6
+la sugerencia | - | пропозиція, підказка | Gracias por la sugerencia. | Дякую за пропозицію. | ge
+completar | - | доповнювати | El programa puede completar la frase. | Програма може доповнити речення. | inf
+simplificar el código | - | спростити код | Hay que simplificar el código. | Треба спростити код. | acc
+comentar | - | коментувати | Es útil comentar el código. | Корисно коментувати код. | inf
+la revisión de código | - | перевірка коду | Hoy hacemos la revisión de código. | Сьогодні ми перевіряємо код. | v
+el fragmento | - | фрагмент | Copia este fragmento. | Скопіюй цей фрагмент. | g
+el algoritmo | - | алгоритм | El algoritmo es bastante rápido. | Алгоритм доволі швидкий. | r
+
+## docs_tutorial | Документація: покрокові інструкції | B1 | 6
+la lección | - | урок | Esta lección es muy corta. | Цей урок дуже короткий. | cc
+el ejemplo de código | - | приклад коду | Mira el ejemplo de código. | Подивися на приклад коду. | j
+el ejercicio | - | вправа | Este ejercicio es corto. | Ця вправа коротка. | j
+el objetivo del curso | - | мета курсу | ¿Cuál es el objetivo del curso? | Яка мета курсу? | j
+avanzado | +avanzada | просунутий (рівень) | Es un curso avanzado. | Це курс для просунутих. | z
+el principiante | - | початківець | Soy principiante. | Я початківець. | c_th
+el siguiente paso | - | наступний крок | El siguiente paso es fácil. | Наступний крок простий. | gu
