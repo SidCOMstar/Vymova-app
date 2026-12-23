@@ -1,0 +1,145 @@
+# A2 частина 5.
+
+## shops2 | Магазини 2 | A2 | 5
+la boucherie | - | м'ясна крамниця | J'achète du poulet à la boucherie. | Я купую курку в м'ясній крамниці. | ou
+la poissonnerie | - | рибна крамниця | La poissonnerie est près du port. | Рибна крамниця біля порту. | ss
+le fleuriste | - | флорист, квіткова крамниця | Le fleuriste vend des roses. | Флорист продає троянди. | oeu
+la bijouterie | - | ювелірна крамниця | La bijouterie est très chère. | Ювелірна крамниця дуже дорога. | j
+l'opticien | m | оптик, оптика | Je vais chez l'opticien. | Я йду до оптика. | in
+le kiosque | - | кіоск | Le kiosque vend des journaux. | Кіоск продає газети. | qu
+la laverie | - | пральня | La laverie est ouverte la nuit. | Пральня працює вночі. | r
+
+## cinema2 | Кіно і театр | A2 | 5
+l'actrice | f | акторка | Cette actrice est célèbre. | Ця акторка відома. | c_s
+le chanteur | - | співак | Le chanteur est sur scène. | Співак на сцені. | an
+le pop-corn | - | попкорн | Le chien mange mon pop-corn. | Собака їсть мій попкорн. | -
+la comédie | - | комедія | Cette comédie est très drôle. | Ця комедія дуже смішна. | e_acute
+le film policier | - | детектив (фільм) | J'aime les films policiers. | Я люблю детективні фільми. | er
+le dessin animé | - | мультфільм | Papi regarde un dessin animé. | Дідусь дивиться мультфільм. | ss
+la place de cinéma | - | квиток у кіно | J'ai deux places de cinéma. | У мене два квитки в кіно. | c_s
+
+## phone2 | Телефонна розмова | A2 | 5
+la messagerie | - | голосова пошта | Je tombe sur la messagerie. | Я потрапляю на голосову пошту. | ss
+rappeler | - | передзвонити | Je peux vous rappeler ? | Можна вам передзвонити? | er
+l'appel manqué | m | пропущений дзвінок | J'ai trois appels manqués. | У мене три пропущені дзвінки. | an
+la sonnerie | - | мелодія дзвінка | Ta sonnerie est trop forte. | Твій дзвінок загучний. | r
+raccrocher | - | покласти слухавку | Ne raccrochez pas ! | Не кладіть слухавку! | r
+inconnu | +inconnue | невідомий | C'est un numéro inconnu. | Це невідомий номер. | in
+ne quittez pas | - | залишайтеся на лінії | Ne quittez pas, s'il vous plaît. | Залишайтеся на лінії, будь ласка. | qu
+
+## farm2 | Ферма | A2 | 5
+le tracteur | - | трактор | Le tracteur est rouge. | Трактор червоний. | oeu
+le foin | - | сіно | Les chevaux mangent du foin. | Коні їдять сіно. | oin
+l'agriculteur | m | фермер | L'agriculteur se lève à cinq heures. | Фермер встає о п'ятій. | oeu
+l'âne | m | осел | L'âne ne veut pas avancer. | Осел не хоче йти. | e_muet
+l'agneau | m | ягня | L'agneau est encore petit. | Ягня ще маленьке. | gn
+la récolte | - | урожай | La récolte est bonne cette année. | Цього року урожай добрий. | e_acute
+la ferme | id=la_ferme | ферма | On visite une ferme. | Ми відвідуємо ферму. | r
+
+## tools | Інструменти | A2 | 5
+le clou | - | цвях | Il y a un clou dans mon pneu. | У моїй шині цвях. | ou
+le tournevis | - | викрутка | Passe-moi le tournevis. | Подай мені викрутку. | final_pron
+la perceuse | - | дриль | Le voisin a une perceuse. | У сусіда є дриль. | eu
+le scotch | - | скотч, клейка стрічка | Tu as du scotch ? | Маєш скотч? | -
+la vis | - | гвинт, шуруп | Il manque une vis. | Бракує одного гвинта. | final_pron
+la pince | - | плоскогубці, щипці | La pince est dans la boîte. | Плоскогубці в коробці. | in
+l'outil | m | інструмент | Où sont mes outils ? | Де мої інструменти? | final
+
+## emergency2 | Небезпека і допомога | A2 | 5
+blessé | +blessée | поранений, травмований | Un homme est blessé. | Поранено чоловіка. | ss
+la fumée | - | дим | Je vois de la fumée ! | Я бачу дим! | u
+l'incendie | m | пожежа | Il y a un incendie ! | Пожежа! | an
+les premiers secours | m | перша допомога | J'apprends les premiers secours. | Я вчуся надавати першу допомогу. | ou
+le numéro d'urgence | - | номер екстреної допомоги | Le numéro d'urgence est le cent douze. | Номер екстреної допомоги — сто дванадцять. | an
+au secours | - | рятуйте, допоможіть | Au secours, il est tombé ! | Рятуйте, він упав! | ou
+le danger | - | небезпека | Attention, danger ! | Обережно, небезпека! | an
+
+## movement | Куди: рух | A2 | 5
+traverser | - | переходити, перетинати | Il faut traverser le pont. | Треба перейти міст. | r
+à travers | - | крізь, через | On marche à travers la forêt. | Ми йдемо через ліс. | r
+le long de | - | уздовж | On se promène le long de la mer. | Ми гуляємо вздовж моря. | on
+vers | - | до, у напрямку | Le bus va vers la gare. | Автобус їде до вокзалу. | r
+passer devant | - | проходити повз | Je vais passer devant la poste. | Я пройду повз пошту. | an
+entrer | - | заходити | On peut entrer ? | Можна зайти? | an
+sortir | - | виходити | Je veux sortir ce soir. | Я хочу кудись піти ввечері. | r
+
+## house6 | Будинок зсередини | A2 | 5
+le rez-de-chaussée | - | перший поверх | J'habite au rez-de-chaussée. | Я живу на першому поверсі. | ss
+la marche | id=la_marche | сходинка | Attention à la marche ! | Обережно, сходинка! | ch
+la sonnette | - | дверний дзвінок | La sonnette ne marche pas. | Дзвінок не працює. | on
+le couloir | - | коридор | Le vélo est dans le couloir. | Велосипед у коридорі. | oi
+le grenier | - | горище | Il y a des souris au grenier. | На горищі миші. | er
+le bout | - | кінець, край | C'est au bout du couloir. | Це в кінці коридору. | ou
+le plafond | - | стеля | Le plafond est blanc. | Стеля біла. | on
+
+## sightseeing | Екскурсія містом | A2 | 5
+la visite guidée | - | екскурсія з гідом | La visite guidée dure une heure. | Екскурсія триває годину. | s_z
+la statue | - | статуя | Il y a un oiseau sur la statue. | На статуї пташка. | u
+la curiosité | - | визначна пам'ятка | Quelles sont les curiosités de la ville ? | Які в місті визначні місця? | s_z
+le palais | - | палац | Le roi habite dans un palais. | Король живе в палаці. | final
+la fontaine | - | фонтан | La fontaine est sur la place. | Фонтан на площі. | on
+la tour | - | вежа | La tour Eiffel est très haute. | Ейфелева вежа дуже висока. | ou
+le guide | - | гід, путівник | Le guide parle ukrainien. | Гід говорить українською. | e_muet
+
+## character3 | Який він? | A2 | 5
+aimable | - | люб'язний, привітний | La vendeuse est aimable. | Продавчиня люб'язна. | e_grave
+sérieux | +sérieuse | серйозний | Pourquoi es-tu si sérieux ? | Чому ти такий серйозний? | eu
+coquin | +coquine | пустотливий | Ton chat est coquin. | Твій кіт — пустун. | in
+sévère | - | суворий | Notre professeur est sévère. | Наш викладач суворий. | e_grave
+travailleur | +travailleuse | працьовитий | Elle est très travailleuse. | Вона дуже працьовита. | ill
+paresseux | +paresseuse | ледачий | Aujourd'hui, je suis paresseux. | Сьогодні я ледачий. | eu
+poli | +polie | ввічливий | Sois poli avec la voisine ! | Будь ввічливий із сусідкою! | -
+
+## party2 | Вечірка | A2 | 5
+la soirée | - | вечір, вечірка | La soirée commence à neuf heures. | Вечірка починається о дев'ятій. | oi
+le déguisement | - | костюм (карнавальний) | Son déguisement est très drôle. | Його костюм дуже смішний. | an
+la décoration | - | прикраса, декор | J'adore cette décoration. | Мені дуже подобається цей декор. | tion
+santé | id=sante | будьмо! (тост); здоров'я | Santé, à nos amis ! | Будьмо! За наших друзів! | an
+l'hôte | m | господар (свята) | L'hôte ouvre la porte. | Господар відчиняє двері. | h
+la surprise | id=la_surprise | сюрприз | Chut, c'est une surprise ! | Тс-с, це сюрприз! | s_z
+le ballon de baudruche | - | повітряна кулька | Le ballon de baudruche est rose. | Повітряна кулька рожева. | u
+
+## past6 | Минулий час: passé composé 6 | A2 | 5
+je suis tombé | +je suis tombée | я впав | Je suis tombé dans l'escalier. | Я впав на сходах. | on
+j'ai demandé | - | я запитав | J'ai demandé le prix. | Я запитав ціну. | an
+j'ai dessiné | - | я намалював | J'ai dessiné un cheval. | Я намалював коня. | ss
+j'ai caché | - | я сховав | J'ai caché le cadeau. | Я сховав подарунок. | ch
+j'ai attrapé | - | я піймав | J'ai attrapé un poisson. | Я піймав рибу. | r
+j'ai gagné | - | я виграв | J'ai gagné le match. | Я виграв матч. | gn
+j'ai payé | - | я заплатив | J'ai payé par carte. | Я заплатив карткою. | payer
+
+## language | Вчимо мову | A2 | 5
+pratiquer | - | практикувати | Il faut pratiquer tous les jours. | Треба практикуватися щодня. | qu
+la grammaire | - | граматика | La grammaire est importante. | Граматика важлива. | e_grave
+prononcer | - | вимовляти | C'est difficile à prononcer. | Це важко вимовити. | on
+le vocabulaire | - | словниковий запас | J'apprends du vocabulaire. | Я вчу нові слова. | e_grave
+couramment | - | вільно (говорити) | Elle parle couramment français. | Вона вільно говорить французькою. | ou
+l'accent | m | акцент | Tu as un petit accent. | У тебе легкий акцент. | an
+corriger | - | виправляти | Tu peux corriger mes fautes ? | Можеш виправити мої помилки? | j
+
+## it_settings | IT: налаштування | A2 | 5
+le mode sombre | - | темний режим | Je préfère le mode sombre. | Мені більше подобається темний режим. | on
+le volume | - | гучність | Baisse le volume, s'il te plaît. | Зменш гучність, будь ласка. | u
+la luminosité | - | яскравість | La luminosité est trop forte. | Яскравість зависока. | s_z
+réinitialiser | - | скинути налаштування | Je vais réinitialiser le téléphone. | Я скину налаштування телефона. | e_acute
+le fond d'écran | - | шпалери (на екрані) | Mon fond d'écran est un chat. | На моїх шпалерах кіт. | on
+désinstaller | - | видалити (програму) | Je veux désinstaller ce jeu. | Я хочу видалити цю гру. | in
+le bouton | - | кнопка, ґудзик | Appuie sur le bouton rouge. | Натисни червону кнопку. | ou
+
+## it_video | IT: відеодзвінок | A2 | 5
+le micro | - | мікрофон | Ton micro est coupé. | Твій мікрофон вимкнений. | -
+couper le son | - | вимкнути звук | Tu peux couper le son ? | Можеш вимкнути звук? | on
+le casque | - | навушники, шолом | Je mets mon casque. | Я надягаю навушники. | qu
+la webcam | - | вебкамера | Ma webcam ne marche pas. | Моя вебкамера не працює. | -
+l'écho | m | відлуння | J'entends un écho. | Я чую відлуння. | e_acute
+le participant | - | учасник | Il y a dix participants. | Є десять учасників. | an
+l'appel vidéo | m | відеодзвінок | On fait un appel vidéo ? | Зробимо відеодзвінок? | e_acute
+
+## ai_learn | ШІ: вчимося з ШІ | A2 | 5
+le cours particulier | - | приватний урок | Je prends des cours particuliers. | Я беру приватні уроки. | ou
+le quiz | - | вікторина, тест | On fait un petit quiz ? | Зробимо невеликий тест? | -
+la fiche | - | картка (для навчання) | J'apprends avec des fiches. | Я вчуся з картками. | ch
+l'explication | f | пояснення | Merci pour l'explication. | Дякую за пояснення. | tion
+simplifier | - | спростити | Tu peux simplifier cette phrase ? | Можеш спростити це речення? | in
+le conseil | - | порада | Donne-moi un conseil. | Дай мені пораду. | ill
+le niveau | - | рівень | Mon niveau est A2. | Мій рівень — A2. | au

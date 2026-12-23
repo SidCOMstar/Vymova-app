@@ -34,6 +34,17 @@ MAIN_SID, PARTNER_SID = 0, 8
 SAY_AS = {
     'hamster': 'hamstère', 'jus': 'ju', 'fille': 'fiye', 'fils': 'fisse', 'faim': 'fin', 'huit': 'huitte',
     'papi': 'papy', 'Olena': 'Oléna', 'Kovalenko': 'Kovalènko', 'singe': 'sainge', "à l'heure": 'à leure',
+    'cloud': 'claoude', 'newsletter': 'niouzelèteur', 'jean': 'djine', 'cerf': 'sèr', 'hot-dog': 'hotte dogue',
+    'kebab': 'kébabe', 'webcam': 'ouèbcame', 'hamburger': 'hambourgueur', 'pop-corn': 'poppe corne',
+    'post-it': 'postite', 'serpillière': 'serpiyère', 'yaourt': 'yaourte', 'yaourts': 'yaourtes',
+    'chatbot': 'tchatbotte', 'klaxon': 'claxonne', 'rasoir': 'razoir', 'sirop': 'siro', 'balai': 'balè',
+    'but': 'butte', 'quiz': 'couize', 'hublot': 'ublo', 'vis': 'visse', 'toux': 'tou', "l'est": "l'este",
+    'gril': 'grille', 'écho': 'éco', "l'aiguille": "l'éguiye", 'rez-de-chaussée': 'ré de chaussée',
+    'sandwich': 'sandouitche', "d'essayage": "d'esséyage", 'prudemment': 'prudaman', 'cygne': 'signe',
+    'vers': 'vère', 'hocher': 'ocher', 'dos': 'do',
+    'estimer': 'estimé', 'couper': 'coupé', 'essayer': 'esséyé', 'restaurer': 'restoré', 'arrêter': 'arrêté',
+    'fêter': 'fêté', 'prêter': 'prêté', 'flou': 'floue', "l'île": "l'ile",
+    'content': 'contant', "l'aile": "l'èle",
     'thé': 'té', 'froid': 'froi', 'pieds': 'piés', 'quai': 'quet', 'bus': 'busse',
 }
 

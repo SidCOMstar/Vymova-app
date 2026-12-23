@@ -1,0 +1,145 @@
+# A2 частина 2.
+
+## hotel | Готель | A2 | 2
+l'ascenseur | m | ліфт | L'ascenseur est en panne. | Ліфт не працює. | an
+l'invité | m | гість | Les invités arrivent à midi. | Гості приїжджають опівдні. | in
+passer la nuit | - | переночувати | On peut passer la nuit ici. | Тут можна переночувати. | ui
+la chambre simple | - | одномісний номер | Je voudrais une chambre simple. | Я хотів би одномісний номер. | an
+la chambre double | - | двомісний номер | La chambre double est plus chère. | Двомісний номер дорожчий. | ou
+réserver | - | бронювати | Je veux réserver une table. | Я хочу забронювати столик. | s_z
+la demi-pension | - | напівпансіон | On prend la demi-pension. | Ми беремо напівпансіон. | an
+
+## cafe2 | У кафе 2 | A2 | 2
+épicé | +épicée | гострий, пряний | Ce plat est très épicé. | Ця страва дуже гостра. | c_s
+sucré | id=sucre_adj +sucrée | солодкий | Le thé est trop sucré. | Чай занадто солодкий. | u
+acide | - | кислий | Le citron est acide. | Лимон кислий. | c_s
+amer | +amère | гіркий | Mon café est amer. | Моя кава гірка. | final_pron
+frais | +fraîche | свіжий, прохолодний | Le poisson est frais. | Риба свіжа. | e_grave
+salé | +salée | солоний | La soupe est trop salée. | Суп пересолений. | e_acute
+le pourboire | - | чайові | Je laisse un pourboire. | Я залишаю чайові. | ou
+
+## weather2 | Погода 2 | A2 | 2
+ensoleillé | +ensoleillée | сонячний | Le jardin est ensoleillé. | Сад сонячний. | ill
+nuageux | +nuageuse | хмарний | Le ciel est nuageux. | Небо хмарне. | eu
+il y a du vent | - | вітряно | Aujourd'hui, il y a du vent. | Сьогодні вітряно. | an
+la tempête | - | буря | La tempête arrive ce soir. | Буря надійде сьогодні ввечері. | an
+le verglas | - | ожеледиця | Attention au verglas ! | Обережно, ожеледиця! | r
+la température | - | температура | La température monte. | Температура підвищується. | an
+le degré | - | градус | Il fait trente degrés. | Зараз тридцять градусів. | e_caduc
+
+## phone | Телефон і зв'язок | A2 | 2
+l'appel | m | дзвінок | J'attends un appel important. | Я чекаю на важливий дзвінок. | final_pron
+le message | - | повідомлення | Tu as reçu mon message ? | Ти отримав моє повідомлення? | ss
+la batterie | - | батарея, акумулятор | La batterie est vide. | Батарея розряджена. | e_muet
+le chargeur | - | зарядний пристрій | Où est mon chargeur ? | Де моя зарядка? | j
+le réseau | - | мережа, зв'язок | Il n'y a pas de réseau. | Немає зв'язку. | au
+le numéro | - | номер | Quel est ton numéro ? | Який у тебе номер? | u
+le contact | - | контакт | J'ajoute un contact. | Я додаю контакт. | on
+
+## housework | Хатні справи | A2 | 2
+la lessive | - | прання | Je fais la lessive le samedi. | Я перу в суботу. | ss
+le fer à repasser | - | праска | Le fer à repasser est chaud. | Праска гаряча. | final_pron
+la poussière | - | пил | Il y a de la poussière partout. | Усюди пил. | ou
+passer l'aspirateur | - | пилососити | Je vais passer l'aspirateur. | Я зараз попилососю. | er
+le lave-vaisselle | - | посудомийна машина | Le lave-vaisselle est plein. | Посудомийка повна. | ss
+bien rangé | +bien rangée | прибраний, охайний | Ton bureau est bien rangé. | Твій стіл охайний. | in
+essuyer | - | витирати | Tu peux essuyer la table ? | Можеш витерти стіл? | ui
+
+## clothes2 | Одяг 2 | A2 | 2
+le jean | - | джинси | Ce jean est trop long. | Ці джинси задовгі. | -
+le collant | - | колготки | Mon collant est noir. | Мої колготки чорні. | an
+les vêtements | m | одяг | Range tes vêtements. | Прибери свій одяг. | an
+la culotte | - | труси (жіночі, дитячі) | La culotte est dans l'armoire. | Труси в шафі. | u
+le pyjama | - | піжама | Je travaille en pyjama. | Я працюю в піжамі. | j
+la sandale | - | сандаля | Il porte des sandales. | Він у сандалях. | an
+mettre | - | одягати, класти | Je vais mettre un pull. | Я одягну светр. | e_grave
+
+## looks | Зовнішність | A2 | 2
+frisé | +frisée | кучерявий | Il a les cheveux frisés. | У нього кучеряве волосся. | s_z
+blond | +blonde | білявий | Mon frère est blond. | Мій брат білявий. | on
+mince | - | стрункий, худий | Elle est grande et mince. | Вона висока й струнка. | in
+gros | +grosse | товстий, великий | Le chat est gros. | Кіт товстий. | final
+joli | +jolie | гарний | Ta robe est jolie. | Твоя сукня гарна. | j
+chauve | - | лисий | Mon oncle est chauve. | Мій дядько лисий. | au
+ressembler à | - | бути схожим на | Tu commences à ressembler à ton père. | Ти стаєш схожим на батька. | an
+
+## town | Місто 2 | A2 | 2
+le théâtre | - | театр | Ce soir, on va au théâtre. | Сьогодні ввечері ми йдемо в театр. | th
+la cathédrale | - | собор | La cathédrale est magnifique. | Собор чудовий. | th
+le château | - | замок | Le château est sur la montagne. | Замок на горі. | au
+le monument | - | пам'ятник | C'est un monument célèbre. | Це відома пам'ятка. | an
+la vieille ville | - | старе місто | La vieille ville est belle. | Старе місто гарне. | ill
+la rue piétonne | - | пішохідна вулиця | On se promène dans la rue piétonne. | Ми гуляємо пішохідною вулицею. | u
+le centre commercial | - | торговельний центр | Le centre commercial est ouvert. | Торговельний центр відчинено. | an
+
+## travel3 | У дорозі | A2 | 2
+la correspondance | - | пересадка | J'ai une correspondance à Lyon. | У мене пересадка в Ліоні. | on
+la place assise | - | сидяче місце | Il reste une place assise. | Лишилося одне сидяче місце. | s_z
+la frontière | - | кордон | On passe la frontière. | Ми перетинаємо кордон. | on
+le sac à dos | - | рюкзак | Mon sac à dos est lourd. | Мій рюкзак важкий. | final
+le passager | - | пасажир | Un passager dort. | Один пасажир спить. | er
+la carte d'identité | - | посвідчення особи | Votre carte d'identité, s'il vous plaît. | Ваше посвідчення, будь ласка. | an
+monter | - | сідати (у транспорт), підніматися | Il faut monter dans le train. | Треба сідати в потяг. | on
+
+## past3 | Минулий час: passé composé 3 | A2 | 2
+j'ai nagé | - | я плавав | J'ai nagé dans le lac. | Я плавав в озері. | j
+j'ai lu | - | я прочитав | J'ai lu ce livre. | Я прочитав цю книжку. | u
+j'ai aidé | - | я допоміг | J'ai aidé mon voisin. | Я допоміг сусідові. | e_grave
+j'ai visité | - | я відвідав | J'ai visité Paris. | Я відвідав Париж. | s_z
+j'ai habité | - | я жив (десь) | J'ai habité à Lyon. | Я жив у Ліоні. | h
+j'ai joué | - | я грав | J'ai joué au tennis. | Я грав у теніс. | j
+j'ai perdu | - | я загубив, я програв | J'ai perdu mes lunettes. | Я загубив окуляри. | u
+
+## compare | Порівняння | A2 | 2
+meilleur | +meilleure | кращий | Ce café est meilleur. | Ця кава краща. | ill
+pire | - | гірший | Le temps est pire qu'hier. | Погода гірша, ніж учора. | r
+plus grand | +plus grande | більший, вищий | Il est plus grand que moi. | Він вищий за мене. | an
+moins cher | +moins chère | дешевший | Le bus est moins cher. | Автобус дешевший. | oin
+plus | - | більше | Je mange plus que toi. | Я їм більше за тебе. | u
+moins | - | менше | Il travaille moins que moi. | Він працює менше за мене. | oin
+aussi grand que | - | такий самий великий, як | Elle est aussi grande que moi. | Вона така ж висока, як я. | au
+
+## often | Як часто | A2 | 2
+parfois | - | іноді | Parfois, je cuisine. | Іноді я готую. | oi
+rarement | - | рідко | Je mange rarement de la viande. | Я рідко їм м'ясо. | an
+une fois | - | один раз | Je nage une fois par semaine. | Я плаваю раз на тиждень. | oi
+deux fois | - | двічі | J'ai lu ce livre deux fois. | Я двічі прочитав цю книжку. | eu
+avant | - | до, перед | Lave-toi les mains avant le dîner. | Помий руки перед вечерею. | an
+pendant | - | під час, протягом | Il dort pendant le film. | Він спить під час фільму. | an
+jusqu'à | - | до (якогось часу) | Je travaille jusqu'à six heures. | Я працюю до шостої. | u
+
+## friends | Друзі і гості | A2 | 2
+inviter | - | запрошувати | Je veux inviter mes amis. | Я хочу запросити друзів. | in
+fêter | - | святкувати | On va fêter ça ! | Ми це відсвяткуємо! | e_grave
+présenter | - | представляти, знайомити | Je veux te présenter ma sœur. | Хочу познайомити тебе із сестрою. | s_z
+discuter | - | розмовляти, балакати | On peut discuter ce soir. | Можемо поговорити сьогодні ввечері. | u
+promettre | - | обіцяти | Je ne peux rien promettre. | Я нічого не можу обіцяти. | on
+tu me manques | - | я сумую за тобою | Tu me manques beaucoup. | Я дуже сумую за тобою. | an
+l'invitation | f | запрошення | Merci pour l'invitation. | Дякую за запрошення. | tion
+
+## it_devices | IT: файли і пристрої | A2 | 2
+le dossier | - | папка | Le fichier est dans ce dossier. | Файл у цій папці. | ss
+mettre en ligne | - | викладати в мережу | Je vais mettre en ligne la vidéo. | Я викладу відео в мережу. | gn
+l'imprimante | f | принтер | L'imprimante n'a plus de papier. | У принтері закінчився папір. | in
+le câble | - | кабель | Ce câble est trop court. | Цей кабель закороткий. | e_muet
+cliquer | - | клікати, натискати | Il faut cliquer ici. | Треба натиснути тут. | qu
+le lien | - | посилання | Le lien ne marche pas. | Посилання не працює. | in
+les paramètres | m | налаштування | Ouvre les paramètres. | Відкрий налаштування. | e_grave
+
+## it_web | IT: онлайн і акаунт | A2 | 2
+le navigateur | - | браузер | Ouvre ton navigateur. | Відкрий свій браузер. | oeu
+se connecter | - | увійти (в акаунт) | Je ne peux pas me connecter. | Я не можу увійти. | on
+le nom d'utilisateur | - | ім'я користувача | Quel est ton nom d'utilisateur ? | Яке твоє ім'я користувача? | on
+mettre à jour | - | оновити | Il faut mettre à jour l'application. | Треба оновити застосунок. | j
+la recherche | - | пошук | Fais une recherche rapide. | Зроби швидкий пошук. | ch
+le compte | - | обліковий запис, акаунт | J'ai créé un compte. | Я створив акаунт. | on
+se déconnecter | - | вийти (з акаунта) | N'oublie pas de te déconnecter. | Не забудь вийти. | on
+
+## ai_basic | ШІ: перші кроки | A2 | 2
+le chatbot | - | чатбот | Le chatbot répond tout de suite. | Чатбот відповідає одразу. | -
+l'assistant | m | асистент, помічник | L'assistant écrit un texte. | Помічник пише текст. | an
+traduire | - | перекладати | Tu peux traduire cette phrase ? | Можеш перекласти це речення? | ui
+le résumé | - | стислий виклад | Fais un résumé du texte. | Зроби стислий виклад тексту. | s_z
+l'image | f | зображення, картинка | Cette image est belle. | Ця картинка гарна. | j
+la voix | - | голос | Ta voix est douce. | Твій голос ніжний. | oi
+vérifier | - | перевіряти | Il faut vérifier la réponse. | Треба перевірити відповідь. | e_acute

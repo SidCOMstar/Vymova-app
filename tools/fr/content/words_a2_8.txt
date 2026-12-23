@@ -1,0 +1,145 @@
+# A2 частина 8.
+
+## birds | Птахи | A2 | 8
+le pigeon | - | голуб | Un pigeon mange mon croissant. | Голуб їсть мій круасан. | j
+le hibou | - | сова, пугач | Le hibou dort le jour. | Сова спить удень. | h_asp
+l'aigle | m | орел | L'aigle vole très haut. | Орел літає дуже високо. | e_grave
+le cygne | - | лебідь | Le cygne nage sur le lac. | Лебідь плаває на озері. | gn
+la plume | - | перо, пір'їна | Cette plume est blanche. | Ця пір'їна біла. | u
+le nid | - | гніздо | Il y a un nid dans l'arbre. | На дереві гніздо. | final
+l'aile | f | крило | L'oiseau a mal à l'aile. | У пташки болить крило. | e_grave
+
+## bake_shop | У пекарні | A2 | 8
+la baguette | - | багет | Une baguette, s'il vous plaît. | Багет, будь ласка. | e_grave
+la brioche | - | здобна булочка | La brioche est encore chaude. | Булочка ще тепла. | ch
+le pain au chocolat | - | булочка з шоколадом | Je voudrais un pain au chocolat. | Я хотів би булочку з шоколадом. | in
+la tarte | - | пиріг (відкритий) | Cette tarte aux pommes est délicieuse. | Цей яблучний пиріг дуже смачний. | r
+l'éclair | m | еклер | Mamie adore les éclairs au café. | Бабуся обожнює кавові еклери. | e_grave
+la croûte | - | скоринка | La croûte est dorée. | Скоринка золотиста. | ou
+le pain complet | - | цільнозерновий хліб | Je préfère le pain complet. | Я більше люблю цільнозерновий хліб. | on
+
+## fitting | Примірка одягу | A2 | 8
+la cabine d'essayage | - | примірочна | Où est la cabine d'essayage ? | Де примірочна? | payer
+moyen | +moyenne | середній | Je cherche une taille moyenne. | Я шукаю середній розмір. | in
+serré | +serrée | тісний, вузький | Ce pantalon est trop serré. | Ці штани затісні. | r
+ample | - | вільний, просторий (про одяг) | Cette veste est très ample. | Ця куртка дуже вільна. | an
+aller bien à | - | пасувати, личити | Cette couleur va aller bien à ta mère. | Цей колір личитиме твоїй мамі. | in
+la pointure | - | розмір (взуття) | Quelle est votre pointure ? | Який у вас розмір взуття? | oin
+échanger | - | обмінювати | Je voudrais échanger ce pull. | Я хотів би обміняти цей светр. | an
+
+## plants | Дерева й квіти | A2 | 8
+le chêne | - | дуб | Ce chêne a cent ans. | Цьому дубові сто років. | e_grave
+le sapin | - | ялина, ялиця | Le sapin de Noël est grand. | Різдвяна ялинка велика. | in
+le bouleau | - | береза | Le bouleau est un bel arbre. | Береза — гарне дерево. | au
+la rose | id=la_rose | троянда | Il m'offre une rose. | Він дарує мені троянду. | s_z
+la tulipe | - | тюльпан | La tulipe est jaune. | Тюльпан жовтий. | u
+le tournesol | - | соняшник | J'adore les tournesols. | Я обожнюю соняшники. | ou
+l'herbe | f | трава | Le chien dort dans l'herbe. | Собака спить у траві. | h
+
+## zoo2 | У зоопарку | A2 | 8
+la girafe | - | жирафа | La girafe a un long cou. | У жирафи довга шия. | j
+le zèbre | - | зебра | Le zèbre court vite. | Зебра швидко бігає. | e_grave
+le kangourou | - | кенгуру | Le kangourou saute très haut. | Кенгуру стрибає дуже високо. | an
+le manchot | - | пінгвін | Le manchot aime le froid. | Пінгвін любить холод. | an
+le chameau | - | верблюд | Le chameau boit beaucoup. | Верблюд багато п'є. | ch
+l'hippopotame | m | бегемот | L'hippopotame est dans l'eau. | Бегемот у воді. | h
+le crocodile | - | крокодил | Le crocodile a mal aux dents. | У крокодила болять зуби. | r
+
+## forest_animals | Лісові тварини | A2 | 8
+l'écureuil | m | білка | L'écureuil mange une noix. | Білка їсть горіх. | ill
+le hérisson | - | їжак | Le hérisson dort en hiver. | Їжак узимку спить. | h_asp
+le cerf | - | олень | J'ai vu un cerf dans la forêt. | Я бачив у лісі оленя. | final
+le lièvre | - | заєць | Le lièvre court très vite. | Заєць біжить дуже швидко. | e_grave
+le castor | - | бобер | Le castor aime le bois. | Бобер любить дерево. | r
+le blaireau | - | борсук | Le blaireau sort la nuit. | Борсук виходить уночі. | au
+la grenouille | - | жаба | La grenouille chante le soir. | Жаба співає ввечері. | ill
+
+## too_enough | Занадто й достатньо | A2 | 8
+trop | - | занадто | C'est trop cher pour moi. | Це задорого для мене. | final
+assez | - | достатньо, досить | J'ai assez mangé. | Я наївся. | ss
+plutôt | - | радше, доволі | Il fait plutôt froid. | Доволі холодно. | au
+un peu | - | трохи | Je parle un peu français. | Я трохи говорю французькою. | eu
+presque | - | майже | C'est presque fini. | Майже готово. | qu
+très | - | дуже | Merci, c'est très gentil. | Дякую, це дуже мило. | e_grave
+complètement | - | цілком, повністю | Je suis complètement d'accord. | Я цілком згоден. | an
+
+## crafts | Рукоділля | A2 | 8
+tricoter | - | плести (спицями) | Mamie aime tricoter. | Бабуся любить плести. | r
+coudre | - | шити | Je dois coudre un bouton. | Мені треба пришити ґудзик. | ou
+l'aiguille | f | голка | L'aiguille est très fine. | Голка дуже тонка. | ui
+le fil | - | нитка | Le fil est rouge. | Нитка червона. | final_pron
+la poterie | - | гончарство | Je fais de la poterie le jeudi. | У четвер я займаюся гончарством. | r
+l'argile | f | глина | L'argile est encore humide. | Глина ще волога. | j
+la perle | - | намистина, перлина | Il me faut des perles bleues. | Мені потрібні сині намистини. | r
+
+## breakdown | Щось зламалося | A2 | 8
+la fuite | - | витік, протікання | Il y a une fuite dans la cuisine. | На кухні протікає. | ui
+en panne | - | зламаний, несправний | Ma voiture est en panne. | Моя машина зламалася. | an
+la coupure de courant | - | відключення світла | Il y a une coupure de courant. | Вимкнули світло. | ou
+bouché | id=bouche_adj +bouchée | забитий, засмічений | L'évier est bouché. | Раковина забилася. | ch
+coincé | +coincée | той, що застряг, заклинило | La clé est coincée dans la porte. | Ключ застряг у дверях. | oin
+goutter | - | капати | Le robinet n'arrête pas de goutter. | Кран не перестає капати. | ou
+le chauffage | - | опалення | Le chauffage ne marche plus. | Опалення більше не працює. | au
+
+## fast_food | Фастфуд | A2 | 8
+le hot-dog | - | хотдог | Un hot-dog, s'il vous plaît. | Хотдог, будь ласка. | -
+le ketchup | - | кетчуп | Je veux du ketchup. | Я хочу кетчупу. | -
+la moutarde | - | гірчиця | La moutarde de Dijon est forte. | Діжонська гірчиця гостра. | ou
+le hamburger | - | гамбургер | Ce hamburger est énorme. | Цей гамбургер величезний. | h_asp
+le kebab | - | кебаб | Un kebab sans oignons, s'il vous plaît. | Кебаб без цибулі, будь ласка. | -
+le sandwich | - | сендвіч, бутерброд | Je mange un sandwich au fromage. | Я їм бутерброд із сиром. | an
+la mayonnaise | - | майонез | Les frites avec de la mayonnaise ? | Фрі з майонезом? | payer
+
+## holiday_plan | Плануємо відпустку | A2 | 8
+la brochure | - | брошура, буклет | Voici une brochure sur Paris. | Ось брошура про Париж. | u
+l'auberge de jeunesse | f | хостел, молодіжний готель | On dort dans une auberge de jeunesse. | Ми ночуємо в хостелі. | au
+l'agence de voyages | f | турагенція | L'agence de voyages est fermée. | Турагенція зачинена. | an
+le séjour | - | перебування, відпочинок | Bon séjour en France ! | Гарного перебування у Франції! | j
+le guide de voyage | - | путівник (книжка) | J'ai acheté un guide de voyage. | Я купив путівник. | oi
+la destination | - | місце призначення | Quelle est votre destination ? | Куди ви прямуєте? | tion
+le logement | - | житло | Je cherche un logement à Lyon. | Я шукаю житло в Ліоні. | j
+
+## small_talk | Коротка розмова | A2 | 8
+ça va | - | як справи? усе гаразд | Salut, ça va ? | Привіт, як справи? | c_ced
+pas mal | - | непогано | Merci, pas mal. Et toi ? | Дякую, непогано. А ти? | final_pron
+au fait | - | до речі | Au fait, tu viens ce soir ? | До речі, ти прийдеш увечері? | au
+ça m'est égal | - | мені байдуже | Pizza ou pâtes, ça m'est égal. | Піца чи макарони — мені однаково. | c_ced
+à plus tard | - | до зустрічі, побачимося | Salut, à plus tard ! | Бувай, до зустрічі! | u
+ce n'est pas grave | - | нічого страшного | Ne t'inquiète pas, ce n'est pas grave. | Не хвилюйся, нічого страшного. | r
+bonne journée | - | гарного дня | Merci, bonne journée ! | Дякую, гарного дня! | j
+
+## cleaning2 | Прибирання | A2 | 8
+la serpillière | - | ганчірка для підлоги, швабра | La serpillière est mouillée. | Ганчірка мокра. | ill
+le seau | - | відро | Le seau est plein d'eau. | Відро повне води. | au
+l'éponge | f | губка | Prends une éponge propre. | Візьми чисту губку. | on
+le balai | - | віник, мітла | Le balai est dans le coin. | Віник у кутку. | e_grave
+la pelle | - | совок, лопата | Donne-moi la pelle. | Дай мені совок. | e_muet
+le chiffon | - | ганчірка | Ce chiffon est sale. | Ця ганчірка брудна. | ch
+le produit de nettoyage | - | засіб для чищення | Ce produit de nettoyage sent bon. | Цей засіб гарно пахне. | payer
+
+## it_backup | IT: резервні копії | A2 | 8
+restaurer | - | відновлювати | On peut restaurer le fichier ? | Можна відновити файл? | au
+le cloud | - | хмара (сховище) | Mes photos sont dans le cloud. | Мої фото в хмарі. | -
+compresser | - | стискати (файл) | Il faut compresser le fichier. | Файл треба стиснути. | on
+la corbeille | - | кошик (для видалених файлів) | Le fichier est dans la corbeille. | Файл у кошику. | ill
+le disque dur | - | жорсткий диск | Le disque dur est plein. | Жорсткий диск повний. | u
+la carte mémoire | - | карта пам'яті | La carte mémoire est dans l'appareil. | Карта пам'яті в пристрої. | oi
+la copie | - | копія | Fais une copie chaque semaine. | Щотижня роби копію. | -
+
+## it_help | IT: техпідтримка | A2 | 8
+bloqué | +bloquée | завислий, заблокований | Mon écran est bloqué. | Мій екран завис. | qu
+réinstaller | - | встановити знову | Tu dois réinstaller l'application. | Тобі треба перевстановити застосунок. | in
+l'assistance | f | підтримка, допомога | Appelez l'assistance technique. | Зателефонуйте в техпідтримку. | an
+brancher | - | вмикати в розетку | Il faut brancher le câble. | Треба підключити кабель. | an
+la prise | - | розетка | La prise est derrière le lit. | Розетка за ліжком. | s_z
+arrêter | - | вимикати, зупиняти | Je vais arrêter l'ordinateur. | Я вимкну комп'ютер. | e_grave
+la panne | - | поломка, несправність | On cherche la panne. | Ми шукаємо несправність. | e_muet
+
+## ai_voice | ШІ: голосові помічники | A2 | 8
+l'assistant vocal | m | голосовий помічник | L'assistant vocal ne comprend rien. | Голосовий помічник нічого не розуміє. | an
+l'enceinte connectée | f | розумна колонка | L'enceinte connectée joue du jazz. | Розумна колонка грає джаз. | in
+le mot-clé | - | ключове слово | Dis d'abord le mot-clé. | Спершу скажи ключове слово. | e_acute
+le minuteur | - | таймер | Mets un minuteur de dix minutes. | Постав таймер на десять хвилин. | oeu
+dicter | - | диктувати | Je peux dicter un message. | Я можу надиктувати повідомлення. | er
+la commande vocale | - | голосова команда | La commande vocale ne marche pas. | Голосова команда не працює. | an
+la voix de synthèse | - | синтезований голос | Cette voix de synthèse est bonne. | Цей синтезований голос хороший. | in

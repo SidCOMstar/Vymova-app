@@ -56,10 +56,13 @@ void main() {
     }
   }, skip: !isEnglish ? 'лише англійські видання' : null);
 
-  test('French: whole A1 in five parts', () {
+  test('French: whole A1 in five parts, whole A2 in eight', () {
     expect(partsOfLevel('A1'), [1, 2, 3, 4, 5]);
+    expect(partsOfLevel('A2'), [1, 2, 3, 4, 5, 6, 7, 8]);
     expect(groupsOfLevel('0').length, 8);
-    expect(words.length, greaterThan(600));
+    expect(groupsOfLevel('A2').length, 128);
+    expect(groupsOfLevel('A2').every((g) => g.words.length == 7), isTrue);
+    expect(words.length, greaterThan(1500));
     for (final w in words) {
       // l' і les не показують рід, тож він має бути вказаний.
       if (w.en.startsWith("l'") && w.id != 'eleve') {

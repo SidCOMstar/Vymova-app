@@ -1,0 +1,145 @@
+# A2 частина 1. Формат як у words_0_a1_1.txt.
+
+## health | Здоров'я | A2 | 1
+le médicament | - | ліки | Ce médicament est amer. | Ці ліки гіркі. | an
+la douleur | - | біль | La douleur est forte. | Біль сильний. | oeu
+le mal de tête | - | головний біль | J'ai un mal de tête terrible. | У мене жахливий головний біль. | e_grave
+le dentiste | - | стоматолог | Demain, je vais chez le dentiste. | Завтра я йду до стоматолога. | an
+la fièvre | - | температура, гарячка | Mon fils a de la fièvre. | У мого сина температура. | e_grave
+le comprimé | - | таблетка | Prends un comprimé avec de l'eau. | Випий таблетку з водою. | on
+le rhume | - | застуда | J'ai un gros rhume. | У мене сильна застуда. | u
+
+## feelings | Почуття | A2 | 1
+furieux | +furieuse | лютий, розлючений | Mon chef est furieux. | Мій начальник лютий. | eu
+malheureux | +malheureuse | нещасний | Le chien est malheureux sans toi. | Собака нещасний без тебе. | eu
+inquiet | +inquiète | стурбований | Je suis inquiet pour lui. | Я хвилююся за нього. | in
+surpris | +surprise | здивований | Il est très surpris. | Він дуже здивований. | u
+fier | +fière | гордий | Je suis fier de toi. | Я пишаюся тобою. | final_pron
+seul | +seule | самотній, сам | Elle habite toute seule. | Вона живе зовсім сама. | oeu
+excité | +excitée | схвильований, у захваті | Les enfants sont très excités. | Діти в захваті. | e_acute
+
+## shopping | Покупки | A2 | 1
+le prix | - | ціна | Quel est le prix ? | Яка ціна? | r
+la taille | - | розмір (одягу) | Quelle taille faites-vous ? | Який у вас розмір? | ill
+la caisse | - | каса | On paie à la caisse. | Платять на касі. | ss
+le reçu | - | чек, квитанція | Je voudrais un reçu. | Я хотів би чек. | c_ced
+le client | - | клієнт, покупець | Le client attend dehors. | Клієнт чекає надворі. | an
+l'offre | f | пропозиція | C'est une bonne offre. | Це хороша пропозиція. | e_muet
+la réduction | - | знижка | Il y a une réduction aujourd'hui. | Сьогодні є знижка. | tion
+
+## nature | Природа | A2 | 1
+la plage | - | пляж | Je dors sur la plage. | Я сплю на пляжі. | j
+l'île | f | острів | L'île est petite. | Острів малий. | e_muet
+la prairie | - | луг | Les vaches sont dans la prairie. | Корови на лузі. | e_grave
+le champ | - | поле | Le cheval court dans le champ. | Кінь біжить у полі. | an
+la nature | - | природа | J'aime la nature. | Я люблю природу. | u
+la feuille | - | листок | La feuille est jaune. | Листок жовтий. | ill
+la pierre | - | камінь | La maison est en pierre. | Будинок із каменю. | r
+
+## sport | Спорт і хобі | A2 | 1
+la guitare | - | гітара | Je joue de la guitare. | Я граю на гітарі. | u
+l'entraînement | m | тренування | L'entraînement est difficile. | Тренування важке. | an
+le club | - | клуб | Le club ferme à dix heures. | Клуб зачиняється о десятій. | oeu
+le joueur | - | гравець | Ce joueur est très rapide. | Цей гравець дуже швидкий. | oeu
+s'entraîner | - | тренуватися | Je veux m'entraîner demain. | Я хочу потренуватися завтра. | er
+perdre | - | програвати, губити | Je n'aime pas perdre. | Я не люблю програвати. | r
+la randonnée | - | похід | Dimanche, on fait une randonnée. | У неділю ми йдемо в похід. | an
+
+## past | Минулий час: passé composé | A2 | 1
+je suis allé | +je suis allée | я пішов, я поїхав | Je suis allé au cinéma. | Я пішов у кіно. | ui
+j'ai mangé | - | я їв, я з'їв | J'ai mangé tout le gâteau. | Я з'їв увесь торт. | an
+j'ai bu | - | я пив, я випив | J'ai bu trois cafés. | Я випив три кави. | u
+j'ai vu | - | я бачив | J'ai vu un renard. | Я бачив лиса. | u
+j'ai fait | - | я зробив | J'ai fait mes devoirs. | Я зробив уроки. | final
+j'ai acheté | - | я купив | J'ai acheté du pain. | Я купив хліба. | e_acute
+j'ai travaillé | - | я працював | Hier, j'ai travaillé tard. | Учора я працював допізна. | ill
+
+## past2 | Минулий час: passé composé 2 | A2 | 1
+je suis venu | +je suis venue | я прийшов | Je suis venu à pied. | Я прийшов пішки. | u
+j'ai pris | - | я взяв | J'ai pris le bus. | Я поїхав автобусом. | final
+j'ai donné | - | я дав | J'ai donné mon numéro. | Я дав свій номер. | e_acute
+j'ai trouvé | - | я знайшов | J'ai trouvé mes clés. | Я знайшов свої ключі. | ou
+j'ai écrit | - | я написав | J'ai écrit un mail. | Я написав листа. | final
+j'ai parlé | - | я говорив | J'ai parlé avec le médecin. | Я говорив з лікарем. | r
+j'ai dormi | - | я спав | J'ai dormi dix heures. | Я спав десять годин. | r
+
+## plans | Плани | A2 | 1
+le projet | - | проєкт, план | J'ai un grand projet. | У мене великий план. | j
+le congé | - | відпустка, вихідний | Je prends un jour de congé. | Я беру вихідний. | on
+le week-end | - | вихідні | Bon week-end ! | Гарних вихідних! | -
+bientôt | - | скоро, незабаром | À bientôt ! | До скорого! | in
+plus tard | - | пізніше | Je t'appelle plus tard. | Я подзвоню тобі пізніше. | u
+peut-être | - | можливо | Il va peut-être pleuvoir. | Можливо, піде дощ. | eu
+prêt | +prête | готовий | Le dîner est prêt. | Вечеря готова. | e_grave
+
+## work2 | Робота | A2 | 1
+le chef | - | начальник | Mon chef parle trop vite. | Мій начальник говорить надто швидко. | final_pron
+la réunion | - | нарада | La réunion commence à neuf heures. | Нарада починається о дев'ятій. | on
+le collègue | - | колега | Mon collègue est sympa. | Мій колега приємний. | e_grave
+l'entretien | m | співбесіда | J'ai un entretien demain. | Завтра в мене співбесіда. | in
+occupé | +occupée | зайнятий | Je suis occupé ce soir. | Я зайнятий сьогодні ввечері. | e_acute
+le salaire | - | зарплата | Le salaire est bon. | Зарплата хороша. | e_grave
+l'entreprise | f | фірма, компанія | Mon entreprise est petite. | Моя фірма невелика. | s_z
+
+## transport | Транспорт | A2 | 1
+le vol | - | авіарейс, політ | Le vol dure deux heures. | Політ триває дві години. | final_pron
+les bagages | m | багаж | Où sont mes bagages ? | Де мій багаж? | j
+le trajet | - | шлях, поїздка | Le trajet est long. | Дорога довга. | j
+la voie | - | колія | Le train part voie deux. | Потяг відходить із другої колії. | oi
+le conducteur | - | водій | Le conducteur attend. | Водій чекає. | oeu
+rater | - | спізнитися (на потяг), пропустити | Je ne veux pas rater mon train. | Я не хочу спізнитися на потяг. | er
+décoller | - | злітати | L'avion va décoller. | Літак зараз злетить. | er
+
+## city2 | Дорога в місті | A2 | 1
+le carrefour | - | перехрестя | Tournez à gauche au carrefour. | На перехресті поверніть ліворуч. | ou
+la circulation | - | дорожній рух | Il y a beaucoup de circulation. | Рух дуже щільний. | tion
+le chemin | - | шлях, дорога | Je ne connais pas le chemin. | Я не знаю дороги. | in
+le plan | - | карта міста, план | Regarde le plan de la ville. | Подивися на карту міста. | an
+en face de | - | навпроти | La banque est en face de la gare. | Банк навпроти вокзалу. | an
+à côté de | - | поруч із | J'habite à côté de l'école. | Я живу поруч зі школою. | au
+derrière | - | за, позаду | Le chat est derrière la porte. | Кіт за дверима. | e_grave
+
+## describe3 | Опис 3 | A2 | 1
+facile | - | легкий, нескладний | Cet exercice est facile. | Ця вправа легка. | c_s
+difficile | - | важкий, складний | La question est difficile. | Питання складне. | c_s
+important | +importante | важливий | C'est un mail important. | Це важливий лист. | in
+différent | +différente | інший, різний | Mon frère est très différent. | Мій брат зовсім інший. | an
+pareil | +pareille | однаковий, такий самий | C'est pareil pour moi. | Для мене це однаково. | ill
+intéressant | +intéressante | цікавий | Ce livre est intéressant. | Ця книжка цікава. | in
+dangereux | +dangereuse | небезпечний | Ce chemin est dangereux. | Ця дорога небезпечна. | eu
+
+## linkers | Слова-зв'язки | A2 | 1
+parce que | - | тому що | Je mange parce que j'ai faim. | Я їм, бо голодний. | qu
+mais | - | але | C'est petit, mais joli. | Воно маленьке, але гарне. | e_grave
+aussi | - | також, теж | Moi aussi, je viens. | Я теж іду. | au
+toujours | - | завжди | Il est toujours en retard. | Він завжди запізнюється. | ou
+d'habitude | - | зазвичай | D'habitude, je me lève tôt. | Зазвичай я встаю рано. | h
+souvent | - | часто | Je mange souvent ici. | Я часто їм тут. | ou
+jamais | - | ніколи | Je ne bois jamais de vin. | Я ніколи не п'ю вина. | j
+
+## it_basic | IT: основи | A2 | 1
+le logiciel | - | програма, софт | Ce logiciel est gratuit. | Ця програма безкоштовна. | j
+l'application | f | застосунок | J'ouvre l'application. | Я відкриваю застосунок. | tion
+le site web | - | вебсайт | Le site web ne marche pas. | Вебсайт не працює. | -
+les données | f | дані | Les données sont dans le cloud. | Дані у хмарі. | e_acute
+l'ordinateur portable | m | ноутбук | Mon ordinateur portable est lourd. | Мій ноутбук важкий. | oeu
+le code | - | код | Il y a une faute dans le code. | У коді є помилка. | e_muet
+le clavier | - | клавіатура | Le chat dort sur le clavier. | Кіт спить на клавіатурі. | er
+
+## it_code | IT: код і помилки | A2 | 1
+l'erreur | f | помилка | Je vois un message d'erreur. | Я бачу повідомлення про помилку. | oeu
+installer | - | встановлювати | Je dois installer ce logiciel. | Мені треба встановити цю програму. | in
+télécharger | - | завантажувати (на пристрій) | Tu peux télécharger la photo ? | Можеш завантажити фото? | ch
+supprimer | - | видаляти | Je veux supprimer ce message. | Я хочу видалити це повідомлення. | u
+enregistrer | - | зберігати, записувати | N'oublie pas d'enregistrer. | Не забудь зберегти. | an
+la version | - | версія | C'est la nouvelle version. | Це нова версія. | on
+le fichier | - | файл | Le fichier est trop grand. | Файл завеликий. | ch
+
+## ai_docs | ШІ і документація | A2 | 1
+le modèle | - | модель | Ce modèle répond vite. | Ця модель відповідає швидко. | e_grave
+la requête | - | запит | Écris une requête simple. | Напиши простий запит. | qu
+l'exemple | m | приклад | Donne-moi un exemple. | Дай мені приклад. | an
+l'étape | f | крок, етап | La première étape est facile. | Перший крок легкий. | e_acute
+l'utilisateur | m | користувач | L'utilisateur clique ici. | Користувач натискає сюди. | s_z
+le mode d'emploi | - | інструкція | Lis d'abord le mode d'emploi. | Спершу прочитай інструкцію. | an
+le résultat | - | результат | Le résultat est correct. | Результат правильний. | s_z

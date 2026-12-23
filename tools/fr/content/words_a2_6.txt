@@ -1,0 +1,145 @@
+# A2 частина 6.
+
+## airport | В аеропорту 2 | A2 | 6
+l'enregistrement | m | реєстрація (на рейс) | L'enregistrement ferme à midi. | Реєстрація закінчується опівдні. | an
+l'équipage | m | екіпаж | L'équipage est très gentil. | Екіпаж дуже привітний. | qu
+le siège | - | сидіння, місце | Mon siège est près de la porte. | Моє місце біля дверей. | e_grave
+le hublot | - | ілюмінатор | Je voudrais une place près du hublot. | Я хотів би місце біля вікна. | u
+le décollage | - | зліт | Le décollage est à six heures. | Зліт о шостій. | e_acute
+l'atterrissage | m | посадка (літака) | L'atterrissage est toujours long. | Посадка завжди довга. | ss
+le bagage à main | - | ручна поклажа | Mon bagage à main est léger. | Моя ручна поклажа легка. | in
+
+## teeth | У стоматолога | A2 | 6
+le plombage | - | пломба | J'ai perdu un plombage. | У мене випала пломба. | on
+le mal de dents | - | зубний біль | J'ai un terrible mal de dents. | У мене жахливо болять зуби. | an
+l'appareil dentaire | m | брекети | Mon fils a un appareil dentaire. | Мій син носить брекети. | ill
+la gencive | - | ясна | Ma gencive est rouge. | Мої ясна червоні. | an
+le fil dentaire | - | зубна нитка | J'utilise du fil dentaire. | Я користуюся зубною ниткою. | an
+l'antidouleur | m | знеболювальне | Prends un antidouleur. | Прийми знеболювальне. | oeu
+la piqûre | - | укол | Je n'aime pas les piqûres. | Я не люблю уколів. | qu
+
+## books | Книги й бібліотека | A2 | 6
+le bibliothécaire | - | бібліотекар | Le bibliothécaire parle tout bas. | Бібліотекар говорить пошепки. | th
+emprunter | - | позичати, брати на час | Je voudrais emprunter ce livre. | Я хотів би взяти цю книжку. | an
+le roman | - | роман | Ce roman est passionnant. | Цей роман захопливий. | an
+l'auteur | m | автор | Qui est l'auteur ? | Хто автор? | au
+le poème | - | вірш | Ce poème est très court. | Цей вірш дуже короткий. | e_grave
+le chapitre | - | розділ | Lis le premier chapitre. | Прочитай перший розділ. | ch
+le dictionnaire | - | словник | Je cherche dans le dictionnaire. | Я шукаю в словнику. | e_grave
+
+## hair | У перукарні | A2 | 6
+la coupe | - | стрижка | Ta nouvelle coupe est super. | Твоя нова стрижка чудова. | ou
+la frange | - | чубчик | Elle a une frange. | У неї чубчик. | an
+la coloration | - | фарбування | Je voudrais une coloration. | Я хотіла б пофарбувати волосся. | tion
+la pointe | - | кінчик | Juste les pointes, s'il vous plaît. | Лише кінчики, будь ласка. | oin
+la tresse | - | коса (зачіска) | Ma fille a deux tresses. | У моєї доньки дві коси. | ss
+la queue de cheval | - | хвіст (зачіска) | Elle porte une queue de cheval. | Вона носить хвіст. | eu
+le sèche-cheveux | - | фен | Où est le sèche-cheveux ? | Де фен? | ch
+
+## camping | Кемпінг | A2 | 6
+le feu de camp | - | багаття | On chante autour du feu de camp. | Ми співаємо навколо багаття. | an
+la lampe de poche | - | ліхтарик | Prends une lampe de poche. | Візьми ліхтарик. | ch
+le camping | - | кемпінг | Le camping est près du lac. | Кемпінг біля озера. | an
+la boussole | - | компас | Ma boussole montre le nord. | Мій компас показує північ. | ss
+la caravane | - | дім на колесах | On voyage en caravane. | Ми подорожуємо з домом на колесах. | e_muet
+le sac de couchage | - | спальний мішок | Mon sac de couchage est chaud. | Мій спальник теплий. | ch
+le ruisseau | - | струмок | L'eau du ruisseau est froide. | Вода в струмку холодна. | ui
+
+## gifts | Подарунки | A2 | 6
+le cadeau | - | подарунок | J'ai un cadeau pour toi. | У мене для тебе подарунок. | au
+emballer | - | пакувати, загортати | Vous pouvez l'emballer ? | Можете це загорнути? | an
+déballer | - | розгортати, розпаковувати | Il veut déballer ses cadeaux. | Він хоче розгорнути подарунки. | e_acute
+le papier cadeau | - | подарунковий папір | Le papier cadeau est doré. | Подарунковий папір золотистий. | er
+le ruban | - | стрічка | Le chat joue avec le ruban. | Кіт грається стрічкою. | an
+la liste | - | список | J'ai fait une liste. | Я склав список. | -
+félicitations | - | вітаю! | Félicitations pour ton examen ! | Вітаю зі складеним іспитом! | tion
+
+## bedroom | Спальня | A2 | 6
+le placard | - | стінна шафа | Le placard est plein. | Шафа повна. | final
+le rideau | - | штора | Ferme les rideaux. | Закрий штори. | au
+la couette | - | тепла ковдра | Ma couette est très chaude. | Моя ковдра дуже тепла. | e_grave
+le chausson | - | капець | Où sont mes chaussons ? | Де мої капці? | au
+la table de nuit | - | нічний столик | Le livre est sur la table de nuit. | Книжка на нічному столику. | ui
+le tabouret | - | табурет | Le chat dort sur le tabouret. | Кіт спить на табуреті. | ou
+le matelas | - | матрац | Ce matelas est trop dur. | Цей матрац затвердий. | final
+
+## ing_adj | Цікавий чи нудний | A2 | 6
+passionnant | +passionnante | захопливий | Ce match est passionnant. | Цей матч захопливий. | an
+fatigant | +fatigante | виснажливий | Ce travail est fatigant. | Ця робота виснажлива. | an
+bizarre | - | дивний | Ce bruit est bizarre. | Цей звук дивний. | r
+magnifique | - | чудовий, прекрасний | Le temps est magnifique. | Погода чудова. | gn
+énervant | +énervante | той, що дратує | Ce bruit est énervant. | Цей шум дратує. | an
+décevant | +décevante | той, що розчаровує | Le film est décevant. | Фільм розчаровує. | c_s
+dégoûtant | +dégoûtante | огидний | Cette soupe est dégoûtante. | Цей суп огидний. | ou
+
+## instruments | Музичні інструменти | A2 | 6
+le piano | - | фортепіано, піаніно | Je joue du piano. | Я граю на піаніно. | -
+le tambour | - | барабан | Le tambour est bruyant. | Барабан гучний. | an
+le violon | - | скрипка | Ma sœur joue du violon. | Моя сестра грає на скрипці. | on
+la trompette | - | труба (інструмент) | Mon voisin joue de la trompette. | Мій сусід грає на трубі. | on
+la flûte | - | флейта | La flûte est dans le sac. | Флейта в сумці. | u
+l'orchestre | m | оркестр | L'orchestre joue très bien. | Оркестр грає дуже добре. | r
+le musicien | - | музикант | Le musicien joue dans la rue. | Музикант грає на вулиці. | in
+
+## car | Автомобіль | A2 | 6
+le moteur | - | двигун | Le moteur fait un bruit étrange. | Двигун дивно шумить. | oeu
+le pneu | - | шина | J'ai un pneu à plat. | У мене спущене колесо. | eu
+le coffre | - | багажник | La valise est dans le coffre. | Валіза в багажнику. | r
+le klaxon | - | клаксон, сигнал | Le klaxon est très fort. | Клаксон дуже гучний. | on
+le volant | - | кермо | Papi est au volant. | Дідусь за кермом. | an
+le pare-brise | - | лобове скло | Le pare-brise est sale. | Лобове скло брудне. | s_z
+le permis de conduire | - | посвідчення водія | J'ai mon permis de conduire. | Я маю посвідчення водія. | ui
+
+## subjects | Предмети й оцінки | A2 | 6
+la biologie | - | біологія | En biologie, on parle des animaux. | На біології говорять про тварин. | j
+la chimie | - | хімія | La chimie est difficile. | Хімія складна. | ch
+la physique | - | фізика | Mon frère adore la physique. | Мій брат обожнює фізику. | ph
+l'art | m | мистецтво | J'aime l'art moderne. | Я люблю сучасне мистецтво. | final
+la gymnastique | - | гімнастика, фізкультура | Je fais de la gymnastique. | Я займаюся гімнастикою. | qu
+réussir | - | скласти (іспит), досягти успіху | Je veux réussir mon examen. | Я хочу скласти іспит. | ss
+échouer | - | провалитися, зазнати невдачі | J'ai peur d'échouer. | Я боюся провалитися. | ch
+
+## cooking2 | Готуємо їжу 2 | A2 | 6
+les herbes | f | трави, зелень | Coupe les herbes, s'il te plaît. | Поріж зелень, будь ласка. | h
+remuer | - | помішувати | Il faut remuer la soupe. | Треба помішати суп. | u
+le gril | - | гриль | La viande est sur le gril. | М'ясо на грилі. | final_pron
+éplucher | - | чистити (овочі) | Je dois éplucher les carottes. | Мені треба почистити моркву. | u
+les céréales | f | пластівці, крупи | Je mange des céréales le matin. | Вранці я їм пластівці. | c_s
+le yaourt | - | йогурт | Le yaourt est au frigo. | Йогурт у холодильнику. | ou
+l'épice | id=l_epice f | спеція | J'ajoute des épices. | Я додаю спеції. | c_s
+
+## verbs10 | Дієслова: позичити, пробачити | A2 | 6
+prêter | - | позичати (комусь) | Tu peux me prêter ton vélo ? | Можеш позичити мені велосипед? | e_grave
+accepter | - | приймати, погоджуватися | Je veux accepter cette offre. | Я хочу прийняти цю пропозицію. | c_s
+excuser | - | вибачати | Je vous prie de m'excuser. | Прошу мене вибачити. | u
+remplacer | - | замінювати | Il faut remplacer la batterie. | Треба замінити батарею. | an
+collectionner | - | колекціонувати | Il aime collectionner les timbres. | Він любить збирати марки. | tion
+deviner | - | вгадувати | Tu peux deviner mon âge ? | Можеш угадати мій вік? | e_caduc
+aller chercher | - | забирати, піти по | Je vais aller chercher les enfants. | Я піду забрати дітей. | er
+
+## it_social | Соцмережі | A2 | 6
+le profil | - | профіль | Ton profil est vide. | Твій профіль порожній. | final_pron
+le mot-dièse | - | хештег | Ajoute un mot-dièse. | Додай хештег. | s_z
+le selfie | - | селфі | On fait un selfie ? | Зробимо селфі? | -
+l'émoji | m | емодзі | Elle envoie toujours des émojis. | Вона завжди надсилає емодзі. | j
+l'abonné | m | підписник | J'ai cent abonnés. | У мене сто підписників. | e_acute
+bloquer | - | блокувати | Je vais bloquer ce numéro. | Я заблокую цей номер. | qu
+partager | - | ділитися, поширювати | Tu veux partager cette photo ? | Хочеш поділитися цим фото? | j
+
+## it_screen | Екран і принтер | A2 | 6
+faire défiler | - | гортати, прокручувати | Il faut faire défiler la page. | Треба прокрутити сторінку. | e_acute
+agrandir | - | збільшити | Tu peux agrandir l'image ? | Можеш збільшити зображення? | an
+l'icône | f | значок, іконка | Clique sur l'icône bleue. | Натисни синій значок. | e_muet
+le curseur | - | курсор | Où est le curseur ? | Де курсор? | u
+renommer | - | перейменувати | Je veux renommer le dossier. | Я хочу перейменувати папку. | e_caduc
+imprimer | - | друкувати | Je dois imprimer mon billet. | Мені треба роздрукувати квиток. | in
+le scanner | - | сканер | Le scanner est à côté de l'imprimante. | Сканер біля принтера. | final_pron
+
+## ai_write | ШІ допомагає писати | A2 | 6
+raccourcir | - | скоротити | Tu peux raccourcir le texte ? | Можеш скоротити текст? | ou
+officiel | +officielle | офіційний | C'est une lettre officielle. | Це офіційний лист. | c_s
+familier | +familière | розмовний, неформальний | Ce mot est trop familier. | Це слово занадто розмовне. | er
+reformuler | - | переформулювати | Il faut reformuler la question. | Треба переформулювати запитання. | u
+relire | - | перечитати, вичитати | Je dois relire mon texte. | Мені треба перечитати свій текст. | r
+l'orthographe | f | правопис | L'orthographe est correcte. | Правопис правильний. | ph
+le titre | - | заголовок, назва | Le titre est trop long. | Заголовок задовгий. | r
