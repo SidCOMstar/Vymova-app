@@ -1,0 +1,145 @@
+# B2 частина 14.
+
+## work_idioms2 | Ділові ідіоми 2 | B2 | 14
+estar decidido | id=estar_decidido;+estar decidida | бути вирішеним; рішуче налаштованим | Parece estar decidido. | Здається, це вже вирішено. | c_th
+llevar la voz cantante | - | задавати тон, керувати | Le gusta llevar la voz cantante. | Він любить задавати тон. | ~Дослівно: вести головний голос.
+de igual a igual | - | на рівних | Hablamos de igual a igual. | Ми говоримо на рівних. | gua
+estar al tanto | - | бути в курсі | Quiero estar al tanto de todo. | Я хочу бути в курсі всього. | -
+el tema delicado | - | делікатна тема | El sueldo es un tema delicado. | Зарплата — делікатна тема. | idioma
+hacer las cosas bien | - | робити як слід | Hay que hacer las cosas bien. | Треба робити все як слід. | ie
+lo esencial | - | найголовніше | Vamos a lo esencial. | Перейдімо до найголовнішого. | stress_l
+
+## friendship_idioms | Ідіоми про стосунки | B2 | 14
+en las buenas y en las malas | - | і в горі, і в радості | Somos amigos en las buenas y en las malas. | Ми друзі і в горі, і в радості. | y
+ser uña y carne | - | бути нерозлийвода | Ellas parecen ser uña y carne. | Вони, здається, нерозлийвода. | ~Дослівно: бути як ніготь і плоть.
+estar en la misma onda | - | бути на одній хвилі | Es bonito estar en la misma onda. | Гарно бути на одній хвилі. | -
+hacer el vacío | - | ігнорувати, бойкотувати когось | No le podéis hacer el vacío. | Не можна його бойкотувати. | ~Дослівно: робити порожнечу.
+tener buen corazón | - | мати добре серце | Hay que tener buen corazón. | Треба мати добре серце. | z
+dar el primer paso | - | зробити перший крок | Alguien tiene que dar el primer paso. | Хтось має зробити перший крок. | primero
+llevarse como el perro y el gato | - | жити як кіт із собакою | Suelen llevarse como el perro y el gato. | Вони живуть як кіт із собакою. | rr
+
+## contrast_linkers | Порівняння і протиставлення | B2 | 14
+a diferencia de | - | на відміну від | A diferencia de mí, él madruga. | На відміну від мене, він рано встає. | c_th
+en cambio | - | натомість | Yo leo; ella, en cambio, pinta. | Я читаю, а вона натомість малює. | b
+por el contrario | - | навпаки | No es caro; por el contrario, es barato. | Це не дорого, навпаки, дешево. | c_k
+en comparación con | - | у порівнянні з | En comparación con ayer, hace frío. | Порівняно з учора холодно. | cion
+antes bien | - | радше навпаки | No duerme, antes bien trabaja. | Він не спить, радше навпаки, працює. | ie
+en lugar de eso | - | натомість, замість цього | No salí; en lugar de eso, leí. | Я не виходив, натомість читав. | -
+frente a | - | порівняно з; перед | Son diez frente a los ocho de ayer. | Їх десять проти вчорашніх восьми. | -
+
+## cyber_threats | Кіберзагрози | B2 | 14
+el secuestro de datos | - | викрадення даних заради викупу | Fue un secuestro de datos. | Дані захопили заради викупу. | ue
+el ataque informático | - | хакерська атака | Sufrieron un ataque informático. | Вони зазнали хакерської атаки. | acc
+la red de ordenadores | - | мережа комп'ютерів | Controlan una red de ordenadores. | Вони контролюють мережу комп'ютерів. | r_ini
+el troyano | - | троян (вірус) | El archivo escondía un troyano. | У файлі ховався троян. | y
+el colapso del servidor | - | падіння сервера | Provocaron el colapso del servidor. | Вони спричинили падіння сервера. | -
+el ciberdelincuente | - | кіберзлочинець | Detuvieron a un ciberdelincuente. | Затримали кіберзлочинця. | c_th
+la filtración de datos | - | витік даних | Hubo una filtración de datos. | Стався витік даних. | cion
+
+## local_food | Місцева їжа | B2 | 14
+de temporada | - | сезонний | Compro fruta de temporada. | Я купую сезонні фрукти. | -
+la tienda del pueblo | - | сільська крамниця | La tienda del pueblo cierra a mediodía. | Сільська крамниця зачиняється опівдні. | ie
+la venta directa | - | прямий продаж | La venta directa ayuda al campesino. | Прямий продаж допомагає селянинові. | v
+la huerta | - | город | Las lechugas son de mi huerta. | Салат із мого городу. | h
+el pan de pueblo | - | сільський хліб | Me encanta el pan de pueblo. | Обожнюю сільський хліб. | ue
+el productor | - | виробник | Conozco al productor del queso. | Я знаю виробника цього сиру. | c_k
+de proximidad | - | місцевий, вирощений поруч | Preferimos productos de proximidad. | Ми воліємо місцеві продукти. | x
+
+## waste | Відходи | B2 | 14
+los residuos | - | відходи | Hay que separar los residuos. | Відходи треба сортувати. | r_ini
+la basura orgánica | - | органічне сміття | La basura orgánica va al cubo marrón. | Органічне сміття — у коричневий бак. | acc
+el contenedor amarillo | - | жовтий контейнер | El plástico va al contenedor amarillo. | Пластик — у жовтий контейнер. | ~У жовтий контейнер в Іспанії кидають пластик, бляшанки й пакети з-під молока.
+el envase | - | упаковка, тара | Tira el envase al contenedor. | Викинь упаковку в контейнер. | v
+el trasto viejo | - | старий непотріб | Recogen los trastos viejos el lunes. | Старий непотріб забирають у понеділок. | v
+el punto limpio | - | пункт прийому вторсировини | Lleva la nevera al punto limpio. | Відвези холодильник у пункт прийому. | ~Дослівно: чиста точка.
+el contenedor de vidrio | - | контейнер для скла | El contenedor de vidrio es verde. | Контейнер для скла зелений. | v
+
+## energy_transition | Енергетичний перехід | B2 | 14
+la transición energética | - | енергетичний перехід | La transición energética va despacio. | Енергетичний перехід іде повільно. | ge
+el abandono del carbón | - | відмова від вугілля | El abandono del carbón es necesario. | Відмова від вугілля необхідна. | acc
+la energía eólica | - | вітрова енергія | España produce mucha energía eólica. | Іспанія виробляє багато вітрової енергії. | acc
+la red eléctrica | - | електромережа | La red eléctrica es antigua. | Електромережа застаріла. | acc
+el parque eólico | - | вітропарк | Construyen un parque eólico en la costa. | На узбережжі будують вітропарк. | acc
+el hidrógeno | - | водень | El hidrógeno puede mover camiones. | Водень може рухати вантажівки. | h
+almacenar energía | - | накопичувати енергію | Es difícil almacenar energía. | Накопичувати енергію складно. | c_th
+
+## public_speaking | Публічні виступи | B2 | 14
+el atril | - | трибуна, пюпітр | Deja las notas en el atril. | Поклади нотатки на трибуну. | stress_l
+la chuleta | - | шпаргалка; відбивна | Llevo una chuleta en el bolsillo. | У мене в кишені шпаргалка. | ch
+hablar sin papeles | - | говорити без папірця | Sabe hablar sin papeles. | Вона вміє говорити без папірця. | h
+el ensayo general | - | генеральна репетиція | El ensayo general salió fatal. | Генеральна репетиція пройшла жахливо. | ge
+el orador | - | промовець | El orador captó nuestra atención. | Промовець захопив нашу увагу. | r
+el turno de preguntas | - | сесія запитань | Pasamos al turno de preguntas. | Переходимо до запитань. | g
+quedarse en blanco | - | забути все, що хотів сказати | Tengo miedo de quedarme en blanco. | Я боюся все забути. | refl
+
+## speech_tricks | Прийоми промовця | B2 | 14
+la pregunta retórica | - | риторичне запитання | Era una pregunta retórica. | Це було риторичне запитання. | acc
+la repetición | - | повтор | La repetición ayuda a recordar. | Повтор допомагає запам'ятати. | cion
+la anécdota | - | кумедна історія | Empezó con una anécdota. | Він почав із кумедної історії. | acc
+crear expectación | - | створити напругу, інтригу | Sabe crear expectación. | Він уміє створити інтригу. | cion
+la enumeración | - | перелік | Evita una enumeración larga. | Уникай довгого переліку. | cion
+el silencio breve | - | коротка мовчанка | Hizo un silencio breve antes del final. | Він ненадовго замовк перед фіналом. | v
+la metáfora | - | метафора | Es una metáfora preciosa. | Це чудова метафора. | acc
+
+## work_life | Робота і життя | B2 | 14
+conciliar | - | поєднувати (роботу й родину) | No es fácil conciliar trabajo y familia. | Непросто поєднувати роботу й родину. | c_th
+la excedencia | - | тривала відпустка без зарплати | Pidió una excedencia de un año. | Він узяв відпустку на рік. | x
+la semana de cuatro días | - | чотириденний тиждень | Probamos la semana de cuatro días. | Ми пробуємо чотириденний тиждень. | cua
+la reducción de jornada | - | скорочений робочий день | Tiene reducción de jornada. | У неї скорочений робочий день. | cc
+las horas fijas | - | обов'язкові години | Las horas fijas son de diez a dos. | Обов'язкові години — з десятої до другої. | j
+tomarse un respiro | - | перепочити | Necesito tomarme un respiro. | Мені треба перепочити. | r_ini
+estar siempre localizable | - | бути завжди на зв'язку | No quiero estar siempre localizable. | Не хочу бути завжди на зв'язку. | z
+
+## green_policy | Зелена політика | B2 | 14
+el impuesto ecológico | - | екологічний податок | Aprobaron un impuesto ecológico. | Ухвалили екологічний податок. | acc
+el comercio de emisiones | - | торгівля викидами | El comercio de emisiones es complejo. | Торгівля викидами складна. | s
+la subvención | - | субсидія | Hay una subvención para ventanas nuevas. | Є субсидія на нові вікна. | cion
+la ley del clima | - | закон про клімат | La ley del clima se vota hoy. | За закон про клімат голосують сьогодні. | idioma
+la ayuda pública | - | державна допомога | Recibieron una ayuda pública. | Вони отримали державну допомогу. | acc
+cero emisiones | - | нульові викиди | El objetivo es cero emisiones. | Мета — нульові викиди. | c_th
+la eficiencia energética | - | енергоефективність | Mejoramos la eficiencia energética. | Ми підвищуємо енергоефективність. | ie
+
+## thinking_skills | Ідеї та рішення | B2 | 14
+la lluvia de ideas | - | мозковий штурм | Empezamos con una lluvia de ideas. | Ми починаємо з мозкового штурму. | ~Дослівно: дощ ідей.
+el mapa mental | - | ментальна карта | Dibuja un mapa mental. | Намалюй ментальну карту. | mapa
+dar que pensar | - | наводити на роздуми | Esto me va a dar que pensar. | Це змусить мене замислитися. | inf
+la vía de solución | - | шлях розв'язання | Hay otra vía de solución. | Є інший шлях розв'язання. | io
+la creatividad | - | творчість, креативність | El juego despierta la creatividad. | Гра пробуджує творчість. | d_fin
+pensar de otra manera | - | мислити інакше | Intenta pensar de otra manera. | Спробуй мислити інакше. | inf
+encenderse la bombilla | - | осяяти (про ідею) | De pronto se le encendió la bombilla. | Раптом його осяяло. | ~Дослівно: засвітилася лампочка.
+
+## it_security2 | Захист від атак | B2 | 14
+la prueba de intrusión | - | тест на проникнення | Hacemos una prueba de intrusión al año. | Раз на рік ми робимо тест на проникнення. | s
+reforzar el sistema | - | посилити захист системи | Hay que reforzar el sistema. | Треба посилити захист системи. | z
+la vía de ataque | - | вектор атаки | El correo es la vía de ataque más común. | Пошта — найпоширеніший вектор атаки. | io
+el control de acceso | - | контроль доступу | El control de acceso es estricto. | Контроль доступу суворий. | cc
+los permisos mínimos | - | мінімальні права | Da a cada uno los permisos mínimos. | Дай кожному мінімальні права. | acc
+dividir la red | - | розділити мережу | Conviene dividir la red. | Варто розділити мережу. | v
+la trampa | - | пастка | El atacante cayó en la trampa. | Нападник потрапив у пастку. | -
+
+## it_mobile2 | Мобільні застосунки | B2 | 14
+el permiso de la aplicación | - | дозвіл застосунку | Revisa cada permiso de la aplicación. | Перевір кожен дозвіл застосунку. | cion
+el modo avión | - | режим польоту | El modo avión ahorra batería. | Режим польоту заощаджує батарею. | acc
+la aplicación nativa | - | нативний застосунок | Es una aplicación nativa. | Це нативний застосунок. | v
+la duración de la batería | - | час роботи від батареї | La duración de la batería es excelente. | Батарея тримає чудово. | cion
+arrastrar el dedo | - | провести пальцем | Hay que arrastrar el dedo hacia arriba. | Треба провести пальцем угору. | rr
+en posición horizontal | - | в альбомній орієнтації | Pon el móvil en posición horizontal. | Поверни телефон горизонтально. | z
+la actualización pendiente | - | очікуване оновлення | Tienes una actualización pendiente. | У тебе є невстановлене оновлення. | z
+
+## ai_reasoning | ШІ, що міркує | B2 | 14
+el razonamiento | - | міркування | Su razonamiento es correcto. | Його міркування правильне. | z
+pensar por pasos | - | мислити покроково | Pídele pensar por pasos. | Попроси його мислити покроково. | inf
+la justificación | - | обґрунтування | Falta una justificación. | Бракує обґрунтування. | cion
+el salto lógico | - | логічна прогалина | Veo un salto lógico en el texto. | Я бачу логічну прогалину в тексті. | acc
+el tiempo de reflexión | - | час на роздуми | Necesita más tiempo de reflexión. | Йому потрібно більше часу на роздуми. | x
+la comprobación | - | перевірка | Haz una comprobación rápida. | Зроби швидку перевірку. | cion
+el error de razonamiento | - | помилка в міркуванні | Es un error de razonamiento. | Це помилка в міркуванні. | rr
+
+## docs_contrib | Правила для учасників | B2 | 14
+la guía para colaborar | - | посібник для учасників | Lee la guía para colaborar. | Прочитай посібник для учасників. | gu
+el acuerdo de licencia | - | ліцензійна угода | Firma el acuerdo de licencia. | Підпиши ліцензійну угоду. | c_th
+la plantilla de informe | - | шаблон звіту | Rellena la plantilla de informe. | Заповни шаблон звіту. | ll
+la guía de estilo | - | посібник зі стилю | La guía de estilo es muy estricta. | Посібник зі стилю дуже суворий. | gu
+la primera aportación | - | перший внесок | Gracias por tu primera aportación. | Дякуємо за твій перший внесок. | cion
+el nombre del autor | - | ім'я автора | Añade el nombre del autor. | Додай ім'я автора. | au
+la lista de cambios | - | список змін | Actualiza la lista de cambios. | Онови список змін. | b

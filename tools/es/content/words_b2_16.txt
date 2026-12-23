@@ -1,0 +1,145 @@
+# B2 частина 16.
+
+## idioms13 | Ідіоми 13 | B2 | 16
+a fuego lento | - | на повільному вогні; поступово | El arroz se hace a fuego lento. | Рис готують на повільному вогні. | ue
+no dar pie con bola | - | робити все не так | Hoy no doy pie con bola. | Сьогодні в мене все валиться з рук. | ~Дослівно: не влучати ногою по м'ячу.
+empezar con buen pie | - | почати вдало | Quiero empezar con buen pie. | Я хочу почати вдало. | ie
+ir como un reloj | - | працювати як годинник | La máquina tiene que ir como un reloj. | Машина має працювати як годинник. | reloj
+hacerse el tonto | +hacerse la tonta | прикидатися дурником | No vale hacerse el tonto. | Не варто прикидатися дурником. | refl
+perder el hilo | - | загубити думку | Perdona, me haces perder el hilo. | Вибач, ти збиваєш мене з думки. | ~Дослівно: загубити нитку.
+estar en las últimas | - | дихати на ладан | Mi coche parece estar en las últimas. | Моє авто, здається, дихає на ладан. | acc
+
+## media_spin | Медіа і маніпуляції | B2 | 16
+el bulo | - | вигадка, фейк | Es un bulo que circula por ahí. | Це фейк, який усюди ходить. | b
+la propaganda | - | пропаганда | No es información, es propaganda. | Це не інформація, а пропаганда. | g
+la campaña de desprestigio | - | кампанія з дискредитації | Sufrió una campaña de desprestigio. | Він зазнав кампанії з дискредитації. | enye
+la verdad a medias | - | напівправда | Una verdad a medias también es mentira. | Напівправда — теж брехня. | d_fin
+la alfabetización mediática | - | медіаграмотність | Falta alfabetización mediática. | Бракує медіаграмотності. | acc
+tergiversar | - | перекручувати (слова) | No hay que tergiversar mis palabras. | Не треба перекручувати мої слова. | ge
+sacado de contexto | +sacada de contexto | вирваний із контексту | Es un comentario sacado de contexto. | Це коментар, вирваний із контексту. | x
+
+## press | Преса | B2 | 16
+el suplemento dominical | - | недільний додаток | Leo el suplemento dominical. | Я читаю недільний додаток. | stress_l
+la tirada | - | наклад | La tirada del diario ha bajado. | Наклад газети впав. | -
+el reportero gráfico | - | фоторепортер | El reportero gráfico viajó a Siria. | Фоторепортер поїхав до Сирії. | acc
+la prensa sensacionalista | - | жовта преса | No leo prensa sensacionalista. | Я не читаю жовтої преси. | c_th
+la redacción | - | редакція | Trabaja en la redacción de un diario. | Вона працює в редакції газети. | cc
+la primera plana | - | перша шпальта | Salió en primera plana. | Він потрапив на першу шпальту. | -
+la columna de opinión | - | авторська колонка | Escribe una columna de opinión. | Він пише авторську колонку. | acc
+
+## elections | Вибори | B2 | 16
+la campaña electoral | - | виборча кампанія | La campaña electoral dura quince días. | Виборча кампанія триває п'ятнадцять днів. | enye
+el resultado de las elecciones | - | результат виборів | Esperan el resultado de las elecciones. | Чекають на результат виборів. | cc
+la participación electoral | - | явка виборців | La participación electoral fue alta. | Явка була високою. | stress_l
+las elecciones anticipadas | - | дострокові вибори | Habrá elecciones anticipadas. | Будуть дострокові вибори. | cc
+la jornada de reflexión | - | день тиші | Mañana es la jornada de reflexión. | Завтра день тиші. | ~В Іспанії це день перед виборами, коли агітація заборонена.
+el recuento de votos | - | підрахунок голосів | El recuento de votos acaba tarde. | Підрахунок голосів закінчиться пізно. | ue
+la papeleta | - | виборчий бюлетень | Mete la papeleta en la urna. | Кинь бюлетень в урну. | -
+
+## parliament | Парламент | B2 | 16
+el Congreso | - | Конгрес (нижня палата) | El Congreso debate la ley. | Конгрес обговорює закон. | ~В Іспанії парламент — це Congreso і Senado.
+el escaño | - | депутатське місце | Ganaron tres escaños más. | Вони здобули ще три місця. | enye
+la moción de censura | - | вотум недовіри | Presentaron una moción de censura. | Подали вотум недовіри. | cion
+la mayoría absoluta | - | абсолютна більшість | No tienen mayoría absoluta. | У них немає абсолютної більшості. | b
+el portavoz | - | речник | Habló el portavoz del partido. | Виступив речник партії. | z
+la enmienda | - | поправка | Rechazaron la enmienda. | Поправку відхилили. | ie
+aprobar una ley | - | ухвалити закон | Van a aprobar una ley de vivienda. | Ухвалять закон про житло. | y
+
+## diplomacy | Дипломатія | B2 | 16
+la visita de Estado | - | державний візит | El rey está en visita de Estado. | Король із державним візитом. | s
+la cumbre | - | саміт; вершина | La cumbre se celebra en Granada. | Саміт проходить у Гранаді. | b
+la sanción | - | санкція | Aprobaron nuevas sanciones. | Ухвалили нові санкції. | cion
+el acuerdo de paz | - | мирна угода | Firmaron un acuerdo de paz. | Підписали мирну угоду. | z
+el alto el fuego | - | припинення вогню | Se negocia un alto el fuego. | Ведуть перемовини про припинення вогню. | ue
+la tregua | - | перемир'я | La tregua duró solo un día. | Перемир'я тривало лише день. | gua
+el aliado | - | союзник | Es nuestro principal aliado. | Це наш головний союзник. | -
+
+## archaeology | Археологія та історія | B2 | 16
+la excavación | - | розкопки | La excavación empezó en junio. | Розкопки почалися в червні. | cion
+el hallazgo | - | знахідка | Fue un hallazgo increíble. | Це була неймовірна знахідка. | h
+los restos romanos | - | римські залишки | En Mérida hay restos romanos. | У Мериді є римські залишки. | r_ini
+la Edad de Piedra | - | кам'яна доба | Es un cuchillo de la Edad de Piedra. | Це ніж кам'яної доби. | d_fin
+la época | - | епоха | Es una moneda de aquella época. | Це монета тієї епохи. | acc
+el yacimiento | - | місце розкопок; родовище | Visitamos el yacimiento de Atapuerca. | Ми відвідали розкопки в Атапуерці. | y
+el arqueólogo | - | археолог | El arqueólogo limpia un hueso. | Археолог очищає кістку. | acc
+
+## performing_arts | Театр і сцена | B2 | 16
+el ballet | - | балет | Vimos un ballet clásico. | Ми дивилися класичний балет. | ~Вимовляється «бале»: кінцеве t не чути.
+la puesta en escena | - | постановка | La puesta en escena era moderna. | Постановка була сучасна. | sc
+el director de orquesta | - | диригент | El director de orquesta saludó. | Диригент привітався. | qu
+la compañía de teatro | - | театральна трупа | Actúa en una compañía de teatro. | Вона грає в театральній трупі. | ee
+entre bastidores | - | за лаштунками | Hay nervios entre bastidores. | За лаштунками нервують. | b
+la función de noche | - | вечірня вистава | Compré entradas para la función de noche. | Я купив квитки на вечірню виставу. | cion
+la improvisación | - | імпровізація | Todo fue pura improvisación. | Усе було чистою імпровізацією. | cion
+
+## visual_art | Образотворче мистецтво | B2 | 16
+la naturaleza muerta | - | натюрморт | Pintó una naturaleza muerta. | Вона намалювала натюрморт. | z
+la pintura al óleo | - | олійний живопис | Aprendo pintura al óleo. | Я вчуся олійного живопису. | acc
+la acuarela | - | акварель | Esta acuarela es de mi tía. | Ця акварель моєї тітки. | cua
+el retrato al natural | - | портрет з натури | Es un retrato al natural. | Це портрет з натури. | r_ini
+el autorretrato | - | автопортрет | Me gusta su autorretrato. | Мені подобається його автопортрет. | rr
+el arte contemporáneo | - | сучасне мистецтво | No entiendo el arte contemporáneo. | Я не розумію сучасного мистецтва. | acc
+el marco dorado | - | золочена рама | El cuadro tiene un marco dorado. | Картина в золоченій рамі. | -
+
+## auctions | Аукціони | B2 | 16
+la subasta | - | аукціон | El cuadro sale a subasta. | Картину виставляють на аукціон. | b
+la puja | - | ставка (на аукціоні) | La última puja fue de mil euros. | Остання ставка — тисяча євро. | j
+el mejor postor | - | той, хто дасть найбільше | Se lo lleva el mejor postor. | Забирає той, хто дасть найбільше. | j
+el precio de salida | - | початкова ціна | El precio de salida es bajo. | Початкова ціна низька. | c_th
+el subastador | - | аукціоніст | El subastador levantó el martillo. | Аукціоніст підняв молоток. | b
+la antigüedad | - | антикварна річ; давність | El reloj es una antigüedad. | Годинник — антикварна річ. | guino
+la autentificación | - | підтвердження справжності | Pide la autentificación del cuadro. | Вимагай підтвердження справжності картини. | au
+
+## collecting | Колекціонування | B2 | 16
+la colección de monedas | - | колекція монет | Heredé una colección de monedas. | Я успадкував колекцію монет. | cc
+la rareza | - | рідкість | Este sello es una rareza. | Ця марка — рідкість. | r_ini
+el coleccionista | - | колекціонер | Lo compró un coleccionista. | Це купив колекціонер. | cc
+la edición limitada | - | обмежений випуск | Es una edición limitada. | Це обмежений випуск. | cion
+coleccionar cromos | - | збирати картки, наліпки | De niño me gustaba coleccionar cromos. | У дитинстві я любив збирати картки. | cc
+el valor sentimental | - | сентиментальна цінність | Tiene valor sentimental para mí. | Для мене це має сентиментальну цінність. | stress_l
+la pieza única | - | унікальний примірник | Cada jarrón es una pieza única. | Кожна ваза — унікальний примірник. | z
+
+## work_contracts | Трудові договори | B2 | 16
+el contrato temporal | - | тимчасовий договір | Tengo un contrato temporal. | У мене тимчасовий договір. | stress_l
+el contrato indefinido | - | безстроковий договір | Por fin me hicieron un contrato indefinido. | Нарешті мені дали безстроковий договір. | c_k
+rescindir el contrato | - | розірвати договір | Quieren rescindir el contrato. | Вони хочуть розірвати договір. | sc
+los días de vacaciones | - | дні відпустки | Me quedan cinco días de vacaciones. | У мене лишилося п'ять днів відпустки. | acc
+el preaviso de despido | - | попередження про звільнення | El preaviso de despido es de quince días. | Про звільнення попереджають за п'ятнадцять днів. | s
+la hora extra | - | понаднормова година | Cobra cada hora extra. | Йому платять за кожну понаднормову годину. | x
+el finiquito | - | остаточний розрахунок | Me pagaron el finiquito. | Мені виплатили остаточний розрахунок. | qu
+
+## it_ux | Досвід користувача | B2 | 16
+la usabilidad | - | зручність використання | La usabilidad es lo primero. | Зручність — насамперед. | d_fin
+la entrevista con usuarios | - | інтерв'ю з користувачами | Preparo una entrevista con usuarios. | Я готую інтерв'ю з користувачами. | v
+la primera impresión | - | перше враження | La primera impresión es importante. | Перше враження важливе. | acc
+el recorrido del usuario | - | шлях користувача | Dibuja el recorrido del usuario. | Намалюй шлях користувача. | rr
+intuitivo | +intuitiva | інтуїтивний | El menú es muy intuitivo. | Меню дуже інтуїтивне. | v
+la guía de diseño | - | дизайн-система | Sigue la guía de diseño. | Дотримуйся дизайн-системи. | gu
+el punto de fricción | - | проблемне місце | El registro es un punto de fricción. | Реєстрація — проблемне місце. | cc
+
+## it_analytics | Аналітика продукту | B2 | 16
+la tasa de conversión | - | коефіцієнт конверсії | La tasa de conversión subió. | Конверсія зросла. | s
+el usuario activo | - | активний користувач | Contamos cada usuario activo. | Ми рахуємо кожного активного користувача. | c_k
+la tasa de abandono | - | частка відтоку | La tasa de abandono preocupa. | Відтік турбує. | s
+el panel de datos | - | панель показників | Míralo en el panel de datos. | Подивися на панелі показників. | -
+el indicador clave | - | ключовий показник | Este es el indicador clave. | Це ключовий показник. | v
+el embudo de ventas | - | воронка продажів | Analiza el embudo de ventas. | Проаналізуй воронку продажів. | b
+el informe mensual | - | щомісячний звіт | Envío el informe mensual. | Я надсилаю щомісячний звіт. | stress_l
+
+## ai_attacks | Атаки на ШІ | B2 | 16
+la inyección de instrucciones | - | ін'єкція вказівок | Fue una inyección de instrucciones. | Це була ін'єкція вказівок. | cc
+los datos envenenados | - | отруєні дані | Alguien metió datos envenenados. | Хтось додав отруєні дані. | v
+saltarse los filtros | - | обійти фільтри | Lograron saltarse los filtros. | Їм вдалося обійти фільтри. | refl
+el entorno aislado | - | ізольоване середовище | Pruébalo en un entorno aislado. | Випробуй це в ізольованому середовищі. | -
+la entrada maliciosa | - | шкідливий запит | El filtro detectó una entrada maliciosa. | Фільтр виявив шкідливий запит. | c_th
+el punto vulnerable | - | вразливе місце | Buscan un punto vulnerable. | Вони шукають вразливе місце. | v
+proteger el modelo | - | захищати модель | Es difícil proteger el modelo. | Захистити модель важко. | ge
+
+## docs_api_ref | Довідник API | B2 | 16
+la petición de ejemplo | - | приклад запиту | Copia la petición de ejemplo. | Скопіюй приклад запиту. | cion
+el parámetro opcional | - | необов'язковий параметр | Es un parámetro opcional. | Це необов'язковий параметр. | acc
+el tipo de dato | - | тип даних | Indica el tipo de dato. | Вкажи тип даних. | -
+la respuesta de ejemplo | - | приклад відповіді | Mira la respuesta de ejemplo. | Подивися приклад відповіді. | j
+el valor por defecto | - | значення за замовчуванням | El valor por defecto es cero. | Значення за замовчуванням — нуль. | v
+el rango permitido | - | дозволений діапазон | Está fuera del rango permitido. | Це поза дозволеним діапазоном. | r_ini
+el método obsoleto | - | застарілий метод | No uses ese método obsoleto. | Не використовуй цього застарілого методу. | acc

@@ -1,0 +1,145 @@
+# B2 частина 12.
+
+## idioms11 | Ідіоми 11 | B2 | 12
+arrimar el hombro | - | підставити плече, допомогти | Todos tenemos que arrimar el hombro. | Усі ми маємо підставити плече. | ~Дослівно: присунути плече.
+a ojo | - | навмання, на око | Echo la sal a ojo. | Я солю на око. | j
+perder los estribos | - | вийти з себе | Es fácil perder los estribos. | Легко вийти з себе. | ~Дослівно: загубити стремена.
+dejarse la piel | - | викладатися на повну | Hay que dejarse la piel en el campo. | На полі треба викладатися на повну. | ~Дослівно: лишити там шкіру.
+llamar a las cosas por su nombre | - | називати речі своїми іменами | Me gusta llamar a las cosas por su nombre. | Я люблю називати речі своїми іменами. | ll
+matar dos pájaros de un tiro | - | убити двох зайців | Así podemos matar dos pájaros de un tiro. | Так ми можемо убити двох зайців. | ~Дослівно: убити двох птахів одним пострілом.
+no pegar ni con cola | - | зовсім не пасувати | Ese sofá no pega ni con cola. | Цей диван сюди зовсім не пасує. | ~Дослівно: не приклеюється навіть клеєм.
+
+## work_idioms | Ділові ідіоми | B2 | 12
+no perder de vista | - | не випускати з уваги | No hay que perder de vista el objetivo. | Не треба випускати з уваги мету. | v
+trabajar codo con codo | - | працювати пліч-о-пліч | Nos gusta trabajar codo con codo. | Нам подобається працювати пліч-о-пліч. | ~Дослівно: лікоть до ліктя.
+ponerse las pilas | - | взятися за справу як слід | Tienes que ponerte las pilas. | Тобі час узятися за справу як слід. | ~Дослівно: вставити собі батарейки.
+dar luz verde | - | дати зелене світло | El jefe va a dar luz verde. | Начальник дасть зелене світло. | z
+cerrar el trato | - | укласти угоду | Queremos cerrar el trato hoy. | Ми хочемо укласти угоду сьогодні. | rr
+írsele de las manos | - | вийти з-під контролю | Puede írsele de las manos. | Це може вийти з-під його контролю. | acc
+llevarse el gato al agua | - | вийти переможцем | Al final va a llevarse el gato al agua. | Зрештою переможцем вийде він. | ~Дослівно: затягти кота у воду.
+
+## purpose | Мета і запобігання | B2 | 12
+a fin de que | - | щоб, з тим щоб | Lo repito a fin de que quede claro. | Повторюю, щоб було зрозуміло. | subj
+de modo que | - | так що | Llovía, de modo que nos quedamos. | Ішов дощ, так що ми лишилися. | -
+prevenir | - | запобігати | Es mejor prevenir que curar. | Краще запобігти, ніж лікувати. | v
+impedir | - | перешкоджати, не допускати | Nadie lo puede impedir. | Ніхто не може цьому завадити. | inf
+para no | - | щоб не | Hablo bajo para no despertarlo. | Я говорю тихо, щоб його не розбудити. | -
+con el fin de | - | з метою | Vino con el fin de ayudar. | Він прийшов, щоб допомогти. | -
+por si acaso | - | про всяк випадок | Llevo un paraguas por si acaso. | Я беру парасольку про всяк випадок. | -
+
+## civil_liberties | Громадянські свободи | B2 | 12
+la libertad de expresión | - | свобода слова | Defiende la libertad de expresión. | Вона захищає свободу слова. | x
+la libertad de reunión | - | свобода зібрань | La libertad de reunión es un derecho. | Свобода зібрань — це право. | eu
+la libertad religiosa | - | свобода віросповідання | La ley protege la libertad religiosa. | Закон захищає свободу віросповідання. | ge
+el derecho al voto | - | виборче право | Lucharon por el derecho al voto. | Вони боролися за виборче право. | ch
+la dignidad humana | - | людська гідність | Respetemos la dignidad humana. | Поважаймо людську гідність. | d_fin
+la Constitución | - | Конституція | La Constitución es de hace casi cincuenta años. | Конституції майже п'ятдесят років. | cion
+la censura | - | цензура | Había censura en la prensa. | У пресі була цензура. | c_th
+
+## wedding_plan | Підготовка до весілля | B2 | 12
+la boda civil | - | цивільний шлюб (церемонія) | Queremos una boda civil. | Ми хочемо цивільну церемонію. | c_th
+el padrino | - | дружба; хрещений батько | Mi hermano es el padrino. | Мій брат — дружба на весіллі. | -
+la lista de invitados | - | список гостей | La lista de invitados crece. | Список гостей росте. | v
+el vestido de novia | - | весільна сукня | Se probó el vestido de novia. | Вона приміряла весільну сукню. | v
+la alianza | - | обручка | Perdió la alianza en la playa. | Він загубив обручку на пляжі. | z
+la tarta nupcial | - | весільний торт | La tarta nupcial tiene tres pisos. | Весільний торт триповерховий. | stress_l
+el banquete | - | весільна вечеря, бенкет | El banquete es en un jardín. | Бенкет у саду. | qu
+
+## city_transport | Міський транспорт | B2 | 12
+el autobús sustitutorio | - | автобус замість потяга | Hoy hay autobús sustitutorio. | Сьогодні замість потяга автобус. | acc
+el patinete eléctrico | - | електросамокат | Voy en patinete eléctrico. | Я їжджу електросамокатом. | acc
+el consorcio de transportes | - | транспортне об'єднання | El consorcio de transportes sube los precios. | Транспортне об'єднання підвищує ціни. | c_th
+la zona tarifaria | - | тарифна зона | ¿En qué zona tarifaria estamos? | У якій ми тарифній зоні? | r
+el transporte de empresa | - | корпоративний транспорт | Voy en el transporte de empresa. | Я їжджу корпоративним транспортом. | s
+validar el billete | - | прокомпостувати квиток | No olvides validar el billete. | Не забудь прокомпостувати квиток. | ll
+el autobús nocturno | - | нічний автобус | El autobús nocturno pasa cada hora. | Нічний автобус ходить щогодини. | acc
+
+## pregnancy | Вагітність і пологи | B2 | 12
+la matrona | - | акушерка | La matrona nos tranquilizó. | Акушерка нас заспокоїла. | -
+el parto | - | пологи | El parto duró ocho horas. | Пологи тривали вісім годин. | -
+la cesárea | - | кесарів розтин | Le hicieron una cesárea. | Їй зробили кесарів розтин. | acc
+dar a luz | - | народити | Va a dar a luz en primavera. | Навесні вона народить. | ~Дослівно: дати світлу.
+la fecha prevista | - | передбачувана дата | La fecha prevista es el tres de mayo. | Передбачувана дата — третє травня. | v
+el permiso de maternidad | - | відпустка по догляду за дитиною | Está de permiso de maternidad. | Вона у відпустці по догляду за дитиною. | d_fin
+la ecografía | - | ультразвукове обстеження | En la ecografía se ve la mano. | На УЗД видно ручку. | io
+
+## baby_care | Догляд за немовлям | B2 | 12
+el pañal | - | підгузок | Hay que cambiar el pañal. | Треба поміняти підгузок. | enye
+el biberón | - | дитяча пляшечка | El biberón está demasiado caliente. | Пляшечка загаряча. | acc
+el chupete | - | соска-пустушка | Se le ha caído el chupete. | У нього випала соска. | ch
+el cochecito | - | дитячий візок | Duerme en el cochecito. | Він спить у візочку. | ito
+dar el pecho | - | годувати груддю | Aquí puedes dar el pecho tranquila. | Тут можна спокійно погодувати груддю. | ch
+la cuna | - | дитяче ліжечко | La cuna está junto a la ventana. | Ліжечко біля вікна. | -
+los primeros pasos | - | перші кроки | Ha dado sus primeros pasos. | Він зробив перші кроки. | -
+
+## astronomy | Астрономія | B2 | 12
+el telescopio | - | телескоп | Miramos la luna con el telescopio. | Ми дивимося на місяць у телескоп. | c_k
+la galaxia | - | галактика | Nuestra galaxia es una espiral. | Наша галактика спіральна. | x
+la constelación | - | сузір'я | ¿Ves esa constelación? | Бачиш оте сузір'я? | cion
+la órbita | - | орбіта | El satélite entró en órbita. | Супутник вийшов на орбіту. | acc
+el eclipse solar | - | сонячне затемнення | Mañana hay un eclipse solar. | Завтра сонячне затемнення. | stress_l
+el asteroide | m | астероїд | El asteroide pasó muy cerca. | Астероїд пролетів дуже близько. | -
+el año luz | - | світловий рік | Un año luz es una distancia enorme. | Світловий рік — величезна відстань. | z
+
+## space_exploration | Дослідження космосу | B2 | 12
+la estación espacial | - | космічна станція | La estación espacial se ve de noche. | Космічну станцію видно вночі. | stress_l
+el alunizaje | - | висадка на Місяць | Mi abuelo vio el alunizaje en la tele. | Мій дідусь бачив висадку на Місяць по телевізору. | z
+la sonda espacial | - | космічний зонд | La sonda espacial llegó a Marte. | Космічний зонд долетів до Марса. | stress_l
+la basura espacial | - | космічне сміття | La basura espacial es un peligro. | Космічне сміття небезпечне. | stress_l
+la misión espacial | - | космічна місія | La misión espacial dura seis meses. | Космічна місія триває шість місяців. | s
+el vehículo explorador | - | марсохід, всюдихід | El vehículo explorador manda fotos. | Всюдихід надсилає фото. | h_mid
+la ingravidez | - | невагомість | En ingravidez todo flota. | У невагомості все плаває. | z
+
+## team_events | Командні заходи | B2 | 12
+el viaje de empresa | - | корпоративна поїздка | El viaje de empresa fue a Menorca. | Корпоративна поїздка була на Менорку. | j
+la cena de Navidad | - | різдвяна вечеря | La cena de Navidad la paga la empresa. | Різдвяну вечерю оплачує компанія. | d_fin
+la dinámica de grupo | - | командна вправа | Hicimos una dinámica de grupo. | Ми виконали командну вправу. | acc
+el taller | - | воркшоп; майстерня | Me apunté al taller de cerámica. | Я записався на майстер-клас із кераміки. | ll
+la comida de equipo | - | командний обід | La comida de equipo es el viernes. | Командний обід у п'ятницю. | qu
+la reunión inicial | - | стартова зустріч | En la reunión inicial nos presentamos. | На стартовій зустрічі ми знайомимося. | eu
+el aniversario de la empresa | - | ювілей компанії | Celebramos el aniversario de la empresa. | Ми святкуємо ювілей компанії. | v
+
+## agile | Agile і Scrum | B2 | 12
+el ciclo de trabajo | - | робочий цикл (спринт) | Cada ciclo de trabajo dura dos semanas. | Кожен робочий цикл триває два тижні. | c_th
+la lista de prioridades | - | список пріоритетів | Ordena la lista de prioridades. | Упорядкуй список пріоритетів. | -
+la historia de usuario | - | історія користувача | Escribe una historia de usuario corta. | Напиши коротку історію користувача. | h
+el facilitador | - | фасилітатор | El facilitador ayuda al equipo. | Фасилітатор допомагає команді. | c_th
+la reunión diaria | - | щоденна зустріч | La reunión diaria dura diez minutos. | Щоденна зустріч триває десять хвилин. | eu
+la retrospectiva | - | ретроспектива | Hablamos de esto en la retrospectiva. | Ми поговоримо про це на ретроспективі. | r_ini
+la demostración | - | показ результатів, демонстрація | La demostración es el viernes. | Показ результатів у п'ятницю. | cion
+
+## it_privacy | Приватність даних | B2 | 12
+anonimizar | - | знеособлювати | Hay que anonimizar los datos. | Дані треба знеособити. | z
+el seudónimo | - | псевдонім | Cada usuario tiene un seudónimo. | Кожен користувач має псевдонім. | eu
+los datos mínimos | - | мінімум даних | Pedimos solo los datos mínimos. | Ми просимо лише мінімум даних. | acc
+el rastreo | - | відстеження | Bloquea el rastreo de anuncios. | Блокуй рекламне відстеження. | ee
+el aviso de privacidad | - | повідомлення про приватність | Nadie lee el aviso de privacidad. | Ніхто не читає повідомлення про приватність. | v
+el derecho de acceso | - | право на доступ до даних | Tienes derecho de acceso a tus datos. | Ти маєш право на доступ до своїх даних. | cc
+la eliminación de datos | - | видалення даних | Solicito la eliminación de datos. | Я прошу видалити дані. | cion
+
+## it_charts | Графіки і дані | B2 | 12
+el gráfico de barras | - | стовпчикова діаграма | Usa un gráfico de barras. | Візьми стовпчикову діаграму. | rr
+el gráfico circular | - | кругова діаграма | El gráfico circular tiene ocho colores. | Кругова діаграма має вісім кольорів. | stress_l
+el eje | - | вісь | El eje vertical empieza en cero. | Вертикальна вісь починається з нуля. | j
+la leyenda | - | легенда (і на діаграмі) | Falta la leyenda del gráfico. | Бракує легенди діаграми. | y
+el valor atípico | - | викид у даних | Hay un valor atípico en marzo. | У березні є викид. | acc
+la línea de tendencia | - | лінія тренду | La línea de tendencia baja. | Лінія тренду йде вниз. | acc
+la media | - | середнє значення | La media es de siete horas. | Середнє значення — сім годин. | -
+
+## ai_agents2 | ШІ-агенти 2 | B2 | 12
+la planificación | - | планування | La planificación lleva unos segundos. | Планування триває кілька секунд. | cion
+la subtarea | - | підзавдання | Divide el trabajo en subtareas. | Розділи роботу на підзавдання. | ee
+la pregunta aclaratoria | - | уточнювальне питання | Hizo una pregunta aclaratoria. | Він поставив уточнювальне питання. | g
+actuar por su cuenta | - | діяти самостійно | El agente puede actuar por su cuenta. | Агент може діяти самостійно. | ue
+el resultado parcial | - | проміжний результат | Guarda cada resultado parcial. | Зберігай кожен проміжний результат. | stress_l
+corregirse solo | - | виправляти себе самостійно | El modelo aprende a corregirse solo. | Модель вчиться сама себе виправляти. | refl
+en segundo plano | - | у фоновому режимі | El agente trabaja en segundo plano. | Агент працює у фоновому режимі. | g
+
+## docs_support | Підтримка версій | B2 | 12
+la asistencia a largo plazo | - | довгострокова підтримка | Esta versión tiene asistencia a largo plazo. | Ця версія має довгострокову підтримку. | c_th
+el fin del soporte | - | кінець підтримки | El fin del soporte es en diciembre. | Підтримка закінчиться у грудні. | -
+el aviso de retirada | - | оголошення про припинення | Publicaron un aviso de retirada. | Опублікували оголошення про припинення. | r_ini
+la fase de mantenimiento | - | фаза обслуговування | Ya está en fase de mantenimiento. | Уже у фазі обслуговування. | ie
+la versión compatible | - | сумісна версія | Busca una versión compatible. | Знайди сумісну версію. | v
+la tabla de compatibilidad | - | таблиця сумісності | Consulta la tabla de compatibilidad. | Подивися таблицю сумісності. | d_fin
+el camino de actualización | - | шлях оновлення | El camino de actualización es largo. | Шлях оновлення довгий. | cion
