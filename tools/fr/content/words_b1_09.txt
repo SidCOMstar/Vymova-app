@@ -1,0 +1,145 @@
+# B1 частина 9. Формат як у words_0_a1_1.txt.
+
+## time_mgmt | Керування часом | B1 | 9
+la priorité | - | пріоритет | Quelle est ta priorité ? | Який у тебе пріоритет? | e_acute
+le manque de temps | - | брак часу | Mon problème, c'est le manque de temps. | Моя проблема — брак часу. | an
+le calendrier | - | календар | Note-le dans ton calendrier. | Запиши це в календар. | an
+planifier | - | планувати | J'aime planifier ma semaine. | Я люблю планувати тиждень. | er
+la distraction | - | відволікання | Le téléphone est une distraction. | Телефон відволікає. | tion
+efficace | - | ефективний | Cette méthode est efficace. | Цей метод ефективний. | c_s
+l'emploi du temps | m | розклад, план на день | Mon emploi du temps est plein. | Мій розклад заповнений. | oi
+
+## online_study | Онлайн-навчання | B1 | 9
+l'enseignement à distance | m | дистанційне навчання | L'enseignement à distance me convient. | Дистанційне навчання мені підходить. | gn
+le cours en ligne | - | онлайн-курс | Je suis un cours en ligne. | Я проходжу онлайн-курс. | gn
+le webinaire | - | вебінар | Le webinaire est à dix-huit heures. | Вебінар о вісімнадцятій. | e_grave
+la plateforme | - | платформа | La plateforme est facile à utiliser. | Платформою легко користуватися. | -
+le module | - | модуль | Ce module dure trois semaines. | Цей модуль триває три тижні. | u
+la remise du devoir | - | здача роботи | La remise du devoir est lundi. | Здача роботи в понеділок. | oi
+autonome | - | самостійний | Il est très autonome dans son travail. | У роботі він дуже самостійний. | au
+
+## travel_booking | Бронювання подорожі | B1 | 9
+décaler | - | зсувати, переносити | Je voudrais décaler mon voyage. | Я хотів би перенести поїздку. | er
+la confirmation | - | підтвердження | Je n'ai pas reçu de confirmation. | Я не отримав підтвердження. | tion
+la disponibilité | - | наявність, вільні місця | Vérifiez la disponibilité des chambres. | Перевірте наявність номерів. | e_acute
+le tarif réduit | - | пільгова ціна | Il y a un tarif réduit pour les enfants. | Для дітей є пільгова ціна. | ui
+l'assurance voyage | f | туристична страховка | J'ai pris une assurance voyage. | Я оформив туристичну страховку. | payer
+les frais d'annulation | m | штраф за скасування | Les frais d'annulation sont élevés. | Штраф за скасування високий. | tion
+les papiers | m | документи | N'oublie pas tes papiers. | Не забудь документи. | er
+
+## sales | Продажі | B1 | 9
+en promotion | - | за акцією | Les pommes sont en promotion. | Яблука за акцією. | tion
+le chiffre d'affaires | - | обіг, виручка | Le chiffre d'affaires augmente. | Виручка зростає. | e_grave
+la bonne occasion | - | вигідна нагода | C'est une bonne occasion. | Це вигідна нагода. | s_z
+le caissier | - | касир | Le caissier compte l'argent. | Касир рахує гроші. | er
+la vitrine | - | вітрина | J'ai vu une robe en vitrine. | Я бачив сукню у вітрині. | e_muet
+la vente | - | продаж | La vente commence demain. | Продаж починається завтра. | an
+le service client | - | служба підтримки | J'appelle le service client. | Я телефоную в службу підтримки. | an
+
+## hotel2 | Готель 2 | B1 | 9
+la pension complète | - | повний пансіон | On a pris la pension complète. | Ми взяли повний пансіон. | an
+le service en chambre | - | обслуговування в номері | Le service en chambre est rapide. | Обслуговування в номері швидке. | an
+la carte magnétique | - | ключ-картка | Ma carte magnétique ne marche pas. | Моя ключ-картка не працює. | gn
+le minibar | - | мінібар | Le minibar est vide. | Мінібар порожній. | final_pron
+libérer la chambre | - | звільнити номер | Il faut libérer la chambre à onze heures. | Номер треба звільнити об одинадцятій. | e_acute
+la femme de ménage | - | прибиральниця | La femme de ménage passe le matin. | Прибиральниця приходить уранці. | femme
+la salle du petit déjeuner | - | зала для сніданків | Où est la salle du petit déjeuner ? | Де зала для сніданків? | eu
+
+## car_rent | Оренда авто | B1 | 9
+la voiture de location | - | орендоване авто | La voiture de location est rouge. | Орендоване авто червоне. | tion
+l'assurance tous risques | f | повне страхування авто | Je prends l'assurance tous risques. | Я беру повне страхування. | an
+le plein | id=le_plein | повний бак | Il faut rendre la voiture avec le plein. | Авто треба повернути з повним баком. | in
+le kilomètre | - | кілометр | Il reste dix kilomètres. | Лишилося десять кілометрів. | e_grave
+la boîte automatique | - | автоматична коробка | Je préfère la boîte automatique. | Мені більше подобається автомат. | au
+la boîte manuelle | - | механічна коробка | Tu sais conduire avec une boîte manuelle ? | Ти вмієш їздити на механіці? | oi
+le GPS | - | навігатор | Le GPS dit de tourner à droite. | Навігатор каже повернути праворуч. | final_pron
+
+## phrasal9 | Корисні дієслова 9 | B1 | 9
+marquer | - | позначати, записувати | Je vais marquer la date. | Я позначу дату. | qu
+fermer à clé | - | замикати | Tu dois fermer à clé le soir. | Увечері ти маєш замикати двері. | e_acute
+faire la vaisselle | - | мити посуд | C'est à toi de faire la vaisselle. | Твоя черга мити посуд. | e_grave
+mettre de côté | - | відкладати (гроші) | J'essaie de mettre de côté un peu d'argent. | Я намагаюся відкладати трохи грошей. | e_acute
+ramasser | - | піднімати, підбирати | Tu peux ramasser ce papier ? | Можеш підняти цей папірець? | ss
+garder | - | зберігати, залишати собі | Tu peux garder la monnaie. | Решту можеш залишити собі. | er
+se renseigner | - | дізнаватися, розпитувати | Je vais me renseigner. | Я дізнаюся. | gn
+
+## intensifiers | Підсилювальні слова | B1 | 9
+tout à fait | - | цілком | Je suis tout à fait d'accord. | Я цілком згоден. | e_grave
+vraiment | - | справді | C'est vraiment beau. | Це справді гарно. | an
+extrêmement | - | надзвичайно | Il fait extrêmement froid. | Надзвичайно холодно. | e_grave
+surtout | - | особливо, насамперед | J'aime surtout le chocolat noir. | Я люблю насамперед чорний шоколад. | ou
+incroyablement | - | неймовірно | C'est incroyablement facile. | Це неймовірно легко. | in
+totalement | - | повністю | J'ai totalement oublié. | Я зовсім забув. | an
+à peine | - | ледве | On l'entend à peine. | Його ледве чути. | e_grave
+
+## first_day | Перший робочий день | B1 | 9
+la journée de travail | - | робочий день | La journée de travail finit à dix-sept heures. | Робочий день закінчується о сімнадцятій. | ill
+la prise de poste | - | вихід на нову посаду | Ma prise de poste est lundi. | Я виходжу на посаду в понеділок. | s_z
+le poste de travail | - | робоче місце | Voici votre poste de travail. | Ось ваше робоче місце. | ill
+l'accueil | m | привітання; рецепція | Merci pour votre accueil. | Дякую за теплий прийом. | ill
+l'employé | m | працівник | C'est un nouvel employé. | Це новий працівник. | payer
+faire le tour | - | обійти, оглянути | On va faire le tour des bureaux. | Ми обійдемо офіс. | ou
+l'interlocuteur | m | контактна особа | Qui est mon interlocuteur ? | Хто моя контактна особа? | in
+
+## bills | Рахунки | B1 | 9
+le prélèvement automatique | - | автосписання | Je paie par prélèvement automatique. | Я плачу автосписанням. | e_grave
+la lettre de relance | - | нагадування про борг | J'ai reçu une lettre de relance. | Я отримав нагадування про борг. | an
+le paiement mensuel | - | щомісячний платіж | Le paiement mensuel est de trente euros. | Щомісячний платіж — тридцять євро. | an
+la facture | - | рахунок | Je dois payer cette facture. | Мені треба оплатити цей рахунок. | u
+la facture d'électricité | - | рахунок за світло | La facture d'électricité est arrivée. | Прийшов рахунок за світло. | c_s
+le montant | - | сума | Le montant est en bas. | Сума внизу. | on
+dû | +due | що підлягає сплаті | Le loyer est dû le cinq. | Плату за житло слід внести п'ятого. | u
+
+## market | Ринок | B1 | 9
+le marché couvert | - | критий ринок | Le marché couvert ferme à midi. | Критий ринок зачиняється опівдні. | ou
+l'étal | m | прилавок на ринку | Son étal est plein de fruits. | Його прилавок повний фруктів. | e_acute
+local | +locale | місцевий | Ce fromage est local. | Цей сир місцевий. | final_pron
+le marchand | - | торговець | Le marchand est sympa. | Торговець приємний. | an
+marchander | - | торгуватися | On peut marchander ici ? | Тут можна торгуватися? | an
+la caissette | - | ящичок | Je prends une caissette de fraises. | Я беру ящичок полуниці. | ss
+la botte de radis | - | пучок редиски | Une botte de radis, s'il vous plaît. | Пучок редиски, будь ласка. | final
+
+## phone_plan | Мобільний тариф | B1 | 9
+le forfait | - | тариф | Mon forfait est trop cher. | Мій тариф задорогий. | e_grave
+les données mobiles | f | мобільні дані | Je n'ai plus de données mobiles. | У мене скінчився мобільний інтернет. | e_acute
+illimité | +illimitée | безлімітний | Les appels sont illimités. | Дзвінки безлімітні. | e_acute
+la carte prépayée | - | передплачена картка | J'achète une carte prépayée. | Я купую передплачену картку. | payer
+la carte SIM | - | сім-картка | Où est ma carte SIM ? | Де моя сім-картка? | final_pron
+l'engagement | m | зобов'язання, термін дії | C'est un forfait sans engagement. | Це тариф без зобов'язань. | an
+capter | - | ловити сигнал | Je n'arrive pas à capter ici. | Тут не ловить зв'язок. | er
+
+## it_browser | IT: браузер | B1 | 9
+le favori | - | закладка (в браузері) | Ajoute ce site aux favoris. | Додай цей сайт у закладки. | -
+l'onglet | m | вкладка | Ferme cet onglet. | Закрий цю вкладку. | on
+la barre d'adresse | - | адресний рядок | Tape le lien dans la barre d'adresse. | Введи посилання в адресний рядок. | ss
+le moteur de recherche | - | пошукова система | Quel moteur de recherche utilises-tu ? | Якою пошуковою системою ти користуєшся? | ch
+le module complémentaire | - | розширення (браузера) | J'ai installé un module complémentaire. | Я встановив розширення. | on
+la navigation privée | - | режим інкогніто | Utilise la navigation privée. | Користуйся режимом інкогніто. | tion
+le bloqueur de publicité | - | блокувальник реклами | Désactive le bloqueur de publicité. | Вимкни блокувальник реклами. | c_s
+
+## it_sheets | IT: таблиці | B1 | 9
+la cellule | - | клітинка | Clique sur la cellule vide. | Клацни на порожню клітинку. | c_s
+la formule | - | формула | La formule est fausse. | Формула неправильна. | u
+le graphique | - | графік, діаграма | Ce graphique montre les ventes. | Цей графік показує продажі. | ph
+la somme | - | сума | Calcule la somme. | Обчисли суму. | -
+la feuille de calcul | - | електронна таблиця | Ouvre la feuille de calcul. | Відкрий електронну таблицю. | ill
+la moyenne | - | середнє значення | La moyenne est de douze. | Середнє значення — дванадцять. | payer
+sélectionner | - | виділяти | Il faut sélectionner la ligne. | Треба виділити рядок. | e_acute
+
+## ai_summary | ШІ: стислий виклад | B1 | 9
+résumer | - | підсумовувати | Tu peux résumer ce texte ? | Можеш підсумувати цей текст? | s_z
+l'idée principale | f | головна думка | Quelle est l'idée principale ? | Яка головна думка? | in
+le paragraphe | - | абзац | Lis le premier paragraphe. | Прочитай перший абзац. | ph
+essentiel | +essentielle | суттєвий | Garde ce qui est essentiel. | Залиш суттєве. | an
+en détail | - | детально | Explique-moi en détail. | Поясни мені детально. | ill
+le point clé | - | ключовий пункт | Voici le point clé. | Ось ключовий пункт. | oin
+bref | +brève | стислий | Sois bref, s'il te plaît. | Будь стислим, будь ласка. | final_pron
+
+## docs_license | Документація: ліцензія | B1 | 9
+le droit d'auteur | - | авторське право | Ce texte est protégé par le droit d'auteur. | Цей текст захищено авторським правом. | oi
+les conditions d'utilisation | f | умови використання | Lisez les conditions d'utilisation. | Прочитайте умови використання. | tion
+autorisé | +autorisée | дозволений | La copie est autorisée. | Копіювання дозволено. | s_z
+interdit | +interdite | заборонений | Le parking est interdit ici. | Паркування тут заборонене. | final
+commercial | +commerciale | комерційний | C'est un usage commercial. | Це комерційне використання. | final_pron
+le code source | - | вихідний код | Le code source est public. | Вихідний код відкритий. | ou
+mentionner l'auteur | - | вказувати автора | Il faut mentionner l'auteur. | Треба вказати автора. | au

@@ -1,0 +1,145 @@
+# B1 частина 5. Формат як у words_0_a1_1.txt.
+
+## contest | Змагання | B1 | 5
+le concours | - | конкурс | Elle a gagné le concours. | Вона виграла конкурс. | ou
+le tournoi | - | турнір | Le tournoi a lieu en mai. | Турнір відбудеться в травні. | oi
+l'adversaire | m | суперник | Mon adversaire est très fort. | Мій суперник дуже сильний. | e_grave
+le supporter | - | уболівальник | Les supporters chantent. | Уболівальники співають. | final_pron
+la victoire | - | перемога | C'est une belle victoire. | Це гарна перемога. | oi
+la défaite | - | поразка | La défaite est difficile à accepter. | Поразку важко прийняти. | e_grave
+la médaille | - | медаль | Il a eu une médaille. | Він отримав медаль. | ill
+
+## fault | Хто винен | B1 | 5
+c'est ma faute | - | це моя провина | Désolé, c'est ma faute. | Вибач, це моя провина. | au
+accuser | - | звинувачувати | Tu ne peux pas m'accuser. | Ти не можеш мене звинувачувати. | s_z
+l'excuse | f | відмовка | Ce n'est pas une excuse. | Це не відмовка. | -
+mal comprendre | - | неправильно зрозуміти | Tu as dû mal comprendre. | Ти, мабуть, неправильно зрозумів. | on
+exprès | - | навмисно | Je ne l'ai pas fait exprès. | Я зробив це ненавмисно. | e_grave
+par accident | - | випадково | J'ai effacé le fichier par accident. | Я випадково стер файл. | an
+gâcher | - | псувати | Je ne veux pas gâcher la fête. | Я не хочу зіпсувати свято. | ch
+
+## ing_verbs | Дієслово + de / à | B1 | 5
+éviter de | - | уникати | Essaie d'éviter de manger tard. | Намагайся не їсти пізно. | e_acute
+tenter de | - | намагатися, пробувати | Je vais tenter de l'appeler. | Я спробую йому подзвонити. | an
+envisager de | - | обмірковувати, планувати | On peut envisager de partir. | Можна подумати про від'їзд. | an
+avoir horreur de | - | терпіти не могти | Il semble avoir horreur de ça. | Здається, він терпіти цього не може. | h
+avoir envie de | - | мати бажання | Tu dois avoir envie de dormir. | Ти, мабуть, хочеш спати. | an
+oublier de | - | забути (зробити) | Il ne faut pas oublier de fermer la porte. | Не можна забути зачинити двері. | er
+se mettre à | - | починати, братися | Il va se mettre à pleuvoir. | Зараз почнеться дощ. | e_grave
+
+## generations | Покоління | B1 | 5
+le parent éloigné | - | далекий родич | Ce parent éloigné habite en Italie. | Цей далекий родич живе в Італії. | an
+la génération | - | покоління | Ma génération aime cette musique. | Моє покоління любить цю музику. | tion
+élever | - | виховувати, ростити | Élever un enfant, c'est un travail. | Виховувати дитину — це праця. | e_acute
+adopter | - | усиновлювати | Ils veulent adopter un enfant. | Вони хочуть усиновити дитину. | er
+le divorce | id=le_divorce | розлучення | Le divorce a été long. | Розлучення було довгим. | c_s
+le jumeau | - | близнюк | Il a un frère jumeau. | У нього є брат-близнюк. | au
+l'ancêtre | m | предок | Mon ancêtre était marin. | Мій предок був моряком. | an
+
+## choices | Вибір і рішення | B1 | 5
+le choix | - | вибір | Tu n'as pas le choix. | У тебе немає вибору. | oi
+l'élection | f | вибори | L'élection est dimanche. | Вибори в неділю. | tion
+l'avantage | m | перевага | C'est un grand avantage. | Це велика перевага. | an
+l'inconvénient | m | недолік | Le seul inconvénient, c'est le prix. | Єдиний недолік — ціна. | in
+le risque | - | ризик | Je ne prends pas de risque. | Я не ризикую. | qu
+le pour et le contre | - | за і проти | Il faut peser le pour et le contre. | Треба зважити за і проти. | on
+hésiter | - | вагатися | Tu peux demander sans hésiter. | Можеш питати не вагаючись. | h
+
+## energy | Світло і тепло вдома | B1 | 5
+l'électricité | f | електрика | Il n'y a plus d'électricité. | Електрики більше немає. | c_s
+le compteur | - | лічильник | Le compteur est dans la cave. | Лічильник у підвалі. | oeu
+le panneau solaire | - | сонячна панель | On installe un panneau solaire. | Ми встановлюємо сонячну панель. | au
+l'isolation | f | утеплення, ізоляція | L'isolation de la maison est mauvaise. | Утеплення будинку погане. | tion
+le thermostat | - | термостат | Règle le thermostat sur vingt degrés. | Постав термостат на двадцять градусів. | th
+le générateur | - | генератор | Le générateur fait du bruit. | Генератор шумить. | oeu
+la batterie externe | - | павербанк | Prends ta batterie externe. | Візьми павербанк. | e_grave
+
+## inventions | Винаходи | B1 | 5
+inventer | - | винаходити, вигадувати | Il aime inventer des machines. | Він любить винаходити машини. | in
+l'invention | f | винахід | Quelle belle invention ! | Який чудовий винахід! | tion
+l'inventeur | m | винахідник | L'inventeur est devenu riche. | Винахідник розбагатів. | oeu
+la découverte | - | відкриття | C'est une grande découverte. | Це велике відкриття. | ou
+fabriquer | - | виготовляти | On peut fabriquer cette pièce ici. | Цю деталь можна виготовити тут. | qu
+concevoir | - | проєктувати | Elle veut concevoir des robots. | Вона хоче проєктувати роботів. | c_s
+publier | - | публікувати | Il va publier un livre. | Він опублікує книжку. | er
+
+## traditions | Свята й традиції | B1 | 5
+la tradition | - | традиція | C'est une vieille tradition. | Це давня традиція. | tion
+la coutume | - | звичай | Chaque région a sa coutume. | Кожен регіон має свій звичай. | ou
+le défilé | - | парад, хода | Le défilé passe dans notre rue. | Парад проходить нашою вулицею. | e_acute
+la lanterne | - | ліхтарик | Les enfants portent une lanterne. | Діти несуть ліхтарик. | an
+le jour férié | - | святковий день | Demain, c'est un jour férié. | Завтра святковий день. | e_acute
+superstitieux | +superstitieuse | забобонний | Ma mamie est superstitieuse. | Моя бабуся забобонна. | eu
+le carnaval | - | карнавал | Le carnaval de Nice est célèbre. | Карнавал у Ніцці славетний. | final_pron
+
+## injuries | Травми | B1 | 5
+se fouler la cheville | - | підвернути ногу | On peut se fouler la cheville ici. | Тут можна підвернути ногу. | ill
+enflé | +enflée | набряклий | Mon pied est enflé. | Моя нога набрякла. | an
+douloureux | +douloureuse | болісний | C'est très douloureux. | Це дуже боляче. | ou
+l'égratignure | f | подряпина | Ce n'est qu'une égratignure. | Це лише подряпина. | gn
+la béquille | - | милиця | Il marche avec des béquilles. | Він ходить на милицях. | ill
+la radio | - | рентгенівський знімок; радіо | Le médecin regarde la radio. | Лікар дивиться на знімок. | -
+la cicatrice | - | шрам | Il a une cicatrice au genou. | У нього шрам на коліні. | c_s
+
+## paperwork | Довідки й документи | B1 | 5
+l'attestation | f | довідка | J'ai besoin d'une attestation. | Мені потрібна довідка. | tion
+remplir | - | заповнювати | Il faut remplir ce papier. | Треба заповнити цей папір. | an
+le titre de séjour | - | дозвіл на проживання | Mon titre de séjour est prêt. | Мій дозвіл на проживання готовий. | ou
+la préfecture | - | префектура | J'ai rendez-vous à la préfecture. | У мене зустріч у префектурі. | u
+le refus | - | відмова | J'ai reçu un refus. | Я отримав відмову. | final
+la photocopie | - | ксерокопія | Il faut une photocopie du passeport. | Потрібна ксерокопія паспорта. | ph
+le justificatif de domicile | - | підтвердження адреси | Apportez un justificatif de domicile. | Принесіть підтвердження адреси. | final_pron
+
+## friendship | Дружба | B1 | 5
+compter sur | - | покладатися на | Tu peux compter sur moi. | Можеш покластися на мене. | on
+s'entendre bien | - | добре ладнати | On a l'air de s'entendre bien. | Здається, ми добре ладнаємо. | an
+rester en contact | - | підтримувати зв'язок | On va rester en contact. | Ми підтримуватимемо зв'язок. | on
+proche | - | близький | C'est un ami proche. | Це близький друг. | ch
+l'amitié | f | дружба | Leur amitié est solide. | Їхня дружба міцна. | e_acute
+la connaissance | - | знайомий; знайомство | C'est une simple connaissance. | Це просто знайомий. | ss
+passer du temps | - | проводити час | J'aime passer du temps avec eux. | Я люблю проводити з ними час. | an
+
+## travel5 | Проблеми в дорозі | B1 | 5
+l'itinéraire bis | m | об'їзний маршрут | Suivez l'itinéraire bis. | Їдьте об'їзним маршрутом. | final_pron
+surbooké | +surbookée | перепроданий (про рейс) | L'avion est surbooké. | Квитків на літак продали забагато. | u
+être coincé | +être coincée | застрягти | Je ne veux pas être coincé ici. | Я не хочу застрягти тут. | oin
+la livraison des bagages | - | видача багажу | La livraison des bagages est en bas. | Видача багажу внизу. | j
+le bagage perdu | - | загублений багаж | Je signale un bagage perdu. | Я повідомляю про загублений багаж. | j
+l'escale | f | проміжна зупинка | On fait une escale à Rome. | У нас пересадка в Римі. | e_muet
+l'enregistrement des bagages | m | реєстрація багажу | L'enregistrement des bagages est ouvert. | Реєстрація багажу відкрита. | an
+
+## it_hardware | IT: залізо комп'ютера | B1 | 5
+le processeur | - | процесор | Le processeur est rapide. | Процесор швидкий. | c_s
+la carte graphique | - | відеокарта | La carte graphique coûte cher. | Відеокарта коштує дорого. | ph
+la carte mère | - | материнська плата | Il faut changer la carte mère. | Треба замінити материнську плату. | e_grave
+surchauffer | - | перегріватися | L'ordinateur risque de surchauffer. | Комп'ютер може перегрітися. | au
+moderniser | - | модернізувати | Je veux moderniser mon PC. | Я хочу модернізувати комп'ютер. | er
+le ventilateur | - | вентилятор | Le ventilateur est bruyant. | Вентилятор шумний. | an
+l'alimentation | f | блок живлення; харчування | L'alimentation du PC est morte. | Блок живлення згорів. | tion
+
+## it_terminal | IT: термінал і команди | B1 | 5
+le répertoire | - | каталог, тека | Change de répertoire. | Перейди в інший каталог. | oi
+la touche Entrée | - | клавіша Enter | Appuie sur la touche Entrée. | Натисни клавішу Enter. | an
+l'extension de fichier | f | розширення файлу | Quelle est l'extension de fichier ? | Яке розширення файлу? | an
+la variable d'environnement | - | змінна середовища | Ajoute une variable d'environnement. | Додай змінну середовища. | an
+le code de sortie | - | код завершення | Le code de sortie est zéro. | Код завершення — нуль. | e_muet
+l'invite de commande | f | запрошення командного рядка | Ouvre l'invite de commande. | Відкрий командний рядок. | in
+les droits d'administrateur | m | права адміністратора | Il faut les droits d'administrateur. | Потрібні права адміністратора. | oi
+
+## ai_local | ШІ на своєму комп'ютері | B1 | 5
+le modèle local | - | локальна модель | J'utilise un modèle local. | Я користуюся локальною моделлю. | e_grave
+hors ligne | - | офлайн, без мережі | Ça marche hors ligne. | Це працює без мережі. | h
+la puce | - | чип; блоха | Cette puce est très puissante. | Цей чип дуже потужний. | u
+puissant | +puissante | потужний | Il me faut un PC puissant. | Мені потрібен потужний комп'ютер. | ui
+la fenêtre de contexte | - | контекстне вікно | La fenêtre de contexte est grande. | Контекстне вікно велике. | e_grave
+gourmand | +gourmande | ненаситний (і про ресурси) | Ce programme est gourmand en mémoire. | Ця програма споживає багато пам'яті. | ou
+la mémoire vidéo | - | відеопам'ять | Il manque de la mémoire vidéo. | Бракує відеопам'яті. | oi
+
+## docs_faq | Документація: FAQ і вимоги | B1 | 5
+la foire aux questions | - | часті запитання | Consultez la foire aux questions. | Перегляньте часті запитання. | oi
+le problème connu | - | відома проблема | C'est un problème connu. | Це відома проблема. | e_grave
+les notes de version | f | примітки до випуску | Lis les notes de version. | Прочитай примітки до випуску. | on
+la compatibilité | - | сумісність | Vérifie la compatibilité. | Перевір сумісність. | on
+la configuration minimale | - | мінімальні вимоги | Quelle est la configuration minimale ? | Які мінімальні вимоги? | tion
+au moins | - | щонайменше | Il faut au moins huit gigas. | Потрібно щонайменше вісім гігів. | oin
+recommandé | +recommandée | рекомендований | C'est la version recommandée. | Це рекомендована версія. | an

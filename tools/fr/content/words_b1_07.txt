@@ -1,0 +1,145 @@
+# B1 частина 7. Формат як у words_0_a1_1.txt.
+
+## fashion | Мода | B1 | 7
+la mode | - | мода | Elle suit la mode. | Вона стежить за модою. | e_muet
+à la mode | - | модний | Ce manteau est à la mode. | Це пальто модне. | e_muet
+le style | - | стиль | J'aime ton style. | Мені подобається твій стиль. | e_muet
+démodé | +démodée | старомодний | Mon pantalon est démodé. | Мої штани старомодні. | e_acute
+rayé | +rayée | смугастий | Il porte un pull rayé. | На ньому смугастий светр. | payer
+à carreaux | - | картатий | J'ai une chemise à carreaux. | У мене картата сорочка. | au
+le créateur | - | дизайнер, творець | Ce créateur travaille à Paris. | Цей дизайнер працює в Парижі. | oeu
+
+## insurance | Страхування | B1 | 7
+l'assurance maladie | f | медичне страхування | L'assurance maladie paie les soins. | Медичне страхування оплачує лікування. | an
+la mutuelle | - | додаткове медичне страхування | Ma mutuelle rembourse les lunettes. | Моя страховка повертає гроші за окуляри. | u
+assuré | +assurée | застрахований | Êtes-vous assuré ? | Ви застраховані? | ss
+la cotisation | - | внесок | La cotisation augmente chaque année. | Внесок щороку зростає. | tion
+la déclaration de sinistre | - | заява про збитки | Je remplis la déclaration de sinistre. | Я заповнюю заяву про збитки. | tion
+le contrat d'assurance | - | страховий поліс | Je cherche mon contrat d'assurance. | Я шукаю свій страховий поліс. | on
+la franchise | - | франшиза; відвертість | La franchise est de cent euros. | Франшиза — сто євро. | an
+
+## festival | Фестиваль | B1 | 7
+la grande scène | - | головна сцена | Le groupe joue sur la grande scène. | Гурт грає на головній сцені. | e_grave
+le festivalier | - | гість фестивалю | Les festivaliers dorment sous la tente. | Гості фестивалю сплять у наметах. | er
+le bracelet d'entrée | - | браслет учасника | Garde ton bracelet d'entrée. | Не знімай браслет учасника. | an
+l'ambiance | f | атмосфера, настрій | L'ambiance est géniale. | Атмосфера чудова. | an
+la foule | - | натовп | Je t'ai perdu dans la foule. | Я загубив тебе в натовпі. | ou
+monter sur scène | - | виходити на сцену | Elle va monter sur scène. | Вона зараз вийде на сцену. | on
+la botte de pluie | - | гумовий чобіт | Prends tes bottes de pluie. | Візьми гумові чоботи. | ui
+
+## habits | Звички | B1 | 7
+l'habitude | f | звичка | C'est une mauvaise habitude. | Це погана звичка. | h
+régulièrement | - | регулярно | Je cours régulièrement. | Я регулярно бігаю. | e_grave
+s'habituer à | - | звикати до | On finit par s'habituer à tout. | До всього зрештою звикаєш. | h
+perdre l'habitude | - | відвикати | J'ai peur de perdre l'habitude. | Боюся відвикнути. | e_grave
+la routine | - | рутина, розпорядок | J'aime ma routine du matin. | Я люблю свій ранковий розпорядок. | ou
+quotidien | +quotidienne | щоденний | C'est mon travail quotidien. | Це моя щоденна робота. | in
+de temps en temps | - | час від часу | On se voit de temps en temps. | Ми бачимося час від часу. | an
+
+## wildlife | Дика природа | B1 | 7
+l'animal sauvage | m | дика тварина | Le loup est un animal sauvage. | Вовк — дика тварина. | au
+l'habitat | m | середовище існування | La forêt est son habitat naturel. | Ліс — його природне середовище. | h
+disparaître | - | зникати | Cette espèce va disparaître. | Цей вид зникне. | e_grave
+la protection de la nature | - | охорона природи | Elle travaille pour la protection de la nature. | Вона працює в охороні природи. | tion
+chasser | - | полювати; проганяти | Il est interdit de chasser ici. | Тут заборонено полювати. | ss
+le parc national | - | національний парк | On visite un parc national. | Ми відвідуємо національний парк. | tion
+l'espèce rare | f | рідкісний вид | C'est une espèce rare. | Це рідкісний вид. | e_grave
+
+## medicine | Ліки | B1 | 7
+la notice | - | інструкція до ліків | Lisez bien la notice. | Уважно прочитайте інструкцію. | c_s
+sans ordonnance | - | без рецепта | Ce sirop est vendu sans ordonnance. | Цей сироп продають без рецепта. | an
+l'antibiotique | m | антибіотик | L'antibiotique est nécessaire. | Антибіотик потрібен. | qu
+avaler | - | ковтати | Il faut avaler le comprimé. | Таблетку треба проковтнути. | er
+agir | - | діяти | Le médicament va vite agir. | Ліки швидко подіють. | j
+prescrire | - | виписувати (ліки) | Le médecin peut prescrire un sirop. | Лікар може виписати сироп. | r
+le pharmacien | - | фармацевт | Demande au pharmacien. | Спитай у фармацевта. | ph
+
+## relative | Підрядні речення | B1 | 7
+lequel | +laquelle | який (із них) | Lequel préfères-tu ? | Який тобі більше подобається? | qu
+dont | - | про який, якого | C'est le film dont je parle. | Це фільм, про який я говорю. | on
+ce que | - | те, що | Je sais ce que tu veux. | Я знаю, чого ти хочеш. | qu
+ce qui | - | те, що (підмет) | Dis-moi ce qui se passe. | Скажи мені, що відбувається. | qu
+celui qui | +celle qui | той, хто | Celui qui cherche trouve. | Хто шукає, той знаходить. | ui
+n'importe qui | - | будь-хто | N'importe qui peut le faire. | Це може зробити будь-хто. | in
+tout ce que | - | усе, що | C'est tout ce que j'ai. | Це все, що я маю. | ou
+
+## phrasal7 | Корисні дієслова 7 | B1 | 7
+décommander | - | скасовувати (замовлення, зустріч) | Je dois décommander le dîner. | Мушу скасувати вечерю. | an
+s'absenter | - | відлучатися | Je dois m'absenter une heure. | Мені треба відлучитися на годину. | an
+s'endormir | - | засинати | Je n'arrive pas à m'endormir. | Не можу заснути. | an
+arriver | - | прибувати | Le train va arriver. | Потяг зараз прибуде. | er
+partir | - | від'їжджати, іти | Il est temps de partir. | Час їхати. | -
+lire à voix haute | - | читати вголос | Tu peux lire à voix haute ? | Можеш читати вголос? | oi
+couper le moteur | - | глушити двигун | Il faut couper le moteur. | Треба заглушити двигун. | oeu
+
+## conflict | Конфлікт | B1 | 7
+la dispute | - | сварка | C'était une dispute idiote. | Це була дурна сварка. | u
+demander pardon | - | просити вибачення | Il est venu demander pardon. | Він прийшов просити вибачення. | an
+se réconcilier | - | миритися | Ils veulent se réconcilier. | Вони хочуть помиритися. | on
+le compromis | - | компроміс | On a trouvé un compromis. | Ми знайшли компроміс. | final
+vexer | - | ображати | Je ne voulais pas te vexer. | Я не хотів тебе образити. | er
+la solution | - | рішення, розв'язок | Il y a toujours une solution. | Завжди є рішення. | tion
+le malentendu | - | непорозуміння | C'est un simple malentendu. | Це просто непорозуміння. | an
+
+## football | Футбол | B1 | 7
+le penalty | - | пенальті | Il a raté le penalty. | Він не забив пенальті. | -
+le gardien de but | - | воротар | Le gardien de but est très grand. | Воротар дуже високий. | in
+le hors-jeu | - | офсайд | L'arbitre a sifflé un hors-jeu. | Суддя свиснув офсайд. | h
+la mi-temps | - | тайм; перерва | On mène à la mi-temps. | На перерву ми йдемо з перевагою. | an
+le match nul | - | нічия | C'est encore un match nul. | Знову нічия. | u
+les prolongations | f | додатковий час | On va jouer les prolongations. | Буде додатковий час. | tion
+le carton rouge | - | червона картка | Il a pris un carton rouge. | Він отримав червону картку. | j
+
+## memories | Спогади | B1 | 7
+se souvenir | id=se_souvenir | пам'ятати, згадувати | Je veux me souvenir de ce jour. | Я хочу пам'ятати цей день. | ou
+la mémoire | id=la_memoire | пам'ять | Il a une bonne mémoire. | У нього добра пам'ять. | oi
+le passé | - | минуле | Oublie le passé. | Забудь минуле. | ss
+nostalgique | - | ностальгійний | Cette chanson me rend nostalgique. | Від цієї пісні мене бере ностальгія. | qu
+inoubliable | - | незабутній | C'était un voyage inoubliable. | Це була незабутня подорож. | ou
+le souvenir d'enfance | - | спогад дитинства | C'est mon premier souvenir d'enfance. | Це мій перший спогад дитинства. | an
+vécu | +vécue | пережитий | C'est une histoire vécue. | Це пережита історія. | e_acute
+
+## parenting | Виховання дітей | B1 | 7
+l'éducation des enfants | f | виховання дітей | L'éducation des enfants prend du temps. | Виховання дітей потребує часу. | an
+féliciter son fils | - | хвалити сина | Il faut féliciter son fils. | Треба похвалити сина. | fils
+punir | - | карати | Je n'aime pas punir mes enfants. | Не люблю карати своїх дітей. | u
+interdire | - | забороняти | On ne peut pas tout interdire. | Не можна все забороняти. | in
+permettre | - | дозволяти | Je ne peux pas te permettre ça. | Я не можу тобі це дозволити. | e_grave
+la nounou | - | няня | La nounou arrive à huit heures. | Няня приходить о восьмій. | ou
+l'argent de poche | m | кишенькові гроші | Tu as reçu ton argent de poche ? | Ти отримав кишенькові гроші? | an
+
+## it_files | IT: файли | B1 | 7
+le nom du fichier | - | назва файлу | Change le nom du fichier. | Зміни назву файлу. | on
+déplacer un fichier | - | перемістити файл | Tu peux déplacer un fichier ici. | Можеш перемістити файл сюди. | c_s
+l'archive | f | архів | Ouvre l'archive. | Відкрий архів. | ch
+la taille du fichier | - | розмір файлу | Vérifie la taille du fichier. | Перевір розмір файлу. | ill
+le partage | - | спільний доступ | Active le partage du dossier. | Увімкни спільний доступ до папки. | j
+en lecture seule | - | лише для читання | Le document est en lecture seule. | Документ лише для читання. | oeu
+le doublon | - | дублікат | Supprime les doublons. | Видали дублікати. | on
+
+## it_accounts | IT: облікові записи | B1 | 7
+s'inscrire | - | реєструватися | Il faut s'inscrire sur le site. | Треба зареєструватися на сайті. | in
+mot de passe oublié | - | забули пароль | Clique sur « mot de passe oublié ». | Натисни «забули пароль». | ss
+la double authentification | - | двофакторна автентифікація | Active la double authentification. | Увімкни двофакторну автентифікацію. | tion
+le code de vérification | - | код підтвердження | Entre le code de vérification. | Введи код підтвердження. | tion
+verrouillé | +verrouillée | заблокований | Mon compte est verrouillé. | Мій акаунт заблоковано. | ill
+l'autorisation | f | дозвіл | L'application demande une autorisation. | Застосунок просить дозвіл. | tion
+supprimer un compte | - | видалити акаунт | Comment supprimer un compte ? | Як видалити акаунт? | on
+
+## ai_data | ШІ і дані | B1 | 7
+les données d'entraînement | f | навчальні дані | Les données d'entraînement sont vieilles. | Навчальні дані старі. | an
+biaisé | +biaisée | упереджений | Le modèle est biaisé. | Модель упереджена. | e_grave
+anonymiser | - | анонімізувати | Il faut anonymiser les noms. | Треба анонімізувати імена. | er
+étiqueter | - | позначати, розмічати | On doit étiqueter les images. | Треба розмітити зображення. | er
+le motif | - | закономірність; мотив | Le modèle cherche un motif. | Модель шукає закономірність. | final_pron
+la statistique | - | статистика | La statistique est claire. | Статистика чітка. | qu
+la prévision | - | прогноз | La prévision était juste. | Прогноз був правильний. | s_z
+
+## docs_changelog | Документація: журнал змін | B1 | 7
+ajouté | +ajoutée | додано | Nouveau bouton ajouté. | Додано нову кнопку. | j
+supprimé | +supprimée | вилучено | Ce menu a été supprimé. | Це меню вилучено. | e_acute
+corrigé | +corrigée | виправлено | Le bug est corrigé. | Помилку виправлено. | j
+modifié | +modifiée | змінено | Le texte a été modifié. | Текст змінено. | e_acute
+l'amélioration | f | покращення | C'est une grande amélioration. | Це велике покращення. | tion
+obsolète | - | застарілий | Cette fonction est obsolète. | Ця функція застаріла. | e_grave
+le numéro de version | - | номер версії | Quel est le numéro de version ? | Який номер версії? | on

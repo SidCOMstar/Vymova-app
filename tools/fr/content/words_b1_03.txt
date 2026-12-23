@@ -1,0 +1,145 @@
+# B1 частина 3. Формат як у words_0_a1_1.txt.
+
+## health3 | Лікування | B1 | 3
+le traitement | - | лікування | Le traitement dure trois mois. | Лікування триває три місяці. | an
+l'opération | f | операція | L'opération s'est bien passée. | Операція пройшла добре. | tion
+les urgences | f | відділення швидкої допомоги | Il faut aller aux urgences. | Треба їхати у відділення швидкої. | an
+l'urgence | f | невідкладний випадок | C'est une urgence ! | Це невідкладний випадок! | an
+guérir | - | видужувати, лікувати | Tu vas vite guérir. | Ти швидко видужаєш. | e_acute
+saigner | - | кровоточити | Mon doigt commence à saigner. | Мій палець починає кровоточити. | gn
+le vaccin | - | вакцина, щеплення | Le vaccin est gratuit. | Щеплення безкоштовне. | in
+
+## driving | За кермом | B1 | 3
+l'essence | f | бензин | Il n'y a plus d'essence. | Бензину більше немає. | an
+l'accident | m | аварія | Il y a eu un accident ce matin. | Сьогодні вранці сталася аварія. | an
+le frein | - | гальмо | Le frein ne marche plus. | Гальмо більше не працює. | in
+la ceinture de sécurité | - | пасок безпеки | Mets ta ceinture de sécurité. | Пристебни пасок безпеки. | in
+se garer | - | паркуватися | Où peut-on se garer ici ? | Де тут можна припаркуватися? | er
+doubler | - | обганяти | Il ne faut pas doubler ici. | Тут не можна обганяти. | ou
+l'autoroute | f | автострада | On prend l'autoroute. | Ми їдемо автострадою. | au
+
+## weather3 | Прогноз і стихія | B1 | 3
+la météo | - | прогноз погоди | La météo annonce du soleil. | Прогноз обіцяє сонце. | e_acute
+le tonnerre | - | грім | Le tonnerre fait peur au chien. | Собака боїться грому. | e_grave
+la foudre | - | блискавка (удар) | La foudre est tombée sur un arbre. | Блискавка влучила в дерево. | ou
+l'inondation | f | повінь | L'inondation a détruit le pont. | Повінь зруйнувала міст. | tion
+la sécheresse | - | посуха | La sécheresse dure depuis mai. | Посуха триває з травня. | ch
+la canicule | - | спека | Pendant la canicule, il faut boire. | Під час спеки треба пити. | u
+le gel | - | мороз | Le gel a tué les fleurs. | Мороз убив квіти. | j
+
+## shop_online | Покупки онлайн | B1 | 3
+la livraison | - | доставка | La livraison est gratuite. | Доставка безкоштовна. | s_z
+le panier d'achat | - | кошик покупок | Ajoute le livre au panier d'achat. | Додай книжку в кошик. | er
+l'article en stock | m | товар у наявності | C'est le dernier article en stock. | Це останній товар у наявності. | final_pron
+en rupture de stock | - | немає в наявності | Ce modèle est en rupture de stock. | Цієї моделі немає в наявності. | u
+le suivi du colis | - | відстеження посилки | Voici le lien pour le suivi du colis. | Ось посилання для відстеження посилки. | ui
+le bon d'achat | - | подарунковий сертифікат | J'ai un bon d'achat de vingt euros. | У мене сертифікат на двадцять євро. | on
+l'abonnement | m | підписка, абонемент | Mon abonnement finit en juin. | Моя підписка закінчується в червні. | an
+
+## character2 | Характер 2 | B1 | 3
+égoïste | - | егоїстичний | Ne sois pas si égoïste. | Не будь таким егоїстом. | e_acute
+impoli | +impolie | неввічливий | Ce client est impoli. | Цей клієнт неввічливий. | in
+courageux | +courageuse | сміливий | Tu es très courageux. | Ти дуже сміливий. | j
+têtu | +têtue | упертий | Mon frère est têtu comme un âne. | Мій брат упертий, як осел. | u
+ambitieux | +ambitieuse | амбітний | C'est un homme ambitieux. | Це амбітний чоловік. | eu
+serviable | - | готовий допомогти | Nos voisins sont très serviables. | Наші сусіди завжди готові допомогти. | e_muet
+amusant | +amusante | кумедний, веселий | Ton ami est vraiment amusant. | Твій друг справді веселий. | an
+
+## moving | Переїзд | B1 | 3
+le déménagement | - | переїзд | Le déménagement est samedi. | Переїзд у суботу. | an
+faire les cartons | - | пакувати речі | On doit faire les cartons ce soir. | Сьогодні ввечері треба пакувати речі. | on
+le carton | - | картонна коробка | Ce carton est trop lourd. | Ця коробка надто важка. | on
+la camionnette | - | фургон | On a loué une camionnette. | Ми орендували фургон. | e_muet
+fragile | - | крихкий | Attention, c'est fragile ! | Обережно, це крихке! | j
+le changement d'adresse | - | зміна адреси | Il faut signaler le changement d'adresse. | Треба повідомити про зміну адреси. | an
+emménager | - | в'їжджати, заселятися | On va emménager lundi. | Ми заселимося в понеділок. | an
+
+## jobhunt | Пошук роботи | B1 | 3
+le CV | - | резюме | Envoyez votre CV par mail. | Надішліть резюме поштою. | -
+l'offre d'emploi | f | вакансія | J'ai vu une offre d'emploi. | Я бачив вакансію. | oi
+embaucher | - | наймати | L'entreprise va embaucher dix personnes. | Компанія найме десять людей. | au
+démissionner | - | звільнятися | Elle veut démissionner. | Вона хоче звільнитися. | ss
+le contrat de travail | - | трудовий договір | Je signe mon contrat de travail demain. | Завтра я підписую трудовий договір. | ill
+à temps plein | - | на повний робочий день | Je travaille à temps plein. | Я працюю повний робочий день. | in
+à temps partiel | - | на неповний робочий день | Elle cherche un poste à temps partiel. | Вона шукає роботу на неповний день. | final_pron
+
+## phrasal3 | Корисні дієслова 3 | B1 | 3
+surveiller | - | пильнувати, стежити | Tu peux surveiller mon sac ? | Можеш попильнувати мою сумку? | ill
+emmener | - | брати з собою, відвозити | Je vais emmener les enfants au parc. | Я повезу дітей у парк. | an
+enlever | - | знімати | Tu peux enlever tes chaussures. | Можеш зняти взуття. | an
+s'entendre | - | ладнати | Il faut s'entendre avec ses collègues. | Треба ладнати з колегами. | an
+refuser | - | відмовлятися, відхиляти | Je dois refuser cette offre. | Я мушу відхилити цю пропозицію. | s_z
+croiser | - | випадково зустріти | J'aime croiser mes voisins. | Я люблю випадково зустрічати сусідів. | oi
+réussir à | - | вдаватися (щось зробити) | J'espère réussir à dormir. | Сподіваюся, вдасться заснути. | ss
+
+## used_to | Раніше і тепер | B1 | 3
+autrefois | - | колись, раніше | Autrefois, il y avait un cinéma ici. | Колись тут був кінотеатр. | au
+ne plus | - | більше не | J'ai décidé de ne plus fumer. | Я вирішив більше не курити. | u
+de nos jours | - | у наш час | De nos jours, tout va vite. | У наш час усе швидко. | ou
+l'enfance | f | дитинство | J'ai eu une enfance heureuse. | У мене було щасливе дитинство. | an
+jusqu'à présent | - | досі, дотепер | Jusqu'à présent, ça marche. | Досі це працює. | an
+grandir | - | рости, виростати | J'ai vu mes enfants grandir. | Я бачив, як ростуть мої діти. | an
+à l'époque | - | тоді, у той час | À l'époque, je vivais à Lyon. | Тоді я жив у Ліоні. | qu
+
+## flavour | Смак і продукти | B1 | 3
+cru | +crue | сирий | Je ne mange pas de poisson cru. | Я не їм сирої риби. | u
+surgelé | +surgelée | заморожений | Les légumes surgelés sont pratiques. | Заморожені овочі — це зручно. | j
+moelleux | +moelleuse | м'який, пухкий | Ce gâteau est moelleux. | Цей торт пухкий. | eu
+gras | +grasse | жирний | Ce fromage est trop gras. | Цей сир надто жирний. | final
+croustillant | +croustillante | хрусткий | J'aime le pain croustillant. | Я люблю хрусткий хліб. | ill
+tendre | - | ніжний, м'який | La viande est très tendre. | М'ясо дуже ніжне. | an
+les légumes | m | овочі | Mange tes légumes ! | Їж овочі! | u
+
+## series | Кіно і серіали | B1 | 3
+la série | - | серіал | Cette série est géniale. | Цей серіал чудовий. | e_acute
+l'épisode | m | серія | Encore un épisode et je dors. | Ще одна серія, і я сплю. | s_z
+l'acteur | m | актор | Cet acteur est très connu. | Цей актор дуже відомий. | oeu
+l'intrigue | f | сюжет, інтрига | L'intrigue est compliquée. | Сюжет складний. | in
+la scène | - | сцена | La dernière scène est triste. | Остання сцена сумна. | e_grave
+le sous-titre | - | субтитр | Je mets les sous-titres en français. | Я вмикаю французькі субтитри. | ou
+le réalisateur | - | режисер | Le réalisateur est français. | Режисер — француз. | oeu
+
+## city4 | Життя в місті | B1 | 3
+bondé | +bondée | переповнений | Le métro est bondé. | Метро переповнене. | on
+les embouteillages | m | затори | Je déteste les embouteillages. | Я ненавиджу затори. | ill
+le trottoir | - | тротуар | Marche sur le trottoir. | Іди тротуаром. | oi
+le passage piéton | - | пішохідний перехід | Traversez au passage piéton. | Переходьте на пішохідному переході. | on
+l'arrondissement | m | округ (міста) | Il habite dans le cinquième arrondissement. | Він живе в п'ятому окрузі. | an
+la banlieue | - | передмістя | On vit en banlieue. | Ми живемо в передмісті. | an
+l'habitant | m | мешканець | Chaque habitant peut voter. | Кожен мешканець може голосувати. | an
+
+## it_web2 | IT: сайти | B1 | 3
+le nom de domaine | - | доменне ім'я | J'ai acheté un nom de domaine. | Я купив доменне ім'я. | e_grave
+l'hébergement | m | хостинг; житло | L'hébergement du site coûte cher. | Хостинг сайту коштує дорого. | an
+la page d'accueil | - | головна сторінка | La page d'accueil est jolie. | Головна сторінка гарна. | j
+le cookie | - | файл cookie | Vous acceptez les cookies ? | Ви приймаєте файли cookie? | -
+la mise en page | - | макет, верстка | La mise en page a changé. | Макет сторінки змінився. | an
+le menu déroulant | - | меню, що розгортається | Ouvre le menu déroulant. | Відкрий меню, що розгортається. | an
+le visiteur | - | відвідувач | Chaque visiteur voit la bannière. | Кожен відвідувач бачить банер. | s_z
+
+## it_debug | IT: шукаємо помилку | B1 | 3
+déboguer | - | налагоджувати | Je dois déboguer ce code. | Мені треба налагодити цей код. | e_acute
+le point d'arrêt | - | точка зупинки | Mets un point d'arrêt ici. | Постав тут точку зупинки. | oin
+l'exception | f | виняток | Le code lance une exception. | Код викидає виняток. | c_s
+reproduire | - | відтворювати | Je ne peux pas reproduire le bug. | Я не можу відтворити помилку. | ui
+le bug | - | баг, помилка | Ce bug est bizarre. | Цей баг дивний. | -
+le délai d'attente | - | тайм-аут | Le délai d'attente est dépassé. | Час очікування вичерпано. | an
+le rapport d'erreur | - | звіт про помилку | Envoie le rapport d'erreur. | Надішли звіт про помилку. | oeu
+
+## ai_check | ШІ: перевіряємо відповіді | B1 | 3
+la vérification | - | перевірка | Une vérification est nécessaire. | Перевірка необхідна. | tion
+le fait | - | факт | C'est un fait, pas une opinion. | Це факт, а не думка. | e_grave
+dépassé | +dépassée | застарілий | Cette information est dépassée. | Ця інформація застаріла. | ss
+citer | - | цитувати, посилатися | Il faut citer la source. | Треба вказати джерело. | c_s
+la fiabilité | - | надійність | La fiabilité du modèle s'améliore. | Надійність моделі зростає. | e_acute
+concret | +concrète | конкретний | Donne un exemple concret. | Дай конкретний приклад. | on
+inexact | +inexacte | неточний | La réponse est inexacte. | Відповідь неточна. | -
+
+## docs_guide | Документація: посібники | B1 | 3
+le tutoriel | - | навчальний посібник | Ce tutoriel est très clair. | Цей посібник дуже зрозумілий. | final_pron
+le manuel | - | підручник, інструкція | Lis le manuel avant. | Спершу прочитай інструкцію. | final_pron
+le journal des modifications | - | журнал змін | Regarde le journal des modifications. | Подивися журнал змін. | tion
+la section | - | розділ | Cette section est courte. | Цей розділ короткий. | tion
+la table des matières | - | зміст | La table des matières est au début. | Зміст на початку. | e_grave
+le glossaire | - | глосарій | Cherche le mot dans le glossaire. | Пошукай слово в глосарії. | ss
+le terme | - | термін | Je ne connais pas ce terme. | Я не знаю цього терміна. | e_grave
