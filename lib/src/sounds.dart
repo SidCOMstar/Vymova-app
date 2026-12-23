@@ -56,10 +56,10 @@ class SoundContrast {
 String minPairAsset(String word) =>
     'assets/audio/m_${isEnglish ? word.toLowerCase() : fileKey(word)}.ogg';
 
-/// Звуки тренажера поточного видання (у Vymova FR тренажера ще нема).
+/// Звуки тренажера поточного видання (у Vymova FR і ES тренажера ще нема).
 List<SoundContrast> get soundContrasts => isDe
     ? deSoundContrasts
-    : isFr
+    : isFr || isEs
     ? const []
     : _enSoundContrasts;
 
@@ -348,7 +348,7 @@ Set<String> get minPairWords => {
 /// Транскрипція слів тренажера поточного видання (без косих рисок).
 Map<String, String> get minPairIpa => isDe
     ? deMinPairIpa
-    : isFr
+    : isFr || isEs
     ? const {}
     : _enMinPairIpa;
 

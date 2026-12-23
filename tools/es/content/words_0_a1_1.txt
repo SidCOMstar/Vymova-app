@@ -1,0 +1,255 @@
+# Слова Vymova ES (іспанська, як в Іспанії): рівень 0 і A1 частина 1.
+# Група:  ## id | Назва | рівень | частина
+# Слово:  іспанською | форма | українською | речення | переклад речення | підказка (або -)
+# Форма:  m або f — рід, якщо артикль його не показує (el agua — f);
+#         «+roja» — жіночий рід прикметника; «id=слово» — інший id (ім'я звуку);
+#         кілька позначок через «;»; «-» — нічого.
+# Id групи збігається з англійською групою на ту саму тему: та сама картинка й нагорода.
+
+## animals | Тварини | 0 | 1
+el gato | - | кіт | Mi gato conduce un autobús rojo. | Мій кіт водить червоний автобус. | g
+el perro | - | собака | El perro lee un libro. | Собака читає книжку. | rr
+el pez | - | риба | Un pez no sabe bailar. | Риба не вміє танцювати. | z
+el pájaro | - | птах | El pájaro canta en el parque. | Птах співає в парку. | j
+el caballo | - | кінь | El caballo duerme en mi cama. | Кінь спить у моєму ліжку. | ll
+el ratón | - | миша | El ratón bebe té. | Миша п'є чай. | r_ini
+
+## food | Їжа | 0 | 1
+el pan | - | хліб | Compro pan y leche. | Я купую хліб і молоко. | -
+la leche | - | молоко | El gato bebe leche fría. | Кіт п'є холодне молоко. | ch
+el agua | f | вода | Un vaso de agua, por favor. | Склянку води, будь ласка. | el_agua
+la manzana | - | яблуко | La manzana es roja. | Яблуко червоне. | z
+el queso | - | сир | Al ratón le gusta el queso. | Миша любить сир. | qu
+el huevo | - | яйце | Como un huevo por la mañana. | Вранці я їм яйце. | h
+
+## colours | Кольори | 0 | 1
+rojo | +roja | червоний | Mi coche es rojo. | Моя машина червона. | r_ini
+azul | - | синій | El cielo es azul. | Небо синє. | z
+verde | - | зелений | El parque es verde. | Парк зелений. | v
+amarillo | +amarilla | жовтий | El plátano es amarillo. | Банан жовтий. | ll
+negro | +negra | чорний | Mi gato es negro. | Мій кіт чорний. | r
+blanco | +blanca | білий | El pan es blanco. | Хліб білий. | vowels
+
+## home | Дім | 0 | 1
+la casa | - | будинок, дім | Nuestra casa es pequeña. | Наш будинок маленький. | s
+la puerta | - | двері | Cierra la puerta, por favor. | Зачини двері, будь ласка. | ue
+la ventana | - | вікно | La ventana está abierta. | Вікно відчинене. | v
+la cama | - | ліжко | El perro duerme en la cama. | Собака спить у ліжку. | c_k
+la mesa | - | стіл | El libro está en la mesa. | Книжка на столі. | s
+la silla | - | стілець | La silla es nueva. | Стілець новий. | ll
+
+## family | Сім'я | 0 | 1
+la madre | - | мати | Mi madre baila en la cocina. | Моя мама танцює на кухні. | d
+el padre | - | батько | Mi padre hace la sopa. | Мій тато варить суп. | d
+el hermano | - | брат | Mi hermano juega al fútbol. | Мій брат грає у футбол. | h
+la hermana | - | сестра | Mi hermana vive en Madrid. | Моя сестра живе в Мадриді. | h
+el niño | - | дитина, хлопчик | El niño come una manzana. | Дитина їсть яблуко. | enye
+la abuela | - | бабуся | Mi abuela tiene una moto. | Моя бабуся має мотоцикл. | ue
+el abuelo | - | дідусь | Mi abuelo lee el periódico. | Мій дідусь читає газету. | ue
+
+## actions | Дії | 0 | 1
+ir | - | іти, їхати | Quiero ir al parque. | Я хочу піти в парк. | r
+comer | - | їсти | Queremos comer a las dos. | Ми хочемо їсти о другій. | inf
+beber | - | пити | Me gusta beber té. | Я люблю пити чай. | b
+dormir | - | спати | El gato quiere dormir todo el día. | Кіт хоче спати цілий день. | inf
+leer | - | читати | Me gusta leer por la noche. | Я люблю читати ввечері. | ee
+jugar | - | грати | Los niños quieren jugar en el parque. | Діти хочуть гратися в парку. | j
+
+## city | Місто | 0 | 1
+la calle | - | вулиця | La calle es larga. | Вулиця довга. | ll
+el autobús | - | автобус | El autobús llega a las ocho. | Автобус приходить о восьмій. | acc
+el coche | - | машина | El coche es rápido. | Машина швидка. | ch
+la estación | - | вокзал, станція | ¿Dónde está la estación? | Де вокзал? | cion
+la tienda | - | крамниця | La tienda está cerrada. | Крамниця зачинена. | ie
+el parque | - | парк | Vamos al parque. | Ми йдемо в парк. | qu
+
+## describe | Опис | 0 | 1
+grande | - | великий | Mi casa es grande. | Мій дім великий. | r
+pequeño | +pequeña | маленький | El gato es pequeño. | Кіт маленький. | enye
+bueno | +buena | добрий, хороший | Este queso es muy bueno. | Цей сир дуже хороший. | bueno
+malo | +mala | поганий | El café es malo. | Кава погана. | malo
+viejo | +vieja | старий | Mi abuelo es viejo, pero rápido. | Мій дідусь старий, але швидкий. | j
+nuevo | +nueva | новий | Tengo un móvil nuevo. | У мене новий телефон. | v
+bonito | +bonita | гарний | Madrid es muy bonito. | Мадрид дуже гарний. | vowels
+
+## numbers | Числа | A1 | 1
+cero | - | нуль | Hoy hace cero grados. | Сьогодні нуль градусів. | c_th
+uno | +una | один | Yo tengo uno y tú tienes dos. | У мене один, а в тебе два. | uno
+dos | - | два | Dos cafés, por favor. | Дві кави, будь ласка. | -
+tres | - | три | Tengo tres gatos. | У мене три коти. | r
+cuatro | - | чотири | La mesa tiene cuatro patas. | У стола чотири ніжки. | cua
+cinco | - | п'ять | El autobús llega en cinco minutos. | Автобус приїде за п'ять хвилин. | c_th
+seis | - | шість | Aquí hay seis sillas. | Тут шість стільців. | -
+siete | - | сім | Una semana tiene siete días. | У тижні сім днів. | ie
+ocho | - | вісім | La película empieza a las ocho. | Фільм починається о восьмій. | ch
+nueve | - | дев'ять | Mi hijo tiene nueve años. | Моєму синові дев'ять років. | v
+diez | - | десять | Trabajo diez horas. | Я працюю десять годин. | z
+once | - | одинадцять | Tenemos once gatos y un perro. | У нас одинадцять котів і один собака. | c_th
+doce | - | дванадцять | El año tiene doce meses. | У році дванадцять місяців. | c_th
+trece | - | тринадцять | Mi hija tiene trece años. | Моїй доньці тринадцять років. | c_th
+catorce | - | чотирнадцять | El curso dura catorce días. | Курс триває чотирнадцять днів. | c_th
+quince | - | п'ятнадцять | El tren sale en quince minutos. | Потяг відходить за п'ятнадцять хвилин. | qu
+dieciséis | - | шістнадцять | Mi hermano tiene dieciséis años. | Моєму братові шістнадцять років. | dieci
+diecisiete | - | сімнадцять | La página diecisiete, por favor. | Сімнадцята сторінка, будь ласка. | dieci
+dieciocho | - | вісімнадцять | Con dieciocho años puedes conducir. | У вісімнадцять років можна водити. | dieci
+diecinueve | - | дев'ятнадцять | Hay diecinueve alumnos en clase. | У класі дев'ятнадцять учнів. | dieci
+veinte | - | двадцять | Cuesta veinte euros. | Це коштує двадцять євро. | veinti
+treinta | - | тридцять | Tengo treinta años. | Мені тридцять років. | ytres
+cuarenta | - | сорок | Trabajo cuarenta horas a la semana. | Я працюю сорок годин на тиждень. | cua
+cincuenta | - | п'ятдесят | El billete cuesta cincuenta euros. | Квиток коштує п'ятдесят євро. | c_th
+sesenta | - | шістдесят | Una hora tiene sesenta minutos. | В одній годині шістдесят хвилин. | sesenta
+setenta | - | сімдесят | Mi abuela tiene setenta años. | Моїй бабусі сімдесят років. | sesenta
+ochenta | - | вісімдесят | Mi abuelo tiene ochenta años. | Моєму дідусеві вісімдесят років. | ch
+noventa | - | дев'яносто | Este hotel tiene noventa habitaciones. | У цьому готелі дев'яносто номерів. | v
+cien | - | сто | Aquí hay cien personas. | Тут сто людей. | cien
+doscientos | +doscientas | двісті | Este móvil cuesta doscientos euros. | Цей телефон коштує двісті євро. | cientos
+mil | - | тисяча | Esta ciudad tiene mil años. | Цьому місту тисяча років. | mil
+el millón | - | мільйон | La ciudad tiene un millón de habitantes. | У місті мільйон мешканців. | ll
+
+## ordinals | Порядкові числа | A1 | 1
+primero | +primera | перший | Primero, un café. | Спершу кава. | primero
+segundo | +segunda | другий | Tome la segunda calle a la izquierda. | Поверніть на другу вулицю ліворуч. | g
+tercero | +tercera | третій | El tercero es mi favorito. | Третій — мій улюблений. | primero
+último | +última | останній | Es el último autobús. | Це останній автобус. | acc
+próximo | +próxima | наступний | ¿A qué hora sale el próximo tren? | О котрій відходить наступний потяг? | x
+la planta | - | поверх; рослина | Mi piso está en la primera planta. | Моя квартира на другому поверсі. | planta
+la vez | - | раз | Es mi primera vez en Madrid. | Я вперше в Мадриді. | z
+
+## time | Час | A1 | 1
+el día | - | день | Trabajo cuatro días. | Я працюю чотири дні. | dia
+la semana | - | тиждень | La semana es larga. | Тиждень довгий. | s
+el año | - | рік | ¡Feliz año nuevo! | З Новим роком! | enye
+la hora | - | година | La película dura una hora. | Фільм триває одну годину. | h
+hoy | - | сьогодні | Hoy es lunes. | Сьогодні понеділок. | h
+mañana | - | завтра | Mañana no trabajo. | Завтра я не працюю. | enye
+ayer | - | учора | Ayer hizo mucho frío. | Учора було дуже холодно. | y
+
+## body | Тіло | A1 | 1
+la cabeza | - | голова | Me duele la cabeza. | У мене болить голова. | z
+la mano | - | рука, кисть | Dame la mano. | Дай мені руку. | mano
+el ojo | - | око | Tiene los ojos verdes. | У нього зелені очі. | j
+la boca | - | рот | Abra la boca, por favor. | Відкрийте рот, будь ласка. | b
+la pierna | - | нога | Me duele la pierna. | У мене болить нога. | ie
+el pie | - | стопа | Tengo los pies fríos. | У мене холодні ноги. | ie
+la oreja | - | вухо | El conejo tiene orejas grandes. | У кролика великі вуха. | j
+
+## clothes | Одяг | A1 | 1
+la chaqueta | - | куртка, піджак | Mi chaqueta es negra. | Моя куртка чорна. | qu
+la camisa | - | сорочка | La camisa es blanca. | Сорочка біла. | s
+el pantalón | - | штани | Este pantalón es muy largo. | Ці штани дуже довгі. | acc
+el zapato | - | черевик | ¿Dónde están mis zapatos? | Де мої черевики? | z
+el vestido | - | сукня | Tu vestido es muy bonito. | Твоя сукня дуже гарна. | v
+el gorro | - | шапка | El perro lleva un gorro. | Собака носить шапку. | rr
+la falda | - | спідниця | La falda es corta. | Спідниця коротка. | vowels
+
+## weather | Погода | A1 | 1
+el tiempo | - | погода; час | ¿Qué tiempo hace hoy? | Яка сьогодні погода? | hace
+el sol | - | сонце | Hoy hace sol. | Сьогодні сонячно. | hace
+la lluvia | - | дощ | No me gusta la lluvia. | Я не люблю дощ. | ll
+la nieve | - | сніг | La nieve es blanca. | Сніг білий. | ie
+el viento | - | вітер | Hace mucho viento. | Дуже вітряно. | v
+el calor | - | спека, тепло | En verano hace calor. | Улітку спекотно. | hace
+el frío | - | холод | Hoy hace frío. | Сьогодні холодно. | io
+
+## cafe | Кафе | A1 | 1
+el café | - | кава; кафе | Un café con leche, por favor. | Каву з молоком, будь ласка. | acc
+el té | - | чай | Quiero un té con limón. | Я хочу чай із лимоном. | te
+el menú | - | меню | El menú, por favor. | Меню, будь ласка. | acc
+la cuenta | - | рахунок | La cuenta, por favor. | Рахунок, будь ласка. | ue
+el cruasán | - | круасан | Quiero dos cruasanes. | Я хочу два круасани. | acc
+la tarta | - | торт | Esta tarta está muy buena. | Цей торт дуже смачний. | r
+el azúcar | - | цукор | Un café sin azúcar. | Каву без цукру. | z
+el euro | - | євро | Son diez euros. | З вас десять євро. | euro
+el céntimo | - | цент | Cuesta cincuenta céntimos. | Це коштує п'ятдесят центів. | c_th
+
+## polite | Ввічливість | A1 | 1
+hola | - | привіт | ¡Hola! ¿Qué tal? | Привіт! Як справи? | h
+por favor | - | будь ласка (прохання) | Dos billetes, por favor. | Два квитки, будь ласка. | v
+gracias | - | дякую | Gracias por su ayuda. | Дякую за вашу допомогу. | c_th
+perdón | - | вибачте | Perdón, ¿dónde está el metro? | Вибачте, де метро? | acc
+buenos días | - | доброго ранку, добрий день | Buenos días, soy Olena. | Доброго ранку, я Олена. | dias
+adiós | - | до побачення | ¡Adiós, hasta mañana! | До побачення, до завтра! | acc
+sí | - | так | Sí, claro. | Так, звісно. | si
+no | - | ні; не | No, no tengo hambre. | Ні, я не голодний. | no
+
+## questions | Питання | A1 | 1
+quién | - | хто | ¿Quién es? | Хто це? | acc_q
+qué | - | що; який | ¿Qué es esto? | Що це? | acc_q
+dónde | - | де | ¿Dónde vives? | Де ти живеш? | acc_q
+cuándo | - | коли | ¿Cuándo sale el tren? | Коли відходить потяг? | acc_q
+por qué | - | чому | ¿Por qué te ríes? | Чому ти смієшся? | porque
+cómo | - | як | ¿Cómo está usted? | Як ваші справи? | acc_q
+cuánto | +cuánta | скільки | ¿Cuánto cuesta? | Скільки це коштує? | acc_q
+
+## verbs | Дієслова | A1 | 1
+tener | - | мати | Quiero tener un perro. | Я хочу мати собаку. | inf
+ser | - | бути (хто, який) | Quiero ser médico. | Я хочу бути лікарем. | ser
+hacer | - | робити | ¿Qué quieres hacer hoy? | Що ти хочеш робити сьогодні? | h
+venir | - | приходити | ¿Puedes venir mañana? | Ти можеш прийти завтра? | v
+hablar | - | говорити | Quiero hablar español. | Я хочу говорити іспанською. | h
+vivir | - | жити | Me gusta vivir en España. | Мені подобається жити в Іспанії. | v
+trabajar | - | працювати | Tengo que trabajar mañana. | Завтра мені треба працювати. | j
+
+## verbs2 | Дієслова 2 | A1 | 1
+estar | - | бути (де, у якому стані) | Quiero estar en casa. | Я хочу бути вдома. | ser
+comprar | - | купувати | Quiero comprar pan. | Я хочу купити хліба. | inf
+ver | - | бачити; дивитися | Quiero ver el mar. | Я хочу побачити море. | v
+escuchar | - | слухати | Me gusta escuchar música. | Я люблю слухати музику. | ch
+escribir | - | писати | ¿Puedes escribir tu nombre? | Можеш написати своє ім'я? | b
+entender | - | розуміти | No puedo entender esta palabra. | Я не можу зрозуміти це слово. | inf
+aprender | - | вчити | Quiero aprender español. | Я хочу вивчити іспанську. | r
+conducir | - | водити (машину) | Mi gato sabe conducir. | Мій кіт уміє водити. | c_th
+
+## jobs | Професії | A1 | 1
+el médico | - | лікар | El médico es muy amable. | Лікар дуже приємний. | acc
+la profesora | - | вчителька | Mi profesora habla despacio. | Моя вчителька говорить повільно. | s
+el cocinero | - | кухар | El cocinero hace una sopa. | Кухар готує суп. | c_th
+el vendedor | - | продавець | El vendedor habla ucraniano. | Продавець говорить українською. | stress_l
+el conductor | - | водій | El conductor espera en la calle. | Водій чекає на вулиці. | stress_l
+el trabajo | - | робота | Busco trabajo. | Я шукаю роботу. | j
+la profesión | - | професія | ¿Cuál es su profesión? | Яка у вас професія? | acc
+
+## computer | Комп'ютер | A1 | 1
+el ordenador | - | комп'ютер | Mi ordenador es lento. | Мій комп'ютер повільний. | ordenador
+el móvil | - | мобільний телефон | ¿Dónde está mi móvil? | Де мій мобільний? | v
+la tecla | - | клавіша | Pulse una tecla. | Натисніть клавішу. | -
+la pantalla | - | екран | La pantalla está negra. | Екран чорний. | ll
+la contraseña | - | пароль | He olvidado mi contraseña. | Я забув свій пароль. | enye
+el correo | - | пошта, електронний лист | Te mando un correo. | Я надсилаю тобі листа. | rr
+internet | - | інтернет | Aquí no tengo internet. | Тут у мене немає інтернету. | internet
+
+## travel | Подорожі | A1 | 1
+el tren | - | потяг | El tren llega tarde. | Потяг запізнюється. | r
+el avión | - | літак | El avión sale a las doce. | Літак відлітає о дванадцятій. | v
+el billete | - | квиток | Un billete para Sevilla. | Один квиток до Севільї. | ll
+la maleta | - | валіза | Mi maleta es negra. | Моя валіза чорна. | -
+el pasaporte | - | паспорт | Aquí está mi pasaporte. | Ось мій паспорт. | -
+el hotel | - | готель | El hotel está cerca de la estación. | Готель біля вокзалу. | h
+el viaje | - | подорож | ¡Buen viaje! | Щасливої дороги! | j
+
+## describe2 | Опис 2 | A1 | 1
+rápido | +rápida | швидкий | Este tren es rápido. | Цей потяг швидкий. | r_ini
+lento | +lenta | повільний | El caracol es lento. | Равлик повільний. | vowels
+caro | +cara | дорогий | Este restaurante es caro. | Цей ресторан дорогий. | caro
+barato | +barata | дешевий | Este mercado es barato. | Цей ринок дешевий. | r
+ligero | +ligera | легкий | Mi bolso es ligero. | Моя сумка легка. | ge
+pesado | +pesada | важкий | Este libro es pesado. | Ця книжка важка. | d
+cansado | +cansada | втомлений | Mi padre está cansado. | Мій тато втомлений. | d
+
+## places | Місця | A1 | 1
+la farmacia | - | аптека | La farmacia está abierta. | Аптека відчинена. | c_th
+el banco | - | банк; лавка | El banco cierra a las dos. | Банк зачиняється о другій. | b
+la escuela | - | школа | Mi hija va a la escuela. | Моя донька ходить до школи. | ue
+el hospital | - | лікарня | El hospital está lejos de aquí. | Лікарня далеко звідси. | h
+el supermercado | - | супермаркет | Voy al supermercado. | Я йду в супермаркет. | d
+la oficina de correos | - | пошта (відділення) | La oficina de correos está en esta calle. | Пошта на цій вулиці. | rr
+el ayuntamiento | - | мерія | Tengo una cita en el ayuntamiento. | У мене запис у мерії. | y
+
+## things | Речі | A1 | 1
+la llave | - | ключ | No encuentro mi llave. | Я не знаходжу свій ключ. | ll
+el bolso | - | сумка | Mi bolso está debajo de la mesa. | Моя сумка під столом. | b
+el dinero | - | гроші | No tengo dinero. | У мене немає грошей. | r
+las gafas | - | окуляри | ¿Dónde están mis gafas? | Де мої окуляри? | g
+el libro | - | книжка | Este libro es interesante. | Ця книжка цікава. | b
+el bolígrafo | - | ручка | ¿Tienes un bolígrafo? | Маєш ручку? | acc
+la botella | - | пляшка | Una botella de agua, por favor. | Пляшку води, будь ласка. | ll

@@ -1,0 +1,136 @@
+# A1 частина 3. Формат як у words_0_a1_1.txt.
+
+## colours2 | Кольори 2 | A1 | 3
+marrón | - | коричневий | El oso es marrón. | Ведмідь коричневий. | rr
+gris | - | сірий | El cielo está gris. | Небо сіре. | r
+rosa | - | рожевий | La abuela lleva un sombrero rosa. | Бабуся носить рожевий капелюх. | rosa
+morado | +morada | фіолетовий | La berenjena es morada. | Баклажан фіолетовий. | d
+naranja | id=color_naranja | оранжевий | Mi bolso es naranja. | Моя сумка оранжева. | rosa
+claro | +clara | світлий; ясний | La cocina es muy clara. | Кухня дуже світла. | r
+oscuro | +oscura | темний | La calle está oscura. | На вулиці темно. | r
+
+## food3 | Продукти | A1 | 3
+la pasta | - | макарони, паста | Hoy comemos pasta. | Сьогодні ми їмо макарони. | -
+la salchicha | - | сосиска, ковбаска | El perro busca una salchicha. | Собака шукає сосиску. | ch
+la sal | - | сіль | ¿Me pasas la sal? | Передаси мені сіль? | -
+la pimienta | - | перець (спеція) | Sin pimienta, por favor. | Без перцю, будь ласка. | ie
+la harina | - | борошно | Necesito harina y dos huevos. | Мені потрібні борошно і два яйця. | h
+el aceite | - | олія | El aceite de España es famoso. | Олія з Іспанії відома. | c_th
+el zumo | - | сік | Un zumo de naranja, por favor. | Апельсиновий сік, будь ласка. | z
+
+## transport2 | Транспорт 2 | A1 | 3
+la bicicleta | - | велосипед | Voy al trabajo en bicicleta. | Я їжджу на роботу велосипедом. | c_th
+el taxi | - | таксі | Necesito un taxi. | Мені потрібне таксі. | x
+el tranvía | - | трамвай | El tranvía para aquí. | Трамвай зупиняється тут. | io
+el metro | - | метро | El metro es rápido. | Метро швидке. | r
+la parada | - | зупинка | ¿Dónde está la parada? | Де зупинка? | d
+el barco | - | корабель, човен | El barco es muy grande. | Корабель дуже великий. | b
+la tarjeta | - | картка | Compro una tarjeta de transporte. | Я купую проїзну картку. | j
+
+## home3 | Дім 3 | A1 | 3
+el armario | - | шафа | El gato vive en el armario. | Кіт живе в шафі. | r
+el sofá | - | диван | El sofá es cómodo. | Диван зручний. | acc
+la lámpara | - | лампа | La lámpara no funciona. | Лампа не працює. | acc
+la estantería | - | полиця, стелаж | Los libros están en la estantería. | Книжки на полиці. | io
+la alfombra | - | килим | La alfombra es roja. | Килим червоний. | b
+el espejo | - | дзеркало | El loro se mira en el espejo. | Папуга дивиться в дзеркало. | j
+la nevera | - | холодильник | La leche está en la nevera. | Молоко в холодильнику. | v
+
+## city3 | Місто 3 | A1 | 3
+la plaza | - | площа | Quedamos en la plaza. | Зустрічаємося на площі. | z
+el puente | - | міст | El puente es muy viejo. | Міст дуже старий. | ue
+la iglesia | - | церква | La iglesia está en la plaza. | Церква на площі. | g
+el mercado | - | ринок | Compro fruta en el mercado. | Я купую фрукти на ринку. | d
+el semáforo | - | світлофор | El semáforo está en rojo. | На світлофорі червоне. | acc
+la esquina | - | ріг, кут | El banco está en la esquina. | Банк на розі. | qu
+la ciudad | - | місто | Me gusta esta ciudad. | Мені подобається це місто. | d_fin
+
+## outside | Природа навколо | A1 | 3
+el árbol | - | дерево | El pájaro está en el árbol. | Птах на дереві. | acc
+la flor | - | квітка | Esta flor es amarilla. | Ця квітка жовта. | r
+el bosque | - | ліс | Un lobo vive en el bosque. | У лісі живе вовк. | qu
+el lago | - | озеро | El lago es muy bonito. | Озеро дуже гарне. | g
+el mar | - | море | El mar está tranquilo. | Море спокійне. | r
+la montaña | - | гора | Hay nieve en la montaña. | У горах сніг. | enye
+el río | - | річка | El río es largo. | Річка довга. | r_ini
+
+## clothes3 | Одяг 3 | A1 | 3
+el abrigo | - | пальто | Mi abrigo es gris. | Моє пальто сіре. | b
+el jersey | - | светр | Este jersey es muy suave. | Цей светр дуже м'який. | jersey
+el calcetín | - | шкарпетка | Me falta un calcetín. | Мені бракує шкарпетки. | c_th
+el guante | - | рукавичка | En invierno llevo guantes. | Узимку я ношу рукавички. | gua
+la bufanda | - | шарф | La jirafa necesita una bufanda larga. | Жирафі потрібен довгий шарф. | b
+la bota | - | чобіт | Mis botas están en el armario. | Мої чоботи в шафі. | b
+la camiseta | - | футболка | Quiero esta camiseta azul. | Я хочу цю синю футболку. | s
+
+## hobbies | Хобі | A1 | 3
+la música | - | музика | La música está muy alta. | Музика дуже гучна. | acc
+la película | - | фільм | Esta película es buena. | Цей фільм хороший. | acc
+la foto | - | фото | ¿Me haces una foto? | Сфотографуєш мене? | foto
+el fútbol | - | футбол | Mi abuela ve el fútbol. | Моя бабуся дивиться футбол. | acc
+la canción | - | пісня | Me gusta esta canción. | Мені подобається ця пісня. | cion
+el juego | - | гра | Es un juego para niños. | Це гра для дітей. | j
+el tiempo libre | - | вільний час | En mi tiempo libre leo mucho. | У вільний час я багато читаю. | b
+
+## verbs5 | Дії 6 | A1 | 3
+correr | - | бігати | Me gusta correr en el parque. | Я люблю бігати в парку. | rr
+nadar | - | плавати | Mi perro sabe nadar. | Мій собака вміє плавати. | d
+bailar | - | танцювати | ¿Quieres bailar conmigo? | Хочеш потанцювати зі мною? | b
+cantar | - | співати | Me gusta cantar en la ducha. | Я люблю співати в душі. | -
+dibujar | - | малювати | El niño quiere dibujar un oso. | Дитина хоче намалювати ведмедя. | j
+reír | - | сміятися | Me haces reír. | Ти мене смішиш. | r_ini
+viajar | - | подорожувати | Quiero viajar por España. | Я хочу подорожувати Іспанією. | j
+
+## routine | Мій день | A1 | 3
+levantarse | - | вставати | Hay que levantarse temprano. | Треба вставати рано. | refl
+ducharse | - | приймати душ | Mi hijo no quiere ducharse. | Мій син не хоче приймати душ. | refl
+despertarse | - | прокидатися | No es fácil despertarse a las cinco. | Нелегко прокидатися о п'ятій. | refl
+vestirse | - | одягатися | La niña sabe vestirse sola. | Дівчинка вміє одягатися сама. | refl
+hacer la compra | - | робити покупки | Tengo que hacer la compra. | Мені треба зробити покупки. | h
+limpiar | - | чистити, прибирати | Hoy toca limpiar la casa. | Сьогодні треба прибирати вдома. | -
+ver la tele | - | дивитися телевізор | Al gato le gusta ver la tele. | Кіт любить дивитися телевізор. | v
+
+## likes | Що я люблю | A1 | 3
+gustar | - | подобатися | Me gusta el café. | Мені подобається кава. | gustar
+encantar | - | дуже подобатися | Me encanta esta ciudad. | Мені дуже подобається це місто. | gustar
+odiar | - | ненавидіти | No hay que odiar los lunes. | Не треба ненавидіти понеділки. | d
+preferir | - | надавати перевагу | Puedes preferir té o café. | Ти можеш вибрати чай або каву. | r
+favorito | +favorita | улюблений | Es mi color favorito. | Це мій улюблений колір. | v
+delicioso | +deliciosa | смачний | La tarta está deliciosa. | Торт смачний. | c_th
+genial | - | чудовий, супер | ¡Es una idea genial! | Це чудова ідея! | ge
+
+## calendar | Календар | A1 | 3
+enero | - | січень | En enero hace frío. | У січні холодно. | meses
+febrero | - | лютий | Febrero es un mes corto. | Лютий — короткий місяць. | b
+marzo | - | березень | Mi cumpleaños es en marzo. | Мій день народження в березні. | z
+abril | - | квітень | En abril llueve mucho. | У квітні часто дощить. | b
+mayo | - | травень | En mayo viajo a Granada. | У травні я їду до Гранади. | y
+la cita | - | зустріч, запис | Tengo una cita a las diez. | У мене зустріч о десятій. | c_th
+la fecha | - | дата | ¿Qué fecha es hoy? | Яке сьогодні число? | ch
+
+## where | Де це? | A1 | 3
+aquí | - | тут | La parada está aquí. | Зупинка тут. | qu
+allí | - | там | El metro está allí. | Метро там. | ll
+a la izquierda | - | ліворуч | El banco está a la izquierda. | Банк ліворуч. | z
+a la derecha | - | праворуч | El hotel está a la derecha. | Готель праворуч. | ch
+todo recto | - | прямо | Siga todo recto. | Ідіть прямо. | r_ini
+arriba | - | нагорі | El baño está arriba. | Ванна кімната нагорі. | rr
+abajo | - | внизу | La cocina está abajo. | Кухня внизу. | j
+
+## animals3 | Дикі тварини | A1 | 3
+el oso | - | ведмідь | El oso duerme en invierno. | Ведмідь спить узимку. | s
+el lobo | - | вовк | El lobo canta por la noche. | Вовк співає вночі. | b
+el zorro | - | лис, лисиця | El zorro lleva mis zapatos. | Лис узув мої черевики. | z
+el mono | - | мавпа | El mono habla por teléfono. | Мавпа говорить по телефону. | -
+el león | - | лев | El león tiene sueño. | Лев хоче спати. | ee
+el elefante | - | слон | El elefante no cabe en el taxi. | Слон не вміщається в таксі. | -
+la serpiente | - | змія | La serpiente no necesita zapatos. | Змії не потрібні черевики. | ie
+
+## describe5 | Опис 5 | A1 | 3
+joven | - | молодий | El profesor es muy joven. | Учитель дуже молодий. | j
+amable | - | добрий, люб'язний | Tu hermana es muy amable. | Твоя сестра дуже люб'язна. | b
+ruidoso | +ruidosa | гучний | El vecino es ruidoso. | Сусід гучний. | r_ini
+suave | - | м'який, ніжний | El gatito es muy suave. | Кошеня дуже м'яке. | sua
+enfermo | +enferma | хворий | Mi hijo está enfermo. | Мій син хворий. | r
+sano | +sana | здоровий | La fruta es sana. | Фрукти корисні. | s
+contento | +contenta | радий, задоволений | El perro está contento. | Собака радий. | ser

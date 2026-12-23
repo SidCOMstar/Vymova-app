@@ -50,6 +50,15 @@ def use_fr_colours():
     hexes=[((68,25),W),((26,48),BL),((110,48),RD),((26,100),BL),((110,100),RD),((68,123),W)]
     CMAP={'R':BR,'Y':BY,'B':BB}
     return BG
+# Видання ES (python3 tools/icon/draw_icon.py es): кольори прапора Іспанії.
+def use_es_colours():
+    global BG,HL,HD,RED,BR,BY,BB,hexes,CMAP
+    BG=(92,10,18); GOLD=(250,190,20); RD=(200,22,34)
+    BR=(255,120,110); BY=(255,246,224); BB=(206,36,42)
+    # згори червоний, посередині жовтий, знизу червоний — як смуги прапора
+    hexes=[((68,25),RD),((26,48),GOLD),((110,48),GOLD),((26,100),GOLD),((110,100),GOLD),((68,123),RD)]
+    CMAP={'R':BR,'Y':BY,'B':BB}
+    return BG
 if __name__=='__main__':
     import sys,os
     ed = sys.argv[1] if len(sys.argv)>1 else ''
@@ -57,10 +66,11 @@ if __name__=='__main__':
     if usa: use_usa_colours()
     if ed=='de': use_de_colours()
     if ed=='fr': use_fr_colours()
-    R=os.path.join(os.path.dirname(os.path.abspath(__file__)),'../../android/app/src/'+(ed if ed in ('usa','de','fr') else 'main')+'/res')
+    if ed=='es': use_es_colours()
+    R=os.path.join(os.path.dirname(os.path.abspath(__file__)),'../../android/app/src/'+(ed if ed in ('usa','de','fr','es') else 'main')+'/res')
     for d in ['mdpi','hdpi','xhdpi','xxhdpi','xxxhdpi']: os.makedirs(f'{R}/mipmap-{d}',exist_ok=True)
     for d,n in [('mdpi',48),('hdpi',72),('xhdpi',96),('xxhdpi',144),('xxxhdpi',192)]:
         art(n,0.94).convert('RGB').save(f'{R}/mipmap-{d}/ic_launcher.png')
     for d,n in [('mdpi',108),('hdpi',162),('xhdpi',216),('xxhdpi',324),('xxxhdpi',432)]:
         art(n,0.62,bg=False).save(f'{R}/mipmap-{d}/ic_launcher_foreground.png')
-    art(512,0.94).convert('RGB').save(''+os.path.dirname(os.path.abspath(__file__))+(f'/play_512_{ed}.png' if ed in ('usa','de','fr') else '/play_512.png'))
+    art(512,0.94).convert('RGB').save(''+os.path.dirname(os.path.abspath(__file__))+(f'/play_512_{ed}.png' if ed in ('usa','de','fr','es') else '/play_512.png'))

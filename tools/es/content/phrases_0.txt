@@ -1,0 +1,40 @@
+# Речення й діалоги рівня 0. Формат:
+# ## id | Назва | Про що | part | S або D | група,група
+# - іспанською | українською      (твоя репліка / речення)
+# P іспанською | українською      (співрозмовник, лише в діалогах)
+
+## ss0_zoo | Смішні тварини | Тварини роблять дивні речі | 1 | S | animals,colours,actions
+- El gato es negro. | Кіт чорний.
+- Mi perro sabe cantar. | Мій собака вміє співати.
+- El ratón come queso. | Миша їсть сир.
+- El caballo duerme en la cama. | Кінь спить у ліжку.
+- El pez bebe leche. | Риба п'є молоко.
+- El pájaro blanco lee un libro. | Білий птах читає книжку.
+## ss0_home | Вдома | Сім'я, їжа і дім | 1 | S | home,family,food
+- Mi madre está en casa. | Моя мама вдома.
+- La puerta es roja. | Двері червоні.
+- Mi hermano come una manzana. | Мій брат їсть яблуко.
+- Mi padre bebe agua. | Мій тато п'є воду.
+- El niño duerme. | Дитина спить.
+- El queso está en la silla. | Сир на стільці.
+## ss0_city | У місті | Вулиця, парк і вокзал | 1 | S | city,describe
+- El autobús es nuevo. | Автобус новий.
+- El parque es bonito. | Парк гарний.
+- La estación es grande. | Вокзал великий.
+- El coche es viejo. | Машина стара.
+- La tienda es pequeña. | Крамниця маленька.
+- La calle es larga. | Вулиця довга.
+## sd0_meet | Знайомство | Ти знайомишся з Пабло | 1 | D | animals,describe,family
+P ¡Hola! Soy Pablo. | Привіт! Я Пабло.
+- ¡Hola, Pablo! Yo soy Anna. | Привіт, Пабло! А я Анна.
+P ¿Tienes un gato? | У тебе є кіт?
+- No, tengo un perro. | Ні, у мене собака.
+P ¿Es grande tu perro? | Твій собака великий?
+- No, es pequeño y viejo. | Ні, він маленький і старий.
+## sd0_food | Сніданок | Що на сніданок? | 1 | D | food,home,actions
+P Buenos días. ¿Qué quieres comer? | Доброго ранку. Що хочеш їсти?
+- Pan y queso, por favor. | Хліб і сир, будь ласка.
+P ¿Quieres un huevo? | Хочеш яйце?
+- Sí, gracias. Y un vaso de leche. | Так, дякую. І склянку молока.
+P La leche está en la mesa. | Молоко на столі.
+- No, el gato bebe la leche. | Ні, кіт п'є молоко.

@@ -16,7 +16,8 @@ import 'edition.dart';
 
 /// Нагорода-можливість за повністю вивчену групу.
 /// У Vymova USA «британські» стають «американськими», у Vymova DE
-/// «англійською» — «німецькою», у Vymova FR — «французькою».
+/// «англійською» — «німецькою», у Vymova FR — «французькою»,
+/// у Vymova ES — «іспанською».
 final Map<String, (String, String)> rewards = isUsa || !isEnglish
     ? {
         for (final e in _rewardsUk.entries)
@@ -981,7 +982,7 @@ const _rewardsUk = {
   ),
 };
 
-const appVersion = '0.56.0';
+const appVersion = '0.57.0';
 
 List<Word> get allWords => [for (final g in groups) ...g.words];
 
@@ -1039,7 +1040,7 @@ class ProfileScreen extends StatelessWidget {
             leading: Icon(Icons.construction_outlined),
             title: Text('Скоро'),
             subtitle: Text(
-              isFr
+              isFr || isEs
                   ? 'Рівні A2, B1 і B2, тренажер звуків і тексти для читання.'
                   : isDe
                   ? 'Тест рівня, вибір професії-нагороди, нові рівні A1–B2.'
@@ -1289,6 +1290,12 @@ class _SettingsScreenState extends State<SettingsScreen> {
                         'розпізнавач — французька мова, як у Франції. '
                         'Слова, що звучать однаково (mère і mer), '
                         'вважаються правильними.'
+                  : isEs
+                  ? 'Після запису показує, що почув розпізнавач (офлайн). '
+                        'Це підказка: зараховуєш слово ти. Еталони й '
+                        'розпізнавач — іспанська мова, як в Іспанії. '
+                        'Розпізнавач не завжди відрізняє z від s, тому '
+                        'звук z порівнюй з еталоном на слух.'
                   : isUsa
                   ? 'Після запису показує, що почув розпізнавач (офлайн). '
                         'Це підказка: зараховуєш слово ти. Еталони й '
@@ -1712,6 +1719,16 @@ class RulesScreen extends StatelessWidget {
                   'підписано під словом. Для прикметників показано жіночий '
                   'рід, якщо він пишеться інакше.',
             ),
+          if (isEs)
+            section(
+              Icons.palette_outlined,
+              'Рід іменника',
+              'Іспанський іменник вчи разом з артиклем. Колір слова підказує '
+                  'рід: синій — чоловічий (el, un), червоний — жіночий '
+                  '(la, una). Слова el agua, el hambre, el aula жіночого '
+                  'роду, хоч і мають el. Для прикметників показано жіночий '
+                  'рід, якщо він пишеться інакше.',
+            ),
           if (isDe)
             section(
               Icons.palette_outlined,
@@ -1782,6 +1799,9 @@ const _credits = isDe
     : isFr
     ? 'Еталонні голоси: Supertonic (OpenRAIL), '
           'розпізнавання мовлення: Kroko ASR (CC-BY-SA).'
+    : isEs
+    ? 'Еталонні голоси: Supertonic (OpenRAIL), '
+          'розпізнавання мовлення: NVIDIA NeMo (CC-BY-4.0).'
     : isUsa
     ? 'Еталонні голоси: Kokoro (американська вимова).'
     : 'Еталонні голоси: Kokoro (британська вимова).';

@@ -26,6 +26,17 @@ void main() {
     });
     return;
   }
+  if (isEs) {
+    test('іспанська: слово з артиклем і без, значки необов\'язкові', () {
+      final bird = _find('el pájaro');
+      expect(wordMatches(bird, 'pájaro'), isTrue);
+      expect(wordMatches(bird, 'pajaro'), isTrue);
+      expect(wordMatches(bird, 'птах'), isTrue);
+      expect(wordMatches(bird, 'xyzq'), isFalse);
+      expect(wordMatches(_find('el niño'), 'nino'), isTrue);
+    });
+    return;
+  }
   final dog = _find('dog');
   test('english and ukrainian', () {
     expect(wordMatches(dog, 'Dog'), isTrue);

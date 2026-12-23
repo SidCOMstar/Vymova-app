@@ -64,7 +64,7 @@ android {
     // Видання з одного коду (Ігор, 2026-12-18):
     //   uk  — Vymova, британська вимова, ua.vymova.uk (як і раніше);
     //   usa — Vymova USA, американська вимова, ua.vymova.usa.
-    // Збірка: flutter build apk --flavor uk   або   --flavor usa   або   --flavor de   або   --flavor fr
+    // Збірка: flutter build apk --flavor uk   або   --flavor usa   або   --flavor de   або   --flavor fr   або   --flavor es
     flavorDimensions += "edition"
     productFlavors {
         create("uk") {
@@ -90,6 +90,12 @@ android {
             applicationId = "ua.vymova.fr"
             manifestPlaceholders["appLabel"] =
                 if (isPlayBuild) "@string/app_name" else "Vymova FR тест"
+        }
+        create("es") {
+            dimension = "edition"
+            applicationId = "ua.vymova.es"
+            manifestPlaceholders["appLabel"] =
+                if (isPlayBuild) "@string/app_name" else "Vymova ES тест"
         }
     }
 

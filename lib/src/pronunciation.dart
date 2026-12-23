@@ -17,6 +17,8 @@ import 'pron_score.dart';
 /// підказки (hotwords) вона не підтримує, тож там лише перший прохід.
 /// У Vymova FR — французька Kroko (~68 МБ) в assets/asr_fr: потокова
 /// модель (OnlineRecognizer), теж без підказок.
+/// У Vymova ES — іспанська NeMo FastConformer (~136 МБ) в assets/asr_es,
+/// працює так само, як німецька.
 ///
 /// Два проходи: спершу розпізнавач слухає без підказки (так, як почув би
 /// носій мови), а якщо не почув слово, то ще раз із підказкою очікуваного
@@ -24,6 +26,9 @@ import 'pron_score.dart';
 ///
 /// Усе працює на телефоні, без інтернету. Запис нікуди не передається.
 class PronunciationChecker {
+  /// Моделі NVIDIA NeMo: інший тип, без підказок.
+  static const _isNemo = isDe || isEs;
+
   static const _suffix = isFr ? '.onnx' : '.int8.onnx';
   static const _files = [
     'encoder$_suffix',
@@ -36,6 +41,8 @@ class PronunciationChecker {
       ? 'assets/asr_de'
       : isFr
       ? 'assets/asr_fr'
+      : isEs
+      ? 'assets/asr_es'
       : 'assets/asr';
 
   so.OfflineRecognizer? _recognizer;
@@ -77,7 +84,7 @@ class PronunciationChecker {
             joiner: paths['joiner$_suffix']!,
           ),
           tokens: paths['tokens.txt']!,
-          modelType: isDe ? 'nemo_transducer' : '',
+          modelType: _isNemo ? 'nemo_transducer' : '',
           numThreads: 2,
           debug: false,
         ),
@@ -156,7 +163,7 @@ class PronunciationChecker {
     final recognizer = _recognizer!;
     final address = recognizer.ptr.address;
     final config = recognizer.config;
-    final hotword = isDe ? null : toHotword(target, _tokens);
+    final hotword = _isNemo ? null : toHotword(target, _tokens);
     try {
       // Розпізнавання займає частку секунди, але робимо його не в
       // головному потоці, щоб інтерфейс не підвисав.
@@ -193,14 +200,14 @@ class PronunciationChecker {
     String target,
     String other,
   ) async {
-    // У Vymova FR тренажера звуків ще нема.
-    if (isFr || !await warmUp()) return null;
+    // У Vymova FR і ES тренажера звуків ще нема.
+    if (isFr || isEs || !await warmUp()) return null;
     final recognizer = _recognizer!;
     final address = recognizer.ptr.address;
     final config = recognizer.config;
-    // Німецька модель (NeMo) підказок не підтримує: лише звичайне розпізнавання.
-    final ht = isDe ? null : toHotword(target, _tokens);
-    final ho = isDe ? null : toHotword(other, _tokens);
+    // Моделі NeMo підказок не підтримують: лише звичайне розпізнавання.
+    final ht = _isNemo ? null : toHotword(target, _tokens);
+    final ho = _isNemo ? null : toHotword(other, _tokens);
     final hotwords = ht == null || ho == null ? null : '$ht/$ho';
     try {
       final (plain, hinted, info) = await Isolate.run(() {
