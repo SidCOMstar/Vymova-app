@@ -1,0 +1,145 @@
+# B1 частина 9. Формат як у words_0_a1_1.txt.
+
+## time_mgmt | Керування часом | B1 | 9
+priorita | la priorità | le priorità | пріоритет | Dormire è la mia priorità. | Сон — мій пріоритет. | accento
+mancanza_di_tempo | la mancanza di tempo | - | брак часу | È colpa della mancanza di tempo. | Це через брак часу. | z
+calendario | il calendario | i calendari | календар | Il calendario è pieno. | Календар заповнений. | -
+pianificare | pianificare | - | планувати | Dobbiamo pianificare la settimana. | Нам треба спланувати тиждень. | r
+distrazione | la distrazione | le distrazioni | відволікання | Il telefono è una distrazione. | Телефон відволікає. | z
+efficiente | efficiente | - | ефективний | È un metodo efficiente. | Це ефективний спосіб. | doppie
+agenda | l'agenda | le agende | щоденник, порядок денний | L'agenda è nella borsa. | Щоденник у сумці. | gi
+
+## online_study | Онлайн-навчання | B1 | 9
+a_distanza | a distanza | - | дистанційно | Studio a distanza. | Я вчуся дистанційно. | z
+corso_online | il corso online | i corsi online | онлайн-курс | Il corso online è gratis. | Онлайн-курс безкоштовний. | -
+webinar | il webinar | i webinar | вебінар | Il webinar comincia alle cinque. | Вебінар починається о п'ятій. | stress3
+piattaforma | la piattaforma | le piattaforme | платформа | La piattaforma non funziona. | Платформа не працює. | doppie
+consegna_dei_compiti | la consegna dei compiti | - | здача завдань | La consegna dei compiti è venerdì. | Здача завдань у п'ятницю. | gn
+autonomo | autonomo | - | самостійний | È uno studente autonomo. | Він самостійний студент. | stress3
+dispensa | la dispensa | le dispense | конспект; комора | Hai letto la dispensa? | Ти прочитав конспект? | -
+
+## travel_booking | Бронювання подорожі | B1 | 9
+disdire | disdire | - | скасувати (бронювання) | Vorrei disdire la prenotazione. | Я хотів би скасувати бронювання. | -
+disponibilita | la disponibilità | - | наявність (місць) | Controllo la disponibilità. | Я перевірю наявність місць. | accento
+in_anticipo | in anticipo | - | заздалегідь | Conviene prenotare in anticipo. | Краще бронювати заздалегідь. | ci
+penale | la penale | le penali | штраф (за договором) | C'è una penale di venti euro. | Є штраф двадцять євро. | -
+alta_stagione | l'alta stagione | - | високий сезон | In alta stagione costa di più. | У високий сезон дорожче. | cia
+documenti_di_viaggio | i documenti di viaggio | - | документи на подорож | Prepara i documenti di viaggio. | Підготуй документи на подорож. | cia
+compreso | compreso | - | включений | La colazione è compresa. | Сніданок включено. | s_z
+
+## sales | Продажі | B1 | 9
+scontato | scontato | - | зі знижкою | Tutto è scontato del trenta per cento. | На все знижка тридцять відсотків. | -
+cassiere | il cassiere | i cassieri | касир | Il cassiere sorride sempre. | Касир завжди усміхається. | doppie
+vetrina | la vetrina | le vetrine | вітрина | Il gatto dorme in vetrina. | Кіт спить у вітрині. | r
+vendita | la vendita | le vendite | продаж | La casa è in vendita. | Будинок продається. | stress3
+servizio_clienti | il servizio clienti | - | служба підтримки клієнтів | Il servizio clienti non risponde. | Служба підтримки не відповідає. | z
+fatturato | il fatturato | i fatturati | обіг, виручка | Il fatturato è cresciuto. | Виручка зросла. | doppie
+prodotto | il prodotto | i prodotti | товар, продукт | Il prodotto è di qualità. | Товар якісний. | doppie
+
+## hotel2 | Готель 2 | B1 | 9
+pensione_completa | la pensione completa | - | повний пансіон | Prendiamo la pensione completa. | Ми беремо повний пансіон. | -
+servizio_in_camera | il servizio in camera | - | обслуговування в номері | Ho chiamato il servizio in camera. | Я викликав обслуговування в номер. | z
+chiave_magnetica | la chiave magnetica | le chiavi magnetiche | ключ-картка | La chiave magnetica non funziona. | Ключ-картка не працює. | gn
+minibar | il minibar | i minibar | мінібар | Il minibar è caro. | Мінібар дорогий. | r
+lasciare_la_camera | lasciare la camera | - | звільнити номер | Dobbiamo lasciare la camera alle dieci. | Ми маємо звільнити номер о десятій. | sc
+portiere_d_albergo | il portiere d'albergo | i portieri d'albergo | портьє | Il portiere d'albergo parla ucraino. | Портьє говорить українською. | r
+vista_sul_mare | la vista sul mare | - | вид на море | Vorrei una camera con vista sul mare. | Я хотів би номер із видом на море. | -
+
+## car_rent | Оренда авто | B1 | 9
+autonoleggio | l'autonoleggio | gli autonoleggi | прокат авто | L'autonoleggio è in aeroporto. | Прокат авто в аеропорту. | cia
+noleggiare | noleggiare | - | брати напрокат | Vorrei noleggiare una macchina. | Я хотів би взяти авто напрокат. | cia
+fare_il_pieno | fare il pieno | - | заправити повний бак | Devo fare il pieno. | Мені треба заправити повний бак. | r
+chilometro | il chilometro | i chilometri | кілометр | Ancora un chilometro! | Ще один кілометр! | stress3
+cambio_automatico | il cambio automatico | - | автоматична коробка | Preferisco il cambio automatico. | Я віддаю перевагу автоматичній коробці. | -
+cambio_manuale | il cambio manuale | - | механічна коробка | In Italia è comune il cambio manuale. | В Італії поширена механічна коробка. | -
+navigatore | il navigatore | i navigatori | навігатор | Il navigatore ci ha portati in un campo. | Навігатор завів нас у поле. | r
+
+## phrasal9 | Корисні дієслова 9 | B1 | 9
+annotare | annotare | - | занотовувати | Devo annotare tutto. | Мені треба все занотувати. | doppie
+chiudere_a_chiave | chiudere a chiave | - | замикати | Ricordati di chiudere a chiave. | Не забудь замкнути. | ch
+lavare_i_piatti | lavare i piatti | - | мити посуд | Chi deve lavare i piatti? | Хто має мити посуд? | doppie
+sollevare | sollevare | - | піднімати | Non riesco a sollevare la valigia. | Я не можу підняти валізу. | doppie
+conservare | conservare | - | зберігати | Conservare in frigorifero. | Зберігати в холодильнику. | -
+richiedere | richiedere | - | вимагати, просити | Può richiedere un documento. | Може вимагати документ. | stress3
+stendere_i_panni | stendere i panni | - | розвішувати білизну | Aiutami a stendere i panni. | Допоможи мені розвісити білизну. | doppie
+
+## intensifiers | Підсилювальні слова | B1 | 9
+del_tutto | del tutto | - | цілком | Non sono del tutto sicuro. | Я не цілком упевнений. | doppie
+davvero | davvero | - | справді | È davvero buono! | Це справді смачно! | doppie
+estremamente | estremamente | - | надзвичайно | È estremamente difficile. | Це надзвичайно важко. | r
+particolarmente | particolarmente | - | особливо | Oggi è particolarmente bello. | Сьогодні особливо гарно. | -
+incredibilmente | incredibilmente | - | неймовірно | È incredibilmente lento. | Це неймовірно повільно. | r
+cosi | così | - | так, такий | Sei così gentile! | Ти такий люб'язний! | accento
+perfino | perfino | - | навіть | Perfino il gatto ride. | Навіть кіт сміється. | r
+
+## first_day | Перший робочий день | B1 | 9
+giornata_lavorativa | la giornata lavorativa | le giornate lavorative | робочий день | La giornata lavorativa è di otto ore. | Робочий день — вісім годин. | cia
+formazione | la formazione | - | навчання, підготовка | La formazione dura una settimana. | Навчання триває тиждень. | z
+postazione | la postazione | le postazioni | робоче місце | Ecco la tua postazione. | Ось твоє робоче місце. | z
+benvenuto | il benvenuto | - | привітання, вітання | Un caldo benvenuto a tutti! | Щиро вітаємо всіх! | -
+dipendente | il dipendente | i dipendenti | працівник | L'azienda ha venti dipendenti. | У компанії двадцять працівників. | -
+referente | il referente | i referenti | контактна особа | Il tuo referente è Luca. | Твоя контактна особа — Лука. | r
+badge | il badge | i badge | перепустка | Ho dimenticato il badge. | Я забув перепустку. | gi
+
+## bills | Рахунки | B1 | 9
+bolletta_della_luce | la bolletta della luce | le bollette della luce | рахунок за світло | La bolletta della luce è alta. | Рахунок за світло великий. | doppie
+addebito | l'addebito | gli addebiti | списання (з рахунку) | L'addebito è automatico. | Списання автоматичне. | stress3
+sollecito | il sollecito | i solleciti | нагадування про борг | Ho ricevuto un sollecito. | Я отримав нагадування про борг. | stress3
+fattura | la fattura | le fatture | рахунок-фактура | Mi serve la fattura. | Мені потрібен рахунок-фактура. | doppie
+importo | l'importo | gli importi | сума | L'importo è sbagliato. | Сума неправильна. | art_l
+scadenza_di_pagamento | la scadenza di pagamento | le scadenze di pagamento | термін оплати | La scadenza di pagamento è domani. | Термін оплати — завтра. | z
+tasse | le tasse | - | податки | Le tasse sono alte. | Податки високі. | doppie
+
+## market | Ринок | B1 | 9
+bancarella | la bancarella | le bancarelle | ринковий прилавок | La bancarella vende formaggi. | На прилавку продають сири. | doppie
+locale | locale | - | місцевий | Compriamo prodotti locali. | Ми купуємо місцеві продукти. | -
+commerciante | il commerciante | i commercianti | торговець | Il commerciante grida i prezzi. | Торговець вигукує ціни. | cia
+contrattare | contrattare | - | торгуватися | Mia madre ama contrattare. | Моя мама любить торгуватися. | doppie
+cassa_di_legno | la cassa di legno | le casse di legno | дерев'яний ящик | Una cassa di legno piena di arance. | Дерев'яний ящик, повний апельсинів. | gn
+mazzo | il mazzo | i mazzi | пучок, букет | Un mazzo di prezzemolo. | Пучок петрушки. | z
+maturo | maturo | - | стиглий | Questa pesca è matura. | Цей персик стиглий. | -
+
+## phone_plan | Мобільний тариф | B1 | 9
+tariffa | la tariffa | le tariffe | тариф | La tariffa è conveniente. | Тариф вигідний. | doppie
+giga | i giga | - | гігабайти (трафік) | Ho finito i giga. | У мене закінчився трафік. | gi
+illimitato | illimitato | - | безлімітний | Ho chiamate illimitate. | У мене безлімітні дзвінки. | doppie
+ricarica | la ricarica | le ricariche | поповнення рахунку | Faccio una ricarica da dieci euro. | Я поповнюю рахунок на десять євро. | stress3
+sim | la SIM | le SIM | SIM-картка | La SIM è bloccata. | SIM-картка заблокована. | -
+gestore | il gestore | i gestori | оператор (зв'язку) | Vorrei cambiare gestore. | Я хотів би змінити оператора. | gi
+conveniente | conveniente | - | вигідний | È un'offerta conveniente. | Це вигідна пропозиція. | -
+
+## it_browser | IT: браузер | B1 | 9
+segnalibro | il segnalibro | i segnalibri | закладка | Salva la pagina nei segnalibri. | Збережи сторінку в закладках. | gn
+scheda_aperta | la scheda aperta | le schede aperte | відкрита вкладка | Ho cento schede aperte. | У мене сто відкритих вкладок. | ch
+barra_degli_indirizzi | la barra degli indirizzi | - | адресний рядок | Scrivi nella barra degli indirizzi. | Пиши в адресному рядку. | gli
+motore_di_ricerca | il motore di ricerca | i motori di ricerca | пошукова система | Quale motore di ricerca usi? | Якою пошуковою системою користуєшся? | ci
+navigazione_in_incognito | la navigazione in incognito | - | режим інкогніто | Apri la navigazione in incognito. | Відкрий режим інкогніто. | gn
+pubblicita | la pubblicità | le pubblicità | реклама | C'è troppa pubblicità. | Забагато реклами. | accento
+navigare | navigare | - | переглядати сайти; плавати | Mi piace navigare in internet. | Я люблю сидіти в інтернеті. | -
+
+## it_sheets | IT: таблиці | B1 | 9
+cella | la cella | le celle | клітинка | La cella è vuota. | Клітинка порожня. | doppie
+formula | la formula | le formule | формула | C'è un errore nella formula. | У формулі помилка. | stress3
+grafico | il grafico | i grafici | діаграма, графік | Il grafico è molto chiaro. | Графік дуже зрозумілий. | stress3
+somma | la somma | le somme | сума | La somma è cento. | Сума — сто. | doppie
+foglio_di_calcolo | il foglio di calcolo | i fogli di calcolo | електронна таблиця | Apri il foglio di calcolo. | Відкрий електронну таблицю. | gli
+media | la media | le medie | середнє значення | La media è sette. | Середнє значення — сім. | -
+selezionare | selezionare | - | вибирати, виділяти | Devi selezionare la riga. | Треба виділити рядок. | z
+
+## ai_summary | ШІ: стислий виклад | B1 | 9
+idea_principale | l'idea principale | le idee principali | головна думка | Qual è l'idea principale? | Яка головна думка? | ci
+paragrafo | il paragrafo | i paragrafi | абзац | Leggi il primo paragrafo. | Прочитай перший абзац. | stress3
+essenziale | essenziale | - | суттєвий | Dimmi solo l'essenziale. | Скажи мені лише суттєве. | z
+in_dettaglio | in dettaglio | - | детально | Spiegalo in dettaglio. | Поясни це детально. | gli
+punto_chiave | il punto chiave | i punti chiave | ключовий пункт | Ecco i punti chiave. | Ось ключові пункти. | ch
+in_breve | in breve | - | стисло | In breve: abbiamo vinto! | Коротко: ми виграли! | r
+conclusione | la conclusione | le conclusioni | висновок | La conclusione è chiara. | Висновок зрозумілий. | s_z
+
+## docs_license | Документація: ліцензія | B1 | 9
+diritto_d_autore | il diritto d'autore | i diritti d'autore | авторське право | Il diritto d'autore protegge il testo. | Авторське право захищає текст. | doppie
+condizioni_d_uso | le condizioni d'uso | - | умови використання | Accetto le condizioni d'uso. | Я приймаю умови використання. | z
+consentito | consentito | - | дозволено | L'uso privato è consentito. | Приватне використання дозволено. | -
+vietato | vietato | - | заборонено | Vietato copiare! | Копіювати заборонено! | -
+commerciale | commerciale | - | комерційний | Non è per uso commerciale. | Не для комерційного використання. | cia
+codice_sorgente | il codice sorgente | - | вихідний код | Il codice sorgente è aperto. | Вихідний код відкритий. | ci
+citare_la_fonte | citare la fonte | - | вказувати джерело | Bisogna citare la fonte. | Треба вказувати джерело. | ci

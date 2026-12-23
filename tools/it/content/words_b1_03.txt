@@ -1,0 +1,145 @@
+# B1 частина 3. Формат як у words_0_a1_1.txt.
+
+## health3 | Лікування | B1 | 3
+cura | la cura | le cure | лікування, догляд | La cura dura due settimane. | Лікування триває два тижні. | -
+operazione | l'operazione | le operazioni | операція | L'operazione è andata bene. | Операція пройшла добре. | z
+ricovero | il ricovero | i ricoveri | госпіталізація | Il ricovero non è necessario. | Госпіталізація не потрібна. | stress3
+guarire | guarire | - | одужувати, загоюватися | Spero di guarire presto. | Сподіваюся скоро одужати. | gu
+sanguinare | sanguinare | - | кровоточити | Il dito continua a sanguinare. | Палець і далі кровоточить. | gu
+vaccino | il vaccino | i vaccini | щеплення, вакцина | Hai fatto il vaccino? | Ти зробив щеплення? | doppie
+ferita | la ferita | le ferite | рана | La ferita è pulita. | Рана чиста. | -
+
+## driving | За кермом | B1 | 3
+incidente | l'incidente | gli incidenti | аварія | C'è stato un incidente. | Сталася аварія. | ci
+frenare | frenare | - | гальмувати | Devi frenare prima della curva. | Треба гальмувати перед поворотом. | -
+cintura_di_sicurezza | la cintura di sicurezza | le cinture di sicurezza | ремінь безпеки | Allaccia la cintura di sicurezza! | Пристебни ремінь безпеки! | z
+parcheggiare | parcheggiare | - | паркувати | È impossibile parcheggiare qui. | Тут неможливо припаркуватися. | ch
+sorpassare | sorpassare | - | обганяти | È vietato sorpassare. | Обганяти заборонено. | doppie
+autostrada | l'autostrada | le autostrade | автомагістраль | L'autostrada è a pagamento. | Автомагістраль платна. | art_l
+velocita | la velocità | le velocità | швидкість | Riduci la velocità! | Зменш швидкість! | accento
+
+## weather3 | Прогноз і стихія | B1 | 3
+previsioni_del_tempo | le previsioni del tempo | - | прогноз погоди | Hai visto le previsioni del tempo? | Ти бачив прогноз погоди? | s_z
+tuono | il tuono | i tuoni | грім | Il cane ha paura del tuono. | Собака боїться грому. | -
+fulmine | il fulmine | i fulmini | блискавка | Un fulmine ha colpito l'albero. | Блискавка вдарила в дерево. | stress3
+alluvione | l'alluvione | le alluvioni | повінь | L'alluvione ha distrutto il ponte. | Повінь зруйнувала міст. | doppie
+siccita | la siccità | - | посуха | La siccità dura da mesi. | Посуха триває вже місяці. | accento
+afa | l'afa | - | задуха, спека | Con quest'afa non si respira. | У таку задуху нічим дихати. | art_l
+gelo | il gelo | - | мороз | Il gelo ha rovinato i fiori. | Мороз знищив квіти. | gi
+
+## shop_online | Покупки онлайн | B1 | 3
+consegna | la consegna | le consegne | доставка | La consegna è gratuita. | Доставка безкоштовна. | gn
+ordine | l'ordine | gli ordini | замовлення; порядок | Il mio ordine non è arrivato. | Моє замовлення не прийшло. | stress3
+esaurito | esaurito | - | розпроданий, вичерпаний | Il libro è esaurito. | Книжку розпродано. | s_z
+tracciare | tracciare | - | відстежувати | Puoi tracciare il pacco. | Ти можеш відстежити посилку. | cia
+buono_sconto | il buono sconto | i buoni sconto | купон на знижку | Ho un buono sconto. | У мене є купон на знижку. | -
+abbonamento | l'abbonamento | gli abbonamenti | підписка, абонемент | L'abbonamento costa troppo. | Підписка коштує задорого. | doppie
+catalogo | il catalogo | i cataloghi | каталог | Il catalogo è online. | Каталог онлайн. | stress3
+
+## character2 | Характер 2 | B1 | 3
+egoista | egoista | - | егоїстичний | Non essere egoista! | Не будь егоїстом! | -
+scortese | scortese | - | неввічливий | La risposta era scortese. | Відповідь була неввічлива. | s_z
+coraggioso | coraggioso | - | сміливий | Un topo coraggioso. | Смілива миша. | cia
+testardo | testardo | - | упертий | Mio padre è testardo come un asino. | Мій батько впертий, як віслюк. | r
+ambizioso | ambizioso | - | амбітний | È giovane e ambiziosa. | Вона молода й амбітна. | z
+disponibile_ad_aiutare | disponibile ad aiutare | - | готовий допомогти | È sempre disponibile ad aiutare. | Він завжди готовий допомогти. | r
+spiritoso | spiritoso | - | дотепний | Il professore è spiritoso. | Професор дотепний. | s_z
+
+## moving | Переїзд | B1 | 3
+trasloco | il trasloco | i traslochi | переїзд | Il trasloco è sabato. | Переїзд у суботу. | r
+imballare | imballare | - | пакувати | Dobbiamo imballare i bicchieri. | Треба запакувати склянки. | doppie
+scatolone | lo scatolone | gli scatoloni | картонна коробка | Il gatto vive in uno scatolone. | Кіт живе в коробці. | art_lo
+furgone | il furgone | i furgoni | фургон | Abbiamo affittato un furgone. | Ми орендували фургон. | -
+fragile | fragile | - | крихкий | Attenzione: fragile! | Обережно: крихке! | stress3
+cambio_di_residenza | il cambio di residenza | - | зміна місця реєстрації | Il cambio di residenza è obbligatorio. | Змінити реєстрацію обов'язково. | z
+trasportare | trasportare | - | перевозити | Come possiamo trasportare il divano? | Як нам перевезти диван? | r
+
+## jobhunt | Пошук роботи | B1 | 3
+curriculum | il curriculum | i curriculum | резюме | Ho mandato il curriculum. | Я надіслав резюме. | stress3
+annuncio | l'annuncio | gli annunci | оголошення | Ho visto un annuncio interessante. | Я бачив цікаве оголошення. | cia
+assumere | assumere | - | наймати | Vogliono assumere due cuochi. | Вони хочуть найняти двох кухарів. | stress3
+licenziarsi | licenziarsi | - | звільнятися | Ha deciso di licenziarsi. | Він вирішив звільнитися. | z
+contratto_di_lavoro | il contratto di lavoro | i contratti di lavoro | трудовий договір | Oggi firmo il contratto di lavoro. | Сьогодні я підписую трудовий договір. | doppie
+a_tempo_pieno | a tempo pieno | - | на повний день | Lavoro a tempo pieno. | Я працюю повний день. | -
+part_time | part-time | - | на неповний день | Cerco un lavoro part-time. | Я шукаю роботу на неповний день. | -
+
+## phrasal3 | Корисні дієслова 3 | B1 | 3
+badare | badare | - | доглядати, зважати | Chi può badare al cane? | Хто може доглянути собаку? | r
+rifiutare | rifiutare | - | відмовляти, відхиляти | Non posso rifiutare un gelato. | Я не можу відмовитися від морозива. | -
+togliersi | togliersi | - | знімати (одяг) | Puoi toglierti la giacca. | Можеш зняти куртку. | stress3
+partire | partire | - | вирушати, їхати | Dobbiamo partire all'alba. | Нам треба вирушити на світанку. | -
+andare_d_accordo | andare d'accordo | - | ладнати | Cani e gatti possono andare d'accordo. | Собаки й коти можуть ладнати. | doppie
+imbattersi | imbattersi | - | натрапляти | Mi sono imbattuto in un orso. | Я натрапив на ведмедя. | stress3
+succedere | succedere | - | траплятися | Può succedere a tutti. | Це може трапитися з кожним. | stress3
+
+## used_to | Раніше і тепер | B1 | 3
+in_passato | in passato | - | у минулому, раніше | In passato si scriveva a mano. | Раніше писали від руки. | doppie
+non_piu | non più | - | більше не | Fumi ancora? No, non più. | Ти ще куриш? Ні, більше ні. | -
+oggigiorno | oggigiorno | - | у наш час | Oggigiorno tutti hanno un telefono. | У наш час у всіх є телефон. | cia
+infanzia | l'infanzia | - | дитинство | Ho avuto un'infanzia felice. | У мене було щасливе дитинство. | z
+ancora | ancora | - | досі, ще | Vivo ancora qui. | Я досі тут живу. | -
+crescere | crescere | - | рости, виростати | I bambini vogliono crescere in fretta. | Діти хочуть швидше вирости. | stress3
+allora | allora | - | тоді; отже | Allora non c'era internet. | Тоді не було інтернету. | doppie
+
+## flavour | Смак і продукти | B1 | 3
+crudo | crudo | - | сирий | Il pesce è crudo. | Риба сира. | r
+surgelato | surgelato | - | заморожений | Compro verdure surgelate. | Я купую заморожені овочі. | gi
+delicato | delicato | - | ніжний, м'який | Il formaggio ha un gusto delicato. | Сир має ніжний смак. | -
+croccante | croccante | - | хрусткий | Il pane è caldo e croccante. | Хліб теплий і хрусткий. | doppie
+tenero | tenero | - | м'який, ніжний | La carne è molto tenera. | М'ясо дуже ніжне. | stress3
+verdura | la verdura | le verdure | овочі | Mangio verdura ogni giorno. | Я щодня їм овочі. | -
+insipido | insipido | - | прісний, несмачний | Senza sale è insipido. | Без солі це прісне. | stress3
+
+## series | Кіно і серіали | B1 | 3
+serie | la serie | le serie | серіал | Guardo una serie italiana. | Я дивлюся італійський серіал. | -
+puntata | la puntata | le puntate | серія, епізод | Solo un'altra puntata! | Ще лише одна серія! | -
+attore | l'attore | gli attori | актор | L'attore parla troppo veloce. | Актор говорить зашвидко. | doppie
+trama | la trama | le trame | сюжет | La trama è complicata. | Сюжет складний. | r
+scena | la scena | le scene | сцена (у фільмі) | L'ultima scena mi ha fatto piangere. | Остання сцена змусила мене плакати. | sc
+sottotitoli | i sottotitoli | - | субтитри | Guardo il film con i sottotitoli. | Я дивлюся фільм із субтитрами. | stress3
+regista | il regista | i registi | режисер | Il regista è di Roma. | Режисер із Рима. | gi
+
+## city4 | Життя в місті | B1 | 3
+affollato | affollato | - | переповнений (людьми) | L'autobus è affollato. | Автобус переповнений. | doppie
+ora_di_punta | l'ora di punta | le ore di punta | година пік | Evito l'ora di punta. | Я уникаю години пік. | art_l
+marciapiede | il marciapiede | i marciapiedi | тротуар | La moto è sul marciapiede. | Мотоцикл на тротуарі. | cia
+strisce_pedonali | le strisce pedonali | - | пішохідний перехід | Attraversa sulle strisce pedonali. | Переходь по пішохідному переходу. | sc
+quartiere | il quartiere | i quartieri | район (міста) | Il quartiere è pieno di bar. | У районі повно барів. | qu
+periferia | la periferia | le periferie | околиця, передмістя | Abito in periferia. | Я живу на околиці. | accento_i
+abitante | l'abitante | gli abitanti | мешканець | Il paese ha cento abitanti. | У селі сто мешканців. | art_l
+
+## it_web2 | IT: сайти | B1 | 3
+dominio | il dominio | i domini | домен | Ho comprato un dominio. | Я купив домен. | -
+hosting | l'hosting | - | хостинг | L'hosting costa cinque euro al mese. | Хостинг коштує п'ять євро на місяць. | h
+pagina_iniziale | la pagina iniziale | le pagine iniziali | головна сторінка | La pagina iniziale è troppo colorata. | Головна сторінка занадто барвиста. | z
+cookie | il cookie | i cookie | файл cookie | Accetta i cookie? | Приймаєте файли cookie? | -
+pulsante | il pulsante | i pulsanti | кнопка | Il pulsante non risponde. | Кнопка не реагує. | -
+grafica | la grafica | - | графіка, дизайн | La grafica è moderna. | Дизайн сучасний. | stress3
+collegamento_ipertestuale | il collegamento ipertestuale | i collegamenti ipertestuali | гіперпосилання | Il collegamento ipertestuale è blu. | Гіперпосилання синє. | doppie
+
+## it_debug | IT: шукаємо помилку | B1 | 3
+debug | il debug | - | налагодження | Il debug dura più della scrittura. | Налагодження триває довше, ніж написання. | -
+eccezione | l'eccezione | le eccezioni | виняток | C'è sempre un'eccezione. | Завжди є виняток. | z
+riprodurre | riprodurre | - | відтворити | Non riesco a riprodurre l'errore. | Я не можу відтворити помилку. | doppie
+risolvere | risolvere | - | розв'язати | Dobbiamo risolvere il problema. | Ми маємо розв'язати проблему. | stress3
+tempo_scaduto | il tempo scaduto | - | час вийшов (тайм-аут) | Errore: tempo scaduto. | Помилка: час вийшов. | -
+segnalazione | la segnalazione | le segnalazioni | повідомлення (про помилку) | Grazie per la segnalazione! | Дякуємо за повідомлення! | gn
+bug | il bug | i bug | баг, помилка | Non è un bug, è una funzione. | Це не баг, це функція. | -
+
+## ai_check | ШІ: перевіряємо відповіді | B1 | 3
+verificare | verificare | - | перевіряти | Bisogna sempre verificare i fatti. | Завжди треба перевіряти факти. | -
+dato_di_fatto | il dato di fatto | i dati di fatto | факт | È un dato di fatto. | Це факт. | doppie
+superato | superato | - | застарілий | Questa informazione è superata. | Ця інформація застаріла. | -
+citazione | la citazione | le citazioni | цитата, посилання | La citazione è falsa. | Цитата фальшива. | z
+affidabilita | l'affidabilità | - | надійність | L'affidabilità è tutto. | Надійність — це все. | accento
+concreto | concreto | - | конкретний | Fammi un esempio concreto. | Наведи конкретний приклад. | r
+impreciso | impreciso | - | неточний | Il testo è impreciso. | Текст неточний. | ci
+
+## docs_guide | Документація: посібники | B1 | 3
+tutorial | il tutorial | i tutorial | навчальний посібник | Il tutorial è molto utile. | Посібник дуже корисний. | r
+manuale | il manuale | i manuali | посібник, інструкція | Nessuno legge il manuale. | Ніхто не читає посібника. | -
+sezione | la sezione | le sezioni | розділ | Vai alla sezione tre. | Перейди до третього розділу. | z
+indice | l'indice | gli indici | зміст, покажчик | L'indice è all'inizio. | Зміст на початку. | stress3
+glossario | il glossario | i glossari | глосарій | Il glossario spiega i termini. | Глосарій пояснює терміни. | doppie
+termine | il termine | i termini | термін; кінець | Questo termine è nuovo per me. | Цей термін для мене новий. | stress3
+utile | utile | - | корисний | È un consiglio utile. | Це корисна порада. | stress3

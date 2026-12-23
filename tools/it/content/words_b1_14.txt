@@ -1,0 +1,145 @@
+# B1 частина 14. Формат як у words_0_a1_1.txt.
+
+## second_hand | Вживані речі | B1 | 14
+di_seconda_mano | di seconda mano | - | вживаний | È un cappotto di seconda mano. | Це вживане пальто. | -
+mercatino_delle_pulci | il mercatino delle pulci | i mercatini delle pulci | блошиний ринок | Adoro il mercatino delle pulci. | Обожнюю блошиний ринок. | doppie
+negozio_dell_usato | il negozio dell'usato | i negozi dell'usato | секонд-хенд | L'ho preso al negozio dell'usato. | Я взяв це в секонд-хенді. | z
+macchina_usata | la macchina usata | le macchine usate | вживане авто | Compro una macchina usata. | Я купую вживане авто. | ch
+inserzione | l'inserzione | le inserzioni | приватне оголошення | Ho letto l'inserzione. | Я прочитав оголошення. | z
+come_nuovo | come nuovo | - | як новий | Il divano è come nuovo. | Диван як новий. | -
+dare_via | dare via | - | віддавати | Vorrei dare via i miei vecchi libri. | Я хотів би віддати свої старі книжки. | -
+
+## podcasts | Подкасти | B1 | 14
+podcast | il podcast | i podcast | подкаст | Ascolto un podcast in macchina. | Я слухаю подкаст в авто. | -
+iscriversi | iscriversi | - | підписуватися, записуватися | Bisogna iscriversi al canale. | Треба підписатися на канал. | stress3
+ascoltatore | l'ascoltatore | gli ascoltatori | слухач | L'ascoltatore ha una domanda. | Слухач має запитання. | art_l
+audiolibro | l'audiolibro | gli audiolibri | аудіокнига | L'audiolibro dura nove ore. | Аудіокнига триває дев'ять годин. | art_l
+episodio | l'episodio | gli episodi | епізод | L'episodio di oggi è breve. | Сьогоднішній епізод короткий. | s_z
+conduttore | il conduttore | i conduttori | ведучий | Il conduttore ha una bella voce. | У ведучого гарний голос. | doppie
+stagione_nuova | la stagione nuova | le stagioni nuove | новий сезон | Quando esce la stagione nuova? | Коли вийде новий сезон? | cia
+
+## tennis | Теніс | B1 | 14
+racchetta | la racchetta | le racchette | ракетка | Ho rotto la racchetta. | Я зламав ракетку. | ch
+servizio_vincente | il servizio vincente | i servizi vincenti | подача навиліт | È stato un servizio vincente. | Це була подача навиліт. | z
+set | il set | i set | сет | Ha perso il primo set. | Він програв перший сет. | -
+campo_da_tennis | il campo da tennis | i campi da tennis | тенісний корт | Il campo da tennis è bagnato. | Тенісний корт мокрий. | doppie
+rovescio | il rovescio | i rovesci | удар зліва, бекхенд | Il suo rovescio è perfetto. | Його бекхенд ідеальний. | sc
+doppio | il doppio | - | парна гра | Giochiamo un doppio? | Зіграємо парну гру? | doppie
+pallina | la pallina | le palline | м'ячик | Il cane ha preso la pallina. | Собака забрав м'ячик. | doppie
+
+## retirement | Пенсія | B1 | 14
+pensionato | il pensionato | i pensionati | пенсіонер | Il pensionato guarda i cantieri. | Пенсіонер спостерігає за будовами. | -
+andare_in_pensione | andare in pensione | - | виходити на пенсію | Sogno di andare in pensione. | Я мрію вийти на пенсію. | -
+pensione_minima | la pensione minima | - | мінімальна пенсія | La pensione minima non basta. | Мінімальної пенсії не вистачає. | -
+casa_di_riposo | la casa di riposo | le case di riposo | будинок для літніх людей | Nella casa di riposo si balla ogni sera. | У будинку для літніх щовечора танцюють. | s_z
+eta_pensionabile | l'età pensionabile | - | пенсійний вік | L'età pensionabile aumenta. | Пенсійний вік зростає. | accento
+vecchiaia | la vecchiaia | - | старість | La vecchiaia può essere bella. | Старість може бути гарною. | ch
+tempo_libero | il tempo libero | - | вільний час | Finalmente ho tempo libero! | Нарешті я маю вільний час! | r
+
+## petrol_station | Заправка | B1 | 14
+pompa_di_benzina | la pompa di benzina | le pompe di benzina | паливна колонка | La pompa di benzina è fuori servizio. | Паливна колонка не працює. | z_dz
+fare_benzina | fare benzina | - | заправлятися | Dobbiamo fare benzina. | Нам треба заправитися. | z_dz
+gasolio | il gasolio | - | дизельне паливо | Il gasolio costa meno. | Дизель дешевший. | s_z
+serbatoio | il serbatoio | i serbatoi | паливний бак | Il serbatoio è vuoto. | Бак порожній. | r
+pressione_delle_gomme | la pressione delle gomme | - | тиск у шинах | Controlli la pressione delle gomme? | Перевірите тиск у шинах? | doppie
+autolavaggio | l'autolavaggio | gli autolavaggi | автомийка | Dopo l'autolavaggio piove sempre. | Після автомийки завжди йде дощ. | cia
+cambio_dell_olio | il cambio dell'olio | - | заміна мастила | È ora del cambio dell'olio. | Час міняти мастило. | doppie
+
+## furniture | Меблі | B1 | 14
+cassettone | il cassettone | i cassettoni | комод | Il cassettone è antico. | Комод старовинний. | doppie
+poltrona | la poltrona | le poltrone | крісло | Il gatto ha la sua poltrona. | Кіт має своє крісло. | -
+sedia_da_ufficio | la sedia da ufficio | le sedie da ufficio | офісний стілець | La sedia da ufficio è comoda. | Офісний стілець зручний. | cia
+tavolino | il tavolino | i tavolini | журнальний столик | Il caffè è sul tavolino. | Кава на столику. | -
+montare | montare | - | збирати (меблі) | Dobbiamo montare l'armadio. | Нам треба зібрати шафу. | r
+mensola | la mensola | le mensole | полиця | I libri sono sulla mensola. | Книжки на полиці. | stress3
+mobilificio | il mobilificio | i mobilifici | меблевий магазин | Il mobilificio è fuori città. | Меблевий магазин за містом. | cia
+
+## storytelling | Розповідь історій | B1 | 14
+racconto | il racconto | i racconti | оповідання | È un racconto divertente. | Це кумедне оповідання. | doppie
+fiaba | la fiaba | le fiabe | казка | Mi leggi una fiaba? | Почитаєш мені казку? | -
+narratore | il narratore | i narratori | оповідач | Il narratore è un cane. | Оповідач — собака. | doppie
+battuta | la battuta | le battute | жарт, репліка | Non ho capito la battuta. | Я не зрозумів жарту. | doppie
+fantasia | la fantasia | le fantasie | фантазія | Hai molta fantasia! | У тебе багата фантазія! | accento_i
+eroe | l'eroe | gli eroi | герой | L'eroe ha paura dei topi. | Герой боїться мишей. | art_l
+suspense | la suspense | - | напруга, інтрига | Il film è pieno di suspense. | Фільм сповнений напруги. | -
+
+## vet | Ветеринар | B1 | 14
+vaccinare | vaccinare | - | щеплювати | Devo vaccinare il cane. | Мені треба щепити собаку. | doppie
+collare | il collare | i collari | нашийник | Il collare è rosso. | Нашийник червоний. | doppie
+sterilizzare | sterilizzare | - | стерилізувати | Vogliono sterilizzare la gatta. | Вони хочуть стерилізувати кішку. | z_dz
+pulce | la pulce | le pulci | блоха | Il gatto ha le pulci. | У кота блохи. | ci
+clinica_veterinaria | la clinica veterinaria | le cliniche veterinarie | ветклініка | La clinica veterinaria è aperta di notte. | Ветклініка працює вночі. | r
+zecca | la zecca | le zecche | кліщ | Ha preso una zecca nel bosco. | Він підчепив кліща в лісі. | z
+razza | la razza | le razze | порода | Di che razza è? | Якої він породи? | z
+
+## olympics | Олімпійські ігри | B1 | 14
+olimpiadi | le Olimpiadi | - | Олімпійські ігри | Le Olimpiadi sono ogni quattro anni. | Олімпіада раз на чотири роки. | -
+medaglia_d_oro | la medaglia d'oro | le medaglie d'oro | золота медаль | Ha vinto la medaglia d'oro. | Вона виграла золоту медаль. | gli
+atleta | l'atleta | gli atleti | атлет | L'atleta si allena ogni giorno. | Атлет тренується щодня. | art_l
+record_mondiale | il record mondiale | i record mondiali | світовий рекорд | È un nuovo record mondiale! | Це новий світовий рекорд! | r
+podio | il podio | i podi | п'єдестал | È salita sul podio. | Вона піднялася на п'єдестал. | -
+premiazione | la premiazione | le premiazioni | нагородження | La premiazione è alle otto. | Нагородження о восьмій. | z
+fiaccola | la fiaccola | le fiaccole | смолоскип | La fiaccola arriva da Atene. | Смолоскип прибуває з Афін. | stress3
+
+## flatmates | Сусіди по квартирі | B1 | 14
+coinquilino | il coinquilino | i coinquilini | сусід по квартирі | Il mio coinquilino suona la tromba. | Мій сусід по квартирі грає на трубі. | qu
+stanza_singola | la stanza singola | le stanze singole | окрема кімната | Cerco una stanza singola. | Я шукаю окрему кімнату. | z
+turno_delle_pulizie | il turno delle pulizie | i turni delle pulizie | черга прибирати | È il tuo turno delle pulizie. | Твоя черга прибирати. | z
+disordine | il disordine | - | безлад | Che disordine in cucina! | Який безлад на кухні! | stress3
+in_comune | in comune | - | спільний | La cucina è in comune. | Кухня спільна. | -
+a_turno | a turno | - | по черзі | Cuciniamo a turno. | Ми готуємо по черзі. | -
+subaffitto | il subaffitto | i subaffitti | суборенда | Il subaffitto è vietato. | Суборенда заборонена. | doppie
+
+## yoga | Йога | B1 | 14
+yoga | lo yoga | - | йога | Lo yoga mi rilassa. | Йога мене розслабляє. | art_lo
+tappetino | il tappetino | i tappetini | килимок | Il gatto dorme sul tappetino. | Кіт спить на килимку. | doppie
+respiro | il respiro | i respiri | дихання, подих | Fai un respiro profondo. | Зроби глибокий вдих. | -
+meditazione | la meditazione | le meditazioni | медитація | La meditazione dura dieci minuti. | Медитація триває десять хвилин. | z
+distendersi | distendersi | - | лягати, розслаблятися | È ora di distendersi. | Час лягти й розслабитися. | stress3
+posizione | la posizione | le posizioni | позиція, поза | Mantieni la posizione! | Тримай позу! | z
+equilibrio | l'equilibrio | - | рівновага | Ho perso l'equilibrio. | Я втратив рівновагу. | qu
+
+## circus | Цирк | B1 | 14
+circo | il circo | i circhi | цирк | Il circo è arrivato in città. | Цирк приїхав у місто. | ci
+pagliaccio | il pagliaccio | i pagliacci | клоун | Il pagliaccio è triste. | Клоун сумний. | gli
+acrobata | l'acrobata | gli acrobati | акробат | L'acrobata vola! | Акробат літає! | stress3
+mago | il mago | i maghi | фокусник, чарівник | Il mago ha perso il coniglio. | Фокусник загубив кролика. | -
+giocoliere | il giocoliere | i giocolieri | жонглер | Il giocoliere lancia tre palline. | Жонглер підкидає три м'ячики. | cia
+tendone | il tendone | i tendoni | цирковий намет, шатро | Il tendone è rosso e bianco. | Шатро червоно-біле. | -
+trapezio | il trapezio | i trapezi | трапеція | Salta dal trapezio! | Він стрибає з трапеції! | z
+
+## it_maps | IT: карти | B1 | 14
+navigazione | la navigazione | le navigazioni | навігація | La navigazione non funziona in montagna. | У горах навігація не працює. | z
+tratto | il tratto | i tratti | відрізок (шляху) | Il primo tratto è facile. | Перший відрізок легкий. | doppie
+posizione_attuale | la posizione attuale | - | поточне місцезнаходження | Mandami la tua posizione attuale. | Надішли мені своє місцезнаходження. | z
+bussola2 | la bussola | le bussole | компас | La bussola indica il nord. | Компас показує на північ. | stress3
+vista_satellitare | la vista satellitare | - | супутниковий вигляд | Con la vista satellitare vedo casa mia. | На супутниковому вигляді я бачу свій дім. | doppie
+indicazioni_stradali | le indicazioni stradali | - | опис маршруту | Segui le indicazioni stradali. | Дотримуйся опису маршруту. | z
+zoomare | zoomare | - | масштабувати, наближати | Puoi zoomare con due dita. | Можеш наблизити двома пальцями. | z_dz
+
+## it_payments | IT: онлайн-оплата | B1 | 14
+senza_contatto | senza contatto | - | безконтактно | Pago senza contatto. | Я плачу безконтактно. | z
+portafoglio_digitale | il portafoglio digitale | i portafogli digitali | цифровий гаманець | Uso un portafoglio digitale. | Я користуюся цифровим гаманцем. | gli
+transazione | la transazione | le transazioni | транзакція | La transazione è fallita. | Транзакція не вдалася. | z
+metodo_di_pagamento | il metodo di pagamento | i metodi di pagamento | спосіб оплати | Scegli il metodo di pagamento. | Вибери спосіб оплати. | -
+pagamento | il pagamento | i pagamenti | оплата | Il pagamento è sicuro. | Оплата безпечна. | -
+conferma_di_pagamento | la conferma di pagamento | le conferme di pagamento | підтвердження оплати | Non ho ricevuto la conferma di pagamento. | Я не отримав підтвердження оплати. | -
+codice_pin | il codice PIN | i codici PIN | PIN-код | Ho dimenticato il codice PIN. | Я забув PIN-код. | ci
+
+## ai_music | ШІ і музика | B1 | 14
+comporre | comporre | - | складати (музику) | Sa comporre canzoni. | Він уміє складати пісні. | doppie
+melodia | la melodia | le melodie | мелодія | Che bella melodia! | Яка гарна мелодія! | accento_i
+paroliere | il paroliere | i parolieri | автор текстів пісень | Il paroliere cerca una rima. | Автор текстів шукає риму. | -
+compositore | il compositore | i compositori | композитор | Verdi era un grande compositore. | Верді був великим композитором. | s_z
+suono | il suono | i suoni | звук | Il suono è pulito. | Звук чистий. | -
+ritornello | il ritornello | i ritornelli | приспів | Conosco solo il ritornello. | Я знаю лише приспів. | doppie
+brano | il brano | i brani | музичний твір, уривок | È un brano famoso. | Це відомий твір. | -
+
+## docs_accessibility | Документація: доступність | B1 | 14
+accessibilita | l'accessibilità | - | доступність | L'accessibilità è un diritto. | Доступність — це право. | accento
+lettore_di_schermo | il lettore di schermo | i lettori di schermo | програма читання екрана | Il lettore di schermo legge il testo. | Програма читає текст з екрана. | ch
+contrasto | il contrasto | i contrasti | контраст | Il contrasto è basso. | Контраст низький. | r
+dimensione_del_testo | la dimensione del testo | - | розмір тексту | Aumenta la dimensione del testo. | Збільш розмір тексту. | -
+testo_alternativo | il testo alternativo | i testi alternativi | альтернативний текст | Aggiungi un testo alternativo. | Додай альтернативний текст. | r
+ipovedente | ipovedente | - | людина з порушенням зору | Mio nonno è ipovedente. | Мій дідусь погано бачить. | -
+accessibile | accessibile | - | доступний | Il museo è accessibile a tutti. | Музей доступний для всіх. | stress3

@@ -11,4 +11,13 @@ void main() {
       expect(a2.every((g) => g.words.length == 7), isTrue);
     }
   }, skip: isIt ? null : 'лише Vymova IT');
+
+  test('Italian: whole B1 in fourteen parts', () {
+    expect(partsOfLevel('B1'), [for (var i = 1; i <= 14; i++) i]);
+    for (final part in partsOfLevel('B1')) {
+      final b1 = groupsOfLevel('B1').where((g) => g.part == part);
+      expect(b1.length, 16, reason: 'B1 part $part');
+      expect(b1.every((g) => g.words.length == 7), isTrue);
+    }
+  }, skip: isIt ? null : 'лише Vymova IT');
 }

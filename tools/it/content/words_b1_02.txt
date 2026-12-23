@@ -1,0 +1,145 @@
+# B1 частина 2. Формат як у words_0_a1_1.txt.
+
+## plans2 | Плани і ймовірність | B1 | 2
+probabilmente | probabilmente | - | мабуть, імовірно | Probabilmente arrivo tardi. | Мабуть, я приїду пізно. | -
+certamente | certamente | - | звісно, напевно | Verrò certamente alla festa. | Я напевно прийду на свято. | ci
+prevedibile | prevedibile | - | передбачуваний | Il finale era prevedibile. | Фінал був передбачуваний. | stress3
+avere_intenzione_di | avere intenzione di | - | мати намір | Avete intenzione di partire? | Ви маєте намір їхати? | z
+mettersi_d_accordo | mettersi d'accordo | - | домовлятися | Dobbiamo metterci d'accordo sull'ora. | Нам треба домовитися про час. | doppie
+rimandare | rimandare | - | переносити, відкладати | Non rimandare a domani! | Не відкладай на завтра! | r
+speriamo_che | speriamo che | - | сподіваймося, що | Speriamo che non piova. | Сподіваймося, що не буде дощу. | ch
+
+## shopping2 | Покупки і повернення | B1 | 2
+rimborso | il rimborso | i rimborsi | повернення грошей | Vorrei un rimborso. | Я хотів би повернення грошей. | r
+sostituzione | la sostituzione | le sostituzioni | заміна, обмін | Chiedo la sostituzione del prodotto. | Я прошу замінити товар. | z
+affare | l'affare | gli affari | вигідна покупка; справа | Ho fatto un affare! | Я зробив вигідну покупку! | doppie
+saldi | i saldi | - | розпродаж | I saldi cominciano a gennaio. | Розпродаж починається в січні. | -
+marca | la marca | le marche | марка, бренд | Di che marca è la borsa? | Якого бренду сумка? | r
+difettoso | difettoso | - | несправний, бракований | Il telefono è difettoso. | Телефон бракований. | doppie
+garanzia | la garanzia | le garanzie | гарантія | La garanzia dura due anni. | Гарантія діє два роки. | accento_i
+
+## fitness | Спорт і форма | B1 | 2
+muscolo | il muscolo | i muscoli | м'яз | Mi fanno male tutti i muscoli. | У мене болять усі м'язи. | stress3
+dieta | la dieta | le diete | дієта | La mia dieta comincia lunedì. | Моя дієта починається в понеділок. | -
+peso | il peso | i pesi | вага | Il mio peso è un segreto. | Моя вага — таємниця. | s_z
+fare_stretching | fare stretching | - | розтягуватися | Dopo la corsa devi fare stretching. | Після бігу треба розтягнутися. | ch
+respirare | respirare | - | дихати | Ricordati di respirare! | Не забувай дихати! | -
+abitudine | l'abitudine | le abitudini | звичка | È una buona abitudine. | Це хороша звичка. | stress3
+forma | la forma | le forme | форма | Vorrei tornare in forma. | Я хотів би повернутися у форму. | -
+
+## housing | Оренда житла | B1 | 2
+proprietario | il proprietario | i proprietari | власник, орендодавець | Il proprietario abita al primo piano. | Власник живе на другому поверсі. | r
+caparra | la caparra | le caparre | застава, завдаток | La caparra è di mille euro. | Застава — тисяча євро. | doppie
+contratto | il contratto | i contratti | договір | Leggi bene il contratto. | Уважно прочитай договір. | doppie
+zona | la zona | le zone | район | È una zona tranquilla. | Це спокійний район. | z_dz
+arredato | arredato | - | мебльований | Cerco un appartamento arredato. | Я шукаю мебльовану квартиру. | doppie
+pianterreno | il pianterreno | - | перший поверх (на рівні землі) | Abitiamo al pianterreno. | Ми живемо на першому поверсі. | doppie
+spese_incluse | spese incluse | - | комунальні включено | L'affitto è di seicento euro, spese incluse. | Оренда — шістсот євро, комунальні включено. | s_z
+
+## feelings3 | Емоції і стан | B1 | 2
+sollevato | sollevato | - | той, кому полегшало | Mi sento sollevato. | Мені полегшало. | doppie
+impaziente | impaziente | - | нетерплячий | È impaziente di partire. | Йому не терпиться поїхати. | z
+irritato | irritato | - | роздратований | Il vicino è irritato. | Сусід роздратований. | doppie
+ansioso | ansioso | - | тривожний | Prima degli esami sono ansioso. | Перед іспитами я тривожний. | s_z
+equilibrato | equilibrato | - | врівноважений | È una persona equilibrata. | Це врівноважена людина. | qu
+deluso | deluso | - | розчарований | Sono deluso dal film. | Я розчарований фільмом. | s_z
+entusiasta | entusiasta | - | у захваті | Il cane è entusiasta della neve. | Собака в захваті від снігу. | s_z
+
+## travel4 | Аеропорт | B1 | 2
+cancellato | cancellato | - | скасований | Il volo è stato cancellato. | Рейс скасовано. | doppie
+porta_d_imbarco | la porta d'imbarco | le porte d'imbarco | вихід на посадку | La porta d'imbarco è cambiata. | Вихід на посадку змінився. | -
+carta_d_imbarco | la carta d'imbarco | le carte d'imbarco | посадковий талон | Ecco la mia carta d'imbarco. | Ось мій посадковий талон. | r
+coincidenza | la coincidenza | le coincidenze | пересадка, стикувальний рейс; збіг | Ho perso la coincidenza. | Я не встиг на пересадку. | z
+dichiarare | dichiarare | - | декларувати, заявляти | Ha qualcosa da dichiarare? | Маєте щось задекларувати? | ch
+assicurazione | l'assicurazione | le assicurazioni | страховка | L'assicurazione copre tutto? | Страховка покриває все? | z
+fuso_orario | il fuso orario | i fusi orari | часовий пояс | Il fuso orario mi confonde. | Часовий пояс мене плутає. | s_z
+
+## phrasal | Корисні дієслова | B1 | 2
+smettere | smettere | - | припиняти, кидати | Voglio smettere di fumare. | Я хочу кинути курити. | stress3
+scoprire | scoprire | - | з'ясовувати, відкривати | Dobbiamo scoprire la verità. | Ми маємо з'ясувати правду. | r
+sistemare | sistemare | - | налагоджувати, упорядковувати | Devo sistemare la cucina. | Мені треба навести лад на кухні. | -
+continuare | continuare | - | продовжувати | Possiamo continuare domani. | Можемо продовжити завтра. | r
+rinunciare | rinunciare | - | відмовлятися, здаватися | Non rinunciare al tuo sogno! | Не відмовляйся від своєї мрії! | cia
+riuscire | riuscire | - | вдаватися, змогти | Posso riuscire anche da solo. | Я зможу й сам. | sc
+arrendersi | arrendersi | - | здаватися | Non bisogna arrendersi mai. | Ніколи не треба здаватися. | stress3
+
+## modals | Модальні дієслова | B1 | 2
+dovere | dovere | - | мусити | Dovere non è sempre volere. | Мусити — не завжди хотіти. | r
+potere | potere | - | могти, мати дозвіл | Volere è potere. | Хто хоче, той може. | -
+volere | volere | - | хотіти | Non si può volere tutto. | Не можна хотіти всього. | r
+dovrei | dovrei | - | мені слід би | Dovrei dormire di più. | Мені слід би більше спати. | -
+vorrei | vorrei | - | я хотів би | Vorrei un'informazione. | Я хотів би дещо дізнатися. | doppie
+bisogna | bisogna | - | треба | Bisogna fare la fila. | Треба стати в чергу. | gn
+non_serve | non serve | - | не потрібно | Non serve gridare. | Не потрібно кричати. | r
+
+## reported | Хто що сказав | B1 | 2
+accennare | accennare | - | згадувати, натякати | Ha solo accennato al problema. | Він лише згадав про проблему. | doppie
+ammettere | ammettere | - | визнавати | Deve ammettere l'errore. | Він має визнати помилку. | stress3
+negare | negare | - | заперечувати | Non puoi negare tutto. | Ти не можеш усе заперечувати. | -
+lamentarsi | lamentarsi | - | скаржитися | Il vicino ama lamentarsi. | Сусід любить скаржитися. | r
+avvertire | avvertire | - | попереджати | Ti devo avvertire: il cane morde. | Мушу попередити: собака кусається. | doppie
+descrivere | descrivere | - | описувати | Può descrivere il ladro? | Можете описати злодія? | stress3
+affermare | affermare | - | стверджувати | Continua ad affermare che è vero. | Він і далі стверджує, що це правда. | doppie
+
+## culture | Культура і дозвілля | B1 | 2
+concerto | il concerto | i concerti | концерт | Il concerto è stato magnifico. | Концерт був чудовий. | ci
+pubblico | il pubblico | - | публіка | Il pubblico applaude. | Публіка аплодує. | stress3
+evento | l'evento | gli eventi | подія, захід | L'evento è gratuito. | Захід безкоштовний. | art_l
+galleria | la galleria | le gallerie | галерея | La galleria apre alle dieci. | Галерея відчиняється о десятій. | accento_i
+festival | il festival | i festival | фестиваль | Il festival dura tre giorni. | Фестиваль триває три дні. | stress3
+cultura | la cultura | le culture | культура | Mi interessa la cultura italiana. | Мене цікавить італійська культура. | -
+artista | l'artista | gli artisti | митець, артист | L'artista dipinge solo gatti. | Митець малює лише котів. | art_l
+
+## services | Пошта і банк | B1 | 2
+consegnare | consegnare | - | доставляти, здавати | Devono consegnare un pacco. | Мають доставити посилку. | gn
+modulo | il modulo | i moduli | бланк, форма | Compili questo modulo. | Заповніть цей бланк. | stress3
+firma | la firma | le firme | підпис | Manca la firma. | Бракує підпису. | -
+coda_allo_sportello | la coda allo sportello | - | черга до віконця | La coda allo sportello è lunga. | Черга до віконця довга. | doppie
+sportello | lo sportello | gli sportelli | віконце (каса); дверцята | Vada allo sportello tre. | Пройдіть до третього віконця. | art_lo
+commissione | la commissione | le commissioni | комісія, плата | La commissione è di due euro. | Комісія — два євро. | doppie
+raccomandata | la raccomandata | le raccomandate | рекомендований лист | Devo spedire una raccomandata. | Мені треба надіслати рекомендований лист. | doppie
+
+## project | Проєкт і завдання | B1 | 2
+tappa | la tappa | le tappe | етап | Questa è la prima tappa. | Це перший етап. | doppie
+verifica | la verifica | le verifiche | перевірка | La verifica è durata un'ora. | Перевірка тривала годину. | stress3
+approvare | approvare | - | затверджувати | Il capo deve approvare il piano. | Начальник має затвердити план. | doppie
+assegnare | assegnare | - | призначати (завдання) | Chi può assegnare i compiti? | Хто може призначати завдання? | gn
+progresso | il progresso | i progressi | прогрес | Vedo un grande progresso. | Я бачу великий прогрес. | doppie
+completare | completare | - | завершувати | Dobbiamo completare il lavoro entro lunedì. | Ми маємо завершити роботу до понеділка. | -
+impegno | l'impegno | gli impegni | зобов'язання; старання | Richiede molto impegno. | Це потребує багато старання. | gn
+
+## it_data | IT: дані і таблиці | B1 | 2
+colonna | la colonna | le colonne | стовпець | Aggiungi una colonna. | Додай стовпець. | doppie
+campo_vuoto | il campo vuoto | i campi vuoti | порожнє поле | C'è un campo vuoto. | Є порожнє поле. | -
+filtrare | filtrare | - | фільтрувати | Puoi filtrare i risultati. | Можеш відфільтрувати результати. | -
+ordinare_per_data | ordinare per data | - | сортувати за датою | Conviene ordinare per data. | Краще сортувати за датою. | r
+schema | lo schema | gli schemi | схема | Lo schema è molto chiaro. | Схема дуже зрозуміла. | art_lo
+elenco | l'elenco | gli elenchi | список, перелік | L'elenco è in ordine alfabetico. | Перелік за абеткою. | art_l
+interrogazione | l'interrogazione | le interrogazioni | запит (до бази) | L'interrogazione è troppo lenta. | Запит надто повільний. | z
+
+## it_tools | IT: термінал і Git | B1 | 2
+terminale | il terminale | i terminali | термінал | Apri il terminale. | Відкрий термінал. | r
+eseguire | eseguire | - | виконувати, запускати | Devi eseguire questo comando. | Треба виконати цю команду. | gu
+commit | il commit | i commit | коміт | Ho fatto un commit alle tre di notte. | Я зробив коміт о третій ночі. | doppie
+ramo | il ramo | i rami | гілка | Creiamo un nuovo ramo. | Створімо нову гілку. | -
+unire | unire | - | об'єднувати, зливати | Possiamo unire i due rami. | Можемо злити дві гілки. | r
+clonare | clonare | - | клонувати | Prima devi clonare il progetto. | Спершу треба клонувати проєкт. | -
+script | lo script | gli script | скрипт | Lo script gira ogni notte. | Скрипт запускається щоночі. | art_lo
+
+## ai_use | ШІ: як ставити завдання | B1 | 2
+contesto | il contesto | i contesti | контекст | Dai più contesto all'assistente. | Дай помічникові більше контексту. | -
+riscontro | il riscontro | i riscontri | відгук, зворотна реакція | Aspetto un tuo riscontro. | Чекаю на твій відгук. | r
+preciso | preciso | - | точний | Sii più preciso! | Будь точнішим! | ci
+limite | il limite | i limiti | обмеження, межа | C'è un limite di parole. | Є обмеження на кількість слів. | stress3
+privacy | la privacy | - | приватність | La privacy è importante. | Приватність важлива. | stress3
+cronologia | la cronologia | le cronologie | історія (розмов, браузера) | Cancella la cronologia. | Видали історію. | accento_i
+indicazione | l'indicazione | le indicazioni | вказівка | Segui le indicazioni. | Дотримуйся вказівок. | z
+
+## docs_api | Документація: API | B1 | 2
+interfaccia | l'interfaccia | le interfacce | інтерфейс | L'interfaccia è semplice. | Інтерфейс простий. | cia
+parametro | il parametro | i parametri | параметр | Manca un parametro. | Бракує одного параметра. | stress3
+metodo | il metodo | i metodi | метод | Questo metodo non funziona. | Цей метод не працює. | stress3
+valore | il valore | i valori | значення; цінність | Il valore è zero. | Значення — нуль. | -
+facoltativo | facoltativo | - | необов'язковий | Il campo è facoltativo. | Поле необов'язкове. | -
+sintassi | la sintassi | - | синтаксис | La sintassi è sbagliata. | Синтаксис неправильний. | doppie
+documentazione | la documentazione | le documentazioni | документація | La documentazione è chiara. | Документація зрозуміла. | z

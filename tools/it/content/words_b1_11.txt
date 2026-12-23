@@ -1,0 +1,145 @@
+# B1 частина 11. Формат як у words_0_a1_1.txt.
+
+## lost_found | Бюро знахідок | B1 | 11
+ricompensa | la ricompensa | le ricompense | винагорода | C'è una ricompensa per il gatto. | За кота є винагорода. | -
+smarrimento | lo smarrimento | - | втрата, загублення | Ho denunciato lo smarrimento del passaporto. | Я заявив про втрату паспорта. | art_lo
+oggetto_smarrito | l'oggetto smarrito | gli oggetti smarriti | загублена річ | È un oggetto smarrito. | Це загублена річ. | doppie
+segnalare | segnalare | - | повідомляти (про щось) | Vorrei segnalare un problema. | Я хотів би повідомити про проблему. | gn
+portamonete | il portamonete | i portamonete | гаманець для дрібних | Il portamonete è vuoto. | Гаманець порожній. | -
+riconsegnare | riconsegnare | - | повертати, здавати | Devo riconsegnare le chiavi. | Мені треба здати ключі. | gn
+mazzo_di_chiavi | il mazzo di chiavi | i mazzi di chiavi | зв'язка ключів | Ho trovato un mazzo di chiavi. | Я знайшов зв'язку ключів. | ch
+
+## swimming | Плавання | B1 | 11
+piscina_coperta | la piscina coperta | le piscine coperte | критий басейн | La piscina coperta apre alle sette. | Критий басейн відчиняється о сьомій. | sc
+costume_da_bagno | il costume da bagno | i costumi da bagno | купальник, плавки | Ho dimenticato il costume da bagno. | Я забув купальник. | gn
+cuffia_da_piscina | la cuffia da piscina | le cuffie da piscina | шапочка для плавання | La cuffia da piscina è obbligatoria. | Шапочка для басейну обов'язкова. | sc
+nuoto_a_rana | il nuoto a rana | - | плавання брасом | Preferisco il nuoto a rana. | Мені більше подобається брас. | -
+tuffarsi | tuffarsi | - | пірнати, стрибати у воду | È vietato tuffarsi. | Стрибати у воду заборонено. | doppie
+salvagente | il salvagente | i salvagente | рятувальний круг | Il nonno nuota con il salvagente. | Дідусь плаває з рятувальним кругом. | gi
+occhialini | gli occhialini | - | окуляри для плавання | Dove sono i miei occhialini? | Де мої окуляри для плавання? | ch
+
+## dentist | Стоматолог | B1 | 11
+carie | la carie | le carie | карієс | Ho una carie. | У мене карієс. | -
+otturazione2 | l'otturazione | le otturazioni | пломба | Mi è caduta l'otturazione. | У мене випала пломба. | z
+anestesia | l'anestesia | le anestesie | анестезія | Voglio l'anestesia, grazie. | Мені анестезію, дякую. | accento_i
+pulizia_dei_denti | la pulizia dei denti | - | чистка зубів (у лікаря) | Prenoto la pulizia dei denti. | Я записуюся на чистку зубів. | accento_i
+dente_del_giudizio | il dente del giudizio | i denti del giudizio | зуб мудрості | Mi fa male il dente del giudizio. | У мене болить зуб мудрості. | cia
+apparecchio2 | l'apparecchio | gli apparecchi | брекети; апарат | Porto l'apparecchio. | Я ношу брекети. | ch
+togliere_un_dente | togliere un dente | - | вирвати зуб | Mi devono togliere un dente. | Мені мають вирвати зуб. | gli
+
+## mountains | Гори | B1 | 11
+rifugio | il rifugio | i rifugi | гірський притулок | Dormiamo in un rifugio. | Ми ночуємо в гірському притулку. | cia
+funivia | la funivia | le funivie | канатна дорога | La funivia parte ogni ora. | Канатка вирушає щогодини. | accento_i
+dislivello | il dislivello | i dislivelli | перепад висоти | Il dislivello è di mille metri. | Перепад висоти — тисяча метрів. | doppie
+arrampicarsi | arrampicarsi | - | лазити, дертися | Le piace arrampicarsi sulle rocce. | Вона любить лазити по скелях. | doppie
+ghiacciaio | il ghiacciaio | i ghiacciai | льодовик | Il ghiacciaio si scioglie. | Льодовик тане. | ch
+alpinista | l'alpinista | gli alpinisti | альпініст | L'alpinista ha ottant'anni! | Альпіністові вісімдесят років! | art_l
+valanga | la valanga | le valanghe | лавина | C'è pericolo di valanghe. | Є небезпека лавин. | -
+
+## feedback | Відгук | B1 | 11
+parere | il parere | i pareri | думка, відгук | Vorrei un tuo parere. | Я хотів би почути твою думку. | -
+critica | la critica | le critiche | критика | Accetto le critiche. | Я приймаю критику. | stress3
+elogio | l'elogio | gli elogi | похвала | È un elogio sincero. | Це щира похвала. | cia
+costruttivo | costruttivo | - | конструктивний | È un commento costruttivo. | Це конструктивний коментар. | doppie
+migliorabile | migliorabile | - | який можна покращити | Il risultato è migliorabile. | Результат можна покращити. | stress3
+giudicare | giudicare | - | судити, оцінювати | Non giudicare troppo presto! | Не суди надто швидко! | cia
+spunto | lo spunto | gli spunti | ідея, поштовх | È uno spunto interessante. | Це цікава ідея. | art_lo
+
+## reactions | Реакції | B1 | 11
+stupito | stupito | - | здивований | Sono stupito dal prezzo. | Я здивований ціною. | -
+scioccato | scioccato | - | шокований | È rimasto scioccato. | Він був шокований. | sc
+amareggiato | amareggiato | - | розчарований, засмучений | Sono amareggiato per il risultato. | Я засмучений результатом. | cia
+pazzesco | pazzesco | - | шалено, неймовірно | È pazzesco! | Це неймовірно! | z
+purtroppo | purtroppo | - | на жаль | Purtroppo non posso. | На жаль, я не можу. | doppie
+accidenti | accidenti | - | ого, от халепа | Accidenti, che caldo! | Ого, яка спека! | doppie
+sciocchezza | la sciocchezza | le sciocchezze | дурниця | È una sciocchezza! | Це дурниця! | sc
+
+## commute | Дорога на роботу | B1 | 11
+pendolare | il pendolare | i pendolari | той, хто щодня їздить на роботу | I pendolari dormono in treno. | Ті, хто їздить на роботу, сплять у потязі. | -
+abbonamento_mensile | l'abbonamento mensile | gli abbonamenti mensili | місячний проїзний | Ho l'abbonamento mensile. | У мене місячний проїзний. | doppie
+passaggio_in_macchina | il passaggio in macchina | i passaggi in macchina | підвезення | Mi dai un passaggio in macchina? | Підкинеш мене на машині? | ch
+tragitto | il tragitto | i tragitti | дорога, шлях | Il tragitto dura un'ora. | Дорога триває годину. | doppie
+strada_alternativa | la strada alternativa | le strade alternative | інша дорога | Prendi una strada alternativa. | Їдь іншою дорогою. | -
+cambio_di_linea | il cambio di linea | i cambi di linea | пересадка (на іншу лінію) | C'è un cambio di linea a Termini. | На станції «Терміні» пересадка. | -
+affollamento | l'affollamento | - | тиснява, натовп | Evito l'affollamento del mattino. | Я уникаю ранкової тисняви. | doppie
+
+## night_out | Вечір у місті | B1 | 11
+birreria | la birreria | le birrerie | пивна | La birreria è piena. | У пивній повно людей. | accento_i
+discoteca | la discoteca | le discoteche | дискотека | La discoteca apre a mezzanotte. | Дискотека відчиняється опівночі. | -
+buttafuori | il buttafuori | i buttafuori | охоронець на вході | Il buttafuori non ci fa entrare. | Охоронець нас не пускає. | doppie
+cocktail | il cocktail | i cocktail | коктейль | Un cocktail senza alcol. | Коктейль без алкоголю. | -
+fare_tardi | fare tardi | - | засидітися допізна | Non fare tardi! | Не засиджуйся допізна! | r
+vita_notturna | la vita notturna | - | нічне життя | A Napoli la vita notturna è vivace. | У Неаполі жваве нічне життя. | doppie
+pista_da_ballo | la pista da ballo | le piste da ballo | танцпол | La nonna domina la pista da ballo. | Бабуся — королева танцполу. | doppie
+
+## budget | Бюджет | B1 | 11
+bilancio | il bilancio | i bilanci | бюджет, баланс | Il bilancio è in rosso. | Бюджет у мінусі. | cia
+entrate | le entrate | - | доходи | Le entrate sono poche. | Доходи невеликі. | r
+uscite | le uscite | - | витрати | Le uscite sono troppe. | Витрат забагато. | sc
+risparmi | i risparmi | - | заощадження | Ho speso tutti i risparmi. | Я витратив усі заощадження. | r
+parsimonioso | parsimonioso | - | ощадливий | Mio zio è molto parsimonioso. | Мій дядько дуже ощадливий. | s_z
+sprecare | sprecare | - | марнувати | Non sprecare l'acqua! | Не марнуй води! | r
+preventivo | il preventivo | i preventivi | кошторис | Mi fa un preventivo? | Зробите мені кошторис? | -
+
+## shopping_mall | Торговий центр | B1 | 11
+scala_mobile | la scala mobile | le scale mobili | ескалатор | La scala mobile è rotta. | Ескалатор зламаний. | -
+reparto_uomo | il reparto uomo | - | чоловічий відділ | Il reparto uomo è in fondo. | Чоловічий відділ у кінці. | -
+parcheggio_coperto | il parcheggio coperto | i parcheggi coperti | критий паркінг | C'è un parcheggio coperto. | Є критий паркінг. | ch
+boutique | la boutique | le boutique | бутик | La boutique è carissima. | Бутик дуже дорогий. | qu
+grandi_magazzini | i grandi magazzini | - | універмаг | Andiamo ai grandi magazzini. | Ходімо в універмаг. | z_dz
+guardare_le_vetrine | guardare le vetrine | - | роздивлятися вітрини | Mi basta guardare le vetrine. | Мені досить роздивлятися вітрини. | gu
+punto_vendita | il punto vendita | i punti vendita | торгова точка | Il punto vendita è chiuso. | Торгова точка зачинена. | -
+
+## hospital | Лікарня | B1 | 11
+corsia | la corsia | le corsie | лікарняне відділення; смуга руху | Il medico è in corsia. | Лікар у відділенні. | accento_i
+malato2 | il malato | i malati | хворий | Il malato dorme. | Хворий спить. | -
+caposala | la caposala | le caposala | старша медсестра | La caposala sa tutto. | Старша медсестра знає все. | s_z
+primario | il primario | i primari | завідувач відділення | Il primario arriva alle nove. | Завідувач відділення приходить о дев'ятій. | r
+flebo | la flebo | le flebo | крапельниця | Mi hanno messo la flebo. | Мені поставили крапельницю. | -
+barella | la barella | le barelle | ноші | Presto, serve una barella! | Швидше, потрібні ноші! | doppie
+dimettere | dimettere | - | виписувати (з лікарні) | Lo vogliono dimettere domani. | Його хочуть виписати завтра. | stress3
+
+## laundry | Прання | B1 | 11
+asciugatrice | l'asciugatrice | le asciugatrici | сушильна машина | L'asciugatrice fa rumore. | Сушильна машина шумить. | sc
+candeggina | la candeggina | - | відбілювач | La candeggina rovina i vestiti. | Відбілювач псує одяг. | doppie
+stendino | lo stendino | gli stendini | сушарка для білизни | Lo stendino occupa tutto il balcone. | Сушарка займає весь балкон. | art_lo
+ammorbidente | l'ammorbidente | gli ammorbidenti | ополіскувач | L'ammorbidente profuma di fiori. | Ополіскувач пахне квітами. | doppie
+macchia_di_vino | la macchia di vino | le macchie di vino | пляма від вина | Come si toglie la macchia di vino? | Як вивести пляму від вина? | ch
+molletta | la molletta | le mollette | прищіпка | Mi manca una molletta. | Мені бракує однієї прищіпки. | doppie
+cesto_della_biancheria | il cesto della biancheria | - | кошик для білизни | Il cesto della biancheria è pieno. | Кошик для білизни повний. | ch
+
+## it_keyboard | IT: клавіатура | B1 | 11
+barra_spaziatrice | la barra spaziatrice | - | клавіша пробілу | Premi la barra spaziatrice. | Натисни пробіл. | z
+tasto_invio | il tasto Invio | - | клавіша Enter | Premi il tasto Invio. | Натисни Enter. | -
+combinazione_di_tasti | la combinazione di tasti | le combinazioni di tasti | комбінація клавіш | È una combinazione di tasti utile. | Це корисна комбінація клавіш. | z
+touchpad | il touchpad | i touchpad | тачпад | Il touchpad non risponde. | Тачпад не реагує. | ch
+tasto_maiusc | il tasto Maiusc | - | клавіша Shift | Tieni premuto il tasto Maiusc. | Утримуй клавішу Shift. | -
+in_maiuscolo | in maiuscolo | - | великими літерами | Non scrivere tutto in maiuscolo! | Не пиши все великими літерами! | -
+scorciatoia | la scorciatoia | le scorciatoie | скорочений шлях, гаряча клавіша | Conosco una scorciatoia. | Я знаю коротший шлях. | cia
+
+## it_ticket | IT: заявки | B1 | 11
+richiesta_di_assistenza | la richiesta di assistenza | le richieste di assistenza | запит до підтримки | Ho aperto una richiesta di assistenza. | Я створив запит до підтримки. | ch
+stato_della_pratica | lo stato della pratica | - | статус справи | Qual è lo stato della pratica? | Який статус справи? | art_lo
+risolto | risolto | - | вирішено | Il problema è risolto. | Проблему вирішено. | s_z
+trasferire | trasferire | - | передавати, переносити | Devo trasferire la richiesta. | Мені треба передати запит далі. | -
+in_lavorazione | in lavorazione | - | в опрацюванні | La pratica è in lavorazione. | Справа в опрацюванні. | z
+incaricato | l'incaricato | gli incaricati | виконавець, відповідальний | L'incaricato è in ferie. | Виконавець у відпустці. | art_l
+urgenza | l'urgenza | le urgenze | терміновість | Non c'è urgenza. | Це не терміново. | z
+
+## ai_privacy | ШІ і приватність | B1 | 11
+dati_personali | i dati personali | - | персональні дані | Non condividere i dati personali. | Не ділися персональними даними. | -
+anonimo | anonimo | - | анонімний | È un commento anonimo. | Це анонімний коментар. | stress3
+consenso | il consenso | i consensi | згода | Serve il tuo consenso. | Потрібна твоя згода. | -
+confidenziale | confidenziale | - | конфіденційний | Il documento è confidenziale. | Документ конфіденційний. | z
+riservato | riservato | - | закритий, лише для певних людей | L'accesso è riservato. | Доступ обмежений. | s_z
+fuga_di_dati | la fuga di dati | le fughe di dati | витік даних | C'è stata una fuga di dati. | Стався витік даних. | -
+riservatezza | la riservatezza | - | конфіденційність | Garantiamo la riservatezza. | Ми гарантуємо конфіденційність. | z
+
+## docs_config | Документація: налаштування | B1 | 11
+configurare | configurare | - | налаштовувати | Devo configurare il router. | Мені треба налаштувати роутер. | r
+preferenze | le preferenze | - | налаштування, уподобання | Cambia le preferenze. | Зміни налаштування. | z
+impostazione_iniziale | l'impostazione iniziale | le impostazioni iniziali | початкове налаштування | Torna all'impostazione iniziale. | Повернися до початкового налаштування. | z
+file_di_configurazione | il file di configurazione | i file di configurazione | файл налаштувань | Apri il file di configurazione. | Відкрий файл налаштувань. | z
+sovrascrivere | sovrascrivere | - | перезаписувати | Vuoi sovrascrivere il file? | Перезаписати файл? | stress3
+attivare | attivare | - | вмикати, активувати | Devi attivare il microfono. | Треба ввімкнути мікрофон. | doppie
+disattivare | disattivare | - | вимикати | Come posso disattivare le notifiche? | Як вимкнути сповіщення? | doppie

@@ -1,0 +1,145 @@
+# B1 частина 5. Формат як у words_0_a1_1.txt.
+
+## contest | Змагання | B1 | 5
+gara | la gara | le gare | змагання | La gara comincia a mezzogiorno. | Змагання починаються опівдні. | -
+torneo | il torneo | i tornei | турнір | Il torneo dura una settimana. | Турнір триває тиждень. | r
+concorrente | il concorrente | i concorrenti | конкурент, учасник | Il primo concorrente è una tartaruga. | Перший учасник — черепаха. | doppie
+vittoria | la vittoria | le vittorie | перемога | La vittoria è nostra! | Перемога наша! | doppie
+sconfitta | la sconfitta | le sconfitte | поразка | La sconfitta fa male. | Поразка болить. | doppie
+medaglia | la medaglia | le medaglie | медаль | Ha vinto una medaglia. | Він виграв медаль. | gli
+premio | il premio | i premi | приз, премія | Il primo premio è un prosciutto. | Перший приз — шинка. | -
+
+## fault | Хто винен | B1 | 5
+colpa | la colpa | le colpe | провина | Non è colpa mia! | Це не моя провина! | -
+incolpare | incolpare | - | звинувачувати | È facile incolpare gli altri. | Легко звинувачувати інших. | -
+scusa | la scusa | le scuse | відмовка, вибачення | Che bella scusa! | Яка гарна відмовка! | s_z
+fraintendere | fraintendere | - | неправильно зрозуміти | È facile fraintendere un messaggio. | Легко неправильно зрозуміти повідомлення. | stress3
+apposta | apposta | - | навмисно | Non l'ho fatto apposta. | Я зробив це ненавмисно. | doppie
+per_sbaglio | per sbaglio | - | помилково, випадково | Ho preso il tuo ombrello per sbaglio. | Я помилково взяв твою парасольку. | gli
+rovinare | rovinare | - | зіпсувати | Non rovinare la sorpresa! | Не зіпсуй сюрпризу! | r
+
+## ing_verbs | Дієслово + di/a + інфінітив | B1 | 5
+evitare_di | evitare di | - | уникати (робити щось) | Evita di gridare, per favore. | Не кричи, будь ласка. | -
+provare_a | provare a | - | спробувати | Provo a cucinare la carbonara. | Я пробую приготувати карбонару. | r
+pensare_di | pensare di | - | збиратися, думати | Penso di partire domani. | Я збираюся їхати завтра. | -
+non_sopportare | non sopportare | - | терпіти не могти | Non sopporto il rumore. | Терпіти не можу шуму. | doppie
+avere_voglia_di | avere voglia di | - | мати бажання | Avete voglia di un gelato? | Хочете морозива? | gli
+dimenticarsi_di | dimenticarsi di | - | забути (щось зробити) | Mi sono dimenticato di chiamare. | Я забув подзвонити. | r
+mettersi_a | mettersi a | - | почати (робити щось) | Mettiamoci a studiare! | Берімося до навчання! | doppie
+
+## generations | Покоління | B1 | 5
+parente | il parente | i parenti | родич | A Natale vengono tutti i parenti. | На Різдво приїжджають усі родичі. | r
+generazione | la generazione | le generazioni | покоління | Ogni generazione ha la sua musica. | Кожне покоління має свою музику. | z
+allevare | allevare | - | виховувати, розводити | Non è facile allevare tre figli. | Нелегко виховати трьох дітей. | doppie
+adottare | adottare | - | усиновити, взяти (тварину) | Vogliamo adottare un gatto. | Ми хочемо взяти кота. | doppie
+divorzio | il divorzio | i divorzi | розлучення | Il divorzio è costato molto. | Розлучення дорого коштувало. | z
+antenato | l'antenato | gli antenati | предок | I miei antenati erano contadini. | Мої предки були селянами. | art_l
+nipotino | il nipotino | i nipotini | онучок | Il nipotino insegna al nonno a usare il telefono. | Онучок вчить дідуся користуватися телефоном. | -
+
+## choices | Вибір і рішення | B1 | 5
+scelta | la scelta | le scelte | вибір | È una scelta difficile. | Це важкий вибір. | sc
+vantaggio | il vantaggio | i vantaggi | перевага | Qual è il vantaggio? | У чому перевага? | cia
+svantaggio | lo svantaggio | gli svantaggi | недолік | Lo svantaggio è il prezzo. | Недолік — ціна. | art_lo
+rischio | il rischio | i rischi | ризик | Il rischio è basso. | Ризик низький. | ch
+pro_e_i_contro | i pro e i contro | - | за і проти | Valutiamo i pro e i contro. | Зважмо всі за і проти. | -
+esitare | esitare | - | вагатися | Non esitare a chiamarmi. | Дзвони мені без вагань. | s_z
+decisione | la decisione | le decisioni | рішення | Ho preso una decisione. | Я прийняв рішення. | ci
+
+## energy | Світло і тепло вдома | B1 | 5
+elettricita | l'elettricità | - | електрика | Oggi manca l'elettricità. | Сьогодні немає електрики. | accento
+contatore | il contatore | i contatori | лічильник | Il contatore è in cantina. | Лічильник у підвалі. | -
+pannello_solare | il pannello solare | i pannelli solari | сонячна панель | Il pannello solare è sul tetto. | Сонячна панель на даху. | doppie
+isolamento | l'isolamento | - | утеплення, ізоляція | L'isolamento fa risparmiare. | Утеплення допомагає заощаджувати. | s_z
+termostato | il termostato | i termostati | термостат | Il termostato segna venti gradi. | Термостат показує двадцять градусів. | stress3
+generatore | il generatore | i generatori | генератор | Il generatore è molto rumoroso. | Генератор дуже гучний. | gi
+batteria_portatile | la batteria portatile | le batterie portatili | павербанк | Porto sempre una batteria portatile. | Я завжди ношу павербанк. | accento_i
+
+## inventions | Винаходи | B1 | 5
+inventare | inventare | - | винаходити, вигадувати | Chi ha saputo inventare la pizza? | Хто зумів винайти піцу? | -
+invenzione | l'invenzione | le invenzioni | винахід | La ruota è una grande invenzione. | Колесо — великий винахід. | z
+inventore | l'inventore | gli inventori | винахідник | L'inventore del caffè merita un premio. | Винахідник кави заслуговує на приз. | art_l
+scoperta | la scoperta | le scoperte | відкриття | È una scoperta importante. | Це важливе відкриття. | r
+produrre | produrre | - | виробляти | Vogliono produrre auto elettriche. | Вони хочуть виробляти електромобілі. | doppie
+progettare | progettare | - | проєктувати | Ha saputo progettare un ponte. | Він зумів спроєктувати міст. | doppie
+ruota | la ruota | le ruote | колесо | La ruota è rotta. | Колесо зламане. | -
+
+## traditions | Свята й традиції | B1 | 5
+tradizione | la tradizione | le tradizioni | традиція | È una tradizione di famiglia. | Це родинна традиція. | z
+usanza | l'usanza | le usanze | звичай | È un'antica usanza. | Це давній звичай. | z
+sfilata | la sfilata | le sfilate | парад, показ | La sfilata passa in centro. | Парад проходить центром. | -
+carnevale | il carnevale | - | карнавал | Il carnevale di Venezia è famoso. | Венеціанський карнавал відомий. | -
+superstizione | la superstizione | le superstizioni | забобон | È solo una superstizione. | Це лише забобон. | z
+giorno_festivo | il giorno festivo | i giorni festivi | святковий день | Domani è un giorno festivo. | Завтра святковий день. | cia
+processione | la processione | le processioni | процесія | La processione attraversa il paese. | Процесія проходить через село. | doppie
+
+## injuries | Травми | B1 | 5
+slogarsi | slogarsi | - | вивихнути, розтягнути | È facile slogarsi una caviglia. | Легко розтягнути кісточку. | -
+gonfio | gonfio | - | набряклий | Il ginocchio è gonfio. | Коліно набрякло. | -
+doloroso | doloroso | - | болісний | È stato molto doloroso. | Було дуже боляче. | s_z
+graffio | il graffio | i graffi | подряпина | È solo un graffio. | Це лише подряпина. | doppie
+stampella | la stampella | le stampelle | милиця | Cammino con le stampelle. | Я ходжу на милицях. | doppie
+radiografia | la radiografia | le radiografie | рентгенівський знімок | Il medico guarda la radiografia. | Лікар дивиться рентгенівський знімок. | accento_i
+caviglia | la caviglia | le caviglie | кісточка (на нозі) | Mi fa male la caviglia. | У мене болить кісточка. | gli
+
+## paperwork | Довідки й документи | B1 | 5
+permesso_di_soggiorno | il permesso di soggiorno | i permessi di soggiorno | дозвіл на проживання | Ho ritirato il permesso di soggiorno. | Я забрав дозвіл на проживання. | cia
+compilare | compilare | - | заповнювати | Deve compilare due moduli. | Треба заповнити два бланки. | -
+questura | la questura | le questure | управління поліції | La questura apre alle nove. | Управління поліції відчиняється о дев'ятій. | qu
+residenza | la residenza | le residenze | місце реєстрації | Serve un certificato di residenza. | Потрібна довідка про реєстрацію. | z
+fotocopia | la fotocopia | le fotocopie | ксерокопія | Mi serve una fotocopia del passaporto. | Мені потрібна ксерокопія паспорта. | -
+codice_fiscale | il codice fiscale | i codici fiscali | податковий код | Qual è il suo codice fiscale? | Який ваш податковий код? | ci
+marca_da_bollo | la marca da bollo | le marche da bollo | гербова марка | Compri una marca da bollo. | Купіть гербову марку. | doppie
+
+## friendship | Дружба | B1 | 5
+fidarsi | fidarsi | - | довіряти | Di lui ci si può fidare. | Йому можна довіряти. | -
+amicizia | l'amicizia | le amicizie | дружба | La nostra amicizia dura da anni. | Наша дружба триває роками. | z
+tenersi_in_contatto | tenersi in contatto | - | підтримувати зв'язок | È bello tenersi in contatto. | Добре підтримувати зв'язок. | doppie
+migliore_amico | il migliore amico | i migliori amici | найкращий друг | Il cane è il migliore amico dell'uomo. | Собака — найкращий друг людини. | gli
+conoscente | il conoscente | i conoscenti | знайомий | È solo un conoscente. | Це лише знайомий. | sc
+uscire_insieme | uscire insieme | - | проводити час разом, зустрічатися | Ci piace uscire insieme. | Нам подобається разом проводити час. | sc
+confidarsi | confidarsi | - | ділитися таємницею | Vuole confidarsi con un'amica. | Вона хоче довіритися подрузі. | -
+
+## travel5 | Проблеми в дорозі | B1 | 5
+scalo | lo scalo | gli scali | пересадка, проміжна зупинка | Abbiamo uno scalo a Monaco. | У нас пересадка в Мюнхені. | art_lo
+bloccato | bloccato | - | застряглий, заблокований | Siamo bloccati in aeroporto. | Ми застрягли в аеропорту. | doppie
+ritiro_bagagli | il ritiro bagagli | - | видача багажу | Dov'è il ritiro bagagli? | Де видача багажу? | gli
+ufficio_oggetti_smarriti | l'ufficio oggetti smarriti | - | бюро знахідок | Chieda all'ufficio oggetti smarriti. | Запитайте в бюро знахідок. | cia
+banco | il banco | i banchi | стійка; прилавок | Il banco è ancora chiuso. | Стійка ще зачинена. | -
+smarrito | smarrito | - | загублений | La valigia è stata smarrita. | Валізу загублено. | doppie
+risarcimento | il risarcimento | i risarcimenti | компенсація | Ho chiesto un risarcimento. | Я попросив компенсацію. | ci
+
+## it_hardware | IT: залізо комп'ютера | B1 | 5
+processore | il processore | i processori | процесор | Il processore è veloce. | Процесор швидкий. | doppie
+scheda_video | la scheda video | le schede video | відеокарта | La scheda video costa più della bici. | Відеокарта дорожча за велосипед. | ch
+scheda_madre | la scheda madre | le schede madri | материнська плата | La scheda madre è bruciata. | Материнська плата згоріла. | ch
+surriscaldarsi | surriscaldarsi | - | перегріватися | Il computer tende a surriscaldarsi. | Комп'ютер часто перегрівається. | doppie
+potenziare | potenziare | - | посилювати, модернізувати | Vorrei potenziare il computer. | Я хотів би модернізувати комп'ютер. | z
+ventola | la ventola | le ventole | вентилятор (у комп'ютері) | La ventola fa rumore. | Вентилятор шумить. | stress3
+alimentatore | l'alimentatore | gli alimentatori | блок живлення | L'alimentatore è rotto. | Блок живлення зламаний. | art_l
+
+## it_terminal | IT: термінал і команди | B1 | 5
+directory | la directory | le directory | каталог | Cambia directory. | Перейди в інший каталог. | r
+estensione | l'estensione | le estensioni | розширення | Qual è l'estensione del file? | Яке розширення файлу? | art_l
+inserire | inserire | - | вводити, вставляти | Devi inserire la password. | Треба ввести пароль. | r
+amministratore | l'amministratore | gli amministratori | адміністратор | Solo l'amministratore può farlo. | Це може зробити лише адміністратор. | doppie
+permesso | il permesso | i permessi | дозвіл | Non hai il permesso. | У тебе немає дозволу. | doppie
+stringa | la stringa | le stringhe | рядок (тексту в коді) | La stringa è vuota. | Рядок порожній. | -
+digitale | digitale | - | цифровий | Viviamo in un mondo digitale. | Ми живемо в цифровому світі. | gi
+
+## ai_local | ШІ на своєму комп'ютері | B1 | 5
+in_locale | in locale | - | локально | Il modello gira in locale. | Модель працює локально. | -
+scheda_grafica | la scheda grafica | le schede grafiche | графічна карта | Serve una scheda grafica potente. | Потрібна потужна графічна карта. | ch
+leggero | leggero | - | легкий, невимогливий | È un modello leggero. | Це легка модель. | doppie
+potente | potente | - | потужний | Il computer è molto potente. | Комп'ютер дуже потужний. | -
+dimensione | la dimensione | le dimensioni | розмір | La dimensione conta. | Розмір має значення. | -
+consumo | il consumo | i consumi | споживання | Il consumo di energia è alto. | Споживання енергії високе. | -
+privato | privato | - | приватний | I dati restano privati. | Дані лишаються приватними. | -
+
+## docs_faq | Документація: FAQ і вимоги | B1 | 5
+domande_frequenti | le domande frequenti | - | часті запитання | Leggi le domande frequenti. | Прочитай часті запитання. | qu
+noto | noto | - | відомий | È un problema noto. | Це відома проблема. | -
+compatibile | compatibile | - | сумісний | Non è compatibile con il mio telefono. | Це несумісно з моїм телефоном. | stress3
+almeno | almeno | - | щонайменше | Servono almeno otto gigabyte. | Потрібно щонайменше вісім гігабайтів. | -
+consigliato | consigliato | - | рекомендований | È il metodo consigliato. | Це рекомендований спосіб. | gli
+risposta | la risposta | le risposte | відповідь | La risposta è nella pagina due. | Відповідь на другій сторінці. | -
+novita | la novità | le novità | новинка, новина | C'è qualche novità? | Є якісь новини? | accento

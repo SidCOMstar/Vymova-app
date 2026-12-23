@@ -1,0 +1,145 @@
+# B1 частина 1. Формат як у words_0_a1_1.txt.
+
+## opinion | Думка і розмова | B1 | 1
+opinione | l'opinione | le opinioni | думка | Secondo la mia opinione, è troppo caro. | На мою думку, це задорого. | art_l
+essere_d_accordo | essere d'accordo | - | погоджуватися | Non posso essere d'accordo con te. | Я не можу з тобою погодитися. | doppie
+motivare | motivare | - | обґрунтовувати | Devi motivare la tua risposta. | Ти маєш обґрунтувати свою відповідь. | -
+proporre | proporre | - | пропонувати | Vorrei proporre una pausa. | Я хотів би запропонувати перерву. | doppie
+discutere | discutere | - | обговорювати, сперечатися | Dobbiamo discutere del problema. | Нам треба обговорити проблему. | stress3
+decidere | decidere | - | вирішувати | Non riesco a decidere. | Я не можу вирішити. | stress3
+motivo | il motivo | i motivi | причина | Per quale motivo sei in ritardo? | З якої причини ти спізнився? | -
+
+## perfect | Минуле: imperfetto | B1 | 1
+ero | ero | - | я був (essere) | Da bambino ero molto timido. | У дитинстві я був дуже сором'язливий. | r
+avevo | avevo | - | я мав (avere) | Avevo un cane che si chiamava Pizza. | У мене був собака на ім'я Піца. | -
+potevo | potevo | - | я міг (potere) | Non potevo dormire per il rumore. | Я не міг спати через шум. | -
+dovevo | dovevo | - | я мусив (dovere) | Ogni sabato dovevo pulire la stanza. | Щосуботи я мусив прибирати кімнату. | -
+volevo | volevo | - | я хотів (volere) | Volevo diventare astronauta. | Я хотів стати астронавтом. | -
+gia | già | - | вже | Ho già visto questo film. | Я вже бачив цей фільм. | accento
+non_ancora | non ancora | - | ще ні | Sei pronto? Non ancora! | Ти готовий? Ще ні! | r
+
+## character | Характер | B1 | 1
+paziente | paziente | - | терплячий | Con i bambini bisogna essere pazienti. | З дітьми треба бути терплячим. | z
+onesto | onesto | - | чесний | Sii onesto: chi ha mangiato la torta? | Будь чесний: хто з'їв торт? | -
+timido | timido | - | сором'язливий | È timido, ma canta benissimo. | Він сором'язливий, але чудово співає. | stress3
+generoso | generoso | - | щедрий | Mio zio è molto generoso. | Мій дядько дуже щедрий. | gi
+sicuro_di_se | sicuro di sé | - | упевнений у собі | Il gatto sembra sicuro di sé. | Кіт здається впевненим у собі. | -
+affidabile | affidabile | - | надійний | Cerco una persona affidabile. | Я шукаю надійну людину. | stress3
+curioso | curioso | - | допитливий | I bambini sono curiosi. | Діти допитливі. | s_z
+
+## home2 | Дім і побут | B1 | 1
+bollette | le bollette | - | комунальні платежі, рахунки | Le bollette sono arrivate stamattina. | Рахунки прийшли сьогодні вранці. | doppie
+mobile | il mobile | i mobili | меблі (предмет) | I mobili sono già in casa. | Меблі вже вдома. | stress3
+faccende_domestiche | le faccende domestiche | - | хатня робота | Dividiamo le faccende domestiche. | Ми ділимо хатню роботу. | ch
+inquilino | l'inquilino | gli inquilini | орендар | Il nuovo inquilino suona la tromba. | Новий орендар грає на трубі. | qu
+portinaio | il portinaio | i portinai | консьєрж, двірник | Il portinaio sa tutto di tutti. | Консьєрж знає все про всіх. | r
+riscaldamento | il riscaldamento | - | опалення | Il riscaldamento non funziona. | Опалення не працює. | -
+contratto_d_affitto | il contratto d'affitto | i contratti d'affitto | договір оренди | Ho firmato il contratto d'affitto. | Я підписав договір оренди. | doppie
+
+## travel2 | Подорожі 2 | B1 | 1
+conferma | la conferma | le conferme | підтвердження | Ha ricevuto la conferma? | Ви отримали підтвердження? | -
+meta2 | la meta | le mete | мета, пункт призначення | La nostra meta è la Sicilia. | Наша мета — Сицилія. | -
+in_ritardo | in ritardo | - | із запізненням | Il volo è in ritardo di un'ora. | Рейс запізнюється на годину. | -
+souvenir | il souvenir | i souvenir | сувенір | Compro un souvenir per mia madre. | Я куплю сувенір для мами. | r
+in_viaggio | in viaggio | - | у дорозі | Siamo in viaggio da ieri. | Ми в дорозі від учора. | cia
+rilassarsi | rilassarsi | - | відпочивати, розслаблятися | Al mare riesco a rilassarmi. | На морі мені вдається розслабитися. | doppie
+permanenza | la permanenza | le permanenze | перебування | Buona permanenza a Verona! | Приємного перебування у Вероні! | z
+
+## food2 | Їжа і ресторан | B1 | 1
+piatto_tipico | il piatto tipico | i piatti tipici | типова страва | Qual è il piatto tipico di Roma? | Яка типова страва Рима? | doppie
+sapore | il sapore | i sapori | смак | Questo sapore è strano. | Цей смак дивний. | -
+assaggiare | assaggiare | - | куштувати | Vuoi assaggiare il mio risotto? | Хочеш скуштувати моє різото? | cia
+squisito | squisito | - | дуже смачний, вишуканий | Il dolce era squisito! | Десерт був дуже смачний! | qu
+fatto_in_casa | fatto in casa | - | домашній, зроблений удома | Il pane è fatto in casa. | Хліб домашній. | doppie
+porzione | la porzione | le porzioni | порція | La porzione è enorme. | Порція величезна. | z
+nutriente | nutriente | - | поживний | La zuppa di fagioli è nutriente. | Суп із квасолі поживний. | r
+
+## media | Новини і соцмережі | B1 | 1
+notizia | la notizia | le notizie | новина | Hai sentito la notizia? | Ти чув новину? | z
+articolo | l'articolo | gli articoli | стаття | Ho letto un articolo sui gatti. | Я прочитав статтю про котів. | stress3
+giornale | il giornale | i giornali | газета | Il nonno dorme sotto il giornale. | Дідусь спить під газетою. | cia
+canale | il canale | i canali | канал | Cambia canale, per favore. | Перемкни канал, будь ласка. | -
+trasmissione | la trasmissione | le trasmissioni | передача | La trasmissione comincia alle nove. | Передача починається о дев'ятій. | doppie
+pubblicare | pubblicare | - | публікувати | Non pubblicare le mie foto! | Не публікуй моїх фото! | doppie
+post | il post | i post | допис | Il tuo post ha mille commenti. | Під твоїм дописом тисяча коментарів. | -
+
+## money | Гроші | B1 | 1
+guadagnare | guadagnare | - | заробляти | Vorrei guadagnare di più. | Я хотів би заробляти більше. | gn
+debito | il debito | i debiti | борг | Ho pagato tutti i debiti. | Я сплатив усі борги. | stress3
+prestito_bancario | il prestito bancario | i prestiti bancari | банківська позика | Chiediamo un prestito bancario. | Ми просимо позику в банку. | r
+riduzione | la riduzione | le riduzioni | знижка, пільга | C'è una riduzione per studenti? | Є знижка для студентів? | z
+spese | le spese | - | витрати | Le spese sono troppo alte. | Витрати зависокі. | s_z
+gratuito | gratuito | - | безкоштовний | L'ingresso è gratuito la domenica. | У неділю вхід безкоштовний. | stress3
+risparmio | il risparmio | i risparmi | заощадження | Il risparmio è importante. | Заощаджувати важливо. | r
+
+## environment | Довкілля | B1 | 1
+ambiente | l'ambiente | gli ambienti | довкілля | Dobbiamo proteggere l'ambiente. | Ми маємо захищати довкілля. | art_l
+clima | il clima | - | клімат | Il clima sta cambiando. | Клімат змінюється. | -
+energia | l'energia | le energie | енергія | Il sole ci dà energia. | Сонце дає нам енергію. | accento_i
+riciclare | riciclare | - | переробляти (відходи) | Bisogna riciclare la carta. | Папір треба переробляти. | ci
+inquinamento | l'inquinamento | - | забруднення | L'inquinamento in città è alto. | Забруднення в місті високе. | qu
+raccolta_differenziata | la raccolta differenziata | - | сортування сміття | Facciamo la raccolta differenziata. | Ми сортуємо сміття. | z
+futuro | il futuro | - | майбутнє | Il futuro dipende da noi. | Майбутнє залежить від нас. | -
+
+## education | Навчання | B1 | 1
+conoscenza | la conoscenza | le conoscenze | знання | La conoscenza è potere. | Знання — сила. | sc
+migliorare | migliorare | - | покращувати | Voglio migliorare la mia pronuncia. | Я хочу покращити свою вимову. | gli
+capacita | la capacità | le capacità | здатність, уміння | Ha una grande capacità di ascoltare. | Він має чудове вміння слухати. | accento
+istruzione | l'istruzione | le istruzioni | освіта | L'istruzione apre molte porte. | Освіта відчиняє багато дверей. | z
+tirocinio | il tirocinio | i tirocini | стажування | Faccio un tirocinio in banca. | Я проходжу стажування в банку. | ci
+partecipare | partecipare | - | брати участь | Vorrei partecipare al corso. | Я хотів би взяти участь у курсі. | ci
+certificato | il certificato | i certificati | сертифікат | Ho ricevuto il certificato B1. | Я отримав сертифікат B1. | ci
+
+## linkers2 | Слова-зв'язки 2 | B1 | 1
+se | se | - | якщо, чи | Se piove, restiamo a casa. | Якщо піде дощ, ми лишимося вдома. | -
+anche_se | anche se | - | хоча | Esco anche se piove. | Я виходжу, хоча йде дощ. | ch
+comunque | comunque | - | усе одно, проте | Era tardi, ma sono uscito comunque. | Було пізно, але я все одно вийшов. | qu
+percio | perciò | - | тому | Sono stanco, perciò vado a letto. | Я втомився, тому йду спати. | accento
+invece_di | invece di | - | замість | Invece di studiare, dorme. | Замість учитися він спить. | ci
+appena | appena | - | щойно | Ti chiamo appena arrivo. | Я подзвоню, щойно приїду. | doppie
+che | che | - | що, який | So che hai ragione. | Я знаю, що ти маєш рацію. | ch
+
+## work3 | Робота в команді | B1 | 1
+obiettivo | l'obiettivo | gli obiettivi | мета, ціль | Il nostro obiettivo è chiaro. | Наша мета зрозуміла. | doppie
+direttore | il direttore | i direttori | директор, керівник | Il direttore arriva in bicicletta. | Директор приїжджає на велосипеді. | doppie
+committente | il committente | i committenti | замовник | Il committente vuole tutto subito. | Замовник хоче все й одразу. | doppie
+rapporto | il rapporto | i rapporti | звіт; стосунки | Devo scrivere un rapporto. | Мені треба написати звіт. | doppie
+tabella_di_marcia | la tabella di marcia | le tabelle di marcia | графік робіт | Seguiamo la tabella di marcia. | Ми дотримуємося графіка. | cia
+collaborazione | la collaborazione | le collaborazioni | співпраця | Grazie per la collaborazione! | Дякую за співпрацю! | z
+ufficio | l'ufficio | gli uffici | офіс | In ufficio fa sempre freddo. | В офісі завжди холодно. | cia
+
+## it_systems | IT: сервери і мережа | B1 | 1
+server | il server | i server | сервер | Il server è di nuovo giù. | Сервер знову не працює. | -
+rete | la rete | le reti | мережа | La rete è lenta oggi. | Сьогодні мережа повільна. | r
+banca_dati | la banca dati | le banche dati | база даних | La banca dati contiene mille nomi. | База даних містить тисячу імен. | -
+accesso | l'accesso | gli accessi | доступ | Non ho accesso al sistema. | У мене немає доступу до системи. | doppie
+sistema | il sistema | i sistemi | система | Il sistema è stato aggiornato. | Систему оновлено. | -
+sicurezza | la sicurezza | - | безпека | La sicurezza viene prima di tutto. | Безпека понад усе. | z
+collegare | collegare | - | під'єднувати | Devo collegare il computer alla rete. | Треба під'єднати комп'ютер до мережі. | doppie
+
+## it_dev | IT: розробка | B1 | 1
+funzione | la funzione | le funzioni | функція | Questa funzione calcola il prezzo. | Ця функція обчислює ціну. | z
+variabile | la variabile | le variabili | змінна | La variabile ha un nome strano. | Змінна має дивну назву. | stress3
+test | il test | i test | тест | Tutti i test sono verdi. | Усі тести зелені. | -
+libreria | la libreria | le librerie | бібліотека (коду); книгарня | Usiamo una libreria gratuita. | Ми використовуємо безкоштовну бібліотеку. | accento_i
+repository | il repository | i repository | репозиторій | Il repository è pubblico. | Репозиторій публічний. | s_z
+sviluppatore | lo sviluppatore | gli sviluppatori | розробник | Lo sviluppatore vive di caffè. | Розробник живе на каві. | art_lo
+programmare | programmare | - | програмувати | Mia nonna impara a programmare. | Моя бабуся вчиться програмувати. | doppie
+
+## ai_tech | ШІ: як це працює | B1 | 1
+precisione | la precisione | - | точність | La precisione è migliorata. | Точність покращилася. | ci
+agente | l'agente | gli agenti | агент | L'agente prenota il volo da solo. | Агент сам бронює рейс. | gi
+creare | creare | - | створювати | L'IA può creare un testo. | ШІ може створити текст. | -
+intelligenza_artificiale | l'intelligenza artificiale | - | штучний інтелект | L'intelligenza artificiale cambia il lavoro. | Штучний інтелект змінює роботу. | cia
+modello_linguistico | il modello linguistico | i modelli linguistici | мовна модель | Il modello linguistico conosce molte lingue. | Мовна модель знає багато мов. | gu
+insieme_di_dati | l'insieme di dati | gli insiemi di dati | набір даних | L'insieme di dati è troppo piccolo. | Набір даних замалий. | art_l
+addestrare | addestrare | - | тренувати (модель, тварину) | È costoso addestrare un modello. | Тренувати модель дорого. | doppie
+
+## docs_read | Читаємо документацію | B1 | 1
+requisito | il requisito | i requisiti | вимога | Leggi prima i requisiti. | Спершу прочитай вимоги. | qu
+predefinito | predefinito | - | стандартний, за замовчуванням | Questo è il valore predefinito. | Це значення за замовчуванням. | -
+opzione | l'opzione | le opzioni | опція, варіант | Scegli un'opzione. | Вибери варіант. | z
+supportare | supportare | - | підтримувати | Il programma può supportare più lingue. | Програма може підтримувати кілька мов. | doppie
+avviso | l'avviso | gli avvisi | попередження, оголошення | Non ignorare l'avviso! | Не ігноруй попередження! | doppie
+nota | la nota | le note | примітка | Leggi la nota in fondo. | Прочитай примітку внизу. | -
+necessario | necessario | - | необхідний | Non è necessario riavviare. | Перезапускати не обов'язково. | doppie
