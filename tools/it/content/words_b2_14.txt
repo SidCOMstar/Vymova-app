@@ -1,0 +1,145 @@
+# B2 частина 14. Формат як у words_0_a1_1.txt.
+
+## work_idioms2 | Ділові ідіоми 2 | B2 | 14
+cosa_fatta_capo_ha | cosa fatta capo ha | - | зробленого не повернеш | Non pensarci più: cosa fatta capo ha. | Не думай про це: зробленого не повернеш. | doppie
+tirare_la_carretta | tirare la carretta | - | тягти все на собі | Tocca sempre a me tirare la carretta. | Завжди я тягну все на собі. | doppie
+alla_pari | alla pari | - | на рівних | Discutiamo alla pari. | Ми розмовляємо на рівних. | doppie
+avere_il_polso_della_situazione | avere il polso della situazione | - | тримати руку на пульсі | Il capo deve avere il polso della situazione. | Начальник має тримати руку на пульсі. | z
+patata_bollente | la patata bollente | - | гостра, незручна справа | Mi ha passato la patata bollente. | Він передав мені незручну справу. | doppie
+a_regola_d_arte | a regola d'arte | - | як слід, майстерно | È un lavoro a regola d'arte. | Це зроблено як слід. | r
+succo_del_discorso | il succo del discorso | - | найголовніше, суть | Il succo del discorso è: niente soldi. | Суть така: грошей нема. | doppie
+
+## friendship_idioms | Ідіоми про стосунки | B2 | 14
+nella_buona_e_nella_cattiva_sorte | nella buona e nella cattiva sorte | - | і в горі, і в радості | Insieme nella buona e nella cattiva sorte. | Разом і в горі, і в радості. | doppie
+essere_inseparabili | essere inseparabili | - | бути нерозлийвода | Quei due sembrano essere inseparabili. | Ті двоє, певно, нерозлийвода. | doppie
+essere_in_sintonia | essere in sintonia | - | бути на одній хвилі | È bello essere in sintonia. | Гарно бути на одній хвилі. | doppie
+fare_finta_di_niente | fare finta di niente | - | удавати, що нічого не сталося | Non puoi fare finta di niente. | Не можна вдавати, що нічого не сталося. | -
+amico_per_la_pelle | l'amico per la pelle | gli amici per la pelle | нерозлучний друг | È un amico per la pelle. | Він нерозлучний друг. | doppie
+fare_il_primo_passo | fare il primo passo | - | зробити перший крок | Qualcuno deve fare il primo passo. | Хтось має зробити перший крок. | doppie
+rompere_i_ponti | rompere i ponti | - | порвати стосунки | Ha deciso di rompere i ponti. | Він вирішив порвати стосунки. | r
+
+## contrast_linkers | Порівняння і протиставлення | B2 | 14
+a_differenza_di | a differenza di | - | на відміну від | A differenza di te, io ascolto. | На відміну від тебе, я слухаю. | z
+invece | invece | - | натомість, а от | Lui dorme, lei invece lavora. | Він спить, а вона працює. | ci
+al_contrario | al contrario | - | навпаки | Non è caro, al contrario! | Це не дорого, навпаки! | -
+in_confronto_a | in confronto a | - | порівняно з | In confronto a ieri fa caldo. | Порівняно з учора тепло. | r
+bensi | bensì | - | а (не це, а те) | Non è un cane, bensì un lupo. | Це не собака, а вовк. | accento
+d_altra_parte | d'altra parte | - | з іншого боку | D'altra parte, costa poco. | З іншого боку, це недорого. | r
+rispetto_a | rispetto a | - | щодо, порівняно з | È alto rispetto a me. | Він високий порівняно зі мною. | doppie
+
+## cyber_threats | Кіберзагрози | B2 | 14
+ricatto_informatico | il ricatto informatico | i ricatti informatici | кібершантаж | È un ricatto informatico. | Це кібершантаж. | doppie
+attacco_informatico | l'attacco informatico | gli attacchi informatici | хакерська атака | L'attacco informatico è partito di notte. | Хакерська атака почалася вночі. | doppie
+rete_di_bot | la rete di bot | le reti di bot | ботнет | È una rete di bot. | Це ботнет. | r
+cavallo_di_troia | il cavallo di Troia | i cavalli di Troia | троян | Il file nasconde un cavallo di Troia. | У файлі захований троян. | doppie
+bloccare_il_server | bloccare il server | - | покласти сервер | Vogliono bloccare il server. | Вони хочуть покласти сервер. | doppie
+criminale_informatico | il criminale informatico | i criminali informatici | кіберзлочинець | Il criminale informatico aveva dodici anni. | Кіберзлочинцеві було дванадцять років. | -
+furto_di_dati | il furto di dati | i furti di dati | крадіжка даних | Hanno denunciato un furto di dati. | Вони заявили про крадіжку даних. | r
+
+## local_food | Місцева їжа | B2 | 14
+di_stagione | di stagione | - | сезонний | Mangio frutta di stagione. | Я їм сезонні фрукти. | cia
+agriturismo | l'agriturismo | gli agriturismi | агротуризм, садиба | Dormiamo in un agriturismo. | Ми ночуємо в агросадибі. | art_l
+dal_produttore | dal produttore | - | від виробника | Compro il formaggio dal produttore. | Я купую сир у виробника. | doppie
+frutteto | il frutteto | i frutteti | фруктовий сад | Nel frutteto ci sono meli e peri. | У саду яблуні й груші. | doppie
+pane_casereccio | il pane casereccio | - | селянський хліб | Il pane casereccio profuma. | Селянський хліб гарно пахне. | cia
+a_chilometro_zero | a chilometro zero | - | місцевий (про продукти) | Il menù è a chilometro zero. | Меню з місцевих продуктів. | ch
+cassetta_di_verdura | la cassetta di verdura | le cassette di verdura | ящик овочів | Ogni venerdì arriva la cassetta di verdura. | Щоп'ятниці привозять ящик овочів. | doppie
+
+## waste | Відходи | B2 | 14
+indifferenziata | l'indifferenziata | - | змішані відходи | Non buttarlo nell'indifferenziata. | Не кидай це до змішаних відходів. | z
+rifiuti_organici | i rifiuti organici | - | органічні відходи | Le bucce sono rifiuti organici. | Лушпиння — це органічні відходи. | ci
+sacco_della_plastica | il sacco della plastica | i sacchi della plastica | мішок для пластику | Porta fuori il sacco della plastica. | Винеси мішок із пластиком. | doppie
+vuoto_a_rendere | il vuoto a rendere | i vuoti a rendere | зворотна тара | La bottiglia è un vuoto a rendere. | Пляшка — зворотна тара. | -
+rifiuti_ingombranti | i rifiuti ingombranti | - | великогабаритне сміття | Domani ritirano i rifiuti ingombranti. | Завтра забирають великогабаритне сміття. | r
+isola_ecologica | l'isola ecologica | le isole ecologiche | пункт прийому вторсировини | Porto il divano all'isola ecologica. | Я везу диван у пункт прийому. | gi
+campana_del_vetro | la campana del vetro | le campane del vetro | контейнер для скла | La campana del vetro è piena. | Контейнер для скла повний. | r
+
+## energy_transition | Енергетичний перехід | B2 | 14
+transizione_energetica | la transizione energetica | - | енергетичний перехід | La transizione energetica costa. | Енергетичний перехід коштує грошей. | z
+addio_al_carbone | l'addio al carbone | - | відмова від вугілля | L'addio al carbone è previsto a breve. | Відмову від вугілля планують незабаром. | doppie
+energia_eolica | l'energia eolica | - | вітроенергетика | L'energia eolica dipende dal vento. | Вітроенергетика залежить від вітру. | accento_i
+rete_elettrica | la rete elettrica | le reti elettriche | електромережа | La rete elettrica è vecchia. | Електромережа стара. | doppie
+centrale | la centrale | le centrali | станція (енергетична) | La centrale è spenta. | Станція вимкнена. | ci
+idrogeno | l'idrogeno | - | водень | L'autobus va a idrogeno. | Автобус їздить на водні. | stress3
+accumulare_energia | accumulare energia | - | накопичувати енергію | La batteria serve ad accumulare energia. | Батарея потрібна, щоб накопичувати енергію. | cia
+
+## public_speaking | Публічні виступи | B2 | 14
+podio_dell_oratore | il podio dell'oratore | - | трибуна | Il podio dell'oratore è troppo alto. | Трибуна зависока. | doppie
+scaletta_del_discorso | la scaletta del discorso | - | план промови | Ho perso la scaletta del discorso! | Я загубив план промови! | doppie
+parlare_a_braccio | parlare a braccio | - | говорити без папірця | Preferisco parlare a braccio. | Я волію говорити без папірця. | cia
+prova_generale | la prova generale | le prove generali | генеральна репетиція | La prova generale è stata un disastro. | Генеральна репетиція була катастрофою. | gi
+oratore | l'oratore | gli oratori | промовець | L'oratore ha bevuto troppo caffè. | Промовець випив забагато кави. | art_l
+domande_dal_pubblico | le domande dal pubblico | - | запитання з зали | Passiamo alle domande dal pubblico. | Перейдімо до запитань із зали. | doppie
+rompere_il_ghiaccio | rompere il ghiaccio | - | розтопити лід | Una battuta aiuta a rompere il ghiaccio. | Жарт допомагає розтопити лід. | ch
+
+## speech_tricks | Прийоми промовця | B2 | 14
+domanda_retorica | la domanda retorica | le domande retoriche | риторичне запитання | Era una domanda retorica! | Це було риторичне запитання! | -
+ripetizione | la ripetizione | le ripetizioni | повтор | La ripetizione aiuta. | Повторення допомагає. | z
+aneddoto | l'aneddoto | gli aneddoti | кумедна історія | Racconta sempre lo stesso aneddoto. | Він завжди розповідає ту саму історію. | stress3
+colpo_di_scena | il colpo di scena | i colpi di scena | несподіваний поворот | Alla fine c'è un colpo di scena. | Наприкінці є несподіваний поворот. | sc
+elencazione | l'elencazione | le elencazioni | перелік | È una lunga elencazione. | Це довгий перелік. | z
+filo_conduttore | il filo conduttore | i fili conduttori | головна лінія, лейтмотив | Il filo conduttore è l'amicizia. | Головна лінія — дружба. | doppie
+metafora | la metafora | le metafore | метафора | È una bella metafora. | Це гарна метафора. | stress3
+
+## work_life | Робота і життя | B2 | 14
+conciliare_lavoro_e_famiglia | conciliare lavoro e famiglia | - | поєднувати роботу й сім'ю | È difficile conciliare lavoro e famiglia. | Важко поєднувати роботу й сім'ю. | gli
+anno_sabbatico | l'anno sabbatico | gli anni sabbatici | річна відпустка | Mi prendo un anno sabbatico. | Я беру річну відпустку. | doppie
+settimana_corta | la settimana corta | le settimane corte | скорочений робочий тиждень | Sogno la settimana corta. | Я мрію про чотириденний тиждень. | doppie
+orario_flessibile | l'orario flessibile | gli orari flessibili | гнучкий графік | Abbiamo l'orario flessibile. | У нас гнучкий графік. | doppie
+fascia_di_presenza | la fascia di presenza | le fasce di presenza | обов'язкові робочі години | La fascia di presenza è dalle dieci alle due. | Обов'язкові години — з десятої до другої. | sc
+tregua | la tregua | le tregue | перепочинок, перемир'я | Ho bisogno di una tregua. | Мені потрібен перепочинок. | gu
+sempre_raggiungibile | sempre raggiungibile | - | постійно на зв'язку | Non voglio essere sempre raggiungibile. | Я не хочу бути постійно на зв'язку. | cia
+
+## green_policy | Зелена політика | B2 | 14
+tassa_sulle_emissioni | la tassa sulle emissioni | le tasse sulle emissioni | податок на викиди | Discutono della tassa sulle emissioni. | Обговорюють податок на викиди. | doppie
+scambio_di_quote | lo scambio di quote | - | торгівля квотами | Lo scambio di quote esiste da anni. | Торгівля квотами існує вже роками. | art_lo
+sovvenzione | la sovvenzione | le sovvenzioni | субсидія | Hanno ricevuto una sovvenzione. | Вони отримали субсидію. | z
+legge_sul_clima | la legge sul clima | le leggi sul clima | закон про захист клімату | La legge sul clima è passata. | Закон про клімат ухвалено. | doppie
+incentivo | l'incentivo | gli incentivi | державна підтримка, стимул | C'è un incentivo per le bici. | Є державна підтримка для велосипедів. | ci
+neutralita_climatica | la neutralità climatica | - | кліматична нейтральність | L'obiettivo è la neutralità climatica. | Мета — кліматична нейтральність. | accento
+divieto_di_circolazione | il divieto di circolazione | i divieti di circolazione | заборона руху | Domenica c'è il divieto di circolazione. | У неділю рух заборонено. | z
+
+## thinking_skills | Ідеї та рішення | B2 | 14
+raccogliere_idee | raccogliere idee | - | збирати ідеї, проводити мозковий штурм | Ci vediamo per raccogliere idee. | Зустрічаємося, щоб зібрати ідеї. | gli
+mappa_mentale | la mappa mentale | le mappe mentali | ментальна карта | Disegno una mappa mentale. | Я малюю ментальну карту. | doppie
+spunto_di_riflessione | lo spunto di riflessione | gli spunti di riflessione | привід замислитися | È uno spunto di riflessione. | Це привід замислитися. | art_lo
+via_d_uscita | la via d'uscita | le vie d'uscita | вихід (із ситуації) | C'è sempre una via d'uscita. | Завжди є вихід. | accento_i
+creativita | la creatività | - | креативність | La creatività ama il disordine. | Креативність любить безлад. | accento
+pensare_fuori_dagli_schemi | pensare fuori dagli schemi | - | мислити нестандартно | Bisogna pensare fuori dagli schemi. | Треба мислити нестандартно. | gli
+lampo_di_genio | il lampo di genio | i lampi di genio | осяяння | Ho avuto un lampo di genio! | У мене було осяяння! | gi
+
+## it_security2 | Захист від атак | B2 | 14
+prova_di_intrusione | la prova di intrusione | le prove di intrusione | тест на проникнення | La prova di intrusione è riuscita. | Тест на проникнення вдався. | s_z
+rafforzamento | il rafforzamento | i rafforzamenti | посилення (захисту) | Serve un rafforzamento. | Потрібне посилення захисту. | z
+punto_d_ingresso | il punto d'ingresso | i punti d'ingresso | точка входу, вектор атаки | La mail è il punto d'ingresso. | Пошта — точка входу. | doppie
+controllo_degli_accessi | il controllo degli accessi | - | контроль доступу | Il controllo degli accessi è rigido. | Контроль доступу суворий. | gli
+privilegi_minimi | i privilegi minimi | - | мінімальні права | Dai solo i privilegi minimi. | Давай лише мінімальні права. | gi
+suddivisione_della_rete | la suddivisione della rete | - | сегментація мережі | La suddivisione della rete limita i danni. | Сегментація мережі обмежує шкоду. | doppie
+trappola_per_hacker | la trappola per hacker | le trappole per hacker | пастка для хакерів | È una trappola per hacker. | Це пастка для хакерів. | doppie
+
+## it_mobile2 | Мобільні застосунки | B2 | 14
+autorizzazione_dell_app | l'autorizzazione dell'app | le autorizzazioni dell'app | дозвіл застосунку | Controlla l'autorizzazione dell'app. | Перевір дозвіл застосунку. | z
+modalita_offline | la modalità offline | - | офлайн-режим | La modalità offline funziona in aereo. | Офлайн-режим працює в літаку. | accento
+app_nativa | l'app nativa | le app native | нативний застосунок | L'app nativa è più veloce. | Нативний застосунок швидший. | doppie
+durata_della_batteria | la durata della batteria | - | час роботи від батареї | La durata della batteria è ridicola. | Батареї вистачає сміховинно мало. | doppie
+scorrere_il_dito | scorrere il dito | - | проводити пальцем | Basta scorrere il dito. | Досить провести пальцем. | doppie
+ruotare_lo_schermo | ruotare lo schermo | - | повернути екран | Prova a ruotare lo schermo. | Спробуй повернути екран. | ch
+aggiornamento_dell_app | l'aggiornamento dell'app | gli aggiornamenti dell'app | оновлення застосунку | È uscito l'aggiornamento dell'app. | Вийшло оновлення застосунку. | cia
+
+## ai_reasoning | ШІ, що міркує | B2 | 14
+catena_di_ragionamento | la catena di ragionamento | le catene di ragionamento | ланцюжок міркувань | Mostra la catena di ragionamento. | Покажи ланцюжок міркувань. | cia
+ragionare_per_passi | ragionare per passi | - | міркувати покроково | Il modello sa ragionare per passi. | Модель уміє міркувати покроково. | cia
+giustificazione | la giustificazione | le giustificazioni | обґрунтування, виправдання | Voglio una giustificazione. | Я хочу обґрунтування. | cia
+lacuna_logica | la lacuna logica | le lacune logiche | логічна прогалина | C'è una lacuna logica. | Є логічна прогалина. | gi
+tempo_per_riflettere | il tempo per riflettere | - | час на роздуми | Dammi il tempo per riflettere. | Дай мені час подумати. | doppie
+plausibile | plausibile | - | правдоподібний | La risposta è plausibile. | Відповідь правдоподібна. | stress3
+errore_di_ragionamento | l'errore di ragionamento | gli errori di ragionamento | помилка в міркуванні | È un errore di ragionamento. | Це помилка в міркуванні. | cia
+
+## docs_contrib | Правила для учасників | B2 | 14
+guida_per_i_collaboratori | la guida per i collaboratori | le guide per i collaboratori | посібник для учасників | Leggi la guida per i collaboratori. | Прочитай посібник для учасників. | gu
+contratto_di_licenza | il contratto di licenza | i contratti di licenza | ліцензійна угода | Accetta il contratto di licenza. | Прийми ліцензійну угоду. | z
+modello_di_segnalazione | il modello di segnalazione | i modelli di segnalazione | шаблон задачі | Usa il modello di segnalazione. | Використай шаблон задачі. | gn
+guida_di_stile | la guida di stile | le guide di stile | посібник зі стилю | La guida di stile vieta le tabulazioni. | Посібник зі стилю забороняє табуляцію. | gu
+primo_contributo | il primo contributo | i primi contributi | перший внесок | È il mio primo contributo. | Це мій перший внесок. | r
+firma_digitale | la firma digitale | le firme digitali | цифровий підпис | Serve la firma digitale. | Потрібен цифровий підпис. | gi
+registro_delle_modifiche | il registro delle modifiche | i registri delle modifiche | журнал змін | Aggiorna il registro delle modifiche. | Онови журнал змін. | ch

@@ -1,0 +1,145 @@
+# B2 частина 11. Формат як у words_0_a1_1.txt.
+
+## idioms10 | Ідіоми 10 | B2 | 11
+mettere_le_cose_in_chiaro | mettere le cose in chiaro | - | розставити все по місцях | Vorrei mettere le cose in chiaro. | Я хотів би все прояснити. | ch
+darsela_a_gambe | darsela a gambe | - | накивати п'ятами | Quando ha visto l'orso, ha dovuto darsela a gambe. | Побачивши ведмедя, він мусив накивати п'ятами. | r
+a_gambe_levate | a gambe levate | - | щодуху, стрімголов | È scappato a gambe levate. | Він утік щодуху. | -
+restare_a_bocca_asciutta | restare a bocca asciutta | - | лишитися ні з чим | Non voglio restare a bocca asciutta. | Я не хочу лишитися з носом. | sc
+pagarne_le_conseguenze | pagarne le conseguenze | - | розхльобувати наслідки | Dovrai pagarne le conseguenze. | Тобі доведеться розхльобувати наслідки. | gu
+leccare_i_piedi | leccare i piedi | - | підлещуватися | Non mi piace leccare i piedi al capo. | Не люблю підлещуватися до начальника. | doppie
+rimettersi_in_carreggiata | rimettersi in carreggiata | - | повернутися на правильний шлях | È riuscito a rimettersi in carreggiata. | Йому вдалося повернутися на правильний шлях. | cia
+
+## deduction | Здогадки про минуле | B2 | 11
+sara_stato | sarà stato | - | мабуть, був | Sarà stato il gatto. | Мабуть, це був кіт. | accento
+non_puo_essere_stato | non può essere stato | - | не міг бути | Non può essere stato lui, dormiva. | Це не міг бути він, він спав. | doppie
+potrebbe_essere | potrebbe essere | - | міг би бути, можливо | Potrebbe essere vero. | Це може бути правдою. | doppie
+con_ogni_probabilita | con ogni probabilità | - | найімовірніше | Con ogni probabilità è in ritardo. | Найімовірніше, він запізнюється. | gn
+sicuramente | sicuramente | - | напевно | Sicuramente ha perso il treno. | Він напевно запізнився на потяг. | r
+evidentemente | evidentemente | - | очевидно | Evidentemente nessuno lo sapeva. | Очевидно, ніхто цього не знав. | -
+a_giudicare_da | a giudicare da | - | судячи з | A giudicare da come mangia, ha fame. | Судячи з того, як він їсть, він голодний. | cia
+
+## tenancy | Оренда житла | B2 | 11
+subaffittare | subaffittare | - | здавати в суборенду | È vietato subaffittare la stanza. | Здавати кімнату в суборенду заборонено. | doppie
+aumento_dell_affitto | l'aumento dell'affitto | gli aumenti dell'affitto | підвищення орендної плати | L'aumento dell'affitto è troppo alto. | Підвищення оренди завелике. | doppie
+sfratto | lo sfratto | gli sfratti | виселення | Ha ricevuto lo sfratto. | Він отримав повідомлення про виселення. | art_lo
+consegna_delle_chiavi | la consegna delle chiavi | - | передача ключів | La consegna delle chiavi è lunedì. | Передача ключів у понеділок. | gn
+imbiancare | imbiancare | - | білити, фарбувати стіни | Prima di uscire devo imbiancare. | Перед виїздом мені треба пофарбувати стіни. | -
+verbale_di_consegna | il verbale di consegna | i verbali di consegna | акт передачі | Firma il verbale di consegna. | Підпиши акт передачі. | gn
+spese_condominiali | le spese condominiali | - | плата за утримання будинку | Le spese condominiali sono salite. | Плата за утримання будинку зросла. | s_z
+
+## damp | Вологість у квартирі | B2 | 11
+arieggiare | arieggiare | - | провітрювати | Devi arieggiare la stanza. | Треба провітрити кімнату. | cia
+spalancare_la_finestra | spalancare la finestra | - | відчинити вікно навстіж | Prova a spalancare la finestra. | Спробуй відчинити вікно навстіж. | -
+deumidificatore | il deumidificatore | i deumidificatori | осушувач повітря | Il deumidificatore è pieno d'acqua. | Осушувач повний води. | r
+spiffero | lo spiffero | gli spifferi | протяг | C'è uno spiffero dalla porta. | Від дверей протяг. | art_lo
+macchia_di_muffa | la macchia di muffa | le macchie di muffa | пляма плісняви | La macchia di muffa sembra l'Italia. | Пляма плісняви схожа на Італію. | ch
+condensa | la condensa | - | конденсат | C'è condensa sui vetri. | На шибках конденсат. | -
+igrometro | l'igrometro | gli igrometri | гігрометр | L'igrometro segna settanta. | Гігрометр показує сімдесят. | stress3
+
+## complaints2 | Офіційна скарга | B2 | 11
+reclamo_scritto | il reclamo scritto | i reclami scritti | письмова скарга | Ho mandato un reclamo scritto. | Я надіслав письмову скаргу. | doppie
+fissare_un_termine | fissare un termine | - | встановити строк | Bisogna fissare un termine. | Треба встановити строк. | doppie
+rivolgersi_a_un_avvocato | rivolgersi a un avvocato | - | звернутися до адвоката | Conviene rivolgersi a un avvocato. | Варто звернутися до адвоката. | doppie
+mediazione | la mediazione | le mediazioni | медіація, посередництво | Proviamo con la mediazione. | Спробуймо медіацію. | z
+disservizio | il disservizio | i disservizi | збій в обслуговуванні | Ci scusiamo per il disservizio. | Вибачте за збій в обслуговуванні. | z
+lettera_di_reclamo | la lettera di reclamo | le lettere di reclamo | лист-скарга | Ho scritto una lettera di reclamo. | Я написав лист-скаргу. | doppie
+riduzione_dell_affitto | la riduzione dell'affitto | - | зменшення орендної плати | Chiedo la riduzione dell'affitto. | Я прошу зменшити оренду. | z
+
+## wellness | Відпочинок для тіла й душі | B2 | 11
+terme | le terme | - | термальні купальні | Andiamo alle terme! | Ходімо в терми! | r
+sauna | la sauna | le saune | сауна | In sauna perdo gli occhiali. | У сауні я гублю окуляри. | stress3
+massaggio | il massaggio | i massaggi | масаж | Che bel massaggio! | Який гарний масаж! | cia
+bagno_turco | il bagno turco | i bagni turchi | парова лазня | Il bagno turco è caldissimo. | У паровій лазні дуже гаряче. | gn
+fango_termale | il fango termale | i fanghi termali | лікувальна грязь | Il fango termale fa bene alla pelle. | Лікувальна грязь корисна для шкіри. | r
+vasca_idromassaggio | la vasca idromassaggio | le vasche idromassaggio | джакузі | La vasca idromassaggio è rotta. | Джакузі зламане. | cia
+staccare_dal_lavoro | staccare dal lavoro | - | відпочити від роботи | Ho bisogno di staccare dal lavoro. | Мені треба відпочити від роботи. | doppie
+
+## productivity | Продуктивність | B2 | 11
+procrastinazione | la procrastinazione | - | прокрастинація | Combatto la procrastinazione. Domani. | Я борюся з прокрастинацією. Завтра. | z
+cose_da_fare | le cose da fare | - | справи, які треба зробити | Le cose da fare sono infinite. | Справам немає кінця. | s_z
+gestione_del_tempo | la gestione del tempo | - | керування часом | La gestione del tempo si impara. | Керувати часом можна навчитися. | gi
+concentrato | concentrato | - | зосереджений | Zitti, sono concentrato! | Тихо, я зосереджений! | ci
+concentrazione | la concentrazione | - | зосередженість | Il rumore disturba la concentrazione. | Шум заважає зосередженню. | z
+fare_una_pausa | fare una pausa | - | робити перерву | È ora di fare una pausa. | Час зробити перерву. | s_z
+fare_piu_cose_insieme | fare più cose insieme | - | робити кілька справ одразу | Non so fare più cose insieme. | Я не вмію робити кілька справ одразу. | s_z
+
+## green_travel | Екологічні подорожі | B2 | 11
+viaggio_in_treno | il viaggio in treno | i viaggi in treno | подорож потягом | Il viaggio in treno è rilassante. | Подорож потягом розслабляє. | cia
+treno_notturno | il treno notturno | i treni notturni | нічний потяг | Prendo il treno notturno per Lecce. | Я їду нічним потягом до Лечче. | doppie
+impronta_ecologica | l'impronta ecologica | - | екологічний слід | Vorrei ridurre la mia impronta ecologica. | Я хотів би зменшити свій екологічний слід. | gi
+rispettoso_dell_ambiente | rispettoso dell'ambiente | - | безпечний для довкілля | È un viaggio rispettoso dell'ambiente. | Це екологічна подорож. | doppie
+turismo_lento | il turismo lento | - | повільний туризм | Il turismo lento è di moda. | Повільний туризм у моді. | r
+condivisione_dell_auto | la condivisione dell'auto | - | спільна поїздка авто | La condivisione dell'auto conviene. | Спільні поїздки авто вигідні. | doppie
+vacanza_in_bicicletta | la vacanza in bicicletta | le vacanze in bicicletta | велосипедна відпустка | Facciamo una vacanza in bicicletta. | Ми їдемо у велосипедну відпустку. | z
+
+## conservation | Охорона природи | B2 | 11
+tutela_degli_animali | la tutela degli animali | - | захист тварин | Lavora per la tutela degli animali. | Він працює в захисті тварин. | gli
+riserva_naturale | la riserva naturale | le riserve naturali | заповідник | Nella riserva naturale vivono i lupi. | У заповіднику живуть вовки. | s_z
+a_rischio_di_estinzione | a rischio di estinzione | - | під загрозою вимирання | Il panda è a rischio di estinzione. | Панда під загрозою вимирання. | ch
+reintrodurre | reintrodurre | - | повертати (вид у природу) | Vogliono reintrodurre l'orso. | Хочуть повернути ведмедя в природу. | doppie
+biodiversita | la biodiversità | - | біорізноманіття | La biodiversità è una ricchezza. | Біорізноманіття — це багатство. | accento
+bracconaggio | il bracconaggio | - | браконьєрство | Il bracconaggio è un reato. | Браконьєрство — це злочин. | cia
+in_via_di_estinzione | in via di estinzione | - | зникомий (про вид) | È una specie in via di estinzione. | Це зникомий вид. | z
+
+## languages | Вивчення мов | B2 | 11
+lingua_madre | la lingua madre | - | рідна мова | La mia lingua madre è l'ucraino. | Моя рідна мова — українська. | gu
+lingua_straniera | la lingua straniera | le lingue straniere | іноземна мова | Ogni lingua straniera apre una porta. | Кожна іноземна мова відчиняє двері. | gu
+bilingue | bilingue | - | двомовний | Mia figlia è bilingue. | Моя донька двомовна. | gu
+plurilinguismo | il plurilinguismo | - | багатомовність | Il plurilinguismo è normale. | Багатомовність — це нормально. | gu
+lingua_ufficiale | la lingua ufficiale | le lingue ufficiali | офіційна мова | Qual è la lingua ufficiale? | Яка офіційна мова? | gu
+padronanza | la padronanza | - | володіння (мовою) | Ha una buona padronanza dell'italiano. | Він добре володіє італійською. | z
+scambio_linguistico | lo scambio linguistico | gli scambi linguistici | мовний тандем | Cerco uno scambio linguistico. | Я шукаю мовного партнера. | art_lo
+
+## accents | Акценти й діалекти | B2 | 11
+accento_tonico | l'accento tonico | gli accenti tonici | наголос | Dove cade l'accento tonico? | Куди падає наголос? | doppie
+intonazione | l'intonazione | le intonazioni | інтонація | L'intonazione cambia tutto. | Інтонація змінює все. | z
+tono_di_voce | il tono di voce | i toni di voce | тон голосу | Non mi piace il tuo tono di voce. | Мені не подобається твій тон. | ci
+farfugliare | farfugliare | - | бурмотіти, лепетати | Smetti di farfugliare! | Годі бурмотіти! | gli
+scandire | scandire | - | чітко вимовляти | Devi scandire le parole. | Треба чітко вимовляти слова. | -
+italiano_standard | l'italiano standard | - | літературна італійська | Parla un italiano standard. | Він говорить літературною італійською. | art_l
+parlata | la parlata | le parlate | говірка | Riconosco la parlata di Napoli. | Я впізнаю неаполітанську говірку. | -
+
+## insurance_claims | Страхові випадки | B2 | 11
+perito | il perito | i periti | експерт-оцінювач | Il perito viene domani. | Експерт прийде завтра. | r
+sinistro | il sinistro | i sinistri | страховий випадок | Devo denunciare il sinistro. | Мені треба заявити про страховий випадок. | -
+contraente | il contraente | i contraenti | страхувальник, сторона договору | Il contraente deve firmare. | Страхувальник має підписати. | r
+assicurazione_sulla_casa | l'assicurazione sulla casa | le assicurazioni sulla casa | страхування житла | Ho l'assicurazione sulla casa. | У мене застраховане житло. | z
+entita_del_danno | l'entità del danno | - | розмір збитку | L'entità del danno è chiara. | Розмір збитку зрозумілий. | accento
+franchigia | la franchigia | le franchigie | франшиза (у страхуванні) | La franchigia è di cento euro. | Франшиза — сто євро. | ch
+massimale | il massimale | i massimali | максимальна страхова сума | Il massimale è basso. | Страхова сума невелика. | doppie
+
+## it_memory | Пам'ять програми | B2 | 11
+perdita_di_memoria | la perdita di memoria | le perdite di memoria | витік пам'яті | Il programma ha una perdita di memoria. | У програмі витік пам'яті. | -
+pila | la pila | le pile | стек; батарейка | Metti il valore sulla pila. | Поклади значення на стек. | -
+memoria_dinamica | la memoria dinamica | - | динамічна пам'ять | È nella memoria dinamica. | Це в динамічній пам'яті. | -
+liberare_la_memoria | liberare la memoria | - | звільнити пам'ять | Ricordati di liberare la memoria. | Не забудь звільнити пам'ять. | r
+puntatore | il puntatore | i puntatori | вказівник | Il puntatore è nullo. | Вказівник порожній. | -
+raccolta_dei_rifiuti | la raccolta dei rifiuti | - | збирання сміття | La raccolta dei rifiuti è automatica. | Збирання сміття автоматичне. | doppie
+sovraccaricare | sovraccaricare | - | перевантажувати | Non sovraccaricare il sistema. | Не перевантажуй систему. | doppie
+
+## it_ui | Елементи інтерфейсу | B2 | 11
+elemento_interattivo | l'elemento interattivo | gli elementi interattivi | елемент керування | È un elemento interattivo. | Це елемент керування. | doppie
+casella_da_spuntare | la casella da spuntare | le caselle da spuntare | прапорець (у формі) | C'è una casella da spuntare. | Є прапорець, який треба поставити. | doppie
+animazione | l'animazione | le animazioni | анімація | L'animazione è fluida. | Анімація плавна. | z
+menu_a_tendina2 | il menu a tendina | i menu a tendina | випадне меню | Apri il menu a tendina. | Відкрий випадне меню. | -
+barra_di_navigazione | la barra di navigazione | le barre di navigazione | панель навігації | La barra di navigazione è in alto. | Панель навігації вгорі. | z
+finestra_a_comparsa | la finestra a comparsa | le finestre a comparsa | спливне вікно | Chiudi la finestra a comparsa. | Закрий спливне вікно. | -
+indicatore_di_caricamento | l'indicatore di caricamento | gli indicatori di caricamento | індикатор завантаження | L'indicatore di caricamento gira. | Індикатор завантаження крутиться. | art_l
+
+## ai_params | Налаштування моделі | B2 | 11
+soglia | la soglia | le soglie | поріг | La soglia è troppo alta. | Поріг зависокий. | gli
+numero_massimo_di_token | il numero massimo di token | - | максимальна кількість токенів | Imposta il numero massimo di token. | Задай максимальну кількість токенів. | doppie
+seme_casuale | il seme casuale | i semi casuali | початкове число | Usa lo stesso seme casuale. | Використай те саме початкове число. | s_z
+istruzione_di_sistema | l'istruzione di sistema | le istruzioni di sistema | системний промпт | Cambia l'istruzione di sistema. | Зміни системний промпт. | z
+sequenza_di_arresto | la sequenza di arresto | le sequenze di arresto | стоп-послідовність | Aggiungi una sequenza di arresto. | Додай стоп-послідовність. | qu
+deterministico | deterministico | - | детермінований | Il risultato è deterministico. | Результат детермінований. | stress3
+casualita | la casualità | - | випадковість | Riduci la casualità. | Зменш випадковість. | accento
+
+## docs_design | Проєктні документи | B2 | 11
+documento_di_progetto | il documento di progetto | i documenti di progetto | проєктний документ | Leggi il documento di progetto. | Прочитай проєктний документ. | doppie
+scelta_progettuale | la scelta progettuale | le scelte progettuali | проєктне рішення | È una scelta progettuale. | Це проєктне рішення. | sc
+alternativa | l'alternativa | le alternative | альтернатива | Non c'è alternativa. | Альтернативи немає. | art_l
+pesare_i_pro_e_i_contro | pesare i pro e i contro | - | зважити за і проти | Bisogna pesare i pro e i contro. | Треба зважити за і проти. | s_z
+questione_aperta | la questione aperta | le questioni aperte | відкрите питання | Resta una questione aperta. | Лишається відкрите питання. | qu
+situazione_di_partenza | la situazione di partenza | - | вихідна ситуація | Descrivi la situazione di partenza. | Опиши вихідну ситуацію. | z
+approccio | l'approccio | gli approcci | підхід | È un approccio nuovo. | Це новий підхід. | cia

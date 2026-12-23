@@ -1,0 +1,145 @@
+# B2 частина 4. Формат як у words_0_a1_1.txt.
+
+## idioms4 | Ідіоми 4 | B2 | 4
+tastare_il_terreno | tastare il terreno | - | обережно розвідувати | Prima vorrei tastare il terreno. | Спершу я хотів би розвідати ґрунт. | doppie
+gettare_benzina_sul_fuoco | gettare benzina sul fuoco | - | підливати олії у вогонь | Non gettare benzina sul fuoco! | Не підливай олії у вогонь! | z_dz
+sentire_puzza_di_bruciato | sentire puzza di bruciato | - | відчути підступ | Comincio a sentire puzza di bruciato. | Я починаю відчувати підступ. | cia
+passare_inosservato | passare inosservato | - | лишитися непоміченим | Un elefante non può passare inosservato. | Слон не може лишитися непоміченим. | doppie
+levarsi_di_torno | levarsi di torno | - | забиратися геть | È ora di levarsi di torno. | Час забиратися геть. | -
+avere_i_nervi_a_pezzi | avere i nervi a pezzi | - | бути на межі нервового зриву | Non è bello avere i nervi a pezzi. | Нерви на межі — це неприємно. | z
+in_fretta_e_furia | in fretta e furia | - | похапцем | Siamo partiti in fretta e furia. | Ми виїхали похапцем. | doppie
+
+## phrasal5 | Корисні дієслова B2, 2 | B2 | 4
+esaurire | esaurire | - | вичерпати, витратити до кінця | Rischiamo di esaurire l'acqua. | У нас може закінчитися вода. | s_z
+aggiornarsi | aggiornarsi | - | бути в курсі нового, оновлюватися | Un medico deve aggiornarsi. | Лікар має стежити за новим. | cia
+smascherare | smascherare | - | викрити | Vuole smascherare il ladro. | Він хоче викрити злодія. | ch
+procurarsi | procurarsi | - | роздобути | È difficile procurarsi i biglietti. | Важко роздобути квитки. | -
+trattenersi | trattenersi | - | стримуватися | Non riesce a trattenersi dal ridere. | Він не може стриматися від сміху. | doppie
+sottrarsi | sottrarsi | - | ухилятися | Nessuno può sottrarsi alle tasse. | Ніхто не може ухилитися від податків. | doppie
+calare | calare | - | спадати, зменшуватися | I prezzi cominciano a calare. | Ціни починають спадати. | r
+
+## wishes | Жаль і мрії | B2 | 4
+se_potessi | se potessi | - | якби я міг | Se potessi, dormirei fino a mezzogiorno. | Якби я міг, я б спав до полудня. | doppie
+voglia_di_viaggiare | la voglia di viaggiare | - | жага подорожей | In primavera mi prende la voglia di viaggiare. | Навесні мене охоплює жага подорожей. | gli
+sarebbe_bello_se | sarebbe bello se | - | було б чудово, якби | Sarebbe bello se nevicasse. | Було б чудово, якби пішов сніг. | doppie
+se_fossi | se fossi | - | якби я був | Se fossi un gatto, dormirei sempre. | Якби я був котом, то весь час спав би. | doppie
+voglia_matta | la voglia matta | le voglie matte | шалене бажання | Ho una voglia matta di gelato. | Шалено хочу морозива. | gli
+sogno_nel_cassetto | il sogno nel cassetto | i sogni nel cassetto | заповітна мрія | Ho un sogno nel cassetto. | У мене є заповітна мрія. | gn
+sprecare_un_occasione | sprecare un'occasione | - | змарнувати нагоду | È un peccato sprecare un'occasione così. | Шкода змарнувати таку нагоду. | doppie
+
+## persuasion | Переконання | B2 | 4
+indurre | indurre | - | спонукати, схилити | Mi vuole indurre a comprare. | Він хоче схилити мене до покупки. | doppie
+far_cambiare_idea | far cambiare idea | - | переконати змінити думку | È difficile far cambiare idea al nonno. | Дідуся важко переконати змінити думку. | -
+convincente | convincente | - | переконливий | È una scusa poco convincente. | Це не дуже переконлива відмовка. | ci
+esortare | esortare | - | закликати | Vorrei esortare tutti a votare. | Я хотів би закликати всіх голосувати. | s_z
+ammettere_la_sconfitta | ammettere la sconfitta | - | визнати поразку | Non vuole ammettere la sconfitta. | Він не хоче визнати поразку. | doppie
+pretesto | il pretesto | i pretesti | привід, відмовка | Cerca un pretesto per non venire. | Він шукає приводу не прийти. | -
+ragione_principale | la ragione principale | le ragioni principali | головна причина | La ragione principale è il prezzo. | Головна причина — ціна. | cia
+
+## media2 | Медіа і соцмережі | B2 | 4
+visibilita | la visibilità | - | видимість, охоплення | Il post ha molta visibilità. | Допис має велике охоплення. | accento
+condividere_un_post | condividere un post | - | поділитися дописом | Mi piace condividere un post divertente. | Я люблю поділитися смішним дописом. | r
+commenti_d_odio | i commenti d'odio | - | коментарі з ненавистю | Il sito cancella i commenti d'odio. | Сайт видаляє коментарі з ненавистю. | doppie
+bolla_informativa | la bolla informativa | le bolle informative | інформаційна бульбашка | Viviamo in una bolla informativa. | Ми живемо в інформаційній бульбашці. | doppie
+disinformazione | la disinformazione | - | дезінформація | La disinformazione corre veloce. | Дезінформація швидко шириться. | z
+seguace | il seguace | i seguaci | послідовник | Ha un solo seguace: sua madre. | У нього один послідовник: його мама. | gu
+diventare_virale | diventare virale | - | ставати вірусним | Il video può diventare virale. | Відео може стати вірусним. | -
+
+## psychology | Психологія | B2 | 4
+subconscio | il subconscio | - | підсвідомість | Il subconscio vuole la pizza. | Підсвідомість хоче піци. | sc
+rimuovere | rimuovere | - | витісняти, усувати | La mente può rimuovere i ricordi. | Розум може витісняти спогади. | stress3
+autostima | l'autostima | - | самооцінка | Ha poca autostima. | У нього низька самооцінка. | art_l
+trauma | il trauma | i traumi | травма | È stato un trauma. | Це була травма. | stress3
+modello_di_comportamento | il modello di comportamento | i modelli di comportamento | модель поведінки | È un modello di comportamento tipico. | Це типова модель поведінки. | doppie
+percezione | la percezione | le percezioni | сприйняття | La percezione del tempo cambia. | Сприйняття часу змінюється. | z
+ossessivo | ossessivo | - | нав'язливий | È un pensiero ossessivo. | Це нав'язлива думка. | doppie
+
+## innovation | Інновації | B2 | 4
+svolta | la svolta | le svolte | перелом, прорив | È una svolta importante. | Це важливий прорив. | -
+innovativo | innovativo | - | новаторський | È un metodo innovativo. | Це новаторський метод. | doppie
+prototipo | il prototipo | i prototipi | прототип | Il prototipo è di cartone. | Прототип із картону. | stress3
+brevettare | brevettare | - | запатентувати | Vuole brevettare un ombrello per cani. | Він хоче запатентувати парасольку для собак. | doppie
+pioniere | il pioniere | i pionieri | першопроходець | È un pioniere del volo. | Він першопроходець авіації. | -
+fattibile | fattibile | - | здійсненний | Il progetto è fattibile. | Проєкт здійсненний. | stress3
+ingegno | l'ingegno | - | винахідливість | Ci vuole ingegno. | Потрібна винахідливість. | gn
+
+## urban | Місто майбутнього | B2 | 4
+urbanistica | l'urbanistica | - | містобудування | Studia urbanistica. | Він вивчає містобудування. | stress3
+densita | la densità | le densità | щільність | La densità è altissima. | Щільність дуже висока. | accento
+area_verde | l'area verde | le aree verdi | зелена зона | Serve un'area verde. | Потрібна зелена зона. | art_l
+zona_a_traffico_limitato | la zona a traffico limitato | le zone a traffico limitato | зона обмеженого руху | Ho preso una multa nella zona a traffico limitato. | Я отримав штраф у зоні обмеженого руху. | z_dz
+mezzi_pubblici | i mezzi pubblici | - | громадський транспорт | Uso solo i mezzi pubblici. | Я їжджу лише громадським транспортом. | z_dz
+affitto_calmierato | l'affitto calmierato | gli affitti calmierati | оренда за обмеженою ціною | Cerco una casa ad affitto calmierato. | Я шукаю житло за обмеженою ціною. | doppie
+citta_intelligente | la città intelligente | le città intelligenti | розумне місто | Una città intelligente risparmia energia. | Розумне місто заощаджує енергію. | accento
+
+## marketing | Маркетинг | B2 | 4
+pubblico_di_riferimento | il pubblico di riferimento | - | цільова аудиторія | Il pubblico di riferimento sono i nonni. | Цільова аудиторія — дідусі й бабусі. | doppie
+notorieta_del_marchio | la notorietà del marchio | - | впізнаваність бренду | La notorietà del marchio cresce. | Впізнаваність бренду зростає. | accento
+campagna_pubblicitaria | la campagna pubblicitaria | le campagne pubblicitarie | рекламна кампанія | La campagna pubblicitaria parte oggi. | Рекламна кампанія стартує сьогодні. | gn
+punto_di_forza | il punto di forza | i punti di forza | сильна сторона | Il punto di forza è il prezzo. | Сильна сторона — ціна. | z
+fidelizzazione_dei_clienti | la fidelizzazione dei clienti | - | утримання клієнтів | Punta sulla fidelizzazione dei clienti. | Він робить ставку на утримання клієнтів. | z
+spot_pubblicitario | lo spot pubblicitario | gli spot pubblicitari | рекламний ролик | Lo spot pubblicitario dura dieci secondi. | Рекламний ролик триває десять секунд. | art_lo
+slogan | lo slogan | gli slogan | гасло | Lo slogan è facile da ricordare. | Гасло легко запам'ятати. | art_lo
+
+## interview2 | Співбесіда 2 | B2 | 4
+pregi_e_difetti | pregi e difetti | - | сильні та слабкі сторони | Mi parli dei suoi pregi e difetti. | Розкажіть про свої сильні та слабкі сторони. | doppie
+aspettative_salariali | le aspettative salariali | - | очікувана зарплата | Quali sono le sue aspettative salariali? | Яку зарплату ви очікуєте? | doppie
+trattabile | trattabile | - | за домовленістю (про ціну) | Lo stipendio è trattabile. | Зарплата за домовленістю. | stress3
+periodo_di_prova | il periodo di prova | i periodi di prova | випробувальний термін | Il periodo di prova dura tre mesi. | Випробувальний термін — три місяці. | -
+preavviso | il preavviso | i preavvisi | попередження про звільнення | Ho un mese di preavviso. | Я маю попередити за місяць. | doppie
+giornata_di_prova | la giornata di prova | le giornate di prova | пробний день | Facciamo una giornata di prova. | Проведемо пробний день. | cia
+percorso_professionale | il percorso professionale | i percorsi professionali | кар'єрний шлях | Ha un percorso professionale insolito. | У нього незвичайний кар'єрний шлях. | doppie
+
+## disputes | Суперечки і згода | B2 | 4
+disposto_al_compromesso | disposto al compromesso | - | готовий до компромісу | Nessuno è disposto al compromesso. | Ніхто не готовий до компромісу. | doppie
+motivo_di_litigio | il motivo di litigio | i motivi di litigio | причина сварки | Il telecomando è un motivo di litigio. | Пульт — причина сварок. | cia
+appianare | appianare | - | залагодити | Vorrei appianare la questione. | Я хотів би залагодити це питання. | doppie
+divergenza_di_opinioni | la divergenza di opinioni | le divergenze di opinioni | розбіжність думок | C'è una divergenza di opinioni. | Є розбіжність думок. | z
+rancoroso | rancoroso | - | злопам'ятний | Il gatto è rancoroso. | Кіт злопам'ятний. | s_z
+mediatore | il mediatore | i mediatori | посередник | Serve un mediatore. | Потрібен посередник. | r
+terreno_comune | il terreno comune | - | спільна основа | Cerchiamo un terreno comune. | Ми шукаємо спільну основу. | doppie
+
+## linkers4 | Зв'язки в тексті 4 | B2 | 4
+tanto_piu_che | tanto più che | - | тим паче що | Resto a casa, tanto più che piove. | Лишуся вдома, тим паче що дощить. | ch
+ciononostante | ciononostante | - | проте, попри це | È stanco, ciononostante balla. | Він утомлений, проте танцює. | cia
+per_non_parlare_di | per non parlare di | - | не кажучи вже про | È lento, per non parlare di suo fratello. | Він повільний, не кажучи вже про його брата. | r
+nonostante | nonostante | - | незважаючи на | Usciamo nonostante la pioggia. | Виходимо, незважаючи на дощ. | -
+mentre | mentre | - | тоді як; поки | Io cucino mentre lui guarda. | Я готую, тоді як він дивиться. | r
+a_condizione_che | a condizione che | - | за умови, що | Vengo a condizione che ci sia il dolce. | Прийду за умови, що буде десерт. | ch
+di_conseguenza | di conseguenza | - | як наслідок | Ha piovuto; di conseguenza, niente mare. | Ішов дощ, отже, моря не буде. | gu
+
+## it_testing | Тестування | B2 | 4
+copertura_dei_test | la copertura dei test | - | покриття тестами | La copertura dei test è bassa. | Покриття тестами низьке. | -
+test_di_regressione | il test di regressione | i test di regressione | регресійний тест | Il test di regressione è passato. | Регресійний тест пройшов. | doppie
+caso_di_prova | il caso di prova | i casi di prova | тестовий випадок | Aggiungi un caso di prova. | Додай тестовий випадок. | s_z
+fallire | fallire | - | провалюватися, зазнати невдачі | Il test non può fallire. E invece… | Тест не може провалитися. А проте… | doppie
+mock | il mock | i mock | заглушка, мок | Usa un mock per il server. | Використай мок для сервера. | -
+prova_di_carico | la prova di carico | le prove di carico | навантажувальний тест | La prova di carico è stanotte. | Навантажувальний тест сьогодні вночі. | r
+riproducibile | riproducibile | - | відтворюваний | L'errore è riproducibile. | Помилка відтворювана. | stress3
+
+## it_db | Бази даних | B2 | 4
+query | la query | le query | SQL-запит | La query è lenta. | Запит повільний. | qu
+tabella_del_database | la tabella del database | le tabelle del database | таблиця бази даних | Crea la tabella del database. | Створи таблицю бази даних. | doppie
+chiave_primaria | la chiave primaria | le chiavi primarie | первинний ключ | Manca la chiave primaria. | Бракує первинного ключа. | ch
+chiave_esterna | la chiave esterna | le chiavi esterne | зовнішній ключ | La chiave esterna collega due tabelle. | Зовнішній ключ зв'язує дві таблиці. | ch
+annullare_le_modifiche | annullare le modifiche | - | відкотити зміни | Puoi annullare le modifiche. | Можеш відкотити зміни. | ch
+indice_del_database | l'indice del database | gli indici del database | індекс бази даних | L'indice del database accelera la ricerca. | Індекс бази даних прискорює пошук. | ci
+migrazione_dello_schema | la migrazione dello schema | le migrazioni dello schema | міграція схеми | La migrazione dello schema è riuscita. | Міграція схеми вдалася. | ch
+
+## ai_vision | ШІ: зображення і голос | B2 | 4
+riconoscimento_delle_immagini | il riconoscimento delle immagini | - | розпізнавання зображень | Il riconoscimento delle immagini vede un cane. | Розпізнавання зображень бачить собаку. | sc
+riconoscimento_facciale | il riconoscimento facciale | - | розпізнавання облич | Il riconoscimento facciale non riconosce i gemelli. | Розпізнавання облич не розрізняє близнюків. | sc
+riconoscimento_vocale | il riconoscimento vocale | - | розпізнавання мовлення | Il riconoscimento vocale funziona offline. | Розпізнавання мовлення працює офлайн. | sc
+sintesi_vocale | la sintesi vocale | - | синтез мовлення | La sintesi vocale legge il libro. | Синтез мовлення читає книжку. | s_z
+didascalia | la didascalia | le didascalie | підпис до зображення | La didascalia è sbagliata. | Підпис неправильний. | accento_i
+pixel | il pixel | i pixel | піксель | C'è un pixel rosso. | Там червоний піксель. | -
+individuare | individuare | - | виявляти, знаходити | Riesce a individuare ogni oggetto. | Він уміє виявити кожен об'єкт. | -
+
+## docs_paper | Наукові статті | B2 | 4
+sintesi_iniziale | la sintesi iniziale | le sintesi iniziali | анотація, стислий виклад | Leggo solo la sintesi iniziale. | Я читаю лише анотацію. | z
+rivista_scientifica | la rivista scientifica | le riviste scientifiche | науковий журнал | È uscito su una rivista scientifica. | Це вийшло в науковому журналі. | sc
+revisione_paritaria | la revisione paritaria | - | рецензування | La revisione paritaria dura mesi. | Рецензування триває місяцями. | s_z
+bibliografia | la bibliografia | le bibliografie | бібліографія | La bibliografia occupa dieci pagine. | Бібліографія займає десять сторінок. | accento_i
+campione_statistico | il campione statistico | i campioni statistici | вибірка | Il campione statistico è troppo piccolo. | Вибірка замала. | -
+statisticamente_rilevante | statisticamente rilevante | - | статистично значущий | Il risultato è statisticamente rilevante. | Результат статистично значущий. | -
+metodologia | la metodologia | le metodologie | методологія | La metodologia è chiara. | Методологія зрозуміла. | accento_i

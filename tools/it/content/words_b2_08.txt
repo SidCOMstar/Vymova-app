@@ -1,0 +1,145 @@
+# B2 частина 8. Формат як у words_0_a1_1.txt.
+
+## idioms8 | Ідіоми 8 | B2 | 8
+andare_avanti_a_testa_bassa | andare avanti a testa bassa | - | пертися напролом | Non puoi andare avanti a testa bassa. | Не можна пертися напролом. | doppie
+stare_con_le_mani_in_mano | stare con le mani in mano | - | сидіти склавши руки | Non so stare con le mani in mano. | Я не вмію сидіти склавши руки. | r
+dare_sui_nervi | dare sui nervi | - | діяти на нерви | Riesce a dare sui nervi a tutti. | Він уміє діяти всім на нерви. | -
+stare_in_campana | stare in campana | - | бути насторожі | Con lui devi stare in campana. | З ним треба бути насторожі. | r
+prendere_per_oro_colato | prendere per oro colato | - | сприймати за чисту монету | Non prendere per oro colato tutto quello che dice. | Не сприймай усе, що він каже, за чисту монету. | -
+ingoiare_il_rospo | ingoiare il rospo | - | змиритися з неприємним | Ho dovuto ingoiare il rospo. | Мені довелося змиритися. | r
+non_esagerare | non esagerare | - | не перебільшувати | Ti prego di non esagerare. | Прошу, не перебільшуй. | gi
+
+## verb_patterns | Дієслово + інфінітив | B2 | 8
+fingere_di | fingere di | - | вдавати, що | Smetti di fingere di dormire! | Годі вдавати, що спиш! | gi
+rischiare_di | rischiare di | - | ризикувати, загрожувати | Così possiamo rischiare di perdere tutto. | Так ми ризикуємо втратити все. | ch
+essere_solito | essere solito | - | мати звичку | Pare essere solito arrivare tardi. | Здається, він має звичку спізнюватися. | doppie
+valere_la_pena | valere la pena | - | бути вартим | Può valere la pena provare. | Можливо, варто спробувати. | -
+rifiutarsi_di | rifiutarsi di | - | відмовлятися | Rifiutarsi di pagare è un reato. | Відмовлятися платити — це злочин. | r
+senza_dire_niente | senza dire niente | - | нічого не кажучи | È uscito senza dire niente. | Він вийшов, нічого не кажучи. | z
+anziche | anziché | - | замість того щоб | Dorme anziché studiare. | Він спить, замість того щоб учитися. | accento
+
+## emergency_care | Невідкладна допомога | B2 | 8
+posizione_di_sicurezza | la posizione di sicurezza | - | стабільне бокове положення | Mettilo nella posizione di sicurezza. | Поклади його на бік. | z
+massaggio_cardiaco | il massaggio cardiaco | i massaggi cardiaci | непрямий масаж серця | Sai fare il massaggio cardiaco? | Ти вмієш робити масаж серця? | cia
+defibrillatore | il defibrillatore | i defibrillatori | дефібрилятор | Il defibrillatore è all'ingresso. | Дефібрилятор біля входу. | doppie
+autoambulanza | l'autoambulanza | le autoambulanze | швидка допомога (авто) | L'autoambulanza arriva subito. | Швидка вже їде. | z
+svenuto | svenuto | - | непритомний | L'uomo è svenuto. | Чоловік знепритомнів. | -
+respirazione_artificiale | la respirazione artificiale | - | штучне дихання | Comincia la respirazione artificiale. | Починай штучне дихання. | cia
+soccorritore | il soccorritore | i soccorritori | рятівник | Il soccorritore è rimasto calmo. | Рятівник зберіг спокій. | doppie
+
+## social_issues | Соціальні проблеми | B2 | 8
+mancanza_di_alloggi | la mancanza di alloggi | - | нестача житла | La mancanza di alloggi è grave. | Нестача житла серйозна. | z
+dipendenza_dal_gioco | la dipendenza dal gioco | - | ігрова залежність | La dipendenza dal gioco rovina le famiglie. | Ігрова залежність руйнує родини. | cia
+disuguaglianza | la disuguaglianza | le disuguaglianze | нерівність | La disuguaglianza aumenta. | Нерівність зростає. | gli
+emarginazione | l'emarginazione | - | відчуження від суспільства | Lottiamo contro l'emarginazione. | Ми боремося з відчуженням. | z
+poverta_infantile | la povertà infantile | - | дитяча бідність | La povertà infantile è una vergogna. | Дитяча бідність — це ганьба. | accento
+sussidio | il sussidio | i sussidi | соціальна допомога | Riceve un sussidio. | Він отримує соціальну допомогу. | doppie
+quartiere_difficile | il quartiere difficile | i quartieri difficili | проблемний район | È cresciuto in un quartiere difficile. | Він виріс у проблемному районі. | qu
+
+## schooling | Освітня система | B2 | 8
+scuola_elementare | la scuola elementare | le scuole elementari | початкова школа | La scuola elementare dura cinque anni. | Початкова школа триває п'ять років. | -
+scuola_media | la scuola media | le scuole medie | середня школа (11–14 років) | Va alla scuola media. | Він ходить до середньої школи. | -
+liceo | il liceo | i licei | ліцей | Il liceo dura cinque anni. | Ліцей триває п'ять років. | ci
+istituto_tecnico | l'istituto tecnico | gli istituti tecnici | технічне училище | Frequenta l'istituto tecnico. | Він учиться в технічному училищі. | art_l
+maturita | la maturità | - | випускні іспити; зрілість | Ha fatto la maturità a luglio. | Він склав випускні іспити в липні. | accento
+scuola_dell_obbligo | la scuola dell'obbligo | - | обов'язкове навчання | La scuola dell'obbligo finisce a sedici anni. | Обов'язкове навчання закінчується в шістнадцять. | doppie
+scuola_materna | la scuola materna | le scuole materne | дитячий садок | Alla scuola materna si dorme dopo pranzo. | У садку сплять після обіду. | -
+
+## adventure | Екстрим і пригоди | B2 | 8
+paracadutismo | il paracadutismo | - | стрибки з парашутом | Il paracadutismo non fa per me. | Стрибки з парашутом — це не для мене. | r
+rafting | il rafting | - | рафтинг | Facciamo rafting sul fiume. | Ми займаємося рафтингом на річці. | -
+rischioso | rischioso | - | ризикований | È troppo rischioso. | Це надто ризиковано. | ch
+ebbrezza | l'ebbrezza | le ebbrezze | сп'яніння, захват | Amo l'ebbrezza della velocità. | Я люблю захват від швидкості. | z
+avventura | l'avventura | le avventure | пригода | È stata un'avventura. | Це була пригода. | doppie
+scarica_di_adrenalina | la scarica di adrenalina | le scariche di adrenalina | викид адреналіну | Che scarica di adrenalina! | Який викид адреналіну! | -
+salto_con_l_elastico | il salto con l'elastico | - | банджі-джампінг | Il nonno prova il salto con l'elastico. | Дідусь пробує банджі-джампінг. | -
+
+## dating | Побачення | B2 | 8
+app_di_incontri | l'app di incontri | le app di incontri | застосунок для знайомств | Si sono conosciuti su un'app di incontri. | Вони познайомилися в застосунку для знайомств. | doppie
+primo_appuntamento | il primo appuntamento | i primi appuntamenti | перше побачення | Al primo appuntamento ha portato la mamma. | На перше побачення він привів маму. | doppie
+appuntamento_al_buio | l'appuntamento al buio | gli appuntamenti al buio | побачення наосліп | È un appuntamento al buio. | Це побачення наосліп. | doppie
+corteggiare | corteggiare | - | залицятися | Sa ancora corteggiare la moglie. | Він і досі вміє залицятися до дружини. | cia
+dare_buca | dare buca | - | не прийти на побачення | Non mi dare buca! | Не підведи мене, прийди! | -
+avere_una_cotta | avere una cotta | - | бути закоханим | Alla sua età è normale avere una cotta. | У його віці закохатися — це нормально. | doppie
+farfalle_nello_stomaco | le farfalle nello stomaco | - | метелики в животі | Ho le farfalle nello stomaco. O la fame. | У мене метелики в животі. Або голод. | doppie
+
+## digital_life | Цифрове життя | B2 | 8
+tempo_davanti_allo_schermo | il tempo davanti allo schermo | - | екранний час | Riduci il tempo davanti allo schermo. | Зменш екранний час. | ch
+cellulare | il cellulare | i cellulari | мобільний телефон | Il cellulare è scarico. | Мобільний розрядився. | doppie
+disintossicazione_digitale | la disintossicazione digitale | - | цифровий детокс | Una settimana di disintossicazione digitale! | Тиждень цифрового детоксу! | z
+dipendente_dal_telefono | dipendente dal telefono | - | залежний від телефона | È dipendente dal telefono. | Він залежний від телефона. | -
+scorrere_all_infinito | scorrere all'infinito | - | безкінечно гортати | Smetti di scorrere all'infinito! | Годі безкінечно гортати! | doppie
+notifica_push | la notifica push | le notifiche push | пуш-сповіщення | È arrivata una notifica push. | Прийшло пуш-сповіщення. | -
+staccare_tutto | staccare tutto | - | усе вимкнути, відпочити від мережі | Domenica vorrei staccare tutto. | У неділю я хотів би все вимкнути. | doppie
+
+## local_council | Місцева влада | B2 | 8
+consiglio_comunale | il consiglio comunale | i consigli comunali | міська рада | Il consiglio comunale discute dei piccioni. | Міська рада обговорює голубів. | gli
+ufficio_anagrafe | l'ufficio anagrafe | gli uffici anagrafe | відділ реєстрації громадян | L'ufficio anagrafe chiude a mezzogiorno. | Відділ реєстрації зачиняється опівдні. | cia
+assemblea | l'assemblea | le assemblee | збори | L'assemblea comincia alle otto. | Збори починаються о восьмій. | doppie
+amministrazione_comunale | l'amministrazione comunale | le amministrazioni comunali | міська адміністрація | L'amministrazione comunale ripara la strada. | Міська адміністрація ремонтує дорогу. | z
+giunta | la giunta | le giunte | міська управа | La giunta si riunisce il lunedì. | Управа збирається в понеділок. | cia
+partecipazione | la partecipazione | le partecipazioni | участь | Serve più partecipazione. | Потрібно більше участі. | z
+bilancio_comunale | il bilancio comunale | i bilanci comunali | бюджет міста | Il bilancio comunale è piccolo. | Бюджет міста невеликий. | cia
+
+## customer_service | Служба підтримки | B2 | 8
+numero_verde | il numero verde | i numeri verdi | безкоштовна гаряча лінія | Chiama il numero verde. | Телефонуй на безкоштовну лінію. | r
+rimanere_in_linea | rimanere in linea | - | лишатися на лінії | La preghiamo di rimanere in linea. | Просимо лишатися на лінії. | -
+assistenza_clienti | l'assistenza clienti | - | підтримка клієнтів | L'assistenza clienti suona Vivaldi. | У підтримці клієнтів грає Вівальді. | z
+richiesta_di_informazioni | la richiesta di informazioni | le richieste di informazioni | запит на інформацію | È una richiesta di informazioni. | Це запит на інформацію. | ch
+richiamare_piu_tardi | richiamare più tardi | - | передзвонити пізніше | Può richiamare più tardi? | Можете передзвонити пізніше? | ch
+numero_della_pratica | il numero della pratica | i numeri delle pratiche | номер звернення | Qual è il numero della pratica? | Який номер звернення? | doppie
+operatore | l'operatore | gli operatori | оператор, працівник підтримки | L'operatore è occupato. | Оператор зайнятий. | art_l
+
+## expressions | Сталі вирази | B2 | 8
+prendere_in_esame | prendere in esame | - | розглядати | Dobbiamo prendere in esame la proposta. | Нам треба розглянути пропозицію. | s_z
+sollevare_una_questione | sollevare una questione | - | порушити питання | Vorrei sollevare una questione. | Я хотів би порушити одне питання. | qu
+fare_uso_di | fare uso di | - | користуватися | È vietato fare uso di telefoni. | Користуватися телефонами заборонено. | s_z
+esprimere_un_parere | esprimere un parere | - | висловити думку | Posso esprimere un parere? | Можна висловити думку? | r
+tenere_conto_di | tenere conto di | - | брати до уваги | Bisogna tenere conto di tutto. | Треба все брати до уваги. | -
+prendere_congedo | prendere congedo | - | прощатися | È ora di prendere congedo. | Час прощатися. | gi
+cogliere_l_occasione | cogliere l'occasione | - | скористатися нагодою | Vorrei cogliere l'occasione per ringraziarvi. | Я хотів би скористатися нагодою і подякувати вам. | gli
+
+## pet_care2 | Улюбленці і ветеринар | B2 | 8
+assicurazione_per_animali | l'assicurazione per animali | le assicurazioni per animali | страхування тварин | L'assicurazione per animali costa poco. | Страхування тварин недороге. | z
+dog_sitter | il dog sitter | i dog sitter | доглядач собак | Il dog sitter viene a mezzogiorno. | Доглядач собак приходить опівдні. | doppie
+tiragraffi | il tiragraffi | i tiragraffi | дряпка для кота | Il gatto preferisce il divano al tiragraffi. | Кіт воліє диван, а не дряпку. | doppie
+addestratore | l'addestratore | gli addestratori | дресирувальник | L'addestratore ha più pazienza di me. | Дресирувальник терплячіший за мене. | doppie
+museruola | la museruola | le museruole | намордник | In treno serve la museruola. | У потязі потрібен намордник. | s_z
+premietto | il premietto | i premietti | ласощі (для тварини) | Seduto! Ecco il premietto. | Сидіти! Ось тобі ласощі. | doppie
+spazzolare | spazzolare | - | розчісувати (шерсть) | Devo spazzolare il cane. | Мені треба розчесати собаку. | z
+
+## it_scaling | Масштабування | B2 | 8
+ridimensionare | ridimensionare | - | змінювати розмір, масштабувати | Dobbiamo ridimensionare il sistema. | Нам треба масштабувати систему. | -
+bilanciatore_di_carico | il bilanciatore di carico | i bilanciatori di carico | балансувальник навантаження | Il bilanciatore di carico divide il traffico. | Балансувальник розподіляє трафік. | cia
+in_orizzontale | in orizzontale | - | горизонтально | È meglio crescere in orizzontale. | Краще масштабуватися горизонтально. | z_dz
+replica | la replica | le repliche | репліка; повтор (передачі) | La replica è in sola lettura. | Репліка лише для читання. | stress3
+elasticita | l'elasticità | - | еластичність | L'elasticità ha un prezzo. | Еластичність має свою ціну. | accento
+nodo | il nodo | i nodi | вузол | Un nodo è caduto. | Один вузол упав. | -
+picco_di_traffico | il picco di traffico | i picchi di traffico | пік навантаження | A Natale c'è un picco di traffico. | На Різдво буває пік навантаження. | doppie
+
+## it_checkout | Онлайн-платежі | B2 | 8
+fornitore_di_pagamenti | il fornitore di pagamenti | i fornitori di pagamenti | платіжний провайдер | Cambiamo il fornitore di pagamenti. | Ми змінюємо платіжного провайдера. | r
+carta_prepagata | la carta prepagata | le carte prepagate | передплачена картка | Pago con la carta prepagata. | Я плачу передплаченою карткою. | -
+conferma_dell_ordine | la conferma dell'ordine | le conferme dell'ordine | підтвердження замовлення | È arrivata la conferma dell'ordine. | Прийшло підтвердження замовлення. | doppie
+storno | lo storno | gli storni | повернення платежу | Ho chiesto lo storno. | Я попросив повернути платіж. | art_lo
+carrello_degli_acquisti | il carrello degli acquisti | - | кошик покупок | Il carrello degli acquisti è vuoto. | Кошик порожній. | gli
+concludere_l_acquisto | concludere l'acquisto | - | завершити покупку | Clicca per concludere l'acquisto. | Натисни, щоб завершити покупку. | qu
+ricevuta_di_pagamento | la ricevuta di pagamento | le ricevute di pagamento | квитанція про оплату | Conserva la ricevuta di pagamento. | Збережи квитанцію про оплату. | ci
+
+## ai_eval | Оцінювання ШІ | B2 | 8
+valutazione | la valutazione | le valutazioni | оцінювання | La valutazione è automatica. | Оцінювання автоматичне. | z
+parametro_di_confronto | il parametro di confronto | i parametri di confronto | бенчмарк, показник для порівняння | È un buon parametro di confronto. | Це добрий показник для порівняння. | r
+insieme_di_prova | l'insieme di prova | gli insiemi di prova | тестовий набір | L'insieme di prova è segreto. | Тестовий набір секретний. | art_l
+metrica | la metrica | le metriche | метрика | La metrica non dice tutto. | Метрика не каже всього. | stress3
+tasso_di_successo | il tasso di successo | i tassi di successo | частка успіхів | Il tasso di successo è del novanta per cento. | Частка успіхів — дев'яносто відсотків. | doppie
+giudizio_umano | il giudizio umano | i giudizi umani | людська оцінка | Il giudizio umano resta importante. | Людська оцінка лишається важливою. | cia
+classifica | la classifica | le classifiche | рейтинг | È primo in classifica. | Він перший у рейтингу. | stress3
+
+## docs_runbook | Інструкція на випадок аварії | B2 | 8
+piano_d_emergenza | il piano d'emergenza | i piani d'emergenza | план дій в аварії | Apri il piano d'emergenza. | Відкрий план дій в аварії. | z
+passare_al_livello_superiore | passare al livello superiore | - | передати на вищий рівень | È ora di passare al livello superiore. | Час передати це на вищий рівень. | doppie
+ripristino | il ripristino | i ripristini | відновлення | Il ripristino è completato. | Відновлення завершено. | stress3
+blocco_del_sistema | il blocco del sistema | i blocchi del sistema | збій системи | Il blocco del sistema è durato un'ora. | Збій системи тривав годину. | doppie
+analisi_dell_incidente | l'analisi dell'incidente | le analisi dell'incidente | розбір інциденту | Domani facciamo l'analisi dell'incidente. | Завтра робимо розбір інциденту. | doppie
+reperibilita | la reperibilità | - | чергування на виклик | Questa settimana ho la reperibilità. | Цього тижня я чергую на виклик. | accento
+limitare_i_danni | limitare i danni | - | обмежити шкоду | Prima bisogna limitare i danni. | Спершу треба обмежити шкоду. | doppie

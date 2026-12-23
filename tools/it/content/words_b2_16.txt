@@ -1,0 +1,145 @@
+# B2 частина 16. Формат як у words_0_a1_1.txt.
+
+## idioms13 | Ідіоми 13 | B2 | 16
+scottarsi_le_dita | scottarsi le dita | - | обпектися (на чомусь) | È meglio non scottarsi le dita. | Краще не обпікатися на таких справах. | doppie
+fare_le_cose_alla_carlona | fare le cose alla carlona | - | робити абияк, похапцем | Non mi piace fare le cose alla carlona. | Я не люблю робити абияк. | doppie
+saltare_all_occhio | saltare all'occhio | - | впадати в око | L'errore deve saltare all'occhio. | Помилка має впадати в око. | ch
+appeso_a_un_filo | appeso a un filo | - | на волосині | Il contratto è appeso a un filo. | Контракт висить на волосині. | doppie
+sparare_ai_passeri_col_cannone | sparare ai passeri col cannone | - | стріляти з гармати по горобцях | È come sparare ai passeri col cannone. | Це як стріляти з гармати по горобцях. | doppie
+filare_liscio | filare liscio | - | іти як по маслу | Tutto sembra filare liscio. | Усе, здається, йде як по маслу. | sc
+essere_nelle_grazie_di | essere nelle grazie di | - | бути в когось у фаворі | Vuole essere nelle grazie di tutti. | Він хоче подобатися всім. | z
+
+## media_spin | Медіа і репутація | B2 | 16
+immagine_pubblica | l'immagine pubblica | - | імідж | Cura la sua immagine pubblica. | Він дбає про свій імідж. | doppie
+reputazione | la reputazione | le reputazioni | репутація | Ha una pessima reputazione. | У нього жахлива репутація. | z
+campagna_d_immagine | la campagna d'immagine | le campagne d'immagine | іміджева кампанія | La campagna d'immagine è fallita. | Іміджева кампанія провалилася. | gn
+gestione_della_crisi | la gestione della crisi | - | кризовий менеджмент | La gestione della crisi è difficile. | Керувати кризою важко. | doppie
+clamore | il clamore | i clamori | розголос, галас | Il caso ha suscitato clamore. | Справа набула розголосу. | r
+fare_notizia | fare notizia | - | потрапити в заголовки | Il gatto del sindaco riesce sempre a fare notizia. | Кіт мера завжди потрапляє в новини. | z
+credibilita | la credibilità | - | довіра, достовірність | Ha perso credibilità. | Він утратив довіру. | accento
+
+## press | Прес-служба | B2 | 16
+comunicato_stampa | il comunicato stampa | i comunicati stampa | пресреліз | Il comunicato stampa è uscito. | Пресреліз вийшов. | -
+conferenza_stampa | la conferenza stampa | le conferenze stampa | пресконференція | La conferenza stampa è alle undici. | Пресконференція об одинадцятій. | z
+portavoce | il portavoce | i portavoce | речник | Il portavoce non commenta. | Речник не коментує. | ci
+smentita | la smentita | le smentite | спростування | È arrivata la smentita. | Надійшло спростування. | -
+sotto_embargo | sotto embargo | - | під ембарго (новина) | La notizia è sotto embargo. | Новина під ембарго. | doppie
+rassegna_stampa | la rassegna stampa | le rassegne stampa | огляд преси | Leggo la rassegna stampa. | Я читаю огляд преси. | gn
+nota_ufficiale | la nota ufficiale | le note ufficiali | офіційна заява | Pubblicano una nota ufficiale. | Публікують офіційну заяву. | cia
+
+## elections | Вибори | B2 | 16
+affluenza_alle_urne | l'affluenza alle urne | - | явка виборців | L'affluenza alle urne è alta. | Явка виборців висока. | z
+proiezione | la proiezione | le proiezioni | попередній прогноз; показ фільму | È solo la prima proiezione. | Це лише перший прогноз. | z
+sondaggio | il sondaggio | i sondaggi | опитування | Secondo il sondaggio vince il gelato. | За опитуванням перемагає морозиво. | cia
+ballottaggio | il ballottaggio | i ballottaggi | другий тур | Si va al ballottaggio. | Буде другий тур. | cia
+collegio_elettorale | il collegio elettorale | i collegi elettorali | виборчий округ | È il nostro collegio elettorale. | Це наш виборчий округ. | cia
+risultato_elettorale | il risultato elettorale | i risultati elettorali | результат виборів | Aspettiamo il risultato elettorale. | Ми чекаємо на результат виборів. | doppie
+voto_postale | il voto postale | i voti postali | голосування поштою | Il voto postale è comodo. | Голосувати поштою зручно. | -
+
+## parliament | Парламент | B2 | 16
+camera_dei_deputati | la Camera dei deputati | - | Палата депутатів | La Camera dei deputati vota oggi. | Палата депутатів голосує сьогодні. | -
+gruppo_parlamentare | il gruppo parlamentare | i gruppi parlamentari | фракція | Il gruppo parlamentare è diviso. | Фракція розділена. | doppie
+lettura_della_legge | la lettura della legge | - | читання законопроєкту | È la prima lettura della legge. | Це перше читання законопроєкту. | doppie
+commissione_parlamentare | la commissione parlamentare | le commissioni parlamentari | парламентський комітет | La commissione parlamentare si riunisce domani. | Парламентський комітет збирається завтра. | doppie
+mozione_di_sfiducia | la mozione di sfiducia | le mozioni di sfiducia | вотум недовіри | Presentano una mozione di sfiducia. | Вони вносять вотум недовіри. | cia
+seduta_plenaria | la seduta plenaria | le sedute plenarie | пленарне засідання | Durante la seduta plenaria qualcuno dorme. | Під час пленарного засідання хтось спить. | r
+senato | il Senato | - | Сенат | Il Senato ha approvato la legge. | Сенат схвалив закон. | -
+
+## diplomacy | Дипломатія | B2 | 16
+ambasciatore | l'ambasciatore | gli ambasciatori | посол | L'ambasciatore parla cinque lingue. | Посол говорить п'ятьма мовами. | sc
+trattative | le trattative | - | переговори | Le trattative sono in corso. | Переговори тривають. | doppie
+accordo_di_pace | l'accordo di pace | gli accordi di pace | мирна угода | Firmano un accordo di pace. | Підписують мирну угоду. | doppie
+sanzione | la sanzione | le sanzioni | санкція | È una sanzione economica. | Це економічна санкція. | z
+fare_da_mediatore | fare da mediatore | - | бути посередником | La Svizzera può fare da mediatore. | Швейцарія може бути посередником. | r
+visita_di_stato | la visita di Stato | le visite di Stato | державний візит | È una visita di Stato. | Це державний візит. | s_z
+cessate_il_fuoco | il cessate il fuoco | - | припинення вогню | Chiedono un cessate il fuoco. | Вони вимагають припинення вогню. | doppie
+
+## archaeology | Археологія | B2 | 16
+scavi | gli scavi | - | розкопки | Gli scavi durano da vent'anni. | Розкопки тривають двадцять років. | -
+reperto | il reperto | i reperti | знахідка (археологічна) | Il reperto è romano. | Знахідка римська. | r
+rovina | la rovina | le rovine | руїна | Sotto la metro c'è un'antica rovina. | Під метро є давня руїна. | -
+fossile | il fossile | i fossili | скам'янілість | Ho trovato un fossile. | Я знайшов скам'янілість. | stress3
+eta_della_pietra | l'età della pietra | - | кам'яна доба | Il coltello è dell'età della pietra. | Ніж кам'яної доби. | accento
+archeologo | l'archeologo | gli archeologi | археолог | L'archeologo è felice: ha trovato un piatto rotto. | Археолог щасливий: він знайшов розбиту тарілку. | stress3
+necropoli | la necropoli | le necropoli | некрополь, давнє місце поховання | La necropoli è etrusca. | Некрополь етруський. | stress3
+
+## performing_arts | Театр, опера, балет | B2 | 16
+opera_lirica | l'opera lirica | le opere liriche | опера | L'opera lirica dura quattro ore. | Опера триває чотири години. | art_l
+balletto | il balletto | i balletti | балет | Andiamo a vedere il balletto. | Ходімо дивитися балет. | doppie
+compagnia_teatrale | la compagnia teatrale | le compagnie teatrali | театральна трупа | La compagnia teatrale è giovane. | Трупа молода. | accento_i
+messa_in_scena | la messa in scena | le messe in scena | постановка | La messa in scena è moderna. | Постановка сучасна. | sc
+direttore_d_orchestra | il direttore d'orchestra | i direttori d'orchestra | диригент | Il direttore d'orchestra ha perso la bacchetta. | Диригент загубив паличку. | ch
+scenografia | la scenografia | le scenografie | сценографія | La scenografia è magnifica. | Сценографія чудова. | accento_i
+aria_d_opera | l'aria d'opera | le arie d'opera | арія | Canta un'aria d'opera sotto la doccia. | Він співає арію в душі. | art_l
+
+## visual_art | Образотворче мистецтво | B2 | 16
+dipinto_a_olio | il dipinto a olio | i dipinti a olio | картина олією | È un dipinto a olio. | Це картина олією. | -
+acquerello | l'acquerello | gli acquerelli | акварель | Dipinge un acquerello. | Він малює акварель. | qu
+pennellata | la pennellata | le pennellate | мазок пензля | La pennellata è veloce. | Мазок швидкий. | doppie
+natura_morta | la natura morta | le nature morte | натюрморт | Ho mangiato la natura morta. | Я з'їв натюрморт. | r
+autoritratto | l'autoritratto | gli autoritratti | автопортрет | Il suo autoritratto mi guarda. | Його автопортрет дивиться на мене. | doppie
+prospettiva | la prospettiva | le prospettive | перспектива | La prospettiva è perfetta. | Перспектива бездоганна. | doppie
+xilografia | la xilografia | le xilografie | гравюра на дереві | È una xilografia giapponese. | Це японська гравюра. | accento_i
+
+## auctions | Аукціони | B2 | 16
+asta | l'asta | le aste | аукціон, торги | L'asta comincia alle tre. | Аукціон починається о третій. | art_l
+offerta_piu_alta | l'offerta più alta | le offerte più alte | найвища ставка | È l'offerta più alta. | Це найвища ставка. | doppie
+mettere_all_asta | mettere all'asta | - | продавати з молотка | Vogliono mettere all'asta la villa. | Віллу хочуть продати з молотка. | doppie
+banditore | il banditore | i banditori | аукціоніст | Il banditore parla velocissimo. | Аукціоніст говорить дуже швидко. | -
+valore_stimato | il valore stimato | i valori stimati | оціночна вартість | Il valore stimato è di mille euro. | Оціночна вартість — тисяча євро. | r
+base_d_asta | la base d'asta | le basi d'asta | стартова ціна | La base d'asta è bassa. | Стартова ціна низька. | s_z
+aggiudicarsi | aggiudicarsi | - | виграти (на торгах) | Vuole aggiudicarsi il quadro. | Він хоче виграти картину. | cia
+
+## collecting | Колекціонування | B2 | 16
+collezionista | il collezionista | i collezionisti | колекціонер | Il collezionista non presta niente. | Колекціонер нічого не позичає. | z
+valore_da_collezione | il valore da collezione | - | колекційна цінність | Ha un certo valore da collezione. | Це має колекційну цінність. | z
+pezzo_da_collezione | il pezzo da collezione | i pezzi da collezione | колекційна річ | È un pezzo da collezione. | Це колекційна річ. | z
+rarita | la rarità | le rarità | рідкість | È una vera rarità. | Це справжня рідкість. | accento
+errore_di_stampa | l'errore di stampa | gli errori di stampa | брак друку, друкарська помилка | Il francobollo ha un errore di stampa. | На марці брак друку. | doppie
+prima_edizione | la prima edizione | le prime edizioni | перше видання | È la prima edizione. | Це перше видання. | z
+mania_di_collezionare | la mania di collezionare | - | пристрасть до колекціонування | La mania di collezionare riempie la casa. | Пристрасть до колекціонування заповнює дім. | accento_i
+
+## work_contracts | Види зайнятості | B2 | 16
+lavoretto | il lavoretto | i lavoretti | підробіток | Ho trovato un lavoretto. | Я знайшов підробіток. | doppie
+posto_fisso | il posto fisso | i posti fissi | постійна посада | La mamma sogna il posto fisso per me. | Мама мріє про постійну посаду для мене. | doppie
+a_tempo_determinato | a tempo determinato | - | строковий (договір) | Il contratto è a tempo determinato. | Договір строковий. | r
+a_tempo_indeterminato | a tempo indeterminato | - | безстроковий (договір) | Finalmente a tempo indeterminato! | Нарешті безстроковий договір! | -
+lavoro_interinale | il lavoro interinale | - | тимчасова робота через агенцію | Il lavoro interinale paga poco. | За тимчасову роботу мало платять. | r
+contratto_a_progetto | il contratto a progetto | i contratti a progetto | договір підряду | Ho un contratto a progetto. | У мене договір підряду. | doppie
+partita_iva | la partita IVA | le partite IVA | статус ФОП (в Італії) | Ho aperto la partita IVA. | Я відкрив ФОП. | r
+
+## it_ux | Дизайн досвіду користувача | B2 | 16
+guidare_l_utente | guidare l'utente | - | скеровувати користувача | Il sito deve guidare l'utente. | Сайт має скеровувати користувача. | gu
+esperienza_utente | l'esperienza utente | - | досвід користувача | L'esperienza utente è pessima. | Досвід користувача жахливий. | z
+facilita_d_uso | la facilità d'uso | - | зручність використання | Conta la facilità d'uso. | Важлива зручність використання. | accento
+percorso_dell_utente | il percorso dell'utente | i percorsi dell'utente | шлях користувача | Il percorso dell'utente è lungo. | Шлях користувача довгий. | doppie
+test_con_gli_utenti | il test con gli utenti | i test con gli utenti | тестування з користувачами | Domani c'è il test con gli utenti. | Завтра тестування з користувачами. | gli
+utente_tipo | l'utente tipo | gli utenti tipo | типовий користувач, персона | L'utente tipo ha quarant'anni. | Типовому користувачеві сорок років. | art_l
+schema_della_pagina | lo schema della pagina | gli schemi della pagina | вайрфрейм | Disegno lo schema della pagina. | Я малюю вайрфрейм. | art_lo
+
+## it_analytics | Аналітика продукту | B2 | 16
+indicatore_chiave | l'indicatore chiave | gli indicatori chiave | ключовий показник | È un indicatore chiave. | Це ключовий показник. | ch
+imbuto | l'imbuto | gli imbuti | воронка | Metà degli utenti esce dall'imbuto. | Половина користувачів випадає з воронки. | art_l
+tasso_di_conversione | il tasso di conversione | i tassi di conversione | конверсія | Il tasso di conversione cresce. | Конверсія зростає. | doppie
+frequenza_di_rimbalzo | la frequenza di rimbalzo | le frequenze di rimbalzo | показник відмов | La frequenza di rimbalzo è alta. | Показник відмов високий. | qu
+gruppo_di_utenti | il gruppo di utenti | i gruppi di utenti | когорта, група користувачів | Seguiamo un gruppo di utenti. | Ми відстежуємо групу користувачів. | doppie
+durata_della_sessione | la durata della sessione | - | тривалість сесії | La durata della sessione è breve. | Сесія коротка. | doppie
+monitoraggio_degli_eventi | il monitoraggio degli eventi | - | відстеження подій | Attiva il monitoraggio degli eventi. | Увімкни відстеження подій. | gli
+
+## ai_attacks | Атаки на ШІ | B2 | 16
+istruzione_nascosta | l'istruzione nascosta | le istruzioni nascoste | прихована вказівка | La pagina contiene un'istruzione nascosta. | Сторінка містить приховану вказівку. | z
+avvelenamento_dei_dati | l'avvelenamento dei dati | - | отруєння даних | L'avvelenamento dei dati è subdolo. | Отруєння даних підступне. | doppie
+esempio_ingannevole | l'esempio ingannevole | gli esempi ingannevoli | змагальний приклад | È un esempio ingannevole. | Це змагальний приклад. | doppie
+furto_del_modello | il furto del modello | i furti del modello | крадіжка моделі | Temono il furto del modello. | Вони бояться крадіжки моделі. | doppie
+aggiramento_del_blocco | l'aggiramento del blocco | gli aggiramenti del blocco | обхід блокування | È un aggiramento del blocco. | Це обхід блокування. | doppie
+inganno | l'inganno | gli inganni | обман | Il modello non vede l'inganno. | Модель не бачить обману. | doppie
+filtro_di_protezione | il filtro di protezione | i filtri di protezione | захисний фільтр | Il filtro di protezione è attivo. | Захисний фільтр увімкнено. | z
+
+## docs_api_ref | Документація API | B2 | 16
+documentazione_dell_api | la documentazione dell'API | - | довідник API | La documentazione dell'API è chiara. | Довідник API зрозумілий. | z
+esempio_di_codice | l'esempio di codice | gli esempi di codice | приклад коду | Copia l'esempio di codice. | Скопіюй приклад коду. | ci
+parametro_obbligatorio | il parametro obbligatorio | i parametri obbligatori | обов'язковий параметр | È un parametro obbligatorio. | Це обов'язковий параметр. | doppie
+formato_della_risposta | il formato della risposta | i formati della risposta | формат відповіді | Il formato della risposta è cambiato. | Формат відповіді змінився. | doppie
+intestazione_della_richiesta | l'intestazione della richiesta | le intestazioni della richiesta | заголовок запиту | Manca l'intestazione della richiesta. | Бракує заголовка запиту. | ch
+richiesta_di_esempio | la richiesta di esempio | le richieste di esempio | приклад запиту | Prova la richiesta di esempio. | Спробуй приклад запиту. | ch
+parametro_dell_url | il parametro dell'URL | i parametri dell'URL | параметр в URL | Aggiungi il parametro dell'URL. | Додай параметр в URL. | doppie
