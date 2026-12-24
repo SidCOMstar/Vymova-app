@@ -1,0 +1,668 @@
+# sound_stress | sound | A1 | Word stress and the schwa | Наголос і ненаголошені голосні
+Наголос в англійській не позначають на письмі, тому вчи його разом зі словом. У словнику він стоїть у транскрипції перед складом: **ˈ**.
+Ненаголошені голосні слабшають до короткого нечіткого звука **ə** (шва). Це найчастіший звук мови: **a**bout, teach**er**, probl**e**m.
+| Слово | Звучить
+| about | əˈbaʊt
+@uk | banana | bəˈnɑːnə
+@usa | banana | bəˈnænə
+@uk | problem | ˈprɒbləm
+@usa | problem | ˈprɑːbləm
+= about ~ про, приблизно
+= The banana is on the table. ~ Банан на столі.
+! Не вимовляй кожну букву однаково чітко. Якщо ненаголошені склади короткі й тихі, тебе розуміють легше.
+Іноді наголос змінює частину мови: **ˈrecord** (запис) і **reˈcord** (записувати), **ˈpresent** (подарунок) і **preˈsent** (представляти).
+
+# sound_th | sound | A1 | Sounds: th, w, v, h, ng | Звуки, яких нема в українській
+**th** вимовляють із кінчиком язика між зубами. Глухий **θ**: think, three. Дзвінкий **ð**: this, mother.
+**w** — губи трубочкою, як коротке «у»: we, water. **v** — верхні зуби торкаються нижньої губи: very.
+**h** — лише легкий видих, без хрипу: house. **ng** (**ŋ**) — «н» задньою частиною язика, без «г» у кінці: sing.
+= I think this is their mother. ~ Думаю, це їхня мама.
+= We have very warm weather. ~ У нас дуже тепла погода.
+= She is singing a long song. ~ Вона співає довгу пісню.
+! Якщо сказати «сінк» замість think, вийде інше слово: **sink** (раковина). Потренуй пари в «Тренажері звуків».
+
+# sound_vowels | sound | A1 | Long and short vowels | Довгі й короткі голосні
+Довжина й якість голосного змінюють значення слова.
+| Короткий | Довгий
+| ship (корабель) | sheep (вівця)
+| full (повний) | fool (дурень)
+| live (жити) | leave (їхати геть)
+= The sheep is on the ship. ~ Вівця на кораблі.
+= I live here, but I want to leave. ~ Я живу тут, але хочу поїхати.
+Короткі голосні не просто коротші, вони ще й розслабленіші: у **ship** звук між «і» та «и».
+! Дзвінкий приголосний у кінці не оглушуй: **bad** (поганий) і **bat** (кажан) — різні слова, а голосний перед дзвінким трохи довший.
+
+@uk # sound_r | sound | A2 | The British R | Британське R
+У британській вимові **r** звучить лише перед голосним. Після голосного його не чути, а голосний стає довшим.
+@uk | Слово | Звучить
+@uk | red | red
+@uk | car | kɑː
+@uk | work | wɜːk
+@uk = My car is red. ~ Моя машина червона.
+@uk = I work in the park. ~ Я працюю в парку.
+@uk Якщо наступне слово починається з голосного, **r** повертається: **far away** звучить разом, з чутним r.
+@uk = It is not far away. ~ Це недалеко.
+@uk ! Англійське r не тремтить, як українське «р». Кінчик язика піднятий, але нічого не торкається.
+
+@usa # sound_r | sound | A2 | The American R and flap T | Американські R і T
+@usa В американській вимові **r** чути завжди, також після голосного: **car**, **work**, **teacher**. Язик не тремтить і нічого не торкається.
+@usa = My car is red. ~ Моя машина червона.
+@usa = I work in the park. ~ Я працюю в парку.
+@usa Між голосними **t** перетворюється на швидкий дзвінкий звук, схожий на коротке «д»: **water**, **better**, **city**.
+@usa = I need some water. ~ Мені потрібна вода.
+@usa = This city is getting better. ~ Це місто стає кращим.
+@usa ! Через це **writer** і **rider** звучать майже однаково. Зрозуміти допомагає речення.
+
+# sound_silent | sound | A2 | Silent letters | Німі букви
+Багато букв пишуть, але не вимовляють.
+| Букви | Приклади
+| k перед n | know, knife, knee
+| w перед r | write, wrong
+| b після m | climb, thumb
+| gh | night, daughter, though
+| l | walk, talk, half
+| t | listen, castle
+= I know the answer. ~ Я знаю відповідь.
+= Listen and write the right word. ~ Слухай і напиши правильне слово.
+= Did you climb at night? ~ Ви лізли вночі?
+
+# sound_endings | sound | A2 | Endings -s and -ed | Як читати закінчення -s і -ed
+| Закінчення | Після чого | Приклад
+| -s [s] | глухі | cats, works
+| -s [z] | дзвінкі й голосні | dogs, plays
+| -es [ɪz] | s, z, sh, ch, x | boxes, watches
+| -ed [t] | глухі | worked, washed
+| -ed [d] | дзвінкі й голосні | played, lived
+| -ed [ɪd] | t, d | wanted, needed
+@uk = She watches films and plays games. ~ Вона дивиться фільми і грає в ігри.
+@usa = She watches movies and plays games. ~ Вона дивиться фільми і грає в ігри.
+= I worked, played and wanted to sleep. ~ Я працював, грав і хотів спати.
+! Окремий склад «ід» чути лише після t і d. **Worked** — це один склад, [t] у кінці, а не «воркед».
+
+# sound_linking | sound | B1 | Linking and weak forms | Зв'язне мовлення
+У живій мові слова зливаються. Кінцевий приголосний переходить до наступного голосного: **an apple** звучить як «ə-næpl».
+Службові слова мають слабку форму: **can** kən, **to** tə, **and** ən, **of** əv.
+= I can do it. ~ Я можу це зробити.
+= A cup of tea and an apple. ~ Чашка чаю і яблуко.
+! **Can** слабке, а **can't** завжди сильне. Саме за силою, а не за «т» у кінці, їх розрізняють на слух.
+= I can swim, but I can't dive. ~ Я вмію плавати, але не вмію пірнати.
+
+# sound_intonation | sound | A2 | Intonation | Інтонація
+Голос **спадає** у ствердженнях і в питаннях зі словами what, where, why. Голос **зростає** в питаннях, на які відповідають «так» чи «ні».
+= Where do you live? ~ Де ти живеш?
+= Do you live here? ~ Ти живеш тут?
+Найважливіше слово речення вимовляють сильніше. Від цього змінюється зміст.
+= I didn't say he stole it. ~ Я не казав, що він це вкрав.
+! Рівна інтонація українською звучить нейтрально, а носію мови може здатися нудьгою чи невдоволенням. У проханнях і подяках більше грай голосом.
+
+# spell_plural | spell | A1 | Spelling the plural | Правопис множини
+| Правило | Приклад
+| звичайно + s | book → books
+| s, x, z, ch, sh + es | box → boxes
+| приголосний + y → ies | city → cities
+| голосний + y + s | day → days
+| f, fe → ves | knife → knives
+| деякі на o + es | tomato → tomatoes
+Є неправильні форми, їх треба запам'ятати: **man → men**, **woman → women**, **child → children**, **foot → feet**, **tooth → teeth**, **mouse → mice**, **person → people**. Слова **sheep** і **fish** не змінюються.
+= Two boxes and three knives. ~ Дві коробки і три ножі.
+= The children have small feet. ~ У дітей маленькі ноги.
+
+# spell_capitals | spell | A1 | Capital letters | Велика буква
+Англійською з великої букви пишуть більше слів, ніж українською:
+| Що | Приклад
+| я (завжди) | I
+| дні та місяці | Monday, July
+| мови й національності | English, Ukrainian
+| свята | Christmas
+| посада перед ім'ям | Doctor Smith
+= On Monday I speak English. ~ У понеділок я говорю англійською.
+= My birthday is in July. ~ Мій день народження в липні.
+! Пори року пишуть з малої: **spring**, **winter**.
+
+# spell_double | spell | A2 | Doubling and dropping letters | Подвоєння й випадання букв
+| Правило | Приклад
+| короткий наголошений склад: подвоюємо | stop → stopping, stopped
+| німе e випадає перед -ing | make → making
+| приголосний + y → ied, але ying | study → studied, studying
+| ie → ying | lie → lying
+| прикметник: те саме | big → bigger
+= He stopped running. ~ Він перестав бігти.
+= She studied while I was making tea. ~ Вона вчилася, поки я робив чай.
+! Якщо наголос не на останньому складі, букву не подвоюють: **open → opening**, **visit → visited**.
+@uk Британський виняток — кінцеве **l**: travel → **travelling**. Американці пишуть traveling.
+@usa Американці не подвоюють **l** у ненаголошеному складі: travel → **traveling**. Британці пишуть travelling.
+
+# spell_apostrophe | spell | A2 | The apostrophe | Апостроф
+Апостроф має дві роботи: показує **пропущені букви** (don't = do not) і **чиє** це (Anna's car).
+| Чиє | Приклад
+| один власник | my brother's room
+| множина на -s | my parents' house
+| множина без -s | the children's toys
+= It's my sister's phone. ~ Це телефон моєї сестри.
+= The dog wants its ball. ~ Собака хоче свій м'яч.
+! **It's** = it is. **Its** = його, її. У множині апостроф не ставлять: two cats, а не two cat's.
+
+# spell_homophones | spell | A2 | Sound the same, spelled differently | Звучать однаково, пишуться по-різному
+| Слово | Значення
+| their | їхній
+| there | там
+| they're | вони є
+| your | твій
+| you're | ти є
+| to | до
+| too | також, занадто
+| two | два
+= They're there with their dog. ~ Вони там зі своєю собакою.
+= You're right, your car is too small. ~ Ти маєш рацію, твоя машина замала.
+= Two friends want to come too. ~ Двоє друзів теж хочуть прийти.
+
+# spell_ie | spell | B1 | ie or ei, and silent e | ie чи ei та німе e
+Шкільне правило: **i перед e, але не після c**, коли звук довгий «і»: bel**ie**ve, p**ie**ce, але rec**ei**ve, c**ei**ling. Винятки: **seize**, **weird**, **protein**.
+Німе **e** в кінці робить голосний таким, як в алфавіті: hat → **hate**, bit → **bite**, not → **note**.
+= I believe you will receive a letter. ~ Вірю, що ти отримаєш листа.
+= I hate this hat. ~ Я ненавиджу цей капелюх.
+
+# spell_comma | spell | B1 | Commas | Кома
+Англійською ком менше, ніж українською.
+| Де | Приклад
+| після підрядного на початку | If it rains, we stay.
+| підрядне в кінці: без коми | We stay if it rains.
+| перед that: без коми | I know that he is here.
+| додаткова інформація | My son, who is five, sings.
+= I know that you are right. ~ Я знаю, що ти маєш рацію.
+= If you want, we can go. ~ Якщо хочеш, можемо піти.
+! Українці часто ставлять кому перед **that** і **because**. Англійською її там не ставлять.
+
+# spell_uk_us | spell | B1 | British and American spelling | Британський і американський правопис
+| Британський | Американський
+| colour, favourite | color, favorite
+| centre, theatre | center, theater
+| organise (і organize) | organize
+| travelling | traveling
+| defence | defense
+| programme (передача) | program
+| grey | gray
+@uk Цей застосунок вчить британського правопису. Обидва правильні, але в одному тексті тримайся одного.
+@usa Цей застосунок вчить американського правопису. Обидва правильні, але в одному тексті тримайся одного.
+@uk = Grey is my favourite colour. ~ Сірий — мій улюблений колір.
+@usa = Gray is my favorite color. ~ Сірий — мій улюблений колір.
+Дати теж різні: 5 липня британець пише **05/07**, а американець **07/05**.
+
+# gram_order | gram | A1 | Word order | Порядок слів
+В англійській майже нема відмінків, тому роль слова показує його місце: **хто + дія + що + де + коли**.
+| Хто | Дія | Що | Де, коли
+| I | drink | coffee | at home
+| Anna | reads | books | in the evening
+= I drink coffee at home in the morning. ~ Я п'ю каву вдома вранці.
+= The dog sees the cat. ~ Собака бачить кота.
+= The cat sees the dog. ~ Кіт бачить собаку.
+Прикметник стоїть перед іменником і не змінюється: **a big house, big houses**.
+! Підмет обов'язковий завжди. «Холодно» — це **It is cold**, а не «Is cold».
+
+# gram_be | gram | A1 | The verb to be | Дієслово to be
+Українською кажемо «я вдома», а англійською дієслово «бути» потрібне завжди.
+| Хто | Теперішній | Минулий
+| I | am | was
+| he, she, it | is | was
+| we, you, they | are | were
+= I am at home. ~ Я вдома.
+= She is a doctor. ~ Вона лікарка.
+= We were tired yesterday. ~ Ми вчора були втомлені.
+Для питання міняємо місцями, для заперечення додаємо **not**.
+= Are you ready? ~ Ти готовий?
+= He is not here. ~ Його тут нема.
+! Вік теж із to be: **I am thirty**, а не «I have thirty».
+
+# gram_articles | gram | A1 | Articles a, an, the | Артиклі a, an, the
+**a / an** — один із багатьох, згадуємо вперше. **the** — саме той, про який обоє знають. Без артикля — загалом про все чи про незлічуване.
+| Артикль | Коли | Приклад
+| a | перед приголосним звуком | a dog, a university
+| an | перед голосним звуком | an apple, an hour
+| the | відоме, єдине | the sun, the door
+| — | загалом | I like music.
+= I saw a dog. The dog was black. ~ Я побачив собаку. Собака був чорний.
+= Close the door, please. ~ Зачини двері, будь ласка.
+= I like music and coffee. ~ Я люблю музику й каву.
+= She is an engineer. ~ Вона інженерка.
+! Важить звук, а не буква: **an hour** (h німе), але **a university** (починається зі звука «й»).
+
+# gram_articles_geo | gram | B1 | Articles with names and places | Артиклі з назвами і місцями
+| Без артикля | З the
+| країни: Ukraine, France | the UK, the USA, the Netherlands
+| міста: Kyiv, London | річки, моря: the Dnipro, the Black Sea
+| окремі гори, озера: Hoverla | гірські ланцюги: the Carpathians
+= Ukraine is bigger than the UK. ~ Україна більша за Велику Британію.
+= The Dnipro flows through Kyiv. ~ Дніпро тече через Київ.
+Без артикля: **at home, at work, at school, in bed, by car, for breakfast**.
+! Правильно **Ukraine**, без the. Форма «the Ukraine» застаріла й для багатьох образлива.
+
+# gram_countable | gram | A1 | Much, many, some, any | Злічуване й незлічуване
+| | Злічуване | Незлічуване
+| багато | many books | much time
+| мало | few friends | little money
+| багато (будь-що) | a lot of books | a lot of time
+| скільки? | How many? | How much?
+**Some** — у ствердженнях і пропозиціях, **any** — у питаннях і запереченнях.
+= How much time do we have? ~ Скільки в нас часу?
+= I have some milk, but I don't have any eggs. ~ У мене є молоко, але нема яєць.
+= Would you like some tea? ~ Хочеш чаю?
+! Незлічувані англійською: **advice, information, news, money, furniture, luggage, work**. Не кажуть «informations», а **The news is good** має однину.
+
+# gram_pronouns | gram | A1 | Pronouns | Займенники
+| Хто | Кого, кому | Чий | Окремо
+| I | me | my | mine
+| you | you | your | yours
+| he | him | his | his
+| she | her | her | hers
+| we | us | our | ours
+| they | them | their | theirs
+= Give me your phone, please. ~ Дай мені свій телефон, будь ласка.
+= This bag is hers, not mine. ~ Ця сумка її, а не моя.
+! Українського «свій» нема: кажемо **my, your, his**. **I love my job** — «я люблю свою роботу». Речі й тварини — **it**, а не he чи she.
+
+# gram_there | gram | A1 | There is, there are | There is і there are
+Коли повідомляємо, що щось десь є, починаємо з **there is** (один) або **there are** (багато).
+= There is a cat under the table. ~ Під столом кіт.
+@uk = There are three rooms in the flat. ~ У квартирі три кімнати.
+@usa = There are three rooms in the apartment. ~ У квартирі три кімнати.
+= Is there a bank near here? ~ Тут поруч є банк?
+! Порівняй: **There is a book on the table** (що є на столі) і **The book is on the table** (де книга).
+
+# gram_questions | gram | A1 | Questions and negatives | Питання і заперечення
+Звичайним дієсловам для питання й заперечення потрібен помічник **do, does, did**. Саме дієслово тоді в початковій формі.
+| | Теперішній | Минулий
+| + | She works. | She worked.
+| ? | Does she work? | Did she work?
+| − | She doesn't work. | She didn't work.
+= Do you like fish? ~ Ти любиш рибу?
+= Where does he work? ~ Де він працює?
+= I didn't see you. ~ Я тебе не бачив.
+Коли питаємо, **хто** робить дію, помічник не потрібен.
+= Who lives here? ~ Хто тут живе?
+! Подвійного заперечення нема: «я нічого не знаю» — **I don't know anything** або **I know nothing**.
+
+# gram_prepositions | gram | A1 | At, in, on | Прийменники at, in, on
+| | Час | Місце
+| at | at 5 o'clock, at night | at the station, at home
+@uk | on | on Monday, on 5 May | on the table, on the wall
+@usa | on | on Monday, on May 5 | on the table, on the wall
+| in | in July, in 2026, in the morning | in the room, in Kyiv
+= The meeting is on Monday at ten. ~ Зустріч у понеділок о десятій.
+= I was born in July in Lviv. ~ Я народився в липні у Львові.
+= She is at work. ~ Вона на роботі.
+Рух: **to** — куди (go to work), але **go home** без to.
+! Не перекладай прийменник дослівно: **listen to** music, **wait for** a bus, **depend on** you, **afraid of** dogs.
+
+# gram_comparison | gram | A2 | Comparison | Порівняння
+| Прикметник | Вищий | Найвищий
+| короткий: cheap | cheaper | the cheapest
+| на -y: easy | easier | the easiest
+| довгий: expensive | more expensive | the most expensive
+| good | better | the best
+| bad | worse | the worst
+| far | further | the furthest
+= This phone is cheaper than that one. ~ Цей телефон дешевший за той.
+= It is the best day of my life. ~ Це найкращий день у моєму житті.
+= He is as tall as his father. ~ Він такий самий високий, як батько.
+! «Ніж» — це **than**, а не «that». Не поєднуй двох способів: **better**, а не «more better».
+
+# gram_adverbs | gram | A2 | Adverbs | Прислівники
+Прислівник зазвичай має **-ly**: quick → **quickly**, easy → **easily**. Винятки: good → **well**, fast → **fast**, hard → **hard**.
+= She speaks English well. ~ Вона добре говорить англійською.
+= He works hard. ~ Він тяжко працює.
+Слова частоти стоять перед дієсловом, але після to be: **always, usually, often, sometimes, never**.
+= I usually get up at seven. ~ Я зазвичай встаю о сьомій.
+= She is always busy. ~ Вона завжди зайнята.
+! **Hardly** не означає «тяжко»: це «майже не». **I hardly know him** — «я його майже не знаю».
+
+# gram_modals | gram | A2 | Modal verbs | Модальні дієслова
+Після них іде дієслово без to. Закінчення -s вони не мають, а do їм не потрібен.
+| Слово | Значення
+| can, could | вміти, могти
+| must | мусити (так вирішив я)
+| have to | доводиться (такі обставини)
+| should | варто, слід
+| may, might | можливо
+= Can you help me? ~ Можеш мені допомогти?
+= You should see a doctor. ~ Тобі варто піти до лікаря.
+= I have to work on Saturday. ~ Мені доводиться працювати в суботу.
+= It might rain. ~ Може піти дощ.
+! **Mustn't** — заборонено, **don't have to** — не обов'язково. Різниця велика!
+= You mustn't smoke here. ~ Тут не можна курити.
+= You don't have to come. ~ Ти не мусиш приходити.
+
+# gram_modals_past | gram | B2 | Modals about the past | Припущення й жаль про минуле
+Модальне дієслово + **have** + третя форма.
+| Форма | Значення
+| must have done | мабуть, зробив
+| can't have done | не міг зробити
+| might have done | можливо, зробив
+| should have done | треба було зробити
+= He must have forgotten. ~ Він, мабуть, забув.
+= You should have told me. ~ Треба було мені сказати.
+= She can't have seen us. ~ Вона не могла нас бачити.
+! У мовленні have слабне до «əv», тому чуємо «should-əv». Писати «should of» неправильно.
+
+# gram_gerund | gram | B1 | -ing or to? | Дієслово після дієслова: -ing чи to
+| Після них -ing | Після них to
+| enjoy, finish, avoid | want, decide, hope
+| mind, suggest, keep | need, learn, agree
+| усі прийменники | promise, plan, refuse
+= I enjoy cooking. ~ Мені подобається готувати.
+= I want to learn English. ~ Я хочу вивчити англійську.
+= Thank you for helping me. ~ Дякую, що допоміг.
+Інколи змінюється значення:
+= I stopped smoking. ~ Я кинув курити.
+= I stopped to smoke. ~ Я зупинився, щоб покурити.
+! Після **look forward to** теж -ing, бо to тут прийменник: **I look forward to seeing you**.
+
+# gram_want_sb | gram | B1 | I want you to help | Хочу, щоб ти допоміг
+Українське «хочу, щоб він…» англійською будують без that: **want + кого + to + дія**.
+= I want you to help me. ~ Я хочу, щоб ти мені допоміг.
+= She asked him to wait. ~ Вона попросила його зачекати.
+Після **make** (змусити) і **let** (дозволити) частки to нема.
+= Let me think. ~ Дай мені подумати.
+= He made me laugh. ~ Він мене розсмішив.
+! Не кажуть «I want that you help me».
+
+# gram_conditionals | gram | B1 | Conditionals | Умовні речення з if
+| Тип | If… | Головна частина
+| 0: завжди так | present | present
+| 1: реальне майбутнє | present | will
+| 2: нереальне зараз | past | would
+| 3: нереальне минуле | past perfect | would have + 3 форма
+= If you heat ice, it melts. ~ Якщо нагріти лід, він тане.
+= If it rains, we will stay at home. ~ Якщо піде дощ, ми залишимося вдома.
+= If I had more time, I would travel. ~ Якби я мав більше часу, я б подорожував.
+= If I had known, I would have called. ~ Якби я знав, я б подзвонив.
+! Після **if** не ставлять will: «if it rains», а не «if it will rain». Те саме після **when, before, after, until**, коли йдеться про майбутнє.
+
+# gram_wish | gram | B2 | I wish, if only | Шкода, що…: I wish
+Час зсувається на крок назад.
+| Про що шкодуємо | Після wish
+| теперішнє | past simple
+| минуле | past perfect
+| чужа звичка дратує | would
+= I wish I spoke French. ~ Шкода, що я не говорю французькою.
+= I wish I had bought it. ~ Шкода, що я цього не купив.
+= I wish you would listen. ~ От якби ти слухав.
+! Для всіх осіб можна **were**: **I wish I were taller**. У розмові часто кажуть і was.
+
+# gram_passive | gram | B1 | The passive | Пасив
+Коли важлива дія, а не хто її зробив: **to be + третя форма**. Виконавця додають через **by**.
+| Час | Приклад
+| теперішній | It is made in Ukraine.
+| минулий | It was made in 2020.
+| майбутній | It will be made soon.
+| present perfect | It has been made.
+= This house was built in 1900. ~ Цей будинок збудували 1900 року.
+= English is spoken here. ~ Тут говорять англійською.
+= The book was written by a doctor. ~ Книгу написав лікар.
+! Українське «мені сказали» — це пасив: **I was told**.
+Якщо хтось робить послугу для тебе: **have something done**.
+= I had my hair cut. ~ Мене підстригли.
+
+# gram_reported | gram | B1 | Reported speech | Непряма мова
+Якщо «сказав» у минулому, час зазвичай зсувається на крок назад.
+| Пряма мова | Непряма
+| I am tired. | He said he was tired.
+| I will call. | She said she would call.
+| I saw it. | He said he had seen it.
+= She said she was busy. ~ Вона сказала, що зайнята.
+= He told me he would come. ~ Він сказав мені, що прийде.
+У непрямому питанні порядок слів як у ствердженні, без do. «Чи» — **if**.
+= He asked where I lived. ~ Він запитав, де я живу.
+= She asked if I was ready. ~ Вона запитала, чи я готовий.
+! **Say** без адресата, **tell** з адресатом: said, але **told me**.
+
+# gram_relative | gram | B1 | Who, which, that, whose | Підрядні з who, which, that
+| Слово | Про кого, про що
+| who, that | люди
+| which, that | речі
+| whose | чий
+| where | місце
+= The man who called is my boss. ~ Чоловік, який дзвонив, — мій начальник.
+= This is the book that I bought. ~ Це книга, яку я купив.
+= This is the book I bought. ~ Це книга, яку я купив.
+Якщо після слова-зв'язки є підмет (I bought), **that** можна пропустити.
+! У частині між комами (додаткова інформація) that не вживають, лише who або which.
+
+# gram_tags | gram | B1 | Question tags | …, правда ж?
+Ствердження + заперечний хвостик, заперечення + стверджувальний.
+= It is cold, isn't it? ~ Холодно, правда ж?
+= You don't smoke, do you? ~ Ти ж не куриш?
+= She can swim, can't she? ~ Вона вміє плавати, правда?
+Якщо голос спадає, просто шукаємо згоди. Якщо зростає, справді питаємо.
+! Для **I am** хвостик **aren't I**: I'm late, aren't I?
+
+# gram_inversion | gram | B2 | Emphasis and inversion | Підсилення й інверсія
+Якщо речення починає заперечне слово, далі порядок як у питанні. Це формальний або емоційний стиль.
+= Never have I seen such a mess. ~ Ніколи я не бачив такого безладу.
+= Not only did he come late, but he also forgot the tickets. ~ Він не лише запізнився, а ще й забув квитки.
+Щоб виділити частину речення: **It is… that** або **What…**.
+= It was Anna who found the key. ~ Саме Анна знайшла ключ.
+@uk = What I need is a holiday. ~ Що мені треба, то це відпустка.
+@usa = What I need is a vacation. ~ Що мені треба, то це відпустка.
+Підсилення дієслова через **do**:
+= I do like your idea. ~ Мені справді подобається твоя ідея.
+
+# verb_overview | verb | A2 | The twelve tenses | Усі часи в одній таблиці
+Час відповідає на два питання: **коли** (теперішнє, минуле, майбутнє) і **як** (факт, процес, результат).
+| | Минуле | Теперішнє | Майбутнє
+| Simple (факт) | I worked | I work | I will work
+| Continuous (процес) | I was working | I am working | I will be working
+| Perfect (результат) | I had worked | I have worked | I will have worked
+| Perfect Continuous (тривало до) | I had been working | I have been working | I will have been working
+Для щоденної розмови вистачає п'яти: present simple, present continuous, past simple, present perfect і will або going to.
+= I work here. ~ Я працюю тут.
+= I am working now. ~ Я зараз працюю.
+= I worked yesterday. ~ Я працював учора.
+= I have worked here for five years. ~ Я працюю тут п'ять років.
+= I will work tomorrow. ~ Я працюватиму завтра.
+
+# verb_present_simple | verb | A1 | Present simple | Звичайний теперішній
+Звички, факти, розклад. Для he, she, it додаємо **-s**.
+| Хто | Форма
+| I, you, we, they | work
+| he, she, it | works
+= I drink tea every morning. ~ Я п'ю чай щоранку.
+= She works in a bank. ~ Вона працює в банку.
+= The train leaves at six. ~ Потяг відходить о шостій.
+Слова-підказки: **always, usually, every day, on Mondays**.
+! Найчастіша помилка — забути **-s**: **he likes**, **she has**, **it goes**. Але в питанні -s бере на себе does: **Does he like…?**
+
+# verb_present_cont | verb | A1 | Present continuous | Теперішній тривалий
+**am, is, are + -ing**: дія відбувається зараз або тимчасово. Також домовленість на найближче майбутнє.
+= I am cooking dinner now. ~ Я зараз готую вечерю.
+= She is staying with friends this week. ~ Цього тижня вона живе в друзів.
+= We are meeting at five. ~ Ми зустрічаємося о п'ятій.
+Слова-підказки: **now, at the moment, today, this week**.
+! Дієслова стану не вживають у тривалій формі: **know, want, like, need, believe, understand**. Правильно **I want**, а не «I am wanting».
+
+# verb_past_simple | verb | A1 | Past simple | Звичайний минулий
+Завершена дія в минулому, часто з відомим часом. Правильні дієслова мають **-ed**, неправильні треба вчити.
+| Дієслово | Минуле | Третя форма
+| go | went | gone
+| see | saw | seen
+| do | did | done
+| have | had | had
+| take | took | taken
+| come | came | come
+| buy | bought | bought
+| write | wrote | written
+= I went to Kyiv last week. ~ Минулого тижня я їздив до Києва.
+= She called me yesterday. ~ Вона подзвонила мені вчора.
+Слова-підказки: **yesterday, last week, two days ago, in 2020**.
+! Після **did** дієслово в початковій формі: **Did you go?**, а не «Did you went?».
+
+# verb_past_cont | verb | A2 | Past continuous | Минулий тривалий
+**was, were + -ing**: процес у певний момент минулого. Часто він тло, а коротка подія в past simple його перериває.
+= At eight I was having dinner. ~ О восьмій я вечеряв.
+= I was sleeping when you called. ~ Я спав, коли ти подзвонив.
+= While she was reading, he was cooking. ~ Поки вона читала, він готував.
+! **When I came, she cooked** означає, що вона почала готувати після мого приходу. **She was cooking** — вже готувала.
+
+# verb_future | verb | A2 | Will, going to, present continuous | Три способи сказати про майбутнє
+| Форма | Коли
+| will | рішення щойно, обіцянка, прогноз
+| be going to | намір, або вже є ознаки
+| present continuous | домовлено, є час і місце
+= I'm tired. I will take a taxi. ~ Я втомився. Візьму таксі.
+= I am going to learn German. ~ Я збираюся вчити німецьку.
+= Look at the clouds, it is going to rain. ~ Поглянь на хмари, буде дощ.
+= I am seeing the doctor on Friday. ~ У п'ятницю я йду до лікаря.
+! Розклад — у present simple: **The bus leaves at nine**.
+
+# verb_used_to | verb | B1 | Used to, be used to | Раніше бувало і звик
+**used to + дієслово** — раніше було часто, а тепер ні. **be used to + -ing** — звичний до чогось.
+= I used to smoke. ~ Раніше я курив.
+= Did you use to live here? ~ Ти раніше тут жив?
+= I am used to getting up early. ~ Я звик рано вставати.
+= You will get used to it. ~ Ти до цього звикнеш.
+Про повторювані дії в минулому можна й **would**: **Every summer we would go to the sea**.
+! Would не годиться для станів: **I used to have a dog**, а не «I would have a dog».
+
+# verb_present_perfect | verb | A2 | Present perfect | Теперішній доконаний
+**have, has + третя форма**: минуле, важливе зараз. Коли саме, не кажемо.
+| Коли вживаємо | Підказки
+| результат зараз | just, already, yet
+| досвід у житті | ever, never
+| почалося й досі триває | for, since
+= I have lost my keys. ~ Я загубив ключі.
+= Have you ever been to London? ~ Ти колись бував у Лондоні?
+= I have lived here since 2020. ~ Я живу тут з 2020 року.
+= She hasn't finished yet. ~ Вона ще не закінчила.
+! **For** — скільки часу (for two years), **since** — з якого моменту (since Monday). «Я живу тут два роки» — **I have lived here for two years**, а не «I live».
+
+# verb_perfect_or_past | verb | B1 | Present perfect or past simple? | Present perfect чи past simple
+Питання просте: чи названо закінчений час? Якщо так, то **past simple**.
+| Past simple | Present perfect
+| yesterday, last year, in 2020, ago | today, this week, ever, yet, just
+| When did you…? | Have you ever…?
+@uk = I have seen this film. ~ Я бачив цей фільм.
+@usa = I have seen this movie. ~ Я бачив цей фільм.
+= I saw it last week. ~ Я бачив його минулого тижня.
+! Не кажуть «I have seen him yesterday».
+@uk Британці з just і already вживають present perfect, а американці часто past simple: I just ate.
+@usa Американці з just, already і yet часто вживають past simple, а британці — present perfect: I have just eaten.
+@usa = I just ate. ~ Я щойно поїв.
+@uk = I have just eaten. ~ Я щойно поїв.
+
+# verb_perfect_cont | verb | B1 | Present perfect continuous | Тривало й досі триває
+**have been + -ing**: дія почалася раніше й триває дотепер або щойно скінчилася й видно сліди. Наголос на тривалості.
+= I have been waiting for an hour. ~ Я чекаю вже годину.
+= It has been raining all day. ~ Дощ іде цілий день.
+= You look tired. Have you been working? ~ У тебе втомлений вигляд. Ти працював?
+Порівняй: **I have read the book** (дочитав) і **I have been reading the book** (читаю останнім часом).
+! З **know, be, have** (мати) кажуть просту форму: **I have known her for years**.
+
+# verb_past_perfect | verb | B1 | Past perfect | Минуле перед минулим
+**had + третя форма**: дія сталася раніше за іншу минулу дію.
+= The train had left when I arrived. ~ Коли я приїхав, потяг уже пішов.
+= I was hungry because I hadn't eaten. ~ Я був голодний, бо не їв.
+Тривалість до певного моменту — **had been + -ing**.
+= She had been working for ten hours. ~ Вона на той час працювала десять годин.
+! Якщо порядок і так зрозумілий (after, before), вистачає past simple.
+
+# verb_future_perfect | verb | B2 | Future continuous and perfect | Майбутній тривалий і доконаний
+**will be + -ing** — процес у певний момент майбутнього. **will have + третя форма** — буде зроблено до певного часу.
+= This time tomorrow I will be flying to Rome. ~ Завтра в цей час я летітиму до Рима.
+= I will have finished by six. ~ До шостої я закінчу.
+Ввічливе запитання про плани теж із will be:
+= Will you be using the car tonight? ~ Тобі потрібна буде машина ввечері?
+! **By six** — до шостої (не пізніше), **until six** — весь час аж до шостої.
+
+# nuance_contractions | nuance | A1 | Contractions | Скорочення
+У розмові скорочують майже завжди, в офіційних текстах — ні.
+| Повна форма | Скорочена
+| I am | I'm
+| he is, he has | he's
+| we will | we'll
+| I would, I had | I'd
+| do not | don't
+| will not | won't
+= I'm sorry, I don't know. ~ Вибач, я не знаю.
+= He won't come. ~ Він не прийде.
+Розмовні **gonna** (going to), **wanna** (want to), **gotta** (have got to) чути часто, але писати їх варто лише друзям.
+
+# nuance_polite | nuance | A2 | Politeness | Ввічливість
+Прямий наказ звучить грубо навіть із please. Прохання роблять питанням, а незгоду пом'якшують.
+| Прямо | Ввічливо
+| Give me water. | Could I have some water?
+| I want… | I'd like…
+| You are wrong. | I'm not sure about that.
+= Could you help me, please? ~ Не могли б ви мені допомогти?
+= I'd like a coffee, please. ~ Мені каву, будь ласка.
+= I'm afraid I can't come. ~ На жаль, я не зможу прийти.
+**You** — це і «ти», і «ви». Повагу показують слова, а не займенник.
+! **How are you?** — це вітання. Відповідають коротко: **Fine, thanks. And you?**
+
+# nuance_phrasal | nuance | B1 | Phrasal verbs | Фразові дієслова
+Маленьке слово після дієслова повністю змінює значення.
+| Дієслово | Значення
+| look for | шукати
+| look after | доглядати
+| give up | здатися, кинути
+| turn on, turn off | увімкнути, вимкнути
+| find out | дізнатися
+| put off | відкласти
+= I am looking for my glasses. ~ Я шукаю окуляри.
+= Don't give up! ~ Не здавайся!
+= Turn the light off. ~ Вимкни світло.
+! Займенник стоїть посередині: **turn it off**, а не «turn off it». Але look for, look after не розривають: **look for it**.
+
+# nuance_make_do | nuance | A2 | Make or do, say or tell | Make чи do, say чи tell
+| make (створити) | do (виконати)
+| make a cake | do homework
+| make a mistake | do the dishes
+| make a decision | do sport
+@uk | make money | do a favour
+@usa | make money | do a favor
+= I made a mistake. ~ Я зробив помилку.
+= Can you do the dishes? ~ Можеш помити посуд?
+Інші сталі сполуки: **take a photo**, **have breakfast**, **pay attention**.
+= She told me the truth. ~ Вона сказала мені правду.
+
+# nuance_false_friends | nuance | B1 | False friends | Оманливі слова
+Схожі на українські, але означають інше.
+| Слово | Насправді | А це слово —
+| magazine | журнал | магазин = shop
+| accurate | точний | акуратний = tidy
+| actually | насправді | актуальний = relevant
+| fabric | тканина | фабрика = factory
+| sympathetic | співчутливий | симпатичний = nice
+| intelligent | розумний | інтелігентний = cultured
+| receipt | чек | рецепт = recipe
+= I bought a magazine in the shop. ~ Я купив журнал у магазині.
+= Actually, I am from Ukraine. ~ Насправді я з України.
+
+# nuance_uk_us | nuance | B1 | British and American words | Британські й американські слова
+| Британія | США | Українською
+| flat | apartment | квартира
+| lift | elevator | ліфт
+| holiday | vacation | відпустка
+| petrol | gas | бензин
+| chips | fries | картопля фрі
+| crisps | chips | чипси
+| trousers | pants | штани
+| pavement | sidewalk | тротуар
+| autumn | fall | осінь
+@uk = Our flat has no lift. ~ У нашій квартирі нема ліфта.
+@usa = Our apartment building has no elevator. ~ У нашому будинку нема ліфта.
+@uk = I left my trousers at the hotel. ~ Я залишив штани в готелі.
+@usa = I left my pants at the hotel. ~ Я залишив штани в готелі.
+! **Pants** у Британії — це білизна, а **first floor** у Британії — другий поверх, у США — перший.
+
+# nuance_mistakes | nuance | A2 | Typical mistakes of Ukrainians | Типові помилки українців
+| Неправильно | Правильно
+| I very like it. | I like it very much.
+| I am agree. | I agree.
+| It depends from you. | It depends on you.
+| He is married with Olha. | He is married to Olha.
+| How it is called? | What is it called?
+| I feel myself good. | I feel good.
+| in the last week | last week
+= I like it very much. ~ Мені це дуже подобається.
+= I agree with you. ~ Я з тобою згоден.
+= What is it called in English? ~ Як це називається англійською?
+= I feel good today. ~ Я сьогодні добре почуваюся.

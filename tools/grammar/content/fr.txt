@@ -1,0 +1,521 @@
+# sound_nasal | sound | A1 | Les voyelles nasales | Носові голосні
+Повітря йде і через рот, і через ніс. Самої **n** чи **m** не чути.
+| Звук | Букви | Приклад
+| ɑ̃ | an, am, en, em | enfant, temps
+| ɔ̃ | on, om | bon, nom
+| ɛ̃ | in, im, ain, ein, un | vin, pain, un
+= Un bon vin blanc. ~ Добре біле вино.
+= Mon enfant mange du pain. ~ Моя дитина їсть хліб.
+! Перед голосним або подвоєною n, m носового звука нема: **bon** (носове), але **bonne** (звичайне «о» і чітке n).
+
+# sound_u_ou | sound | A1 | u, ou, eu | Звуки u, ou, eu
+| Букви | Як вимовити
+| ou | наше «у»: vous
+| u | кажи «і» й округли губи: tu
+| eu, œu | кажи «е» й округли губи: deux, sœur
+Різниця змінює слово: **tu** (ти) і **tout** (усе), **rue** (вулиця) і **roue** (колесо).
+= Tu as vu la rue ? ~ Ти бачив вулицю?
+= Vous avez deux sœurs. ~ У вас дві сестри.
+! Не кажи «йу» замість **u**: язик залишається, як для «і», рухаються лише губи.
+
+# sound_r | sound | A1 | Le r français | Французьке r
+**R** вимовляють у горлі, задньою частиною язика, трохи схоже на м'яке «г» чи «х». Кінчик язика лежить унизу.
+= Merci, au revoir ! ~ Дякую, до побачення!
+= Je regarde Paris. ~ Я дивлюся на Париж.
+! Українське «р» усі зрозуміють, але акцент буде сильний. Почни з «х» і додай голос.
+
+# sound_silent | sound | A1 | Les lettres muettes | Німі букви
+Кінцеві приголосні зазвичай **не читають**: peti**t**, gran**d**, vou**s**, pri**x**. Кінцеве **e** теж німе, але приголосний перед ним чути: petit**e**.
+Часто читають **c, r, f, l** у кінці: sac, mer, neuf, sel. Виняток — **-er** у дієсловах: parler звучить «parlé».
+= Il est petit, elle est petite. ~ Він малий, вона мала.
+= Les enfants parlent. ~ Діти розмовляють.
+**H** не вимовляють ніколи: hôtel, homme.
+! Закінчення **-ent** у дієсловах німе: **ils parlent** звучить так само, як **il parle**.
+
+# sound_liaison | sound | A2 | La liaison | Зв'язування слів
+Німий приголосний оживає перед голосним наступного слова.
+| Пишемо | Чуємо
+| les amis | lez-ami
+| un enfant | un-nenfant
+| vous avez | vouz-avez
+| petit ami | peti-tami
+= Les amis sont arrivés. ~ Друзі приїхали.
+= Vous avez un enfant ? ~ У вас є дитина?
+**S** і **x** звучать як «з», **d** — як «т»: grand homme.
+! Після **et** зв'язування не роблять ніколи. Також перед **h aspiré**: les | héros, les | haricots.
+
+# sound_letters | sound | A1 | Combinaisons de lettres | Буквосполучення
+| Букви | Звук | Приклад
+| au, eau, o | «о» | eau, beau
+| ai, ei, è, ê | «е» | lait, neige
+| oi | «уа» | trois
+| ch | «ш» | chat
+| gn | «нь» | montagne
+| ill | «й» | fille, famille
+| qu | «к» | qui
+| ph | «ф» | photo
+= Trois chats boivent du lait. ~ Троє котів п'ють молоко.
+= Ma fille aime la montagne. ~ Моя донька любить гори.
+**C** перед e, i, y — «с», інакше «к». **G** перед e, i, y — «ж», інакше «ґ». **S** між голосними — «з».
+! **Ville, mille, tranquille** читають із «л», а не «й».
+
+# sound_stress | sound | A2 | L'accent et le rythme | Наголос і ритм
+Наголос завжди на **останньому складі**, але не слова, а цілої групи слів. Усі інші склади рівні.
+= Je voudrais un café. ~ Я хотів би каву.
+= Je voudrais un café avec du sucre. ~ Я хотів би каву з цукром.
+У першому реченні сильне **café**, у другому вже **sucre**.
+Питання без перестановки слів чути лише за голосом, що зростає:
+= Tu viens ? ~ Ти йдеш?
+
+# spell_accents | spell | A1 | Les accents | Діакритичні знаки
+| Знак | Приклад | Роль
+| é | été | закрите «е»
+| è, ê | mère, fête | відкрите «е»
+| ç | français | «с» перед a, o, u
+| ë, ï | Noël | букви читаємо окремо
+| ô, î, û, â | hôtel | часто слід давньої s
+Знак розрізняє слова: **a** (має) і **à** (до, в), **ou** (або) і **où** (де), **sur** (на) і **sûr** (впевнений).
+= Où est ma mère ? ~ Де моя мати?
+= Il a une maison à Paris. ~ У нього є дім у Парижі.
+! Пропущений знак — це помилка, а не дрібниця: **mangé** (з'їдений) і **mange** (їсть) звучать по-різному.
+
+# spell_elision | spell | A1 | L'élision | Апостроф: l'ami, j'aime
+Перед голосним або німим h слова **le, la, je, me, te, se, ne, de, que** втрачають голосний.
+| Окремо | Разом
+| le + ami | l'ami
+| je + aime | j'aime
+| ne + est | n'est
+| que + il | qu'il
+| si + il | s'il
+= J'aime l'été. ~ Я люблю літо.
+= Ce n'est pas l'hôtel. ~ Це не готель.
+! **Si** скорочують лише перед il, ils: **s'il**, але **si elle**. Слово **la** перед жіночим іменником теж стає l': **l'école**.
+
+# spell_homophones | spell | A2 | Les homophones | Звучать однаково, пишуться по-різному
+| Слово | Перевірка чи значення
+| a | має (= avait)
+| à | прийменник «до, в»
+| et | і
+| est | є (= était)
+| son | його, її
+| sont | вони є
+| ces | ці
+| ses | його, її (мн.)
+| ce | цей
+| se | себе, -ся
+= Il est grand et il a faim. ~ Він високий і хоче їсти.
+= Ses amis sont à Lyon. ~ Його друзі в Ліоні.
+! Дуже часта плутанина: **-er** (інфінітив), **-é** (дієприкметник), **-ez** (ви). Перевір дієсловом vendre: якщо підходить vendre, пиши -er.
+
+# spell_punctuation | spell | A2 | La ponctuation et les majuscules | Розділові знаки й велика буква
+Перед **? ! : ;** французи ставлять пробіл. Лапки мають вигляд **« … »**.
+= Comment ça va ? ~ Як справи?
+Дні, місяці й мови пишуть з малої букви: **lundi, juillet, le français**. Людину певної національності — з великої: **un Français**.
+= Je parle français le lundi. ~ По понеділках я говорю французькою.
+Кому перед **que** не ставлять: Je pense que tu as raison.
+
+# gram_gender | gram | A1 | Le genre des noms | Рід іменника
+Є лише чоловічий і жіночий рід. Вчи слово з артиклем, бо рід часто не такий, як в українській.
+| Рід | Закінчення
+| чоловічий | -age, -ment, -eau, -isme, -oir
+| жіночий | -tion, -té, -ette, -ure, -ence, -ie
+= Le voyage est long. ~ Подорож довга.
+= La maison est grande. ~ Будинок великий.
+! Винятки: **la plage, la page, l'image** — жіночі, хоч і на -age. **Le problème, le système** — чоловічі.
+
+# gram_articles | gram | A1 | Les articles | Артиклі
+| | Чол. | Жін. | Множина
+| означений | le, l' | la, l' | les
+| неозначений | un | une | des
+| частковий | du, de l' | de la, de l' | des
+**le, la** — конкретне або загалом усе. **un, une** — один із багатьох. **du, de la** — трохи незлічуваного.
+= J'aime le café. ~ Я люблю каву (загалом).
+= Je bois du café. ~ Я п'ю каву (якусь кількість).
+= Il y a une pomme sur la table. ~ На столі яблуко.
+! Після заперечення і слів кількості лишається **de**: pas **de** pain, beaucoup **de** gens, un kilo **de** pommes.
+= Je n'ai pas de voiture. ~ Я не маю машини.
+З прийменниками зливаються: à + le = **au**, à + les = **aux**, de + le = **du**, de + les = **des**.
+
+# gram_plural | gram | A1 | Le pluriel | Множина
+Зазвичай пишуть **-s**, але його не чути. Множину чути з артикля: **le → les**.
+| Правило | Приклад
+| + s | le livre → les livres
+| -s, -x, -z без змін | le prix → les prix
+| -eau, -eu + x | le bateau → les bateaux
+| -al → -aux | le cheval → les chevaux
+= Les livres sont chers. ~ Книжки дорогі.
+= J'ai vu des chevaux. ~ Я бачив коней.
+! Особливі: **un œil → des yeux**, **monsieur → messieurs**.
+
+# gram_adjectives | gram | A1 | L'adjectif | Прикметник
+Узгоджується з іменником: жіночий рід **+ e**, множина **+ s**. Зазвичай стоїть **після** іменника.
+= une voiture rouge ~ червона машина
+= Elle porte une robe verte. ~ На ній зелена сукня.
+Перед іменником стоять короткі часті слова: **beau, bon, petit, grand, jeune, vieux, nouveau, joli, mauvais**.
+= C'est une petite ville. ~ Це маленьке місто.
+| Чол. | Перед голосним | Жін.
+| beau | bel | belle
+| nouveau | nouvel | nouvelle
+| vieux | vieil | vieille
+! Місце змінює зміст: **un ancien hôpital** (колишня лікарня), **un hôpital ancien** (старовинна лікарня).
+
+# gram_possessive | gram | A1 | Mon, ma, mes | Мій, моя, мої
+| Хто | Чол. | Жін. | Мн.
+| я | mon | ma | mes
+| ти | ton | ta | tes
+| він, вона | son | sa | ses
+| ми | notre | notre | nos
+| ви | votre | votre | vos
+| вони | leur | leur | leurs
+= Ma sœur et mon frère. ~ Моя сестра і мій брат.
+= C'est leur maison. ~ Це їхній будинок.
+! Слово узгоджується з **річчю**, а не власником: **son livre** — і «його», і «її книга». Перед голосним у жіночому роді — **mon amie**, а не «ma amie».
+
+# gram_questions | gram | A1 | Poser une question | Питання
+Те саме питання можна поставити трьома способами.
+| Стиль | Приклад
+| розмовний | Tu parles français ?
+| нейтральний | Est-ce que tu parles français ?
+| офіційний | Parles-tu français ?
+= Est-ce que vous avez une table ? ~ У вас є столик?
+= Où habites-tu ? ~ Де ти живеш?
+= Qu'est-ce que c'est ? ~ Що це?
+Слова: **qui** хто, **que** що, **où** де, **quand** коли, **pourquoi** чому, **comment** як, **combien** скільки, **quel** який.
+! «Так» на заперечне питання — **si**: Tu ne viens pas ? **Si !**
+
+# gram_negation | gram | A1 | La négation | Заперечення
+Заперечення має дві частини навколо дієслова: **ne… pas**.
+| Форма | Значення
+| ne… pas | не
+| ne… jamais | ніколи
+| ne… rien | нічого
+| ne… plus | більше не
+| ne… personne | нікого
+| ne… que | лише
+= Je ne comprends pas. ~ Я не розумію.
+= Il ne mange jamais de viande. ~ Він ніколи не їсть м'яса.
+= Je n'ai rien vu. ~ Я нічого не бачив.
+! У розмові **ne** часто зникає: «Je sais pas». Писати так варто лише друзям.
+
+# gram_cest | gram | A1 | C'est ou il est | C'est чи il est
+**C'est** + артикль чи ім'я. **Il est, elle est** + прикметник або професія без артикля.
+= C'est un bon médecin. ~ Це добрий лікар.
+= Il est médecin. ~ Він лікар.
+= C'est beau ! ~ Це гарно!
+**Il y a** — «є, існує»:
+= Il y a un café ici ? ~ Тут є кафе?
+= Je suis arrivé il y a deux jours. ~ Я приїхав два дні тому.
+
+# gram_places | gram | A1 | À, en, au, chez | Прийменники місця
+| Де, куди | Прийменник | Приклад
+| місто | à | à Paris
+| країна жіночого роду | en | en Ukraine
+| країна чоловічого роду | au | au Canada
+| країна в множині | aux | aux États-Unis
+| в людини | chez | chez le médecin
+= J'habite en Ukraine, à Kyiv. ~ Я живу в Україні, у Києві.
+= Je vais chez le médecin. ~ Я йду до лікаря.
+Звідки: **de** Paris, **de** France, **du** Canada, **des** États-Unis.
+! «Де» і «куди» французькою однакові: **je suis à Paris, je vais à Paris**.
+
+# gram_pronouns | gram | A2 | Les pronoms compléments | Займенники: його, йому
+Стоять **перед** дієсловом.
+| Хто | Кого | Кому | З прийм.
+| je | me | me | moi
+| tu | te | te | toi
+| il | le | lui | lui
+| elle | la | lui | elle
+| nous | nous | nous | nous
+| vous | vous | vous | vous
+| ils, elles | les | leur | eux, elles
+= Je le connais. ~ Я його знаю.
+= Je lui téléphone. ~ Я телефоную йому.
+= Viens avec moi. ~ Ходи зі мною.
+Якщо займенників два: **me, te, nous, vous → le, la, les → lui, leur**.
+= Il me le donne. ~ Він дає мені це.
+! У ствердному наказі займенник іде після: **Regarde-moi ! Donne-le-lui !**
+
+# gram_y_en | gram | A2 | Les pronoms y et en | Займенники y та en
+**y** заміняє місце або à + річ. **en** заміняє de + річ або кількість.
+= Tu vas à Paris ? Oui, j'y vais. ~ Ти їдеш до Парижа? Так, їду (туди).
+= Tu veux du café ? Oui, j'en veux. ~ Хочеш кави? Так, хочу.
+= J'en ai trois. ~ У мене таких три.
+! Навіть якщо українською слово можна пропустити, французькою **y** чи **en** потрібні: не «j'ai trois», а **j'en ai trois**.
+
+# gram_comparison | gram | A2 | La comparaison | Порівняння
+| Форма | Значення
+| plus… que | більш… ніж
+| moins… que | менш… ніж
+| aussi… que | такий самий… як
+| le plus, la plus | най-
+Особливі: bon → **meilleur**, bien → **mieux**, mauvais → **pire**.
+= Paris est plus grand que Lyon. ~ Париж більший за Ліон.
+= Elle est aussi grande que moi. ~ Вона такого самого зросту, як я.
+= C'est le meilleur restaurant de la ville. ~ Це найкращий ресторан міста.
+! **Meilleur** — до іменника (кращий), **mieux** — до дієслова (краще): Tu chantes **mieux**.
+
+# gram_relative | gram | B1 | Qui, que, dont, où | Який: qui, que, dont, où
+| Слово | Коли
+| qui | підмет: далі дієслово
+| que | додаток: далі підмет
+| où | місце або час
+| dont | замість de + …
+= L'homme qui parle est mon père. ~ Чоловік, який говорить, — мій батько.
+= Le film que j'ai vu est bon. ~ Фільм, який я бачив, добрий.
+= La ville où je suis né. ~ Місто, де я народився.
+= Le livre dont je parle. ~ Книга, про яку я говорю.
+! **Qui** ніколи не скорочують, а **que** перед голосним стає **qu'**.
+
+# gram_connectors | gram | B1 | Les mots de liaison | Слова-зв'язки
+| Слово | Значення
+| parce que, car | бо
+| donc, alors | отже
+| mais, pourtant | але, однак
+| si | якщо
+| quand, pendant que | коли, поки
+| bien que + subjonctif | хоча
+| grâce à, à cause de | завдяки, через
+= Je reste ici parce que je suis fatigué. ~ Я лишаюся тут, бо втомлений.
+= Il pleut, donc je prends un parapluie. ~ Іде дощ, тож я беру парасольку.
+= Grâce à toi, j'ai compris. ~ Завдяки тобі я зрозумів.
+
+# gram_reported | gram | B1 | Le discours indirect | Непряма мова
+«Що» — **que**, «чи» — **si**. Якщо «сказав» у минулому, час зсувається.
+| Пряма | Після il a dit que
+| présent | imparfait
+| passé composé | plus-que-parfait
+| futur | conditionnel
+= Il dit qu'il est malade. ~ Він каже, що хворий.
+= Elle a dit qu'elle viendrait. ~ Вона сказала, що прийде.
+= Je ne sais pas s'il est là. ~ Я не знаю, чи він тут.
+! «Що» в питанні стає **ce que**: Dis-moi **ce que** tu veux.
+
+# gram_passive | gram | B1 | La voix passive | Пасив
+**être + participe passé**, виконавець через **par**. Дієприкметник узгоджується з підметом.
+= Le pont a été construit en 1900. ~ Міст збудували 1900 року.
+= La lettre est écrite par ma mère. ~ Лист написала моя мама.
+! У розмові пасиву уникають, кажуть **on**: On a construit le pont. Або зворотне дієслово: **Ça se mange froid** — «це їдять холодним».
+
+# verb_overview | verb | A2 | Les temps | Усі часи в одній таблиці
+| Час | Приклад | Коли
+| présent | je parle | зараз, звичка
+| passé composé | j'ai parlé | завершена дія
+| imparfait | je parlais | тло, звичка в минулому
+| plus-que-parfait | j'avais parlé | раніше за минуле
+| futur proche | je vais parler | найближче майбутнє
+| futur simple | je parlerai | майбутнє
+| conditionnel | je parlerais | я б говорив
+| subjonctif | que je parle | бажання, потреба
+Для щоденної розмови вистачає présent, passé composé, imparfait і futur proche.
+= Je parle avec Anna. ~ Я розмовляю з Анною.
+= J'ai parlé avec Anna hier. ~ Я розмовляв з Анною вчора.
+= Je vais parler avec Anna demain. ~ Я поговорю з Анною завтра.
+! У книжках є ще **passé simple** (il parla). Його треба впізнавати, але в розмові не вживають.
+
+# verb_present | verb | A1 | Le présent | Теперішній час
+Три групи дієслів:
+| Хто | parler | finir | vendre
+| je | parle | finis | vends
+| tu | parles | finis | vends
+| il, elle, on | parle | finit | vend
+| nous | parlons | finissons | vendons
+| vous | parlez | finissez | vendez
+| ils, elles | parlent | finissent | vendent
+= Nous parlons français. ~ Ми говоримо французькою.
+= Vous finissez à quelle heure ? ~ О котрій ви закінчуєте?
+= Je travaille en ce moment. ~ Я зараз працюю.
+«Саме зараз у процесі» — **être en train de**: Je suis en train de manger.
+! Займенник обов'язковий: не «parle», а **je parle**. Адже parle, parles, parlent звучать однаково.
+
+# verb_irregular | verb | A1 | Être, avoir, aller, faire | Найважливіші неправильні дієслова
+| Хто | être | avoir | aller | faire
+| je | suis | ai | vais | fais
+| tu | es | as | vas | fais
+| il | est | a | va | fait
+| nous | sommes | avons | allons | faisons
+| vous | êtes | avez | allez | faites
+| ils | sont | ont | vont | font
+= Je suis ukrainien et j'ai trente ans. ~ Я українець, мені тридцять років.
+= Ils font du sport. ~ Вони займаються спортом.
+Також вивчи: **pouvoir** (je peux), **vouloir** (je veux), **devoir** (je dois), **savoir** (je sais), **venir** (je viens), **prendre** (je prends).
+= Je ne peux pas venir. ~ Я не можу прийти.
+! З **avoir** кажуть вік, голод, спрагу, холод, страх: **j'ai faim, j'ai froid, j'ai peur**, а не «je suis faim».
+
+# verb_reflexive | verb | A1 | Les verbes pronominaux | Дієслова з se
+| Хто | se lever
+| je | me lève
+| tu | te lèves
+| il, elle, on | se lève
+| nous | nous levons
+| vous | vous levez
+| ils, elles | se lèvent
+= Je me lève à sept heures. ~ Я встаю о сьомій.
+= Comment tu t'appelles ? ~ Як тебе звати?
+= Ils se connaissent bien. ~ Вони добре знайомі.
+! У минулому часі завжди з **être**: Je me **suis** levé tôt.
+
+# verb_imperative | verb | A2 | L'impératif | Наказовий спосіб
+Беремо форму présent без займенника: **tu, nous, vous**. У дієслів на -er форма tu втрачає **-s**.
+| Кому | Форма
+| ти | Parle !
+| нумо | Parlons !
+| ви | Parlez !
+= Écoute-moi ! ~ Послухай мене!
+= Allons-y ! ~ Ходімо!
+= Ne parlez pas si vite. ~ Не говоріть так швидко.
+Особливі: être → **sois, soyez**, avoir → **aie, ayez**.
+= Soyez les bienvenus. ~ Ласкаво просимо.
+
+# verb_passe_compose | verb | A2 | Le passé composé | Минулий завершений
+**avoir** або **être** у présent + **participe passé**.
+| Група | Participe passé
+| -er | parler → parlé
+| -ir | finir → fini
+| -re | vendre → vendu
+| особливі | faire → fait, voir → vu, prendre → pris, mettre → mis, être → été, avoir → eu
+= J'ai mangé une pomme. ~ Я з'їв яблуко.
+= Nous avons vu ce film. ~ Ми бачили цей фільм.
+З **être** — зворотні дієслова і рух чи зміна стану: **aller, venir, arriver, partir, entrer, sortir, monter, descendre, naître, mourir, rester, tomber**.
+= Il est parti hier. ~ Він поїхав учора.
+= Elle est née en juillet. ~ Вона народилася в липні.
+! З être дієприкметник узгоджують з підметом: elle est parti**e**, ils sont parti**s**. З avoir — ні, хіба що додаток стоїть попереду: la lettre que j'ai écrit**e**.
+
+# verb_imparfait | verb | A2 | L'imparfait | Минулий незавершений
+Корінь від форми **nous** + **-ais, -ais, -ait, -ions, -iez, -aient**. Виняток — être: **j'étais**.
+| | Imparfait | Passé composé
+| Що | тло, опис, звичка | подія, результат
+| Підказки | toujours, souvent | hier, soudain
+= Quand j'étais petit, j'habitais à Odessa. ~ Коли я був малим, я жив в Одесі.
+= Je dormais quand tu as appelé. ~ Я спав, коли ти подзвонив.
+= Il faisait froid. ~ Було холодно.
+! Проста підказка: «робив» (процес, звичка) — imparfait, «зробив» — passé composé.
+Пропозиція: **Si on allait au cinéma ?** — «а може, підемо в кіно?»
+
+# verb_plusque | verb | B1 | Le plus-que-parfait | Минуле перед минулим
+**avoir** або **être** в imparfait + participe passé.
+= Le train était déjà parti. ~ Потяг уже пішов.
+= J'avais oublié mes clés. ~ Я забув (перед тим) ключі.
+
+# verb_futur | verb | A2 | Le futur | Майбутній час
+| Форма | Як утворити | Коли
+| futur proche | aller + інфінітив | план, скоро
+| futur simple | інфінітив + -ai, -as, -a, -ons, -ez, -ont | прогноз, обіцянка
+= Je vais acheter du pain. ~ Я куплю хліба.
+= Demain, il fera beau. ~ Завтра буде гарна погода.
+= Je t'appellerai ce soir. ~ Я подзвоню тобі ввечері.
+Особливі корені: être → **ser-**, avoir → **aur-**, aller → **ir-**, faire → **fer-**, venir → **viendr-**, pouvoir → **pourr-**.
+! Після **quand** про майбутнє — futur: Quand je **serai** grand. А після **si** — лише présent.
+
+# verb_conditionnel | verb | B1 | Le conditionnel | Умовний спосіб: я б…
+Корінь майбутнього + закінчення imparfait: **je parlerais, je serais, j'aurais**.
+= Je voudrais une baguette, s'il vous plaît. ~ Мені, будь ласка, багет.
+= Tu devrais dormir. ~ Тобі варто поспати.
+| Умова | Si + | Головна частина
+| реальна | présent | futur
+| нереальна зараз | imparfait | conditionnel
+| нереальна в минулому | plus-que-parfait | conditionnel passé
+= Si j'ai le temps, je viendrai. ~ Якщо матиму час, я прийду.
+= Si j'avais le temps, je viendrais. ~ Якби я мав час, я б прийшов.
+= Si j'avais su, je serais venu. ~ Якби я знав, я б прийшов.
+! Після **si** умовного ніколи не ставлять: не «si j'aurais», а **si j'avais**.
+
+# verb_subjonctif | verb | B1 | Le subjonctif | Умовно-бажальний спосіб
+Потрібен після **que**, коли йдеться про бажання, потребу, почуття, сумнів. Корінь від форми **ils** + **-e, -es, -e, -ions, -iez, -ent**.
+| Дієслово | Форма
+| être | que je sois
+| avoir | que j'aie
+| aller | que j'aille
+| faire | que je fasse
+| pouvoir | que je puisse
+= Il faut que tu viennes. ~ Треба, щоб ти прийшов.
+= Je veux que tu sois heureux. ~ Я хочу, щоб ти був щасливий.
+= Je suis content que vous soyez là. ~ Я радий, що ви тут.
+! Після **je pense que, je sais que, j'espère que** — звичайний час. Але **je ne pense pas que** зазвичай веде subjonctif.
+Якщо підмет той самий, беруть інфінітив: Je veux **partir**.
+
+# verb_gerondif | verb | B2 | Le gérondif | Роблячи: en + -ant
+Корінь від форми **nous** + **-ant**, перед ним **en**: одночасність або спосіб.
+= Il mange en regardant la télé. ~ Він їсть, дивлячись телевізор.
+= C'est en parlant qu'on apprend. ~ Вчишся саме тоді, коли говориш.
+Особливі: être → **étant**, avoir → **ayant**, savoir → **sachant**.
+
+# verb_recent | verb | A2 | Venir de, être sur le point de | Щойно і ось-ось
+**venir de + інфінітив** — щойно зробив. **être sur le point de** — ось-ось зробить.
+= Je viens de manger. ~ Я щойно поїв.
+= Le train est sur le point de partir. ~ Потяг ось-ось відійде.
+Скільки триває: **depuis** з теперішнім часом.
+= J'apprends le français depuis un an. ~ Я вчу французьку вже рік.
+! Не кажи «j'ai appris depuis un an»: якщо дія триває, потрібен **présent**.
+
+# nuance_tu_vous | nuance | A1 | Tu ou vous | Ти чи ви
+**vous** — незнайомі, продавці, старші, робота. **tu** — друзі, родина, діти. Перейти на «ти» пропонують.
+= Bonjour madame, vous allez bien ? ~ Добрий день, пані, як ваші справи?
+= On peut se tutoyer ? ~ Можемо перейти на «ти»?
+! Заходячи до крамниці, завжди скажи **Bonjour**. Без вітання прохання звучить грубо.
+
+# nuance_on | nuance | A1 | On | Слово on: ми, люди
+У розмові **on** зазвичай означає «ми», а дієслово має форму він/вона. Ще on — «люди, хтось».
+= On va au marché ? ~ Підемо на ринок?
+= En France, on mange beaucoup de fromage. ~ У Франції їдять багато сиру.
+= On m'a dit que tu étais malade. ~ Мені сказали, що ти хворів.
+
+# nuance_numbers | nuance | A1 | Les nombres 70 à 99 | Дивні числа 70–99
+| Число | Французькою | Дослівно
+| 70 | soixante-dix | 60 + 10
+| 75 | soixante-quinze | 60 + 15
+| 80 | quatre-vingts | 4 × 20
+| 90 | quatre-vingt-dix | 4 × 20 + 10
+| 99 | quatre-vingt-dix-neuf | 4 × 20 + 19
+= Ma grand-mère a quatre-vingt-douze ans. ~ Моїй бабусі дев'яносто два роки.
+= Ça coûte soixante-quinze euros. ~ Це коштує сімдесят п'ять євро.
+! У Бельгії і Швейцарії кажуть простіше: **septante** (70), **nonante** (90).
+
+# nuance_spoken | nuance | B1 | Le français parlé | Жива розмовна мова
+| Пишуть | Кажуть
+| je ne sais pas | j'sais pas, chais pas
+| tu as | t'as
+| il y a | y a
+| cela | ça
+| nous allons | on va
+= Ça marche ! ~ Домовилися!
+= C'est pas grave. ~ Нічого страшного.
+= T'as faim ? ~ Ти голодний?
+! Слова-паузи **euh, ben, bah, bon, du coup** нічого не означають, їх можна пропускати повз вуха.
+
+# nuance_false_friends | nuance | B1 | Les faux amis | Оманливі слова
+| Слово | Насправді | А це слово —
+| le magazine | журнал | магазин = le magasin
+| la figure | обличчя | фігура (тіла) = la silhouette
+| le cabinet | кабінет лікаря, юриста | робочий кабінет = le bureau
+| le costume | чоловічий костюм | жіночий = le tailleur
+| sympathique | приємний (про вдачу) | гарний = joli, beau
+| actuellement | зараз | актуальний = d'actualité
+| la librairie | книгарня | бібліотека = la bibliothèque
+= J'achète un livre à la librairie. ~ Я купую книгу в книгарні.
+= Il est très sympathique. ~ Він дуже приємний.
+
+# nuance_savoir | nuance | B1 | Savoir ou connaître, etc. | Схожі дієслова
+| Дієслово | Коли
+| savoir | знати факт, уміти
+| connaître | знати людину, місце
+| pouvoir | могти зараз
+| parler, dire | говорити, сказати
+| apporter, amener | принести річ, привести людину
+| visiter, rendre visite à | місце, людину
+= Je sais nager. ~ Я вмію плавати.
+= Je connais bien cette ville. ~ Я добре знаю це місто.
+= J'ai rendu visite à ma tante. ~ Я відвідав тітку.
+
+# nuance_mistakes | nuance | A2 | Erreurs typiques | Типові помилки українців
+| Неправильно | Правильно
+| Je suis 30 ans. | J'ai 30 ans.
+| Je suis froid. | J'ai froid.
+| J'ai allé. | Je suis allé.
+| J'attends pour toi. | Je t'attends.
+| Je téléphone Anna. | Je téléphone à Anna.
+| beaucoup des gens | beaucoup de gens
+| Je veux que tu viens. | Je veux que tu viennes.
+= Je t'attends devant la gare. ~ Я чекаю тебе перед вокзалом.
+= Je téléphone à Anna. ~ Я телефоную Анні.
+= Tu me manques. ~ Я за тобою сумую.
+! **Tu me manques** дослівно «ти мені бракуєш». Підмет тут — той, за ким сумують.
