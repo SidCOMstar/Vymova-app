@@ -2,6 +2,7 @@ import 'dart:io';
 
 import 'package:flutter_test/flutter_test.dart';
 import 'package:repeat/src/edition.dart';
+import 'package:repeat/src/grammar.dart';
 import 'package:repeat/src/letters.dart';
 import 'package:repeat/src/phrases.dart';
 import 'package:repeat/src/reading.dart';
@@ -28,6 +29,9 @@ void main() {
       for (final t in readTexts)
         for (final l in t.lines) readLineAsset(l.id),
       for (final g in readingGlossary) glossAsset(g.key),
+      for (final t in grammarTopics)
+        for (final b in t.blocks)
+          if (b is GEx) b.asset,
     ].map(audioAsset).where((f) => !File(f).existsSync()).toList();
     expect(missing, isEmpty);
   });

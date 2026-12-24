@@ -1,0 +1,573 @@
+# sound_basics | sound | A1 | Cómo se lee | Як читати іспанською
+Іспанською читають майже так, як пишуть. П'ять голосних завжди чіткі й короткі: **a, e, i, o, u**. Вони не слабшають без наголосу.
+| Букви | Звук | Приклад
+| c перед e, i; z | як англійське th | cena, zapato
+| c перед a, o, u; qu | «к» | casa, queso
+| ch | «ч» | noche
+| ñ | «нь» | niño
+| h | німа | hola
+= La niña come queso. ~ Дівчинка їсть сир.
+= Hola, buenas noches. ~ Привіт, доброго вечора.
+! Ненаголошене **o** лишається «о», а **e** лишається «е»: **teléfono** — чотири чіткі голосні.
+
+# sound_c_z | sound | A1 | Z, c, s: distinción y seseo | Звуки z, c і s
+В Іспанії **z** і **c** перед e, i вимовляють із язиком між зубами (θ), а **s** — як «с». Тому **casa** (дім) і **caza** (полювання) різні.
+= Gracias por la cena. ~ Дякую за вечерю.
+= El zapato es azul. ~ Черевик синій.
+У Латинській Америці, на Канарах і в частині Андалусії все це звучить як «с». Це називають **seseo**, і це теж правильно.
+! Цей застосунок вчить вимови Іспанії. Обери один варіант і тримайся його.
+
+# sound_r_rr | sound | A1 | R y rr | R і rr
+**r** між голосними — один легкий удар язика: **pero** (але). **rr** і **r** на початку слова — довге «р-р»: **perro** (собака), **rojo**.
+= El perro es rojo, pero pequeño. ~ Собака рудий, але маленький.
+= Quiero arroz. ~ Я хочу рису.
+! Тут українцям пощастило: наше «р» підходить. Стеж лише за довжиною: **caro** (дорогий) і **carro** (віз).
+
+# sound_g_j | sound | A1 | G, j, gu, gü | Букви g та j
+| Букви | Звук | Приклад
+| j; g перед e, i | «х» | jamón, gente
+| g перед a, o, u | «ґ» | gato
+| gue, gui | «ґе», «ґі» | guerra, guitarra
+| güe, güi | «ґуе», «ґуі» | pingüino
+= La gente come jamón. ~ Люди їдять хамон.
+= El gato toca la guitarra. ~ Кіт грає на гітарі.
+
+# sound_b_v | sound | A2 | B y v, d, g suaves | Однакові b і v та м'які d, g
+**B** і **v** читаються однаково. На початку й після m, n — «б», між голосними — м'який звук, губи ледь торкаються.
+= Vivo en Barcelona. ~ Я живу в Барселоні.
+= Bebo un vaso de vino. ~ Я п'ю келих вина.
+**D** між голосними теж слабшає й схоже на дзвінке англійське th: **nada, cada**.
+= No pasa nada. ~ Нічого страшного.
+! Українського «в» іспанською нема. Не вимовляй v зубами.
+
+# sound_ll_y | sound | A2 | Ll e y | Ll та y
+**ll** і **y** більшість іспаномовних вимовляє однаково, схоже на «й» із легким дзижчанням: **calle, llave, yo**.
+= Yo me llamo Anna. ~ Мене звати Анна.
+= La llave está en la calle. ~ Ключ на вулиці.
+В Аргентині й Уругваї вони звучать як «ш» або «ж»: «шо ме шамо».
+Окреме слово **y** (і) читається «і».
+
+# sound_stress | sound | A1 | El acento | Де наголос
+| Слово закінчується на | Наголос
+| голосний, n, s | передостанній склад: **ca**sa, **ha**blan
+| інший приголосний | останній склад: ha**blar**, ciu**dad**
+| є знак ´ | де знак: ca**fé**, **mú**sica
+= La música en el café es buena. ~ Музика в кафе гарна.
+= Quiero hablar español. ~ Я хочу говорити іспанською.
+! Наголос змінює значення: **papa** (картопля) і **papá** (тато), **hablo** (я говорю) і **habló** (він сказав).
+
+# sound_linking | sound | B1 | El enlace | Слова зливаються
+Кінцевий приголосний переходить до наступного голосного, а однакові голосні зливаються.
+| Пишемо | Чуємо
+| los amigos | lo-samigos
+| está aquí | estaquí
+= Los amigos están aquí. ~ Друзі тут.
+= Va a hablar con él. ~ Він поговорить з ним.
+! Паузи між словами роблять лише там, де розділовий знак або кінець думки.
+
+# spell_tilde | spell | A2 | La tilde | Знак наголосу
+Знак ставлять, коли наголос порушує звичайне правило, а також щоб розрізнити слова.
+| Без знака | Зі знаком
+| tu — твій | tú — ти
+| el — артикль | él — він
+| si — якщо | sí — так
+| mi — мій | mí — мене
+| te — тебе | té — чай
+| se — себе | sé — я знаю
+| mas — але (книжне) | más — більше
+= Tú y él tomáis té. ~ Ти і він п'єте чай.
+= Sí, sé tu nombre. ~ Так, я знаю твоє ім'я.
+Питальні слова завжди зі знаком: **qué, quién, cuándo, dónde, cómo, cuánto, por qué**.
+! У множині знак може зникати: **canción → canciones**, **inglés → ingleses**.
+
+# spell_punct | spell | A1 | ¿ ? ¡ ! | Перевернуті знаки
+Питання й вигук починаються перевернутим знаком: **¿…?**, **¡…!** Його ставлять там, де починається саме питання.
+= ¿Cómo estás? ~ Як ти?
+= ¡Qué bonito! ~ Як гарно!
+= Si puedes, ¿me ayudas? ~ Якщо можеш, допоможеш мені?
+Дні, місяці, мови й національності пишуть **з малої букви**: lunes, julio, español, ucraniano.
+! Перевернутий знак потрібен і в повідомленнях, хоча друзям його часто не ставлять.
+
+# spell_changes | spell | B1 | Cambios de letras | Зміна букв, щоб зберегти звук
+Щоб звук лишився той самий, букву перед **e, i** змінюють.
+| Зміна | Приклад
+| z → c | pez → peces, empezar → empecé
+| c → qu | buscar → busqué
+| g → gu | llegar → llegué
+| g → j | coger → cojo
+Слово **y** перед звуком «і» стає **e**: padre **e** hijo. Слово **o** перед «о» стає **u**: siete **u** ocho.
+= Llegué tarde y busqué un taxi. ~ Я приїхав пізно й шукав таксі.
+= Hablo español e inglés. ~ Я говорю іспанською та англійською.
+
+# spell_b_v_h | spell | B1 | B o v, con h o sin h | b чи v, з h чи без
+На слух їх не розрізнити, тому є підказки.
+| Пишемо | Коли
+| b | перед l, r: blanco, brazo
+| b | закінчення -aba: hablaba
+| b | після m: también
+| v | після n: enviar
+| h | haber, hacer, hablar, hoy
+Пари: **hola** (привіт) і **ola** (хвиля), **a ver** (подивимось) і **haber** (бути), **hecho** (зроблено) і **echo** (кидаю).
+= Vamos a ver la ola. ~ Ходімо подивимося на хвилю.
+= Lo he hecho hoy. ~ Я зробив це сьогодні.
+
+# gram_gender | gram | A1 | El género | Рід іменника
+| Рід | Закінчення
+| чоловічий | -o, -or, -aje, -ma (грецькі)
+| жіночий | -a, -ción, -dad, -tud, -ez
+= El libro y la mesa. ~ Книга і стіл.
+= La canción es bonita. ~ Пісня гарна.
+! Винятки: **la mano, la foto, la moto** — жіночі. **El día, el mapa, el problema, el idioma** — чоловічі.
+Перед наголошеним **a** жіночі слова мають **el**: el agua fría, але las aguas frías.
+= El agua está fría. ~ Вода холодна.
+
+# gram_articles | gram | A1 | Los artículos | Артиклі
+| | Чол. | Жін. | Мн.
+| означений | el | la | los, las
+| неозначений | un | una | unos, unas
+= Hay un perro en la calle. El perro es negro. ~ На вулиці собака. Собака чорний.
+Означений артикль також для «загалом усе», для годин і днів.
+= Me gusta el café. ~ Я люблю каву.
+= Son las tres. ~ Третя година.
+= El lunes trabajo. ~ У понеділок я працюю.
+Зливаються: a + el = **al**, de + el = **del**.
+! З професією артикля нема: **Soy médico**. Але з прикметником є: Soy **un** buen médico.
+
+# gram_plural | gram | A1 | El plural | Множина
+| Закінчення | Правило | Приклад
+| голосний | + s | casa → casas
+| приголосний | + es | ciudad → ciudades
+| -z | → ces | luz → luces
+| -s без наголосу | без змін | el lunes → los lunes
+= Las ciudades son grandes. ~ Міста великі.
+Змішана група — чоловічий рід: **los padres** (батьки), **mis hermanos** (брати й сестри).
+= Tengo dos hermanos. ~ У мене двоє братів (або брат і сестра).
+
+# gram_adjectives | gram | A1 | El adjetivo | Прикметник
+Узгоджується в роді й числі, стоїть зазвичай **після** іменника.
+| | Однина | Множина
+| чол. | rojo | rojos
+| жін. | roja | rojas
+| на -e, приголосний | verde, azul | verdes, azules
+= Tengo un coche rojo. ~ У мене червона машина.
+= Las casas blancas son bonitas. ~ Білі будинки гарні.
+Перед чоловічим іменником: bueno → **buen**, malo → **mal**, primero → **primer**. Перед будь-яким: grande → **gran**.
+= Es un buen amigo. ~ Він добрий друг.
+! **Un hombre pobre** — бідний (нема грошей), **un pobre hombre** — бідолаха.
+
+# gram_no_subject | gram | A1 | Yo, tú… sin pronombre | Займенник можна пропустити
+Особу видно із закінчення, тому **yo, tú, él** кажуть лише для наголосу чи ясності.
+= Vivo en Kyiv. ~ Я живу в Києві.
+= Yo trabajo y tú descansas. ~ Я працюю, а ти відпочиваєш.
+**vosotros** — «ви» до друзів (лише в Іспанії). **ustedes** — ввічливе «ви», а в Латинській Америці для всіх.
+= ¿Vosotros venís mañana? ~ Ви прийдете завтра?
+! **Usted** (ввічливе «ви» до однієї людини) має форму він/вона: ¿Usted **habla** inglés?
+
+# gram_ser_estar | gram | A1 | Ser y estar | Два дієслова «бути»
+| ser: хто, що, який завжди | estar: де, в якому стані
+| ім'я, професія, походження | місце
+| риси, колір, матеріал | настрій, самопочуття
+| час, дата | результат: está abierto
+= Soy de Ucrania. ~ Я з України.
+= Estoy en casa. ~ Я вдома.
+= Ella es alegre, pero hoy está triste. ~ Вона весела, але сьогодні сумна.
+| Слово | З ser | З estar
+| listo | розумний | готовий
+| aburrido | нудний | знуджений
+| malo | поганий | хворий
+| rico | багатий | смачний
+! Подія відбувається теж із **ser**: La fiesta **es** en mi casa.
+
+# gram_hay | gram | A1 | Hay o está | Hay чи está
+**hay** — «є, існує» (щось невідоме), однакове для однини й множини. **está, están** — де саме відома річ.
+= Hay un banco en esta calle. ~ На цій вулиці є банк.
+= El banco está en esta calle. ~ Банк на цій вулиці.
+= ¿Hay habitaciones libres? ~ Є вільні номери?
+! Після hay не буває **el, la**: «hay el banco» — помилка.
+**Hay que** + інфінітив — треба:
+= Hay que esperar. ~ Треба чекати.
+
+# gram_gustar | gram | A1 | Me gusta | Подобається: me gusta
+Дослівно «мені подобається», як українською. Дієслово узгоджується з річчю.
+| Кому | Одна річ, дія | Багато
+| a mí me | gusta | gustan
+| a ti te | gusta | gustan
+| a él le | gusta | gustan
+| a nosotros nos | gusta | gustan
+| a vosotros os | gusta | gustan
+| a ellos les | gusta | gustan
+= Me gusta bailar. ~ Мені подобається танцювати.
+= No me gustan los tomates. ~ Мені не подобаються помідори.
+= A mi madre le gusta el té. ~ Моїй мамі подобається чай.
+Так само: **encantar** (дуже подобатися), **doler** (боліти), **interesar, parecer, faltar**.
+= Me duele la cabeza. ~ У мене болить голова.
+
+# gram_questions | gram | A1 | Preguntas y negación | Питання і заперечення
+Допоміжних слів не треба: вистачає інтонації та знаків. Заперечення — **no** перед дієсловом.
+= ¿Tienes tiempo? ~ Маєш час?
+= No tengo tiempo. ~ Я не маю часу.
+Подвійне заперечення правильне, як і в українській:
+= No veo nada. ~ Я нічого не бачу.
+= Nunca viene nadie. ~ Ніхто ніколи не приходить.
+| Слово | Значення
+| qué, cuál | що, який
+| quién | хто
+| dónde, adónde | де, куди
+| cuándo | коли
+| por qué / porque | чому / бо
+| cuánto | скільки
+
+# gram_possessive | gram | A1 | Mi, tu, su | Мій, твій, його
+| Хто | Перед іменником | Окремо
+| yo | mi, mis | mío
+| tú | tu, tus | tuyo
+| él, ella, usted | su, sus | suyo
+| nosotros | nuestro, nuestra | nuestro
+| vosotros | vuestro, vuestra | vuestro
+| ellos, ustedes | su, sus | suyo
+= Mis padres viven aquí. ~ Мої батьки живуть тут.
+= Este libro es mío. ~ Ця книга моя.
+! **Su** означає «його, її, їхній, ваш». Для ясності додають: el coche **de él**.
+
+# gram_pronouns | gram | A2 | Lo, la, le, se | Займенники: його, йому
+| Хто | Кого | Кому
+| yo | me | me
+| tú | te | te
+| él, ella, usted | lo, la | le
+| nosotros | nos | nos
+| vosotros | os | os
+| ellos, ustedes | los, las | les
+Стоять перед дієсловом, але приєднуються до інфінітива, герундія й наказу.
+= Lo veo todos los días. ~ Я бачу його щодня.
+= Quiero verlo. ~ Я хочу його побачити.
+= Dime la verdad. ~ Скажи мені правду.
+! Якщо поруч **le** і **lo**, то le стає **se**: не «le lo doy», а **se lo doy**.
+= Se lo doy mañana. ~ Я дам це йому завтра.
+
+# gram_personal_a | gram | A2 | La a personal | Прийменник a перед людьми
+Якщо прямий додаток — конкретна **людина** чи улюблена тварина, перед ним ставлять **a**.
+= Veo a María. ~ Я бачу Марію.
+= Veo la casa. ~ Я бачу будинок.
+= ¿Conoces a mi hermano? ~ Ти знаєш мого брата?
+! З дієсловом **tener** прийменника зазвичай нема: Tengo un hermano.
+
+# gram_por_para | gram | A2 | Por y para | За, через, для: por і para
+| para: мета, адресат | por: причина, шлях, обмін
+| для кого | через що, чому
+| щоб (+ інфінітив) | крізь, вздовж
+| до якого терміну | за яку ціну
+| куди прямує | засіб: por teléfono
+= Este regalo es para ti. ~ Цей подарунок для тебе.
+= Estudio para trabajar en España. ~ Я вчуся, щоб працювати в Іспанії.
+= Lo hago por ti. ~ Я роблю це заради тебе.
+= Paseamos por el parque. ~ Ми гуляємо парком.
+! Сталі вислови з por: **por favor, por la mañana, por fin, por ejemplo**.
+
+# gram_comparison | gram | A2 | La comparación | Порівняння
+| Форма | Значення
+| más… que | більш… ніж
+| menos… que | менш… ніж
+| tan… como | такий самий… як
+| tanto… como | стільки… як
+| el más… de | най-
+Особливі: bueno → **mejor**, malo → **peor**, grande → **mayor** (вік), pequeño → **menor**.
+= Madrid es más grande que Sevilla. ~ Мадрид більший за Севілью.
+= Soy tan alto como tú. ~ Я такий самий високий, як ти.
+= Es el mejor día del año. ~ Це найкращий день року.
+Дуже сильна ознака — **-ísimo**:
+= La paella está buenísima. ~ Паелья надзвичайно смачна.
+
+# gram_relative | gram | B1 | Que, quien, donde, cuyo | Який, хто, де
+**que** — для людей і речей. **quien** — лише для людей, часто після прийменника. **donde** — місце. **cuyo** — чий.
+= El hombre que habla es mi padre. ~ Чоловік, який говорить, — мій батько.
+= La chica con quien trabajo es de Lviv. ~ Дівчина, з якою я працюю, зі Львова.
+= La casa donde vivo es vieja. ~ Будинок, де я живу, старий.
+**lo que** — «те, що»:
+= No entiendo lo que dices. ~ Я не розумію, що ти кажеш.
+! Слово **que** пропускати не можна, на відміну від англійської.
+
+# gram_passive | gram | B1 | Se habla, fue construido | Пасив і se
+У розмові замість пасиву беруть **se + дієслово**.
+= Aquí se habla español. ~ Тут говорять іспанською.
+= Se venden pisos. ~ Продаються квартири.
+Книжний пасив: **ser + participio + por**.
+= El puente fue construido en 1900. ~ Міст збудували 1900 року.
+! Дієслово узгоджують з річчю: se vend**e** un piso, se vend**en** pisos.
+
+# gram_reported | gram | B2 | El estilo indirecto | Непряма мова
+| Пряма | Після dijo que
+| presente | imperfecto
+| indefinido, perfecto | pluscuamperfecto
+| futuro | condicional
+| наказ | imperfecto de subjuntivo
+= Dijo que estaba cansado. ~ Він сказав, що втомлений.
+= Dijo que vendría. ~ Він сказав, що прийде.
+= Me pidió que la ayudara. ~ Вона попросила, щоб я їй допоміг.
+«Чи» — **si**:
+= Me preguntó si tenía hambre. ~ Він запитав, чи я голодний.
+
+# gram_connectors | gram | B1 | Conectores | Слова-зв'язки
+| Слово | Значення
+| porque, como | бо, оскільки
+| por eso, así que | тому
+| pero, sin embargo | але, однак
+| aunque | хоча
+| si | якщо
+| mientras | поки
+| además | крім того
+= Como llueve, me quedo en casa. ~ Оскільки йде дощ, я лишаюся вдома.
+= Estoy cansado, así que me voy. ~ Я втомлений, тож іду.
+! **Sino** — «а» після заперечення: No es rojo, **sino** azul.
+= No es rojo, sino azul. ~ Він не червоний, а синій.
+
+# verb_overview | verb | A2 | Los tiempos | Усі часи в одній таблиці
+| Час | Приклад | Коли
+| presente | hablo | зараз, звичка
+| estar + gerundio | estoy hablando | саме зараз
+| perfecto | he hablado | сьогодні, у житті
+| indefinido | hablé | завершене в минулому
+| imperfecto | hablaba | тло, звичка в минулому
+| pluscuamperfecto | había hablado | раніше за минуле
+| ir a + інфінітив | voy a hablar | план
+| futuro | hablaré | майбутнє, припущення
+| condicional | hablaría | я б говорив
+= Hablo con Ana. ~ Я розмовляю з Аною.
+= Ayer hablé con Ana. ~ Учора я поговорив з Аною.
+= Mañana voy a hablar con Ana. ~ Завтра я поговорю з Аною.
+Є ще **subjuntivo** — спосіб для бажань і сумнівів, йому присвячена окрема тема.
+
+# verb_present | verb | A1 | El presente | Теперішній час
+| Хто | hablar | comer | vivir
+| yo | hablo | como | vivo
+| tú | hablas | comes | vives
+| él, ella | habla | come | vive
+| nosotros | hablamos | comemos | vivimos
+| vosotros | habláis | coméis | vivís
+| ellos | hablan | comen | viven
+= Hablo un poco de español. ~ Я трохи говорю іспанською.
+= Comemos a las dos. ~ Ми обідаємо о другій.
+= ¿Dónde vives? ~ Де ти живеш?
+
+# verb_irregular | verb | A1 | Verbos irregulares | Найважливіші неправильні дієслова
+| Хто | ser | estar | tener | ir
+| yo | soy | estoy | tengo | voy
+| tú | eres | estás | tienes | vas
+| él | es | está | tiene | va
+| nosotros | somos | estamos | tenemos | vamos
+| vosotros | sois | estáis | tenéis | vais
+| ellos | son | están | tienen | van
+= Tengo treinta años. ~ Мені тридцять років.
+= Vamos a la playa. ~ Ми йдемо на пляж.
+Особлива лише форма yo: **hago** (робити), **pongo** (класти), **salgo** (виходити), **sé** (знати), **conozco** (бути знайомим), **doy** (давати).
+! З **tener** кажуть вік, голод, спрагу, холод, страх: **tengo hambre, tengo frío, tengo miedo**.
+
+# verb_stem_change | verb | A1 | Verbos con cambio vocálico | Зміна голосного: quiero, puedo, pido
+Голосний змінюється скрізь, крім **nosotros** і **vosotros**.
+| Зміна | yo | nosotros
+| e → ie | quiero | queremos
+| o → ue | puedo | podemos
+| e → i | pido | pedimos
+| u → ue | juego | jugamos
+= Quiero agua, por favor. ~ Я хочу води, будь ласка.
+= ¿Puedes ayudarme? ~ Можеш мені допомогти?
+= Los niños juegan al fútbol. ~ Діти грають у футбол.
+
+# verb_reflexive | verb | A1 | Verbos reflexivos | Дієслова з se
+| Хто | levantarse
+| yo | me levanto
+| tú | te levantas
+| él, ella | se levanta
+| nosotros | nos levantamos
+| vosotros | os levantáis
+| ellos | se levantan
+= Me levanto a las siete. ~ Я встаю о сьомій.
+= ¿Cómo te llamas? ~ Як тебе звати?
+Se змінює зміст: **ir** (іти) — **irse** (піти геть), **dormir** (спати) — **dormirse** (заснути).
+= Me voy, hasta luego. ~ Я йду, до зустрічі.
+
+# verb_gerund | verb | A2 | Estar + gerundio | Саме зараз: estoy hablando
+**-ar → -ando**, **-er, -ir → -iendo**. Особливі: **leyendo, durmiendo, diciendo, pidiendo**.
+= Estoy cocinando. ~ Я готую (саме зараз).
+= ¿Qué estás haciendo? ~ Що ти робиш?
+**llevar + gerundio** — скільки вже триває, **seguir + gerundio** — і далі.
+= Llevo un año estudiando español. ~ Я вчу іспанську вже рік.
+! Про майбутнє так не кажуть: «estoy yendo mañana» неправильно, треба **voy mañana**.
+
+# verb_perfecto | verb | A2 | Pretérito perfecto | Минулий: he hablado
+**haber** у теперішньому + дієприкметник **-ado, -ido**: **he, has, ha, hemos, habéis, han**.
+| Особливі | Форма
+| hacer | hecho
+| decir | dicho
+| ver | visto
+| escribir | escrito
+| poner | puesto
+| volver | vuelto
+| abrir | abierto
+В Іспанії його вживають, якщо період ще триває: **hoy, esta semana, este año, ya, todavía no, nunca**.
+= Hoy he trabajado mucho. ~ Сьогодні я багато працював.
+= ¿Has estado en España? ~ Ти був в Іспанії?
+= Todavía no he comido. ~ Я ще не їв.
+! У Латинській Америці замість нього частіше кажуть indefinido: Hoy **trabajé** mucho.
+
+# verb_indefinido | verb | A2 | Pretérito indefinido | Минулий: hablé
+Завершена дія в закінчений час: **ayer, la semana pasada, en 2020, hace dos días**.
+| Хто | hablar | comer, vivir | ir, ser | tener
+| yo | hablé | comí | fui | tuve
+| tú | hablaste | comiste | fuiste | tuviste
+| él | habló | comió | fue | tuvo
+| nosotros | hablamos | comimos | fuimos | tuvimos
+| vosotros | hablasteis | comisteis | fuisteis | tuvisteis
+| ellos | hablaron | comieron | fueron | tuvieron
+= Ayer fui al cine. ~ Учора я ходив у кіно.
+= Comimos paella el domingo. ~ У неділю ми їли паелью.
+= Hace dos años viví en Madrid. ~ Два роки тому я жив у Мадриді.
+Інші корені: hacer → **hice**, estar → **estuve**, poder → **pude**, poner → **puse**, venir → **vine**, decir → **dije**.
+
+# verb_imperfecto | verb | A2 | Imperfecto o indefinido | Процес чи подія: hablaba, hablé
+**-ar → -aba**, **-er, -ir → -ía**. Лише три особливі: ser → **era**, ir → **iba**, ver → **veía**.
+| Imperfecto | Indefinido
+| тло, опис | подія
+| звичка: siempre, antes | один раз: ayer
+| «робив» | «зробив»
+= Cuando era niño, vivía en Odesa. ~ Коли я був дитиною, я жив в Одесі.
+= Dormía cuando llamaste. ~ Я спав, коли ти подзвонив.
+= Hacía frío y llovía. ~ Було холодно, йшов дощ.
+! Для українця це легко: недоконаний вид зазвичай imperfecto, доконаний — indefinido.
+
+# verb_plusquam | verb | B1 | Pluscuamperfecto | Минуле перед минулим
+**había, habías, había, habíamos, habíais, habían** + дієприкметник.
+= Cuando llegué, el tren ya había salido. ~ Коли я приїхав, потяг уже пішов.
+= Nunca había visto el mar. ~ Я ніколи (до того) не бачив моря.
+
+# verb_future | verb | A2 | Voy a hablar, hablaré | Майбутній час
+**ir a + інфінітив** — план, найчастіше в розмові. **Futuro**: інфінітив + **-é, -ás, -á, -emos, -éis, -án**.
+= Voy a comprar pan. ~ Я куплю хліба.
+= Mañana lloverá. ~ Завтра буде дощ.
+Особливі корені: **tendr-, podr-, har-, dir-, vendr-, saldr-, querr-, sabr-**.
+Futuro також виражає припущення про зараз:
+= Serán las diez. ~ Мабуть, десята година.
+! Після **cuando** про майбутнє потрібен subjuntivo: Cuando **llegues**, llámame.
+
+# verb_condicional | verb | B1 | Condicional | Умовний спосіб: я б…
+Інфінітив + **-ía, -ías, -ía, -íamos, -íais, -ían**. Корені ті самі, що в майбутньому.
+= Me gustaría viajar más. ~ Я хотів би більше подорожувати.
+= ¿Podría ayudarme? ~ Чи не могли б ви мені допомогти?
+| Умова | Si + | Головна частина
+| реальна | presente | futuro, presente
+| нереальна зараз | imperfecto de subjuntivo | condicional
+| нереальна в минулому | pluscuamperfecto de subjuntivo | condicional compuesto
+= Si tengo tiempo, iré. ~ Якщо матиму час, піду.
+= Si tuviera dinero, viajaría. ~ Якби я мав гроші, я б подорожував.
+= Si lo hubiera sabido, habría venido. ~ Якби я знав, я б прийшов.
+! Після **si** не ставлять ні futuro, ні condicional.
+
+# verb_imperative | verb | A2 | Imperativo | Наказовий спосіб
+| Кому | hablar | comer | Заперечення
+| tú | habla | come | no hables
+| vosotros | hablad | comed | no habléis
+| usted | hable | coma | no hable
+| ustedes | hablen | coman | no hablen
+Особливі для tú: **di, haz, ve, pon, sal, sé, ten, ven**.
+= Ven aquí, por favor. ~ Підійди сюди, будь ласка.
+= No te preocupes. ~ Не хвилюйся.
+= Siéntese, por favor. ~ Сідайте, будь ласка.
+! Займенники приєднуються в кінці ствердного наказу (**dímelo**), а в заперечному стоять попереду (**no me lo digas**).
+
+# verb_subjuntivo | verb | B1 | Presente de subjuntivo | Спосіб бажання й сумніву
+Закінчення «міняються місцями»: -ar бере **-e**, а -er, -ir беруть **-a**.
+| Хто | hablar | comer | ser | ir
+| yo | hable | coma | sea | vaya
+| tú | hables | comas | seas | vayas
+| él | hable | coma | sea | vaya
+| nosotros | hablemos | comamos | seamos | vayamos
+| vosotros | habléis | comáis | seáis | vayáis
+| ellos | hablen | coman | sean | vayan
+Коли вживати: бажання (**quiero que**), почуття (**me alegro de que**), потреба (**es necesario que**), сумнів (**no creo que**), мета (**para que**), майбутнє після **cuando**.
+= Quiero que vengas. ~ Я хочу, щоб ти прийшов.
+= Espero que estés bien. ~ Сподіваюся, у тебе все добре.
+= No creo que llueva. ~ Не думаю, що буде дощ.
+= Ojalá haga sol. ~ Аби ж було сонячно.
+! Якщо підмет той самий, бери інфінітив: Quiero **venir**. А **creo que** — без subjuntivo: Creo que **viene**.
+
+# verb_subjuntivo_past | verb | B2 | Imperfecto de subjuntivo | Subjuntivo в минулому
+Від форми **ellos** в indefinido: hablaron → **hablara**, tuvieron → **tuviera**, fueron → **fuera**. Рівнозначні форми на **-se**: hablase.
+= Quería que vinieras. ~ Я хотів, щоб ти прийшов.
+= Habla como si fuera español. ~ Він говорить так, ніби він іспанець.
+= Ojalá tuviera más tiempo. ~ От якби я мав більше часу.
+
+# verb_periphrasis | verb | B1 | Tener que, acabar de, volver a | Корисні сполуки дієслів
+| Сполука | Значення
+| tener que | мусити
+| deber | повинен
+| acabar de | щойно зробити
+| volver a | зробити знову
+| empezar a | почати
+| dejar de | перестати
+| soler | зазвичай робити
+= Tengo que irme. ~ Мені треба йти.
+= Acabo de llegar. ~ Я щойно прийшов.
+= He dejado de fumar. ~ Я кинув курити.
+= Suelo desayunar a las ocho. ~ Я зазвичай снідаю о восьмій.
+
+# nuance_tu_usted | nuance | A1 | Tú o usted | Ти чи ви
+В Іспанії на **tú** переходять швидко, навіть у крамниці чи на роботі. **Usted** — для старших людей, лікаря, офіційних місць. У багатьох країнах Латинської Америки usted чути частіше.
+= ¿Cómo está usted? ~ Як ви почуваєтеся?
+= ¿Nos tuteamos? ~ Перейдемо на «ти»?
+В Аргентині замість tú кажуть **vos**: vos **hablás**, vos **tenés**.
+
+# nuance_diminutives | nuance | A2 | Diminutivos | Зменшувальні слова
+**-ito, -ita** роблять слово малим, ніжним або ввічливим, як українське «кавуся».
+= Un cafecito, por favor. ~ Кавусю, будь ласка.
+= Espera un momentito. ~ Зачекай хвилинку.
+= Mi abuelita vive en un pueblecito. ~ Моя бабуся живе в маленькому селі.
+Збільшувальне **-ón, -azo**: **un golazo** — чудовий гол.
+
+# nuance_regions | nuance | B1 | España y América | Іспанія і Латинська Америка
+| Іспанія | Америка | Українською
+| el coche | el carro, el auto | машина
+| el ordenador | la computadora | комп'ютер
+| el móvil | el celular | мобільний
+| el zumo | el jugo | сік
+| la patata | la papa | картопля
+| el piso | el departamento | квартира
+| vosotros | ustedes | ви (друзі)
+= Mi móvil está en el coche. ~ Мій мобільний у машині.
+! Слово **coger** (брати) в Іспанії звичайне, а в Мексиці й Аргентині грубе. Там кажи **tomar**.
+
+# nuance_false_friends | nuance | B1 | Falsos amigos | Оманливі слова
+| Слово | Насправді | А це слово —
+| la carta | лист, меню | карта (мапа) = el mapa
+| el vaso | склянка | ваза = el jarrón
+| el salón | вітальня | салон краси = la peluquería
+| simpático | приємний (про вдачу) | гарний = guapo
+Для тих, хто знає англійську: **embarazada** — вагітна, а не embarrassed, **éxito** — успіх, а не exit.
+= La carta, por favor. ~ Меню, будь ласка.
+= Quiero un vaso de agua. ~ Я хочу склянку води.
+
+# nuance_saber | nuance | B1 | Saber o conocer, etc. | Схожі дієслова
+| Дієслово | Коли
+| saber | знати факт, уміти
+| conocer | знати людину, місце
+| pedir | просити, замовляти
+| preguntar | питати
+| llevar, traer | нести туди, нести сюди
+| ir, venir | іти туди, іти сюди
+= Sé nadar. ~ Я вмію плавати.
+= Conozco a tu hermana. ~ Я знаю твою сестру.
+= Voy a pedir la cuenta. ~ Я попрошу рахунок.
+! Коли тебе кличуть, іспанець відповідає **¡Voy!** (іду), а не «vengo».
+
+# nuance_mistakes | nuance | A2 | Errores típicos | Типові помилки українців
+| Неправильно | Правильно
+| Soy 30 años. | Tengo 30 años.
+| Soy en casa. | Estoy en casa.
+| Yo gusto el café. | Me gusta el café.
+| Veo María. | Veo a María.
+| Espero para ti. | Te espero.
+| la problema | el problema
+| muchos gente | mucha gente
+| Estoy frío. | Tengo frío.
+= Te espero en la entrada. ~ Я чекаю тебе біля входу.
+= Hay mucha gente en la plaza. ~ На площі багато людей.
+= Tengo frío. ~ Мені холодно.
+! **Muy** — перед прикметником і прислівником, **mucho** — перед іменником чи після дієслова: **muy** grande, **mucho** trabajo.

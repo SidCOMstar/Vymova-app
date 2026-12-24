@@ -1,0 +1,573 @@
+# sound_umlaut | sound | A1 | Umlaute: ä, ö, ü | Умлаути ä, ö, ü
+| Буква | Як вимовити
+| ä | відкрите «е»: Mädchen
+| ö | кажи «е» й округли губи: schön
+| ü | кажи «і» й округли губи: Tür
+Крапки змінюють слово: **schon** (вже) і **schön** (гарний), **Mutter** (мати) і **Mütter** (матері).
+= Die Tür ist schon offen. ~ Двері вже відчинені.
+= Das Mädchen ist schön. ~ Дівчинка гарна.
+= Fünf Brötchen, bitte. ~ П'ять булочок, будь ласка.
+! Не кажи «йу» замість **ü** і «йо» замість **ö**. Язик стоїть нерухомо, працюють лише губи.
+
+# sound_length | sound | A1 | Lange und kurze Vokale | Довгі й короткі голосні
+Довжина голосного змінює значення: **Staat** (держава) і **Stadt** (місто).
+| Довгий | Приклад
+| подвоєний голосний | Tee, Boot
+| голосний + h | fahren, Uhr
+| ie | Liebe, vier
+| перед одним приголосним | Name, gut
+Короткий — перед двома приголосними: **Mutter, kommen, Bett**.
+= Wir fahren mit dem Boot. ~ Ми пливемо човном.
+= Kommen Sie bitte mit. ~ Ходіть, будь ласка, з нами.
+! Після ß голосний довгий (**Straße**), перед ss — короткий (**Wasser**).
+
+# sound_ch | sound | A1 | ch, sch, sp, st | Звуки ch, sch, sp, st
+| Букви | Коли | Звук
+| ch | після a, o, u, au | як «х»: Buch
+| ch | після e, i, ä, ö, ü, приголосних | м'яке «хь»: ich
+| sch | завжди | «ш»: Schule
+| sp, st | на початку | «шп», «шт»: Sport, Stein
+| -ig | в кінці слова | «іхь»: wichtig
+= Ich möchte ein Buch. ~ Я хочу книгу.
+= Die Schule ist in der Bachstraße. ~ Школа на Бахштрасе.
+= Das ist richtig und wichtig. ~ Це правильно й важливо.
+! **Ich** — не «іш». Усміхнися, притисни середину язика до піднебіння і видихни.
+
+# sound_consonants | sound | A1 | z, s, v, w, h, r | Інші приголосні
+| Буква | Звук
+| z | «ц»: Zeit
+| s перед голосним | «з»: Sonne
+| v | найчастіше «ф»: Vater
+| w | «в»: Wasser
+| h | легкий видих, після голосного німе
+| ß, ss | «с»: heiß
+= Die Sonne scheint heute. ~ Сьогодні світить сонце.
+= Mein Vater hat viel Zeit. ~ У мого тата багато часу.
+**R** перед голосним вимовляють горлом. У кінці складу воно стає коротким «а»: **Mutter, Tür, vier**.
+= Der Lehrer trinkt vier Bier. ~ Учитель п'є чотири пива.
+
+# sound_devoice | sound | A2 | Auslautverhärtung | Оглушення в кінці слова
+Німецькою **b, d, g** у кінці слова й складу звучать як **p, t, k**. Українською ми так не робимо.
+| Пишемо | Чуємо
+| gelb | gelp
+| Hund | Hunt
+| Tag | Tak
+= Der Hund ist gelb. ~ Собака жовтий.
+= Guten Tag! ~ Добрий день!
+Якщо додати закінчення, дзвінкий звук повертається: Hund → **Hunde**, Tag → **Tage**.
+! Перед голосним на початку слова роблять коротку паузу в горлі, тому слова не зливаються: **am | Abend**.
+
+# sound_stress | sound | A2 | Wortakzent | Наголос
+Зазвичай наголос на **першому складі**: **Ar**beit, **Mor**gen.
+| Випадок | Наголос
+| відокремлюваний префікс | **auf**stehen, **ein**kaufen
+| be-, ge-, er-, ver-, zer-, ent- | be**zah**len, ver**ste**hen
+| -ieren | stu**die**ren
+| -tion, -ei, -ät | Na**tion**, Bäcke**rei**
+| складне слово | на першій частині: **Haus**tür
+= Ich verstehe dich nicht. ~ Я тебе не розумію.
+= Wann stehst du auf? ~ Коли ти встаєш?
+= Er studiert in Berlin. ~ Він навчається в Берліні.
+
+# spell_nouns | spell | A1 | Großschreibung | Велика буква
+Усі **іменники** пишуть з великої букви, де б вони не стояли: **das Haus, die Liebe, der Tisch**.
+= Der Hund schläft im Garten. ~ Собака спить у саду.
+Ввічливе **Sie, Ihnen, Ihr** теж із великої. Прикметники й мови після них: **deutsch sprechen**, але **auf Deutsch**.
+= Haben Sie Ihren Pass? ~ Ви маєте свій паспорт?
+= Wie heißt das auf Deutsch? ~ Як це називається німецькою?
+Дієслово чи прикметник, що став іменником, теж з великої: **das Essen, etwas Neues**.
+! **ich** у середині речення пишуть з малої, на відміну від англійського I.
+
+# spell_ss | spell | A2 | ß oder ss | ß чи ss
+| Після чого | Пишемо | Приклад
+| довгий голосний | ß | Straße, groß
+| ei, au, eu | ß | heiß, draußen
+| короткий голосний | ss | Wasser, müssen
+= Die Straße ist sehr groß. ~ Вулиця дуже велика.
+= Ich muss Wasser trinken. ~ Мені треба пити воду.
+! У Швейцарії ß не вживають, там завжди ss. Якщо на клавіатурі нема ß, пишуть **ss**, а замість ä, ö, ü — **ae, oe, ue**.
+
+# spell_das | spell | B1 | das oder dass | das чи dass
+**dass** — сполучник «що». **das** — артикль, «це» або «яке».
+Перевірка: якщо можна замінити на **dieses** чи **welches**, пиши **das**.
+= Ich weiß, dass du recht hast. ~ Я знаю, що ти маєш рацію.
+= Das Buch, das ich lese, ist gut. ~ Книга, яку я читаю, добра.
+
+# spell_compound | spell | A2 | Zusammengesetzte Wörter | Складні слова
+Німецькою слова складають разом в одне довге. Рід визначає **останнє** слово.
+| Частини | Разом
+| das Haus + die Tür | die Haustür
+| die Hand + der Schuh | der Handschuh
+| krank + das Haus | das Krankenhaus
+| der Geburtstag + das Geschenk | das Geburtstagsgeschenk
+= Die Haustür ist offen. ~ Вхідні двері відчинені.
+= Wo sind meine Handschuhe? ~ Де мої рукавички?
+Між частинами буває зв'язка **-s-, -n-, -es-**. Читай довге слово з кінця: Kinder-arzt-praxis — кабінет дитячого лікаря.
+
+# spell_comma | spell | B1 | Das Komma | Кома
+Кома відділяє підрядне речення **завжди**, як і в українській: перед **dass, weil, wenn, ob, der, die, das**.
+= Ich glaube, dass es regnet. ~ Думаю, що йде дощ.
+= Wenn du Zeit hast, komm vorbei. ~ Якщо маєш час, заходь.
+Перед **und** та **oder** коми зазвичай нема. Перед **aber** і **sondern** — є.
+= Ich bin müde, aber glücklich. ~ Я втомлений, але щасливий.
+З **um… zu**, **ohne… zu**, **statt… zu** кома обов'язкова.
+
+# gram_order | gram | A1 | Das Verb auf Platz zwei | Дієслово завжди друге
+У звичайному реченні дієслово стоїть на **другому місці**. Перше може зайняти підмет, час або місце, тоді підмет іде після дієслова.
+| 1 | 2 | Далі
+| Ich | trinke | morgens Kaffee.
+| Morgens | trinke | ich Kaffee.
+= Ich gehe heute ins Kino. ~ Я сьогодні йду в кіно.
+= Heute gehe ich ins Kino. ~ Сьогодні я йду в кіно.
+Обставини йдуть у порядку **коли — чому — як — де**.
+= Ich fahre morgen mit dem Zug nach Berlin. ~ Завтра я їду потягом до Берліна.
+! Не кажи «Heute ich gehe». Друге місце — це другий член речення, а не друге слово: **Am nächsten Montag gehe ich…**
+
+# gram_questions | gram | A1 | Fragen | Питання
+Питання «так чи ні» починає дієслово. У питанні зі словом воно друге.
+| Слово | Значення
+| wer, wen, wem | хто, кого, кому
+| was | що
+| wo, wohin, woher | де, куди, звідки
+| wann | коли
+| warum | чому
+| wie, wie viel | як, скільки
+= Kommst du aus der Ukraine? ~ Ти з України?
+= Wo wohnst du? ~ Де ти живеш?
+= Wohin fährst du? ~ Куди ти їдеш?
+! На заперечне питання «так, навпаки» відповідають **doch**.
+= Kommst du nicht mit? Doch, ich komme! ~ Ти не йдеш з нами? Та ні, йду!
+
+# gram_gender | gram | A1 | Der, die, das | Рід іменника
+Рід часто не збігається з українським, тому вчи слово разом з артиклем. Закінчення підказують:
+| Рід | Закінчення
+| der | -er (професії), -ling, -ismus, дні, місяці
+| die | -ung, -heit, -keit, -schaft, -ion, -ei, -tät
+| das | -chen, -lein, -um, -ment (часто)
+= Die Zeitung liegt auf dem Tisch. ~ Газета лежить на столі.
+= Das Mädchen heißt Anna. ~ Дівчинку звати Анна.
+! **Das Mädchen** — середнього роду, бо має -chen. Рід дає закінчення, а не зміст.
+
+# gram_articles | gram | A1 | Ein, der, kein | Артиклі
+**ein, eine** — один, будь-який, вперше. **der, die, das** — конкретний. **kein, keine** — жодного, заперечення.
+= Das ist ein Hund. Der Hund ist alt. ~ Це собака. Собака старий.
+= Ich habe keine Zeit. ~ Я не маю часу.
+Без артикля: професії, матеріали, більшість країн і міст.
+= Sie ist Ärztin. ~ Вона лікарка.
+= Ich trinke gern Tee. ~ Я люблю пити чай.
+! Деякі країни мають артикль: **die Ukraine, die Schweiz, die Türkei, der Iran, die USA**. Тому кажемо **in der Ukraine** і **aus der Ukraine**.
+
+# gram_plural | gram | A1 | Der Plural | Множина
+Артикль у множині завжди **die**. Є п'ять способів:
+| Спосіб | Приклад
+| -e (часто з умлаутом) | der Tag → die Tage
+| -er (часто з умлаутом) | das Kind → die Kinder
+| -n, -en | die Frau → die Frauen
+| без закінчення | der Lehrer → die Lehrer
+| -s | das Auto → die Autos
+= Die Kinder spielen im Park. ~ Діти граються в парку.
+= Ich habe zwei Autos. ~ У мене дві машини.
+! Слова на **-ung, -heit, -keit** завжди мають **-en**: Wohnung → Wohnungen.
+
+# gram_cases | gram | A1 | Die vier Fälle | Відмінки: таблиця артиклів
+Відмінок видно передусім з артикля.
+| Відмінок | der | die | das | мн.
+| Nom. хто | der | die | das | die
+| Akk. кого | den | die | das | die
+| Dat. кому | dem | der | dem | den
+| Gen. чий | des | der | des | der
+**Akkusativ** відрізняється лише в чоловічому роді: der → **den**, ein → **einen**.
+= Ich sehe den Mann. ~ Я бачу чоловіка.
+= Ich gebe dem Kind einen Apfel. ~ Я даю дитині яблуко.
+= Das ist das Auto der Frau. ~ Це машина жінки.
+! У Dativ множини іменник отримує **-n**: mit den Kindern. У Genitiv чоловічий і середній мають **-s**: des Mannes, des Autos.
+
+# gram_genitive | gram | B1 | Genitiv und von | Родовий відмінок і von
+Чиє: **des Vaters, der Mutter**. З іменами — просто **-s**: Annas Buch. У розмові часто кажуть **von + Dativ**.
+= Das ist Annas Buch. ~ Це книга Анни.
+= Das Auto meines Vaters ist rot. ~ Машина мого тата червона.
+= Das ist ein Freund von mir. ~ Це мій друг.
+Прийменники з Genitiv: **während, wegen, trotz, statt**.
+= Wegen des Regens bleiben wir zu Hause. ~ Через дощ ми лишаємося вдома.
+! Апостроф у Annas Buch не ставлять, на відміну від англійської.
+
+# gram_pronouns | gram | A1 | Personalpronomen | Особові й присвійні займенники
+| Хто | Кого | Кому | Чий
+| ich | mich | mir | mein
+| du | dich | dir | dein
+| er | ihn | ihm | sein
+| sie | sie | ihr | ihr
+| es | es | ihm | sein
+| wir | uns | uns | unser
+| ihr | euch | euch | euer
+| sie, Sie | sie, Sie | ihnen, Ihnen | ihr, Ihr
+= Kannst du mir helfen? ~ Можеш мені допомогти?
+= Ich liebe dich. ~ Я кохаю тебе.
+= Wie geht es Ihnen? ~ Як ваші справи?
+! Слово **sie** означає «вона», «вони», а **Sie** — ввічливе «ви». Розрізняй за дієсловом: sie **ist**, sie **sind**.
+
+# gram_prep_case | gram | A2 | Präpositionen mit Akkusativ und Dativ | Прийменники з одним відмінком
+| Akkusativ | Dativ
+| für | mit
+| ohne | nach
+| durch | aus
+| gegen | zu
+| um | von, bei, seit
+= Das Geschenk ist für dich. ~ Подарунок для тебе.
+= Ich fahre mit dem Bus zur Arbeit. ~ Я їду автобусом на роботу.
+= Ich wohne seit einem Jahr hier. ~ Я живу тут уже рік.
+Зливаються: zu dem = **zum**, zu der = **zur**, bei dem = **beim**, von dem = **vom**.
+! Куди: **nach** — міста й країни без артикля (nach Berlin), **in** — країни з артиклем (in die Ukraine), **zu** — люди й установи (zum Arzt).
+
+# gram_prep_two | gram | A2 | Wechselpräpositionen: wo oder wohin | Де чи куди: in, an, auf…
+Дев'ять прийменників беруть два відмінки: **in, an, auf, unter, über, vor, hinter, neben, zwischen**.
+| Питання | Відмінок | Приклад
+| wohin? куди | Akkusativ | in die Schule
+| wo? де | Dativ | in der Schule
+= Ich gehe in die Küche. ~ Я йду на кухню.
+= Ich bin in der Küche. ~ Я на кухні.
+Пари дієслів: **legen** (класти) — **liegen** (лежати), **stellen** (ставити) — **stehen** (стояти).
+= Ich lege das Buch auf den Tisch. ~ Я кладу книгу на стіл.
+= Das Buch liegt auf dem Tisch. ~ Книга лежить на столі.
+
+# gram_adjectives | gram | B1 | Adjektivendungen | Закінчення прикметників
+Після дієслова прикметник не змінюється: **Das Haus ist alt**. Перед іменником має закінчення.
+| | m | f | n | мн.
+| після der: Nom. | -e | -e | -e | -en
+| після der: Akk. | -en | -e | -e | -en
+| після ein: Nom. | -er | -e | -es | -en
+| після ein: Akk. | -en | -e | -es | -en
+У Dativ і Genitiv після артикля завжди **-en**.
+= Das ist ein alter Mann. ~ Це старий чоловік.
+= Ich kaufe das rote Kleid. ~ Я купую червону сукню.
+= Wir wohnen in einer kleinen Stadt. ~ Ми живемо в маленькому місті.
+Без артикля прикметник бере закінчення артикля: **kaltes Wasser, guter Wein**.
+! Логіка: рід має бути видно один раз. Якщо його вже показав **der**, прикметник має просте -e чи -en.
+
+# gram_comparison | gram | A2 | Komparativ und Superlativ | Порівняння
+| | Вищий | Найвищий
+| schnell | schneller | am schnellsten
+| alt | älter | am ältesten
+| gut | besser | am besten
+| viel | mehr | am meisten
+| gern | lieber | am liebsten
+= Der Zug ist schneller als der Bus. ~ Потяг швидший за автобус.
+= Er ist so groß wie ich. ~ Він такий самий високий, як я.
+= Am liebsten trinke ich Kaffee. ~ Найбільше я люблю каву.
+! «Ніж» — **als**, «як» — **wie**: größer **als**, so groß **wie**.
+
+# gram_negation | gram | A1 | Nicht oder kein | Заперечення: nicht чи kein
+**kein** — перед іменником з ein або без артикля. **nicht** — в усіх інших випадках.
+= Ich habe kein Auto. ~ Я не маю машини.
+= Ich arbeite heute nicht. ~ Я сьогодні не працюю.
+= Das ist nicht mein Hund. ~ Це не мій собака.
+**nicht** стоїть перед тим, що заперечують, або в кінці, якщо заперечують усе речення.
+! Подвійного заперечення нема: «я нічого не бачу» — **Ich sehe nichts**.
+
+# gram_modals | gram | A1 | Modalverben | Модальні дієслова
+Модальне дієслово на другому місці, основне — в кінці, в інфінітиві.
+| | ich, er | du | wir, sie
+| können (могти) | kann | kannst | können
+| müssen (мусити) | muss | musst | müssen
+| wollen (хотіти) | will | willst | wollen
+| dürfen (мати дозвіл) | darf | darfst | dürfen
+| sollen (бути повинним) | soll | sollst | sollen
+| mögen (любити) | mag | magst | mögen
+= Ich kann gut schwimmen. ~ Я добре вмію плавати.
+= Du musst heute lernen. ~ Ти мусиш сьогодні вчитися.
+= Hier darf man nicht rauchen. ~ Тут не можна курити.
+! **Ich will** звучить різко. Ввічливо: **Ich möchte**. А **nicht müssen** означає «не обов'язково», «не можна» — це **nicht dürfen**.
+
+# gram_separable | gram | A1 | Trennbare Verben | Відокремлювані префікси
+Префікс **ab-, an-, auf-, aus-, ein-, mit-, vor-, zu-, zurück-** відривається й іде в кінець речення.
+= Ich stehe um sieben auf. ~ Я встаю о сьомій.
+= Der Zug kommt um acht an. ~ Потяг прибуває о восьмій.
+З модальним дієсловом і в підрядному реченні слово знову разом.
+= Ich muss früh aufstehen. ~ Мені треба рано вставати.
+У Perfekt **-ge-** стає посередині: aufgestanden, eingekauft.
+! Префікси **be-, ge-, er-, ver-, zer-, ent-, emp-, miss-** не відриваються ніколи, і ge- в Perfekt вони не мають: **verstanden, bezahlt**.
+
+# gram_bracket | gram | A2 | Die Satzklammer | Рамка речення
+Друга частина присудка стоїть у самому кінці, а решта речення всередині цієї рамки.
+| 2 місце | Середина | Кінець
+| habe | gestern ein Buch | gelesen
+| muss | morgen zum Arzt | gehen
+| rufe | dich später | an
+= Ich habe gestern ein gutes Buch gelesen. ~ Учора я прочитав добру книгу.
+= Ich rufe dich später an. ~ Я подзвоню тобі пізніше.
+! Дослухай німецьке речення до кінця: саме там може бути головне дієслово.
+
+# gram_subordinate | gram | A2 | Nebensätze: weil, dass, wenn, ob | Підрядні речення
+Після цих слів дієслово йде в **самий кінець**.
+| Сполучник | Значення
+| weil | бо, тому що
+| dass | що
+| wenn | коли, якщо
+| ob | чи
+| obwohl | хоча
+| damit | щоб
+= Ich bleibe zu Hause, weil ich krank bin. ~ Я лишаюся вдома, бо хворий.
+= Ich weiß nicht, ob er kommt. ~ Я не знаю, чи він прийде.
+Якщо підрядне стоїть першим, далі одразу дієслово.
+= Wenn es regnet, bleiben wir hier. ~ Якщо йде дощ, ми лишаємося тут.
+! Після **denn, und, aber, oder, sondern** порядок звичайний: Ich bleibe hier, denn ich **bin** krank. А після **deshalb, trotzdem, dann** дієслово одразу друге.
+
+# gram_relative | gram | B1 | Relativsätze | Означальні речення: який, яка
+Слово **der, die, das** узгоджується з іменником за родом, а відмінок залежить від ролі в підрядному. Дієслово в кінці.
+| | m | f | n | мн.
+| Nom. | der | die | das | die
+| Akk. | den | die | das | die
+| Dat. | dem | der | dem | denen
+| Gen. | dessen | deren | dessen | deren
+= Der Mann, der dort steht, ist mein Chef. ~ Чоловік, який там стоїть, — мій начальник.
+= Das ist der Film, den ich gesehen habe. ~ Це фільм, який я бачив.
+= Die Frau, mit der ich spreche, ist Ärztin. ~ Жінка, з якою я розмовляю, лікарка.
+
+# gram_infinitive | gram | B1 | Infinitiv mit zu, um zu | Інфінітив із zu
+Після більшості дієслів інфінітив має **zu**. Після модальних, а також **gehen, lassen, sehen, hören** — ні.
+= Ich habe keine Lust zu kochen. ~ Мені не хочеться готувати.
+= Er versucht, früh aufzustehen. ~ Він намагається рано вставати.
+**um… zu** — щоб, **ohne… zu** — не зробивши, **statt… zu** — замість того щоб.
+= Ich lerne Deutsch, um in Berlin zu arbeiten. ~ Я вчу німецьку, щоб працювати в Берліні.
+! Якщо «щоб» стосується іншої людини, потрібне **damit**: Ich spreche langsam, damit du mich verstehst.
+
+# gram_reflexive | gram | A2 | Reflexive Verben | Зворотні дієслова з sich
+| Хто | Себе | Собі
+| ich | mich | mir
+| du | dich | dir
+| er, sie, es | sich | sich
+| wir | uns | uns
+| ihr | euch | euch
+| sie, Sie | sich | sich
+= Ich freue mich auf den Urlaub. ~ Я радію майбутній відпустці.
+= Wir treffen uns um sechs. ~ Ми зустрічаємося о шостій.
+Якщо є ще один додаток, «собі» в Dativ:
+= Ich wasche mir die Hände. ~ Я мию руки.
+! Українське «-ся» не завжди має sich: **lernen** — вчитися, **lachen** — сміятися. І навпаки: **sich erholen** — відпочивати.
+
+# gram_verb_prep | gram | B1 | Verben mit Präpositionen | Дієслова з прийменниками
+| Дієслово | Значення
+| warten auf + Akk. | чекати на
+| denken an + Akk. | думати про
+| sich interessieren für | цікавитися
+| Angst haben vor + Dat. | боятися
+| sprechen über + Akk. | говорити про
+| träumen von | мріяти про
+= Ich warte auf den Bus. ~ Я чекаю на автобус.
+= Ich interessiere mich für Musik. ~ Я цікавлюся музикою.
+Про речі питаємо з **wo(r)-**, відповідаємо з **da(r)-**: worauf, darauf.
+= Worauf wartest du? ~ На що ти чекаєш?
+= Ich freue mich darauf. ~ Я радію цьому заздалегідь.
+Про людей — прийменник і займенник: **Auf wen wartest du?**
+
+# gram_n_decl | gram | B2 | Die n-Deklination | Слабкі іменники на -n
+Деякі іменники чоловічого роду мають **-n** або **-en** в усіх відмінках, крім Nominativ: **der Junge, der Kollege, der Name, der Herr, der Student, der Nachbar, der Mensch**.
+= Ich kenne diesen Herrn. ~ Я знаю цього пана.
+= Ich spreche mit dem Kollegen. ~ Я розмовляю з колегою.
+! Сюди належать назви людей і тварин на **-e** та чужі слова на **-ent, -ant, -ist**: der Polizist → den Polizisten.
+
+# gram_connectors | gram | B2 | Doppelkonnektoren | Парні сполучники
+| Пара | Значення
+| sowohl… als auch | як…, так і
+| nicht nur…, sondern auch | не лише…, а й
+| entweder… oder | або… або
+| weder… noch | ні… ні
+| zwar…, aber | хоч і…, але
+| je…, desto | чим…, тим
+= Ich spreche sowohl Deutsch als auch Englisch. ~ Я говорю і німецькою, і англійською.
+= Er trinkt weder Kaffee noch Tee. ~ Він не п'є ні кави, ні чаю.
+= Je mehr ich lerne, desto besser verstehe ich. ~ Чим більше я вчуся, тим краще розумію.
+! Після **je** дієслово в кінці, а після **desto** + прикметник — одразу дієслово.
+
+# verb_overview | verb | A2 | Die Zeiten | Усі часи в одній таблиці
+| Час | Приклад | Коли
+| Präsens | ich mache | зараз, звичка, майбутнє
+| Perfekt | ich habe gemacht | минуле в розмові
+| Präteritum | ich machte | минуле в тексті
+| Plusquamperfekt | ich hatte gemacht | раніше за минуле
+| Futur I | ich werde machen | прогноз, намір
+| Futur II | ich werde gemacht haben | буде зроблено
+Для розмови вистачає **Präsens** і **Perfekt**, а ще war і hatte.
+= Ich mache das morgen. ~ Я зроблю це завтра.
+= Ich habe das gestern gemacht. ~ Я зробив це вчора.
+! Окремого часу «зараз у процесі» нема. Кажуть **gerade**: Ich koche gerade.
+
+# verb_present | verb | A1 | Präsens | Теперішній час
+| Хто | machen | sein | haben
+| ich | mache | bin | habe
+| du | machst | bist | hast
+| er, sie, es | macht | ist | hat
+| wir | machen | sind | haben
+| ihr | macht | seid | habt
+| sie, Sie | machen | sind | haben
+= Ich bin müde und habe Hunger. ~ Я втомлений і голодний.
+= Was machst du heute? ~ Що ти робиш сьогодні?
+Про майбутнє теж кажуть у Präsens, якщо є слово часу:
+= Morgen fliege ich nach Wien. ~ Завтра я лечу до Відня.
+! Якщо основа на **-t** чи **-d**, вставляють **e**: du arbeit**e**st, er arbeit**e**t.
+
+# verb_vowel_change | verb | A1 | Starke Verben im Präsens | Зміна голосного: du fährst, er isst
+У сильних дієслів голосний змінюється лише для **du** та **er, sie, es**.
+| Зміна | ich | du | er
+| a → ä | fahre | fährst | fährt
+| e → i | esse | isst | isst
+| e → i | spreche | sprichst | spricht
+| e → ie | lese | liest | liest
+| e → i | nehme | nimmst | nimmt
+= Er spricht gut Deutsch. ~ Він добре говорить німецькою.
+= Fährst du mit dem Auto? ~ Ти їдеш машиною?
+= Sie liest gern. ~ Вона любить читати.
+
+# verb_imperative | verb | A1 | Imperativ | Наказовий спосіб
+| Кому | Форма
+| du | Komm! Warte!
+| ihr | Kommt! Wartet!
+| Sie | Kommen Sie! Warten Sie!
+= Komm bitte her! ~ Підійди сюди, будь ласка!
+= Nehmen Sie bitte Platz. ~ Сідайте, будь ласка.
+= Sei nicht traurig. ~ Не сумуй.
+Дієслова з e → i зберігають зміну: **Nimm! Lies! Iss!** А з a → ä — ні: **Fahr!**
+! Пом'якшити наказ допомагає **mal** або **bitte**: Hilf mir mal.
+
+# verb_perfekt | verb | A2 | Perfekt | Минулий у розмові
+**haben** або **sein** на другому місці, **Partizip II** в кінці.
+| Тип | Partizip II
+| слабкі: ge-…-t | machen → gemacht
+| сильні: ge-…-en | trinken → getrunken
+| відокремлювані | einkaufen → eingekauft
+| be-, ver-, er-… без ge- | verstehen → verstanden
+| -ieren без ge- | studieren → studiert
+= Ich habe viel gearbeitet. ~ Я багато працював.
+= Hast du gut geschlafen? ~ Ти добре спав?
+З **sein** — рух і зміна стану, а також sein і bleiben: **gehen, fahren, kommen, aufstehen, einschlafen, werden**.
+= Wir sind nach Hause gegangen. ~ Ми пішли додому.
+= Ich bin um sechs aufgestanden. ~ Я встав о шостій.
+! Українці часто кажуть «ich habe gegangen». Рух з місця на місце — завжди **sein**.
+
+# verb_praeteritum | verb | A2 | Präteritum | Минулий у тексті
+У розмові так кажуть переважно про **sein, haben** і модальні. У книжках і новинах — про все.
+| Хто | sein | haben | können | machen
+| ich, er | war | hatte | konnte | machte
+| du | warst | hattest | konntest | machtest
+| wir, sie | waren | hatten | konnten | machten
+| ihr | wart | hattet | konntet | machtet
+= Gestern war ich krank. ~ Вчора я був хворий.
+= Ich hatte keine Zeit. ~ У мене не було часу.
+= Er konnte nicht kommen. ~ Він не міг прийти.
+Сильні дієслова змінюють корінь: **gehen → ging, kommen → kam, sehen → sah**.
+! «Коли» про один раз у минулому — **als**, про повторне — **wenn**.
+= Als ich klein war, wohnten wir in Odesa. ~ Коли я був малим, ми жили в Одесі.
+
+# verb_plusquam | verb | B1 | Plusquamperfekt | Минуле перед минулим
+**hatte** або **war** + Partizip II. Дія сталася раніше за іншу минулу. Часто з **nachdem**.
+= Nachdem ich gegessen hatte, ging ich schlafen. ~ Після того як я поїв, я пішов спати.
+= Der Zug war schon abgefahren. ~ Потяг уже поїхав.
+
+# verb_futur | verb | B1 | Futur und werden | Майбутній час і werden
+**werden + інфінітив** у кінці. Частіше це прогноз, обіцянка чи припущення.
+= Ich werde dir helfen. ~ Я тобі допоможу.
+= Er wird wohl zu Hause sein. ~ Він, мабуть, удома.
+| Роль werden | Приклад
+| ставати | Es wird kalt.
+| майбутній | Ich werde kommen.
+| пасив | Es wird gebaut.
+= Es wird kalt. ~ Стає холодно.
+! **Ich will** — це «я хочу», а не майбутній час.
+
+# verb_konjunktiv | verb | B1 | Konjunktiv II | Умовний спосіб: я б…
+**würde + інфінітив**, а для найчастіших дієслів своя форма.
+| Дієслово | Форма
+| sein | wäre
+| haben | hätte
+| können | könnte
+| müssen | müsste
+| інші | würde machen
+= Ich würde gern nach Spanien fahren. ~ Я б охоче поїхав до Іспанії.
+= Wenn ich Zeit hätte, würde ich kommen. ~ Якби я мав час, я б прийшов.
+= Könnten Sie mir bitte helfen? ~ Чи не могли б ви мені допомогти?
+Про минуле: **hätte** або **wäre** + Partizip II.
+= Wenn ich das gewusst hätte, wäre ich gekommen. ~ Якби я це знав, я б прийшов.
+
+# verb_passive | verb | B1 | Das Passiv | Пасив
+**werden + Partizip II** — процес, **sein + Partizip II** — готовий стан. Виконавець — через **von**.
+| Час | Приклад
+| Präsens | Das Haus wird gebaut.
+| Präteritum | Das Haus wurde gebaut.
+| Perfekt | Das Haus ist gebaut worden.
+= Hier wird Deutsch gesprochen. ~ Тут говорять німецькою.
+= Das Haus wurde 1900 gebaut. ~ Будинок збудували 1900 року.
+= Die Tür ist geschlossen. ~ Двері зачинені.
+! Замість пасиву в розмові часто кажуть **man**: Man spricht hier Deutsch.
+
+# verb_konj_eins | verb | B2 | Konjunktiv I | Непряма мова в новинах
+У новинах так показують, що це чужі слова: **er sei, er habe, er komme**.
+= Der Minister sagt, er sei zufrieden. ~ Міністр каже, що він задоволений.
+= Sie sagte, sie habe keine Zeit. ~ Вона сказала, що не має часу.
+У розмові кажуть просто: Er sagt, dass er zufrieden ist.
+! Якщо форма збігається зі звичайною, беруть Konjunktiv II: sie **hätten**.
+
+# nuance_du_sie | nuance | A1 | du oder Sie | Ти чи ви
+**du** — друзі, родина, діти, часто молодь і колеги. **Sie** — незнайомі, установи, старші. На «ти» переходять після пропозиції, зазвичай від старшого.
+= Wie heißen Sie? ~ Як вас звати?
+= Wollen wir uns duzen? ~ Перейдемо на «ти»?
+До незнайомих: **Herr** чи **Frau** + прізвище: Guten Tag, Frau Müller.
+! Слова «Fräulein» зараз не вживають.
+
+# nuance_particles | nuance | B1 | Modalpartikeln: doch, mal, ja, halt | Маленькі слова живої мови
+Вони не мають прямого перекладу, але передають ставлення.
+| Слово | Відтінок
+| doch | заклик, «ж»: Komm doch!
+| mal | пом'якшує: Schau mal!
+| ja | відоме обом, подив
+| denn | цікавість у питанні
+| halt, eben | «так уже є»
+= Komm doch mit! ~ Ходи ж з нами!
+= Schau mal! ~ Глянь-но!
+= Was machst du denn da? ~ А що це ти там робиш?
+= Das ist ja toll! ~ Та це ж чудово!
+
+# nuance_time | nuance | A1 | Uhrzeit und Zahlen | Час і числа
+Числа 21–99 читають **навпаки**: спершу одиниці. 25 — **fünfundzwanzig**, «п'ять-і-двадцять».
+= Ich bin fünfundzwanzig Jahre alt. ~ Мені двадцять п'ять років.
+| Час | Кажуть
+| 8:15 | Viertel nach acht
+| 8:30 | halb neun
+| 8:45 | Viertel vor neun
+= Es ist halb neun. ~ Пів на дев'яту.
+Дні: **am** Montag, місяці: **im** Juli, години: **um** acht.
+! **Halb neun** — це 8:30, а не 9:30. Логіка та сама, що в українському «пів на дев'яту».
+
+# nuance_false_friends | nuance | B1 | Falsche Freunde | Оманливі слова
+| Слово | Насправді | А це слово —
+| der Termin | призначена зустріч | термін = die Frist
+| das Magazin | журнал, склад | магазин = der Laden
+| sympathisch | приємний (про вдачу) | гарний = hübsch
+| der Akademiker | людина з вищою освітою | академік = das Akademiemitglied
+| bekommen | отримати | ставати = werden
+= Ich habe morgen einen Termin beim Arzt. ~ Завтра я записаний до лікаря.
+= Ich bekomme viele Briefe. ~ Я отримую багато листів.
+Для тих, хто знає англійську: **das Gift** — отрута, **also** — отже, **wer** — хто, **wo** — де.
+
+# nuance_mistakes | nuance | A2 | Typische Fehler | Типові помилки українців
+| Неправильно | Правильно
+| Ich bin 30 Jahre. | Ich bin 30 Jahre alt.
+| Ich habe gegangen. | Ich bin gegangen.
+| Heute ich arbeite. | Heute arbeite ich.
+| Ich warte dich. | Ich warte auf dich.
+| in Ukraine | in der Ukraine
+| Ich bin kalt. | Mir ist kalt.
+| Es gibt ein Mann. | Es gibt einen Mann.
+= Mir ist kalt. ~ Мені холодно.
+= Ich warte auf dich. ~ Я чекаю на тебе.
+= Es gibt hier einen Supermarkt. ~ Тут є супермаркет.
+! **Ich bin kalt** означає «я холодна людина», а **Ich bin heiß** має зовсім інший, інтимний зміст. Кажи **Mir ist kalt**, **Mir ist heiß**.
+
+# nuance_regions | nuance | B2 | Deutschland, Österreich, Schweiz | Німецька в різних країнах
+| Німеччина | Австрія | Швейцарія
+| Guten Tag | Grüß Gott, Servus | Grüezi
+| das Brötchen | die Semmel | das Brötli
+| die Kartoffel | der Erdapfel | die Kartoffel
+| Januar | Jänner | Januar
+| das Fahrrad | das Fahrrad | das Velo
+Усюди розуміють **Hochdeutsch**, його вчить цей застосунок. На півдні й у Швейцарії вдома говорять діалектами, які спершу важко зрозуміти.
+= Können Sie bitte Hochdeutsch sprechen? ~ Чи не могли б ви говорити літературною німецькою?
