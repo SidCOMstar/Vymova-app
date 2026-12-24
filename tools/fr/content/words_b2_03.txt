@@ -1,0 +1,145 @@
+# B2 частина 3. Формат як у words_0_a1_1.txt.
+
+## idioms3 | Ідіоми 3 | B2 | 3
+chercher la petite bête | - | чіплятися до дрібниць | Il cherche toujours la petite bête. | Він завжди чіпляється до дрібниць. | e_grave
+garder le moral | - | не падати духом | Il faut garder le moral. | Не треба падати духом. | final_pron
+avoir la gueule de bois | - | мати похмілля (розм.) | Je ne veux pas avoir la gueule de bois. | Я не хочу мати похмілля. | oeu
+avoir le trac | - | хвилюватися перед виступом | C'est normal d'avoir le trac. | Хвилюватися перед виступом — це нормально. | oi
+être dans le pétrin | - | бути в біді | On va être dans le pétrin. | Ми втрапимо в біду. | in
+tuer le temps | - | вбивати час | On joue pour tuer le temps. | Ми граємо, щоб убити час. | er
+être à la rue | - | опинитися на вулиці | Personne ne veut être à la rue. | Ніхто не хоче опинитися на вулиці. | u
+
+## collocations | Сталі вирази | B2 | 3
+prendre une décision | - | ухвалити рішення | Il faut prendre une décision. | Треба ухвалити рішення. | on
+être à disposition | - | бути в розпорядженні | Un ordinateur doit être à disposition. | Комп'ютер має бути в розпорядженні. | tion
+entrer en vigueur | - | набирати чинності | La loi entre en vigueur en juin. | Закон набирає чинності в червні. | oeu
+faire savoir | - | повідомити, дати знати | Fais-moi savoir ta réponse. | Повідом мені свою відповідь. | oi
+tenir compte de | - | зважати на | Il faut tenir compte de son âge. | Треба зважати на його вік. | e_caduc
+remettre en question | - | ставити під сумнів | Il remet en question tout le projet. | Він ставить під сумнів увесь проєкт. | qu
+poser problème | - | створювати проблему | Le bruit peut poser problème. | Шум може бути проблемою. | s_z
+
+## modals2 | Шкода, що не… | B2 | 3
+j'aurais dû | - | я мав би (але не зробив) | J'aurais dû t'écouter. | Я мав би тебе послухати. | au
+il ne fallait pas | - | не треба було | Des fleurs ? Il ne fallait pas ! | Квіти? Не треба було! | final
+c'est dommage que | - | шкода, що | C'est dommage que tu partes. | Шкода, що ти йдеш. | qu
+avoir des regrets | - | шкодувати | Je ne veux pas avoir de regrets. | Я не хочу шкодувати. | oi
+il aurait mieux valu | - | краще було б | Il aurait mieux valu attendre. | Краще було б зачекати. | eu
+si seulement | - | якби ж тільки | Si seulement il faisait beau ! | Якби ж тільки була гарна погода! | oeu
+l'occasion manquée | f | втрачена нагода | C'est une occasion manquée. | Це втрачена нагода. | on
+
+## news | Новини | B2 | 3
+le gros titre | - | заголовок | As-tu lu le gros titre ? | Ти читав заголовок? | r
+la couverture médiatique | - | висвітлення в медіа | La couverture médiatique est énorme. | Висвітлення в медіа величезне. | qu
+l'info de dernière minute | f | термінова новина | Voici une info de dernière minute. | Ось термінова новина. | in
+le correspondant | - | кореспондент | Notre correspondant est sur place. | Наш кореспондент на місці. | final
+selon nos sources | - | за даними наших джерел | Selon nos sources, il va partir. | За даними наших джерел, він піде. | ou
+l'actualité | f | поточні новини | Je suis l'actualité à la radio. | Я стежу за новинами по радіо. | e_acute
+la fausse nouvelle | - | фейкова новина | Cette fausse nouvelle circule partout. | Ця фейкова новина шириться всюди. | ss
+
+## feelings4 | Сильні емоції | B2 | 3
+la colère | - | гнів, злість | Sa colère est passée. | Його гнів минув. | e_grave
+désespéré | +désespérée | у розпачі | Il était désespéré après l'échec. | Після невдачі він був у розпачі. | s_z
+indigné | +indignée | обурений | Je suis indigné par ces mots. | Я обурений цими словами. | gn
+bouleversé | +bouleversée | приголомшений, глибоко вражений | Elle était bouleversée par la nouvelle. | Новина глибоко її вразила. | ou
+impressionné | +impressionnée | вражений | Je suis impressionné par ton travail. | Я вражений твоєю роботою. | ss
+l'enthousiasme | m | захват, ентузіазм | Il parle avec enthousiasme. | Він говорить із захватом. | th
+l'envie | f | заздрість, бажання | Il me regarde avec envie. | Він дивиться на мене із заздрістю. | an
+
+## finance | Особисті фінанси | B2 | 3
+le crédit | - | кредит | On a pris un crédit sur dix ans. | Ми взяли кредит на десять років. | e_acute
+le livret d'épargne | - | ощадний рахунок | J'ouvre un livret d'épargne. | Я відкриваю ощадний рахунок. | gn
+l'épargne retraite | f | пенсійні заощадження | Pense à ton épargne retraite. | Подумай про пенсійні заощадження. | e_caduc
+être à découvert | - | мати мінус на рахунку | Je déteste être à découvert. | Ненавиджу мати мінус на рахунку. | ou
+le versement | - | платіж, внесок | Le premier versement est en mars. | Перший платіж у березні. | r
+placer son argent | - | вкладати гроші | Où placer son argent ? | Куди вкласти гроші? | c_s
+le conseiller financier | - | фінансовий консультант | Mon conseiller financier est honnête. | Мій фінансовий консультант чесний. | ill
+
+## complaints | Скарги | B2 | 3
+porter plainte | - | подавати скаргу (в поліцію) | Je vais porter plainte. | Я подам скаргу. | er
+le vice de fabrication | - | виробничий дефект | C'est un vice de fabrication. | Це виробничий дефект. | tion
+l'indemnisation | f | компенсація | Je demande une indemnisation. | Я вимагаю компенсації. | in
+inacceptable | - | неприйнятний | Ce retard est inacceptable. | Таке запізнення неприйнятне. | e_muet
+la satisfaction du client | - | задоволеність клієнта | La satisfaction du client passe avant tout. | Задоволеність клієнта понад усе. | u
+faire un geste | - | піти назустріч (клієнтові) | Vous pourriez faire un geste ? | Ви могли б піти мені назустріч? | j
+insatisfait | +insatisfaite | незадоволений | Le client est insatisfait. | Клієнт незадоволений. | e_grave
+
+## sustainability | Сталий розвиток | B2 | 3
+durable | - | сталий, довговічний | Nous voulons un tourisme durable. | Ми хочемо сталого туризму. | u
+les ressources naturelles | f | природні ресурси | Les ressources naturelles sont limitées. | Природні ресурси обмежені. | ss
+les émissions de carbone | f | викиди вуглецю | Il faut réduire les émissions de carbone. | Треба скоротити викиди вуглецю. | on
+renouvelable | - | відновлюваний | L'énergie est renouvelable. | Енергія відновлювана. | e_caduc
+la gourde | - | багаторазова пляшка, фляга | J'ai toujours ma gourde. | Моя фляга завжди зі мною. | e_muet
+réutiliser | - | використовувати повторно | Je réutilise ce sac. | Я використовую цей пакет повторно. | er
+neutre en carbone | - | вуглецево нейтральний | L'usine est neutre en carbone. | Завод вуглецево нейтральний. | eu
+
+## leadership | Лідерство | B2 | 3
+le dirigeant | - | керівник | Un bon dirigeant sait écouter. | Добрий керівник уміє слухати. | final
+motiver | - | мотивувати | Elle sait motiver son équipe. | Вона вміє мотивувати команду. | er
+déléguer | - | делегувати | Tu dois apprendre à déléguer. | Тобі треба навчитися делегувати. | e_acute
+le modèle à suivre | - | приклад для наслідування | Mon père est un modèle à suivre. | Мій батько — приклад для наслідування. | ui
+déterminé | +déterminée | рішучий | Elle est très déterminée. | Вона дуже рішуча. | r
+le style de direction | - | стиль керівництва | Son style de direction est calme. | Його стиль керівництва спокійний. | tion
+fixer un objectif | - | поставити ціль | On va fixer un objectif clair. | Ми поставимо чітку ціль. | final_pron
+
+## critical | Критичне мислення | B2 | 3
+douter de | - | сумніватися в | Je commence à douter de lui. | Я починаю в ньому сумніватися. | ou
+la déduction | - | висновок, дедукція | Ta déduction est logique. | Твій висновок логічний. | on
+digne de confiance | - | достойний довіри | Cette source est digne de confiance. | Це джерело достойне довіри. | gn
+hâtif | +hâtive | поспішний | C'est un jugement hâtif. | Це поспішне судження. | h
+la preuve | - | доказ | Il n'y a aucune preuve. | Немає жодного доказу. | oeu
+impartial | +impartiale | неупереджений | Il faut rester impartial. | Треба залишатися неупередженим. | final_pron
+le lien logique | - | логічний зв'язок | Je ne vois pas le lien logique. | Я не бачу логічного зв'язку. | qu
+
+## wellbeing | Психологічне здоров'я | B2 | 3
+le bien-être | - | добре самопочуття | Le sport améliore le bien-être. | Спорт покращує самопочуття. | in
+la pleine conscience | - | усвідомленість | La pleine conscience réduit le stress. | Усвідомленість зменшує стрес. | c_s
+posé | +posée | врівноважений | C'est un homme posé. | Це врівноважена людина. | s_z
+la psychothérapie | - | психотерапія | La psychothérapie l'a beaucoup aidé. | Психотерапія дуже йому допомогла. | th
+prendre soin de soi | - | дбати про себе | Il faut prendre soin de soi. | Треба дбати про себе. | oin
+résistant au stress | +résistante au stress | стресостійкий | Il est résistant au stress. | Він стресостійкий. | au
+poser des limites | - | встановлювати межі | Apprends à poser des limites. | Навчися встановлювати межі. | er
+
+## arts | Мистецтво | B2 | 3
+le commissaire d'exposition | - | куратор виставки | Le commissaire d'exposition nous guide. | Нас веде куратор виставки. | ss
+l'artiste | m | митець, художник | Cet artiste vit à Lyon. | Цей митець живе в Ліоні. | e_muet
+la toile | - | полотно | Cette toile coûte une fortune. | Це полотно коштує цілий статок. | oi
+la sculpture | - | скульптура | La sculpture est en bois. | Скульптура з дерева. | u
+abstrait | +abstraite | абстрактний | Je n'aime pas l'art abstrait. | Я не люблю абстрактного мистецтва. | e_grave
+le chef-d'œuvre | - | шедевр | Ce film est un chef-d'œuvre. | Цей фільм — шедевр. | oeu
+le vernissage | - | відкриття виставки | Le vernissage est jeudi soir. | Відкриття виставки в четвер увечері. | j
+
+## it_perf | Швидкодія | B2 | 3
+la performance | - | продуктивність, швидкодія | La performance du site est bonne. | Швидкодія сайту добра. | an
+la latence | - | затримка | La latence est trop élevée. | Затримка завелика. | c_s
+le goulot d'étranglement | - | вузьке місце | Le disque est le goulot d'étranglement. | Вузьке місце — це диск. | final
+le cache | - | кеш | Vide le cache du navigateur. | Очисти кеш браузера. | ch
+optimiser | - | оптимізувати | On doit optimiser cette requête. | Треба оптимізувати цей запит. | s_z
+le temps de chargement | - | час завантаження | Le temps de chargement est long. | Час завантаження довгий. | e_caduc
+la montée en charge | - | зростання навантаження | Le serveur supporte la montée en charge. | Сервер витримує зростання навантаження. | j
+
+## it_review | Код-рев'ю | B2 | 3
+la relecture du code | - | перевірка коду | La relecture du code prend une heure. | Перевірка коду займає годину. | u
+le relecteur | - | рецензент | Le relecteur a deux questions. | Рецензент має два запитання. | oeu
+la remarque de fond | - | суттєве зауваження | J'ai une remarque de fond. | У мене є суттєве зауваження. | qu
+lisible | - | читабельний, розбірливий | Ton code est très lisible. | Твій код дуже читабельний. | e_muet
+approuvé | +approuvée | схвалено, схвалений | Le changement est approuvé. | Зміну схвалено. | ou
+retravailler | - | доопрацювати | Il faut retravailler cette partie. | Цю частину треба доопрацювати. | ill
+le nommage | - | іменування | Le nommage n'est pas cohérent. | Іменування непослідовне. | e_caduc
+
+## ai_train | Навчання моделей | B2 | 3
+le préentraînement | - | попереднє навчання | Le préentraînement dure des mois. | Попереднє навчання триває місяцями. | an
+l'époque | f | епоха | Le modèle s'améliore à chaque époque. | Модель поліпшується з кожною епохою. | qu
+la fonction de perte | - | функція втрат | La fonction de perte diminue. | Функція втрат зменшується. | tion
+le taux d'apprentissage | - | швидкість навчання | Baisse le taux d'apprentissage. | Зменш швидкість навчання. | ss
+la validation | - | валідація, перевірка | La validation montre une erreur. | Валідація показує помилку. | on
+le processeur graphique | - | графічний процесор | Le processeur graphique chauffe. | Графічний процесор гріється. | ph
+converger | - | збігатися (про навчання) | Le modèle finit par converger. | Модель зрештою збігається. | r
+
+## docs_legal | Ліцензії та умови | B2 | 3
+la clause de non-responsabilité | - | відмова від відповідальності | Lisez la clause de non-responsabilité. | Прочитайте відмову від відповідальності. | au
+la garantie légale | - | гарантія за законом | La garantie légale dure deux ans. | Гарантія за законом діє два роки. | e_acute
+le droit d'usage | - | право користування | Vous avez un droit d'usage limité. | Ви маєте обмежене право користування. | oi
+la licence libre | - | вільна ліцензія | Le projet a une licence libre. | Проєкт має вільну ліцензію. | c_s
+la politique de confidentialité | - | політика конфіденційності | La politique de confidentialité a changé. | Політика конфіденційності змінилася. | qu
+accepter les conditions | - | прийняти умови | Vous devez accepter les conditions. | Ви маєте прийняти умови. | final
+le droit de rétractation | - | право на відмову | Vous avez un droit de rétractation. | Ви маєте право на відмову. | tion

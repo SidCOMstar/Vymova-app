@@ -1,0 +1,145 @@
+# B2 частина 1. Формат як у words_0_a1_1.txt.
+
+## idioms | Ідіоми | B2 | 1
+croiser les doigts | - | тримати кулаки | Je croise les doigts pour toi. | Я тримаю за тебе кулаки. | oi
+mettre les pieds dans le plat | - | бовкнути щось недоречне | Il met toujours les pieds dans le plat. | Він завжди бовкне щось недоречне. | an
+en avoir marre | - | бути ситим по горло | On va finir par en avoir marre. | Нам це врешті остогидне. | r
+se mettre le doigt dans l'œil | - | дуже помилятися | Tu te mets le doigt dans l'œil. | Ти дуже помиляєшся. | oeil
+tourner autour du pot | - | ходити околяса | Arrête de tourner autour du pot. | Досить ходити околяса. | au
+avoir la tête dans les nuages | - | витати в хмарах | Il ne faut pas avoir la tête dans les nuages. | Не треба витати в хмарах. | j
+je te dis merde | - | ні пуху ні пера (розм.) | Pour ton examen, je te dis merde ! | Ні пуху ні пера на іспиті! | e_caduc
+
+## conditionals | Якби в минулому | B2 | 1
+si j'avais su | - | якби я знав | Si j'avais su, je serais venu. | Якби я знав, я б прийшов. | u
+j'aurais pu | - | я міг би (тоді) | J'aurais pu t'aider hier. | Я міг би допомогти тобі вчора. | e_grave
+comme si | - | ніби, наче | Il parle comme si tout allait bien. | Він говорить, ніби все гаразд. | -
+supposons que | - | припустімо, що | Supposons que tu aies raison. | Припустімо, що ти маєш рацію. | qu
+sinon | - | інакше | Dépêche-toi, sinon on part sans toi. | Поспішай, інакше підемо без тебе. | on
+faillir tomber | - | мало не впасти | J'ai failli tomber dans l'escalier. | Я мало не впав на сходах. | ill
+à vrai dire | - | правду кажучи | À vrai dire, je n'en sais rien. | Правду кажучи, я нічого про це не знаю. | e_muet
+
+## passive | Пасив | B2 | 1
+être construit | - | будуватися | Un pont va être construit ici. | Тут побудують міст. | ui
+avoir été inventé | - | бути винайденим (у минулому) | Ce mot semble avoir été inventé hier. | Здається, це слово вигадали вчора. | in
+à réparer | - | треба відремонтувати | Il y a deux vélos à réparer. | Треба відремонтувати два велосипеди. | e_acute
+être élu | +être élue | бути обраним | Elle espère être élue maire. | Вона сподівається стати мером. | u
+par qui | - | ким | Par qui ce livre a-t-il été écrit ? | Ким написана ця книга? | qu
+on dit que | - | кажуть, що | On dit que l'hiver sera froid. | Кажуть, що зима буде холодною. | on
+se résoudre | - | розв'язуватися, вирішуватися | Ce problème peut se résoudre vite. | Цю проблему можна швидко вирішити. | s_z
+
+## discussion | Дискусія | B2 | 1
+l'argument | m | аргумент | C'est un argument solide. | Це сильний аргумент. | final
+le point de vue | - | точка зору | Je comprends ton point de vue. | Я розумію твою точку зору. | oin
+l'objection | f | заперечення | Je n'ai aucune objection. | У мене немає жодних заперечень. | tion
+contredire | - | заперечувати, суперечити | Il aime contredire tout le monde. | Він любить усім суперечити. | r
+convaincre | - | переконувати | Tu ne vas pas me convaincre. | Ти мене не переконаєш. | in
+d'un côté | - | з одного боку | D'un côté, c'est cher. | З одного боку, це дорого. | e_acute
+le contre-argument | - | контраргумент | Ton contre-argument est faible. | Твій контраргумент слабкий. | an
+
+## feelings2 | Почуття і стосунки | B2 | 1
+jaloux | +jalouse | ревнивий, заздрісний | Mon frère est jaloux de moi. | Мій брат мені заздрить. | ou
+le manque | - | туга, брак | Son départ laisse un grand manque. | Його від'їзд лишає велику порожнечу. | e_caduc
+l'affection | f | прихильність, ніжність | Elle a beaucoup d'affection pour lui. | Вона має до нього велику ніжність. | tion
+amoureux | +amoureuse | закоханий | Il est amoureux de sa voisine. | Він закоханий у свою сусідку. | eu
+la fidélité | - | вірність | La fidélité compte beaucoup pour moi. | Вірність для мене багато важить. | e_acute
+vexé | +vexée | ображений | Il est vexé par ta blague. | Він ображений через твій жарт. | e_acute
+en sécurité | - | у безпеці | Ici, vous êtes en sécurité. | Тут ви в безпеці. | an
+
+## society | Суспільство | B2 | 1
+la société | - | суспільство | La société change très vite. | Суспільство дуже швидко змінюється. | c_s
+l'égalité | f | рівність | L'égalité est un droit. | Рівність — це право. | e_acute
+la pauvreté | - | бідність | Il faut lutter contre la pauvreté. | Треба боротися з бідністю. | au
+la prospérité | - | добробут, процвітання | Le pays connaît la prospérité. | Країна процвітає. | r
+la minorité | - | меншина | Cette minorité a sa propre langue. | Ця меншина має власну мову. | r
+le stéréotype | - | стереотип | C'est un vieux stéréotype. | Це старий стереотип. | e_muet
+l'intégration | f | інтеграція | L'intégration prend du temps. | Інтеграція потребує часу. | tion
+
+## health2 | Здоров'я і лікар | B2 | 1
+le courrier du médecin | - | направлення від лікаря | Apportez le courrier du médecin. | Принесіть направлення від лікаря. | er
+le spécialiste | - | лікар-фахівець | Il faut voir un spécialiste. | Треба звернутися до фахівця. | c_s
+chronique | - | хронічний | C'est une maladie chronique. | Це хронічна хвороба. | qu
+la tension artérielle | - | артеріальний тиск | Votre tension artérielle est normale. | Ваш артеріальний тиск нормальний. | on
+l'interaction | f | взаємодія | Attention aux interactions entre médicaments. | Обережно із взаємодією ліків. | in
+se rétablir | - | одужувати | Il va vite se rétablir. | Він швидко одужає. | final_pron
+l'auscultation | f | прослуховування (стетоскопом) | L'auscultation dure deux minutes. | Прослуховування триває дві хвилини. | au
+
+## science | Наука | B2 | 1
+la recherche scientifique | - | наукові дослідження | La recherche scientifique coûte cher. | Наукові дослідження коштують дорого. | ch
+le scientifique | - | науковець | Ce scientifique est célèbre. | Цей науковець відомий. | c_s
+la percée | - | прорив, відкриття | C'est une percée en médecine. | Це прорив у медицині. | r
+la théorie | - | теорія | La théorie est simple. | Теорія проста. | th
+prouver | - | доводити | Il faut prouver cette idée. | Цю ідею треба довести. | ou
+la mesure | - | вимірювання | La mesure n'est pas exacte. | Вимірювання неточне. | s_z
+la conclusion | - | висновок | Quelle est votre conclusion ? | Який ваш висновок? | u
+
+## career | Кар'єра і співбесіда | B2 | 1
+la carrière | - | кар'єра | Elle pense à sa carrière. | Вона думає про свою кар'єру. | e_grave
+la promotion interne | - | підвищення (в компанії) | Il a eu une promotion interne. | Він отримав підвищення. | e_muet
+la négociation salariale | - | переговори про зарплату | La négociation salariale est délicate. | Переговори про зарплату — справа делікатна. | tion
+la qualification | - | кваліфікація | Quelle est votre qualification ? | Яка у вас кваліфікація? | qu
+l'entretien d'embauche | m | співбесіда | J'ai un entretien d'embauche demain. | Завтра в мене співбесіда. | ch
+l'expérience professionnelle | f | досвід роботи | Il a dix ans d'expérience professionnelle. | Він має десять років досвіду роботи. | ss
+la formation continue | - | підвищення кваліфікації | La formation continue est gratuite. | Підвищення кваліфікації безкоштовне. | on
+
+## business | Бізнес і нарада | B2 | 1
+la société anonyme | - | акціонерне товариство | C'est une société anonyme. | Це акціонерне товариство. | c_s
+le bénéfice | - | прибуток | Le bénéfice augmente cette année. | Прибуток цього року зростає. | e_caduc
+la perte sèche | - | чистий збиток | C'est une perte sèche pour nous. | Для нас це чистий збиток. | ch
+la stratégie | - | стратегія | Nous changeons de stratégie. | Ми змінюємо стратегію. | j
+la concurrence | - | конкуренція | La concurrence est forte. | Конкуренція сильна. | an
+le directeur général | - | генеральний директор | Le directeur général est absent. | Генерального директора немає. | oeu
+mettre en œuvre | - | втілювати, запроваджувати | On va mettre en œuvre ce plan. | Ми втілимо цей план. | e_muet
+
+## formal | Діловий лист | B2 | 1
+par la présente | - | цим (листом) | Par la présente, je confirme ma venue. | Цим листом я підтверджую свій приїзд. | s_z
+veuillez trouver | - | надсилаємо вам (у листі) | Veuillez trouver le contrat en pièce jointe. | Надсилаємо вам договір у вкладенні. | ill
+dans les plus brefs délais | - | якнайшвидше | Répondez dans les plus brefs délais. | Дайте відповідь якнайшвидше. | final
+la mise au point | - | узгодження, уточнення | Une mise au point est nécessaire. | Потрібне уточнення. | oin
+en temps voulu | - | вчасно, у належний час | Vous serez informé en temps voulu. | Вас повідомлять у належний час. | ou
+dans l'attente de | - | в очікуванні | Dans l'attente de votre réponse. | В очікуванні вашої відповіді. | e_caduc
+sans engagement | - | без зобов'язань | Notre offre est sans engagement. | Наша пропозиція без зобов'язань. | j
+
+## linkers3 | Слова-зв'язки 3 | B2 | 1
+néanmoins | - | проте, однак | Il pleut, néanmoins on sort. | Дощить, проте ми виходимо. | oin
+par conséquent | - | отже, відповідно | Il est malade, par conséquent il reste ici. | Він хворий, отже залишається тут. | final
+de plus | - | до того ж | De plus, c'est gratuit. | До того ж це безкоштовно. | u
+ainsi | - | таким чином | Ainsi, on gagne du temps. | Таким чином ми заощаджуємо час. | e_grave
+entre-temps | - | тим часом | Entre-temps, il a appelé. | Тим часом він подзвонив. | an
+à moins que | - | якщо тільки не | J'irai, à moins que tu viennes. | Я піду, якщо тільки ти не прийдеш. | in
+à la suite de | - | унаслідок, після | Il a démissionné à la suite de l'affaire. | Він звільнився після тієї справи. | ui
+
+## it_cloud | IT: хмара і DevOps | B2 | 1
+le service cloud | - | хмарний сервіс | Ce service cloud est en panne. | Цей хмарний сервіс не працює. | c_s
+le centre de données | - | дата-центр | Le centre de données est en Finlande. | Дата-центр розташований у Фінляндії. | final
+évolutif | +évolutive | масштабований | Ce système est évolutif. | Ця система масштабована. | final_pron
+la tolérance aux pannes | - | відмовостійкість | La tolérance aux pannes est essentielle. | Відмовостійкість дуже важлива. | au
+le déploiement | - | розгортання | Le déploiement a échoué. | Розгортання не вдалося. | oi
+l'infrastructure | f | інфраструктура | Notre infrastructure est moderne. | Наша інфраструктура сучасна. | in
+la machine virtuelle | - | віртуальна машина | Démarre la machine virtuelle. | Запусти віртуальну машину. | ch
+
+## it_security | IT: безпека | B2 | 1
+la vulnérabilité | - | вразливість | On a trouvé une vulnérabilité. | Знайшли вразливість. | u
+le chiffrement | - | шифрування | Le chiffrement protège vos données. | Шифрування захищає ваші дані. | ch
+l'attaque | f | атака | L'attaque a duré une heure. | Атака тривала годину. | qu
+le logiciel malveillant | - | шкідлива програма | C'est un logiciel malveillant. | Це шкідлива програма. | ill
+l'hameçonnage | m | фішинг | Ce mail est une tentative d'hameçonnage. | Цей лист — спроба фішингу. | c_ced
+les identifiants | m | дані для входу | Ne donne jamais tes identifiants. | Ніколи не давай свої дані для входу. | final
+la mise à jour de sécurité | - | оновлення безпеки | Installe la mise à jour de sécurité. | Установи оновлення безпеки. | s_z
+
+## ai_models | ШІ: моделі і навчання | B2 | 1
+le réseau de neurones | - | нейронна мережа | Un réseau de neurones apprend vite. | Нейронна мережа швидко навчається. | eu
+réentraîner | - | перенавчати, донавчати | Il faut réentraîner le modèle. | Модель треба донавчити. | er
+les poids du modèle | m | ваги моделі | Les poids du modèle sont publics. | Ваги моделі у відкритому доступі. | oi
+le surapprentissage | - | перенавчання | Le surapprentissage est un vrai risque. | Перенавчання — реальний ризик. | ss
+le corpus | - | корпус (текстів) | Ce corpus contient des livres. | Цей корпус містить книги. | u
+l'inférence | f | виведення (робота моделі) | L'inférence est très rapide. | Виведення дуже швидке. | e_muet
+le nombre de paramètres | - | кількість параметрів | Le nombre de paramètres augmente. | Кількість параметрів зростає. | e_grave
+
+## docs_deep | Документація глибше | B2 | 1
+la vue d'ensemble | - | загальний огляд | Voici une vue d'ensemble du projet. | Ось загальний огляд проєкту. | an
+le composant | - | компонент | Ce composant est obsolète. | Цей компонент застарів. | s_z
+la description de l'interface | - | опис інтерфейсу | Lis la description de l'interface. | Прочитай опис інтерфейсу. | tion
+le cas limite | - | граничний випадок | On a oublié un cas limite. | Ми забули граничний випадок. | e_caduc
+les limites connues | f | відомі обмеження | Les limites connues sont listées ici. | Відомі обмеження перелічено тут. | final
+la rétrocompatibilité | - | зворотна сумісність | La rétrocompatibilité est garantie. | Зворотну сумісність гарантовано. | on
+la note de bas de page | - | виноска | Lis la note de bas de page. | Прочитай виноску. | j

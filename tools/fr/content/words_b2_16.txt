@@ -1,0 +1,145 @@
+# B2 частина 16. Формат як у words_0_a1_1.txt.
+
+## idioms13 | Ідіоми 13 | B2 | 16
+se brûler les ailes | - | обпектися (на справі) | Il risque de se brûler les ailes. | Він може обпектися. | e_grave
+à la va-vite | - | похапцем | J'ai mangé à la va-vite. | Я поїв похапцем. | e_muet
+sauter aux yeux | - | впадати в око | L'erreur saute aux yeux. | Помилка впадає в око. | eu
+ne tenir qu'à un fil | - | висіти на волосині | Sa vie ne tenait qu'à un fil. | Його життя висіло на волосині. | qu
+tirer sur une mouche au canon | - | стріляти з гармати по горобцях | Inutile de tirer sur une mouche au canon. | Не варто стріляти з гармати по горобцях. | ch
+rouler sur l'or | - | купатися в грошах | Ils ne roulent pas sur l'or. | Вони не купаються в грошах. | ou
+être dans les petits papiers | - | бути у фаворі | Il veut être dans les petits papiers du chef. | Він хоче бути у фаворі в начальника. | an
+
+## media_spin | Медіа і репутація | B2 | 16
+l'image de marque | f | імідж бренду | Ils soignent leur image de marque. | Вони дбають про імідж бренду. | qu
+la réputation | - | репутація | Sa réputation est intacte. | Його репутація бездоганна. | u
+l'opération de communication | f | піар-кампанія | C'est une opération de communication. | Це піар-кампанія. | e_caduc
+la gestion de crise | - | кризовий менеджмент | La gestion de crise était mauvaise. | Кризовий менеджмент був поганий. | s_z
+le scandale | - | скандал | Le scandale a éclaté hier. | Скандал вибухнув учора. | e_muet
+faire la une | - | потрапити на першу шпальту | Cette histoire fait la une. | Ця історія на перших шпальтах. | e_grave
+la crédibilité | - | довіра, авторитетність | Il a perdu toute crédibilité. | Він утратив будь-яку довіру. | e_acute
+
+## press | Прес-служба | B2 | 16
+le communiqué de presse | - | пресреліз | Le communiqué de presse est court. | Пресреліз короткий. | ss
+la conférence de presse | - | пресконференція | La conférence de presse est à midi. | Пресконференція опівдні. | c_s
+le porte-parole | - | речник | Le porte-parole refuse de répondre. | Речник відмовляється відповідати. | r
+le démenti | - | спростування | Le ministre publie un démenti. | Міністр публікує спростування. | an
+l'exclusivité | f | ексклюзив | Ce journal a l'exclusivité. | Ця газета має ексклюзив. | s_z
+la revue de presse | - | огляд преси | J'écoute la revue de presse. | Я слухаю огляд преси. | u
+la déclaration officielle | - | офіційна заява | On attend une déclaration officielle. | Чекають офіційної заяви. | tion
+
+## elections | Вибори | B2 | 16
+la participation électorale | - | явка виборців | La participation électorale est basse. | Явка виборців низька. | c_s
+l'estimation | f | попередній прогноз, оцінка | Voici la première estimation. | Ось перший прогноз. | on
+le sondage | - | опитування | Selon un sondage, il va gagner. | Згідно з опитуванням, він переможе. | j
+le second tour | - | другий тур | Le second tour est dimanche. | Другий тур у неділю. | final_pron
+la circonscription | - | виборчий округ | Il est élu dans cette circonscription. | Його обрано в цьому окрузі. | tion
+le résultat du vote | - | результат голосування | On attend le résultat du vote. | Чекаємо результату голосування. | s_z
+s'abstenir | - | утримуватися (від голосування) | Beaucoup vont s'abstenir. | Багато хто не голосуватиме. | r
+
+## parliament | Парламент | B2 | 16
+l'Assemblée nationale | f | Національні збори | L'Assemblée nationale vote ce soir. | Національні збори голосують сьогодні ввечері. | ss
+le groupe parlementaire | - | фракція | Il quitte son groupe parlementaire. | Він виходить зі своєї фракції. | ou
+l'amendement | m | поправка (до закону) | L'amendement est rejeté. | Поправку відхилено. | final
+la commission | - | комісія, комітет | La commission étudie le texte. | Комісія вивчає текст. | on
+la motion de censure | - | вотум недовіри | La motion de censure a échoué. | Вотум недовіри не пройшов. | c_s
+la séance plénière | - | пленарне засідання | La séance plénière est publique. | Пленарне засідання відкрите. | e_grave
+le Sénat | - | Сенат | Le Sénat modifie la loi. | Сенат змінює закон. | e_acute
+
+## diplomacy | Дипломатія | B2 | 16
+l'ambassadeur | m | посол | L'ambassadeur parle cinq langues. | Посол говорить п'ятьма мовами. | ss
+les pourparlers | m | перемовини | Les pourparlers ont repris. | Перемовини відновилися. | ou
+le traité | - | договір (міжнародний) | Le traité est signé à Paris. | Договір підписано в Парижі. | e_grave
+la sanction | - | санкція | Une nouvelle sanction est annoncée. | Оголошено нову санкцію. | an
+l'intermédiaire | m | посередник | La Suisse sert d'intermédiaire. | Швейцарія виступає посередником. | in
+la visite d'État | - | державний візит | C'est sa première visite d'État. | Це його перший державний візит. | s_z
+le cessez-le-feu | - | припинення вогню | Le cessez-le-feu est respecté. | Припинення вогню дотримуються. | eu
+
+## archaeology | Археологія | B2 | 16
+les fouilles | f | розкопки | Les fouilles durent tout l'été. | Розкопки тривають усе літо. | ill
+la trouvaille | - | знахідка | Quelle belle trouvaille ! | Яка гарна знахідка! | ou
+la ruine | - | руїна | Le temple est en ruine. | Храм у руїнах. | ui
+le fossile | - | скам'янілість | Ce fossile a un million d'années. | Цій скам'янілості мільйон років. | ss
+l'âge de pierre | m | кам'яна доба | Cet outil date de l'âge de pierre. | Це знаряддя кам'яної доби. | j
+l'archéologue | m | археолог | L'archéologue nettoie un vase. | Археолог чистить вазу. | e_muet
+le tombeau | - | гробниця | Le tombeau était vide. | Гробниця була порожня. | au
+
+## performing_arts | Театр, опера, балет | B2 | 16
+l'opéra | m | опера | On va à l'opéra ce soir. | Сьогодні ввечері ми йдемо в оперу. | e_acute
+le ballet | - | балет | Le ballet dure deux heures. | Балет триває дві години. | final
+la troupe | - | трупа | La troupe part en tournée. | Трупа їде на гастролі. | ou
+la mise en scène | - | постановка | La mise en scène est moderne. | Постановка сучасна. | s_z
+le chef d'orchestre | - | диригент | Le chef d'orchestre salue le public. | Диригент вітає публіку. | ch
+le décor | - | декорації | Le décor est magnifique. | Декорації чудові. | final_pron
+les coulisses | f | лаштунки | On visite les coulisses. | Ми оглядаємо лаштунки. | ss
+
+## visual_art | Образотворче мистецтво | B2 | 16
+la peinture à l'huile | - | картина олією | C'est une peinture à l'huile. | Це картина олією. | ui
+l'aquarelle | f | акварель | J'apprends l'aquarelle. | Я вчуся малювати аквареллю. | qu
+le coup de pinceau | - | мазок пензля | On voit chaque coup de pinceau. | Видно кожен мазок. | in
+la nature morte | - | натюрморт | Cette nature morte est célèbre. | Цей натюрморт відомий. | u
+le portrait | - | портрет | Il peint mon portrait. | Він малює мій портрет. | e_grave
+la perspective | - | перспектива | La perspective est fausse. | Перспектива неправильна. | e_muet
+la gravure | - | гравюра | Cette gravure est ancienne. | Ця гравюра старовинна. | r
+
+## auctions | Аукціони | B2 | 16
+la vente aux enchères | - | аукціон | La vente aux enchères commence. | Аукціон починається. | ch
+l'enchère | f | ставка | L'enchère monte à mille euros. | Ставка зростає до тисячі євро. | an
+le plus offrant | - | той, хто дасть найбільше | On vend le tableau au plus offrant. | Картину продають тому, хто дасть найбільше. | an
+le commissaire-priseur | - | аукціоніст | Le commissaire-priseur lève son marteau. | Аукціоніст підіймає молоток. | oeu
+la valeur estimée | - | оціночна вартість | La valeur estimée est de cent euros. | Оціночна вартість — сто євро. | e_acute
+le prix de départ | - | стартова ціна | Le prix de départ est bas. | Стартова ціна низька. | e_caduc
+l'acheteur | m | покупець | L'acheteur reste anonyme. | Покупець лишається анонімним. | final_pron
+
+## collecting | Колекціонування | B2 | 16
+le collectionneur | - | колекціонер | Ce collectionneur achète des montres. | Цей колекціонер купує годинники. | oeu
+la valeur sentimentale | - | сентиментальна цінність | Cette bague a une valeur sentimentale. | Ця каблучка має сентиментальну цінність. | final_pron
+la pièce de collection | - | колекційна річ | C'est une pièce de collection. | Це колекційна річ. | c_s
+la rareté | - | рідкість | La rareté fait le prix. | Рідкість визначає ціну. | r
+le timbre rare | - | рідкісна марка | Il cherche un timbre rare. | Він шукає рідкісну марку. | in
+l'édition originale | f | перше видання | J'ai l'édition originale du roman. | Я маю перше видання роману. | tion
+la brocante | - | барахолка, антикварний ринок | On va à la brocante dimanche. | У неділю йдемо на барахолку. | e_muet
+
+## work_contracts | Види зайнятості | B2 | 16
+le job étudiant | - | підробіток для студента | J'ai un job étudiant le week-end. | На вихідних я маю студентський підробіток. | u
+le CDI | - | безстроковий договір | Elle a enfin un CDI. | Вона нарешті має безстроковий договір. | -
+le CDD | - | строковий договір | Mon CDD finit en juin. | Мій строковий договір закінчується в червні. | final
+l'intérim | m | тимчасова праця | Il travaille en intérim. | Він працює тимчасово через агенцію. | in
+la prestation de service | - | надання послуг | C'est une prestation de service. | Це надання послуг. | e_caduc
+le travailleur indépendant | - | самозайнятий | Je suis travailleur indépendant. | Я самозайнятий. | ill
+le stage | - | стажування | Le stage dure six mois. | Стажування триває шість місяців. | j
+
+## it_ux | Дизайн досвіду користувача | B2 | 16
+le parcours utilisateur | - | шлях користувача | Le parcours utilisateur est trop long. | Шлях користувача задовгий. | oeu
+l'expérience utilisateur | f | досвід користувача | L'expérience utilisateur est agréable. | Досвід користувача приємний. | final_pron
+l'ergonomie | f | зручність використання | L'ergonomie est à revoir. | Зручність треба переглянути. | r
+la maquette | - | макет | La maquette est validée. | Макет затверджено. | qu
+le test utilisateur | - | тестування з користувачами | Le test utilisateur a lieu demain. | Тестування з користувачами завтра. | s_z
+l'utilisateur type | m | типовий користувач | Décris l'utilisateur type. | Опиши типового користувача. | u
+intuitif | +intuitive | інтуїтивний | Le menu est intuitif. | Меню інтуїтивне. | ui
+
+## it_analytics | Аналітика продукту | B2 | 16
+l'indicateur clé | m | ключовий показник | Quel est votre indicateur clé ? | Який ваш ключовий показник? | oeu
+l'entonnoir | m | воронка | L'entonnoir a quatre étapes. | Воронка має чотири етапи. | oi
+le taux de conversion | - | конверсія | Le taux de conversion augmente. | Конверсія зростає. | au
+le taux de rebond | - | показник відмов | Le taux de rebond est élevé. | Показник відмов високий. | on
+la cohorte | - | когорта | Compare chaque cohorte. | Порівняй кожну когорту. | e_muet
+la durée de session | - | тривалість сесії | La durée de session est de trois minutes. | Тривалість сесії — три хвилини. | ss
+le suivi des événements | - | відстеження подій | Active le suivi des événements. | Увімкни відстеження подій. | ui
+
+## ai_attacks | Атаки на ШІ | B2 | 16
+l'injection de prompt | f | ін'єкція промпту | L'injection de prompt trompe le modèle. | Ін'єкція промпту обманює модель. | in
+l'empoisonnement des données | m | отруєння даних | L'empoisonnement des données est difficile à voir. | Отруєння даних важко помітити. | oi
+l'exemple trompeur | m | змагальний приклад | Un exemple trompeur suffit. | Досить одного змагального прикладу. | oeu
+le vol de modèle | - | крадіжка моделі | Le vol de modèle est un crime. | Крадіжка моделі — злочин. | e_grave
+contourner | - | обходити (захист) | Il cherche à contourner les règles. | Він намагається обійти правила. | er
+la tromperie | - | обман | C'est une tromperie évidente. | Це очевидний обман. | on
+le filtre de protection | - | захисний фільтр | Le filtre de protection bloque la demande. | Захисний фільтр блокує запит. | e_caduc
+
+## docs_api_ref | Документація API | B2 | 16
+la référence de l'API | - | довідник API | Consulte la référence de l'API. | Переглянь довідник API. | c_s
+l'extrait de code | m | приклад коду | Copie cet extrait de code. | Скопіюй цей фрагмент коду. | e_grave
+le paramètre obligatoire | - | обов'язковий параметр | Il manque un paramètre obligatoire. | Бракує обов'язкового параметра. | oi
+la structure de la réponse | - | структура відповіді | La structure de la réponse a changé. | Структура відповіді змінилася. | u
+l'en-tête de requête | m | заголовок запиту | Ajoute un en-tête de requête. | Додай заголовок запиту. | qu
+l'exemple de requête | m | приклад запиту | Voici un exemple de requête. | Ось приклад запиту. | an
+la valeur de retour | - | значення, що повертається | La valeur de retour est nulle. | Повертається нульове значення. | ou

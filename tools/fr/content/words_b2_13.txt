@@ -1,0 +1,145 @@
+# B2 частина 13. Формат як у words_0_a1_1.txt.
+
+## idioms12 | Ідіоми про зміни | B2 | 13
+couper l'herbe sous le pied | - | вибити ґрунт з-під ніг, випередити | Il m'a coupé l'herbe sous le pied. | Він мене випередив. | ou
+le vent a tourné | - | ситуація змінилася | Attention, le vent a tourné. | Обережно, ситуація змінилася. | e_acute
+tourner la page | - | перегорнути сторінку | Il est temps de tourner la page. | Час перегорнути сторінку. | j
+un vent de fraîcheur | - | свіжий струмінь | Elle apporte un vent de fraîcheur. | Вона вносить свіжий струмінь. | final_pron
+faire table rase | - | почати з чистого аркуша | On va faire table rase du passé. | Ми покінчимо з минулим. | e_grave
+du tout au tout | - | докорінно | Il a changé du tout au tout. | Він докорінно змінився. | au
+passé de mode | +passée de mode | немодний, застарілий | Ce style est passé de mode. | Цей стиль вийшов з моди. | ss
+
+## concession2 | Хай там що | B2 | 13
+quoique | - | хоча | Quoique fatigué, il continue. | Хоч і втомлений, він продовжує. | oi
+quand bien même | - | навіть якби | Quand bien même il viendrait, c'est trop tard. | Навіть якби він прийшов, уже запізно. | in
+même si | - | навіть якщо | Je sors même s'il pleut. | Я вийду, навіть якщо дощить. | e_grave
+quoi qu'il en soit | - | хай там як | Quoi qu'il en soit, je reste. | Хай там як, а я лишаюся. | final
+quoi qu'il arrive | - | хай що станеться | Je t'aiderai, quoi qu'il arrive. | Я тобі допоможу, хай що станеться. | qu
+d'une manière ou d'une autre | - | так чи інакше | On réussira d'une manière ou d'une autre. | Так чи інакше, нам вдасться. | au
+malgré tout | - | попри все | Malgré tout, je l'aime bien. | Попри все, він мені подобається. | ou
+
+## markets | Біржа | B2 | 13
+l'introduction en Bourse | f | вихід на біржу | L'introduction en Bourse est prévue en mai. | Вихід на біржу заплановано на травень. | in
+le cours de l'action | - | курс акції | Le cours de l'action monte. | Курс акції зростає. | on
+le krach boursier | - | обвал біржі | Le krach boursier a surpris tout le monde. | Обвал біржі всіх здивував. | er
+l'actionnaire | m | акціонер | Chaque actionnaire peut voter. | Кожен акціонер може голосувати. | e_muet
+spéculer | - | спекулювати | Il aime spéculer en Bourse. | Він любить спекулювати на біржі. | u
+la séance boursière | - | торговий день на біржі | La séance boursière finit à dix-sept heures. | Торги закінчуються о сімнадцятій. | an
+l'indice boursier | m | біржовий індекс | L'indice boursier a perdu deux points. | Біржовий індекс утратив два пункти. | c_s
+
+## crypto | Криптовалюти | B2 | 13
+la cryptomonnaie | - | криптовалюта | Il investit en cryptomonnaie. | Він інвестує в криптовалюту. | e_grave
+la chaîne de blocs | - | блокчейн | La chaîne de blocs est publique. | Блокчейн публічний. | ch
+le portefeuille numérique | - | цифровий гаманець | J'ai un portefeuille numérique. | Я маю цифровий гаманець. | ill
+le bitcoin | - | біткоїн | Le bitcoin a encore monté. | Біткоїн знову зріс. | -
+la volatilité | - | мінливість курсу | La volatilité me fait peur. | Мінливість курсу мене лякає. | e_acute
+la spéculation | - | спекуляція | C'est de la pure spéculation. | Це чиста спекуляція. | tion
+le minage | - | майнінг | Le minage consomme trop d'électricité. | Майнінг споживає забагато електрики. | j
+
+## world_trade | Світова торгівля | B2 | 13
+le libre-échange | - | вільна торгівля | Il est pour le libre-échange. | Він за вільну торгівлю. | ch
+l'accord commercial | m | торговельна угода | Ils signent un accord commercial. | Вони підписують торговельну угоду. | final_pron
+l'exportation | f | експорт | L'exportation de blé augmente. | Експорт пшениці зростає. | on
+l'importation | f | імпорт | L'importation coûte cher. | Імпорт коштує дорого. | in
+la chaîne d'approvisionnement | - | ланцюг постачання | La chaîne d'approvisionnement est coupée. | Ланцюг постачання перервано. | final
+l'embargo | m | ембарго | L'embargo dure depuis un an. | Ембарго триває вже рік. | an
+les droits de douane | m | мито | Les droits de douane sont élevés. | Мито високе. | oi
+
+## grief | Втрата і співчуття | B2 | 13
+le deuil | - | скорбота, жалоба | La famille est en deuil. | Родина в жалобі. | ill
+pleurer un proche | - | оплакувати близького | Il est dur de pleurer un proche. | Тяжко оплакувати близьку людину. | eu
+l'enterrement | m | похорон | L'enterrement a lieu mardi. | Похорон у вівторок. | final
+les condoléances | f | співчуття | Toutes mes condoléances. | Мої співчуття. | c_s
+la cérémonie d'adieu | - | церемонія прощання | La cérémonie d'adieu était émouvante. | Церемонія прощання була зворушлива. | e_acute
+le cimetière | - | цвинтар | Le cimetière est derrière l'église. | Цвинтар за церквою. | e_caduc
+la tombe | - | могила | Elle met des fleurs sur la tombe. | Вона кладе квіти на могилу. | e_muet
+
+## milestones | Важливі події | B2 | 13
+la remise des diplômes | - | вручення дипломів | La remise des diplômes est en juin. | Вручення дипломів у червні. | s_z
+la majorité légale | - | повноліття | C'est l'âge de la majorité légale. | Це вік повноліття. | j
+le premier appartement | - | перша квартира | C'est mon premier appartement. | Це моя перша квартира. | r
+fêter ses trente ans | - | святкувати тридцятиріччя | Elle va fêter ses trente ans. | Вона святкуватиме тридцятиріччя. | er
+quitter le nid | - | вилетіти з гнізда | Mon fils va quitter le nid. | Мій син покидає батьківський дім. | qu
+les fiançailles | f | заручини | On annonce nos fiançailles ce soir. | Сьогодні ввечері ми оголошуємо про заручини. | c_ced
+l'entrée dans la vie active | f | початок трудового життя | L'entrée dans la vie active est difficile. | Почати трудове життя нелегко. | an
+
+## rescue | Рятувальники | B2 | 13
+le secours en montagne | - | гірська рятувальна служба | Appelle le secours en montagne. | Виклич гірських рятувальників. | gn
+le sauvetage en mer | - | порятунок на морі | Il travaille au sauvetage en mer. | Він рятує людей на морі. | final_pron
+les recherches | f | пошуки | Les recherches continuent cette nuit. | Пошуки тривають і вночі. | ch
+l'hélicoptère de secours | m | рятувальний гелікоптер | L'hélicoptère de secours arrive. | Летить рятувальний гелікоптер. | h
+porté disparu | +portée disparue | зниклий безвісти | Un skieur est porté disparu. | Лижник зник безвісти. | u
+le survivant | - | той, хто вижив | On a trouvé un survivant. | Знайшли вцілілого. | final
+le chien de recherche | - | пошуковий собака | Le chien de recherche a trouvé l'enfant. | Пошуковий собака знайшов дитину. | in
+
+## writing_tools | Інструменти для письма | B2 | 13
+le correcteur orthographique | - | перевірка правопису | Le correcteur orthographique est activé. | Перевірку правопису ввімкнено. | ph
+le traitement de texte | - | текстовий редактор | J'utilise un traitement de texte. | Я користуюся текстовим редактором. | e_caduc
+la mise en page automatique | - | автоматичне верстання | La mise en page automatique est pratique. | Автоматичне верстання зручне. | au
+la fonction de dictée | - | функція диктування | Active la fonction de dictée. | Увімкни функцію диктування. | tion
+le dictionnaire des synonymes | - | словник синонімів | Ouvre le dictionnaire des synonymes. | Відкрий словник синонімів. | e_grave
+le trait d'union | - | дефіс | Il manque un trait d'union. | Бракує дефіса. | on
+le nombre de caractères | - | кількість символів | Le nombre de caractères est limité. | Кількість символів обмежена. | r
+
+## academic | Академічне письмо | B2 | 13
+la dissertation | - | твір-роздум, есе | J'écris une dissertation de philosophie. | Я пишу есе з філософії. | ss
+le travail de recherche | - | дослідницька робота | Mon travail de recherche avance. | Моя дослідницька робота рухається. | ill
+le mémoire de fin d'études | - | дипломна робота | Je finis mon mémoire de fin d'études. | Я закінчую дипломну роботу. | oi
+le plagiat | - | плагіат | Le plagiat est puni. | Плагіат карають. | j
+le corps du texte | - | основний текст | Le corps du texte est trop long. | Основний текст задовгий. | u
+la problématique | - | дослідницьке питання | Quelle est ta problématique ? | Яке твоє дослідницьке питання? | qu
+la soutenance | - | захист (диплома) | Ma soutenance est lundi. | Мій захист у понеділок. | ou
+
+## sleep2 | Сон | B2 | 13
+le manque de sommeil | - | недосипання | Le manque de sommeil rend nerveux. | Від недосипання стають нервовими. | ill
+la nuit blanche | - | безсонна ніч | J'ai passé une nuit blanche. | Я не спав усю ніч. | ui
+piquer un somme | - | подрімати | Je vais piquer un somme. | Я піду подрімаю. | er
+la phase de sommeil | - | фаза сну | Chaque phase de sommeil est utile. | Кожна фаза сну корисна. | ph
+le rythme de sommeil | - | режим сну | Garde un bon rythme de sommeil. | Дотримуйся режиму сну. | th
+le ronflement | - | хропіння | Son ronflement me réveille. | Його хропіння мене будить. | final
+le somnambule | - | сновида | Le somnambule marche la nuit. | Сновида ходить уночі. | e_caduc
+
+## life_phrases | Життєві вирази | B2 | 13
+la vie n'est pas un long fleuve tranquille | - | життя прожити — не поле перейти | Eh oui, la vie n'est pas un long fleuve tranquille. | Так, життя прожити — не поле перейти. | oeu
+c'est la vie | - | таке життя | On a perdu, c'est la vie. | Ми програли, таке життя. | -
+on ne vit qu'une fois | - | живемо лише раз | Allez, on ne vit qu'une fois ! | Давай, живемо лише раз! | oi
+voir le bon côté des choses | - | бачити в усьому добре | Il faut voir le bon côté des choses. | Треба в усьому бачити добре. | s_z
+ne te laisse pas abattre | - | не вішай носа | Courage, ne te laisse pas abattre ! | Тримайся, не вішай носа! | ss
+chaque chose en son temps | - | на все свій час | Du calme, chaque chose en son temps. | Спокійно, на все свій час. | qu
+on verra bien | - | побачимо | Peut-être demain, on verra bien. | Може, завтра, побачимо. | in
+
+## it_media | Аудіо й відео файли | B2 | 13
+la diffusion en continu | - | стримінг | La diffusion en continu est gratuite. | Стримінг безкоштовний. | s_z
+le codec | - | кодек | Ce codec est récent. | Цей кодек новий. | final_pron
+la compression | - | стиснення | La compression réduit la qualité. | Стиснення знижує якість. | ss
+la fréquence d'images | - | частота кадрів | La fréquence d'images est trop basse. | Частота кадрів занизька. | c_s
+le rapport d'aspect | - | співвідношення сторін | Change le rapport d'aspect. | Зміни співвідношення сторін. | r
+la médiathèque | - | медіатека | Cette vidéo est dans la médiathèque. | Це відео є в медіатеці. | th
+la piste sonore | - | звукова доріжка | La piste sonore est décalée. | Звукова доріжка зміщена. | e_muet
+
+## ai_costs | Швидкість і ціна ШІ | B2 | 13
+le prix par jeton | - | ціна за токен | Le prix par jeton a baissé. | Ціна за токен знизилася. | j
+le coût de calcul | - | вартість обчислень | Le coût de calcul est énorme. | Вартість обчислень величезна. | final_pron
+le quota | - | квота | Mon quota est épuisé. | Мою квоту вичерпано. | qu
+le plafond de dépenses | - | ліміт витрат | Fixe un plafond de dépenses. | Встанови ліміт витрат. | e_acute
+le temps de calcul | - | час обчислень | Le temps de calcul est réduit. | Час обчислень скорочено. | an
+le traitement par lots | - | пакетна обробка | Le traitement par lots est moins cher. | Пакетна обробка дешевша. | e_grave
+le débit | - | пропускна здатність | Le débit est de cent jetons par seconde. | Пропускна здатність — сто токенів за секунду. | final
+
+## ai_memory | Пам'ять чат-бота | B2 | 13
+la fonction de mémoire | - | функція пам'яті | Désactive la fonction de mémoire. | Вимкни функцію пам'яті. | oi
+l'historique de discussion | m | історія розмови | L'historique de discussion est privé. | Історія розмови приватна. | h
+la mémoire à long terme | - | довготривала пам'ять | Il a une mémoire à long terme. | Він має довготривалу пам'ять. | on
+la préférence | - | вподобання | Le chatbot retient ma préférence. | Чат-бот запам'ятовує моє вподобання. | c_s
+la mémoire à court terme | - | короткочасна пам'ять | La mémoire à court terme est limitée. | Короткочасна пам'ять обмежена. | ou
+effacer l'historique | - | очистити історію | Je veux effacer l'historique. | Я хочу очистити історію. | er
+la personnalisation | - | персоналізація | La personnalisation est optionnelle. | Персоналізація необов'язкова. | tion
+
+## docs_sla | Угоди про сервіс | B2 | 13
+le temps de réponse | - | час відповіді | Le temps de réponse est d'une heure. | Час відповіді — одна година. | e_acute
+l'accord de service | m | угода про рівень сервісу | L'accord de service est signé. | Угоду про рівень сервісу підписано. | e_caduc
+la pénalité | - | штраф за договором | Le retard entraîne une pénalité. | За затримку передбачено штраф. | e_acute
+la fenêtre de maintenance | - | вікно техобслуговування | La fenêtre de maintenance est la nuit. | Вікно техобслуговування — уночі. | in
+le taux de disponibilité | - | рівень доступності | Le taux de disponibilité est garanti. | Рівень доступності гарантовано. | au
+le rapport d'incident | - | звіт про збій | Rédige un rapport d'incident. | Напиши звіт про збій. | an
+le délai de résolution | - | час усунення | Le délai de résolution est de deux jours. | Час усунення — два дні. | s_z
