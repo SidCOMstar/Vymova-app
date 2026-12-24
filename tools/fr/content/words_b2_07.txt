@@ -1,0 +1,145 @@
+# B2 частина 7. Формат як у words_0_a1_1.txt.
+
+## idioms7 | Ідіоми 7 | B2 | 7
+mener la grande vie | - | жити на широку ногу | Il aime mener la grande vie. | Він любить жити на широку ногу. | er
+une aiguille dans une botte de foin | - | голка в копиці сіна | C'est une aiguille dans une botte de foin. | Це як голка в копиці сіна. | oin
+les doigts dans le nez | - | однією лівою, легко | Il a gagné les doigts dans le nez. | Він виграв однією лівою. | oi
+mettre son grain de sel | - | встрявати зі своєю думкою | Elle met toujours son grain de sel. | Вона завжди встряє зі своєю думкою. | in
+faire marcher quelqu'un | - | розігрувати когось | Tu me fais marcher ? | Ти мене розігруєш? | ch
+en tête-à-tête | - | віч-на-віч | On a dîné en tête-à-tête. | Ми повечеряли віч-на-віч. | e_grave
+être sur des charbons ardents | - | сидіти як на голках | Je déteste être sur des charbons ardents. | Ненавиджу сидіти як на голках. | an
+
+## participles | Дієприкметники й дієприслівники | B2 | 7
+une fois rentré | +une fois rentrée | щойно повернувшись | Une fois rentré, je t'appelle. | Щойно повернуся, подзвоню тобі. | oi
+autrement dit | - | інакше кажучи | Autrement dit, c'est fini. | Інакше кажучи, це кінець. | au
+mis à part | - | окрім, за винятком | Mis à part le prix, tout va bien. | Окрім ціни, все добре. | r
+en gros | - | загалом, у двох словах | En gros, il est d'accord. | Загалом він згоден. | final
+à proprement parler | - | строго кажучи | Ce n'est pas un vol à proprement parler. | Строго кажучи, це не крадіжка. | er
+en riant | - | сміючись | Il a répondu en riant. | Він відповів сміючись. | an
+fraîchement peint | +fraîchement peinte | щойно пофарбований | Le banc est fraîchement peint. | Лавку щойно пофарбували. | ch
+
+## mental_health | Психічне здоров'я | B2 | 7
+la dépression | - | депресія | La dépression se soigne. | Депресію лікують. | ss
+le trouble anxieux | - | тривожний розлад | Elle souffre d'un trouble anxieux. | Вона має тривожний розлад. | eu
+le psychiatre | - | психіатр | Le psychiatre me reçoit mardi. | Психіатр прийме мене у вівторок. | e_caduc
+le groupe de parole | - | група підтримки | Le groupe de parole l'aide beaucoup. | Група підтримки дуже йому допомагає. | ou
+la crise de panique | - | панічна атака | Il a eu une crise de panique. | У нього була панічна атака. | qu
+la résilience | - | психологічна стійкість | Sa résilience m'impressionne. | Її стійкість мене вражає. | c_s
+la stigmatisation | - | стигматизація | La stigmatisation fait souffrir. | Стигматизація завдає болю. | tion
+
+## influencers | Блогери і соцмережі | B2 | 7
+l'influenceur | m | інфлюенсер | Cet influenceur teste des téléphones. | Цей інфлюенсер тестує телефони. | oeu
+le partenariat | - | співпраця, партнерство | Ils ont signé un partenariat. | Вони підписали угоду про партнерство. | final
+sponsorisé | +sponsorisée | спонсорований | Cette vidéo est sponsorisée. | Це відео спонсороване. | e_acute
+le nombre d'abonnés | - | кількість підписників | Son nombre d'abonnés explose. | Кількість його підписників стрімко зростає. | on
+le placement de produit | - | прихована реклама товару | Ce film est plein de placement de produit. | У цьому фільмі повно реклами товарів. | ui
+le contenu | - | вміст, контент | Elle crée du contenu chaque jour. | Вона щодня створює контент. | u
+le créateur de contenu | - | творець контенту | Il est créateur de contenu. | Він творець контенту. | e_caduc
+
+## tourism | Туризм | B2 | 7
+le tourisme de masse | - | масовий туризм | Le tourisme de masse abîme la côte. | Масовий туризм шкодить узбережжю. | ou
+le surtourisme | - | надмірний туризм | Venise souffre du surtourisme. | Венеція потерпає від надмірного туризму. | e_muet
+la taxe de séjour | - | туристичний збір | La taxe de séjour est de deux euros. | Туристичний збір — два євро. | final_pron
+l'excursionniste | m | одноденний турист | Chaque excursionniste reste trois heures. | Кожен одноденний турист лишається на три години. | u
+le voyagiste | - | туроператор | Le voyagiste a fait faillite. | Туроператор збанкрутував. | j
+la basse saison | - | низький сезон | En basse saison, c'est moins cher. | У низький сезон дешевше. | ss
+la haute saison | - | розпал сезону | Évite la haute saison. | Уникай розпалу сезону. | h_asp
+
+## agriculture | Сільське господарство | B2 | 7
+l'exploitation agricole | f | фермерське господарство | Il gère une exploitation agricole. | Він веде фермерське господарство. | oi
+l'engrais | m | добриво | Cet engrais est naturel. | Це добриво натуральне. | e_grave
+l'élevage | m | тваринництво | L'élevage demande de l'espace. | Тваринництво потребує простору. | j
+la culture du blé | - | вирощування пшениці | La culture du blé domine ici. | Тут переважає вирощування пшениці. | e_acute
+l'agriculture biologique | f | органічне землеробство | L'agriculture biologique progresse. | Органічне землеробство розвивається. | qu
+les semences | f | посівний матеріал | Les semences sont chères. | Посівний матеріал дорогий. | c_s
+la mauvaise récolte | - | неврожай | C'est la deuxième mauvaise récolte. | Це вже другий неврожай. | au
+
+## graphic_design | Графічний дизайн | B2 | 7
+la nuance | - | відтінок, нюанс | Je préfère cette nuance de bleu. | Мені більше подобається цей відтінок синього. | c_s
+le gabarit | - | шаблон (макета) | Utilise ce gabarit pour la page. | Використай цей шаблон для сторінки. | r
+le logo | - | логотип | Leur logo est très simple. | Їхній логотип дуже простий. | -
+la typographie | - | типографіка | La typographie est élégante. | Типографіка елегантна. | ph
+l'espace blanc | m | вільний простір | Laisse un peu d'espace blanc. | Залиш трохи вільного простору. | an
+la grille | - | модульна сітка | La grille aide à aligner. | Сітка допомагає вирівнювати. | ill
+la palette de couleurs | - | палітра кольорів | La palette de couleurs est douce. | Палітра кольорів м'яка. | oeu
+
+## football_fan | Вболівальник | B2 | 7
+le maillot de l'équipe | - | футболка команди | Il porte le maillot de l'équipe. | Він носить футболку команди. | ill
+la tribune | - | трибуна | La tribune est pleine. | Трибуна повна. | e_muet
+la saison passée | - | минулий сезон | La saison passée était triste. | Минулий сезон був сумний. | ss
+la relégation | - | виліт з ліги | Le club évite la relégation. | Клуб уникає вильоту. | tion
+l'abonnement annuel | m | річний абонемент | J'ai un abonnement annuel au stade. | Я маю річний абонемент на стадіон. | final_pron
+le match à l'extérieur | - | виїзний матч | C'est un match à l'extérieur. | Це виїзний матч. | ch
+en tête du classement | - | на чолі таблиці | Lyon est en tête du classement. | Ліон очолює турнірну таблицю. | e_grave
+
+## consumer_rights | Права покупця | B2 | 7
+le droit de retour | - | право на повернення | J'utilise mon droit de retour. | Я користуюся правом на повернення. | oi
+l'association de consommateurs | f | спілка споживачів | L'association de consommateurs m'a aidé. | Мені допомогла спілка споживачів. | oeu
+la marchandise abîmée | - | зіпсований товар | On rend la marchandise abîmée. | Ми повертаємо зіпсований товар. | ch
+les petits caractères | m | дрібний шрифт (у договорі) | Lis toujours les petits caractères. | Завжди читай дрібний шрифт. | e_grave
+l'abonnement piège | m | пастка-підписка | C'est un abonnement piège. | Це підписка-пастка. | j
+la preuve d'achat | - | підтвердження покупки, чек | Gardez la preuve d'achat. | Збережіть чек. | final
+faire valoir ses droits | - | відстоювати свої права | Il faut faire valoir ses droits. | Треба відстоювати свої права. | r
+
+## genetics | Генетика | B2 | 7
+le gène | id=gene_adn | ген | Ce gène est très rare. | Цей ген дуже рідкісний. | e_caduc
+la maladie héréditaire | - | спадкова хвороба | C'est une maladie héréditaire. | Це спадкова хвороба. | h
+l'ADN | m | ДНК | L'ADN est unique. | ДНК унікальна. | -
+hériter | - | успадковувати | Elle hérite des yeux de sa mère. | Вона успадкувала мамині очі. | er
+la mutation | - | мутація | Cette mutation est sans danger. | Ця мутація безпечна. | on
+le patrimoine génétique | - | генетичний матеріал | On étudie le patrimoine génétique. | Ми вивчаємо генетичний матеріал. | oi
+le génie génétique | - | генна інженерія | Le génie génétique fait débat. | Генна інженерія викликає дискусії. | qu
+
+## inflation | Інфляція і ціни | B2 | 7
+l'inflation | f | інфляція | L'inflation dépasse cinq pour cent. | Інфляція перевищує п'ять відсотків. | in
+la hausse des prix | - | зростання цін | La hausse des prix continue. | Зростання цін триває. | h_asp
+le pouvoir d'achat | - | купівельна спроможність | Le pouvoir d'achat diminue. | Купівельна спроможність зменшується. | ch
+la flambée | - | різкий стрибок (цін) | La flambée des prix inquiète. | Стрибок цін непокоїть. | e_acute
+le taux directeur | - | облікова ставка | La banque augmente le taux directeur. | Банк підвищує облікову ставку. | au
+le coût de la vie | - | вартість життя | Le coût de la vie est élevé à Paris. | Вартість життя в Парижі висока. | e_caduc
+la déflation | - | дефляція | La déflation est rare. | Дефляція трапляється рідко. | tion
+
+## office_politics | Офісні інтриги | B2 | 7
+la manigance | - | інтрига, махінація | Je connais ses manigances. | Я знаю його інтриги. | c_s
+les bruits de couloir | m | офісні чутки | Je n'écoute pas les bruits de couloir. | Я не слухаю офісних чуток. | ui
+se serrer les coudes | - | триматися разом | Il faut se serrer les coudes. | Треба триматися разом. | er
+le bouc émissaire | - | цап-відбувайло | On cherche un bouc émissaire. | Шукають цапа-відбувайла. | ou
+la lutte de pouvoir | - | боротьба за владу | C'est une lutte de pouvoir. | Це боротьба за владу. | final_pron
+le lèche-bottes | - | підлабузник | Quel lèche-bottes, celui-là ! | Оце підлабузник! | ch
+le piston | - | блат, кумівство | Il a eu ce poste par piston. | Він отримав цю посаду по блату. | on
+
+## it_accessibility | Доступність застосунків | B2 | 7
+la lecture d'écran | - | озвучення екрана | Active la lecture d'écran. | Увімкни озвучення екрана. | u
+la navigation au clavier | - | керування з клавіатури | La navigation au clavier est possible. | Керування з клавіатури можливе. | au
+sans obstacle | - | безбар'єрний | L'accès est sans obstacle. | Доступ безбар'єрний. | e_muet
+le contraste des couleurs | - | контраст кольорів | Vérifie le contraste des couleurs. | Перевір контраст кольорів. | oeu
+la description d'image | - | опис зображення | Ajoute une description d'image. | Додай опис зображення. | j
+le sous-titrage | - | субтитрування | Le sous-titrage est automatique. | Субтитрування автоматичне. | ou
+l'agrandissement | m | збільшення | L'agrandissement va jusqu'à deux cents pour cent. | Збільшення — до двохсот відсотків. | ss
+
+## it_pipeline | Конвеєр збірки | B2 | 7
+le pipeline | - | конвеєр збірки | Le pipeline est rouge. | Конвеєр збірки червоний. | e_muet
+la compilation du code | - | компіляція коду | La compilation du code est lente. | Компіляція коду повільна. | u
+l'artefact | m | артефакт збірки | L'artefact est prêt. | Артефакт готовий. | r
+l'étape de compilation | f | крок збірки | Cette étape de compilation échoue. | Цей крок збірки не проходить. | e_acute
+en échec | - | невдалий, зі збоєм | Trois tests sont en échec. | Три тести зі збоєм. | ch
+l'exécuteur | m | раннер | L'exécuteur est occupé. | Раннер зайнятий. | oeu
+vider le cache | - | очистити кеш | Essaie de vider le cache. | Спробуй очистити кеш. | er
+
+## ai_speech | Розпізнавання мови | B2 | 7
+la transcription | - | транскрипція | La transcription est presque parfaite. | Транскрипція майже ідеальна. | an
+le dialecte | - | діалект | Le modèle comprend ce dialecte. | Модель розуміє цей діалект. | e_caduc
+l'identification du locuteur | f | розпізнавання мовця | L'identification du locuteur est active. | Розпізнавання мовця увімкнено. | oeu
+le taux de mots erronés | - | частка помилкових слів | Le taux de mots erronés baisse. | Частка помилкових слів знижується. | au
+la dictée vocale | - | голосове введення | J'utilise la dictée vocale. | Я користуюся голосовим введенням. | e_acute
+l'enregistrement vocal | m | голосовий запис | L'enregistrement vocal est clair. | Голосовий запис чіткий. | final_pron
+le bruit de fond | - | фоновий шум | Il y a trop de bruit de fond. | Забагато фонового шуму. | ui
+
+## docs_onboarding | Інструкція для новачка | B2 | 7
+le droit d'accès | - | право доступу | Demande un droit d'accès. | Попроси право доступу. | oi
+la liste de contrôle | - | контрольний список | Suis la liste de contrôle. | Дотримуйся контрольного списку. | on
+le mentor | - | наставник | Mon mentor m'explique tout. | Мій наставник усе мені пояснює. | final_pron
+la consigne | - | інструкція, вказівка | La consigne est claire. | Вказівка зрозуміла. | gn
+le livret d'accueil | - | вітальна брошура | Lis le livret d'accueil. | Прочитай вітальну брошуру. | ill
+le premier jour de travail | - | перший робочий день | Mon premier jour de travail est lundi. | Мій перший робочий день у понеділок. | er
+la semaine d'intégration | - | тиждень адаптації | La semaine d'intégration est utile. | Тиждень адаптації корисний. | in

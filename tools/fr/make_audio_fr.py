@@ -39,7 +39,7 @@ SAY_AS = {
     'post-it': 'postite', 'serpillière': 'serpiyère', 'yaourt': 'yaourte', 'yaourts': 'yaourtes',
     'chatbot': 'tchatbotte', 'klaxon': 'claxonne', 'rasoir': 'razoir', 'sirop': 'siro', 'balai': 'balè',
     'but': 'butte', 'quiz': 'couize', 'hublot': 'ublo', 'vis': 'visse', 'toux': 'tou', "l'est": "l'este",
-    'gril': 'grille', 'écho': 'éco', "l'aiguille": "l'éguiye", 'rez-de-chaussée': 'ré de chaussée',
+    'grille': 'griye', 'gril': 'grille', 'écho': 'éco', "l'aiguille": "l'éguiye", 'rez-de-chaussée': 'ré de chaussée',
     'sandwich': 'sandouitche', "d'essayage": "d'esséyage", 'prudemment': 'prudaman', 'cygne': 'signe',
     'vers': 'vère', 'hocher': 'ocher', 'dos': 'do',
     'estimer': 'estimé', 'couper': 'coupé', 'essayer': 'esséyé', 'restaurer': 'restoré', 'arrêter': 'arrêté',
@@ -66,6 +66,18 @@ SAY_AS = {
     'marient': 'marie', 'match hier': 'matche ière', 'couper-coller': 'coupé collé',
     'envisager': 'envisagé', 'puces': 'pusses',
     'thé': 'té', 'froid': 'froi', 'pieds': 'piés', 'quai': 'quet', 'bus': 'busse',
+    'start-up': 'starteupe', 'smartphone': 'smartfone', 'coach': 'cotche', 'shopping': 'chopingue',
+    'cluster': 'clusteur', 'prompt': 'prompte', 'VPN': 'vé pé enne', 'API': 'a pé i', 'DNS': 'dé enne esse',
+    'SQL': 'esse cu elle', 'CDI': 'cé dé i', 'CDD': 'cé dé dé', "l'IRM": "l'i erre emme", 'VR': 'vé erre',
+    "l'ADN": "l'a dé enne", 'bitcoin': 'bitcoïne', 'rafting': 'raftingue', 'push': 'pouche', 'casher': 'cachère',
+    'sprint': 'sprinte', 'job': 'djobe', 'stand': 'stande', 'express': 'expresse', 'flash': 'flache',
+    'mail': 'mèl', 'jeun': 'jin', "l'abus": "l'abu", 'désherber': 'dézèrbé', 'veto': 'véto', "l'hameçonnage": "l'amsonnage",
+    'coûter': 'couté', 'plein aux as': 'plein ozasse', 'intérim': 'intérime', 'pourparlers': 'pourparlé',
+    'horodatage': 'orodatage', "l'horodatage": "l'orodatage", 'ramasse-miettes': 'ramasse miettes',
+    'lèche-bottes': 'lèche bottes', "l'immigration": "l'imigration", 'intermittent': 'intermitant', 'céder': 'cédé', 'vice': 'visse', 'aiguille': 'éguiye',
+    'krach': 'craque', 'jacuzzi': 'jacouzi',
+    'insister': 'insisté', 'mariner': 'mariné', 'semer': 'semé', 'œillères': 'euillères', 'fouilles': 'fouille',
+    'flemmard': 'flèmare', 'inhalateur': 'inalateur', "l'inhalateur": "l'inalateur", 'cyberattaque': 'cibère attaque',
 }
 
 _STR = r"'((?:[^'\\]|\\.)*)'"

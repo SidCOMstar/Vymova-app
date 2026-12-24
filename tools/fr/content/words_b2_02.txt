@@ -1,0 +1,145 @@
+# B2 частина 2. Формат як у words_0_a1_1.txt.
+
+## idioms2 | Ідіоми 2 | B2 | 2
+tomber dans le panneau | - | попастися на гачок | Il est tombé dans le panneau. | Він попався на гачок. | er
+mettre le doigt dessus | - | влучити в саму точку | Tu viens de mettre le doigt dessus ! | Ти влучив у саму точку! | ss
+avoir de la veine | - | мати везіння (розм.) | Il faut avoir de la veine pour gagner. | Щоб виграти, треба мати везіння. | oi
+la voie est libre | - | шлях вільний | Viens, la voie est libre. | Ходи, шлях вільний. | r
+raconter des salades | - | вішати локшину на вуха | Il raconte des salades. | Він вішає локшину на вуха. | on
+se creuser la tête | - | сушити голову | Je me creuse la tête depuis ce matin. | Я сушу голову з самого ранку. | eu
+chacun ses goûts | - | на колір і смак товариш не всяк | C'est bizarre, mais chacun ses goûts. | Дивно, але в кожного свій смак. | ch
+
+## phrasal2 | Дієслова з прийменником | B2 | 2
+aboutir à | - | привести до, завершитися | Les discussions vont aboutir à un accord. | Обговорення завершиться угодою. | ou
+renoncer à | - | відмовлятися від | Je ne veux pas renoncer à ce voyage. | Я не хочу відмовлятися від цієї подорожі. | er
+céder à | - | поступатися | Il ne faut pas céder à la peur. | Не треба піддаватися страху. | c_s
+s'avérer | - | виявитися | L'idée peut s'avérer excellente. | Ідея може виявитися чудовою. | e_acute
+tenir à | - | дорожити, наполягати на | Il semble tenir à sa vieille voiture. | Здається, він дорожить своєю старою машиною. | e_caduc
+revenir sur | - | повертатися до, передумати | Il ne veut pas revenir sur sa décision. | Він не хоче змінювати своє рішення. | final_pron
+se passer de | - | обходитися без | Je ne peux pas me passer de café. | Я не можу обійтися без кави. | ss
+
+## hedging | Обережні формулювання | B2 | 2
+éventuellement | - | можливо, за потреби | On peut éventuellement changer la date. | За потреби можна змінити дату. | an
+il semble que | - | схоже, що | Il semble que tout soit prêt. | Схоже, що все готове. | qu
+dans une certaine mesure | - | певною мірою | Tu as raison, dans une certaine mesure. | Певною мірою ти маєш рацію. | e_grave
+avoir tendance à | - | мати схильність | On peut avoir tendance à oublier. | Люди схильні забувати. | oi
+sans doute | - | мабуть | Il est sans doute au travail. | Він, мабуть, на роботі. | ou
+à ma connaissance | - | наскільки я знаю | À ma connaissance, c'est fermé. | Наскільки я знаю, там зачинено. | ss
+dans certains cas | - | у деяких випадках | Dans certains cas, c'est possible. | У деяких випадках це можливо. | in
+
+## negotiation | Переговори | B2 | 2
+négocier | - | вести переговори | On va négocier le prix. | Ми домовлятимемося про ціну. | er
+faire une offre | - | зробити пропозицію | Je voudrais faire une offre. | Я хотів би зробити пропозицію. | e_grave
+la concession | - | поступка | Chacun fait une concession. | Кожен іде на поступку. | ss
+l'accord mutuel | m | взаємна згода | C'est un accord mutuel. | Це взаємна згода. | final_pron
+la condition | - | умова | J'accepte à une condition. | Я погоджуюся за однієї умови. | tion
+la marge de manœuvre | - | простір для маневру | On a peu de marge de manœuvre. | У нас мало простору для маневру. | oeu
+la contre-proposition | - | зустрічна пропозиція | J'attends leur contre-proposition. | Я чекаю на їхню зустрічну пропозицію. | s_z
+
+## relationships | Стосунки | B2 | 2
+la vie de couple | - | життя в парі | La vie de couple n'est pas simple. | Життя в парі непросте. | ou
+la relation à distance | - | стосунки на відстані | Une relation à distance est difficile. | Стосунки на відстані — це складно. | e_muet
+la rupture | - | розставання, розрив | Leur rupture a été dure. | Їхнє розставання було важким. | u
+emménager ensemble | - | з'їхатися | Ils veulent emménager ensemble. | Вони хочуть з'їхатися. | j
+la compréhension | - | розуміння | Merci pour votre compréhension. | Дякую за розуміння. | on
+s'éloigner | - | віддалятися | Avec le temps, on s'éloigne. | З часом люди віддаляються. | gn
+les beaux-parents | m | батьки чоловіка чи дружини | Mes beaux-parents arrivent demain. | Батьки моєї дружини приїдуть завтра. | au
+
+## politics | Політика і новини | B2 | 2
+le gouvernement | - | уряд | Le gouvernement prépare une loi. | Уряд готує закон. | ou
+l'opposition | f | опозиція | L'opposition critique ce projet. | Опозиція критикує цей проєкт. | tion
+le député | - | депутат | Le député répond aux questions. | Депутат відповідає на запитання. | e_acute
+la coalition | - | коаліція | La coalition est fragile. | Коаліція крихка. | on
+le projet de loi | - | законопроєкт | Le projet de loi est adopté. | Законопроєкт ухвалено. | oi
+le maire | - | мер | Le maire ouvre la fête. | Мер відкриває свято. | e_grave
+la démocratie | - | демократія | La démocratie est précieuse. | Демократія — це цінність. | r
+
+## law2 | Закон і суд | B2 | 2
+la justice | - | правосуддя, справедливість | La justice est lente. | Правосуддя повільне. | j
+le juge | - | суддя | Le juge écoute les deux parties. | Суддя слухає обидві сторони. | e_caduc
+le procureur | - | прокурор | Le procureur demande une peine lourde. | Прокурор вимагає суворого покарання. | oeu
+le verdict | - | вирок | Le verdict tombe demain. | Вирок оголосять завтра. | r
+la plainte | - | заява, скарга (до суду) | Elle a déposé une plainte. | Вона подала заяву. | in
+témoigner | - | свідчити | Il va témoigner au tribunal. | Він свідчитиме в суді. | gn
+coupable | - | винний | Il se dit non coupable. | Він каже, що невинний. | e_muet
+
+## economy | Економіка і фінанси | B2 | 2
+l'économie | f | економіка | L'économie va mieux. | Економіка оживає. | e_acute
+le chômage | - | безробіття | Le chômage baisse un peu. | Безробіття трохи знижується. | ch
+l'impôt | m | податок | Je paie mes impôts en ligne. | Я сплачую податки онлайн. | final
+la conjoncture | - | економічна ситуація | La conjoncture est mauvaise. | Економічна ситуація погана. | j
+le budget de l'État | - | державний бюджет | Le budget de l'État est voté. | Державний бюджет ухвалено. | u
+les intérêts | m | відсотки | Les intérêts sont élevés. | Відсотки високі. | in
+la croissance | - | зростання | La croissance ralentit. | Зростання сповільнюється. | oi
+
+## abroad2 | Життя за кордоном | B2 | 2
+émigrer | - | емігрувати | Ils ont décidé d'émigrer. | Вони вирішили емігрувати. | er
+le mal du pays | - | туга за домом | J'ai souvent le mal du pays. | Я часто тужу за домом. | final
+le choc culturel | - | культурний шок | Le choc culturel était fort. | Культурний шок був сильним. | final_pron
+s'adapter | - | пристосовуватися | Elle s'adapte très vite. | Вона дуже швидко пристосовується. | er
+la naturalisation | - | набуття громадянства | Il demande sa naturalisation. | Він подає на громадянство. | s_z
+la carte de séjour | - | посвідка на проживання | Ma carte de séjour expire en mai. | Моя посвідка на проживання закінчується в травні. | j
+les gens du coin | m | місцеві | Demande aux gens du coin. | Спитай у місцевих. | oin
+
+## writing | Письмо і стиль | B2 | 2
+le ton du texte | - | тон тексту | Change un peu le ton du texte. | Трохи зміни тон тексту. | on
+le premier jet | - | перша чернетка | Ce n'est qu'un premier jet. | Це лише перша чернетка. | er
+remanier | - | переробляти (текст) | Je dois remanier ce texte. | Я маю переробити цей текст. | r
+le plan détaillé | - | докладний план | Écris d'abord un plan détaillé. | Спершу напиши докладний план. | ill
+la figure de style | - | стилістична фігура | Quelle jolie figure de style ! | Яка гарна стилістична фігура! | e_muet
+la citation | - | цитата | Ajoute une citation ici. | Додай сюди цитату. | c_s
+la ponctuation | - | пунктуація | Vérifie la ponctuation. | Перевір пунктуацію. | tion
+
+## presentation | Презентація | B2 | 2
+l'exposé | m | доповідь | Mon exposé dure dix minutes. | Моя доповідь триває десять хвилин. | s_z
+la diapositive | - | слайд | Passe à la diapositive suivante. | Перейди до наступного слайда. | e_muet
+l'auditoire | m | слухачі | L'auditoire pose des questions. | Слухачі ставлять запитання. | au
+pour conclure | - | наостанок, на завершення | Pour conclure, un dernier exemple. | На завершення останній приклад. | final_pron
+illustrer | - | наочно показувати | Un schéma peut illustrer cette idée. | Схема може наочно показати цю ідею. | u
+le vidéoprojecteur | - | проєктор | Le vidéoprojecteur ne marche pas. | Проєктор не працює. | oeu
+le polycopié | - | роздатковий матеріал | Le polycopié est sur la table. | Роздатковий матеріал на столі. | e_acute
+
+## it_devops | IT: випуск і підтримка | B2 | 2
+mettre en production | - | випускати в продакшн | On va mettre en production ce soir. | Сьогодні ввечері випускаємо в продакшн. | an
+la maintenance | - | обслуговування | Le serveur passe en maintenance. | Сервер переходить на обслуговування. | c_s
+la supervision | - | моніторинг, нагляд | La supervision détecte les pannes. | Моніторинг виявляє збої. | s_z
+le temps d'arrêt | - | час простою | Le temps d'arrêt était court. | Час простою був коротким. | e_grave
+l'astreinte | f | чергування | Je suis d'astreinte ce week-end. | На цих вихідних я чергую. | in
+l'automatisation | f | автоматизація | L'automatisation évite les erreurs. | Автоматизація допомагає уникати помилок. | au
+le système de production | - | продакшн-система | Ne touche pas au système de production. | Не чіпай продакшн-систему. | tion
+
+## it_arch | IT: архітектура | B2 | 2
+l'architecture logicielle | f | архітектура ПЗ | L'architecture logicielle est claire. | Архітектура ПЗ зрозуміла. | ch
+le microservice | - | мікросервіс | Chaque microservice a sa base. | Кожен мікросервіс має свою базу. | c_s
+le monolithe | - | моноліт | Ce monolithe est énorme. | Цей моноліт величезний. | th
+dépendant | +dépendante | залежний | Ce module est dépendant du réseau. | Цей модуль залежний від мережі. | an
+découpler | - | розв'язувати (компоненти) | Il faut découpler ces modules. | Ці модулі треба розв'язати між собою. | ou
+la couche | - | шар | Cette couche gère les données. | Цей шар керує даними. | e_muet
+la répartition de charge | - | балансування навантаження | La répartition de charge fonctionne bien. | Балансування навантаження працює добре. | j
+
+## ai_agents | ШІ: агенти й інструменти | B2 | 2
+l'agent IA | m | ШІ-агент | L'agent IA lit mes mails. | ШІ-агент читає мої листи. | j
+l'appel d'outil | m | виклик інструмента | L'appel d'outil a échoué. | Виклик інструмента не вдався. | ou
+exécuter | - | виконувати | L'agent peut exécuter du code. | Агент може виконувати код. | er
+l'étape de travail | f | робочий крок | Chaque étape de travail est notée. | Кожен робочий крок записано. | ill
+prendre l'initiative | - | брати ініціативу | L'agent peut prendre l'initiative. | Агент може брати ініціативу. | an
+l'accès aux fichiers | m | доступ до файлів | Donne-lui l'accès aux fichiers. | Дай йому доступ до файлів. | au
+la liste de tâches | - | список завдань | La liste de tâches est vide. | Список завдань порожній. | ch
+
+## ai_ethics | ШІ: безпека й етика | B2 | 2
+l'éthique | f | етика | L'éthique est au cœur du débat. | Етика в центрі дискусії. | th
+la responsabilité morale | - | моральна відповідальність | Qui a la responsabilité morale ? | Хто несе моральну відповідальність? | on
+la transparence | - | прозорість | Nous demandons plus de transparence. | Ми вимагаємо більшої прозорості. | c_s
+la discrimination | - | дискримінація | La discrimination est interdite. | Дискримінацію заборонено. | tion
+l'abus | m | зловживання | Il faut éviter tout abus. | Треба уникати будь-яких зловживань. | final
+rendre des comptes | - | звітувати, нести відповідальність | L'entreprise doit rendre des comptes. | Компанія має звітувати. | r
+la réglementation | - | регулювання | La réglementation devient stricte. | Регулювання стає суворим. | e_caduc
+
+## docs_spec | Документація: специфікація | B2 | 2
+le cahier des charges | - | технічне завдання | Le cahier des charges est prêt. | Технічне завдання готове. | ch
+l'exigence | f | вимога | Cette exigence est importante. | Ця вимога важлива. | j
+impératif | +impérative | обов'язковий, нагальний | Il est impératif de répondre. | Обов'язково треба відповісти. | final_pron
+le critère d'acceptation | - | критерій приймання | Ajoute un critère d'acceptation. | Додай критерій приймання. | e_grave
+le cas d'utilisation | - | сценарій використання | Décris le cas d'utilisation. | Опиши сценарій використання. | s_z
+le format de données | - | формат даних | Quel format de données utilises-tu ? | Який формат даних ти використовуєш? | e_acute
+sans ambiguïté | - | однозначно | La règle est sans ambiguïté. | Правило однозначне. | an

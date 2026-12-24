@@ -1,0 +1,145 @@
+# B2 частина 6. Формат як у words_0_a1_1.txt.
+
+## idioms6 | Ідіоми 6 | B2 | 6
+dire ses quatre vérités | - | сказати всю правду в очі | Je vais lui dire ses quatre vérités. | Я скажу йому всю правду в очі. | final
+s'arracher les cheveux | - | рвати на собі волосся | C'est à s'arracher les cheveux. | Хоч рви на собі волосся. | eu
+baisser les bras | - | опустити руки | Il ne faut pas baisser les bras. | Не треба опускати рук. | er
+tomber des nues | - | бути приголомшеним | Je suis tombé des nues. | Я був приголомшений. | on
+noir sur blanc | - | чорним по білому | C'est écrit noir sur blanc. | Це написано чорним по білому. | oi
+passer sous silence | - | замовчати | On ne peut pas passer ça sous silence. | Цього не можна замовчати. | ou
+passer un savon | - | дати прочухана | Le chef m'a passé un savon. | Начальник дав мені прочухана. | ss
+
+## cleft | Наголос: Ce dont j'ai besoin, c'est… | B2 | 6
+ce dont j'ai besoin | - | що мені потрібно | Ce dont j'ai besoin, c'est de calme. | Що мені потрібно, то це спокій. | oin
+la seule chose | - | єдине | La seule chose qui compte, c'est toi. | Єдине, що важить, — це ти. | oeu
+ce qui compte | - | що важливо | Ce qui compte, c'est le résultat. | Важливий результат. | qu
+la raison pour laquelle | - | причина, з якої | C'est la raison pour laquelle je pars. | Це причина, з якої я йду. | ou
+c'est lui qui | - | саме він | C'est lui qui a commencé. | Саме він почав. | ui
+ce dont je rêve | - | про що я мрію | Ce dont je rêve, c'est une maison. | Я мрію про дім. | j
+ce qui m'énerve | - | що мене дратує | Ce qui m'énerve, c'est le bruit. | Мене дратує шум. | c_s
+
+## immigration | Еміграція | B2 | 6
+l'immigration | f | імміграція | On parle beaucoup d'immigration. | Про імміграцію багато говорять. | tion
+le cours d'intégration | - | інтеграційний курс | Le cours d'intégration est gratuit. | Інтеграційний курс безкоштовний. | ou
+le service des étrangers | - | відділ у справах іноземців | Le service des étrangers ferme à midi. | Відділ у справах іноземців зачиняється опівдні. | j
+la reconnaissance du diplôme | - | визнання диплома | La reconnaissance du diplôme est longue. | Визнання диплома триває довго. | u
+le réfugié | - | біженець | Un réfugié cherche un logement. | Біженець шукає житло. | e_acute
+l'expulsion | f | депортація, виселення | Il risque l'expulsion. | Йому загрожує депортація. | on
+le permis de travail | - | дозвіл на роботу | J'attends mon permis de travail. | Я чекаю на дозвіл на роботу. | ill
+
+## investing | Інвестиції | B2 | 6
+l'action en bourse | f | акція на біржі | J'ai acheté une action en bourse. | Я купив акцію на біржі. | ou
+le rendement | - | дохідність | Le rendement est faible. | Дохідність низька. | final
+le dividende | - | дивіденд | Le dividende est versé en mai. | Дивіденд виплачують у травні. | e_caduc
+le fonds de placement | - | інвестиційний фонд | Ce fonds de placement est sûr. | Цей інвестиційний фонд надійний. | an
+le portefeuille d'actions | - | портфель акцій | Son portefeuille d'actions a doublé. | Його портфель акцій подвоївся. | ill
+la Bourse | - | біржа | La Bourse est en baisse. | Біржа падає. | e_muet
+diversifier | - | диверсифікувати, розподіляти ризик | Il faut diversifier ses placements. | Треба диверсифікувати вкладення. | er
+
+## architecture | Архітектура | B2 | 6
+la façade | - | фасад | La façade est toute blanche. | Фасад зовсім білий. | c_ced
+le plan d'étage | - | план поверху | Regarde le plan d'étage. | Подивися на план поверху. | j
+la construction neuve | - | новобудова | C'est une construction neuve. | Це новобудова. | oeu
+l'immeuble ancien | m | старий будинок | J'habite un immeuble ancien. | Я живу в старому будинку. | in
+le monument historique | - | пам'ятка архітектури | Ce château est un monument historique. | Цей замок — пам'ятка архітектури. | h
+le permis de construire | - | дозвіл на будівництво | On attend le permis de construire. | Ми чекаємо дозволу на будівництво. | ui
+la voûte | - | склепіння | La voûte de l'église est peinte. | Склепіння церкви розписане. | e_muet
+
+## consumerism | Споживання | B2 | 6
+la consommation | - | споживання | La consommation baisse en hiver. | Споживання взимку знижується. | tion
+le gaspillage | - | марнотратство | Je déteste le gaspillage. | Я ненавиджу марнотратство. | ill
+l'achat impulsif | m | імпульсивна покупка | C'était un achat impulsif. | Це була імпульсивна покупка. | ch
+accro au shopping | - | залежний від покупок | Elle est accro au shopping. | Вона залежна від покупок. | au
+la sobriété | - | поміркованість | La sobriété est à la mode. | Поміркованість у моді. | e_acute
+le consommateur | - | споживач | Le consommateur veut des prix bas. | Споживач хоче низьких цін. | oeu
+la course aux marques | - | гонитва за брендами | Je refuse la course aux marques. | Я проти гонитви за брендами. | qu
+
+## ageing | Старіння і довголіття | B2 | 6
+l'espérance de vie | f | тривалість життя | L'espérance de vie augmente. | Тривалість життя зростає. | c_s
+la maison médicalisée | - | будинок догляду | Il vit dans une maison médicalisée. | Він живе в будинку догляду. | s_z
+la démence | - | деменція | La démence touche beaucoup de gens. | Деменція вражає багатьох людей. | an
+alerte | - | бадьорий, жвавий | À quatre-vingts ans, il est encore alerte. | У вісімдесят він ще бадьорий. | r
+la perte de mémoire | - | втрата пам'яті | La perte de mémoire l'inquiète. | Втрата пам'яті її непокоїть. | oi
+le lien entre générations | - | зв'язок поколінь | Le lien entre générations est fort ici. | Зв'язок поколінь тут міцний. | in
+la résidence pour seniors | - | житло для літніх людей | La résidence pour seniors est moderne. | Житло для літніх людей сучасне. | final_pron
+
+## filmmaking | Кіновиробництво | B2 | 6
+le scénario | - | сценарій | Le scénario est brillant. | Сценарій блискучий. | c_s
+le rôle principal | - | головна роль | Elle joue le rôle principal. | Вона грає головну роль. | final_pron
+le lieu de tournage | - | місце зйомок | Le lieu de tournage est secret. | Місце зйомок таємне. | eu
+le montage | - | монтаж | Le montage prend des mois. | Монтаж триває місяцями. | e_caduc
+le générique de fin | - | фінальні титри | Reste jusqu'au générique de fin. | Залишайся до фінальних титрів. | qu
+la prise de vues | - | зйомка, операторська робота | La prise de vues est magnifique. | Операторська робота чудова. | s_z
+le tournage | - | зйомки | Le tournage commence demain. | Зйомки починаються завтра. | ou
+
+## nutrition | Харчування | B2 | 6
+les fibres | f | клітковина | Les légumes contiennent des fibres. | Овочі містять клітковину. | r
+les glucides | m | вуглеводи | Le pain est riche en glucides. | Хліб багатий на вуглеводи. | u
+la carence | - | нестача (вітамінів) | J'ai une carence en fer. | У мене нестача заліза. | e_muet
+le nutriment | - | поживна речовина | Chaque nutriment est utile. | Кожна поживна речовина корисна. | final
+l'apport calorique | m | калорійність раціону | Réduis ton apport calorique. | Зменш калорійність раціону. | qu
+le régime équilibré | - | збалансоване харчування | Il suit un régime équilibré. | Він харчується збалансовано. | j
+l'édulcorant | m | цукрозамінник | Ce yaourt contient un édulcorant. | Цей йогурт містить цукрозамінник. | e_acute
+
+## fraud | Шахрайство | B2 | 6
+l'escroc | m | шахрай | L'escroc a pris mon argent. | Шахрай забрав мої гроші. | r
+la contrefaçon | - | підробка | Ce sac est une contrefaçon. | Ця сумка — підробка. | c_ced
+l'arnaque au téléphone | f | телефонне шахрайство | Attention à l'arnaque au téléphone. | Бережіться телефонного шахрайства. | ph
+se faire avoir | - | бути обдуреним | J'ai peur de me faire avoir. | Боюся, що мене обдурять. | oi
+l'usurpation d'identité | f | крадіжка особистих даних | Elle est victime d'une usurpation d'identité. | Вона жертва крадіжки особистих даних. | s_z
+le blanchiment d'argent | - | відмивання грошей | Il est accusé de blanchiment d'argent. | Його звинувачують у відмиванні грошей. | ch
+la pyramide financière | - | фінансова піраміда | C'est une pyramide financière. | Це фінансова піраміда. | e_grave
+
+## volunteering | Волонтерство | B2 | 6
+le bénévolat | - | волонтерство | Je fais du bénévolat le samedi. | По суботах я волонтерю. | final
+l'organisme caritatif | m | благодійна організація | Il dirige un organisme caritatif. | Він керує благодійною організацією. | final_pron
+le service civique | - | громадянська служба | Elle fait son service civique. | Вона проходить громадянську службу. | e_caduc
+l'entraide entre voisins | f | сусідська допомога | L'entraide entre voisins est précieuse. | Сусідська допомога цінна. | oi
+la distribution alimentaire | - | роздача їжі | La distribution alimentaire a lieu ici. | Роздача їжі відбувається тут. | e_grave
+l'implication | f | залученість | Merci pour votre implication. | Дякую за вашу залученість. | tion
+l'appel aux dons | m | заклик до пожертв | L'association lance un appel aux dons. | Асоціація оголошує збір пожертв. | au
+
+## strong_feelings | Сильні емоції | B2 | 6
+le désespoir | - | відчай | Il a perdu tout dans le désespoir. | У відчаї він утратив усе. | oi
+l'indignation | f | обурення | L'indignation est générale. | Обурення загальне. | gn
+stupéfait | +stupéfaite | приголомшений | Je suis resté stupéfait. | Я був приголомшений. | u
+la jalousie | - | ревнощі, заздрість | La jalousie détruit l'amour. | Ревнощі руйнують кохання. | s_z
+l'euphorie | f | ейфорія | L'euphorie n'a pas duré. | Ейфорія тривала недовго. | ph
+le dégoût | - | огида | Il a fait une grimace de dégoût. | Він скривився від огиди. | e_acute
+la mélancolie | - | меланхолія, світлий сум | L'automne me rend plein de mélancolie. | Осінь навіює на мене меланхолію. | an
+
+## cars_ev | Електромобілі | B2 | 6
+la voiture électrique | - | електромобіль | Sa voiture électrique est silencieuse. | Його електромобіль безшумний. | oi
+la borne de recharge | - | зарядна станція | Où est la borne de recharge ? | Де зарядна станція? | ch
+le moteur hybride | - | гібридний двигун | Un moteur hybride consomme peu. | Гібридний двигун споживає мало. | h
+la recharge rapide | - | швидка зарядка | La recharge rapide dure vingt minutes. | Швидка зарядка триває двадцять хвилин. | j
+l'angoisse de la panne | f | страх не доїхати | J'ai toujours l'angoisse de la panne. | Я завжди боюся не доїхати. | ss
+la voiture thermique | - | авто з двигуном внутрішнього згоряння | Je garde ma voiture thermique. | Я залишаю своє авто з ДВЗ. | th
+la prise murale | - | настінна розетка | La prise murale est au garage. | Настінна розетка в гаражі. | s_z
+
+## it_containers | Контейнери | B2 | 6
+le conteneur | - | контейнер | Le conteneur ne démarre pas. | Контейнер не запускається. | oeu
+l'image du conteneur | f | образ контейнера | L'image du conteneur est lourde. | Образ контейнера важкий. | final_pron
+l'orchestration | f | оркестрація | L'orchestration gère cent machines. | Оркестрація керує сотнею машин. | on
+le nœud | - | вузол | Un nœud ne répond plus. | Один вузол більше не відповідає. | eu
+le volume de données | - | том даних | Monte un volume de données. | Підключи том даних. | u
+le registre d'images | - | реєстр образів | Le registre d'images est privé. | Реєстр образів приватний. | e_caduc
+l'isolement | m | ізоляція | L'isolement protège le système. | Ізоляція захищає систему. | final
+
+## ai_finetune | Донавчання ШІ | B2 | 6
+l'affinage | m | донавчання | L'affinage améliore les réponses. | Донавчання поліпшує відповіді. | e_muet
+le modèle de base | - | базова модель | Quel est le modèle de base ? | Яка базова модель? | e_grave
+le fichier de poids | - | файл ваг | Télécharge le fichier de poids. | Завантаж файл ваг. | ch
+la session d'entraînement | - | запуск навчання | La session d'entraînement est finie. | Запуск навчання завершено. | ss
+l'adaptateur | m | адаптер | L'adaptateur pèse dix mégaoctets. | Адаптер важить десять мегабайтів. | oeu
+la préparation des données | - | підготовка даних | La préparation des données est longue. | Підготовка даних довга. | tion
+les données de validation | f | валідаційні дані | Sépare les données de validation. | Відокрем валідаційні дані. | on
+
+## docs_rfc | Стандарти і RFC | B2 | 6
+la norme | - | стандарт, норма | Cette norme date de l'an dernier. | Цей стандарт торішній. | r
+contraignant | +contraignante | обов'язковий до виконання | Le texte n'est pas contraignant. | Текст не є обов'язковим. | gn
+le groupe de travail | - | робоча група | Le groupe de travail se réunit lundi. | Робоча група збирається в понеділок. | ill
+l'organisme de normalisation | m | орган стандартизації | L'organisme de normalisation publie le texte. | Орган стандартизації публікує текст. | tion
+l'appel à commentaires | m | запит на коментарі | L'appel à commentaires est ouvert. | Запит на коментарі відкрито. | final_pron
+la conformité | - | відповідність | La conformité est vérifiée. | Відповідність перевірено. | on
+la révision | - | перегляд, ревізія | La révision du texte est prévue. | Перегляд тексту заплановано. | s_z

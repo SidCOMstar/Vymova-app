@@ -1,0 +1,434 @@
+# Речення й діалоги B2 (частини 1–18). Формат як у phrases_a1.txt.
+
+## fs4a_if | Якби я знав… | Умова в минулому, пасив, ідіоми | 1 | S | conditionals,passive,idioms
+- Si j'avais su, je serais resté à la maison. | Якби я знав, я б лишився вдома.
+- J'aurais pu t'aider, mais tu n'as rien dit. | Я міг би тобі допомогти, але ти нічого не сказав.
+- On dit que ce pont va être reconstruit. | Кажуть, що цей міст відбудують.
+- J'en ai marre d'attendre sous la pluie. | Мені набридло чекати під дощем.
+- Je croise les doigts pour ton examen. | Я тримаю за тебе кулаки на іспиті.
+## fs4a_debate | Моя позиція | Дискусія і суспільство | 1 | S | discussion,society,linkers3
+- D'un côté, je comprends ton point de vue. | З одного боку, я розумію твою точку зору.
+- Néanmoins, ton argument ne me convainc pas. | Проте твій аргумент мене не переконує.
+- Il faut lutter contre la pauvreté et les stéréotypes. | Треба боротися з бідністю та стереотипами.
+- L'égalité est un droit, pas un cadeau. | Рівність — це право, а не подарунок.
+- Par conséquent, je vote contre ce projet. | Отже, я голосую проти цього проєкту.
+## fd4a_interview | Співбесіда | Кар'єра і бізнес | 1 | D | career,business,formal
+P Bonjour. Parlez-moi de votre expérience professionnelle. | Добрий день. Розкажіть про ваш досвід роботи.
+- J'ai travaillé cinq ans dans une grande entreprise. | Я п'ять років працював у великій компанії.
+P Pourquoi voulez-vous changer de poste ? | Чому ви хочете змінити посаду?
+- Je cherche de nouvelles responsabilités. | Я шукаю нових обов'язків.
+P Très bien. Vous aurez une réponse dans les plus brefs délais. | Дуже добре. Ви отримаєте відповідь якнайшвидше.
+## fd4a_cloud | Хмара впала | Хмара, безпека і моделі | 1 | D | it_cloud,it_security,ai_models
+P Le service cloud ne répond plus. | Хмарний сервіс не відповідає.
+- C'est une attaque ou une simple panne ? | Це атака чи просто збій?
+P Une panne dans le centre de données. | Збій у дата-центрі.
+- Et nos données ? Elles sont en sécurité ? | А наші дані? Вони в безпеці?
+P Oui, grâce au chiffrement. | Так, завдяки шифруванню.
+## fs4b_careful | Обережно кажучи | Обережні формулювання і стосунки | 2 | S | hedging,relationships,idioms2
+- À ma connaissance, ils vivent ensemble depuis un an. | Наскільки я знаю, вони рік живуть разом.
+- Il semble que leur rupture soit récente. | Схоже, вони розійшлися нещодавно.
+- Une relation à distance demande de la confiance. | Стосунки на відстані потребують довіри.
+- Tu as raison, dans une certaine mesure. | Певною мірою ти маєш рацію.
+- Je me creuse la tête, mais je ne trouve pas. | Я сушу голову, але не знаходжу відповіді.
+## fs4b_news | Політика й закон | Політика, суд і економіка | 2 | S | politics,law2,economy
+- Le gouvernement a présenté un nouveau projet de loi. | Уряд представив новий законопроєкт.
+- L'opposition critique le budget de l'État. | Опозиція критикує державний бюджет.
+- Le chômage baisse, mais les impôts augmentent. | Безробіття знижується, але податки зростають.
+- Le juge a annoncé le verdict ce matin. | Сьогодні вранці суддя оголосив вирок.
+- Deux personnes vont témoigner demain. | Завтра свідчитимуть двоє людей.
+## fd4b_deal | Переговори | Переговори і презентація | 2 | D | negotiation,presentation,writing
+P Votre offre est intéressante, mais trop chère. | Ваша пропозиція цікава, але задорога.
+- Nous avons une petite marge de manœuvre. | Ми маємо невеликий простір для маневру.
+P Pouvez-vous baisser le prix de dix pour cent ? | Можете знизити ціну на десять відсотків?
+- Oui, à une condition : un contrat de deux ans. | Так, за однієї умови: договір на два роки.
+P Marché conclu. | Домовилися.
+## fd4b_agent | Агент і реліз | ШІ-агенти і випуск | 2 | D | ai_agents,it_devops,ai_ethics
+P L'agent a accès aux fichiers ? | Агент має доступ до файлів?
+- Oui, mais il ne peut pas les effacer. | Так, але він не може їх видаляти.
+P Et qui est responsable en cas d'erreur ? | А хто відповідає в разі помилки?
+- Nous. C'est une question d'éthique. | Ми. Це питання етики.
+P Alors, on met en production ce soir ? | То що, випускаємо в продакшн сьогодні ввечері?
+## fs4c_wish | Шкода, що… | Жаль, новини і сильні емоції | 3 | S | modals2,news,feelings4
+- J'aurais dû t'appeler plus tôt. | Я мав би подзвонити тобі раніше.
+- C'est dommage que tu n'aies pas vu ce film. | Шкода, що ти не бачив цього фільму.
+- Si seulement j'avais plus de temps ! | Якби ж я мав більше часу!
+- Elle était bouleversée par cette nouvelle. | Ця новина глибоко її вразила.
+- Attention, c'est peut-être une fausse nouvelle. | Обережно, можливо, це фейк.
+## fs4c_money | Мої гроші | Фінанси і сталий розвиток | 3 | S | finance,sustainability,critical
+- Je suis souvent à découvert à la fin du mois. | Наприкінці місяця я часто маю мінус на рахунку.
+- Mon conseiller financier me propose un livret d'épargne. | Мій консультант пропонує мені ощадний рахунок.
+- Je préfère acheter moins, mais durable. | Я волію купувати менше, зате довговічне.
+- J'ai toujours ma gourde dans mon sac. | Фляга завжди в моїй сумці.
+- Cette source est-elle digne de confiance ? | Чи можна довіряти цьому джерелу?
+## fd4c_complaint | Скарга в готелі | Скарги і психологічне здоров'я | 3 | D | complaints,wellbeing,leadership
+P Bonjour, quel est le problème ? | Добрий день, у чому проблема?
+- La chambre est sale. C'est inacceptable. | Кімната брудна. Це неприйнятно.
+P Je suis vraiment désolé. | Мені справді дуже прикро.
+- Pourriez-vous faire un geste ? | Ви могли б піти мені назустріч?
+P Bien sûr, je vous rembourse la première nuit. | Звісно, я поверну вам гроші за першу ніч.
+## fd4c_review | Код-рев'ю | Рев'ю, швидкодія, ліцензії | 3 | D | it_review,it_perf,docs_legal
+P J'ai regardé ton code. Il est très lisible. | Я подивився твій код. Він дуже читабельний.
+- Merci ! Tu as des remarques ? | Дякую! Маєш зауваження?
+P Oui, cette requête est un goulot d'étranglement. | Так, цей запит — вузьке місце.
+- D'accord, je vais l'optimiser. | Гаразд, я його оптимізую.
+P Et vérifie la licence de la bibliothèque. | І перевір ліцензію бібліотеки.
+## fs4d_dream | Мрії і переконання | Жаль, мрії і переконання | 4 | S | wishes,persuasion,psychology
+- Si j'étais toi, je partirais tout de suite. | На твоєму місці я б поїхав негайно.
+- Ce serait génial de voyager toute une année. | Було б чудово подорожувати цілий рік.
+- Elle m'a persuadé de changer de métier. | Вона переконала мене змінити професію.
+- Il manque d'estime de soi. | Йому бракує самоповаги.
+- Il faut admettre que tu as raison. | Треба визнати, що ти маєш рацію.
+## fs4d_city | Місто майбутнього | Інновації і місто | 4 | S | urban,innovation,media2
+- La ville veut créer plus d'espaces verts. | Місто хоче створити більше зелених зон.
+- Je prends les transports en commun tous les jours. | Я щодня їжджу громадським транспортом.
+- Ce projet innovant plaît aux habitants. | Цей новаторський проєкт подобається мешканцям.
+- Le prototype fonctionne déjà. | Прототип уже працює.
+- Sa vidéo est devenue virale en une nuit. | Його відео стало вірусним за одну ніч.
+## fd4d_conflict | Суперечка в команді | Суперечки і маркетинг | 4 | D | disputes,marketing,interview2
+P Je ne suis pas d'accord avec ta campagne. | Я не згоден з твоєю кампанією.
+- Pourquoi ? Le slogan est très bon. | Чому? Слоган дуже вдалий.
+P Oui, mais ce n'est pas notre public cible. | Так, але це не наша цільова аудиторія.
+- Alors, cherchons un compromis. | Тоді пошукаймо компроміс.
+P Bonne idée. On en parle demain ? | Гарна думка. Поговоримо завтра?
+## fd4d_test | Тести не проходять | Тести і бази даних | 4 | D | it_testing,it_db,ai_vision
+P Deux tests échouent depuis ce matin. | З самого ранку два тести не проходять.
+- Tu peux reproduire le bug ? | Можеш відтворити баг?
+P Oui, il manque une clé étrangère. | Так, бракує зовнішнього ключа.
+- C'est à cause de la migration d'hier. | Це через учорашню міграцію.
+P D'accord, je corrige et j'ajoute un test. | Гаразд, я виправлю й додам тест.
+## fs4e_court | Суд і журналістика | Правосуддя і журналістика | 5 | S | justice,journalism,inversion
+- L'accusé a fait appel hier. | Обвинувачений учора подав апеляцію.
+- La liberté de la presse est essentielle. | Свобода преси надзвичайно важлива.
+- Le journaliste protège toujours ses sources. | Журналіст завжди захищає свої джерела.
+- Jamais je n'ai vu un procès aussi long. | Ніколи я не бачив такого довгого процесу.
+- Il a eu non seulement une amende, mais aussi du sursis. | Він отримав не лише штраф, а й умовний строк.
+## fs4e_flat | Квартира і клімат | Нерухомість і клімат | 5 | S | real_estate,climate,temperament
+- L'agent immobilier nous attend à midi. | Рієлтор чекає на нас опівдні.
+- La banque a accepté notre prêt immobilier. | Банк схвалив нам іпотеку.
+- Le niveau de la mer monte chaque année. | Рівень моря щороку підіймається.
+- Une pluie torrentielle a inondé la cave. | Злива затопила підвал.
+- Mon voisin est colérique, mais je reste réfléchi. | Мій сусід запальний, але я лишаюся розважливим.
+## fd4e_trip | Рейс скасували | Проблеми в подорожі | 5 | D | travel_trouble,workplace,healthcare
+P Je suis désolée, votre vol est annulé. | Мені дуже шкода, ваш рейс скасовано.
+- Est-ce que je peux changer de billet ? | Чи можу я переоформити квиток?
+P Oui, il y a un vol demain matin. | Так, є рейс завтра вранці.
+- Et qui paie l'hôtel ? | А хто оплачує готель?
+P La compagnie vous offre une chambre. | Компанія надасть вам номер.
+## fd4e_api | Ліміт запитів | API, логи і пошук у документах | 5 | D | it_api,it_logs,ai_rag
+P Le serveur refuse mes requêtes. | Сервер відхиляє мої запити.
+- Quel est le code de statut ? | Який код стану?
+P Quatre cent vingt-neuf. | Чотириста двадцять дев'ять.
+- Tu as dépassé la limite de requêtes. | Ти перевищив ліміт запитів.
+P Je comprends. Je vais attendre un peu. | Зрозуміло. Я трохи зачекаю.
+## fs4f_move | Переїзд в іншу країну | Еміграція і споживання | 6 | S | immigration,consumerism,ageing
+- Ce dont j'ai besoin, c'est d'un permis de travail. | Що мені потрібно, то це дозвіл на роботу.
+- La reconnaissance du diplôme a duré six mois. | Визнання диплома тривало пів року.
+- Je suis le cours d'intégration le soir. | Увечері я ходжу на інтеграційний курс.
+- Ici, l'espérance de vie est très élevée. | Тривалість життя тут дуже висока.
+- J'essaie d'éviter les achats impulsifs. | Я намагаюся уникати імпульсивних покупок.
+## fs4f_film | Кіно й харчування | Кіно, харчування, шахрайство | 6 | S | filmmaking,nutrition,fraud
+- Elle joue le rôle principal dans ce film. | Вона грає головну роль у цьому фільмі.
+- Le scénario est bon, mais le montage est trop lent. | Сценарій добрий, але монтаж затягнутий.
+- Mon médecin me conseille plus de fibres. | Лікар радить мені більше клітковини.
+- J'ai une carence en vitamines. | У мене нестача вітамінів.
+- Ne réponds pas, c'est une arnaque au téléphone. | Не відповідай, це телефонне шахрайство.
+## fd4f_invest | Інвестиції | Інвестиції і волонтерство | 6 | D | investing,volunteering,architecture
+P Tu investis en Bourse ? | Ти інвестуєш на біржі?
+- Un peu. J'ai acheté des actions. | Трохи. Я купив акції.
+P Ce n'est pas trop risqué ? | Це не надто ризиковано?
+- Il faut diversifier ses placements. | Треба диверсифікувати вкладення.
+P Moi, je préfère donner à une association. | А я волію жертвувати благодійній організації.
+## fd4f_container | Контейнер не стартує | Контейнери і донавчання | 6 | D | it_containers,ai_finetune,docs_rfc
+P Mon conteneur ne démarre pas. | Мій контейнер не запускається.
+- Tu as téléchargé la bonne image ? | Ти завантажив правильний образ?
+P Oui, avec le modèle de base. | Так, з базовою моделлю.
+- Il manque peut-être le volume de données. | Може, бракує тому даних.
+P Ah oui, je l'ai oublié ! | А й справді, я про нього забув!
+## fs4g_travel | Туризм і генетика | Туризм, наука, ціни | 7 | S | tourism,genetics,inflation
+- En basse saison, les hôtels sont moins chers. | У низький сезон готелі дешевші.
+- Le tourisme de masse fait monter les prix. | Масовий туризм підвищує ціни.
+- L'inflation touche surtout les familles. | Інфляція найбільше б'є по родинах.
+- Le coût de la vie a beaucoup augmenté. | Вартість життя дуже зросла.
+- J'ai hérité des yeux de ma grand-mère. | Я успадкував бабусині очі.
+## fs4g_mind | Психічне здоров'я | Психічне здоров'я і соцмережі | 7 | S | mental_health,influencers,participles
+- La dépression est une maladie, pas une faiblesse. | Депресія — це хвороба, а не слабкість.
+- Le groupe de parole m'a beaucoup aidé. | Група підтримки дуже мені допомогла.
+- Une fois rentré, j'éteins mon téléphone. | Щойно повернувшись, я вимикаю телефон.
+- Cette vidéo est sponsorisée par une marque. | Це відео спонсорує бренд.
+- Autrement dit, c'est de la publicité. | Інакше кажучи, це реклама.
+## fd4g_return | Права покупця | Повернення товару | 7 | D | consumer_rights,office_politics,football_fan
+P Bonjour, vous avez la preuve d'achat ? | Добрий день, у вас є чек?
+- Oui, la voilà. Le maillot est abîmé. | Так, ось він. Футболка пошкоджена.
+P Vous voulez un échange ou un remboursement ? | Ви хочете обмін чи повернення грошей?
+- Un remboursement, s'il vous plaît. | Повернення грошей, будь ласка.
+P Pas de problème, c'est votre droit. | Без проблем, це ваше право.
+## fd4g_build | Збірка впала | Конвеєр збірки і доступність | 7 | D | it_pipeline,it_accessibility,ai_speech
+P Le pipeline est encore rouge. | Конвеєр збірки знову червоний.
+- Quelle étape est en échec ? | Який крок не проходить?
+P La compilation du code. | Компіляція коду.
+- Essaie de vider le cache. | Спробуй очистити кеш.
+P Ça marche ! Merci. | Працює! Дякую.
+## fs4h_try | Що я намагаюся | Дієслово + de і пригоди | 8 | S | verb_patterns,adventure,dating
+- Je m'efforce de rester calme. | Я намагаюся бути спокійним.
+- Il refuse de sauter en parachute. | Він відмовляється стрибати з парашутом.
+- Tu risques de manquer le meilleur moment. | Ти можеш пропустити найкращу мить.
+- C'était un vrai coup de foudre. | Це було справжнє кохання з першого погляду.
+- Elle m'a posé un lapin hier soir. | Учора ввечері вона не прийшла на побачення.
+## fs4h_school | Освіта і суспільство | Освітня система і соціальні проблеми | 8 | S | schooling,social_issues,local_council
+- Ma fille passe le baccalauréat en juin. | Моя донька складає випускний іспит у червні.
+- Après le collège, on entre au lycée. | Після середньої школи йдуть до ліцею.
+- La solitude touche aussi les jeunes. | Самотність торкається і молоді.
+- La réunion publique a lieu à l'hôtel de ville. | Громадські збори відбудуться в ратуші.
+- Le conseil municipal aide les familles. | Міська рада допомагає родинам.
+## fd4h_112 | Виклик швидкої | Невідкладна допомога | 8 | D | emergency_care,pet_care2,expressions
+P Le SAMU, j'écoute. | Швидка допомога, слухаю.
+- Un homme est tombé, il est évanoui ! | Чоловік упав, він непритомний!
+P Est-ce qu'il respire ? | Він дихає?
+- Oui, mais il ne répond pas. | Так, але не відповідає.
+P Mettez-le sur le côté, nous arrivons. | Покладіть його на бік, ми їдемо.
+## fd4h_pay | Оплата не проходить | Платежі і служба підтримки | 8 | D | it_checkout,customer_service,it_scaling
+P Service client, bonjour. | Служба підтримки, добрий день.
+- Bonjour, mon paiement est refusé. | Добрий день, мій платіж відхилено.
+P Quel est votre numéro de dossier ? | Який номер вашого звернення?
+- Je n'en ai pas. Je voulais passer commande. | У мене його немає. Я хотів оформити замовлення.
+P Essayez un autre mode de paiement. | Спробуйте інший спосіб оплати.
+## fs4i_saying | Прислів'я і мова | Прислів'я і книжні сполучники | 9 | S | proverbs,formal_linkers,spoken_grammar
+- Ne t'inquiète pas, mieux vaut tard que jamais. | Не хвилюйся, краще пізно, ніж ніколи.
+- Du coup, on fait quoi ce soir ? | Тож що робимо сьогодні ввечері?
+- De toute façon, il est trop tard. | Все одно вже запізно.
+- D'après mon père, tout est bien qui finit bien. | Як каже мій тато, усе добре, що добре кінчається.
+- Compte tenu de la météo, on reste ici. | З огляду на погоду ми лишаємося тут.
+## fs4i_party | Свято і фото | Свята, фото, енергія вдома | 9 | S | celebrations,photography2,home_energy
+- On pend la crémaillère samedi soir. | У суботу ввечері ми святкуємо новосілля.
+- Le quatorze juillet, c'est la fête nationale. | Чотирнадцяте липня — національне свято.
+- J'ai pris un trépied pour photographier les étoiles. | Я взяв штатив, щоб фотографувати зорі.
+- Notre toit solaire produit assez d'électricité. | Наш сонячний дах виробляє достатньо електрики.
+- Les frais de chauffage ont doublé cet hiver. | Цієї зими витрати на опалення подвоїлися.
+## fd4i_bank | Іпотека | Кредит на квартиру | 9 | D | mortgage,road_rules,disasters2
+P Vous avez combien d'apport personnel ? | Скільки у вас власного внеску?
+- Environ vingt mille euros. | Приблизно двадцять тисяч євро.
+P Je vous propose un taux fixe sur vingt ans. | Пропоную вам фіксовану ставку на двадцять років.
+- Quelle serait la mensualité ? | Яким був би щомісячний платіж?
+P Huit cents euros, assurance comprise. | Вісімсот євро разом зі страхуванням.
+## fd4i_login | Не можу увійти | Вхід, пошта, прапорці | 9 | D | it_login,it_mail,docs_flags
+P Je ne peux plus me connecter. | Я більше не можу увійти.
+- Vous avez reçu un code par mail ? | Ви отримали код поштою?
+P Non, je n'ai rien reçu. | Ні, я нічого не отримав.
+- Regardez dans le courrier indésirable. | Подивіться в спамі.
+P Ah, le voilà ! Merci beaucoup. | А, ось він! Дуже дякую.
+## fs4j_never | У жодному разі | Сильне заперечення і дієти | 10 | S | negative_inversion,diets,cooking_skills
+- N'ouvrez en aucun cas cette porte. | У жодному разі не відчиняйте цих дверей.
+- Je ne quitterais cette ville pour rien au monde. | Я б ні за що у світі не покинув це місто.
+- Il n'a même pas goûté mon plat. | Він навіть не скуштував мою страву.
+- Laissez mariner la viande toute la nuit. | Залиште м'ясо маринуватися на всю ніч.
+- Elle ne mange pas du tout de sucre. | Вона зовсім не їсть цукру.
+## fs4j_start | Стартап | Стартапи і пошук роботи | 10 | S | startups,recruitment,gap_year
+- Le fondateur cherche un investisseur. | Засновник шукає інвестора.
+- Leur modèle économique est très simple. | Їхня бізнес-модель дуже проста.
+- J'ai envoyé une lettre de motivation. | Я надіслав мотиваційний лист.
+- Malheureusement, j'ai reçu une réponse négative. | На жаль, я отримав відмову.
+- L'an prochain, je prends une année sabbatique. | Наступного року я беру рік перерви.
+## fd4j_water | Прорвало трубу | Аварія вдома | 10 | D | home_emergency,legal_papers,airport_rules
+P Allô, plombier, bonjour. | Алло, сантехнік, добрий день.
+- Au secours, il y a de l'eau partout ! | Рятуйте, усюди вода!
+P Fermez vite le robinet d'arrêt. | Швидко закрийте головний вентиль.
+- C'est fait. Vous arrivez quand ? | Закрив. Коли ви приїдете?
+P Dans une demi-heure. | За пів години.
+## fd4j_fake | Це дипфейк? | Дипфейки і відкритий код | 10 | D | ai_media,ai_safety,it_opensource
+P Tu as vu la vidéo du ministre ? | Ти бачив відео з міністром?
+- Oui, mais je crois qu'elle est truquée. | Так, але, гадаю, воно підроблене.
+P Sa voix semble pourtant naturelle. | Але ж голос звучить природно.
+- C'est une voix clonée. | Це клонований голос.
+P Il faut toujours vérifier la source. | Завжди треба перевіряти джерело.
+## fs4k_guess | Мабуть, так було | Здогадки про минуле і мови | 11 | S | deduction,languages,accents
+- Il a dû oublier notre rendez-vous. | Він, мабуть, забув про нашу зустріч.
+- Il se peut que le train soit en retard. | Можливо, потяг запізнюється.
+- Ma langue maternelle est l'ukrainien. | Моя рідна мова — українська.
+- J'aime ton accent, il est très joli. | Мені подобається твій акцент, він дуже милий.
+- Il faut articuler quand on parle au téléphone. | Коли говориш по телефону, треба вимовляти чітко.
+## fs4k_eco | Екологічні подорожі | Подорожі і природа | 11 | S | green_travel,conservation,wellness
+- Je préfère le train de nuit à l'avion. | Нічний потяг мені більше до душі, ніж літак.
+- Je veux réduire mon empreinte carbone. | Я хочу зменшити свій вуглецевий слід.
+- Cette réserve naturelle protège les oiseaux. | Цей заповідник захищає птахів.
+- Le tigre est une espèce menacée. | Тигр — вид під загрозою.
+- Après la randonnée, on va au sauna. | Після походу ми йдемо в сауну.
+## fd4k_mould | Пліснява в квартирі | Оренда і вологість | 11 | D | damp,tenancy,complaints2
+P Bonjour, vous m'avez appelé ? | Добрий день, ви мені телефонували?
+- Oui, le mur de la chambre est moisi. | Так, стіна в спальні запліснявіла.
+P Vous aérez tous les jours ? | Ви щодня провітрюєте?
+- Bien sûr. Le problème vient de l'isolation. | Звісно. Проблема в ізоляції.
+P D'accord, j'envoie un expert lundi. | Гаразд, у понеділок я пришлю експерта.
+## fd4k_memory | Програма їсть пам'ять | Пам'ять програми і налаштування моделі | 11 | D | it_memory,ai_params,it_ui
+P L'application devient très lente. | Застосунок стає дуже повільним.
+- C'est sûrement une fuite de mémoire. | Це напевно витік пам'яті.
+P Comment tu le sais ? | Звідки ти знаєш?
+- La mémoire augmente à chaque clic. | Пам'ять зростає з кожним кліком.
+P Bien vu ! On corrige ça tout de suite. | Гарно помічено! Виправимо негайно.
+## fs4l_rights | Свободи і весілля | Громадянські свободи і весілля | 12 | S | civil_liberties,wedding_plan,purpose
+- La liberté d'expression est un droit fondamental. | Свобода слова — основне право.
+- Tous les citoyens ont le droit de vote. | Усі громадяни мають право голосу.
+- Nous économisons afin de payer le mariage. | Ми заощаджуємо, щоб оплатити весілля.
+- La robe de mariée est enfin prête. | Весільна сукня нарешті готова.
+- Parle fort, de sorte que tout le monde entende. | Говори голосно, щоб усі чули.
+## fs4l_baby | Малюк | Вагітність і догляд за немовлям | 12 | S | pregnancy,baby_care,city_transport
+- La sage-femme dit que tout va bien. | Акушерка каже, що все добре.
+- L'accouchement est prévu en avril. | Пологи очікують у квітні.
+- Le bébé dort dans sa poussette. | Малюк спить у візочку.
+- Tu peux préparer le biberon ? | Можеш приготувати пляшечку?
+- Je lui chante une berceuse tous les soirs. | Щовечора я співаю йому колискову.
+## fd4l_space | Космос | Астрономія і космос | 12 | D | astronomy,space_exploration,team_events
+P Regarde dans le télescope ! | Подивися в телескоп!
+- C'est magnifique ! C'est quelle planète ? | Чудово! Яка це планета?
+P Saturne, avec ses anneaux. | Сатурн зі своїми кільцями.
+- Et ce point qui bouge ? | А ця точка, що рухається?
+P C'est la station spatiale. | Це космічна станція.
+## fd4l_sprint | Ретроспектива | Agile і приватність даних | 12 | D | agile,it_privacy,it_charts
+P Qu'est-ce qui a bien marché dans ce sprint ? | Що добре вдалося в цьому спринті?
+- La nouvelle bannière de cookies est prête. | Новий банер про куки готовий.
+P Et qu'est-ce qu'on peut améliorer ? | А що можна поліпшити?
+- Nos réunions sont trop longues. | Наші зустрічі задовгі.
+P C'est vrai. Dix minutes suffisent. | Правда. Десяти хвилин досить.
+## fs4m_market | Біржа і криптовалюти | Біржа і торгівля | 13 | S | markets,crypto,world_trade
+- Le cours de l'action a chuté ce matin. | Сьогодні вранці курс акції впав.
+- Les droits de douane bloquent l'exportation. | Мито гальмує експорт.
+- Il a perdu beaucoup d'argent en cryptomonnaie. | Він утратив багато грошей на криптовалюті.
+- Les deux pays ont signé un accord commercial. | Дві країни підписали торговельну угоду.
+- Quoi qu'il en soit, je garde mes actions. | Хай там як, а я зберігаю свої акції.
+## fs4m_life | Важливі події | Важливі події і втрата | 13 | S | milestones,grief,life_phrases
+- Toutes mes condoléances à votre famille. | Мої співчуття вашій родині.
+- Mon fils a quitté le nid l'année dernière. | Торік мій син вилетів з гнізда.
+- On fête nos fiançailles dimanche. | У неділю ми святкуємо заручини.
+- C'est mon premier appartement à moi. | Це моя перша власна квартира.
+- Profite, on ne vit qu'une fois ! | Насолоджуйся, живемо лише раз!
+## fd4m_thesis | Дипломна робота | Академічне письмо і сон | 13 | D | academic,writing_tools,sleep2
+P Tu as l'air fatigué. | Ти маєш утомлений вигляд.
+- J'ai passé une nuit blanche. | Я не спав усю ніч.
+P À cause de ton mémoire ? | Через дипломну роботу?
+- Oui, la soutenance est vendredi. | Так, захист у п'ятницю.
+P Courage ! Et dors un peu. | Тримайся! І поспи трохи.
+## fd4m_cost | Скільки коштує ШІ | Швидкість і ціна ШІ | 13 | D | ai_costs,ai_memory,docs_sla
+P La facture d'IA a doublé ce mois-ci. | Рахунок за ШІ цього місяця подвоївся.
+- On envoie trop de textes longs. | Ми надсилаємо забагато довгих текстів.
+P Comment réduire les coûts ? | Як зменшити витрати?
+- Avec le traitement par lots, c'est moins cher. | З пакетною обробкою дешевше.
+P Et fixons un plafond de dépenses. | І встановімо ліміт витрат.
+## fs4n_talk | Виступ | Публічні виступи і прийоми промовця | 14 | S | public_speaking,speech_tricks,contrast_linkers
+- L'orateur commence par une anecdote. | Промовець починає з кумедної історії.
+- J'aimerais parler sans notes, comme elle. | Я хотів би говорити без папірця, як вона.
+- La répétition générale a duré deux heures. | Генеральна репетиція тривала дві години.
+- Contrairement à toi, j'ai le trac. | На відміну від тебе, я хвилююся.
+- En revanche, j'adore répondre aux questions. | Натомість я обожнюю відповідати на запитання.
+## fs4n_green | Енергетичний перехід | Енергія і відходи | 14 | S | energy_transition,waste,green_policy
+- La transition énergétique coûte cher. | Енергетичний перехід коштує дорого.
+- L'énergie éolienne remplace le charbon. | Вітрова енергія замінює вугілля.
+- J'apporte les vieux meubles à la déchetterie. | Я везу старі меблі до пункту прийому.
+- Le tri sélectif est obligatoire dans notre immeuble. | У нашому будинку сортування сміття обов'язкове.
+- La loi sur le climat fait débat. | Закон про клімат викликає суперечки.
+## fd4n_balance | Робота і життя | Баланс роботи й життя | 14 | D | work_life,friendship_idioms,work_idioms2
+P Tu travailles encore à cette heure ? | Ти досі працюєш о цій порі?
+- Oui, j'ai un dossier urgent. | Так, маю термінову справу.
+P Tu as aussi droit au repos. | Ти також маєш право на відпочинок.
+- Tu as raison. Je rêve de la semaine de quatre jours. | Правда. Я мрію про чотириденний тиждень.
+P Moi aussi ! Allez, éteins ton ordinateur. | Я теж! Ну ж бо, вимикай комп'ютер.
+## fd4n_attack | Програма-вимагач | Кіберзагрози і захист | 14 | D | cyber_threats,it_security2,it_mobile2
+P Tous mes fichiers sont bloqués ! | Усі мої файли заблоковано!
+- C'est un rançongiciel. Débranche le câble. | Це програма-вимагач. Від'єднай кабель.
+P Est-ce qu'il faut payer ? | Треба платити?
+- Surtout pas ! Nous avons une sauvegarde. | У жодному разі! У нас є резервна копія.
+P Ouf, tu me rassures. | Уф, ти мене заспокоїв.
+## fs4o_mood | Настрій | Ідіоми про настрій і цілі | 15 | S | mood_idioms,life_goals,inner_critic
+- Aujourd'hui, je suis de mauvais poil. | Сьогодні я в поганому настрої.
+- Elle était aux anges après le concert. | Після концерту вона була на сьомому небі.
+- Mon métier de rêve, c'est professeur. | Робота моєї мрії — учитель.
+- Le doute fait partie de la vie. | Сумнів — частина життя.
+- J'écris ma liste de rêves chaque année. | Щороку я пишу список мрій.
+## fs4o_budget | Сімейний бюджет | Бюджет і борги | 15 | S | household_money,debt,divorce
+- On a du mal à boucler les fins de mois. | Нам важко зводити кінці з кінцями.
+- Nos dépenses fixes sont trop élevées. | Наші постійні витрати завеликі.
+- J'essaie de mettre un peu d'argent de côté. | Я намагаюся трохи відкладати.
+- Peut-on payer en plusieurs fois ? | Чи можна платити частинами?
+- Depuis leur séparation, il verse une pension. | Відколи вони розійшлися, він платить аліменти.
+## fd4o_parcel | Де посилка? | Доставка і знижки | 15 | D | delivery,online_shopping2,communication
+P Bonjour, j'attends mon colis depuis une semaine. | Добрий день, я тиждень чекаю на посилку.
+- Le coursier est passé mardi. | Кур'єр приходив у вівторок.
+P Mais j'étais à la maison ! | Але ж я був удома!
+- Votre colis est au point de retrait. | Ваша посилка в пункті видачі.
+P D'accord, j'y vais ce soir. | Гаразд, піду туди сьогодні ввечері.
+## fd4o_gym | Травма в спортзалі | Спортзал і травми | 15 | D | gym2,sports_injury,it_deploy2
+P Aïe, j'ai mal à l'épaule ! | Ой, у мене болить плече!
+- Tu as fait ton échauffement ? | Ти робив розминку?
+P Non, je n'avais pas le temps. | Ні, я не мав часу.
+- C'est peut-être une élongation. | Може, це розтягнення.
+P Je vais voir le kinésithérapeute. | Піду до фізіотерапевта.
+## fs4p_press | Вибори | Вибори і парламент | 16 | S | elections,parliament,press
+- Le second tour des élections est dimanche. | Другий тур виборів — у неділю.
+- La participation est plus basse que prévu. | Явка нижча, ніж очікували.
+- L'Assemblée nationale vote la loi ce soir. | Національні збори голосують за закон сьогодні ввечері.
+- Le porte-parole a refusé de répondre. | Речник відмовився відповідати.
+- Selon le dernier sondage, rien n'est sûr. | За останнім опитуванням, нічого не певно.
+## fs4p_art | Мистецтво | Театр, живопис і аукціони | 16 | S | performing_arts,visual_art,auctions
+- La mise en scène de cet opéra est moderne. | Постановка цієї опери сучасна.
+- Le chef d'orchestre salue le public. | Диригент вітає публіку.
+- J'apprends la peinture à l'huile. | Я вчуся малювати олією.
+- Ce portrait vaut une fortune. | Цей портрет коштує цілий статок.
+- L'enchère a commencé à cent euros. | Торги почалися зі ста євро.
+## fd4p_job | Новий договір | Види зайнятості | 16 | D | work_contracts,diplomacy,archaeology
+P Alors, tu as signé ton contrat ? | То що, ти підписав договір?
+- Oui, un CDD de six mois. | Так, строковий на пів року.
+P Et après, tu auras un CDI ? | А потім буде безстроковий?
+- J'espère ! Sinon, je serai indépendant. | Сподіваюся! Інакше стану самозайнятим.
+P Je suis sûr que tout ira bien. | Я певен, що все буде добре.
+## fd4p_ux | Користувачі губляться | UX і аналітика | 16 | D | it_ux,it_analytics,ai_attacks
+P Le taux de conversion a baissé. | Конверсія знизилася.
+- Les utilisateurs se perdent dans le menu. | Користувачі губляться в меню.
+P Il n'est pas assez intuitif ? | Воно недостатньо інтуїтивне?
+- Non. Il faut refaire la maquette. | Ні. Треба переробити макет.
+P Et on fait un test utilisateur jeudi. | І в четвер проведемо тест із користувачами.
+## fs4q_road | Подорож автом | Подорож автом і велоспорт | 17 | S | road_trip2,cycling,binomials
+- On prend la route panoramique jusqu'à la mer. | Ми їдемо панорамною дорогою до моря.
+- Faisons une halte dans ce village. | Зробімо зупинку в цьому селі.
+- Mon vélo électrique est lourd, mais pratique. | Мій електровелосипед важкий, але зручний.
+- Petit à petit, j'apprends à réparer mon vélo. | Поступово я вчуся ремонтувати велосипед.
+- Nous sommes arrivés sains et saufs. | Ми дісталися живі й здорові.
+## fs4q_doctor | Обстеження | Медичні обстеження і дрес-код | 17 | S | medical_tests,dress_codes,fashion_industry
+- Demain, j'ai une prise de sang à huit heures. | Завтра о восьмій я здаю кров.
+- Il faut venir à jeun. | Треба прийти натщесерце.
+- J'attends les résultats de la biopsie. | Я чекаю на результати біопсії.
+- Quel est le code vestimentaire pour la soirée ? | Який дрес-код на вечірку?
+- Cette cravate est à la mode cette année. | Ця краватка цього року в моді.
+## fd4q_breakdown | Поломка на трасі | Проблеми з авто | 17 | D | car_trouble,sales_events,virtual_reality
+P Assistance routière, bonjour. | Допомога на дорозі, добрий день.
+- Je suis en panne sur l'autoroute. | У мене зламалося авто на трасі.
+P Quel est le problème ? | У чому проблема?
+- J'ai un pneu crevé et un voyant rouge. | Пробите колесо, і горить червона лампочка.
+P Restez derrière la barrière, on arrive. | Лишайтеся за огорожею, ми їдемо.
+## fd4q_local | ШІ на телефоні | ШІ на пристрої і залізо | 17 | D | ai_edge,it_gpu,docs_help
+P Cette IA marche sans Internet ? | Цей ШІ працює без інтернету?
+- Oui, c'est un petit modèle local. | Так, це мала локальна модель.
+P Et la batterie tient longtemps ? | А батарея довго тримає?
+- Oui, il consomme peu d'énergie. | Так, він споживає мало енергії.
+P Super ! Et mes données restent chez moi. | Супер! І мої дані лишаються в мене.
+## fs4r_money | Гроші | Ідіоми про гроші і причина | 18 | S | money_idioms,money_people,cause_linkers
+- Ce sac coûte les yeux de la tête. | Ця сумка коштує цілий статок.
+- Il est riche, mais très avare. | Він багатий, але дуже скупий.
+- J'ai eu ce vélo pour une bouchée de pain. | Я купив цей велосипед за безцінь.
+- Grâce à toi, j'ai trouvé du travail. | Завдяки тобі я знайшов роботу.
+- Faute d'argent, on reste à la maison. | Через брак грошей ми лишаємося вдома.
+## fs4r_home | Розумний дім | Опалення і розумний дім | 18 | S | heating,smart_home,gardening2
+- La chaudière est tombée en panne cette nuit. | Цієї ночі зламався котел.
+- Le chauffage au sol est très agréable en hiver. | Тепла підлога дуже приємна взимку.
+- La prise connectée éteint la lampe à minuit. | Розумна розетка вимикає лампу опівночі.
+- Ce week-end, on va tailler la haie. | На цих вихідних ми підстрижемо живопліт.
+- Il faut désherber avant de semer. | Перш ніж сіяти, треба прополоти.
+## fd4r_allotment | Город за містом | Город і алергія | 18 | D | allotment,allergies2,neighbourhood
+P Tu viens dans mon jardin ce week-end ? | Приїдеш на мою ділянку на вихідних?
+- Avec plaisir, mais j'ai une allergie au pollen. | Залюбки, але в мене алергія на пилок.
+P Prends ton antihistaminique ! | Візьми антигістамінне!
+- D'accord. Qu'est-ce que tu cultives ? | Гаразд. Що ти вирощуєш?
+P Des tomates, des radis et des salades. | Помідори, редиску й салат.
+## fd4r_eval | Оцінка моделі | Оцінювання ШІ | 18 | D | ai_eval2,ai_internals,online_learning
+P Quel modèle est le meilleur ? | Яка модель найкраща?
+- Le premier au tableau des scores. | Перша в рейтингу.
+P Et pour notre projet ? | А для нашого проєкту?
+- Il faut comparer avec nos propres critères. | Треба порівняти за нашими критеріями.
+P Alors, faisons une analyse des erreurs. | Тоді зробімо аналіз помилок.

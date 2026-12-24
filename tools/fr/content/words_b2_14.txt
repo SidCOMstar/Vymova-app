@@ -1,0 +1,145 @@
+# B2 частина 14. Формат як у words_0_a1_1.txt.
+
+## work_idioms2 | Ділові ідіоми 2 | B2 | 14
+c'est une affaire réglée | - | справу вирішено | N'en parlons plus, c'est une affaire réglée. | Годі про це, справу вирішено. | u
+porter à bout de bras | - | тримати все на собі | Elle porte le projet à bout de bras. | Вона тримає проєкт на собі. | ou
+d'égal à égal | - | на рівних | On discute d'égal à égal. | Ми розмовляємо на рівних. | final_pron
+avoir une longueur d'avance | - | бути на крок попереду | Il faut avoir une longueur d'avance. | Треба бути на крок попереду. | oeu
+une patate chaude | - | гостра тема, якої всі уникають | Ce dossier est une patate chaude. | Ця справа — гаряча картоплина. | ch
+faire les choses à moitié | - | робити щось абияк | Je ne fais pas les choses à moitié. | Я не роблю справ наполовину. | oi
+aller à l'essentiel | - | переходити до головного | Il faut aller à l'essentiel. | Треба переходити до головного. | ss
+
+## friendship_idioms | Ідіоми про стосунки | B2 | 14
+dans les bons et les mauvais moments | - | і в радості, і в горі | On est amis dans les bons et les mauvais moments. | Ми друзі і в радості, і в горі. | au
+copains comme cochons | - | нерозлийвода | Ils sont copains comme cochons. | Вони нерозлийвода. | ch
+avoir des atomes crochus | - | мати взаємну симпатію | On semble avoir des atomes crochus. | Здається, між нами є симпатія. | oi
+faire la tête | - | дутися, ображатися | Pourquoi tu fais la tête ? | Чого ти дуєшся? | e_muet
+un ami de toujours | - | давній друг | Paul est un ami de toujours. | Поль — давній друг. | ou
+faire le premier pas | - | зробити перший крок | Il n'ose pas faire le premier pas. | Він не наважується зробити перший крок. | er
+être brouillé | +être brouillée | бути в сварці | Je n'aime pas être brouillé avec lui. | Не люблю бути з ним у сварці. | ill
+
+## contrast_linkers | Порівняння і протиставлення | B2 | 14
+contrairement à | - | на відміну від | Contrairement à toi, j'aime l'hiver. | На відміну від тебе, я люблю зиму. | on
+en revanche | - | натомість | Il est petit, en revanche il court vite. | Він малий, натомість швидко бігає. | ch
+à l'inverse | - | навпаки | À l'inverse, elle dort beaucoup. | Вона, навпаки, багато спить. | in
+par rapport à | - | порівняно з | C'est moins cher par rapport à Paris. | Це дешевше порівняно з Парижем. | r
+alors que | - | тоді як | Il rit alors que je pleure. | Він сміється, тоді як я плачу. | qu
+d'un autre côté | - | з іншого боку | D'un autre côté, c'est plus sûr. | З іншого боку, так безпечніше. | au
+en comparaison | - | у порівнянні | En comparaison, notre ville est calme. | У порівнянні наше місто тихе. | s_z
+
+## cyber_threats | Кіберзагрози | B2 | 14
+le rançongiciel | - | програма-вимагач | Un rançongiciel a bloqué l'hôpital. | Програма-вимагач заблокувала лікарню. | c_ced
+la cyberattaque | - | кібератака | La cyberattaque a duré deux jours. | Кібератака тривала два дні. | c_s
+le pirate informatique | - | хакер | Un pirate informatique a volé les données. | Хакер викрав дані. | e_caduc
+le cheval de Troie | - | троян | Ce fichier est un cheval de Troie. | Цей файл — троян. | oi
+l'attaque par déni de service | f | DDoS-атака | C'est une attaque par déni de service. | Це DDoS-атака. | e_muet
+la cybercriminalité | - | кіберзлочинність | La cybercriminalité coûte des milliards. | Кіберзлочинність коштує мільярди. | e_acute
+le vol de données | - | крадіжка даних | On a découvert un vol de données. | Виявили крадіжку даних. | final
+
+## local_food | Місцева їжа | B2 | 14
+de saison | - | сезонний | J'achète des fruits de saison. | Я купую сезонні фрукти. | e_grave
+la boutique à la ferme | - | фермерська крамниця | La boutique à la ferme ouvre à huit heures. | Фермерська крамниця відчиняється о восьмій. | ou
+la vente directe | - | продаж напряму від виробника | La vente directe aide les agriculteurs. | Прямий продаж допомагає фермерам. | an
+le verger | - | фруктовий сад | Le verger est en fleurs. | Сад у цвіту. | j
+le pain de campagne | - | селянський хліб | Une tranche de pain de campagne, merci. | Скибку селянського хліба, дякую. | gn
+le producteur | - | виробник | Je connais bien ce producteur. | Я добре знаю цього виробника. | oeu
+le panier de légumes | - | кошик овочів (за підпискою) | Le panier de légumes arrive le jeudi. | Кошик овочів привозять у четвер. | u
+
+## waste | Відходи | B2 | 14
+les ordures ménagères | f | побутові відходи | Les ordures ménagères partent lundi. | Побутові відходи забирають у понеділок. | j
+les biodéchets | m | органічні відходи | Mets les biodéchets au compost. | Клади органічні відходи в компост. | ch
+le tri sélectif | - | сортування сміття | Le tri sélectif est obligatoire. | Сортування сміття обов'язкове. | final_pron
+la consigne sur les bouteilles | - | застава за пляшки | La consigne sur les bouteilles revient. | Заставу за пляшки повертають. | gn
+les encombrants | m | великогабаритне сміття | Les encombrants sont ramassés mardi. | Великогабаритне сміття забирають у вівторок. | on
+la déchetterie | - | пункт прийому відходів | J'apporte ça à la déchetterie. | Я відвезу це до пункту прийому відходів. | r
+le conteneur à verre | - | контейнер для скла | Le conteneur à verre est plein. | Контейнер для скла повний. | oeu
+
+## energy_transition | Енергетичний перехід | B2 | 14
+la transition énergétique | - | енергетичний перехід | La transition énergétique est lente. | Енергетичний перехід повільний. | tion
+la sortie du charbon | - | відмова від вугілля | La sortie du charbon est décidée. | Рішення про відмову від вугілля ухвалено. | u
+l'énergie éolienne | f | вітрова енергія | L'énergie éolienne progresse. | Вітрова енергетика розвивається. | e_muet
+le réseau électrique | - | електромережа | Le réseau électrique est vieux. | Електромережа стара. | au
+la centrale nucléaire | - | атомна електростанція | La centrale nucléaire est fermée. | Атомну електростанцію закрито. | c_s
+l'hydrogène | m | водень | L'hydrogène est un gaz léger. | Водень — легкий газ. | h
+le stockage d'énergie | - | накопичення енергії | Le stockage d'énergie coûte cher. | Накопичення енергії коштує дорого. | e_caduc
+
+## public_speaking | Публічні виступи | B2 | 14
+le pupitre | - | трибуна, пюпітр | Elle monte au pupitre. | Вона підіймається на трибуну. | u
+l'antisèche | f | шпаргалка | J'ai oublié mon antisèche. | Я забув шпаргалку. | e_grave
+parler sans notes | - | говорити без папірця | J'aimerais parler sans notes. | Я хотів би говорити без папірця. | er
+la répétition générale | - | генеральна репетиція | La répétition générale est ce soir. | Генеральна репетиція сьогодні ввечері. | tion
+l'orateur | m | промовець | L'orateur est passionnant. | Промовець захопливий. | oeu
+la séance de questions | - | сесія запитань | La séance de questions commence. | Починається сесія запитань. | qu
+le support visuel | - | наочний матеріал | Ton support visuel est clair. | Твій наочний матеріал зрозумілий. | final_pron
+
+## speech_tricks | Прийоми промовця | B2 | 14
+la question rhétorique | - | риторичне запитання | C'est une question rhétorique. | Це риторичне запитання. | qu
+l'anaphore | f | анафора, повтор | L'anaphore renforce l'idée. | Анафора підсилює думку. | ph
+l'anecdote | f | кумедна історія | Commence par une anecdote. | Почни з кумедної історії. | e_muet
+créer du suspense | - | нагнітати напругу | Il sait créer du suspense. | Він уміє нагнітати напругу. | er
+l'énumération | f | перелік | L'énumération est trop longue. | Перелік задовгий. | tion
+la règle de trois | - | правило трьох | Applique la règle de trois. | Застосуй правило трьох. | oi
+la métaphore | - | метафора | Quelle belle métaphore ! | Яка гарна метафора! | e_acute
+
+## work_life | Робота і життя | B2 | 14
+l'équilibre de vie | m | життєвий баланс | Je cherche un meilleur équilibre de vie. | Я шукаю кращого життєвого балансу. | r
+le congé sans solde | - | неоплачувана відпустка | Il prend un congé sans solde. | Він бере неоплачувану відпустку. | j
+la semaine de quatre jours | - | чотириденний тиждень | La semaine de quatre jours nous plaît. | Чотириденний тиждень нам подобається. | ou
+l'horaire flexible | m | гнучкий графік | J'ai un horaire flexible. | Я маю гнучкий графік. | h
+les heures de présence | f | обов'язкові робочі години | Les heures de présence vont de dix à seize heures. | Обов'язкові години — з десятої до шістнадцятої. | oeu
+la pause déjeuner | - | обідня перерва | La pause déjeuner dure une heure. | Обідня перерва триває годину. | eu
+le droit à la déconnexion | - | право не бути на зв'язку | Tu as le droit à la déconnexion. | Ти маєш право не бути на зв'язку. | oi
+
+## green_policy | Зелена політика | B2 | 14
+la taxe carbone | - | податок на викиди | La taxe carbone est contestée. | Податок на викиди спірний. | r
+le marché du carbone | - | торгівля викидами | Le marché du carbone existe en Europe. | Торгівля викидами існує в Європі. | ch
+la subvention | - | субсидія | Ils reçoivent une subvention. | Вони отримують субсидію. | on
+la loi sur le climat | - | закон про клімат | La loi sur le climat est votée. | Закон про клімат ухвалено. | final
+la prime à la rénovation | - | допомога на утеплення житла | J'ai demandé la prime à la rénovation. | Я подав на допомогу на ремонт. | tion
+la neutralité carbone | - | вуглецева нейтральність | On vise la neutralité carbone. | Наша мета — вуглецева нейтральність. | eu
+l'incitation fiscale | f | податкове заохочення | C'est une incitation fiscale. | Це податкове заохочення. | in
+
+## thinking_skills | Ідеї та рішення | B2 | 14
+le remue-méninges | - | мозковий штурм | On fait un remue-méninges. | Ми влаштовуємо мозковий штурм. | in
+la carte mentale | - | ментальна карта | Dessine une carte mentale. | Намалюй ментальну карту. | an
+donner à réfléchir | - | спонукати до роздумів | Ce livre donne à réfléchir. | Ця книга спонукає до роздумів. | final_pron
+la solution de rechange | - | запасне рішення | Il faut une solution de rechange. | Потрібне запасне рішення. | e_caduc
+la créativité | - | креативність | La créativité se travaille. | Креативність можна розвивати. | e_acute
+sortir des sentiers battus | - | мислити нестандартно | On doit sortir des sentiers battus. | Треба мислити нестандартно. | final
+l'illumination soudaine | f | осяяння | J'ai eu une illumination soudaine. | Мене осяяло. | ill
+
+## it_security2 | Захист від атак | B2 | 14
+le test d'intrusion | - | тест на проникнення | Le test d'intrusion est prévu lundi. | Тест на проникнення заплановано на понеділок. | s_z
+le durcissement du système | - | посилення захисту системи | Le durcissement du système est terminé. | Посилення захисту завершено. | ss
+le vecteur d'attaque | - | вектор атаки | Le mail est un vecteur d'attaque. | Пошта — вектор атаки. | oeu
+le contrôle d'accès | - | контроль доступу | Le contrôle d'accès est strict. | Контроль доступу суворий. | c_s
+le moindre privilège | - | мінімальні права | Applique le principe du moindre privilège. | Застосуй принцип мінімальних прав. | oin
+la segmentation du réseau | - | сегментація мережі | La segmentation du réseau limite les dégâts. | Сегментація мережі обмежує шкоду. | au
+le leurre | - | приманка, пастка | Ce serveur est un leurre. | Цей сервер — пастка. | e_caduc
+
+## it_mobile2 | Мобільні застосунки | B2 | 14
+l'autorisation de l'application | f | дозвіл застосунку | Refuse l'autorisation de l'application. | Відхили дозвіл застосунку. | s_z
+le mode hors connexion | - | офлайн-режим | Le mode hors connexion marche bien. | Офлайн-режим працює добре. | h
+l'application native | f | нативний застосунок | Une application native est plus rapide. | Нативний застосунок швидший. | on
+l'autonomie de la batterie | f | час роботи від батареї | L'autonomie de la batterie est bonne. | Батарея тримає добре. | au
+glisser vers la gauche | - | гортнути ліворуч | Il faut glisser vers la gauche. | Треба гортнути ліворуч. | ss
+le format paysage | - | альбомна орієнтація | Passe en format paysage. | Перейди в альбомну орієнтацію. | j
+la mise à jour de l'application | - | оновлення застосунку | La mise à jour de l'application est prête. | Оновлення застосунку готове. | ou
+
+## ai_reasoning | ШІ, що міркує | B2 | 14
+la chaîne de raisonnement | - | ланцюжок міркувань | Montre ta chaîne de raisonnement. | Покажи свій ланцюжок міркувань. | e_grave
+progressivement | - | поступово | Le modèle réfléchit progressivement. | Модель міркує поступово. | ss
+la justification | - | обґрунтування | Quelle est la justification ? | Яке обґрунтування? | u
+la faille logique | - | логічна прогалина | Il y a une faille logique. | Тут є логічна прогалина. | ill
+le temps de réflexion | - | час на роздуми | Le modèle a un temps de réflexion. | Модель має час на роздуми. | an
+plausible | - | правдоподібний | Ta réponse est plausible. | Твоя відповідь правдоподібна. | s_z
+l'erreur de raisonnement | f | помилка міркування | C'est une erreur de raisonnement. | Це помилка міркування. | oeu
+
+## docs_contrib | Правила для учасників | B2 | 14
+le guide de contribution | - | посібник для учасників | Lis le guide de contribution. | Прочитай посібник для учасників. | tion
+le contrat de licence | - | ліцензійна угода | Accepte le contrat de licence. | Прийми ліцензійну угоду. | c_s
+le modèle de ticket | - | шаблон задачі | Remplis le modèle de ticket. | Заповни шаблон задачі. | e_grave
+le guide de style | - | посібник зі стилю | Le guide de style est strict. | Посібник зі стилю суворий. | e_muet
+la première contribution | - | перший внесок | C'est ma première contribution. | Це мій перший внесок. | on
+signer le commit | - | підписати коміт | Il faut signer le commit. | Треба підписати коміт. | gn
+le journal des versions | - | журнал версій | Mets à jour le journal des versions. | Онови журнал версій. | ou
