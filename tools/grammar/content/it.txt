@@ -1,0 +1,551 @@
+# sound_basics | sound | A1 | Come si legge | Як читати італійською
+Італійською читають майже так, як пишуть. Голосні завжди чіткі, навіть без наголосу.
+| Букви | Звук | Приклад
+| c, g перед a, o, u | «к», «ґ» | casa, gatto
+| c, g перед e, i | «ч», «дж» | cena, gelato
+| ch, gh | «к», «ґ» | che, spaghetti
+| gn | «нь» | bagno
+| gli | м'яке «льї» | famiglia
+| sc перед e, i | «ш» | pesce
+| h | німа | hotel
+= Il gatto mangia il pesce. ~ Кіт їсть рибу.
+= La famiglia è in bagno. ~ Сім'я у ванній.
+! **i** в **cia, cio, giu** лише пом'якшує і не звучить окремо: **ciao** — «чао», **giorno** — «джорно».
+
+# sound_double | sound | A1 | Le consonanti doppie | Подвоєні приголосні
+Подвоєний приголосний довший, і це змінює слово.
+| Один | Два
+| pala (лопата) | palla (м'яч)
+| casa (дім) | cassa (каса)
+| nono (дев'ятий) | nonno (дідусь)
+| pena (покарання) | penna (ручка)
+= La palla è in casa. ~ М'яч удома.
+= Il nonno ha una penna rossa. ~ У дідуся червона ручка.
+! Голосний перед подвоєним короткий, а на самому приголосному трохи затримайся.
+
+# sound_stress | sound | A1 | L'accento | Наголос
+Найчастіше наголос на **передостанньому** складі: a**mi**co, la**vo**ro. Чимало слів має його на третьому з кінця: **ta**volo, te**le**fono.
+Знаком позначають лише наголос на **останньому** складі: cit**tà**, caf**fè**, perc**hé**.
+= La città è bella. ~ Місто гарне.
+= Perché il telefono non funziona? ~ Чому телефон не працює?
+! У формах **loro** наголос не на передостанньому: **par**lano, a**bi**tano, te**le**fonano.
+
+# sound_vowels | sound | A2 | E, o aperte e chiuse | Відкриті й закриті e, o
+Під наголосом **e** та **o** бувають закриті й відкриті. Знак це показує: **perché** (закрите), **caffè** (відкрите).
+| Закрите | Відкрите
+| pésca — риболовля | pèsca — персик
+| bótte — бочка | bòtte — удари
+= È un caffè, non un tè. ~ Це кава, а не чай.
+! У різних регіонах вимовляють по-різному, тому помилка тут не страшна: зрозуміють з речення.
+
+# sound_s_z | sound | A2 | S e z | Звуки s та z
+| Букви | Звук | Приклад
+| s на початку, ss | «с» | sole, rosso
+| s між голосними | «з» на півночі | casa, rosa
+| s перед дзвінким | «з» | sbaglio
+| z, zz | «ц» або «дз» | pizza, zero
+= Mia sorella vuole la pizza. ~ Моя сестра хоче піцу.
+= Zero zucchero, grazie. ~ Без цукру, дякую.
+
+# sound_intonation | sound | A2 | L'intonazione e il legamento | Інтонація і злиття слів
+Порядок слів у питанні такий самий, як у ствердженні. Питання чути лише з голосу, що зростає в кінці.
+= Parli italiano? ~ Ти говориш італійською?
+Слова зливаються: кінцевий голосний переходить у наступний: **la amica → l'amica**, **sono andato** звучить разом.
+! Після коротких слів **a, e, è, ho, più** у центрі й на півдні наступний приголосний подвоюють: **a casa** — «акказа».
+
+# spell_accents | spell | A1 | L'accento scritto | Знак наголосу на письмі
+| Без знака | Зі знаком
+| e — і | è — є
+| da — від | dà — дає
+| la — артикль | là — там
+| si — себе | sì — так
+| ne — із цього | né — ні
+| te — тебе | tè — чай
+= Lui è alto e biondo. ~ Він високий і білявий.
+= Sì, il tè è pronto. ~ Так, чай готовий.
+**Perché, né, poiché** пишуть з é, а **è, caffè, tè, cioè** — з è.
+! Великою буквою: **È**, а не E'.
+
+# spell_apostrophe | spell | A1 | L'apostrofo | Апостроф
+Перед голосним артиклі та деякі слова втрачають голосний.
+| Окремо | Разом
+| lo amico | l'amico
+| la amica | l'amica
+| una amica | un'amica
+| di Italia | d'Italia
+| ci è | c'è
+| dove è | dov'è
+= L'amica di Marco è un'insegnante. ~ Подруга Марко вчителька.
+= Dov'è l'albergo? ~ Де готель?
+! **Un amico** (чоловічий рід) пишуть без апострофа, **un'amica** (жіночий) — з апострофом. Також **qual è** — без апострофа.
+
+# spell_h | spell | A1 | Ho, hai, ha, hanno | Німа h в дієслові avere
+Буква **h** не звучить, але відрізняє слова.
+| З h | Без h
+| ho — я маю | o — або
+| hai — ти маєш | ai — прийменник + артикль
+| ha — він має | a — до, в
+| hanno — вони мають | anno — рік
+= Hai un cane o un gatto? ~ У тебе собака чи кіт?
+= Quest'anno hanno una casa nuova. ~ Цього року вони мають новий дім.
+H також береже твердий звук: amica → ami**ch**e, lago → la**gh**i, pagare → pa**gh**i.
+
+# spell_capitals | spell | A2 | Maiuscole e punteggiatura | Велика буква і розділові знаки
+З малої букви пишуть дні, місяці, мови, національності: **lunedì, luglio, italiano, ucraino**.
+= Lunedì studio italiano. ~ У понеділок я вчу італійську.
+Перед **che** коми зазвичай нема.
+= So che hai ragione. ~ Я знаю, що ти маєш рацію.
+Ввічливе **Lei** інколи пишуть з великої, особливо в листах.
+
+# gram_gender | gram | A1 | Il genere | Рід іменника
+| Рід | Закінчення
+| чоловічий | -o, -ore, -ma (грецькі)
+| жіночий | -a, -ione, -tà, -tù, -ice
+| обидва | -e: il fiore, la notte
+= Il libro è sul tavolo. ~ Книга на столі.
+= La stazione è vicina. ~ Вокзал близько.
+! Винятки: **la mano, la foto, la moto, l'auto** — жіночі. **Il problema, il sistema, il cinema** — чоловічі.
+
+# gram_articles | gram | A1 | Gli articoli | Артиклі
+| Перед чим | Однина | Множина | Один
+| чол., приголосний | il | i | un
+| чол., z, s + приг., gn, ps, y | lo | gli | uno
+| чол., голосний | l' | gli | un
+| жін., приголосний | la | le | una
+| жін., голосний | l' | le | un'
+= Lo zaino è vicino allo specchio. ~ Рюкзак біля дзеркала.
+= Gli amici mangiano gli spaghetti. ~ Друзі їдять спагеті.
+**il, la** — конкретне або загалом усе, **un, una** — одне з багатьох.
+= Mi piace il caffè. ~ Я люблю каву.
+! Артикль ставлять і перед присвійним: **la mia casa, il mio cane**.
+
+# gram_plural | gram | A1 | Il plurale | Множина
+| Однина | Множина | Приклад
+| -o | -i | libro → libri
+| -a | -e | casa → case
+| -e | -i | notte → notti
+| -ca, -ga | -che, -ghe | amica → amiche
+| -tà, приголосний | без змін | città, bar
+= Due caffè e tre pizze. ~ Дві кави і три піци.
+= Le notti sono fredde. ~ Ночі холодні.
+Особливі: l'uomo → **gli uomini**, il dito → **le dita**, l'uovo → **le uova**, la mano → **le mani**.
+! **Amico → amici** (звук «ч»), але **gioco → giochi** (звук «к»). Запам'ятовуй разом зі словом.
+
+# gram_adjectives | gram | A1 | L'aggettivo | Прикметник
+Узгоджується з іменником. Зазвичай стоїть **після** нього.
+| | Однина | Множина
+| чол. -o | rosso | rossi
+| жін. -a | rossa | rosse
+| обидва -e | verde | verdi
+= Ho una macchina rossa. ~ У мене червона машина.
+= I ragazzi sono intelligenti. ~ Хлопці розумні.
+Перед іменником часто стоять **bello, buono, grande, piccolo, nuovo, vecchio**. Слово **bello** там змінюється, як артикль: **un bel cane, un bell'uomo, dei begli occhi**.
+= Che bella giornata! ~ Який гарний день!
+! **Un vecchio amico** — давній друг, **un amico vecchio** — друг похилого віку.
+
+# gram_possessive | gram | A1 | Mio, tuo, suo | Мій, твій, його
+| Хто | Чол. | Жін. | Чол. мн. | Жін. мн.
+| io | mio | mia | miei | mie
+| tu | tuo | tua | tuoi | tue
+| lui, lei | suo | sua | suoi | sue
+| noi | nostro | nostra | nostri | nostre
+| voi | vostro | vostra | vostri | vostre
+| loro | loro | loro | loro | loro
+= La mia casa è piccola. ~ Мій дім маленький.
+= Dove sono i tuoi libri? ~ Де твої книжки?
+! З одним родичем артикля нема: **mia madre, tuo fratello**. Але в множині є: **i miei fratelli**. З loro артикль є завжди: **la loro madre**.
+= Mio fratello vive a Roma. ~ Мій брат живе в Римі.
+
+# gram_ce | gram | A1 | C'è, ci sono | Є: c'è, ci sono
+**c'è** — один, **ci sono** — багато. А де саме відома річ — просто **è, sono**.
+= C'è una farmacia qui vicino? ~ Тут поруч є аптека?
+= Ci sono molte persone. ~ Тут багато людей.
+= La farmacia è in centro. ~ Аптека в центрі.
+
+# gram_prepositions | gram | A1 | Le preposizioni articolate | Прийменники з артиклем
+| | il | lo | la | i | gli | le
+| a | al | allo | alla | ai | agli | alle
+| di | del | dello | della | dei | degli | delle
+| da | dal | dallo | dalla | dai | dagli | dalle
+| in | nel | nello | nella | nei | negli | nelle
+| su | sul | sullo | sulla | sui | sugli | sulle
+= Il libro è sulla sedia. ~ Книга на стільці.
+= Torno alle otto. ~ Я повернуся о восьмій.
+**del, della, dei** також означають «трохи, кілька»: 
+= Vorrei del pane. ~ Я хотів би трохи хліба.
+
+# gram_places | gram | A1 | A, in, da | Куди і де: a, in, da
+| Прийменник | Коли | Приклад
+| a | місто, мала відстань | a Roma, a casa, a scuola
+| in | країна, регіон, транспорт | in Italia, in treno
+| da | до людини, звідки, відколи | dal medico, da Kyiv
+= Abito a Milano, in Italia. ~ Я живу в Мілані, в Італії.
+= Vado dal medico. ~ Я йду до лікаря.
+= Vengo dall'Ucraina. ~ Я з України.
+«Скільки вже триває» — **da** з теперішнім часом:
+= Studio italiano da un anno. ~ Я вчу італійську вже рік.
+! «Де» й «куди» однакові: **sono a Roma, vado a Roma**.
+
+# gram_no_subject | gram | A1 | Io, tu… senza pronome | Займенник можна пропустити
+Особу видно із закінчення, тому **io, tu, lui** кажуть лише для наголосу.
+= Sono di Leopoli. ~ Я зі Львова.
+= Io lavoro e tu dormi. ~ Я працюю, а ти спиш.
+**Lei** — ввічливе «ви» до однієї людини, дієслово має форму він/вона.
+= Lei parla inglese? ~ Ви говорите англійською?
+
+# gram_questions | gram | A1 | Domande e negazione | Питання і заперечення
+Допоміжних слів не треба. Заперечення — **non** перед дієсловом.
+= Non capisco. ~ Я не розумію.
+= Hai tempo? ~ Маєш час?
+Подвійне заперечення правильне, як і в українській:
+= Non vedo niente. ~ Я нічого не бачу.
+= Non viene mai nessuno. ~ Ніхто ніколи не приходить.
+| Слово | Значення
+| che cosa, cosa | що
+| chi | хто
+| dove | де, куди
+| quando | коли
+| perché | чому, бо
+| come | як
+| quanto | скільки
+| quale | який
+
+# gram_piacere | gram | A1 | Mi piace | Подобається: mi piace
+Дослівно «мені подобається». Дієслово узгоджується з річчю.
+| Кому | Одна річ, дія | Багато
+| mi | piace | piacciono
+| ti | piace | piacciono
+| gli, le | piace | piacciono
+| ci, vi | piace | piacciono
+= Mi piace ballare. ~ Мені подобається танцювати.
+= Mi piacciono i gatti. ~ Мені подобаються коти.
+= A mia madre piace il tè. ~ Моїй мамі подобається чай.
+! У минулому часі — з **essere**: Mi **è** piaciuto il film. Мені сподобався фільм.
+
+# gram_pronouns | gram | A2 | I pronomi | Займенники: його, йому
+| Хто | Кого | Кому | З прийм.
+| io | mi | mi | me
+| tu | ti | ti | te
+| lui | lo | gli | lui
+| lei | la | le | lei
+| noi | ci | ci | noi
+| voi | vi | vi | voi
+| loro | li, le | gli | loro
+Стоять перед дієсловом, але приєднуються до інфінітива й наказу.
+= Lo vedo ogni giorno. ~ Я бачу його щодня.
+= Voglio vederlo. ~ Я хочу його побачити.
+= Dimmi la verità. ~ Скажи мені правду.
+Два займенники поруч: mi + lo = **me lo**, ti + lo = **te lo**, gli або le + lo = **glielo**.
+= Te lo do domani. ~ Я дам тобі це завтра.
+! У passato prossimo з lo, la, li, le дієприкметник узгоджують: La pizza? **L'ho mangiata.**
+
+# gram_ci_ne | gram | A2 | Ci e ne | Слова ci та ne
+**ci** заміняє місце або a, in, su + річ. **ne** — кількість або di + річ.
+= Vai a Roma? Sì, ci vado domani. ~ Їдеш до Рима? Так, їду туди завтра.
+= Quanti ne vuoi? Ne voglio tre. ~ Скільки хочеш? Хочу три.
+= Non ci credo. ~ Я в це не вірю.
+Сталі вислови: **ci vuole** (потрібно), **non ce la faccio** (не можу впоратися), **me ne vado** (я йду геть).
+= Ci vuole un'ora. ~ На це треба година.
+
+# gram_comparison | gram | A2 | Il confronto | Порівняння
+| Форма | Коли
+| più… di | перед іменником, займенником
+| più… che | два прикметники, дієслова, місця
+| meno… di | менш… ніж
+| così… come, tanto… quanto | такий… як
+| il più… di | най-
+Особливі: buono → **migliore**, bene → **meglio**, cattivo → **peggiore**, male → **peggio**.
+= Roma è più grande di Firenze. ~ Рим більший за Флоренцію.
+= È più bello che utile. ~ Він більше гарний, ніж корисний.
+= È il miglior ristorante della città. ~ Це найкращий ресторан міста.
+Дуже сильна ознака — **-issimo**:
+= Sono stanchissimo. ~ Я дуже втомлений.
+
+# gram_relative | gram | B1 | Che, cui, il quale | Який: che, cui
+**che** — підмет або прямий додаток. **cui** — після прийменника. **dove** — місце. **chi** — той, хто.
+= Il ragazzo che parla è mio figlio. ~ Хлопець, який говорить, — мій син.
+= La ragazza con cui lavoro è di Leopoli. ~ Дівчина, з якою я працюю, зі Львова.
+= Chi dorme non piglia pesci. ~ Хто спить, той риби не зловить.
+**quello che** або **ciò che** — «те, що»:
+= Non capisco quello che dici. ~ Я не розумію, що ти кажеш.
+
+# gram_connectors | gram | B1 | I connettivi | Слова-зв'язки
+| Слово | Значення
+| perché, siccome | бо, оскільки
+| quindi, perciò | тому
+| ma, però | але
+| anche se | хоча, навіть якщо
+| mentre | поки
+| appena | щойно
+| invece | натомість
+= Siccome piove, resto a casa. ~ Оскільки йде дощ, я лишаюся вдома.
+= Sono stanco, quindi vado a letto. ~ Я втомлений, тож іду спати.
+! **Benché, sebbene** (хоча), **affinché** (щоб), **prima che** (перш ніж) потребують congiuntivo.
+
+# gram_passive | gram | B1 | Il passivo e il si | Пасив і si
+**essere** або **venire** + дієприкметник, виконавець через **da**. У розмові частіше **si + дієслово**.
+= Il ponte è stato costruito nel 1900. ~ Міст збудували 1900 року.
+= Il pane viene fatto ogni mattina. ~ Хліб печуть щоранку.
+= Qui si parla italiano. ~ Тут говорять італійською.
+! Дієслово узгоджують з річчю: si vend**e** una casa, si vend**ono** case.
+
+# gram_reported | gram | B2 | Il discorso indiretto | Непряма мова
+| Пряма | Після ha detto che
+| presente | imperfetto
+| passato prossimo | trapassato prossimo
+| futuro | condizionale passato
+| наказ | di + інфінітив
+= Ha detto che era stanco. ~ Він сказав, що втомлений.
+= Ha detto che sarebbe venuto. ~ Він сказав, що прийде.
+= Mi ha detto di aspettare. ~ Він сказав мені зачекати.
+«Чи» — **se**:
+= Non so se viene. ~ Я не знаю, чи він прийде.
+
+# verb_overview | verb | A2 | I tempi | Усі часи в одній таблиці
+| Час | Приклад | Коли
+| presente | parlo | зараз, звичка, майбутнє
+| stare + gerundio | sto parlando | саме зараз
+| passato prossimo | ho parlato | завершена дія
+| imperfetto | parlavo | тло, звичка в минулому
+| trapassato prossimo | avevo parlato | раніше за минуле
+| futuro | parlerò | майбутнє, припущення
+| condizionale | parlerei | я б говорив
+| passato remoto | parlai | книжки, давнє минуле
+Для щоденної розмови вистачає presente, passato prossimo та imperfetto.
+= Parlo con Anna. ~ Я розмовляю з Анною.
+= Ieri ho parlato con Anna. ~ Учора я розмовляв з Анною.
+= Domani parlerò con Anna. ~ Завтра я поговорю з Анною.
+Є ще **congiuntivo** — спосіб для думок, бажань і сумнівів, йому присвячена окрема тема.
+
+# verb_present | verb | A1 | Il presente | Теперішній час
+| Хто | parlare | prendere | dormire | capire
+| io | parlo | prendo | dormo | capisco
+| tu | parli | prendi | dormi | capisci
+| lui, lei | parla | prende | dorme | capisce
+| noi | parliamo | prendiamo | dormiamo | capiamo
+| voi | parlate | prendete | dormite | capite
+| loro | parlano | prendono | dormono | capiscono
+= Parlo un po' di italiano. ~ Я трохи говорю італійською.
+= Prendiamo un caffè? ~ Вип'ємо кави?
+= Non capisco questa parola. ~ Я не розумію цього слова.
+! Багато дієслів на **-ire** мають вставку **-isc-**: capire, finire, preferire, pulire, spedire.
+
+# verb_irregular | verb | A1 | Verbi irregolari | Найважливіші неправильні дієслова
+| Хто | essere | avere | andare | fare
+| io | sono | ho | vado | faccio
+| tu | sei | hai | vai | fai
+| lui, lei | è | ha | va | fa
+| noi | siamo | abbiamo | andiamo | facciamo
+| voi | siete | avete | andate | fate
+| loro | sono | hanno | vanno | fanno
+= Ho trent'anni. ~ Мені тридцять років.
+= Siamo in ritardo. ~ Ми запізнюємося.
+= Che lavoro fai? ~ Ким ти працюєш?
+! З **avere** кажуть вік, голод, спрагу, холод, страх: **ho fame, ho sete, ho freddo, ho paura**.
+
+# verb_modals | verb | A1 | Potere, volere, dovere, sapere | Могти, хотіти, мусити, вміти
+| Хто | potere | volere | dovere | sapere
+| io | posso | voglio | devo | so
+| tu | puoi | vuoi | devi | sai
+| lui, lei | può | vuole | deve | sa
+| noi | possiamo | vogliamo | dobbiamo | sappiamo
+| voi | potete | volete | dovete | sapete
+| loro | possono | vogliono | devono | sanno
+= Posso entrare? ~ Можна зайти?
+= Devo andare. ~ Мені треба йти.
+= Non so nuotare. ~ Я не вмію плавати.
+! **So nuotare** — вмію взагалі, **posso nuotare** — маю змогу зараз. Замість різкого **voglio** кажи ввічливе **vorrei**.
+
+# verb_reflexive | verb | A1 | I verbi riflessivi | Дієслова з si
+| Хто | alzarsi
+| io | mi alzo
+| tu | ti alzi
+| lui, lei | si alza
+| noi | ci alziamo
+| voi | vi alzate
+| loro | si alzano
+= Mi alzo alle sette. ~ Я встаю о сьомій.
+= Come ti chiami? ~ Як тебе звати?
+= Ci vediamo domani. ~ Побачимося завтра.
+! У минулому часі завжди з **essere**: Mi **sono** alzato presto.
+
+# verb_stare | verb | A2 | Stare + gerundio, stare per | Саме зараз і ось-ось
+**stare + -ando, -endo** — процес просто зараз. **stare per + інфінітив** — ось-ось.
+= Sto cucinando. ~ Я готую (саме зараз).
+= Che cosa stai facendo? ~ Що ти робиш?
+= Il treno sta per partire. ~ Потяг ось-ось відійде.
+! Для звичок і станів бери звичайний presente: **lavoro qui da un anno**, а не «sto lavorando».
+
+# verb_passato_prossimo | verb | A2 | Il passato prossimo | Минулий завершений
+**avere** або **essere** + дієприкметник.
+| Група | Дієприкметник
+| -are | parlare → parlato
+| -ere | vendere → venduto
+| -ire | dormire → dormito
+| особливі | fare → fatto, dire → detto, vedere → visto, prendere → preso, scrivere → scritto, aprire → aperto, essere → stato
+= Ho mangiato una pizza. ~ Я з'їв піцу.
+= Abbiamo visto il film. ~ Ми подивилися фільм.
+З **essere** — рух, зміна стану, зворотні: **andare, venire, partire, arrivare, uscire, entrare, nascere, morire, restare, diventare**.
+= Sono andato al mare. ~ Я поїхав на море.
+= Maria è nata a luglio. ~ Марія народилася в липні.
+! З essere закінчення узгоджують з підметом: Maria è andat**a**, i ragazzi sono andat**i**.
+
+# verb_imperfetto | verb | A2 | Imperfetto o passato prossimo | Процес чи подія: parlavo, ho parlato
+Закінчення **-vo, -vi, -va, -vamo, -vate, -vano**. Особливі: essere → **ero**, fare → **facevo**, dire → **dicevo**.
+| Imperfetto | Passato prossimo
+| тло, опис, вік | подія
+| звичка: sempre, di solito | один раз: ieri
+| «робив» | «зробив»
+= Quando ero piccolo, abitavo a Odessa. ~ Коли я був малим, я жив в Одесі.
+= Dormivo quando hai chiamato. ~ Я спав, коли ти подзвонив.
+= Faceva freddo. ~ Було холодно.
+! **Sapevo** — я знав, **ho saputo** — я дізнався. **Conoscevo** — був знайомий, **ho conosciuto** — познайомився.
+
+# verb_trapassato | verb | B1 | Il trapassato prossimo | Минуле перед минулим
+**avevo** або **ero** + дієприкметник.
+= Il treno era già partito. ~ Потяг уже пішов.
+= Avevo dimenticato le chiavi. ~ Я забув (перед тим) ключі.
+
+# verb_remoto | verb | B2 | Il passato remoto | Книжний минулий час
+Його бачиш у романах та історії, а на півдні Італії чуєш і в розмові.
+| Хто | parlare | essere | avere | fare
+| io | parlai | fui | ebbi | feci
+| lui, lei | parlò | fu | ebbe | fece
+| loro | parlarono | furono | ebbero | fecero
+= Dante nacque a Firenze. ~ Данте народився у Флоренції.
+= Garibaldi partì con mille uomini. ~ Гарібальді вирушив із тисячею людей.
+! Досить його впізнавати. Сам кажи passato prossimo.
+
+# verb_futuro | verb | A2 | Il futuro | Майбутній час
+Закінчення **-ò, -ai, -à, -emo, -ete, -anno**. У дієсловах на -are корінь має **e**: parlare → **parlerò**.
+= Domani pioverà. ~ Завтра буде дощ.
+= Ti chiamerò stasera. ~ Я подзвоню тобі ввечері.
+Особливі корені: essere → **sar-**, avere → **avr-**, andare → **andr-**, fare → **far-**, potere → **potr-**, venire → **verr-**, volere → **vorr-**.
+Також припущення про зараз:
+= Saranno le dieci. ~ Мабуть, десята година.
+! Про близькі плани італійці кажуть просто presente: **Domani parto**.
+
+# verb_condizionale | verb | B1 | Il condizionale | Умовний спосіб: я б…
+Корінь майбутнього + **-ei, -esti, -ebbe, -emmo, -este, -ebbero**.
+= Vorrei un caffè, per favore. ~ Я хотів би каву, будь ласка.
+= Dovresti riposare. ~ Тобі варто відпочити.
+| Умова | Se + | Головна частина
+| реальна | presente, futuro | presente, futuro
+| нереальна зараз | congiuntivo imperfetto | condizionale
+| нереальна в минулому | congiuntivo trapassato | condizionale passato
+= Se ho tempo, vengo. ~ Якщо матиму час, прийду.
+= Se avessi tempo, verrei. ~ Якби я мав час, я б прийшов.
+= Se avessi saputo, sarei venuto. ~ Якби я знав, я б прийшов.
+! Після **se** умовного не ставлять: не «se avrei», а **se avessi**.
+
+# verb_imperative | verb | A2 | L'imperativo | Наказовий спосіб
+| Кому | parlare | prendere | dormire
+| tu | parla | prendi | dormi
+| Lei | parli | prenda | dorma
+| noi | parliamo | prendiamo | dormiamo
+| voi | parlate | prendete | dormite
+Заперечення для tu — **non + інфінітив**.
+= Aspetta un momento! ~ Зачекай хвилинку!
+= Non preoccuparti. ~ Не хвилюйся.
+= Prenda la prima a destra. ~ Поверніть на першу праворуч.
+Короткі форми: **va', fa', da', di', sta'**. З займенниками: **dimmi, fammi, dammi**.
+= Dammi la mano. ~ Дай мені руку.
+
+# verb_congiuntivo | verb | B1 | Il congiuntivo presente | Спосіб думки й бажання
+| Хто | parlare | prendere | essere | avere
+| io, tu, lui | parli | prenda | sia | abbia
+| noi | parliamo | prendiamo | siamo | abbiamo
+| voi | parliate | prendiate | siate | abbiate
+| loro | parlino | prendano | siano | abbiano
+Потрібен після **che**: думка (**penso che**), бажання (**voglio che**), почуття (**sono contento che**), сумнів (**non sono sicuro che**), потреба (**bisogna che**).
+= Penso che lui sia a casa. ~ Думаю, він удома.
+= Voglio che tu venga. ~ Я хочу, щоб ти прийшов.
+= Spero che tutto vada bene. ~ Сподіваюся, все буде добре.
+! Якщо підмет той самий, беруть **di + інфінітив**: Penso **di venire**. А **so che** — без congiuntivo: So che **è** a casa.
+
+# verb_congiuntivo_past | verb | B2 | Il congiuntivo imperfetto | Congiuntivo в минулому
+Закінчення **-ssi, -ssi, -sse, -ssimo, -ste, -ssero**: parla**ssi**, ave**ssi**. Особливе: essere → **fossi**.
+= Pensavo che fosse a casa. ~ Я думав, що він удома.
+= Vorrei che tu fossi qui. ~ Я хотів би, щоб ти був тут.
+= Magari avessi più tempo! ~ От якби я мав більше часу!
+
+# nuance_tu_lei | nuance | A1 | Tu o Lei | Ти чи ви
+**Lei** — ввічливе «ви» до однієї людини (і до чоловіка), дієслово як для «вона». **voi** — до кількох людей.
+= Come sta, signora? ~ Як ваші справи, пані?
+= Possiamo darci del tu? ~ Можемо перейти на «ти»?
+| Вітання | Коли
+| Ciao | друзям, прийшов чи пішов
+| Buongiorno | удень, усім
+| Buonasera | десь від 17-ї
+| Arrivederci | прощання, усім
+! Незнайомим не кажи **Ciao**: краще **Buongiorno** або **Salve**.
+
+# nuance_coffee | nuance | A2 | Al bar e a tavola | Звички за столом
+**Un caffè** — це завжди еспресо. **Un latte** — просто молоко, а не кава. Капучино п'ють зранку.
+= Un caffè, per favore. ~ Один еспресо, будь ласка.
+= Vorrei un caffè macchiato. ~ Я хотів би еспресо з краплею молока.
+= Il conto, per favore. ~ Рахунок, будь ласка.
+Перед їжею кажуть **Buon appetito**, а у відповідь — **Altrettanto** (і вам).
+! Слово **peperoni** — це солодкий перець, а не ковбаса.
+
+# nuance_prego | nuance | A1 | Prego, allora, dai, magari | Маленькі слова живої мови
+| Слово | Значення
+| prego | прошу; будь ласка; проходьте
+| allora | отже, ну
+| dai | ну ж бо, та ну
+| magari | якби ж; може
+| boh | не знаю
+| ecco | ось
+| figurati | нема за що
+= Allora, andiamo? ~ Ну що, ходімо?
+= Dai, vieni con noi! ~ Ну ж бо, ходи з нами!
+= Ecco il tuo caffè. ~ Ось твоя кава.
+
+# nuance_suffixes | nuance | B1 | -ino, -one, -accio | Суфікси: малий, великий, поганий
+| Суфікс | Відтінок | Приклад
+| -ino, -etto | малий, милий | gattino, casetta
+| -one | великий | librone
+| -accio | поганий | tempaccio
+= Che bel gattino! ~ Яке гарне котеня!
+= Che tempaccio oggi! ~ Яка ж сьогодні погана погода!
+! Не кожне слово на -ino зменшувальне: **un tacchino** — індик, а не «маленький каблук».
+
+# nuance_false_friends | nuance | B1 | I falsi amici | Оманливі слова
+| Слово | Насправді | А це слово —
+| caldo | гарячий, теплий | холодний = freddo
+| la camera | кімната | фотокамера = la fotocamera
+| il magazzino | склад | магазин = il negozio
+| la carta | папір | карта (мапа) = la mappa
+| firma | підпис | фірма = la ditta, l'azienda
+| simpatico | приємний (про вдачу) | гарний = bello, carino
+| la fabbrica | завод, фабрика | тканина = il tessuto
+= L'acqua è calda. ~ Вода гаряча.
+= Una camera per due notti. ~ Номер на дві ночі.
+= Metta una firma qui. ~ Поставте тут підпис.
+
+# nuance_sapere | nuance | B1 | Sapere o conoscere, ecc. | Схожі дієслова
+| Дієслово | Коли
+| sapere | знати факт, уміти
+| conoscere | знати людину, місце
+| portare | нести, везти, носити
+| prendere | брати, пити, сісти на автобус
+| andare, venire | іти туди, іти до того, з ким говориш
+| sentire, ascoltare | чути, слухати
+= Conosco bene questa città. ~ Я добре знаю це місто.
+= Prendo l'autobus. ~ Я їду автобусом.
+= Vengo da te stasera. ~ Я прийду до тебе ввечері.
+
+# nuance_mistakes | nuance | A2 | Errori tipici | Типові помилки українців
+| Неправильно | Правильно
+| Sono 30 anni. | Ho 30 anni.
+| Sono freddo. | Ho freddo.
+| Ho andato. | Sono andato.
+| Mia casa è bella. | La mia casa è bella.
+| Io piaccio il caffè. | Mi piace il caffè.
+| Aspetto per te. | Ti aspetto.
+| la problema | il problema
+| Vado in Roma. | Vado a Roma.
+= Ti aspetto davanti alla stazione. ~ Я чекаю тебе перед вокзалом.
+= Ho freddo. ~ Мені холодно.
+= Vado a Roma in treno. ~ Я їду до Рима потягом.
+! **Io piaccio** означає «я подобаюся». «Я тебе кохаю» — **Ti amo**, а друзям і рідним кажуть **Ti voglio bene**.

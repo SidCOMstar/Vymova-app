@@ -984,7 +984,7 @@ const _rewardsUk = {
   ),
 };
 
-const appVersion = '0.77.0';
+const appVersion = '0.78.0';
 
 List<Word> get allWords => [for (final g in groups) ...g.words];
 
@@ -1707,7 +1707,7 @@ class RulesScreen extends StatelessWidget {
     );
     final later = Progress.intervals.skip(Progress.daysToLearn - 1).join(', ');
     return Scaffold(
-      appBar: AppBar(title: const Text('Правила')),
+      appBar: AppBar(title: const Text('Як працює навчання')),
       body: ListView(
         padding: const EdgeInsets.symmetric(vertical: 8),
         children: [

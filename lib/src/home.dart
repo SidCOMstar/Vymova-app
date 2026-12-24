@@ -6,6 +6,7 @@ import 'audio.dart';
 import 'lesson.dart';
 import 'level_test.dart';
 import 'letters.dart';
+import 'grammar_screen.dart';
 import 'letters_screen.dart';
 import 'menu_screens.dart';
 import 'pictures.dart';
@@ -731,7 +732,13 @@ class _Menu extends StatelessWidget {
           ),
           ListTile(
             leading: const Icon(Icons.rule),
-            title: const Text('Правила'),
+            title: const Text('Правила мови'),
+            onTap: () =>
+                go(GrammarListScreen(audio: audio, progress: progress)),
+          ),
+          ListTile(
+            leading: const Icon(Icons.help_outline),
+            title: const Text('Як працює навчання'),
             onTap: () => go(const RulesScreen()),
           ),
           ListTile(
