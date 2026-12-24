@@ -1,0 +1,145 @@
+# B2 частина 12. Формат як у words_0_a1_1.txt.
+
+## idioms11 | Ідіоми 11 | B2 | 12
+donner un coup de main | - | допомогти, підсобити | Tu peux me donner un coup de main ? | Можеш мені підсобити? | e_grave
+au pif | - | навмання (розм.) | J'ai répondu au pif. | Я відповів навмання. | au
+perdre son sang-froid | - | втратити самовладання | Il ne faut pas perdre son sang-froid. | Не можна втрачати самовладання. | oi
+se plier en quatre | - | щосили старатися | Elle se plie en quatre pour nous. | Вона щосили старається для нас. | final_pron
+appeler un chat un chat | - | називати речі своїми іменами | Il faut appeler un chat un chat. | Треба називати речі своїми іменами. | ch
+faire d'une pierre deux coups | - | убити двох зайців | On fait d'une pierre deux coups. | Ми вбиваємо двох зайців. | eu
+comme un cheveu sur la soupe | - | ні до ладу, ні до речі | Il arrive comme un cheveu sur la soupe. | Він з'являється ні до ладу, ні до речі. | oeu
+
+## work_idioms | Ділові ідіоми | B2 | 12
+garder à l'œil | - | не спускати з ока | Garde à l'œil le budget. | Не спускай з ока бюджет. | oeil
+être sur la même longueur d'onde | - | бути на одній хвилі | Il faut être sur la même longueur d'onde. | Треба бути на одній хвилі. | oeu
+se retrousser les manches | - | засукати рукава | On va se retrousser les manches. | Ми засукаємо рукава. | ss
+donner le feu vert | - | дати зелене світло | Le chef va donner le feu vert. | Начальник дасть зелене світло. | eu
+c'est dans la poche | - | справа в капелюсі | Le contrat, c'est dans la poche. | Договір у нас у кишені. | ch
+échapper à tout contrôle | - | вийти з-під контролю | La situation échappe à tout contrôle. | Ситуація виходить з-під контролю. | er
+rouler dans la farine | - | обдурити | Il nous a roulés dans la farine. | Він нас обдурив. | an
+
+## purpose | Мета і запобігання | B2 | 12
+afin de | - | щоб, з метою | Je travaille afin de réussir. | Я працюю, щоб досягти успіху. | in
+de sorte que | - | так, щоб | Parle fort de sorte que j'entende. | Говори голосно, щоб я чув. | qu
+éviter que | - | уникнути того, щоб | Il faut éviter que ça recommence. | Треба, щоб це не повторилося. | er
+empêcher | - | заважати, не допускати | La pluie va empêcher le match. | Дощ завадить матчу. | ch
+de peur que | - | боячись, що | Je chuchote, de peur que tu te réveilles. | Я шепочу, бо боюся тебе розбудити. | oeu
+dans le but de | - | з метою | Il est venu dans le but de nous aider. | Він прийшов з метою нам допомогти. | an
+au cas où il pleuvrait | - | на випадок дощу | Prends ton manteau au cas où il pleuvrait. | Візьми пальто на випадок дощу. | eu
+
+## civil_liberties | Громадянські свободи | B2 | 12
+la liberté d'expression | - | свобода слова | La liberté d'expression est un droit. | Свобода слова — це право. | ss
+la liberté de réunion | - | свобода зібрань | On défend la liberté de réunion. | Ми захищаємо свободу зібрань. | on
+la liberté de culte | - | свобода віросповідання | La liberté de culte est garantie. | Свободу віросповідання гарантовано. | u
+le droit de vote | - | виборче право | J'ai le droit de vote. | Я маю право голосу. | oi
+la dignité humaine | - | людська гідність | La dignité humaine avant tout. | Людська гідність понад усе. | gn
+la Constitution | - | Конституція | La Constitution protège le citoyen. | Конституція захищає громадянина. | tion
+la censure | - | цензура | La censure touche les journaux. | Цензура торкається газет. | c_s
+
+## wedding_plan | Підготовка до весілля | B2 | 12
+le mariage civil | - | цивільний шлюб | Le mariage civil a lieu à la mairie. | Цивільний шлюб укладають у мерії. | final_pron
+le témoin du marié | - | свідок нареченого | Le témoin du marié a oublié la bague. | Свідок нареченого забув обручку. | oin
+la liste des invités | - | список гостей | La liste des invités est longue. | Список гостей довгий. | final
+la robe de mariée | - | весільна сукня | Sa robe de mariée est en soie. | Її весільна сукня шовкова. | e_acute
+l'alliance | f | обручка | Il porte son alliance. | Він носить обручку. | c_s
+la pièce montée | - | весільний торт (пірамідою) | La pièce montée fait un mètre. | Весільний торт заввишки метр. | e_grave
+le faire-part | - | запрошення, сповіщення | J'ai reçu leur faire-part. | Я отримав їхнє запрошення. | e_caduc
+
+## city_transport | Міський транспорт | B2 | 12
+la correspondance de bus | - | пересадка на автобус | J'ai raté ma correspondance de bus. | Я не встиг на пересадку. | on
+la trottinette électrique | - | електросамокат | Il va au travail en trottinette électrique. | Він їздить на роботу електросамокатом. | qu
+le réseau de transports | - | транспортна мережа | Le réseau de transports est dense. | Транспортна мережа густа. | au
+la zone tarifaire | - | тарифна зона | L'aéroport est dans une autre zone tarifaire. | Аеропорт в іншій тарифній зоні. | e_grave
+la carte d'abonnement | - | проїзний | Mon patron paie ma carte d'abonnement. | Мій роботодавець оплачує мені проїзний. | final
+composter son billet | - | прокомпостувати квиток | N'oublie pas de composter ton billet. | Не забудь прокомпостувати квиток. | ill
+le bus de nuit | - | нічний автобус | Le bus de nuit passe toutes les heures. | Нічний автобус ходить щогодини. | ui
+
+## pregnancy | Вагітність і пологи | B2 | 12
+la sage-femme | - | акушерка | La sage-femme est très douce. | Акушерка дуже ніжна. | j
+l'accouchement | m | пологи | L'accouchement s'est bien passé. | Пологи минули добре. | ch
+la grossesse | - | вагітність | Sa grossesse se passe bien. | Її вагітність протікає добре. | ss
+la césarienne | - | кесарів розтин | Elle a eu une césarienne. | Їй зробили кесарів розтин. | s_z
+la date d'accouchement | - | дата пологів | La date d'accouchement est en mars. | Пологи очікують у березні. | ou
+le congé parental | - | відпустка по догляду за дитиною | Il prend un congé parental. | Він бере відпустку по догляду за дитиною. | final_pron
+l'échographie | f | УЗД | L'échographie est à dix heures. | УЗД о десятій годині. | ph
+
+## baby_care | Догляд за немовлям | B2 | 12
+la couche-culotte | - | підгузок | Il faut changer sa couche-culotte. | Треба змінити йому підгузок. | ch
+le biberon | - | пляшечка | Le biberon est trop chaud. | Пляшечка загаряча. | r
+la tétine | - | соска-пустушка | Où est la tétine ? | Де соска? | e_acute
+la poussette | - | дитячий візок | La poussette ne passe pas. | Візок не проходить. | ss
+allaiter | - | годувати груддю | Elle allaite son fils. | Вона годує сина груддю. | er
+faire son rot | - | відригнути (про немовля) | Le bébé doit faire son rot. | Малюк має відригнути. | e_grave
+la berceuse | - | колискова | Chante-lui une berceuse. | Заспівай йому колискову. | eu
+
+## astronomy | Астрономія | B2 | 12
+le télescope | - | телескоп | On voit Mars au télescope. | У телескоп видно Марс. | e_caduc
+la galaxie | - | галактика | Notre galaxie est immense. | Наша галактика величезна. | -
+la constellation | - | сузір'я | Quelle est cette constellation ? | Що це за сузір'я? | tion
+l'orbite | f | орбіта | Le satellite est en orbite. | Супутник на орбіті. | e_muet
+l'éclipse de soleil | f | сонячне затемнення | J'ai vu une éclipse de soleil. | Я бачив сонячне затемнення. | ill
+la comète | - | комета | La comète revient tous les cent ans. | Комета повертається раз на сто років. | e_grave
+l'année-lumière | f | світловий рік | Une année-lumière, c'est très loin. | Світловий рік — це дуже далеко. | u
+
+## space_exploration | Дослідження космосу | B2 | 12
+la station spatiale | - | космічна станція | Six personnes vivent dans la station spatiale. | На космічній станції живе шість людей. | tion
+l'alunissage | m | висадка на Місяць | L'alunissage date de 1969. | Висадка на Місяць відбулася 1969 року. | ss
+la sonde spatiale | - | космічний зонд | La sonde spatiale envoie des photos. | Космічний зонд надсилає фото. | on
+les débris spatiaux | m | космічне сміття | Les débris spatiaux sont dangereux. | Космічне сміття небезпечне. | au
+le lancement | - | запуск | Le lancement est reporté. | Запуск відкладено. | an
+l'astronautique | f | космонавтика | L'astronautique me passionne. | Мене захоплює космонавтика. | qu
+l'apesanteur | f | невагомість | En apesanteur, tout flotte. | У невагомості все плаває. | oeu
+
+## team_events | Командні заходи | B2 | 12
+le séminaire d'entreprise | - | корпоративний виїзд | Le séminaire d'entreprise est à Nice. | Корпоративний виїзд у Ніцці. | s_z
+le repas de Noël | - | різдвяний корпоратив | Le repas de Noël est jeudi. | Різдвяний корпоратив у четвер. | final_pron
+la cohésion d'équipe | - | згуртованість команди | Le sport renforce la cohésion d'équipe. | Спорт зміцнює згуртованість команди. | qu
+l'atelier | m | воркшоп, майстерня | L'atelier dure une journée. | Воркшоп триває один день. | er
+la fête d'été | - | літнє свято | La fête d'été est au bord du lac. | Літнє свято на березі озера. | e_acute
+la réunion de lancement | - | стартова зустріч | La réunion de lancement est demain. | Стартова зустріч завтра. | c_s
+le pot de départ | - | прощальна вечірка на роботі | Marc fait son pot de départ. | Марк влаштовує прощальну вечірку. | r
+
+## agile | Agile і Scrum | B2 | 12
+le sprint | - | спринт | Le sprint dure deux semaines. | Спринт триває два тижні. | r
+le carnet de produit | - | беклог | Le carnet de produit est trop long. | Беклог задовгий. | ui
+le récit utilisateur | - | історія користувача | Ce récit utilisateur est flou. | Ця історія користувача нечітка. | oeu
+la réunion debout | - | щоденна зустріч (стендап) | La réunion debout dure dix minutes. | Стендап триває десять хвилин. | ou
+la rétrospective | - | ретроспектива | La rétrospective est vendredi. | Ретроспектива в п'ятницю. | e_muet
+la revue de sprint | - | огляд спринту | On prépare la revue de sprint. | Ми готуємо огляд спринту. | u
+la charge estimée | - | оцінка трудомісткості | La charge estimée est de trois jours. | Оцінка трудомісткості — три дні. | ch
+
+## it_privacy | Приватність даних | B2 | 12
+l'anonymisation | f | знеособлення | L'anonymisation est obligatoire. | Знеособлення обов'язкове. | s_z
+le pseudonyme | - | псевдонім | J'utilise un pseudonyme en ligne. | В інтернеті я користуюся псевдонімом. | eu
+la minimisation des données | - | мінімізація даних | La minimisation des données est une règle. | Мінімізація даних — це правило. | final
+le pistage | - | відстеження | Je bloque le pistage publicitaire. | Я блокую рекламне відстеження. | j
+la bannière de cookies | - | банер про куки | Cette bannière de cookies m'agace. | Цей банер про куки мене дратує. | e_caduc
+la demande d'accès | - | запит на доступ до даних | J'ai envoyé une demande d'accès. | Я надіслав запит на доступ. | an
+l'effacement des données | m | видалення даних | Je demande l'effacement des données. | Я вимагаю видалення даних. | c_s
+
+## it_charts | Графіки і дані | B2 | 12
+le diagramme en barres | - | стовпчикова діаграма | Le diagramme en barres est lisible. | Стовпчикова діаграма читабельна. | an
+le camembert | - | кругова діаграма (і сир) | Ce camembert montre les dépenses. | Ця кругова діаграма показує витрати. | e_caduc
+l'axe | m | вісь | L'axe commence à zéro. | Вісь починається з нуля. | e_muet
+la légende | - | легенда (діаграми) | La légende est à droite. | Легенда праворуч. | j
+la valeur aberrante | - | викид (у даних) | Enlève cette valeur aberrante. | Прибери цей викид. | oeu
+la courbe | - | крива, лінія графіка | La courbe monte doucement. | Крива плавно йде вгору. | ou
+la valeur moyenne | - | середнє значення | La valeur moyenne est de douze. | Середнє значення — дванадцять. | r
+
+## ai_agents2 | ШІ-агенти 2 | B2 | 12
+la planification | - | планування | La planification prend une minute. | Планування займає хвилину. | tion
+la sous-tâche | - | підзавдання | L'agent crée une sous-tâche. | Агент створює підзавдання. | ch
+demander une précision | - | поставити уточнювальне питання | L'agent peut demander une précision. | Агент може попросити уточнення. | s_z
+l'autonomie | f | автономність | Son autonomie est limitée. | Його автономність обмежена. | au
+le résultat intermédiaire | - | проміжний результат | Montre le résultat intermédiaire. | Покажи проміжний результат. | in
+l'autocorrection | f | самовиправлення | L'autocorrection évite des erreurs. | Самовиправлення допомагає уникати помилок. | on
+lancer l'agent | - | запустити агента | Tu peux lancer l'agent. | Можеш запустити агента. | er
+
+## docs_support | Підтримка версій | B2 | 12
+le support à long terme | - | довгострокова підтримка | Cette version a un support à long terme. | Ця версія має довгострокову підтримку. | u
+la fin du support | - | кінець підтримки | La fin du support est en juin. | Кінець підтримки в червні. | in
+l'abandon d'une fonction | m | припинення підтримки функції | On annonce l'abandon d'une fonction. | Оголошено про відмову від функції. | tion
+la phase de maintenance | - | фаза обслуговування | Le projet est en phase de maintenance. | Проєкт у фазі обслуговування. | ph
+la version prise en charge | - | підтримувана версія | Installe la version prise en charge. | Установи підтримувану версію. | s_z
+le tableau de compatibilité | - | таблиця сумісності | Consulte le tableau de compatibilité. | Переглянь таблицю сумісності. | au
+la procédure de mise à niveau | - | порядок оновлення версії | Suis la procédure de mise à niveau. | Дотримуйся порядку оновлення. | c_s

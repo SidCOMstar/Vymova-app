@@ -1,0 +1,145 @@
+# B2 частина 17. Формат як у words_0_a1_1.txt.
+
+## idioms14 | Ідіоми 14 | B2 | 17
+avoir des œillères | - | не бачити очевидного | Il ne faut pas avoir des œillères. | Не треба закривати очі на очевидне. | oeil
+serrer les dents | - | зціпити зуби | Serre les dents, c'est bientôt fini. | Зціпи зуби, скоро кінець. | er
+ne pas mâcher ses mots | - | говорити без манівців | Elle ne mâche pas ses mots. | Вона говорить без манівців. | ch
+jouer gros | - | ставити на карту все | On joue gros demain. | Завтра ми ставимо на карту все. | final
+se serrer la ceinture | - | затягнути пасок | Il faudra se serrer la ceinture. | Доведеться затягнути пасок. | final_pron
+jeter l'éponge | - | здатися | Il ne faut pas jeter l'éponge. | Не треба здаватися. | j
+prendre sur soi | - | пересилити себе | J'ai dû prendre sur moi. | Мені довелося себе пересилити. | oi
+
+## idioms15 | Ідіоми 15 | B2 | 17
+tomber à l'eau | - | зірватися (про плани) | Notre projet est tombé à l'eau. | Наш проєкт зірвався. | er
+parler à cœur ouvert | - | говорити відверто | On peut parler à cœur ouvert. | Можна говорити відверто. | oeu
+coûte que coûte | - | за будь-яку ціну | Je veux finir coûte que coûte. | Я хочу закінчити за будь-яку ціну. | qu
+ne rien faire de ses dix doigts | - | байдикувати | Il ne fait rien de ses dix doigts. | Він байдикує. | oi
+prêcher dans le désert | - | марно вмовляти | J'ai l'impression de prêcher dans le désert. | Здається, я марно всіх умовляю. | ch
+mettre des bâtons dans les roues | - | вставляти палиці в колеса | Il me met des bâtons dans les roues. | Він вставляє мені палиці в колеса. | ou
+mettre en veilleuse | - | відкласти, пригальмувати | On va mettre en veilleuse ce projet. | Ми пригальмуємо цей проєкт. | eu
+
+## binomials | Парні вирази | B2 | 17
+corps et âme | - | душею й тілом | Il s'y consacre corps et âme. | Він віддається цьому душею й тілом. | e_muet
+haut et fort | - | голосно й чітко | Dis-le haut et fort. | Скажи це голосно й чітко. | h
+petit à petit | - | поступово | Petit à petit, il progresse. | Поступово він робить успіхи. | final
+de long en large | - | туди-сюди | Il marche de long en large. | Він ходить туди-сюди. | e_caduc
+sain et sauf | +saine et sauve | живий і здоровий | L'enfant est sain et sauf. | Дитина жива й здорова. | au
+clair et net | - | чітко і ясно | C'est non, clair et net. | Ні, чітко і ясно. | e_grave
+les hauts et les bas | m | злети й падіння | La vie a des hauts et des bas. | У житті бувають злети й падіння. | h
+
+## binomials2 | Парні вирази 2 | B2 | 17
+avec armes et bagages | - | з усіма пожитками | Il est parti avec armes et bagages. | Він пішов з усіма пожитками. | j
+sans foi ni loi | - | без честі й совісті | C'est un homme sans foi ni loi. | Це людина без честі й совісті. | oi
+sens dessus dessous | - | шкереберть | La maison est sens dessus dessous. | У домі все шкереберть. | ss
+monnaie courante | - | звична річ | Les retards sont monnaie courante. | Запізнення — звична річ. | an
+à chaque coin de rue | - | на кожному кроці | Il y a un café à chaque coin de rue. | На кожному кроці кав'ярня. | oin
+au fur et à mesure | - | поступово, в міру того як | J'apprends au fur et à mesure. | Я вчуся поступово. | au
+au coude à coude | - | ніздря в ніздрю | Ils sont au coude à coude. | Вони йдуть ніздря в ніздрю. | ou
+
+## road_trip2 | Подорож автом | B2 | 17
+la vignette | - | віньєтка (дорожня) | En Suisse, il faut une vignette. | У Швейцарії потрібна віньєтка. | gn
+le système de navigation | - | навігатор | Le système de navigation se trompe. | Навігатор помиляється. | tion
+le voyage en voiture | - | автоподорож | J'adore ce voyage en voiture. | Мені дуже подобається ця автоподорож. | oi
+la route panoramique | - | панорамна дорога | Prenons la route panoramique. | Їдьмо панорамною дорогою. | qu
+la pompe en libre-service | - | заправка самообслуговування | C'est une pompe en libre-service. | Це заправка самообслуговування. | c_s
+faire une halte | - | зробити зупинку | On va faire une halte ici. | Ми зробимо тут зупинку. | h
+l'étape du voyage | f | етап подорожі | Lyon est la première étape du voyage. | Ліон — перший етап подорожі. | u
+
+## car_trouble | Проблеми з авто | B2 | 17
+tomber en panne | - | зламатися (в дорозі) | On est tombés en panne hier. | Учора в нас зламалася машина. | er
+la dépanneuse de nuit | - | нічний евакуатор | La dépanneuse de nuit arrive. | Їде нічний евакуатор. | ui
+changer un pneu | - | поміняти колесо | Tu sais changer un pneu ? | Ти вмієш міняти колесо? | eu
+les câbles de démarrage | m | дроти для прикурювання | As-tu des câbles de démarrage ? | Маєш дроти для прикурювання? | e_acute
+le garagiste | - | автомеханік | Le garagiste répare le moteur. | Автомеханік ремонтує двигун. | e_caduc
+le pneu crevé | - | пробите колесо | J'ai un pneu crevé. | У мене пробите колесо. | r
+le voyant rouge | - | червона контрольна лампа | Un voyant rouge est allumé. | Горить червона лампочка. | j
+
+## cycling | Велоспорт | B2 | 17
+le coureur cycliste | - | велогонщик | Le coureur cycliste a gagné l'étape. | Велогонщик виграв етап. | oeu
+le vélo cargo | - | вантажний велосипед | Elle transporte ses enfants en vélo cargo. | Вона возить дітей вантажним велосипедом. | e_acute
+le dérailleur | - | перемикач передач | Le dérailleur est cassé. | Перемикач передач зламався. | ill
+le vélo électrique | - | електровелосипед | Mon vélo électrique est lourd. | Мій електровелосипед важкий. | qu
+la balade à vélo | - | велопрогулянка | On fait une balade à vélo. | Ми їдемо на велопрогулянку. | e_acute
+la chambre à air | - | велокамера | Il faut changer la chambre à air. | Треба змінити камеру. | ch
+la sacoche de vélo | - | велосумка | Ma sacoche de vélo est pleine. | Моя велосумка повна. | e_caduc
+
+## fashion_industry | Індустрія моди | B2 | 17
+l'industrie de la mode | f | індустрія моди | L'industrie de la mode change. | Індустрія моди змінюється. | in
+la nouvelle collection | - | нова колекція | La nouvelle collection arrive en mars. | Нова колекція вийде в березні. | tion
+le podium | - | подіум | Elle marche sur le podium. | Вона йде подіумом. | -
+le mannequin | - | модель, манекен | Ce mannequin est très grand. | Ця модель дуже висока. | qu
+le défilé de mode | - | показ мод | Le défilé de mode est à Paris. | Показ мод у Парижі. | e_muet
+la tendance | - | тренд | C'est la tendance de l'année. | Це тренд року. | c_s
+la haute couture | - | висока мода | La haute couture est très chère. | Висока мода дуже дорога. | h_asp
+
+## dress_codes | Дрес-код | B2 | 17
+le code vestimentaire | - | дрес-код | Quel est le code vestimentaire ? | Який дрес-код? | an
+la tenue de soirée | - | вечірнє вбрання | La tenue de soirée est exigée. | Вимагається вечірнє вбрання. | oi
+chic | - | шикарний | Tu es très chic ce soir. | Ти сьогодні шикарно виглядаєш. | ch
+la robe longue | - | довга сукня | Elle porte une robe longue. | Вона в довгій сукні. | on
+la cravate | - | краватка | Ta cravate est de travers. | Твоя краватка перекошена. | r
+décontracté | +décontractée | невимушений | Le style est décontracté. | Стиль невимушений. | e_acute
+le costume sur mesure | - | костюм на замовлення | Il a un costume sur mesure. | Він має костюм на замовлення. | s_z
+
+## medical_tests | Медичні обстеження | B2 | 17
+la prise de sang | - | забір крові | J'ai une prise de sang demain. | Завтра я здаю кров. | s_z
+l'analyse de sang | f | аналіз крові | L'analyse de sang est normale. | Аналіз крові нормальний. | an
+l'IRM | f | МРТ | L'IRM dure une demi-heure. | МРТ триває пів години. | r
+le résultat d'analyse | - | результат аналізу | J'attends le résultat d'analyse. | Чекаю на результат аналізу. | u
+la biopsie | - | біопсія | La biopsie est prévue mardi. | Біопсію призначено на вівторок. | -
+l'électrocardiogramme | m | ЕКГ | L'électrocardiogramme est bon. | ЕКГ добра. | e_muet
+à jeun | - | натщесерце | Venez à jeun. | Приходьте натщесерце. | in
+
+## sales_events | Виставки і продажі | B2 | 17
+le salon professionnel | - | галузева виставка | Le salon professionnel ouvre lundi. | Галузева виставка відкривається в понеділок. | ss
+le stand | - | стенд | Notre stand est près de l'entrée. | Наш стенд біля входу. | an
+l'exposant | m | учасник виставки | Chaque exposant a une table. | Кожен учасник має стіл. | final
+le rendez-vous client | - | зустріч з клієнтом | J'ai un rendez-vous client à dix heures. | О десятій у мене зустріч з клієнтом. | ou
+le démarchage téléphonique | - | холодні дзвінки | Je déteste le démarchage téléphonique. | Ненавиджу холодні дзвінки. | ph
+conclure une vente | - | укласти угоду | Il sait conclure une vente. | Він уміє укладати угоди. | on
+la commission sur les ventes | - | комісійні з продажу | Il touche une commission sur les ventes. | Він отримує комісійні з продажу. | u
+
+## virtual_reality | Віртуальна реальність | B2 | 17
+la réalité virtuelle | - | віртуальна реальність | La réalité virtuelle est amusante. | Віртуальна реальність — це весело. | e_muet
+le casque VR | - | VR-шолом | Mets le casque VR. | Одягни VR-шолом. | qu
+la réalité augmentée | - | доповнена реальність | La réalité augmentée aide les médecins. | Доповнена реальність допомагає лікарям. | au
+l'avatar | m | аватар | Ton avatar te ressemble. | Твій аватар на тебе схожий. | final_pron
+le monde virtuel | - | віртуальний світ | Il vit dans un monde virtuel. | Він живе у віртуальному світі. | on
+immersif | +immersive | з ефектом занурення | Le jeu est très immersif. | Гра дуже захоплює. | r
+le mal des transports | - | заколисування | J'ai le mal des transports. | Мене заколисує. | e_caduc
+
+## it_gpu | Залізо для ШІ | B2 | 17
+la puissance de calcul | - | обчислювальна потужність | Il manque de la puissance de calcul. | Бракує обчислювальної потужності. | ui
+en parallèle | - | паралельно | Les cœurs travaillent en parallèle. | Ядра працюють паралельно. | e_grave
+le refroidissement | - | охолодження | Le refroidissement fait du bruit. | Охолодження шумить. | ss
+le tenseur | - | тензор | Un tenseur est un tableau de nombres. | Тензор — це таблиця чисел. | final_pron
+la mémoire graphique | - | відеопам'ять | La mémoire graphique est pleine. | Відеопам'ять заповнена. | ph
+la grappe de serveurs | - | кластер серверів | Une grappe de serveurs calcule tout. | Усе рахує кластер серверів. | oeu
+énergivore | - | енерговитратний | Ce processeur est énergivore. | Цей процесор енерговитратний. | j
+
+## ai_edge | ШІ на пристрої | B2 | 17
+le traitement local | - | локальна обробка | Le traitement local protège la vie privée. | Локальна обробка захищає приватність. | final_pron
+tourner en local | - | працювати локально | Ce modèle peut tourner en local. | Ця модель може працювати локально. | er
+le microcontrôleur | - | мікроконтролер | Le microcontrôleur coûte deux euros. | Мікроконтролер коштує два євро. | oeu
+la consommation d'énergie | - | споживання енергії | La consommation d'énergie est faible. | Споживання енергії низьке. | tion
+le petit modèle | - | мала модель | Le petit modèle suffit. | Малої моделі досить. | e_grave
+rester sur l'appareil | - | залишатися на пристрої | Les données doivent rester sur l'appareil. | Дані мають залишатися на пристрої. | ill
+la taille du modèle | - | розмір моделі | Réduis la taille du modèle. | Зменш розмір моделі. | u
+
+## docs_diagrams | Діаграми | B2 | 17
+l'organigramme | m | блок-схема, оргструктура | L'organigramme est clair. | Блок-схема зрозуміла. | e_muet
+le diagramme de séquence | - | діаграма послідовності | Dessine un diagramme de séquence. | Намалюй діаграму послідовності. | qu
+le diagramme de classes | - | діаграма класів | Le diagramme de classes est vieux. | Діаграма класів стара. | ss
+la flèche | - | стрілка | Suis la flèche. | Іди за стрілкою. | ch
+le rectangle | - | прямокутник | Chaque rectangle est un service. | Кожен прямокутник — це сервіс. | e_caduc
+le schéma technique | - | технічна схема | Le schéma technique est affiché. | Технічну схему показано. | e_acute
+l'intitulé | m | підпис, назва | L'intitulé est trop petit. | Підпис замалий. | in
+
+## docs_help | Довідковий центр | B2 | 17
+la page d'aide | - | сторінка довідки | La page d'aide est utile. | Сторінка довідки корисна. | j
+les questions fréquentes | f | часті запитання | Lis d'abord les questions fréquentes. | Спершу прочитай часті запитання. | qu
+la barre de recherche | - | рядок пошуку | Écris ton mot dans la barre de recherche. | Напиши слово в рядку пошуку. | ch
+l'infobulle | f | спливна підказка | Une infobulle apparaît. | З'являється підказка. | in
+l'article d'aide | m | стаття довідки | Cet article d'aide est à jour. | Ця стаття довідки актуальна. | e_grave
+l'aide contextuelle | f | контекстна довідка | L'aide contextuelle est pratique. | Контекстна довідка зручна. | on
+le formulaire de contact | - | форма звернення | Remplissez le formulaire de contact. | Заповніть форму звернення. | u

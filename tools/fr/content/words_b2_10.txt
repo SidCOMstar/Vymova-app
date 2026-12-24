@@ -1,0 +1,145 @@
+# B2 частина 10. Формат як у words_0_a1_1.txt.
+
+## idioms9 | Ідіоми 9 | B2 | 10
+ne pas arriver à la cheville | - | і в слід не ступати, бути гіршим | Il ne t'arrive pas à la cheville. | Він тобі й у слід не ступає. | ill
+se casser les dents | - | обламати зуби | Il va se casser les dents sur ce projet. | Він обламає зуби на цьому проєкті. | final
+garder la tête froide | - | зберігати холодну голову | Garde la tête froide ! | Зберігай холодну голову! | oi
+compter sans son hôte | - | не врахувати головного | Tu comptes sans ton hôte. | Ти не врахував головного. | h
+faire feu de tout bois | - | використати всі можливості | Il fait feu de tout bois. | Він використовує всі можливості. | eu
+miser sur le mauvais cheval | - | зробити хибну ставку | On a misé sur le mauvais cheval. | Ми зробили хибну ставку. | au
+faire chou blanc | - | піймати облизня | La police a fait chou blanc. | Поліція піймала облизня. | ou
+
+## negative_inversion | Сильне заперечення | B2 | 10
+en aucun cas | - | у жодному разі | N'ouvrez en aucun cas cette porte. | У жодному разі не відчиняйте цих дверей. | in
+pour rien au monde | - | ні за що у світі | Je ne partirais pour rien au monde. | Я б ні за що у світі не поїхав. | au
+sous aucun prétexte | - | за жодних обставин | Ne sors sous aucun prétexte. | Не виходь за жодних обставин. | ou
+pas le moins du monde | - | анітрохи | Ça ne me gêne pas le moins du monde. | Це мене анітрохи не турбує. | oin
+nulle part | - | ніде | Je ne le trouve nulle part. | Я його ніде не знаходжу. | u
+même pas | - | навіть не | Il n'a même pas dit bonjour. | Він навіть не привітався. | final
+pas du tout | - | зовсім ні | Je ne suis pas du tout d'accord. | Я зовсім не згоден. | ou
+
+## diets | Особливі дієти | B2 | 10
+le régime cru | - | сироїдіння | Elle suit un régime cru. | Вона сироїдка. | e_acute
+le jeûne intermittent | - | інтервальне голодування | Il essaie le jeûne intermittent. | Він пробує інтервальне голодування. | in
+pauvre en glucides | - | низьковуглеводний | Ce plat est pauvre en glucides. | Ця страва низьковуглеводна. | au
+casher | - | кошерний | Le restaurant est casher. | Ресторан кошерний. | er
+halal | - | халяльний | Cette viande est halal. | Це м'ясо халяльне. | h
+sans sucre ajouté | - | без доданого цукру | Je prends un jus sans sucre ajouté. | Я беру сік без доданого цукру. | ou
+le régime végétalien | - | веганська дієта | Le régime végétalien exclut le lait. | Веганська дієта виключає молоко. | r
+
+## recruitment | Пошук роботи 2 | B2 | 10
+le chasseur de têtes | - | хедхантер | Un chasseur de têtes m'a appelé. | Мені подзвонив хедхантер. | oeu
+la lettre de motivation | - | мотиваційний лист | J'écris une lettre de motivation. | Я пишу мотиваційний лист. | tion
+la candidature spontanée | - | ініціативне резюме | Envoie une candidature spontanée. | Надішли резюме з власної ініціативи. | on
+la lettre de recommandation | - | рекомендаційний лист | Mon ancien chef m'a fait une lettre de recommandation. | Колишній начальник дав мені рекомендацію. | e_caduc
+le cabinet de recrutement | - | кадрова агенція | Le cabinet de recrutement est sérieux. | Кадрова агенція надійна. | final
+la réponse négative | - | відмова | J'ai reçu une réponse négative. | Я отримав відмову. | e_muet
+postuler | - | подаватися на посаду | Tu devrais postuler ici. | Тобі варто податися сюди. | er
+
+## startups | Стартапи | B2 | 10
+la start-up | - | стартап | Sa start-up vend des vélos. | Його стартап продає велосипеди. | r
+le fondateur | - | засновник | Le fondateur a vingt-cinq ans. | Засновникові двадцять п'ять років. | oeu
+l'investisseur | m | інвестор | On cherche un investisseur. | Ми шукаємо інвестора. | ss
+la levée de fonds | - | раунд фінансування | La levée de fonds est un succès. | Раунд фінансування успішний. | final
+le modèle économique | - | бізнес-модель | Quel est votre modèle économique ? | Яка ваша бізнес-модель? | e_grave
+présenter son projet | - | презентувати свій проєкт | Il va présenter son projet aux banques. | Він презентує свій проєкт банкам. | s_z
+le capital-risque | - | венчурний капітал | Le capital-risque cherche des idées. | Венчурний капітал шукає ідеї. | qu
+
+## disability | Інвалідність і доступність | B2 | 10
+le handicap | - | інвалідність | Son handicap ne se voit pas. | Його інвалідність непомітна. | h_asp
+le fauteuil roulant | - | інвалідний візок | Elle se déplace en fauteuil roulant. | Вона пересувається на візку. | ill
+la rampe d'accès | - | пандус | Il manque une rampe d'accès. | Бракує пандуса. | c_s
+sourd | +sourde | глухий | Mon cousin est sourd. | Мій двоюрідний брат глухий. | ou
+la langue des signes | - | мова жестів | J'apprends la langue des signes. | Я вивчаю мову жестів. | gn
+l'inclusion | f | інклюзія | L'inclusion commence à l'école. | Інклюзія починається в школі. | in
+malvoyant | +malvoyante | з вадами зору | Il est malvoyant depuis l'enfance. | Він має вади зору з дитинства. | an
+
+## gap_year | Рік за кордоном | B2 | 10
+l'année sabbatique | f | рік перерви, саббатикал | Elle prend une année sabbatique. | Вона бере рік перерви. | e_muet
+la famille d'accueil | - | приймаюча родина | Ma famille d'accueil est adorable. | Моя приймаюча родина чудова. | ill
+la jeune fille au pair | - | дівчина ау-пер | Elle est jeune fille au pair à Nice. | Вона працює ау-пер у Ніцці. | oeu
+l'échange scolaire | m | шкільний обмін | L'échange scolaire dure un mois. | Шкільний обмін триває місяць. | ch
+le petit boulot | - | підробіток | J'ai trouvé un petit boulot. | Я знайшов підробіток. | ou
+le séjour linguistique | - | мовна поїздка | Ce séjour linguistique était génial. | Ця мовна поїздка була чудова. | ui
+le tour du monde | - | навколосвітня подорож | Ils font le tour du monde. | Вони подорожують навколо світу. | on
+
+## airport_rules | Правила в аеропорту | B2 | 10
+le contrôle de sécurité | - | огляд безпеки | Le contrôle de sécurité est rapide. | Огляд безпеки швидкий. | u
+les liquides | m | рідини | Les liquides sont interdits à bord. | Рідини на борту заборонено. | qu
+la franchise de bagages | - | норма безкоштовного багажу | La franchise de bagages est de vingt kilos. | Безкоштовно можна двадцять кілограмів багажу. | ch
+l'étiquette à bagages | f | багажна бирка | Garde l'étiquette à bagages. | Збережи багажну бирку. | j
+la salle d'embarquement | - | зал очікування посадки | La salle d'embarquement est bondée. | Зал очікування переповнений. | final
+l'excédent de bagages | m | надлишковий багаж | Je paie un excédent de bagages. | Я плачу за надлишковий багаж. | c_s
+le portique de sécurité | - | рамка металошукача | Passez sous le portique de sécurité. | Пройдіть крізь рамку. | e_acute
+
+## people_idioms | Ідіоми про людей | B2 | 10
+le casanier | - | домосід | Mon mari est un vrai casanier. | Мій чоловік справжній домосід. | s_z
+le veinard | - | щасливчик | Quel veinard ! | Який щасливчик! | e_grave
+le malchanceux | - | невдаха | Le malchanceux a encore perdu. | Невдаха знову програв. | eu
+le rabat-joie | - | зануда, що псує настрій | Ne sois pas rabat-joie ! | Не псуй настрою! | oi
+monsieur je-sais-tout | - | всезнайко | Voilà monsieur je-sais-tout. | Ось і пан всезнайко. | e_caduc
+la tête brûlée | - | відчайдух | Ce pilote est une tête brûlée. | Цей пілот — відчайдух. | e_acute
+le flemmard | - | ледар | Lève-toi, flemmard ! | Вставай, ледарю! | r
+
+## home_emergency | Аварії вдома | B2 | 10
+la rupture de canalisation | - | прорив труби | C'est une rupture de canalisation. | Це прорив труби. | tion
+le serrurier | - | слюсар по замках | Le serrurier arrive dans une heure. | Слюсар по замках буде за годину. | er
+le robinet d'arrêt | - | головний вентиль води | Ferme le robinet d'arrêt ! | Закрий головний вентиль! | e_grave
+le tableau électrique | - | електрощиток | Le tableau électrique est au sous-sol. | Електрощиток у підвалі. | au
+la canalisation bouchée | - | засмічена труба | C'est une canalisation bouchée. | Це засмічена труба. | ch
+l'odeur de gaz | f | запах газу | Il y a une odeur de gaz. | Пахне газом. | oeu
+l'intervention urgente | f | терміновий виклик майстра | J'ai besoin d'une intervention urgente. | Мені терміново потрібен майстер. | in
+
+## cooking_skills | Кулінарні техніки | B2 | 10
+blanchir | - | бланшувати | Il faut blanchir les épinards. | Шпинат треба бланшувати. | ch
+cuire à la vapeur | - | готувати на парі | On peut cuire à la vapeur ce poisson. | Цю рибу можна готувати на парі. | ui
+saisir la viande | - | швидко обсмажити м'ясо | D'abord, saisir la viande. | Спершу швидко обсмажити м'ясо. | s_z
+braiser | - | тушкувати, запікати | On va braiser le bœuf. | Ми тушкуватимемо яловичину. | er
+pocher un œuf | - | варити яйце-пашот | Tu sais pocher un œuf ? | Ти вмієш варити яйце-пашот? | oeu
+caraméliser | - | карамелізувати | Laissez caraméliser les oignons. | Дайте цибулі карамелізуватися. | e_acute
+mariner | - | маринувати | Laissez mariner toute la nuit. | Залиште маринуватися на всю ніч. | r
+
+## legal_papers | Юридичні документи | B2 | 10
+la procuration | - | довіреність | J'ai signé une procuration. | Я підписав довіреність. | tion
+le testament | - | заповіт | Il a changé son testament. | Він змінив заповіт. | an
+la copie certifiée | - | засвідчена копія | Apportez une copie certifiée. | Принесіть засвідчену копію. | c_s
+le notaire | - | нотаріус | Le notaire lit le document. | Нотаріус читає документ. | e_muet
+l'acte de naissance | m | свідоцтво про народження | On demande l'acte de naissance. | Вимагають свідоцтво про народження. | ss
+sous serment | - | під присягою | Il a témoigné sous serment. | Він свідчив під присягою. | ou
+la référence du dossier | - | номер справи | Indiquez la référence du dossier. | Вкажіть номер справи. | u
+
+## it_network2 | Мережа вдома й на роботі | B2 | 10
+le VPN | - | VPN | Le VPN est obligatoire. | VPN обов'язковий. | -
+le commutateur | - | комутатор | Le commutateur a huit ports. | Комутатор має вісім портів. | final_pron
+le sous-réseau | - | підмережа | Ce sous-réseau est isolé. | Ця підмережа ізольована. | au
+la borne wifi | - | точка доступу | La borne wifi est au plafond. | Точка доступу на стелі. | r
+la redirection de port | - | переадресація порту | Configure la redirection de port. | Налаштуй переадресацію порту. | tion
+le serveur DNS | - | DNS-сервер | Le serveur DNS ne répond pas. | DNS-сервер не відповідає. | oeu
+le réseau invité | - | гостьова мережа | Connecte-toi au réseau invité. | Підключися до гостьової мережі. | in
+
+## it_opensource | Відкритий код | B2 | 10
+la copie du projet | - | форк | J'ai fait une copie du projet. | Я зробив форк проєкту. | j
+le mainteneur | - | супровідник проєкту | Le mainteneur a refusé ma demande. | Супровідник відхилив мій запит. | final_pron
+le ticket ouvert | - | відкрита задача | Il reste un ticket ouvert. | Лишається одна відкрита задача. | e_caduc
+le contributeur | - | учасник проєкту | Chaque contributeur est cité. | Кожного учасника згадано. | oeu
+le code ouvert | - | відкритий код | J'aime le code ouvert. | Я люблю відкритий код. | ou
+le projet communautaire | - | спільний проєкт | C'est un projet communautaire. | Це проєкт спільноти. | au
+le logiciel libre | - | вільне ПЗ | Le logiciel libre est gratuit. | Вільне ПЗ безкоштовне. | e_muet
+
+## ai_safety | Безпека ШІ | B2 | 10
+l'alignement | m | узгодження (цілей ШІ) | L'alignement est un vrai défi. | Узгодження — справжній виклик. | gn
+le garde-fou | - | запобіжник | Il faut un garde-fou solide. | Потрібен надійний запобіжник. | e_caduc
+le test d'attaque | - | ред-тімінг | Le test d'attaque a révélé une faille. | Ред-тімінг виявив слабке місце. | qu
+le refus de répondre | - | відмова відповідати | Le refus de répondre est justifié. | Відмова відповідати виправдана. | on
+le débridage | - | джейлбрейк | Le débridage est interdit. | Джейлбрейк заборонено. | j
+la règle de sécurité | - | правило безпеки | Cette règle de sécurité est claire. | Це правило безпеки зрозуміле. | e_grave
+l'usage abusif | m | зловживання, неналежне використання | On surveille l'usage abusif. | Ми стежимо за зловживаннями. | s_z
+
+## ai_media | Дипфейки | B2 | 10
+l'hypertrucage | m | дипфейк | Cette vidéo est un hypertrucage. | Це відео — дипфейк. | h
+la manipulation | - | маніпуляція | C'est de la manipulation. | Це маніпуляція. | tion
+l'authenticité | f | справжність | Vérifie l'authenticité de la photo. | Перевір справжність фото. | th
+la voix clonée | - | клонований голос | C'était une voix clonée. | Це був клонований голос. | oi
+truqué | +truquée | підроблений | Cette image est truquée. | Це зображення підроблене. | qu
+la vérification des faits | - | перевірка фактів | La vérification des faits prend du temps. | Перевірка фактів потребує часу. | final
+le marquage obligatoire | - | обов'язкове маркування | Le marquage obligatoire arrive bientôt. | Обов'язкове маркування скоро запровадять. | e_muet

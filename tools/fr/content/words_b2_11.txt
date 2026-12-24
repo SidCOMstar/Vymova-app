@@ -1,0 +1,145 @@
+# B2 частина 11. Формат як у words_0_a1_1.txt.
+
+## idioms10 | Ідіоми 10 | B2 | 11
+mettre les points sur les i | - | розставити крапки над «і» | Je vais mettre les points sur les i. | Я розставлю крапки над «і». | oin
+prendre ses jambes à son cou | - | накивати п'ятами | Il va prendre ses jambes à son cou. | Він накиває п'ятами. | on
+courir ventre à terre | - | бігти щодуху | Il courait ventre à terre. | Він біг щодуху. | final_pron
+rester le bec dans l'eau | - | лишитися ні з чим | Je suis resté le bec dans l'eau. | Я лишився ні з чим. | au
+payer les pots cassés | - | розхльобувати наслідки | Qui va payer les pots cassés ? | Хто розхльобуватиме наслідки? | ss
+passer de la pommade | - | підлещуватися | Il passe de la pommade au chef. | Він підлещується до начальника. | er
+rectifier le tir | - | виправитися на ходу | On peut encore rectifier le tir. | Ще можна все виправити. | e_caduc
+
+## deduction | Здогадки про минуле | B2 | 11
+il a dû | - | він, мабуть | Il a dû oublier. | Він, мабуть, забув. | -
+ça ne peut pas être | - | цього не може бути | Ça ne peut pas être lui. | Це не може бути він. | c_ced
+il se peut que | - | можливо, що | Il se peut que je sois en retard. | Можливо, я запізнюся. | eu
+vraisemblablement | - | найімовірніше | Il est vraisemblablement parti. | Він, найімовірніше, пішов. | an
+manifestement | - | очевидно, явно | Manifestement, il n'a rien compris. | Він явно нічого не зрозумів. | final
+de toute évidence | - | цілком очевидно | De toute évidence, elle ment. | Цілком очевидно, що вона бреше. | c_s
+à en juger par | - | судячи з | À en juger par son visage, il est content. | Судячи з обличчя, він задоволений. | u
+
+## tenancy | Оренда житла | B2 | 11
+la sous-location | - | суборенда | La sous-location est interdite. | Суборенду заборонено. | tion
+l'augmentation de loyer | f | підвищення орендної плати | Je refuse l'augmentation de loyer. | Я не згоден на підвищення орендної плати. | au
+donner congé | - | попередити про виїзд | Je vais donner congé en mai. | У травні я попереджу про виїзд. | er
+la remise des clés | - | передача ключів | La remise des clés est vendredi. | Передача ключів у п'ятницю. | s_z
+rafraîchir les murs | - | освіжити стіни | Il faut rafraîchir les murs. | Треба освіжити стіни. | ch
+l'état des lieux | m | акт огляду житла | On fait l'état des lieux ensemble. | Ми разом складаємо акт огляду житла. | eu
+le bail | - | договір оренди (житла) | Le bail dure trois ans. | Договір оренди діє три роки. | ill
+
+## damp | Вологість у квартирі | B2 | 11
+aérer | - | провітрювати | Il faut aérer tous les jours. | Треба провітрювати щодня. | e_acute
+le courant d'air | - | протяг | Ferme, il y a un courant d'air. | Зачини, тут протяг. | e_grave
+le déshumidificateur | - | осушувач повітря | Le déshumidificateur fait du bruit. | Осушувач повітря шумить. | oeu
+le pont thermique | - | місток холоду | Ce coin est un pont thermique. | Цей кут — місток холоду. | th
+la tache d'humidité | - | волога пляма | Il y a une tache d'humidité au mur. | На стіні волога пляма. | ch
+la condensation | - | конденсат | Il y a de la condensation sur la vitre. | На шибці конденсат. | tion
+moisi | +moisie | запліснявілий | Le mur est moisi. | Стіна запліснявіла. | oi
+
+## complaints2 | Офіційна скарга | B2 | 11
+la mise en demeure | - | офіційна вимога | J'envoie une mise en demeure. | Я надсилаю офіційну вимогу. | oeu
+fixer un délai | - | встановити строк | On peut fixer un délai de dix jours. | Можна встановити строк десять днів. | in
+prendre un avocat | - | найняти адвоката | Je vais prendre un avocat. | Я найму адвоката. | an
+la médiation | - | медіація, посередництво | La médiation est gratuite. | Медіація безкоштовна. | on
+contester | - | оскаржувати | Je veux contester cette facture. | Я хочу оскаржити цей рахунок. | er
+la lettre de réclamation | - | лист-скарга | Voici ma lettre de réclamation. | Ось мій лист-скарга. | tion
+le dédommagement | - | відшкодування | J'exige un dédommagement. | Я вимагаю відшкодування. | j
+
+## wellness | Відпочинок для тіла й душі | B2 | 11
+la cure thermale | - | лікування на водах | Elle fait une cure thermale. | Вона лікується на водах. | th
+le sauna | - | сауна | Le sauna est très chaud. | У сауні дуже гаряче. | au
+le massage | - | масаж | Ce massage m'a détendu. | Цей масаж мене розслабив. | ss
+le hammam | - | хамам, парова лазня | On va au hammam ce soir. | Сьогодні ввечері йдемо в хамам. | h_asp
+les eaux thermales | f | термальні води | Les eaux thermales sont chaudes. | Термальні води гарячі. | r
+le jacuzzi | - | джакузі | Le jacuzzi est sur la terrasse. | Джакузі на терасі. | u
+se ressourcer | - | відновлювати сили | Je pars me ressourcer à la mer. | Я їду відновлювати сили на море. | c_s
+
+## productivity | Продуктивність | B2 | 11
+la procrastination | - | прокрастинація | La procrastination me coûte cher. | Прокрастинація дорого мені обходиться. | on
+la gestion du temps | - | керування часом | La gestion du temps s'apprend. | Керування часом можна навчитися. | final
+concentré | +concentrée | зосереджений | Je reste concentré une heure. | Я зосереджений цілу годину. | an
+la tâche urgente | - | термінове завдання | J'ai une tâche urgente. | У мене термінове завдання. | ch
+le minuteur de cuisine | - | кухонний таймер | Il travaille avec un minuteur de cuisine. | Він працює з кухонним таймером. | ui
+faire plusieurs choses à la fois | - | робити кілька справ одразу | Tu fais plusieurs choses à la fois. | Ти робиш кілька справ одразу. | oi
+être efficace au travail | - | бути продуктивним на роботі | Je veux être efficace au travail. | Я хочу бути продуктивним на роботі. | ill
+
+## green_travel | Екологічні подорожі | B2 | 11
+le voyage en train | - | подорож потягом | Le voyage en train est agréable. | Подорожувати потягом приємно. | in
+le train de nuit | - | нічний потяг | On prend le train de nuit. | Ми їдемо нічним потягом. | ui
+l'empreinte carbone | f | вуглецевий слід | Mon empreinte carbone est trop grande. | Мій вуглецевий слід завеликий. | e_grave
+l'écotourisme | m | екотуризм | L'écotourisme se développe. | Екотуризм розвивається. | ou
+la mobilité douce | - | екологічне пересування | La ville encourage la mobilité douce. | Місто заохочує екологічне пересування. | e_muet
+compenser | - | компенсувати | On peut compenser son vol. | Свій переліт можна компенсувати. | er
+les vacances à vélo | f | велосипедна відпустка | Nos vacances à vélo étaient super. | Наша велосипедна відпустка була супер. | c_s
+
+## conservation | Охорона природи | B2 | 11
+la protection des espèces | - | захист видів | La protection des espèces est urgente. | Захист видів не терпить зволікань. | e_grave
+la réserve naturelle | - | заповідник | On visite une réserve naturelle. | Ми відвідуємо заповідник. | s_z
+menacé | +menacée | під загрозою | Cet oiseau est menacé. | Цей птах під загрозою. | e_acute
+la réintroduction | - | повернення виду в природу | La réintroduction du loup divise les gens. | Повернення вовка розділяє людей. | in
+la biodiversité | - | біорізноманіття | La biodiversité disparaît. | Біорізноманіття зникає. | r
+le braconnage | - | браконьєрство | Le braconnage tue les éléphants. | Браконьєрство вбиває слонів. | j
+en voie de disparition | - | на межі зникнення | Le tigre est en voie de disparition. | Тигр на межі зникнення. | oi
+
+## languages | Вивчення мов | B2 | 11
+la langue maternelle | - | рідна мова | Ma langue maternelle est l'ukrainien. | Моя рідна мова — українська. | e_muet
+la langue étrangère | - | іноземна мова | C'est ma première langue étrangère. | Це моя перша іноземна мова. | j
+bilingue | - | двомовний | Ses enfants sont bilingues. | Його діти двомовні. | in
+le plurilinguisme | - | багатомовність | Le plurilinguisme est une richesse. | Багатомовність — це багатство. | ui
+la langue officielle | - | офіційна мова | Quelle est la langue officielle ? | Яка офіційна мова? | an
+la maîtrise de la langue | - | володіння мовою | Sa maîtrise de la langue est parfaite. | Вона володіє мовою ідеально. | s_z
+l'échange linguistique | m | мовний обмін | Je cherche un échange linguistique. | Я шукаю мовний обмін. | qu
+
+## accents | Акценти й діалекти | B2 | 11
+l'accent tonique | m | наголос | L'accent tonique est à la fin. | Наголос — у кінці. | qu
+l'intonation | f | інтонація | Ton intonation monte trop. | Твоя інтонація надто підіймається. | tion
+le ton de la voix | - | тон голосу | J'aime le ton de sa voix. | Мені подобається тон його голосу. | oi
+bafouiller | - | затинатися, белькотіти | Quand il est stressé, il bafouille. | Коли він нервує, він затинається. | ill
+articuler | - | говорити чітко | Il faut articuler davantage. | Треба говорити чіткіше. | u
+le français standard | - | літературна французька | On apprend le français standard. | Ми вчимо літературну французьку. | c_ced
+le patois | - | говірка | Mon grand-père parle patois. | Мій дідусь розмовляє говіркою. | final
+
+## insurance_claims | Страхові випадки | B2 | 11
+l'expert | m | експерт | L'expert évalue les dégâts. | Експерт оцінює збитки. | r
+le sinistre | - | страховий випадок | Quand a eu lieu le sinistre ? | Коли стався страховий випадок? | e_caduc
+la police d'assurance | - | страховий поліс | Relisez votre police d'assurance. | Перечитайте свій страховий поліс. | ss
+l'assurance habitation | f | страхування житла | L'assurance habitation est obligatoire. | Страхування житла обов'язкове. | h
+le montant des dégâts | - | розмір збитку | Quel est le montant des dégâts ? | Який розмір збитку? | on
+la valeur à neuf | - | вартість нової речі | On rembourse la valeur à neuf. | Відшкодовують вартість нової речі. | final_pron
+la prime | - | страховий внесок; премія | La prime augmente chaque année. | Страховий внесок зростає щороку. | e_muet
+
+## it_memory | Пам'ять програми | B2 | 11
+la fuite de mémoire | - | витік пам'яті | J'ai trouvé la fuite de mémoire. | Я знайшов витік пам'яті. | ui
+la pile | - | стек | La pile est pleine. | Стек переповнений. | e_muet
+le tas | - | купа | L'objet est dans le tas. | Об'єкт у купі. | final
+libérer la mémoire | - | звільнити пам'ять | Il faut libérer la mémoire. | Треба звільнити пам'ять. | oi
+le pointeur | - | вказівник | Ce pointeur est nul. | Цей вказівник нульовий. | oin
+le ramasse-miettes | - | збирач сміття | Le ramasse-miettes ralentit tout. | Збирач сміття все сповільнює. | ss
+le dépassement de tampon | - | переповнення буфера | C'est un dépassement de tampon. | Це переповнення буфера. | e_acute
+
+## it_ui | Елементи інтерфейсу | B2 | 11
+l'élément de contrôle | m | елемент керування | Cet élément de contrôle est petit. | Цей елемент керування маленький. | e_caduc
+le bouton de validation | - | кнопка підтвердження | Clique sur le bouton de validation. | Натисни кнопку підтвердження. | ou
+l'animation | f | анімація | L'animation est trop lente. | Анімація надто повільна. | tion
+le bouton coulissant | - | повзунок | Déplace le bouton coulissant. | Пересунь повзунок. | ss
+la barre de navigation | - | панель навігації | La barre de navigation est en bas. | Панель навігації внизу. | on
+la fenêtre surgissante | - | спливне вікно | Ferme la fenêtre surgissante. | Закрий спливне вікно. | u
+la barre de progression | - | індикатор завантаження | La barre de progression est bloquée. | Індикатор завантаження завис. | r
+
+## ai_params | Налаштування моделі | B2 | 11
+le seuil | - | поріг | Baisse un peu le seuil. | Трохи зменш поріг. | ill
+le nombre maximal de jetons | - | максимальна кількість токенів | Fixe le nombre maximal de jetons. | Задай максимальну кількість токенів. | j
+la graine aléatoire | - | початкове число генератора | Garde la même graine aléatoire. | Залиш те саме початкове число. | oi
+l'instruction système | f | системний промпт | L'instruction système est courte. | Системний промпт короткий. | in
+la séquence d'arrêt | - | стоп-послідовність | Ajoute une séquence d'arrêt. | Додай стоп-послідовність. | qu
+déterministe | - | детермінований | Le résultat est déterministe. | Результат детермінований. | e_acute
+le hasard | - | випадковість | Le hasard joue un rôle. | Випадковість відіграє роль. | h_asp
+
+## docs_design | Проєктні документи | B2 | 11
+le document de conception | - | проєктний документ | Le document de conception est prêt. | Проєктний документ готовий. | c_s
+l'aide à la décision | f | допомога в ухваленні рішення | Ce tableau est une aide à la décision. | Ця таблиця допомагає ухвалити рішення. | s_z
+l'alternative | f | альтернатива | Il n'y a pas d'alternative. | Альтернативи немає. | e_muet
+peser le pour et le contre | - | зважити за і проти | Il faut peser le pour et le contre. | Треба зважити за і проти. | final_pron
+la question ouverte | - | відкрите питання | Il reste une question ouverte. | Лишається одне відкрите питання. | ou
+la situation de départ | - | вихідна ситуація | Décris la situation de départ. | Опиши вихідну ситуацію. | e_caduc
+la piste de solution | - | можливе рішення | Voici une piste de solution. | Ось можливе рішення. | u

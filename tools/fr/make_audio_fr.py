@@ -66,6 +66,12 @@ SAY_AS = {
     'marient': 'marie', 'match hier': 'matche ière', 'couper-coller': 'coupé collé',
     'envisager': 'envisagé', 'puces': 'pusses',
     'thé': 'té', 'froid': 'froi', 'pieds': 'piés', 'quai': 'quet', 'bus': 'busse',
+    'start-up': 'starteupe', 'smartphone': 'smartfone', 'coach': 'cotche', 'shopping': 'chopingue',
+    'cluster': 'clusteur', 'prompt': 'prompte', 'VPN': 'vé pé enne', 'API': 'a pé i', 'DNS': 'dé enne esse',
+    'SQL': 'esse cu elle', 'CDI': 'cé dé i', 'CDD': 'cé dé dé', "l'IRM": "l'i erre emme", 'VR': 'vé erre',
+    "l'ADN": "l'a dé enne", 'bitcoin': 'bitcoïne', 'rafting': 'raftingue', 'push': 'pouche', 'casher': 'cachère',
+    'sprint': 'sprinte', 'job': 'djobe', 'stand': 'stande', 'express': 'expresse', 'flash': 'flache',
+    'mail': 'mèl', 'jeun': 'jin',
 }
 
 _STR = r"'((?:[^'\\]|\\.)*)'"

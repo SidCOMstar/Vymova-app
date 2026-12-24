@@ -1,0 +1,145 @@
+# B2 частина 4. Формат як у words_0_a1_1.txt.
+
+## idioms4 | Ідіоми 4 | B2 | 4
+tâter le terrain | - | обережно випитувати | Je vais tâter le terrain. | Я обережно розвідаю обстановку. | in
+jeter de l'huile sur le feu | - | підливати олії у вогонь | Ne jette pas d'huile sur le feu. | Не підливай олії у вогонь. | ui
+sentir le piège | - | відчути підступ | J'ai senti le piège tout de suite. | Я одразу відчув підступ. | e_grave
+faire profil bas | - | не привертати до себе уваги | Il vaut mieux faire profil bas. | Краще не привертати до себе уваги. | r
+filer à l'anglaise | - | піти не прощаючись | Il a filé à l'anglaise. | Він пішов не прощаючись. | s_z
+être à bout de nerfs | - | бути на межі зриву | Elle semble être à bout de nerfs. | Здається, вона на межі зриву. | ou
+à toute vitesse | - | щодуху, на повній швидкості | Il est parti à toute vitesse. | Він помчав щодуху. | ss
+
+## phrasal5 | Займенникові дієслова | B2 | 4
+s'emparer de | - | заволодіти | La peur s'empare de lui. | Його охоплює страх. | an
+se procurer | - | роздобути | Où peut-on se procurer ce livre ? | Де можна роздобути цю книгу? | u
+se rendre compte | - | усвідомити | Il faut se rendre compte du danger. | Треба усвідомити небезпеку. | on
+s'en sortir | - | виплутатися, дати собі раду | On va s'en sortir ensemble. | Разом ми дамо собі раду. | final_pron
+se retenir | - | стримуватися | J'ai du mal à me retenir. | Мені важко стриматися. | e_caduc
+se dérober | - | ухилятися | Il cherche à se dérober. | Він намагається ухилитися. | e_acute
+s'atténuer | - | слабшати | La douleur s'atténue lentement. | Біль поволі слабшає. | er
+
+## wishes | Жаль і мрії | B2 | 4
+j'aimerais tant | - | мені б так хотілося | J'aimerais tant te revoir. | Мені б так хотілося знову тебе побачити. | j
+l'envie de voyager | f | жага подорожей | J'ai une grande envie de voyager. | Я маю велику жагу подорожей. | an
+ce serait génial | - | було б чудово | Ce serait génial de partir. | Було б чудово поїхати. | final_pron
+si j'étais toi | - | на твоєму місці я б | Si j'étais toi, j'accepterais. | На твоєму місці я б погодився. | oi
+le vœu | - | бажання, побажання | Fais un vœu ! | Загадай бажання! | eu
+le rêve de toute une vie | - | мрія всього життя | C'est le rêve de toute une vie. | Це мрія всього життя. | e_grave
+passer à côté de | - | проґавити | Je suis passé à côté de ma chance. | Я проґавив свій шанс. | ss
+
+## persuasion | Переконання | B2 | 4
+persuader | - | умовляти, переконувати | Elle m'a persuadé de rester. | Вона вмовила мене залишитися. | er
+faire changer d'avis | - | переконати змінити думку | On ne peut pas le faire changer d'avis. | Його не переконаєш змінити думку. | ch
+convaincant | +convaincante | переконливий | Ton discours est convaincant. | Твоя промова переконлива. | in
+inciter | - | заохочувати, спонукати | La pub nous incite à acheter. | Реклама спонукає нас купувати. | c_s
+admettre | - | визнавати | Il faut admettre ses erreurs. | Треба визнавати свої помилки. | e_muet
+insister | - | наполягати | N'insiste pas, c'est non. | Не наполягай, ні — значить ні. | in
+le motif caché | - | прихований мотив | Il a un motif caché. | Він має прихований мотив. | e_acute
+
+## media2 | Медіа і соцмережі | B2 | 4
+la portée | - | охоплення | La portée du message est énorme. | Охоплення допису величезне. | r
+partager une publication | - | поділитися дописом | Tu peux partager une publication. | Ти можеш поділитися дописом. | tion
+le cyberharcèlement | - | цькування в мережі | Le cyberharcèlement est puni par la loi. | Цькування в мережі карається законом. | final
+la bulle de filtres | - | інформаційна бульбашка | On vit dans une bulle de filtres. | Ми живемо в інформаційній бульбашці. | u
+la désinformation | - | дезінформація | La désinformation circule vite. | Дезінформація швидко шириться. | s_z
+l'abonné fantôme | m | неактивний підписник | Il a mille abonnés fantômes. | Він має тисячу неактивних підписників. | e_muet
+devenir viral | +devenir virale | ставати вірусним | Cette vidéo va devenir virale. | Це відео стане вірусним. | final_pron
+
+## psychology | Психологія | B2 | 4
+l'inconscient | m | підсвідомість | Le rêve vient de l'inconscient. | Сон приходить із підсвідомості. | on
+refouler | - | витісняти, придушувати | Il refoule sa colère. | Він придушує свій гнів. | ou
+l'estime de soi | f | самооцінка | Elle manque d'estime de soi. | Їй бракує самоповаги. | oi
+le traumatisme | - | травма (психічна) | Il parle de son traumatisme. | Він говорить про свою травму. | au
+le schéma mental | - | модель мислення | C'est un vieux schéma mental. | Це стара модель мислення. | ch
+la perception | - | сприйняття | La perception change avec l'âge. | Сприйняття змінюється з віком. | c_s
+obsédant | +obsédante | нав'язливий | Cette idée est obsédante. | Ця думка нав'язлива. | final
+
+## innovation | Інновації | B2 | 4
+la révolution technologique | - | технологічна революція | C'est une révolution technologique. | Це технологічна революція. | qu
+innovant | +innovante | новаторський | Leur projet est innovant. | Їхній проєкт новаторський. | an
+le prototype | - | прототип | Le prototype fonctionne déjà. | Прототип уже працює. | e_caduc
+déposer un brevet | - | подати заявку на патент | Il veut déposer un brevet. | Він хоче подати заявку на патент. | s_z
+le pionnier | - | першопроходець | C'est un pionnier de l'aviation. | Це першопроходець авіації. | er
+réalisable | - | здійсненний | Ton plan est réalisable. | Твій план здійсненний. | e_acute
+le bricoleur de génie | - | геніальний саморобник | Mon oncle est un bricoleur de génie. | Мій дядько — геніальний саморобник. | oeu
+
+## urban | Місто майбутнього | B2 | 4
+l'urbanisme | m | містобудування | Elle étudie l'urbanisme. | Вона вивчає містобудування. | u
+la densification | - | ущільнення забудови | La densification inquiète les habitants. | Ущільнення забудови непокоїть мешканців. | tion
+l'espace vert | m | зелена зона | La ville crée un espace vert. | Місто створює зелену зону. | c_s
+la zone piétonne | - | пішохідна зона | On habite près d'une zone piétonne. | Ми живемо біля пішохідної зони. | e_muet
+les transports en commun | m | громадський транспорт | Je prends les transports en commun. | Я їжджу громадським транспортом. | in
+l'encadrement des loyers | m | обмеження орендної плати | L'encadrement des loyers existe à Paris. | У Парижі діє обмеження орендної плати. | r
+la ville intelligente | - | розумне місто | La ville intelligente économise l'eau. | Розумне місто заощаджує воду. | j
+
+## marketing | Маркетинг | B2 | 4
+le public cible | - | цільова аудиторія | Quel est votre public cible ? | Яка ваша цільова аудиторія? | final_pron
+la notoriété | - | впізнаваність, відомість | La notoriété de la marque augmente. | Впізнаваність бренду зростає. | e_acute
+la campagne publicitaire | - | рекламна кампанія | La campagne publicitaire commence lundi. | Рекламна кампанія починається в понеділок. | gn
+l'atout | m | перевага, козир | Le prix est notre atout. | Ціна — наш козир. | ou
+fidéliser | - | утримувати клієнтів | Il faut fidéliser nos clients. | Треба утримувати наших клієнтів. | s_z
+la publicité ciblée | - | таргетована реклама | La publicité ciblée m'énerve. | Таргетована реклама мене дратує. | c_s
+le slogan | - | слоган | Le slogan est facile à retenir. | Слоган легко запам'ятати. | an
+
+## interview2 | Співбесіда 2 | B2 | 4
+les points à améliorer | m | що варто поліпшити | Quels sont vos points à améliorer ? | Що вам варто в собі поліпшити? | oin
+les prétentions salariales | f | бажана зарплата | Quelles sont vos prétentions salariales ? | На яку зарплату ви розраховуєте? | on
+le salaire brut | - | зарплата до вирахування податків | Le salaire brut est de trois mille euros. | Зарплата до податків — три тисячі євро. | e_grave
+la période d'essai | - | випробувальний термін | La période d'essai dure trois mois. | Випробувальний термін триває три місяці. | ss
+le préavis | - | строк попередження про звільнення | J'ai un mois de préavis. | Я маю попередити за місяць. | final
+le jour d'essai | - | пробний день | Il a réussi son jour d'essai. | Він добре впорався в пробний день. | j
+le parcours professionnel | - | кар'єрний шлях | Parlez-moi de votre parcours professionnel. | Розкажіть про ваш кар'єрний шлях. | final_pron
+
+## disputes | Суперечки і згода | B2 | 4
+faire un compromis | - | піти на компроміс | Il faut faire un compromis. | Треба піти на компроміс. | e_grave
+le sujet de discorde | - | предмет суперечки | L'argent est un sujet de discorde. | Гроші — предмет суперечки. | e_caduc
+régler un conflit | - | залагодити конфлікт | On peut régler un conflit calmement. | Конфлікт можна залагодити спокійно. | in
+le désaccord | - | незгода, розбіжність | Notre désaccord est profond. | Наша розбіжність глибока. | r
+rancunier | +rancunière | злопам'ятний | Je ne suis pas rancunier. | Я не злопам'ятний. | u
+le médiateur | - | посередник | Un médiateur va nous aider. | Нам допоможе посередник. | oeu
+le terrain d'entente | - | спільна мова, порозуміння | Cherchons un terrain d'entente. | Пошукаймо порозуміння. | e_muet
+
+## linkers4 | Зв'язки в тексті 4 | B2 | 4
+d'autant plus que | - | тим паче що | Je reste, d'autant plus qu'il pleut. | Я залишаюся, тим паче що дощить. | au
+or | id=or_conj | а проте, аж ось | Je l'attendais, or il n'est pas venu. | Я чекав на нього, а проте він не прийшов. | final_pron
+sans parler de | - | не кажучи вже про | Le loyer est cher, sans parler de l'eau. | Житло дороге, не кажучи вже про воду. | er
+en dépit de | - | незважаючи на | Il est sorti en dépit du froid. | Він вийшов, незважаючи на холод. | e_caduc
+tandis que | - | тоді як | Je lis, tandis qu'elle dort. | Я читаю, тоді як вона спить. | qu
+à condition que | - | за умови, що | Viens, à condition que tu sois calme. | Приходь, за умови що будеш спокійним. | tion
+de ce fait | - | через це, тому | Il est tombé, de ce fait il boite. | Він упав і через це накульгує. | e_grave
+
+## it_testing | Тестування | B2 | 4
+la couverture de test | - | покриття тестами | La couverture de test est faible. | Покриття тестами низьке. | ou
+le test de régression | - | регресійний тест | Lance le test de régression. | Запусти регресійний тест. | ss
+le cas de test | - | тестовий випадок | Ajoute un cas de test. | Додай тестовий випадок. | e_caduc
+casser un test | - | зламати тест | Ce changement va casser un test. | Ця зміна зламає тест. | in
+le bouchon de test | - | заглушка | On utilise un bouchon de test. | Ми використовуємо заглушку. | ch
+le test de charge | - | навантажувальний тест | Le test de charge dure une heure. | Навантажувальний тест триває годину. | j
+reproductible | - | відтворюваний | Le bug est reproductible. | Баг відтворюваний. | u
+
+## it_db | Бази даних | B2 | 4
+la requête SQL | - | SQL-запит | Cette requête SQL est lente. | Цей SQL-запит повільний. | qu
+la table de données | - | таблиця даних | La table de données contient mille lignes. | Таблиця даних містить тисячу рядків. | final
+la clé primaire | - | первинний ключ | Chaque table a une clé primaire. | Кожна таблиця має первинний ключ. | e_grave
+la clé étrangère | - | зовнішній ключ | Il manque une clé étrangère. | Бракує зовнішнього ключа. | j
+annuler la transaction | - | відкотити транзакцію | Il faut annuler la transaction. | Треба відкотити транзакцію. | on
+l'index de la table | m | індекс таблиці | L'index de la table accélère la recherche. | Індекс таблиці пришвидшує пошук. | e_muet
+la migration de schéma | - | міграція схеми | La migration de schéma est terminée. | Міграцію схеми завершено. | ch
+
+## ai_vision | ШІ: зображення і голос | B2 | 4
+la reconnaissance d'images | - | розпізнавання зображень | La reconnaissance d'images progresse. | Розпізнавання зображень розвивається. | ss
+la reconnaissance faciale | - | розпізнавання облич | La reconnaissance faciale est contestée. | Розпізнавання облич викликає суперечки. | an
+la vision par ordinateur | - | комп'ютерний зір | La vision par ordinateur m'intéresse. | Мене цікавить комп'ютерний зір. | oeu
+la synthèse vocale | - | синтез мовлення | La synthèse vocale sonne bien. | Синтез мовлення звучить добре. | th
+la légende de l'image | - | підпис до зображення | L'IA écrit la légende de l'image. | ШІ пише підпис до зображення. | e_acute
+le pixel | - | піксель | Un pixel est tout petit. | Піксель зовсім маленький. | final_pron
+la détection d'objets | - | виявлення об'єктів | La détection d'objets est précise. | Виявлення об'єктів точне. | tion
+
+## docs_paper | Наукові статті | B2 | 4
+le résumé de l'article | - | анотація статті | Lis d'abord le résumé de l'article. | Спершу прочитай анотацію статті. | final_pron
+la revue scientifique | - | науковий журнал | C'est une revue scientifique connue. | Це відомий науковий журнал. | qu
+l'évaluation par les pairs | f | рецензування | L'évaluation par les pairs prend du temps. | Рецензування потребує часу. | on
+la bibliographie | - | список літератури | La bibliographie est à la fin. | Список літератури в кінці. | ph
+l'échantillon | m | вибірка, зразок | L'échantillon est trop petit. | Вибірка замала. | ill
+statistiquement significatif | +statistiquement significative | статистично значущий | Le résultat est statistiquement significatif. | Результат статистично значущий. | gn
+la méthodologie | - | методологія | La méthodologie est bien décrite. | Методологію добре описано. | th
