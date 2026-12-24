@@ -1,0 +1,145 @@
+# B2 частина 12. Формат як у words_0_a1_1.txt.
+
+## idioms11 | Ідіоми 11 | B2 | 12
+stare_vicino_a | stare vicino a | - | підтримати когось | Grazie di stare vicino a mio fratello. | Дякую, що підтримуєш мого брата. | ci
+a_casaccio | a casaccio | - | навмання | Ho risposto a casaccio. | Я відповів навмання. | cia
+andare_su_tutte_le_furie | andare su tutte le furie | - | вийти з себе | Mi fai andare su tutte le furie! | Ти доводиш мене до сказу! | doppie
+farsi_in_quattro | farsi in quattro | - | щосили старатися | Sa farsi in quattro per gli amici. | Він готовий розбитися заради друзів. | qu
+senza_peli_sulla_lingua | senza peli sulla lingua | - | відверто, не добираючи слів | Parla senza peli sulla lingua. | Він каже все прямо. | gu
+prendere_due_piccioni_con_una_fava | prendere due piccioni con una fava | - | убити двох зайців | Così possiamo prendere due piccioni con una fava. | Так ми вб'ємо двох зайців. | cia
+pugno_in_un_occhio | un pugno in un occhio | - | щось несмачне, що ріже око | Quel quadro è un pugno in un occhio. | Та картина просто ріже око. | gn
+
+## work_idioms | Ділові ідіоми | B2 | 12
+tenere_d_occhio | tenere d'occhio | - | не випускати з уваги | Devi tenere d'occhio le spese. | Треба стежити за витратами. | ch
+remare_nella_stessa_direzione | remare nella stessa direzione | - | діяти спільно | Dobbiamo remare nella stessa direzione. | Нам треба діяти спільно. | z
+rimboccarsi_le_maniche | rimboccarsi le maniche | - | засукати рукава | È ora di rimboccarsi le maniche. | Час засукати рукава. | ch
+dare_carta_bianca | dare carta bianca | - | дати повну свободу дій | Ti voglio dare carta bianca. | Я хочу дати тобі повну свободу дій. | -
+affare_fatto | affare fatto | - | домовилися, справу зроблено | Venti euro? Affare fatto! | Двадцять євро? Домовилися! | doppie
+sfuggire_di_mano | sfuggire di mano | - | вийти з-під контролю | La festa può sfuggire di mano. | Вечірка може вийти з-під контролю. | doppie
+farsi_fregare | farsi fregare | - | дати себе обдурити | È facile farsi fregare. | Легко дати себе обдурити. | r
+
+## purpose | Мета і запобігання | B2 | 12
+affinche | affinché | - | щоб | Lo ripeto affinché tutti capiscano. | Повторюю, щоб усі зрозуміли. | accento
+cosicche | cosicché | - | так що | Pioveva, cosicché siamo rimasti a casa. | Ішов дощ, тож ми лишилися вдома. | accento
+impedire | impedire | - | завадити, не дати | Nessuno me lo può impedire. | Ніхто не може мені завадити. | -
+prevenire | prevenire | - | запобігати | Prevenire è meglio che curare. | Краще запобігти, ніж лікувати. | r
+per_evitare_che | per evitare che | - | щоб не | Chiudi, per evitare che scappi il gatto. | Зачини, щоб кіт не втік. | ch
+allo_scopo_di | allo scopo di | - | з метою | È nato allo scopo di aiutare. | Це створено з метою допомагати. | doppie
+per_sicurezza | per sicurezza | - | про всяк випадок | Per sicurezza prendo due ombrelli. | Про всяк випадок беру дві парасольки. | z
+
+## civil_liberties | Громадянські свободи | B2 | 12
+liberta_di_parola | la libertà di parola | - | свобода слова | La libertà di parola è un diritto. | Свобода слова — це право. | accento
+liberta_di_riunione | la libertà di riunione | - | свобода зібрань | Difendiamo la libertà di riunione. | Ми захищаємо свободу зібрань. | accento
+liberta_religiosa | la libertà religiosa | - | свобода віросповідання | C'è libertà religiosa. | Є свобода віросповідання. | accento
+diritto_di_voto | il diritto di voto | - | виборче право | Il diritto di voto è prezioso. | Право голосу цінне. | doppie
+dignita_umana | la dignità umana | - | людська гідність | La dignità umana è inviolabile. | Людська гідність недоторканна. | accento
+costituzione | la costituzione | le costituzioni | конституція | La costituzione è del dopoguerra. | Конституція повоєнна. | z
+censura | la censura | le censure | цензура | La censura ha tagliato il finale. | Цензура вирізала фінал. | ci
+
+## wedding_plan | Підготовка до весілля | B2 | 12
+sposarsi_in_comune | sposarsi in comune | - | розписатися в ратуші | Vogliono sposarsi in comune. | Вони хочуть розписатися в ратуші. | s_z
+damigella | la damigella | le damigelle | дружка, подружка нареченої | La damigella piange più della sposa. | Дружка плаче більше за наречену. | doppie
+lista_degli_invitati | la lista degli invitati | le liste degli invitati | список гостей | La lista degli invitati è infinita. | Список гостей нескінченний. | gli
+abito_da_sposa | l'abito da sposa | gli abiti da sposa | весільна сукня | L'abito da sposa è bianco. | Весільна сукня біла. | s_z
+fede_nuziale | la fede nuziale | le fedi nuziali | обручка | La fede nuziale è nel dolce! | Обручка в десерті! | z
+torta_nuziale | la torta nuziale | le torte nuziali | весільний торт | La torta nuziale ha cinque piani. | Весільний торт має п'ять ярусів. | z
+ricevimento | il ricevimento | i ricevimenti | весільний прийом | Il ricevimento finisce all'alba. | Прийом закінчується на світанку. | ci
+
+## city_transport | Міський транспорт | B2 | 12
+autobus_sostitutivo | l'autobus sostitutivo | gli autobus sostitutivi | автобус замість потяга | Prendete l'autobus sostitutivo. | Сідайте на автобус замість потяга. | art_l
+monopattino_elettrico | il monopattino elettrico | i monopattini elettrici | електросамокат | Il monopattino elettrico è sul marciapiede. | Електросамокат на тротуарі. | doppie
+capolinea | il capolinea | i capolinea | кінцева зупинка | Mi sono svegliato al capolinea. | Я прокинувся на кінцевій. | stress3
+zona_tariffaria | la zona tariffaria | le zone tariffarie | тарифна зона | È un'altra zona tariffaria. | Це інша тарифна зона. | z_dz
+viaggiare_senza_biglietto | viaggiare senza biglietto | - | їхати без квитка | È vietato viaggiare senza biglietto. | Їхати без квитка заборонено. | gli
+timbrare_il_biglietto | timbrare il biglietto | - | прокомпостувати квиток | Ricordati di timbrare il biglietto! | Не забудь прокомпостувати квиток! | gli
+corsa_notturna | la corsa notturna | le corse notturne | нічний рейс | L'ultima corsa notturna è alle due. | Останній нічний рейс о другій. | doppie
+
+## pregnancy | Вагітність і пологи | B2 | 12
+ostetrica | l'ostetrica | le ostetriche | акушерка | L'ostetrica è bravissima. | Акушерка чудова. | stress3
+parto | il parto | i parti | пологи | Il parto è andato bene. | Пологи пройшли добре. | r
+gravidanza | la gravidanza | le gravidanze | вагітність | La gravidanza dura nove mesi. | Вагітність триває дев'ять місяців. | z
+parto_cesareo | il parto cesareo | i parti cesarei | кесарів розтин | È stato un parto cesareo. | Це був кесарів розтин. | ci
+data_prevista | la data prevista | le date previste | очікувана дата | La data prevista è il due maggio. | Очікувана дата — друге травня. | -
+congedo_parentale | il congedo parentale | i congedi parentali | відпустка по догляду за дитиною | Il papà è in congedo parentale. | Тато у відпустці по догляду за дитиною. | gi
+ecografia | l'ecografia | le ecografie | УЗД | Nell'ecografia si vede il naso del nonno. | На УЗД видно дідусів ніс. | accento_i
+
+## baby_care | Догляд за немовлям | B2 | 12
+pannolino | il pannolino | i pannolini | підгузок | Tocca a te cambiare il pannolino. | Твоя черга міняти підгузок. | doppie
+biberon | il biberon | i biberon | пляшечка | Scalda il biberon. | Підігрій пляшечку. | -
+ciuccio | il ciuccio | i ciucci | соска-пустушка | Il cane ha rubato il ciuccio. | Собака вкрав пустушку. | cia
+passeggino | il passeggino | i passeggini | прогулянковий візок | Il passeggino non entra in ascensore. | Візок не влазить у ліфт. | doppie
+allattare | allattare | - | годувати груддю | Posso allattare qui? | Можна тут погодувати дитину? | doppie
+ruttino | il ruttino | i ruttini | відрижка (в немовляти) | Bravo, che ruttino! | Молодець, яка відрижка! | doppie
+asilo_nido | l'asilo nido | gli asili nido | ясла | L'asilo nido apre alle sette. | Ясла відчиняються о сьомій. | s_z
+
+## astronomy | Астрономія | B2 | 12
+telescopio | il telescopio | i telescopi | телескоп | Con il telescopio vedo i crateri. | У телескоп я бачу кратери. | -
+galassia | la galassia | le galassie | галактика | La nostra galassia è enorme. | Наша галактика величезна. | doppie
+costellazione | la costellazione | le costellazioni | сузір'я | È la mia costellazione preferita. | Це моє улюблене сузір'я. | z
+orbita | l'orbita | le orbite | орбіта | Il satellite è in orbita. | Супутник на орбіті. | stress3
+eclissi_di_sole | l'eclissi di sole | le eclissi di sole | сонячне затемнення | Non guardare l'eclissi di sole senza occhiali! | Не дивися на затемнення без окулярів! | doppie
+cometa | la cometa | le comete | комета | La cometa torna tra cent'anni. | Комета повернеться за сто років. | -
+anno_luce | l'anno luce | gli anni luce | світловий рік | Quanti chilometri è un anno luce? | Скільки кілометрів у світловому році? | doppie
+
+## space_exploration | Дослідження космосу | B2 | 12
+stazione_spaziale | la stazione spaziale | le stazioni spaziali | космічна станція | Sulla stazione spaziale si beve l'espresso. | На космічній станції п'ють еспресо. | z
+sbarco_sulla_luna | lo sbarco sulla Luna | - | висадка на Місяць | Ricordo lo sbarco sulla Luna. | Я пам'ятаю висадку на Місяць. | art_lo
+sonda_spaziale | la sonda spaziale | le sonde spaziali | космічний зонд | La sonda spaziale manda le foto. | Космічний зонд надсилає фото. | z
+detriti_spaziali | i detriti spaziali | - | космічне сміття | I detriti spaziali sono pericolosi. | Космічне сміття небезпечне. | z
+missione | la missione | le missioni | місія | La missione dura sei mesi. | Місія триває шість місяців. | doppie
+navicella | la navicella | le navicelle | космічний корабель | La navicella è pronta. | Корабель готовий. | doppie
+assenza_di_gravita | l'assenza di gravità | - | невагомість | In assenza di gravità la pasta vola. | У невагомості паста літає. | z
+
+## team_events | Командні заходи | B2 | 12
+gita_aziendale | la gita aziendale | le gite aziendali | корпоративна поїздка | La gita aziendale è in montagna. | Корпоративна поїздка в гори. | z_dz
+cena_di_natale | la cena di Natale | le cene di Natale | різдвяна вечеря | Alla cena di Natale il capo ha cantato. | На різдвяній вечері начальник співав. | ci
+fare_gruppo | fare gruppo | - | гуртуватися | Il torneo serve a fare gruppo. | Турнір допомагає згуртуватися. | doppie
+laboratorio_pratico | il laboratorio pratico | i laboratori pratici | практичний воркшоп | È un laboratorio pratico. | Це практичний воркшоп. | r
+festa_d_estate | la festa d'estate | le feste d'estate | літнє свято | Alla festa d'estate ha piovuto. | На літньому святі йшов дощ. | -
+riunione_di_avvio | la riunione di avvio | le riunioni di avvio | стартова зустріч | La riunione di avvio è oggi. | Стартова зустріч сьогодні. | doppie
+anniversario_dell_azienda | l'anniversario dell'azienda | gli anniversari dell'azienda | ювілей компанії | È l'anniversario dell'azienda. | Сьогодні ювілей компанії. | z_dz
+
+## agile | Agile і Scrum | B2 | 12
+sprint | lo sprint | gli sprint | спринт | Lo sprint dura due settimane. | Спринт триває два тижні. | art_lo
+attivita_in_sospeso | le attività in sospeso | - | беклог, незавершені справи | Le attività in sospeso sono cento. | У беклозі сто завдань. | accento
+storia_utente | la storia utente | le storie utente | історія користувача | Scrivi la storia utente. | Напиши історію користувача. | r
+riunione_in_piedi | la riunione in piedi | le riunioni in piedi | щоденна коротка зустріч | La riunione in piedi dura un'ora! | Коротка зустріч навстоячки триває годину! | -
+retrospettiva | la retrospettiva | le retrospettive | ретроспектива | Nella retrospettiva parliamo degli errori. | На ретроспективі ми говоримо про помилки. | doppie
+stima | la stima | le stime | оцінка (часу, вартості) | La stima era ottimista. | Оцінка була оптимістична. | -
+dimostrazione | la dimostrazione | le dimostrazioni | демонстрація | La dimostrazione è alle tre. | Демонстрація о третій. | z
+
+## it_privacy | Приватність даних | B2 | 12
+anonimizzazione | l'anonimizzazione | - | знеособлення даних | L'anonimizzazione è obbligatoria. | Знеособлення обов'язкове. | z
+pseudonimo | lo pseudonimo | gli pseudonimi | псевдонім | Scrive sotto pseudonimo. | Він пише під псевдонімом. | art_lo
+raccogliere_i_dati | raccogliere i dati | - | збирати дані | È vietato raccogliere i dati dei bambini. | Збирати дані дітей заборонено. | gli
+tracciamento | il tracciamento | i tracciamenti | відстеження | Blocca il tracciamento. | Заблокуй відстеження. | cia
+banner_dei_cookie | il banner dei cookie | i banner dei cookie | банер про куки | Chiudi il banner dei cookie. | Закрий банер про куки. | doppie
+richiesta_di_accesso_ai_dati | la richiesta di accesso ai dati | le richieste di accesso ai dati | запит на доступ до даних | È una richiesta di accesso ai dati. | Це запит на доступ до даних. | ch
+cancellazione_dei_dati | la cancellazione dei dati | - | видалення даних | Chiedo la cancellazione dei dati. | Я прошу видалити дані. | z
+
+## it_charts | Графіки і дані | B2 | 12
+grafico_a_barre | il grafico a barre | i grafici a barre | стовпчикова діаграма | Preferisco il grafico a barre. | Мені більше подобається стовпчикова діаграма. | doppie
+grafico_a_torta | il grafico a torta | i grafici a torta | кругова діаграма | Il grafico a torta mi fa venire fame. | Від кругової діаграми мені хочеться їсти. | -
+asse | l'asse | gli assi | вісь | L'asse verticale mostra il prezzo. | Вертикальна вісь показує ціну. | doppie
+legenda | la legenda | le legende | легенда (діаграми) | La legenda è a destra. | Легенда праворуч. | gi
+valore_anomalo | il valore anomalo | i valori anomali | викид у даних | C'è un valore anomalo. | Є викид у даних. | r
+linea_di_tendenza | la linea di tendenza | le linee di tendenza | лінія тренду | La linea di tendenza sale. | Лінія тренду йде вгору. | z
+valore_medio | il valore medio | i valori medi | середнє значення | Il valore medio è dieci. | Середнє значення — десять. | r
+
+## ai_agents2 | ШІ-агенти 2 | B2 | 12
+pianificazione | la pianificazione | - | планування | La pianificazione è la fase più lunga. | Планування — найдовший етап. | z
+sottocompito | il sottocompito | i sottocompiti | підзавдання | Dividi il lavoro in sottocompiti. | Поділи роботу на підзавдання. | doppie
+richiesta_di_chiarimento | la richiesta di chiarimento | le richieste di chiarimento | уточнювальне питання | È una richiesta di chiarimento. | Це уточнювальне питання. | ch
+autonomia | l'autonomia | - | автономність; час роботи батареї | L'autonomia è limitata. | Автономність обмежена. | accento_i
+risultato_parziale | il risultato parziale | i risultati parziali | проміжний результат | Ecco un risultato parziale. | Ось проміжний результат. | z
+correggersi_da_solo | correggersi da solo | - | самовиправлятися | Il programma sa correggersi da solo. | Програма вміє самовиправлятися. | doppie
+portare_a_termine | portare a termine | - | довести до кінця | Riesce a portare a termine il compito. | Він здатен довести завдання до кінця. | -
+
+## docs_support | Підтримка версій | B2 | 12
+supporto_a_lungo_termine | il supporto a lungo termine | - | довгострокова підтримка | La versione ha il supporto a lungo termine. | Версія має довгострокову підтримку. | doppie
+fine_del_supporto | la fine del supporto | - | кінець підтримки | La fine del supporto è vicina. | Кінець підтримки близько. | doppie
+in_disuso | in disuso | - | застарілий, що виходить з ужитку | Questa funzione è in disuso. | Ця функція виходить з ужитку. | s_z
+fase_di_manutenzione | la fase di manutenzione | le fasi di manutenzione | фаза обслуговування | Siamo in fase di manutenzione. | Ми у фазі обслуговування. | z
+versione_supportata | la versione supportata | le versioni supportate | підтримувана версія | È l'ultima versione supportata. | Це остання підтримувана версія. | doppie
+tabella_di_compatibilita | la tabella di compatibilità | le tabelle di compatibilità | таблиця сумісності | Guarda la tabella di compatibilità. | Подивися таблицю сумісності. | doppie
+aggiornare_a | aggiornare a | - | оновити до | Conviene aggiornare a questa versione. | Варто оновитися до цієї версії. | cia

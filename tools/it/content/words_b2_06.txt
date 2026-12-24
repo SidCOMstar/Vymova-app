@@ -1,0 +1,145 @@
+# B2 частина 6. Формат як у words_0_a1_1.txt.
+
+## idioms6 | Ідіоми 6 | B2 | 6
+dire_pane_al_pane | dire pane al pane | - | називати речі своїми іменами | Mia nonna sa dire pane al pane. | Моя бабуся вміє називати речі своїми іменами. | -
+mettersi_le_mani_nei_capelli | mettersi le mani nei capelli | - | хапатися за голову | C'è da mettersi le mani nei capelli! | Аж хочеться схопитися за голову! | doppie
+gettare_la_spugna | gettare la spugna | - | здатися, опустити руки | Non gettare la spugna adesso! | Не здавайся зараз! | gn
+restare_di_stucco | restare di stucco | - | остовпіти | La notizia ci ha fatto restare di stucco. | Від новини ми остовпіли. | doppie
+nero_su_bianco | nero su bianco | - | чорним по білому | Lo voglio nero su bianco. | Хочу це чорним по білому. | -
+nascondere_sotto_il_tappeto | nascondere sotto il tappeto | - | замести під килим | È inutile nascondere sotto il tappeto i problemi. | Марно замітати проблеми під килим. | doppie
+dare_una_lavata_di_capo | dare una lavata di capo | - | дати прочухана | Il capo ci vuole dare una lavata di capo. | Начальник хоче дати нам прочухана. | -
+
+## cleft | Наголос: Quello che mi serve è… | B2 | 6
+quello_che_mi_serve | quello che mi serve | - | те, що мені потрібно | Quello che mi serve è una vacanza. | Що мені потрібно, то це відпустка. | qu
+unica_cosa_che | l'unica cosa che | - | єдине, що | L'unica cosa che voglio è dormire. | Єдине, чого я хочу, — спати. | ch
+cio_che_conta | ciò che conta | - | те, що важливо | Ciò che conta è la salute. | Важливе — це здоров'я. | accento
+motivo_per_cui | il motivo per cui | i motivi per cui | причина, чому | Ecco il motivo per cui ti chiamo. | Ось причина, чому я тобі телефоную. | -
+e_stato_lui_a | è stato lui a | - | це саме він | È stato lui a rompere il vaso. | Це саме він розбив вазу. | accento
+quello_che_sogno | quello che sogno | - | те, про що я мрію | Quello che sogno è una casa al mare. | Про що я мрію, то це дім біля моря. | gn
+quello_che_mi_da_fastidio | quello che mi dà fastidio | - | те, що мене дратує | Quello che mi dà fastidio è il rumore. | Що мене дратує, то це шум. | qu
+
+## immigration | Еміграція | B2 | 6
+immigrazione | l'immigrazione | - | імміграція | L'ufficio immigrazione apre alle nove. | Відділ імміграції відчиняється о дев'ятій. | z
+corso_di_integrazione | il corso di integrazione | i corsi di integrazione | інтеграційний курс | Frequento un corso di integrazione. | Я ходжу на інтеграційний курс. | z
+sportello_immigrati | lo sportello immigrati | gli sportelli immigrati | консультація для мігрантів | Lo sportello immigrati ti aiuta gratis. | У консультації для мігрантів допоможуть безкоштовно. | art_lo
+riconoscimento_del_titolo | il riconoscimento del titolo | - | визнання диплома | Aspetto il riconoscimento del titolo. | Я чекаю на визнання диплома. | sc
+rifugiato | il rifugiato | i rifugiati | біженець | Accolgono un rifugiato. | Вони приймають біженця. | cia
+espulsione | l'espulsione | le espulsioni | депортація; вилучення | Rischia l'espulsione. | Йому загрожує депортація. | art_l
+permesso_di_lavoro | il permesso di lavoro | i permessi di lavoro | дозвіл на роботу | Ho ottenuto il permesso di lavoro. | Я отримав дозвіл на роботу. | doppie
+
+## investing | Інвестиції | B2 | 6
+azione | l'azione | le azioni | акція; дія | L'azione vale dieci euro. | Акція коштує десять євро. | z
+rendimento | il rendimento | i rendimenti | дохідність | Il rendimento è basso. | Дохідність низька. | -
+dividendo | il dividendo | i dividendi | дивіденд | Il dividendo arriva a maggio. | Дивіденд виплатять у травні. | -
+fondo_d_investimento | il fondo d'investimento | i fondi d'investimento | інвестиційний фонд | È un fondo d'investimento sicuro. | Це надійний інвестиційний фонд. | -
+portafoglio_titoli | il portafoglio titoli | i portafogli titoli | портфель інвестицій | Il mio portafoglio titoli piange. | Мій портфель інвестицій плаче. | gli
+borsa_valori | la borsa valori | le borse valori | фондова біржа | La borsa valori apre alle nove. | Біржа відкривається о дев'ятій. | -
+diversificare | diversificare | - | розподіляти (ризик) | Bisogna diversificare. | Треба розподіляти ризик. | r
+
+## architecture | Архітектура | B2 | 6
+facciata | la facciata | le facciate | фасад | La facciata è gialla. | Фасад жовтий. | cia
+pianta_della_casa | la pianta della casa | le piante delle case | план будинку | Disegna la pianta della casa. | Намалюй план будинку. | doppie
+di_nuova_costruzione | di nuova costruzione | - | новобудова | È un palazzo di nuova costruzione. | Це новобудова. | z
+palazzo_d_epoca | il palazzo d'epoca | i palazzi d'epoca | старовинний будинок | Abitiamo in un palazzo d'epoca. | Ми живемо в старовинному будинку. | z
+tutela_dei_monumenti | la tutela dei monumenti | - | охорона пам'яток | La tutela dei monumenti vieta i balconi. | Охорона пам'яток забороняє балкони. | -
+licenza_edilizia | la licenza edilizia | le licenze edilizie | дозвіл на будівництво | Manca la licenza edilizia. | Немає дозволу на будівництво. | z
+soffitto_a_volta | il soffitto a volta | i soffitti a volta | склепінчаста стеля | La chiesa ha un soffitto a volta. | У церкві склепінчаста стеля. | doppie
+
+## consumerism | Споживання | B2 | 6
+consumismo | il consumismo | - | споживацтво | Il consumismo svuota il portafoglio. | Споживацтво спустошує гаманець. | -
+usa_e_getta | usa e getta | - | одноразовий | Niente piatti usa e getta! | Ніяких одноразових тарілок! | doppie
+acquisto_d_impulso | l'acquisto d'impulso | gli acquisti d'impulso | імпульсивна покупка | È stato un acquisto d'impulso. | Це була імпульсивна покупка. | qu
+mania_degli_acquisti | la mania degli acquisti | - | залежність від покупок | Ha la mania degli acquisti. | У неї залежність від покупок. | accento_i
+rinuncia | la rinuncia | le rinunce | відмова (від чогось) | È una rinuncia difficile. | Від цього важко відмовитися. | cia
+abitudini_di_consumo | le abitudini di consumo | - | споживчі звички | Le abitudini di consumo cambiano. | Споживчі звички змінюються. | -
+firmato | firmato | - | брендовий; підписаний | Porta solo vestiti firmati. | Він носить лише брендовий одяг. | r
+
+## ageing | Старіння і довголіття | B2 | 6
+aspettativa_di_vita | l'aspettativa di vita | - | тривалість життя | L'aspettativa di vita aumenta. | Тривалість життя зростає. | doppie
+casa_di_cura | la casa di cura | le case di cura | будинок догляду | La casa di cura ha un giardino. | Будинок догляду має сад. | s_z
+demenza | la demenza | - | деменція | La demenza è una malattia. | Деменція — це хвороба. | z
+arzillo | arzillo | - | бадьорий (про літніх) | Il nonno è arzillo a novant'anni. | Дідусь бадьорий у дев'яносто. | z_dz
+solitudine | la solitudine | - | самотність | La solitudine fa male. | Самотність шкодить. | stress3
+divario_generazionale | il divario generazionale | - | розрив поколінь | Il divario generazionale si vede a tavola. | Розрив поколінь видно за столом. | z
+badante | la badante | le badanti | доглядальниця | La badante è ucraina. | Доглядальниця — українка. | -
+
+## filmmaking | Кіновиробництво | B2 | 6
+sceneggiatura | la sceneggiatura | le sceneggiature | сценарій | La sceneggiatura è geniale. | Сценарій геніальний. | sc
+ruolo_principale | il ruolo principale | i ruoli principali | головна роль | Il ruolo principale è di un cane. | Головну роль грає собака. | ci
+set_cinematografico | il set cinematografico | i set cinematografici | знімальний майданчик | Il set cinematografico è a Matera. | Знімальний майданчик у Матері. | ci
+montaggio | il montaggio | i montaggi | монтаж | Il montaggio dura mesi. | Монтаж триває місяці. | cia
+titoli_di_coda | i titoli di coda | - | фінальні титри | I titoli di coda sono lunghi. | Фінальні титри довгі. | -
+inquadratura | l'inquadratura | le inquadrature | кадр, ракурс | È una bella inquadratura. | Це гарний кадр. | qu
+riprese | le riprese | - | зйомки | Le riprese cominciano all'alba. | Зйомки починаються на світанку. | s_z
+
+## nutrition | Харчування | B2 | 6
+fibre | le fibre | - | клітковина, волокна | La mela contiene fibre. | Яблуко містить клітковину. | -
+carboidrati | i carboidrati | - | вуглеводи | Non vivo senza carboidrati. | Я не живу без вуглеводів. | r
+malnutrizione | la malnutrizione | - | недоїдання | La malnutrizione è pericolosa. | Недоїдання небезпечне. | z
+nutritivo | nutritivo | - | поживний | Le noci sono nutritive. | Горіхи поживні. | r
+apporto_calorico | l'apporto calorico | gli apporti calorici | калорійність | L'apporto calorico è alto. | Калорійність висока. | doppie
+cereale_integrale | il cereale integrale | i cereali integrali | цільнозернова крупа | Mangio ogni cereale integrale. | Я їм усі цільнозернові крупи. | ci
+dolcificante | il dolcificante | i dolcificanti | цукрозамінник | Uso un dolcificante. | Я користуюся цукрозамінником. | ci
+
+## fraud | Шахрайство | B2 | 6
+truffatore | il truffatore | i truffatori | шахрай | Il truffatore era gentilissimo. | Шахрай був дуже люб'язний. | doppie
+falso | il falso | i falsi | підробка | Questo quadro è un falso. | Ця картина — підробка. | -
+truffa_telefonica | la truffa telefonica | le truffe telefoniche | телефонне шахрайство | È una truffa telefonica. | Це телефонне шахрайство. | doppie
+fregatura | la fregatura | le fregature | обдурювання | Che fregatura! | От надурили! | -
+furto_d_identita | il furto d'identità | i furti d'identità | крадіжка особистих даних | È vittima di un furto d'identità. | Він став жертвою крадіжки особистих даних. | r
+riciclaggio_di_denaro | il riciclaggio di denaro | - | відмивання грошей | Lo accusano di riciclaggio di denaro. | Його звинувачують у відмиванні грошей. | cia
+schema_piramidale | lo schema piramidale | gli schemi piramidali | фінансова піраміда | È uno schema piramidale. | Це фінансова піраміда. | art_lo
+
+## volunteering | Волонтерство | B2 | 6
+volontariato | il volontariato | - | волонтерство | Faccio volontariato il sabato. | Я волонтерю щосуботи. | -
+organizzazione_benefica | l'organizzazione benefica | le organizzazioni benefiche | благодійна організація | È un'organizzazione benefica. | Це благодійна організація. | z
+servizio_civile | il servizio civile | - | громадянська служба | Ha fatto il servizio civile. | Він проходив громадянську службу. | z
+dare_una_mano | dare una mano | - | допомогти, підсобити | Mi puoi dare una mano? | Можеш мені допомогти? | r
+gruppo_di_sostegno | il gruppo di sostegno | i gruppi di sostegno | група підтримки | C'è un gruppo di sostegno. | Є група підтримки. | gn
+dedizione | la dedizione | - | відданість справі | Lavora con dedizione. | Він віддано працює. | z
+appello | l'appello | gli appelli | заклик; перекличка | È un appello urgente. | Це терміновий заклик. | doppie
+
+## strong_feelings | Сильні емоції | B2 | 6
+disperazione | la disperazione | - | відчай | Piange per la disperazione. | Він плаче від відчаю. | z
+indignazione | l'indignazione | - | обурення | Capisco la tua indignazione. | Я розумію твоє обурення. | gn
+sbalordito | sbalordito | - | вражений, ошелешений | Sono sbalordito! | Я ошелешений! | r
+gelosia | la gelosia | le gelosie | ревнощі | La gelosia rovina l'amore. | Ревнощі псують кохання. | accento_i
+euforia | l'euforia | - | ейфорія | Dopo il gol c'è l'euforia. | Після голу — ейфорія. | accento_i
+disgusto | il disgusto | - | огида | Guarda i broccoli con disgusto. | Він дивиться на броколі з огидою. | -
+malinconia | la malinconia | le malinconie | світлий сум | L'autunno mi mette malinconia. | Осінь навіює мені сум. | accento_i
+
+## cars_ev | Електромобілі | B2 | 6
+auto_elettrica | l'auto elettrica | le auto elettriche | електромобіль | L'auto elettrica è silenziosa. | Електромобіль тихий. | doppie
+colonnina_di_ricarica | la colonnina di ricarica | le colonnine di ricarica | зарядна станція | La colonnina di ricarica è occupata. | Зарядна станція зайнята. | doppie
+ibrido | ibrido | - | гібридний | Ho un'auto con motore ibrido. | У мене авто з гібридним двигуном. | stress3
+ricarica_rapida | la ricarica rapida | le ricariche rapide | швидка зарядка | La ricarica rapida dura mezz'ora. | Швидка зарядка триває пів години. | r
+restare_a_secco | restare a secco | - | лишитися без пального | Ho paura di restare a secco. | Боюся лишитися без пального. | doppie
+motore_a_scoppio | il motore a scoppio | i motori a scoppio | двигун внутрішнього згоряння | Il motore a scoppio inquina. | Двигун внутрішнього згоряння забруднює довкілля. | doppie
+presa_di_casa | la presa di casa | le prese di casa | домашня розетка | Ricarico dalla presa di casa. | Я заряджаю від домашньої розетки. | s_z
+
+## it_containers | Контейнери | B2 | 6
+container | il container | i container | контейнер | Il container si avvia in un secondo. | Контейнер запускається за секунду. | stress3
+immagine_del_container | l'immagine del container | le immagini dei container | образ контейнера | Scarica l'immagine del container. | Завантаж образ контейнера. | doppie
+orchestrazione | l'orchestrazione | - | оркестрація | L'orchestrazione è automatica. | Оркестрація автоматична. | ch
+pod | il pod | i pod | под | Il pod è stato riavviato. | Под перезапущено. | -
+volume_dei_dati | il volume dei dati | i volumi dei dati | том для даних | Il volume dei dati è pieno. | Том для даних заповнений. | -
+registro_delle_immagini | il registro delle immagini | i registri delle immagini | реєстр образів | È nel registro delle immagini. | Це в реєстрі образів. | doppie
+isolato | isolato | - | ізольований | Ogni processo è isolato. | Кожен процес ізольований. | s_z
+
+## ai_finetune | Донавчання ШІ | B2 | 6
+addestramento_mirato | l'addestramento mirato | gli addestramenti mirati | донавчання | L'addestramento mirato costa meno. | Донавчання дешевше. | doppie
+modello_di_base | il modello di base | i modelli di base | базова модель | Il modello di base è gratuito. | Базова модель безкоштовна. | doppie
+pesi_pubblici | i pesi pubblici | - | відкриті ваги | Il modello ha i pesi pubblici. | Модель має відкриті ваги. | doppie
+sessione_di_addestramento | la sessione di addestramento | le sessioni di addestramento | запуск навчання | La sessione di addestramento è lunga. | Запуск навчання довгий. | doppie
+adattatore | l'adattatore | gli adattatori | адаптер | Serve un adattatore. | Потрібен адаптер. | doppie
+preparazione_dei_dati | la preparazione dei dati | - | підготовка даних | La preparazione dei dati è noiosa. | Підготовка даних нудна. | z
+dati_di_convalida | i dati di convalida | - | валідаційні дані | Controlla i dati di convalida. | Перевір валідаційні дані. | -
+
+## docs_rfc | Стандарти і RFC | B2 | 6
+standard | lo standard | gli standard | стандарт | È uno standard aperto. | Це відкритий стандарт. | art_lo
+tassativo | tassativo | - | суворо обов'язковий | Il termine è tassativo. | Термін суворо обов'язковий. | doppie
+gruppo_di_lavoro | il gruppo di lavoro | i gruppi di lavoro | робоча група | Il gruppo di lavoro si riunisce lunedì. | Робоча група збирається в понеділок. | doppie
+ente_di_normazione | l'ente di normazione | gli enti di normazione | орган стандартизації | L'ente di normazione ha deciso. | Орган стандартизації вирішив. | z
+proposta_di_modifica | la proposta di modifica | le proposte di modifica | пропозиція змін | Ho scritto una proposta di modifica. | Я написав пропозицію змін. | r
+conformita | la conformità | - | відповідність (стандарту) | Verifichiamo la conformità. | Ми перевіряємо відповідність. | accento
+nuova_edizione | la nuova edizione | le nuove edizioni | нова редакція | È uscita la nuova edizione. | Вийшла нова редакція. | z

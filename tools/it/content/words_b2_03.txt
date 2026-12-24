@@ -1,0 +1,145 @@
+# B2 частина 3. Формат як у words_0_a1_1.txt.
+
+## idioms3 | Ідіоми 3 | B2 | 3
+cercare_il_pelo_nell_uovo | cercare il pelo nell'uovo | - | шукати, до чого причепитися | Smettila di cercare il pelo nell'uovo! | Годі шукати, до чого причепитися! | doppie
+non_perdersi_d_animo | non perdersi d'animo | - | не падати духом | L'importante è non perdersi d'animo. | Головне — не падати духом. | r
+postumi_della_sbornia | i postumi della sbornia | - | похмілля | Ho i postumi della sbornia. | У мене похмілля. | doppie
+paura_del_palcoscenico | la paura del palcoscenico | - | страх сцени | Anche i cantanti hanno la paura del palcoscenico. | Навіть співаки мають страх сцени. | sc
+essere_nei_guai | essere nei guai | - | бути в біді, у халепі | Non vorrei essere nei guai. | Я не хотів би вскочити в халепу. | gu
+ammazzare_il_tempo | ammazzare il tempo | - | вбивати час | Gioco per ammazzare il tempo. | Я граю, щоб згаяти час. | z
+piantare_in_asso | piantare in asso | - | покинути напризволяще | Non mi puoi piantare in asso! | Ти не можеш мене покинути! | doppie
+
+## collocations | Сталі вирази | B2 | 3
+prendere_una_decisione | prendere una decisione | - | ухвалити рішення | Dobbiamo prendere una decisione. | Нам треба ухвалити рішення. | ci
+essere_a_disposizione | essere a disposizione | - | бути в розпорядженні | Sono felice di essere a disposizione. | Радий бути у вашому розпорядженні. | z
+prendere_in_considerazione | prendere in considerazione | - | брати до уваги | Vorrei prendere in considerazione tutto. | Я хотів би врахувати все. | z
+entrare_in_vigore | entrare in vigore | - | набирати чинності | La legge deve entrare in vigore a gennaio. | Закон має набрати чинності в січні. | -
+mettere_al_corrente | mettere al corrente | - | повідомити, ввести в курс | Ti devo mettere al corrente. | Я маю ввести тебе в курс справи. | doppie
+avere_riguardo | avere riguardo | - | зважати (на когось) | Bisogna avere riguardo per gli altri. | Треба зважати на інших. | gu
+fare_i_conti_con | fare i conti con | - | мати справу з, зважати на | Devi fare i conti con la realtà. | Треба рахуватися з реальністю. | r
+
+## modals2 | Шкода, що не… | B2 | 3
+avrei_dovuto | avrei dovuto | - | мені слід було | Avrei dovuto ascoltarti. | Мені слід було тебе послухати. | -
+non_avresti_dovuto | non avresti dovuto | - | тобі не треба було | Che bel regalo, non avresti dovuto! | Який гарний подарунок, не варто було! | r
+peccato_che | peccato che | - | шкода, що | Peccato che tu non possa venire. | Шкода, що ти не можеш прийти. | ch
+rimpiangere | rimpiangere | - | шкодувати (про минуле) | Non voglio rimpiangere niente. | Я не хочу ні про що шкодувати. | stress3
+sarebbe_stato_meglio | sarebbe stato meglio | - | було б краще | Sarebbe stato meglio tacere. | Краще було б промовчати. | gli
+potessi_tornare_indietro | potessi tornare indietro | - | якби я міг повернутися назад | Potessi tornare indietro! | Якби я міг повернутися назад! | doppie
+occasione_persa | l'occasione persa | le occasioni perse | втрачена нагода | È un'occasione persa. | Це втрачена нагода. | doppie
+
+## news | Новини | B2 | 3
+titolo_in_prima_pagina | il titolo in prima pagina | i titoli in prima pagina | заголовок на першій шпальті | È il titolo in prima pagina. | Це заголовок на першій шпальті. | gi
+copertura_mediatica | la copertura mediatica | - | висвітлення в медіа | La copertura mediatica è enorme. | Висвітлення в медіа величезне. | -
+ultima_ora | l'ultima ora | - | термінова новина | È una notizia dell'ultima ora. | Це термінова новина. | art_l
+corrispondente | il corrispondente | i corrispondenti | кореспондент | Il corrispondente è a Kyiv. | Кореспондент у Києві. | doppie
+secondo_fonti | secondo fonti | - | за даними джерел | Secondo fonti ufficiali è vero. | За офіційними джерелами, це правда. | -
+attuale | attuale | - | актуальний, теперішній | È un tema molto attuale. | Це дуже актуальна тема. | doppie
+notizia_falsa | la notizia falsa | le notizie false | фейкова новина | È una notizia falsa. | Це фейкова новина. | z
+
+## feelings4 | Сильні емоції | B2 | 3
+rabbia | la rabbia | - | злість, лють | Urla di rabbia. | Він кричить від люті. | doppie
+disperato | disperato | - | у розпачі | Sono disperato: è finito il caffè. | Я в розпачі: скінчилася кава. | r
+indignato | indignato | - | обурений | Il pubblico è indignato. | Публіка обурена. | gn
+sconvolto | sconvolto | - | приголомшений | È rimasto sconvolto dalla notizia. | Новина його приголомшила. | -
+colpito | colpito | - | вражений | Sono colpito dal tuo coraggio. | Мене вразила твоя сміливість. | -
+entusiasmo | l'entusiasmo | gli entusiasmi | захват | Che entusiasmo! | Який захват! | s_z
+invidia | l'invidia | - | заздрість | È verde d'invidia. | Він позеленів від заздрощів. | art_l
+
+## finance | Особисті фінанси | B2 | 3
+mutuo | il mutuo | i mutui | іпотечний кредит | Paghiamo il mutuo da vent'anni. | Ми виплачуємо іпотеку двадцять років. | stress3
+conto_di_risparmio | il conto di risparmio | i conti di risparmio | ощадний рахунок | Ho aperto un conto di risparmio. | Я відкрив ощадний рахунок. | -
+fondo_pensione | il fondo pensione | i fondi pensione | пенсійний фонд | Verso cento euro nel fondo pensione. | Я вношу сто євро в пенсійний фонд. | -
+in_rosso | in rosso | - | у мінусі (рахунок) | Il conto è sempre in rosso. | Рахунок завжди в мінусі. | doppie
+pagare_a_rate | pagare a rate | - | платити частинами | Preferisco pagare a rate. | Я волію платити частинами. | r
+investire | investire | - | вкладати; збити (машиною) | Vuole investire in patate. | Він хоче вкласти гроші в картоплю. | -
+consulente_finanziario | il consulente finanziario | i consulenti finanziari | фінансовий консультант | Il consulente finanziario ha debiti. | У фінансового консультанта борги. | z
+
+## complaints | Скарги | B2 | 3
+lamentela | la lamentela | le lamentele | скарга, нарікання | Ho una lamentela. | У мене скарга. | -
+scadente | scadente | - | неякісний | Il materiale è scadente. | Матеріал неякісний. | -
+rimborso_spese | il rimborso spese | i rimborsi spese | відшкодування витрат | Chiedo il rimborso spese. | Я прошу відшкодувати витрати. | s_z
+inaccettabile | inaccettabile | - | неприйнятний | È un ritardo inaccettabile! | Це неприйнятне запізнення! | stress3
+soddisfazione | la soddisfazione | le soddisfazioni | задоволення | La soddisfazione del cliente conta. | Важливо, щоб клієнт був задоволений. | z
+rimettere_a_posto | rimettere a posto | - | привести до ладу | Dovete rimettere a posto tutto. | Ви маєте все привести до ладу. | doppie
+venire_incontro | venire incontro | - | піти назустріч | Vi possiamo venire incontro sul prezzo. | Можемо піти вам назустріч щодо ціни. | -
+
+## sustainability | Сталий розвиток | B2 | 3
+sostenibile | sostenibile | - | сталий, екологічний | È un'energia sostenibile. | Це екологічна енергія. | stress3
+risorse | le risorse | - | ресурси | Le risorse sono limitate. | Ресурси обмежені. | s_z
+emissioni_di_co2 | le emissioni di CO2 | - | викиди CO2 | Le emissioni di CO2 aumentano. | Викиди CO2 зростають. | doppie
+rinnovabile | rinnovabile | - | відновлюваний | Il vento è una fonte rinnovabile. | Вітер — відновлюване джерело. | stress3
+riutilizzabile | riutilizzabile | - | багаторазовий | La bottiglia è riutilizzabile. | Пляшка багаторазова. | stress3
+riutilizzare | riutilizzare | - | використовувати повторно | Puoi riutilizzare il vasetto. | Можеш використати баночку ще раз. | z_dz
+a_impatto_zero | a impatto zero | - | кліматично нейтральний | È una casa a impatto zero. | Це кліматично нейтральний дім. | z_dz
+
+## leadership | Лідерство | B2 | 3
+dirigente | il dirigente | i dirigenti | керівник | Il dirigente ascolta tutti. | Керівник усіх вислуховує. | gi
+trascinare_la_squadra | trascinare la squadra | - | надихати команду | Sa trascinare la squadra. | Він уміє надихати команду. | sc
+delegare | delegare | - | делегувати | Impara a delegare! | Навчися делегувати! | -
+modello_da_seguire | il modello da seguire | i modelli da seguire | приклад для наслідування | La nonna è il mio modello da seguire. | Бабуся — мій приклад для наслідування. | gu
+risoluto | risoluto | - | рішучий | È una donna risoluta. | Вона рішуча жінка. | s_z
+stile_di_guida | lo stile di guida | gli stili di guida | стиль керівництва; водіння | Lo stile di guida conta. | Стиль керівництва важливий. | art_lo
+obiettivo_comune | l'obiettivo comune | gli obiettivi comuni | спільна мета | Abbiamo un obiettivo comune. | У нас спільна мета. | doppie
+
+## critical | Критичне мислення | B2 | 3
+mettere_in_dubbio | mettere in dubbio | - | ставити під сумнів | Osi mettere in dubbio la mia pasta? | Ти смієш сумніватися в моїй пасті? | doppie
+deduzione | la deduzione | le deduzioni | висновок | È una deduzione logica. | Це логічний висновок. | z
+attendibile | attendibile | - | достовірний | La fonte è attendibile. | Джерело достовірне. | stress3
+affrettato | affrettato | - | поспішний | È un giudizio affrettato. | Це поспішний висновок. | doppie
+prova_concreta | la prova concreta | le prove concrete | конкретний доказ | Non c'è nessuna prova concreta. | Немає жодного конкретного доказу. | r
+oggettivo | oggettivo | - | об'єктивний | Cerca di essere oggettivo. | Намагайся бути об'єктивним. | doppie
+nesso | il nesso | i nessi | зв'язок (між подіями) | Non vedo il nesso. | Я не бачу зв'язку. | doppie
+
+## wellbeing | Психологічне здоров'я | B2 | 3
+stare_bene_con_se_stessi | stare bene con sé stessi | - | бути в злагоді з собою | È importante stare bene con sé stessi. | Важливо бути в злагоді з собою. | doppie
+consapevolezza | la consapevolezza | - | усвідомленість | La consapevolezza aiuta. | Усвідомленість допомагає. | z
+sereno | sereno | - | спокійний, ясний | Mi sento sereno. | Я почуваюся спокійно. | -
+psicoterapia | la psicoterapia | le psicoterapie | психотерапія | La psicoterapia mi ha aiutato. | Психотерапія мені допомогла. | accento_i
+prendersi_cura_di_se | prendersi cura di sé | - | дбати про себе | Bisogna prendersi cura di sé. | Треба дбати про себе. | -
+resistente_allo_stress | resistente allo stress | - | стресостійкий | È molto resistente allo stress. | Він дуже стресостійкий. | doppie
+porre_dei_limiti | porre dei limiti | - | встановлювати межі | Devi porre dei limiti. | Тобі треба встановити межі. | doppie
+
+## arts | Мистецтво | B2 | 3
+curatore | il curatore | i curatori | куратор | Il curatore spiega il quadro. | Куратор пояснює картину. | r
+pittore | il pittore | i pittori | художник | Il pittore ha finito il blu. | У художника скінчилася синя фарба. | doppie
+tela | la tela | le tele | полотно | La tela è ancora bianca. | Полотно ще біле. | -
+scultura | la scultura | le sculture | скульптура | La scultura non ha braccia. | Скульптура без рук. | -
+astratto | astratto | - | абстрактний | È un quadro astratto. O una pizza. | Це абстрактна картина. Або піца. | doppie
+capolavoro | il capolavoro | i capolavori | шедевр | È un vero capolavoro. | Це справжній шедевр. | -
+inaugurazione | l'inaugurazione | le inaugurazioni | відкриття (виставки) | All'inaugurazione c'è il vino gratis. | На відкритті вино безкоштовне. | z
+
+## it_perf | Швидкодія | B2 | 3
+prestazioni | le prestazioni | - | продуктивність | Le prestazioni sono migliorate. | Продуктивність покращилася. | z
+latenza | la latenza | le latenze | затримка | La latenza è troppo alta. | Затримка завелика. | z
+collo_di_bottiglia | il collo di bottiglia | i colli di bottiglia | вузьке місце | Il disco è il collo di bottiglia. | Диск — це вузьке місце. | gli
+memoria_cache | la memoria cache | - | кеш | Svuota la memoria cache. | Очисти кеш. | ch
+ottimizzare | ottimizzare | - | оптимізувати | Possiamo ottimizzare la query. | Можемо оптимізувати запит. | z_dz
+tempo_di_caricamento | il tempo di caricamento | i tempi di caricamento | час завантаження | Il tempo di caricamento è di un secondo. | Час завантаження — секунда. | r
+carico_di_lavoro | il carico di lavoro | i carichi di lavoro | навантаження | Il carico di lavoro è eccessivo. | Навантаження надмірне. | -
+
+## it_review | Код-рев'ю | B2 | 3
+revisione_del_codice | la revisione del codice | le revisioni del codice | перевірка коду | La revisione del codice è finita. | Перевірка коду закінчена. | ci
+revisore | il revisore | i revisori | рецензент | Il revisore è severo. | Рецензент суворий. | s_z
+osservazione | l'osservazione | le osservazioni | зауваження, спостереження | È un'osservazione giusta. | Це слушне зауваження. | z
+leggibile | leggibile | - | читабельний, розбірливий | Il codice è leggibile. | Код читабельний. | stress3
+approvato | approvato | - | схвалено | Approvato! Puoi unire. | Схвалено! Можеш зливати. | doppie
+ritoccare | ritoccare | - | трохи підправити | Devo ritoccare due righe. | Мені треба підправити два рядки. | doppie
+nome_della_variabile | il nome della variabile | i nomi delle variabili | назва змінної | Il nome della variabile è buffo. | Назва змінної кумедна. | doppie
+
+## ai_train | Навчання моделей | B2 | 3
+preaddestramento | il preaddestramento | - | попереднє навчання | Il preaddestramento dura mesi. | Попереднє навчання триває місяці. | doppie
+epoca | l'epoca | le epoche | епоха | Il modello è pronto dopo un'epoca. | Модель готова після однієї епохи. | stress3
+funzione_di_perdita | la funzione di perdita | le funzioni di perdita | функція втрат | La funzione di perdita scende. | Функція втрат знижується. | z
+tasso_di_apprendimento | il tasso di apprendimento | i tassi di apprendimento | швидкість навчання | Il tasso di apprendimento è basso. | Швидкість навчання низька. | doppie
+convalida | la convalida | le convalide | валідація, підтвердження | Manca la convalida. | Бракує валідації. | stress3
+processore_grafico | il processore grafico | i processori grafici | графічний процесор | Il processore grafico è caldissimo. | Графічний процесор дуже гарячий. | doppie
+convergere | convergere | - | збігатися (про навчання) | Il modello comincia a convergere. | Модель починає збігатися. | stress3
+
+## docs_legal | Ліцензії та умови | B2 | 3
+declinare_ogni_responsabilita | declinare ogni responsabilità | - | знімати з себе відповідальність | La ditta vuole declinare ogni responsabilità. | Фірма хоче зняти з себе відповідальність. | gn
+obblighi_di_garanzia | gli obblighi di garanzia | - | гарантійні зобов'язання | Leggi gli obblighi di garanzia. | Прочитай гарантійні зобов'язання. | ch
+diritto_d_uso | il diritto d'uso | i diritti d'uso | право використання | Hai solo il diritto d'uso. | Ти маєш лише право використання. | doppie
+licenza_libera | la licenza libera | le licenze libere | вільна ліцензія | Il progetto ha una licenza libera. | Проєкт має вільну ліцензію. | z
+informativa_sulla_privacy | l'informativa sulla privacy | le informative sulla privacy | політика конфіденційності | Nessuno legge l'informativa sulla privacy. | Ніхто не читає політику конфіденційності. | doppie
+accettare_le_condizioni | accettare le condizioni | - | прийняти умови | Bisogna accettare le condizioni. | Треба прийняти умови. | z
+diritto_di_recesso | il diritto di recesso | i diritti di recesso | право на відмову | Hai il diritto di recesso. | Ти маєш право на відмову. | doppie
