@@ -1,0 +1,145 @@
+# B2 частина 18. Формат як у words_0_a1_1.txt.
+
+## idioms16 | Ідіоми 16 | B2 | 18
+casser sa pipe | - | врізати дуба | Le vieux a cassé sa pipe. | Старий урізав дуба. | er
+passer l'arme à gauche | - | віддати кінці | Il a failli passer l'arme à gauche. | Він мало не віддав кінці. | au
+raccrocher les gants | - | покинути заняття | Le boxeur va raccrocher les gants. | Боксер завершує кар'єру. | final
+passer au peigne fin | - | ретельно перевірити | La maison a été passée au peigne fin. | Будинок ретельно обшукали. | gn
+péter les plombs | - | зірватися (розм.) | Je vais péter les plombs ! | Я зараз зірвуся! | on
+faire la grimace | - | кривитися | Il fait la grimace devant sa soupe. | Він кривиться над супом. | ss
+casser les pieds | - | діставати, набридати | Tu me casses les pieds ! | Ти мене дістав! | ss
+
+## money_idioms | Ідіоми про гроші | B2 | 18
+être plein aux as | - | мати грошей як полови | Il doit être plein aux as. | У нього, мабуть, грошей кури не клюють. | au
+être fauché | +être fauchée | сидіти без копійки | Je suis fatigué d'être fauché. | Я втомився сидіти без копійки. | ch
+jeter l'argent par les fenêtres | - | викидати гроші на вітер | Arrête de jeter l'argent par les fenêtres. | Досить викидати гроші на вітер. | er
+compter chaque sou | - | рахувати кожну копійку | On doit compter chaque sou. | Ми мусимо рахувати кожну копійку. | qu
+ruiner | - | розоряти | Ce voyage va nous ruiner. | Ця подорож нас розорить. | ui
+pour une bouchée de pain | - | за безцінь | Je l'ai eu pour une bouchée de pain. | Я купив це за безцінь. | in
+coûter les yeux de la tête | - | коштувати цілий статок | Ça coûte les yeux de la tête. | Це коштує цілий статок. | eu
+
+## money_people | Багаті й ощадливі | B2 | 18
+le radin | - | скнара | Quel radin, ton oncle ! | Ну й скнара твій дядько! | in
+près de ses sous | - | ощадливий, скупуватий | Mon voisin est près de ses sous. | Мій сусід скупуватий. | final
+aisé | +aisée | заможний | Il vient d'une famille aisée. | Він із заможної родини. | s_z
+le millionnaire | - | мільйонер | Le millionnaire vit simplement. | Мільйонер живе просто. | ill
+avare | - | скупий | Il est riche mais avare. | Він багатий, але скупий. | r
+dépensier | +dépensière | марнотратний | Ma fille est trop dépensière. | Моя донька надто марнотратна. | er
+fortuné | +fortunée | багатий, заможний | Son client est très fortuné. | Його клієнт дуже багатий. | u
+
+## cause_linkers | Причина і наслідок | B2 | 18
+voilà pourquoi | - | ось чому | Il pleut, voilà pourquoi je reste. | Дощить, ось чому я лишаюся. | oi
+en raison de | - | через, з причини | Fermé en raison de travaux. | Зачинено через ремонт. | s_z
+faute de | - | через брак | Je n'y vais pas, faute de temps. | Я не йду через брак часу. | au
+donc | - | отже | Je pense, donc je suis. | Я мислю, отже існую. | final_pron
+si bien que | - | так що | Il a couru, si bien qu'il est arrivé premier. | Він біг, так що прибув першим. | qu
+pour cette raison | - | з цієї причини | Pour cette raison, je refuse. | З цієї причини я відмовляюся. | c_s
+grâce à | - | завдяки | J'ai réussi grâce à toi. | Мені вдалося завдяки тобі. | r
+
+## heating | Опалення | B2 | 18
+le chauffage au sol | - | тепла підлога | Le chauffage au sol est agréable. | Тепла підлога приємна. | au
+la chaudière | - | котел | La chaudière est en panne. | Котел зламався. | ch
+le chauffage au gaz | - | газове опалення | On a le chauffage au gaz. | У нас газове опалення. | j
+le poêle à bois | - | дров'яна піч | Le poêle à bois réchauffe la pièce. | Дров'яна піч зігріває кімнату. | oi
+le chauffage urbain | - | централізоване опалення | L'immeuble a le chauffage urbain. | Будинок має централізоване опалення. | e_grave
+le robinet thermostatique | - | термостатичний клапан | Tourne le robinet thermostatique. | Поверни термостатичний клапан. | th
+la saison froide | - | холодна пора | La saison froide commence tôt. | Холодна пора починається рано. | s_z
+
+## smart_home | Розумний дім | B2 | 18
+le thermostat intelligent | - | розумний термостат | Le thermostat intelligent économise l'énergie. | Розумний термостат заощаджує енергію. | th
+la prise connectée | - | розумна розетка | La prise connectée éteint la lampe. | Розумна розетка вимикає лампу. | s_z
+le détecteur de mouvement | - | датчик руху | Le détecteur de mouvement s'allume. | Датчик руху вмикається. | oeu
+la domotique | - | автоматизація будинку | La domotique simplifie la vie. | Автоматизація будинку спрощує життя. | qu
+la commande à distance | - | дистанційне керування | La commande à distance est pratique. | Дистанційне керування зручне. | c_s
+l'ampoule connectée | f | розумна лампочка | L'ampoule connectée change de couleur. | Розумна лампочка змінює колір. | ou
+la sonnette à caméra | - | дзвінок з камерою | La sonnette à caméra filme la porte. | Дзвінок з камерою знімає двері. | e_acute
+
+## gardening2 | Сад і город | B2 | 18
+le carré potager | - | піднята грядка | Je plante des radis dans le carré potager. | Я саджу редиску на піднятій грядці. | er
+désherber | - | полоти | Il faut désherber le jardin. | Треба прополоти город. | e_acute
+l'arrosoir | m | лійка | L'arrosoir est vide. | Лійка порожня. | oi
+la tondeuse | - | газонокосарка | La tondeuse ne démarre pas. | Газонокосарка не заводиться. | eu
+semer | - | сіяти | On va semer des carottes. | Ми сіятимемо моркву. | e_caduc
+tailler les rosiers | - | обрізати троянди | En mars, on peut tailler les rosiers. | У березні можна обрізати троянди. | ill
+la haie | - | живопліт | La haie est trop haute. | Живопліт зависокий. | h_asp
+
+## allotment | Город за містом | B2 | 18
+le jardin ouvrier | - | дачна ділянка | On a un jardin ouvrier. | Ми маємо дачну ділянку. | er
+le jardin partagé | - | спільний город | Le jardin partagé est au bout de la rue. | Спільний город у кінці вулиці. | j
+la cabane de jardin | - | садова хатинка | La cabane de jardin est verte. | Садова хатинка зелена. | in
+le potager | - | город | Mon potager donne des tomates. | Мій город дає помідори. | e_caduc
+la plate-bande | - | клумба, грядка | Les tulipes sont dans la plate-bande. | Тюльпани на клумбі. | an
+la parcelle | - | ділянка | Notre parcelle est petite. | Наша ділянка мала. | c_s
+la serre de jardin | - | садова теплиця | La serre de jardin protège les plantes. | Садова теплиця захищає рослини. | r
+
+## allergies2 | Алергія й астма | B2 | 18
+la floraison | - | цвітіння | La floraison commence en avril. | Цвітіння починається у квітні. | s_z
+l'asthme | m | астма | Son asthme va mieux. | З його астмою краще. | e_muet
+l'inhalateur | m | інгалятор | N'oublie pas ton inhalateur. | Не забудь інгалятор. | final_pron
+l'allergie aux acariens | f | алергія на пилових кліщів | Il a une allergie aux acariens. | У нього алергія на пилових кліщів. | au
+la désensibilisation | - | десенсибілізація | La désensibilisation dure trois ans. | Десенсибілізація триває три роки. | tion
+l'antihistaminique | m | антигістамінний засіб | Prends un antihistaminique. | Випий антигістамінне. | qu
+l'urticaire | f | кропив'янка | J'ai une crise d'urticaire. | У мене кропив'янка. | e_grave
+
+## idioms17 | Ідіоми 17 | B2 | 18
+lever le camp | - | знятися з місця | Il est temps de lever le camp. | Час зніматися з місця. | er
+de mal en pis | - | дедалі гірше | Ça va de mal en pis. | Стає дедалі гірше. | final
+faire l'autruche | - | ховати голову в пісок | Ne fais pas l'autruche ! | Не ховай голови в пісок! | ch
+se le tenir pour dit | - | зарубати собі на носі | Il doit se le tenir pour dit. | Нехай зарубає собі на носі. | ou
+en faire une montagne | - | робити з мухи слона | Tu en fais une montagne. | Ти робиш з мухи слона. | gn
+avoir un déclic | - | раптом усе збагнути | J'ai fini par avoir un déclic. | До мене нарешті дійшло. | oi
+se heurter à un mur | - | наштовхнутися на стіну | On va se heurter à un mur. | Ми наштовхнемося на стіну. | h
+
+## neighbourhood | Наш район | B2 | 18
+la vie de quartier | - | життя району | J'aime la vie de quartier. | Люблю життя нашого району. | er
+le bistrot du coin | - | кав'ярня на розі | On mange au bistrot du coin. | Ми їмо в бістро на розі. | oin
+l'épicerie de nuit | f | нічна крамничка | L'épicerie de nuit ferme à deux heures. | Нічна крамничка зачиняється о другій. | ui
+l'embourgeoisement | m | джентрифікація | L'embourgeoisement chasse les pauvres. | Джентрифікація виганяє бідних. | oi
+le quartier résidentiel | - | житловий квартал | C'est un quartier résidentiel calme. | Це тихий житловий квартал. | final_pron
+la maison des associations | - | будинок громадських об'єднань | La maison des associations est ouverte. | Будинок об'єднань відчинено. | ss
+la fête des voisins | - | свято сусідів | La fête des voisins est en mai. | Свято сусідів у травні. | final
+
+## online_learning | Онлайн-навчання | B2 | 18
+apprendre à son rythme | - | вчитися у власному темпі | J'aime apprendre à mon rythme. | Люблю вчитися у власному темпі. | th
+la vidéo pédagogique | - | навчальне відео | Regarde cette vidéo pédagogique. | Подивися це навчальне відео. | qu
+faire des progrès | - | робити успіхи | Tu fais des progrès chaque semaine. | Ти щотижня робиш успіхи. | final
+l'autodiscipline | f | самодисципліна | Il manque d'autodiscipline. | Йому бракує самодисципліни. | c_s
+le forum | - | форум | Pose ta question sur le forum. | Постав запитання на форумі. | r
+le parcours d'apprentissage | - | навчальна траєкторія | Choisis ton parcours d'apprentissage. | Вибери свою навчальну траєкторію. | ss
+le test final | - | підсумковий тест | Le test final est facile. | Підсумковий тест легкий. | final_pron
+
+## it_ops2 | Планові роботи | B2 | 18
+l'entretien des serveurs | m | обслуговування серверів | L'entretien des serveurs a lieu la nuit. | Обслуговування серверів відбувається вночі. | oeu
+l'arrêt programmé | m | планове відключення | L'arrêt programmé dure une heure. | Планове відключення триває годину. | e_grave
+le calendrier de maintenance | - | графік обслуговування | Voici le calendrier de maintenance. | Ось графік обслуговування. | an
+la gestion des correctifs | - | керування виправленнями | La gestion des correctifs est automatique. | Керування виправленнями автоматичне. | on
+la planification des capacités | - | планування потужностей | La planification des capacités est difficile. | Планувати потужності важко. | tion
+le plan de reprise | - | план відновлення | Teste le plan de reprise. | Перевір план відновлення. | s_z
+la permanence | - | чергування | Qui assure la permanence ? | Хто чергує? | c_s
+
+## ai_eval2 | Оцінювання ШІ 2 | B2 | 18
+le critère d'évaluation | - | критерій оцінювання | Quel est le critère d'évaluation ? | Який критерій оцінювання? | tion
+le tableau des scores | - | рейтинг | Il est premier au tableau des scores. | Він перший у рейтингу. | au
+le modèle juge | - | модель-оцінювач | Le modèle juge note les réponses. | Модель-оцінювач ставить оцінки відповідям. | j
+la cohérence | - | узгодженість | La cohérence des notes est bonne. | Узгодженість оцінок добра. | an
+le contrôle aléatoire | - | вибіркова перевірка | On fait un contrôle aléatoire. | Ми робимо вибіркову перевірку. | oi
+la réponse de référence | - | еталонна відповідь | Compare avec la réponse de référence. | Порівняй з еталонною відповіддю. | on
+l'analyse des erreurs | f | аналіз помилок | L'analyse des erreurs est utile. | Аналіз помилок корисний. | oeu
+
+## ai_internals | Як влаштований ШІ | B2 | 18
+le neurone | - | нейрон | Chaque neurone reçoit des signaux. | Кожен нейрон отримує сигнали. | eu
+le mécanisme d'attention | - | механізм уваги | Le mécanisme d'attention relie les mots. | Механізм уваги пов'язує слова. | tion
+le transformeur | - | трансформер | Le transformeur date de 2017. | Трансформер з'явився 2017 року. | oeu
+la fonction d'activation | - | функція активації | Change la fonction d'activation. | Зміни функцію активації. | on
+la probabilité | - | імовірність | La probabilité est de dix pour cent. | Імовірність — десять відсотків. | e_acute
+la couche du réseau | - | шар мережі | Chaque couche du réseau est utile. | Кожен шар мережі корисний. | ch
+le gradient | - | градієнт | Le gradient est presque nul. | Градієнт майже нульовий. | final
+
+## docs_governance | Керування відкритим проєктом | B2 | 18
+le comité de direction | - | керівний комітет | Le comité de direction se réunit. | Керівний комітет збирається. | tion
+les statuts | m | статут | Les statuts sont publics. | Статут відкритий для всіх. | u
+le développeur principal | - | основний розробник | Le développeur principal a accepté. | Основний розробник погодився. | in
+le scrutin | - | голосування | Le scrutin dure une semaine. | Голосування триває тиждень. | r
+le consensus | - | консенсус | On cherche un consensus. | Ми шукаємо консенсус. | e_caduc
+la fondation | - | фонд | La fondation finance le projet. | Фонд фінансує проєкт. | on
+le droit de veto | - | право вето | Il a un droit de veto. | Він має право вето. | oi

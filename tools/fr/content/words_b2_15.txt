@@ -1,0 +1,145 @@
+# B2 частина 15. Формат як у words_0_a1_1.txt.
+
+## animal_idioms | Ідіоми з тваринами | B2 | 15
+il y a anguille sous roche | - | тут щось не чисто | Je crois qu'il y a anguille sous roche. | Гадаю, тут щось не чисто. | ill
+vendre la mèche | - | розкрити секрет | Qui a pu vendre la mèche ? | Хто міг розкрити секрет? | ch
+avoir une araignée au plafond | - | мати не всі вдома | Il doit avoir une araignée au plafond. | У нього, мабуть, не всі вдома. | gn
+une poule mouillée | - | боягуз | Paul est une poule mouillée. | Поль — боягуз. | u
+se coucher avec les poules | - | лягати спати з курми | Il aime se coucher avec les poules. | Він любить лягати спати з курми. | er
+donner de la confiture aux cochons | - | метати бісер перед свиньми | C'est donner de la confiture aux cochons. | Це метати бісер перед свиньми. | au
+le loup dans la bergerie | - | козел у городі | C'est mettre le loup dans la bergerie. | Це пустити козла в город. | j
+
+## mood_idioms | Ідіоми про настрій | B2 | 15
+être de mauvais poil | - | бути в поганому настрої | Je déteste être de mauvais poil. | Не люблю бути в поганому настрої. | oi
+avoir la pêche | - | бути повним енергії | Il faut avoir la pêche le matin. | Зранку треба бути повним енергії. | ch
+se lever du pied gauche | - | встати не з тієї ноги | Tu as dû te lever du pied gauche. | Ти, мабуть, устав не з тієї ноги. | er
+être aux anges | - | бути на сьомому небі | Elle va être aux anges ! | Вона буде на сьомому небі! | an
+avoir le cafard | - | нудьгувати, сумувати | En novembre, on peut avoir le cafard. | У листопаді буває сумно. | final_pron
+sauter de joie | - | стрибати з радості | Il a sauté de joie. | Він стрибав з радості. | au
+voir rouge | - | розлютитися | Ce bruit me fait voir rouge. | Цей шум мене бісить. | ou
+
+## life_goals | Цілі в житті | B2 | 15
+le but dans la vie | - | життєва мета | Quel est ton but dans la vie ? | Яка твоя життєва мета? | e_caduc
+la liste de rêves | - | список мрій | J'écris ma liste de rêves. | Я пишу список мрій. | e_grave
+le métier de rêve | - | робота мрії | Pilote, c'est mon métier de rêve. | Пілот — це робота моєї мрії. | e_acute
+s'épanouir | - | реалізувати себе, розквітати | Elle s'épanouit dans son travail. | Вона реалізує себе в роботі. | final_pron
+le sens de la vie | - | сенс життя | Il cherche le sens de la vie. | Він шукає сенс життя. | an
+l'ambition | f | амбіція | Elle a beaucoup d'ambition. | Вона дуже амбітна. | tion
+le projet de vie | - | життєвий план | Quel est votre projet de vie ? | Який у вас життєвий план? | r
+
+## inner_critic | Внутрішній критик | B2 | 15
+la voix intérieure | - | внутрішній голос | Ma voix intérieure dit non. | Мій внутрішній голос каже «ні». | oeu
+le doute | - | сумнів | Le doute m'empêche de dormir. | Сумнів не дає мені спати. | e_muet
+le perfectionnisme | - | перфекціонізм | Son perfectionnisme l'épuise. | Перфекціонізм її виснажує. | r
+le syndrome de l'imposteur | - | синдром самозванця | J'ai le syndrome de l'imposteur. | У мене синдром самозванця. | in
+se saboter | - | шкодити самому собі | Arrête de te saboter. | Досить шкодити самому собі. | er
+l'acceptation de soi | f | прийняття себе | L'acceptation de soi demande du temps. | Прийняття себе потребує часу. | oi
+la bienveillance | - | доброзичливість | Il parle avec bienveillance. | Він говорить доброзичливо. | ill
+
+## communication | Спілкування | B2 | 15
+parler à la première personne | - | говорити від першої особи | Essaie de parler à la première personne. | Спробуй говорити від першої особи. | e_grave
+l'écoute active | f | активне слухання | L'écoute active change tout. | Активне слухання все змінює. | ou
+le reproche | - | докір | Ce n'est pas un reproche. | Це не докір. | ch
+factuel | +factuelle | фактичний, по суті | Reste factuel, s'il te plaît. | Говори по суті, будь ласка. | final_pron
+le climat de confiance | - | атмосфера довіри | Il faut un climat de confiance. | Потрібна атмосфера довіри. | c_s
+dissiper un malentendu | - | розвіяти непорозуміння | Je veux dissiper un malentendu. | Я хочу розвіяти непорозуміння. | ss
+communicatif | +communicative | комунікабельний | Il est peu communicatif. | Він не дуже комунікабельний. | u
+
+## divorce | Розлучення | B2 | 15
+la garde des enfants | - | опіка над дітьми | Elle a la garde des enfants. | Діти під її опікою. | final
+la pension alimentaire | - | аліменти | Il verse une pension alimentaire. | Він платить аліменти. | on
+la séparation | - | розлука, окреме проживання | La séparation est récente. | Вони розійшлися нещодавно. | e_acute
+la garde alternée | - | почергова опіка | Ils ont choisi la garde alternée. | Вони обрали почергову опіку. | r
+l'ex-mari | m | колишній чоловік | Son ex-mari habite à Lille. | Її колишній чоловік живе в Ліллі. | r
+la famille recomposée | - | змішана родина | Nous sommes une famille recomposée. | Ми змішана родина. | ill
+le contrat de mariage | - | шлюбний договір | Ils ont signé un contrat de mariage. | Вони підписали шлюбний договір. | j
+
+## household_money | Сімейний бюджет | B2 | 15
+le budget familial | - | сімейний бюджет | Le budget familial est serré. | Сімейний бюджет обмежений. | final_pron
+les dépenses fixes | f | постійні витрати | Les dépenses fixes sont trop hautes. | Постійні витрати завеликі. | an
+boucler les fins de mois | - | зводити кінці з кінцями | On a du mal à boucler les fins de mois. | Нам важко зводити кінці з кінцями. | oi
+le bas de laine | - | заощадження «в панчосі» | Ma grand-mère a un bas de laine. | Моя бабуся має заощадження на чорний день. | e_caduc
+mettre de l'argent de côté | - | відкладати гроші | J'essaie de mettre de l'argent de côté. | Я намагаюся відкладати гроші. | j
+le fonds d'urgence | - | гроші на чорний день | Il faut un fonds d'urgence. | Треба мати гроші на чорний день. | c_s
+faire ses comptes | - | рахувати витрати | Je fais mes comptes le dimanche. | У неділю я рахую витрати. | on
+
+## debt | Борги | B2 | 15
+le découvert bancaire | - | овердрафт | Mon découvert bancaire est autorisé. | Мій овердрафт дозволено. | e_muet
+surendetté | +surendettée | у боргах понад силу | Ce couple est surendetté. | Ця пара у боргах понад силу. | u
+payer en plusieurs fois | - | платити частинами | On peut payer en plusieurs fois. | Можна платити частинами. | oeu
+le recouvrement | - | стягнення боргу | La société de recouvrement appelle. | Дзвонять із фірми зі стягнення боргів. | final
+la faillite personnelle | - | особисте банкрутство | Il est en faillite personnelle. | Він особистий банкрут. | ill
+l'impayé | m | несплачений рахунок | Vous avez un impayé. | Ви маєте несплачений рахунок. | in
+le créancier | - | кредитор | Le créancier veut son argent. | Кредитор хоче свої гроші. | er
+
+## online_shopping2 | Знижки й акції | B2 | 15
+le code promo | - | промокод | Entre le code promo ici. | Введи промокод тут. | e_caduc
+le prix barré | - | закреслена (стара) ціна | Regarde le prix barré. | Подивися на закреслену ціну. | e_acute
+la vente flash | - | блискавичний розпродаж | La vente flash dure deux heures. | Блискавичний розпродаж триває дві години. | an
+le produit d'appel | - | товар-приманка | C'est un produit d'appel. | Це товар-приманка. | ui
+le comparateur de prix | - | порівняння цін (сайт) | Regarde un comparateur de prix. | Подивися на сайті порівняння цін. | oeu
+la livraison gratuite | - | безкоштовна доставка | La livraison gratuite commence à trente euros. | Безкоштовна доставка — від тридцяти євро. | s_z
+le panier abandonné | - | покинутий кошик | Il a un panier abandonné. | У нього покинутий кошик. | er
+
+## delivery | Доставка | B2 | 15
+le coursier | - | кур'єр | Le coursier sonne à la porte. | Кур'єр дзвонить у двері. | ou
+le point de retrait | - | пункт видачі | Le point de retrait est fermé. | Пункт видачі зачинено. | oin
+le bon de livraison | - | накладна | Signez le bon de livraison. | Підпишіть накладну. | s_z
+la livraison express | - | термінова доставка | La livraison express coûte dix euros. | Термінова доставка коштує десять євро. | e_grave
+la tentative de livraison | - | спроба доставки | C'est la deuxième tentative de livraison. | Це друга спроба доставки. | on
+le créneau de livraison | - | інтервал доставки | Choisissez un créneau de livraison. | Виберіть інтервал доставки. | au
+l'avis de passage | m | повідомлення про візит кур'єра | J'ai trouvé un avis de passage. | Я знайшов повідомлення від кур'єра. | ss
+
+## gym2 | У спортзалі | B2 | 15
+le rameur | - | гребний тренажер | Le rameur fait travailler le dos. | Гребний тренажер тренує спину. | oeu
+l'haltère | m | гантеля | Cet haltère pèse dix kilos. | Ця гантеля важить десять кілограмів. | h
+le tapis de course | - | бігова доріжка | Je cours sur le tapis de course. | Я бігаю на біговій доріжці. | e_muet
+les courbatures | f | біль у м'язах | J'ai des courbatures partout. | У мене болять усі м'язи. | u
+le coach sportif | - | персональний тренер | Mon coach sportif est exigeant. | Мій тренер вимогливий. | ch
+l'échauffement | m | розминка | L'échauffement dure dix minutes. | Розминка триває десять хвилин. | final
+le programme d'entraînement | - | план тренувань | Suis ton programme d'entraînement. | Дотримуйся плану тренувань. | e_caduc
+
+## sports_injury | Спортивні травми | B2 | 15
+l'élongation | f | розтягнення м'яза | C'est une simple élongation. | Це просте розтягнення. | tion
+la rupture des ligaments | - | розрив зв'язок | C'est une rupture des ligaments. | Це розрив зв'язок. | final
+la luxation | - | вивих | La luxation de l'épaule fait mal. | Вивих плеча болючий. | on
+l'hématome | m | синець, гематома | Il a un gros hématome. | У нього велика гематома. | h
+la béquille d'appui | - | опорна милиця | Il marche avec une béquille d'appui. | Він ходить з милицею. | ui
+la rééducation | - | реабілітація | La rééducation dure trois mois. | Реабілітація триває три місяці. | e_acute
+le kinésithérapeute | - | фізіотерапевт | Mon kinésithérapeute est excellent. | Мій фізіотерапевт чудовий. | th
+
+## it_deploy2 | Безпечні релізи | B2 | 15
+le retour arrière | - | відкат | Le retour arrière est automatique. | Відкат автоматичний. | final_pron
+la version canari | - | канарковий реліз | La version canari est stable. | Канарковий реліз стабільний. | r
+l'environnement de production | m | продакшн-середовище | L'environnement de production est à jour. | Продакшн-середовище оновлено. | tion
+l'environnement de test | m | тестове середовище | Essaie dans l'environnement de test. | Спробуй у тестовому середовищі. | an
+le test rapide | - | димовий тест | Le test rapide passe. | Димовий тест проходить. | e_muet
+sans interruption de service | - | без простою | On déploie sans interruption de service. | Ми розгортаємо без простою. | in
+la version actuelle | - | поточна версія | Quelle est la version actuelle ? | Яка поточна версія? | on
+
+## it_seo | Пошукова оптимізація | B2 | 15
+le référencement | - | пошукова оптимізація | Le référencement prend du temps. | Пошукова оптимізація потребує часу. | c_s
+la position dans les résultats | - | позиція в пошуку | Notre position dans les résultats baisse. | Наша позиція в пошуку падає. | s_z
+la requête de recherche | - | пошуковий запит | Quelle est la requête de recherche ? | Який пошуковий запит? | qu
+le lien entrant | - | зворотне посилання | Un lien entrant vaut de l'or. | Зворотне посилання на вагу золота. | in
+la visibilité | - | видимість | La visibilité du site augmente. | Видимість сайту зростає. | e_acute
+la description de la page | - | опис сторінки | La description de la page est vide. | Опис сторінки порожній. | j
+le taux de clics | - | клікабельність | Le taux de clics a doublé. | Клікабельність подвоїлася. | au
+
+## ai_data_rights | Дані для навчання ШІ | B2 | 15
+le droit d'opposition | - | право на відмову | J'utilise mon droit d'opposition. | Я користуюся правом на відмову. | oi
+l'accord de licence | m | ліцензування, угода | Le journal a un accord de licence. | Газета має ліцензійну угоду. | c_s
+l'extraction de données | f | збирання даних | L'extraction de données est interdite. | Збирання даних заборонено. | final
+la rémunération | - | винагорода | Les auteurs demandent une rémunération. | Автори вимагають винагороди. | tion
+l'origine des données | f | походження даних | L'origine des données est inconnue. | Походження даних невідоме. | j
+le robot d'indexation | - | вебкраулер | Bloque ce robot d'indexation. | Заблокуй цей вебкраулер. | in
+l'œuvre protégée | f | захищений твір | C'est une œuvre protégée. | Це захищений твір. | oeu
+
+## docs_metadata | Метадані й класифікація | B2 | 15
+les métadonnées | f | метадані | Les métadonnées sont incomplètes. | Метадані неповні. | final
+la date de création | - | дата створення | Quelle est la date de création ? | Яка дата створення? | e_caduc
+le libellé | - | назва поля, підпис | Le libellé est trop long. | Назва поля задовга. | e_acute
+la catégorie | - | категорія | Choisis une catégorie. | Вибери категорію. | r
+la date de modification | - | дата зміни | La date de modification est récente. | Дата зміни недавня. | tion
+le niveau de confidentialité | - | рівень конфіденційності | Indique le niveau de confidentialité. | Вкажи рівень конфіденційності. | au
+le classement | - | класифікація, рейтинг | Le classement est automatique. | Класифікація автоматична. | ss

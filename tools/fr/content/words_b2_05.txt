@@ -1,0 +1,145 @@
+# B2 частина 5. Формат як у words_0_a1_1.txt.
+
+## idioms5 | Ідіоми 5 | B2 | 5
+sauver les meubles | - | врятувати що можна | On a sauvé les meubles. | Ми врятували що могли. | oeu
+remettre aux calendes grecques | - | відкладати в довгу шухляду | Il remet tout aux calendes grecques. | Він усе відкладає в довгу шухляду. | au
+porter malheur | - | приносити нещастя | Ne dis rien, ça porte malheur. | Мовчи, це приносить нещастя. | er
+jouer cartes sur table | - | грати відкритими картами | Je préfère jouer cartes sur table. | Я волію грати відкритими картами. | r
+sortir de ses gonds | - | вийти з себе | Il est sorti de ses gonds. | Він вийшов із себе. | final
+voir les choses en face | - | дивитися правді в очі | Il faut voir les choses en face. | Треба дивитися правді в очі. | oi
+enfoncer une porte ouverte | - | ломитися у відчинені двері | Tu enfonces une porte ouverte. | Ти ломишся у відчинені двері. | c_s
+
+## inversion | Наголос і заперечення | B2 | 5
+jamais je n'ai vu | - | ніколи я не бачив | Jamais je n'ai vu autant de neige. | Ніколи я не бачив стільки снігу. | j
+à peine arrivé | +à peine arrivée | щойно прибувши | À peine arrivé, il est reparti. | Щойно приїхавши, він знову поїхав. | e_grave
+ce n'est qu'alors que | - | лише тоді | Ce n'est qu'alors que j'ai compris. | Лише тоді я зрозумів. | qu
+non seulement | - | не лише | C'est non seulement beau, mais utile. | Це не лише гарно, а й корисно. | oeu
+ni l'un ni l'autre | - | ні той, ні інший | Je n'aime ni l'un ni l'autre. | Мені не подобається ні той, ні інший. | au
+certes | - | щоправда, звісно | C'est cher, certes, mais très bon. | Щоправда, дорого, але дуже смачно. | c_s
+aucunement | - | аж ніяк | Je ne suis aucunement fâché. | Я аж ніяк не злюся. | an
+
+## justice | Правосуддя | B2 | 5
+faire appel | - | подати апеляцію | Son avocat va faire appel. | Його адвокат подасть апеляцію. | final_pron
+l'accusé | m | обвинувачений | L'accusé reste silencieux. | Обвинувачений мовчить. | s_z
+la peine | - | міра покарання | Sa peine est de cinq ans. | Його покарання — п'ять років. | e_muet
+le sursis | - | умовний строк | Il a eu six mois avec sursis. | Він отримав шість місяців умовно. | u
+l'acquittement | m | виправдувальний вирок | L'avocat demande l'acquittement. | Адвокат просить виправдати підсудного. | qu
+le juré | - | присяжний | Chaque juré doit voter. | Кожен присяжний має голосувати. | e_acute
+la présomption d'innocence | - | презумпція невинуватості | Respectez la présomption d'innocence. | Поважайте презумпцію невинуватості. | tion
+
+## journalism | Журналістика | B2 | 5
+le journalisme d'enquête | - | журналістське розслідування | Elle fait du journalisme d'enquête. | Вона займається журналістськими розслідуваннями. | ou
+l'éditorial | m | редакційна стаття | L'éditorial est très critique. | Редакційна стаття дуже критична. | r
+la liberté de la presse | - | свобода преси | La liberté de la presse est menacée. | Свобода преси під загрозою. | ss
+l'informateur | m | інформатор | Son informateur reste anonyme. | Його інформатор лишається анонімним. | oeu
+la révélation | - | викриття | Cette révélation a choqué le pays. | Це викриття шокувало країну. | on
+la protection des sources | - | захист джерел | La protection des sources est un principe. | Захист джерел — це принцип. | tion
+le bouclage | - | здавання номера, дедлайн редакції | Le bouclage est à minuit. | Номер здають опівночі. | e_caduc
+
+## real_estate | Нерухомість | B2 | 5
+l'appartement en copropriété | m | квартира у власності | C'est un appartement en copropriété. | Це квартира у будинку співвласників. | an
+l'agent immobilier | m | рієлтор | L'agent immobilier a les clés. | Ключі в рієлтора. | er
+la commission d'agence | - | комісія агенції | La commission d'agence est élevée. | Комісія агенції висока. | ss
+le terrain à bâtir | - | ділянка під забудову | Ils ont acheté un terrain à bâtir. | Вони купили ділянку під забудову. | in
+le prêt immobilier | - | іпотека, кредит на житло | La banque refuse le prêt immobilier. | Банк відмовляє в іпотеці. | e_grave
+le cadastre | - | кадастр | Ce terrain est au cadastre. | Ця ділянка є в кадастрі. | r
+la visite du logement | - | огляд житла | La visite du logement est samedi. | Огляд житла в суботу. | s_z
+
+## temperament | Темперамент | B2 | 5
+colérique | - | холеричний, запальний | Mon chef est colérique. | Мій начальник запальний. | qu
+impulsif | +impulsive | імпульсивний | Il est trop impulsif. | Він надто імпульсивний. | final_pron
+introverti | +introvertie | інтровертний | Je suis plutôt introverti. | Я радше інтроверт. | in
+extraverti | +extravertie | екстравертний | Ma sœur est très extravertie. | Моя сестра дуже екстравертна. | r
+capricieux | +capricieuse | примхливий | Le petit est capricieux. | Малий примхливий. | eu
+réfléchi | +réfléchie | розважливий | C'est un garçon réfléchi. | Це розважливий хлопець. | ch
+soupe au lait | - | вибуховий (про людину) | Attention, elle est soupe au lait. | Обережно, вона спалахує як сірник. | au
+
+## healthcare | Медична система | B2 | 5
+la Sécurité sociale | - | державне медичне страхування | La Sécurité sociale rembourse la visite. | Державне страхування відшкодовує візит. | c_s
+le médecin traitant | - | сімейний лікар | Mon médecin traitant est en congé. | Мій сімейний лікар у відпустці. | final
+le ticket modérateur | - | доплата пацієнта | Le ticket modérateur reste à payer. | Залишається сплатити частку пацієнта. | oeu
+la carte Vitale | - | картка медичного страхування | Votre carte Vitale, s'il vous plaît. | Вашу страхову картку, будь ласка. | e_muet
+le forfait hospitalier | - | добова плата за лікарню | Le forfait hospitalier est payant. | Добове перебування в лікарні платне. | h
+l'aide à domicile | f | догляд удома | Ma grand-mère a une aide à domicile. | Моя бабуся має допомогу вдома. | e_grave
+le dépassement d'honoraires | - | доплата понад тариф | Il y a un dépassement d'honoraires. | Є доплата понад тариф. | ss
+
+## climate | Клімат | B2 | 5
+le réchauffement climatique | - | глобальне потепління | Le réchauffement climatique s'accélère. | Глобальне потепління пришвидшується. | ch
+l'effet de serre | m | парниковий ефект | L'effet de serre est naturel. | Парниковий ефект — природне явище. | e_caduc
+le niveau de la mer | - | рівень моря | Le niveau de la mer monte. | Рівень моря підіймається. | au
+l'objectif climatique | m | кліматична мета | L'objectif climatique est ambitieux. | Кліматична мета амбітна. | qu
+l'aridité | f | посушливість | L'aridité augmente dans le sud. | На півдні стає дедалі посушливіше. | e_acute
+le point de non-retour | - | точка неповернення | On approche du point de non-retour. | Ми наближаємося до точки неповернення. | oin
+la pluie torrentielle | - | злива | Une pluie torrentielle est tombée. | Пройшла злива. | ui
+
+## travel_trouble | Проблеми в подорожі | B2 | 5
+le vol annulé | - | скасований рейс | C'est le troisième vol annulé. | Це вже третій скасований рейс. | u
+la perte de bagages | - | втрата багажу | Je signale une perte de bagages. | Я повідомляю про втрату багажу. | j
+changer de billet | - | переоформити квиток | Puis-je changer de billet ? | Чи можу я переоформити квиток? | ill
+l'assurance annulation | f | страхування від скасування | J'ai pris une assurance annulation. | Я взяв страховку від скасування. | ss
+l'hébergement d'urgence | m | тимчасове житло | On nous offre un hébergement d'urgence. | Нам пропонують тимчасове житло. | h
+la zone à risque | - | небезпечна зона | Cette région est une zone à risque. | Цей регіон — небезпечна зона. | qu
+l'ambassade | f | посольство | Appelez l'ambassade d'Ukraine. | Зателефонуйте до посольства України. | an
+
+## workplace | Права працівника | B2 | 5
+le comité d'entreprise | - | рада працівників | Le comité d'entreprise organise la fête. | Рада працівників організовує свято. | s_z
+la convention collective | - | колективний договір | Lis ta convention collective. | Прочитай свій колективний договір. | on
+le droit aux congés | - | право на відпустку | Tout salarié a droit aux congés. | Кожен працівник має право на відпустку. | oi
+le syndicat | - | профспілка | Le syndicat appelle à la grève. | Профспілка закликає до страйку. | final
+le salaire minimum | - | мінімальна зарплата | Il touche le salaire minimum. | Він отримує мінімальну зарплату. | e_caduc
+l'avertissement écrit | m | письмова догана | J'ai reçu un avertissement écrit. | Я отримав письмову догану. | ss
+le licenciement | - | звільнення (з ініціативи роботодавця) | Son licenciement est injuste. | Його звільнення несправедливе. | c_s
+
+## gastronomy | Гастрономія | B2 | 5
+la spécialité locale | - | місцева страва | Goûtez la spécialité locale. | Скуштуйте місцеву страву. | e_acute
+l'arôme | m | аромат | J'adore l'arôme du café. | Обожнюю аромат кави. | e_muet
+le palais délicat | - | витончений смак (у людини) | Elle a un palais délicat. | Вона має витончений смак. | final
+la gastronomie | - | гастрономія | La gastronomie française est célèbre. | Французька гастрономія відома. | r
+le chef étoilé | - | шеф із зіркою Мішлен | Ce chef étoilé est très jeune. | Цей шеф із зіркою Мішлен дуже молодий. | oi
+la dégustation | - | дегустація | On organise une dégustation de vin. | Ми влаштовуємо дегустацію вина. | tion
+mijoter | - | тушкувати на малому вогні | Laissez mijoter une heure. | Тушкуйте годину. | er
+
+## debate2 | Дебати | B2 | 5
+la thèse | - | теза, дисертація | Il défend une thèse originale. | Він захищає оригінальну тезу. | th
+réfuter | - | спростувати | Je peux réfuter cet argument. | Я можу спростувати цей аргумент. | u
+la partie adverse | - | протилежна сторона | La partie adverse a répondu. | Протилежна сторона відповіла. | e_muet
+animer un débat | - | вести дебати | Elle va animer un débat ce soir. | Вона вестиме дебати сьогодні ввечері. | in
+le temps de parole | - | час на виступ | Le temps de parole est limité. | Час на виступ обмежено. | an
+le mot de la fin | - | заключне слово | Je vous laisse le mot de la fin. | Залишаю вам заключне слово. | e_caduc
+bien fondé | +bien fondée | обґрунтований | Votre critique est bien fondée. | Ваша критика обґрунтована. | on
+
+## it_api | API | B2 | 5
+le point d'accès API | - | ендпоінт | Ce point d'accès API est public. | Цей ендпоінт публічний. | oin
+le code de statut | - | код стану | Le code de statut est deux cents. | Код стану — двісті. | u
+la limite de requêtes | - | обмеження запитів | On a dépassé la limite de requêtes. | Ми перевищили ліміт запитів. | qu
+la clé API | - | ключ API | Ne publie pas ta clé API. | Не публікуй свій ключ API. | e_acute
+l'authentification | f | автентифікація | L'authentification a échoué. | Автентифікація не вдалася. | th
+le corps de la requête | - | тіло запиту | Le corps de la requête est vide. | Тіло запиту порожнє. | e_grave
+la pagination | - | посторінкова видача | La pagination commence à zéro. | Посторінкова видача починається з нуля. | j
+
+## it_logs | Логи і моніторинг | B2 | 5
+la surveillance | - | спостереження, моніторинг | Le serveur est sous surveillance. | Сервер під наглядом. | ill
+l'entrée de journal | f | запис у журналі | Cette entrée de journal est étrange. | Цей запис у журналі дивний. | ou
+le message d'alerte | - | попередження | Un message d'alerte s'affiche. | З'являється попередження. | ss
+signaler un incident | - | повідомити про збій | Il faut signaler un incident. | Про збій треба повідомити. | gn
+le taux d'erreur | - | частка помилок | Le taux d'erreur augmente. | Частка помилок зростає. | oeu
+l'horodatage | m | мітка часу | L'horodatage est faux. | Мітка часу неправильна. | h
+la rotation des journaux | - | ротація логів | Active la rotation des journaux. | Увімкни ротацію логів. | au
+
+## ai_rag | ШІ шукає у документах | B2 | 5
+le plongement lexical | - | ембединг | Chaque mot a un plongement lexical. | Кожне слово має ембединг. | final_pron
+le vecteur | - | вектор | Un vecteur contient des nombres. | Вектор містить числа. | oeu
+la base vectorielle | - | векторна база | La base vectorielle est rapide. | Векторна база швидка. | s_z
+la recherche par similarité | - | пошук за схожістю | La recherche par similarité marche bien. | Пошук за схожістю працює добре. | ch
+la base de connaissances | - | база знань | Consulte la base de connaissances. | Звернися до бази знань. | ss
+le fragment de texte | - | фрагмент тексту | Le modèle lit un fragment de texte. | Модель читає фрагмент тексту. | an
+la référence | - | посилання на джерело | Il manque une référence. | Бракує посилання на джерело. | c_s
+
+## docs_policy | Політики і правила | B2 | 5
+la politique interne | - | внутрішня політика | Notre politique interne est stricte. | Наша внутрішня політика сувора. | in
+le code de conduite | - | кодекс поведінки | Lisez le code de conduite. | Прочитайте кодекс поведінки. | ui
+la durée de conservation | - | строк зберігання | La durée de conservation est d'un an. | Строк зберігання — один рік. | tion
+l'obligation | f | зобов'язання, обов'язок | C'est une obligation légale. | Це юридичний обов'язок. | on
+le champ d'application | - | сфера дії | Le champ d'application est large. | Сфера дії широка. | ch
+l'infraction | f | порушення | Toute infraction sera punie. | Будь-яке порушення буде покаране. | r
+la période transitoire | - | перехідний період | La période transitoire finit en mai. | Перехідний період закінчується в травні. | oi
