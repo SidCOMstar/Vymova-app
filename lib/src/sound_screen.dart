@@ -27,6 +27,16 @@ Color _scoreColor(BuildContext context, int s) => s >= 85
     ? Colors.orange.shade800
     : Theme.of(context).colorScheme.error;
 
+/// Приклади для вступу: по парі з двох перших контрастів видання.
+String _introPairs() => isDe
+    ? 'schon і schön, Kirche і Kirsche'
+    : isEnglish
+    ? 'ship і sheep, west і vest'
+    : [
+        for (final c in soundContrasts.take(2))
+          '${c.pairs.first.a} і ${c.pairs.first.b}',
+      ].join(', ');
+
 /// Список звуків.
 class SoundListScreen extends StatefulWidget {
   const SoundListScreen({
@@ -58,12 +68,8 @@ class _SoundListScreenState extends State<SoundListScreen> {
         padding: const EdgeInsets.all(12),
         children: [
           Text(
-            isDe
-                ? 'Пари слів, що різняться одним звуком: schon і schön, '
-                      'Kirche і Kirsche. Спершу вчися чути різницю, потім '
-                      'вимовляти її.'
-                : 'Пари слів, що різняться одним звуком: ship і sheep, '
-                      'west і vest. Спершу вчися чути різницю, потім вимовляти її.',
+            'Пари слів, що різняться одним звуком: ${_introPairs()}. '
+            'Спершу вчися чути різницю, потім вимовляти її.',
             style: theme.textTheme.bodyLarge,
           ),
           const SizedBox(height: 12),

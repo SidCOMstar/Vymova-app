@@ -984,7 +984,7 @@ const _rewardsUk = {
   ),
 };
 
-const appVersion = '0.78.0';
+const appVersion = '0.78.1';
 
 List<Word> get allWords => [for (final g in groups) ...g.words];
 
@@ -1840,7 +1840,7 @@ void showAbout(BuildContext context) {
     builder: (context) => AlertDialog(
       title: Text(appName),
       content: Text(
-        'Версія $appVersion (прототип).\n\n'
+        'Версія $appVersion.\n\n'
         'Безкоштовно, без реклами, працює без інтернету. '
         'Відкритий код (GPL-3.0).\n\n'
         '$_credits',
