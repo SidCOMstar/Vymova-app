@@ -1,0 +1,145 @@
+# B2 частина 15. Формат як у words_0_a1_1.txt.
+
+## animal_idioms | Ідіоми з тваринами | B2 | 15
+qui_casca_l_asino | qui casca l'asino | - | ось де собака заритий | Ecco, qui casca l'asino! | Ось де собака заритий! | qu
+sputare_il_rospo | sputare il rospo | - | зізнатися, викласти все | Dai, devi sputare il rospo! | Ну ж бо, викладай усе! | r
+avere_grilli_per_la_testa | avere grilli per la testa | - | мати дивні ідеї | Smetti di avere grilli per la testa! | Викинь дурниці з голови! | doppie
+bagnato_come_un_pulcino | bagnato come un pulcino | - | мокрий як хлющ | Sono bagnato come un pulcino. | Я мокрий як хлющ. | gn
+andare_a_letto_con_le_galline | andare a letto con le galline | - | лягати спати з курми | Al nonno piace andare a letto con le galline. | Дідусь любить лягати спати з курми. | doppie
+dare_le_perle_ai_porci | dare le perle ai porci | - | метати бісер перед свиньми | Non dare le perle ai porci. | Не мечи бісеру перед свиньми. | ci
+mettere_il_lupo_a_guardia_delle_pecore | mettere il lupo a guardia delle pecore | - | пустити козла в город | È come mettere il lupo a guardia delle pecore. | Це як пустити козла в город. | gu
+
+## mood_idioms | Ідіоми про настрій | B2 | 15
+avere_la_luna_storta | avere la luna storta | - | бути не в гуморі | Oggi sembra avere la luna storta. | Сьогодні він, здається, не в гуморі. | r
+di_buon_umore | di buon umore | - | у доброму гуморі | Sono di buon umore. | Я в доброму гуморі. | -
+alzarsi_con_il_piede_sbagliato | alzarsi con il piede sbagliato | - | встати не з тієї ноги | Capita a tutti di alzarsi con il piede sbagliato. | Кожен буває не в гуморі. | gli
+al_settimo_cielo | al settimo cielo | - | на сьомому небі | È al settimo cielo! | Він на сьомому небі! | doppie
+col_cuore_a_pezzi | col cuore a pezzi | - | із розбитим серцем | È tornato col cuore a pezzi. | Він повернувся з розбитим серцем. | z
+non_stare_nella_pelle | non stare nella pelle | - | нетямитися від радості | I bambini sembrano non stare nella pelle. | Діти нетямляться від радості. | doppie
+fuori_di_se | fuori di sé | - | у нестямі (від злості) | È fuori di sé dalla rabbia. | Він у нестямі від злості. | r
+
+## life_goals | Цілі в житті | B2 | 15
+scopo_della_vita | lo scopo della vita | - | мета життя | Qual è lo scopo della vita? La pizza. | Яка мета життя? Піца. | art_lo
+lista_dei_desideri | la lista dei desideri | le liste dei desideri | список бажань | Parigi è nella mia lista dei desideri. | Париж є в моєму списку бажань. | s_z
+lavoro_dei_sogni | il lavoro dei sogni | - | робота мрії | Ho trovato il lavoro dei sogni. | Я знайшов роботу мрії. | gn
+realizzarsi | realizzarsi | - | самореалізуватися | Vuole realizzarsi nel lavoro. | Він хоче реалізувати себе в роботі. | z_dz
+senso_della_vita | il senso della vita | - | сенс життя | Il gatto conosce il senso della vita. | Кіт знає сенс життя. | doppie
+ambizione | l'ambizione | le ambizioni | амбіція | Ha una grande ambizione. | У нього велика амбіція. | z
+progetto_di_vita | il progetto di vita | i progetti di vita | життєвий план | È il nostro progetto di vita. | Це наш життєвий план. | doppie
+
+## inner_critic | Внутрішній критик | B2 | 15
+voce_interiore | la voce interiore | le voci interiori | внутрішній голос | La mia voce interiore è severa. | Мій внутрішній голос суворий. | ci
+insicurezza | l'insicurezza | le insicurezze | невпевненість | Nasconde la sua insicurezza. | Він приховує свою невпевненість. | z
+perfezionismo | il perfezionismo | - | перфекціонізм | Il perfezionismo mi blocca. | Перфекціонізм мене гальмує. | z
+sentirsi_un_impostore | sentirsi un impostore | - | почуватися самозванцем | È comune sentirsi un impostore. | Багато хто почувається самозванцем. | -
+farsi_del_male | farsi del male | - | поранитися, шкодити собі | Attento a non farti del male! | Обережно, не поранься! | r
+accettarsi | accettarsi | - | приймати себе | Bisogna accettarsi così. | Треба приймати себе таким. | doppie
+volersi_bene | volersi bene | - | любити себе; любити одне одного | È importante volersi bene. | Важливо любити себе. | r
+
+## communication | Спілкування | B2 | 15
+esprimere_i_propri_sentimenti | esprimere i propri sentimenti | - | висловлювати почуття | Impara a esprimere i propri sentimenti. | Він учиться висловлювати почуття. | -
+ascoltare_attentamente | ascoltare attentamente | - | уважно слухати | Sa ascoltare attentamente. | Він уміє уважно слухати. | doppie
+rimprovero | il rimprovero | i rimproveri | докір | Non è un rimprovero. | Це не докір. | stress3
+venire_al_dunque | venire al dunque | - | перейти до суті | Puoi venire al dunque? | Можеш перейти до суті? | qu
+clima_di_fiducia | il clima di fiducia | - | атмосфера довіри | C'è un clima di fiducia. | Панує атмосфера довіри. | cia
+chiarire | chiarire | - | з'ясувати, прояснити | Vorrei chiarire una cosa. | Я хотів би дещо прояснити. | ch
+socievole | socievole | - | товариський | È un cane socievole. | Це товариський собака. | stress3
+
+## divorce | Розлучення | B2 | 15
+affidamento | l'affidamento | gli affidamenti | опіка (над дитиною) | Hanno l'affidamento condiviso. | У них спільна опіка. | doppie
+alimenti | gli alimenti | - | аліменти | Paga gli alimenti ogni mese. | Він щомісяця платить аліменти. | -
+vivere_separati | vivere separati | - | жити окремо | Hanno deciso di vivere separati. | Вони вирішили жити окремо. | r
+guerra_legale | la guerra legale | le guerre legali | судова війна | È una guerra legale. | Це судова війна. | gu
+ex_marito | l'ex marito | gli ex mariti | колишній чоловік | L'ex marito ha tenuto il cane. | Колишній чоловік лишив собі собаку. | art_l
+separazione_legale | la separazione legale | le separazioni legali | юридичне роздільне проживання | Hanno chiesto la separazione legale. | Вони подали на роздільне проживання. | z
+accordo_prematrimoniale | l'accordo prematrimoniale | gli accordi prematrimoniali | шлюбний договір | Firmano un accordo prematrimoniale. | Вони підписують шлюбний договір. | doppie
+
+## household_money | Сімейний бюджет | B2 | 15
+bilancio_familiare | il bilancio familiare | i bilanci familiari | сімейний бюджет | Il bilancio familiare lo gestisce la nonna. | Сімейним бюджетом керує бабуся. | cia
+spese_fisse | le spese fisse | - | постійні витрати | Le spese fisse sono mille euro. | Постійні витрати — тисяча євро. | doppie
+soldi_per_la_spesa | i soldi per la spesa | - | гроші на продукти | Dove sono i soldi per la spesa? | Де гроші на продукти? | s_z
+mettere_da_parte | mettere da parte | - | відкладати (гроші) | Riesco a mettere da parte cento euro. | Мені вдається відкладати сто євро. | doppie
+piccole_spese | le piccole spese | - | дрібні витрати | Annoto anche le piccole spese. | Я записую навіть дрібні витрати. | doppie
+fondo_per_le_emergenze | il fondo per le emergenze | - | гроші на чорний день | Abbiamo un fondo per le emergenze. | У нас є гроші на чорний день. | z
+elenco_delle_spese | l'elenco delle spese | gli elenchi delle spese | список витрат | L'elenco delle spese è lungo. | Список витрат довгий. | doppie
+
+## debt | Борги | B2 | 15
+scoperto | lo scoperto | gli scoperti | овердрафт | La banca non concede lo scoperto. | Банк не дає овердрафту. | art_lo
+indebitarsi | indebitarsi | - | влізти в борги | Non conviene indebitarsi. | Не варто влазити в борги. | -
+pagamento_rateale | il pagamento rateale | i pagamenti rateali | оплата частинами | Accettano il pagamento rateale. | Приймають оплату частинами. | r
+recupero_crediti | il recupero crediti | - | стягнення боргу | Ha chiamato il recupero crediti. | Телефонували зі служби стягнення боргів. | -
+fallimento | il fallimento | i fallimenti | банкрутство; невдача | L'azienda è vicina al fallimento. | Фірма близька до банкрутства. | doppie
+mora_nei_pagamenti | la mora nei pagamenti | - | прострочення платежу | La mora nei pagamenti costa cara. | Прострочення платежів дорого коштує. | -
+sommerso_dai_debiti | sommerso dai debiti | - | у боргах по вуха | È sommerso dai debiti. | Він у боргах по вуха. | doppie
+
+## online_shopping2 | Знижки й акції | B2 | 15
+codice_sconto | il codice sconto | i codici sconto | промокод | Inserisci il codice sconto. | Введи промокод. | ci
+svendita | la svendita | le svendite | розпродаж | La svendita comincia sabato. | Розпродаж починається в суботу. | stress3
+offerta_speciale | l'offerta speciale | le offerte speciali | спеціальна пропозиція | È un'offerta speciale. | Це спеціальна пропозиція. | cia
+specchietto_per_le_allodole | lo specchietto per le allodole | - | приманка, заманлива пропозиція | È solo uno specchietto per le allodole. | Це лише приманка. | art_lo
+confrontare_i_prezzi | confrontare i prezzi | - | порівнювати ціни | Conviene confrontare i prezzi. | Варто порівнювати ціни. | z
+consegna_gratuita | la consegna gratuita | le consegne gratuite | безкоштовна доставка | La consegna gratuita parte da trenta euro. | Безкоштовна доставка від тридцяти євро. | gn
+a_meta_prezzo | a metà prezzo | - | за пів ціни | L'ho preso a metà prezzo. | Я взяв це за пів ціни. | z
+
+## delivery | Доставка | B2 | 15
+fattorino | il fattorino | i fattorini | кур'єр (з їжею) | Il fattorino ha mangiato una patatina. | Кур'єр з'їв одну картоплинку. | doppie
+punto_di_consegna | il punto di consegna | i punti di consegna | пункт видачі | Il punto di consegna è chiuso. | Пункт видачі зачинений. | gn
+bolla_di_consegna | la bolla di consegna | le bolle di consegna | накладна | Firmi la bolla di consegna. | Підпишіть накладну. | gn
+consegna_rapida | la consegna rapida | le consegne rapide | термінова доставка | Ho pagato la consegna rapida. | Я заплатив за термінову доставку. | gn
+in_arrivo | in arrivo | - | скоро прибуде, у дорозі | Il pacco è in arrivo. | Посилка в дорозі. | doppie
+fascia_oraria | la fascia oraria | le fasce orarie | часовий проміжок | Può scegliere la fascia oraria. | Ви можете вибрати часовий проміжок. | sc
+mancato_recapito | il mancato recapito | - | невдала спроба доставки | C'è un avviso di mancato recapito. | Є повідомлення про невдалу доставку. | r
+
+## gym2 | У спортзалі | B2 | 15
+sollevare_pesi | sollevare pesi | - | піднімати ваги | Mi piace sollevare pesi. | Я люблю піднімати ваги. | doppie
+manubrio_da_palestra | il manubrio da palestra | i manubri da palestra | гантеля | Il manubrio da palestra pesa dieci chili. | Гантеля важить десять кілограмів. | r
+tapis_roulant | il tapis roulant | i tapis roulant | бігова доріжка | Ogni sera uso il tapis roulant. | Щовечора я користуюся біговою доріжкою. | -
+dolori_muscolari | i dolori muscolari | - | біль у м'язах | Ho dolori muscolari ovunque. | У мене болять усі м'язи. | r
+allenatore_personale | l'allenatore personale | gli allenatori personali | персональний тренер | L'allenatore personale mangia un gelato. | Персональний тренер їсть морозиво. | doppie
+riscaldamento_muscolare | il riscaldamento muscolare | - | розминка | Prima fai il riscaldamento muscolare. | Спершу зроби розминку. | r
+scheda_di_allenamento | la scheda di allenamento | le schede di allenamento | план тренувань | Segui la scheda di allenamento. | Дотримуйся плану тренувань. | ch
+
+## sports_injury | Спортивні травми | B2 | 15
+stiramento | lo stiramento | gli stiramenti | розтягнення м'яза | Ha uno stiramento alla coscia. | У нього розтягнення м'яза стегна. | art_lo
+strappo | lo strappo | gli strappi | розрив м'яза | È uno strappo muscolare. | Це розрив м'яза. | art_lo
+distorsione | la distorsione | le distorsioni | вивих, розтягнення | È una distorsione alla caviglia. | Це розтягнення щиколотки. | r
+livido | il livido | i lividi | синець | Ho un livido enorme. | У мене величезний синець. | stress3
+legamento | il legamento | i legamenti | зв'язка (в суглобі) | Si è rotto un legamento. | Він порвав зв'язку. | -
+riabilitazione | la riabilitazione | le riabilitazioni | реабілітація | La riabilitazione dura sei mesi. | Реабілітація триває шість місяців. | z
+fisioterapia | la fisioterapia | le fisioterapie | фізіотерапія | Domani ho la fisioterapia. | Завтра в мене фізіотерапія. | accento_i
+
+## it_deploy2 | Безпечні релізи | B2 | 15
+in_due_ambienti | in due ambienti | - | у двох середовищах | Il sito gira in due ambienti. | Сайт працює у двох середовищах. | -
+a_piccoli_gruppi | a piccoli gruppi | - | малими групами | Lo attiviamo a piccoli gruppi. | Ми вмикаємо це малими групами. | doppie
+ambiente_di_produzione | l'ambiente di produzione | gli ambienti di produzione | продакшн-середовище | Non toccare l'ambiente di produzione! | Не чіпай продакшн! | z
+ambiente_di_prova | l'ambiente di prova | gli ambienti di prova | тестове середовище | Prova prima nell'ambiente di prova. | Спершу спробуй у тестовому середовищі. | art_l
+controllo_rapido | il controllo rapido | i controlli rapidi | димовий тест, швидка перевірка | Basta un controllo rapido. | Досить швидкої перевірки. | doppie
+senza_interruzioni | senza interruzioni | - | без простою | L'aggiornamento avviene senza interruzioni. | Оновлення відбувається без простою. | z
+versione_in_uso | la versione in uso | le versioni in uso | поточна версія | Qual è la versione in uso? | Яка поточна версія? | s_z
+
+## it_seo | Пошукова оптимізація | B2 | 15
+farsi_trovare_online | farsi trovare online | - | бути помітним у пошуку | Ogni negozio vuole farsi trovare online. | Кожна крамниця хоче, щоб її знаходили в мережі. | r
+posizionamento | il posizionamento | i posizionamenti | позиція в пошуку | Il posizionamento è migliorato. | Позиція в пошуку покращилася. | z
+parola_chiave | la parola chiave | le parole chiave | ключове слово | Scegli la parola chiave. | Вибери ключове слово. | ch
+link_in_entrata | il link in entrata | i link in entrata | зворотне посилання | Ogni link in entrata aiuta. | Кожне зворотне посилання допомагає. | -
+in_prima_pagina | in prima pagina | - | на першій сторінці | Siamo in prima pagina! | Ми на першій сторінці! | gi
+anteprima | l'anteprima | le anteprime | попередній перегляд | Guarda l'anteprima. | Подивися попередній перегляд. | art_l
+percentuale_di_clic | la percentuale di clic | le percentuali di clic | клікабельність | La percentuale di clic è bassa. | Клікабельність низька. | ci
+
+## ai_data_rights | Дані для навчання ШІ | B2 | 15
+negare_il_consenso | negare il consenso | - | відмовити у згоді | Puoi negare il consenso. | Можеш відмовити у згоді. | -
+concessione_di_licenza | la concessione di licenza | le concessioni di licenza | ліцензування | La concessione di licenza costa. | Ліцензування коштує грошей. | z
+raccogliere_dati_dal_web | raccogliere dati dal web | - | збирати дані з мережі | È facile raccogliere dati dal web. | Збирати дані з мережі легко. | gli
+compenso | il compenso | i compensi | винагорода, гонорар | L'autore chiede un compenso. | Автор просить гонорар. | -
+provenienza | la provenienza | le provenienze | походження | La provenienza dei dati è ignota. | Походження даних невідоме. | z
+robot_di_ricerca | il robot di ricerca | i robot di ricerca | пошуковий робот | Blocca il robot di ricerca. | Заблокуй пошукового робота. | ci
+autore_originale | l'autore originale | gli autori originali | автор оригіналу | Chi è l'autore originale? | Хто автор оригіналу? | gi
+
+## docs_metadata | Метадані й класифікація | B2 | 15
+metadati | i metadati | - | метадані | I metadati raccontano tutto. | Метадані розповідають усе. | -
+data_di_creazione | la data di creazione | le date di creazione | дата створення | La data di creazione è sbagliata. | Дата створення неправильна. | z
+etichetta_del_file | l'etichetta del file | le etichette del file | мітка файлу | Aggiungi un'etichetta del file. | Додай мітку файлу. | ch
+categoria | la categoria | le categorie | категорія | Scegli una categoria. | Вибери категорію. | accento_i
+data_di_modifica | la data di modifica | le date di modifica | дата зміни | Ordina per data di modifica. | Упорядкуй за датою зміни. | -
+livello_di_riservatezza | il livello di riservatezza | i livelli di riservatezza | рівень конфіденційності | Il livello di riservatezza è alto. | Рівень конфіденційності високий. | z
+classificazione | la classificazione | le classificazioni | класифікація | La classificazione è automatica. | Класифікація автоматична. | z

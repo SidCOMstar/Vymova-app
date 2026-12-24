@@ -1,0 +1,145 @@
+# B2 частина 2. Формат як у words_0_a1_1.txt.
+
+## idioms2 | Ідіоми 2 | B2 | 2
+a_scatola_chiusa | a scatola chiusa | - | наосліп, не бачивши (купувати) | Non comprare a scatola chiusa! | Не купуй кота в мішку! | ch
+fare_centro | fare centro | - | влучити в саму точку | Hai saputo fare centro! | Ти влучив у саму точку! | ci
+avere_fortuna_sfacciata | avere fortuna sfacciata | - | мати шалене везіння | Bisogna avere fortuna sfacciata! | Для цього треба мати шалене везіння! | cia
+via_libera | via libera | - | шлях вільний, дозвіл | Abbiamo il via libera! | Нам дали зелене світло! | accento_i
+prendere_in_giro | prendere in giro | - | глузувати, водити за ніс | Mi vuoi prendere in giro? | Ти з мене глузуєш? | gi
+rompersi_la_testa | rompersi la testa | - | ламати голову | È inutile rompersi la testa. | Марно ламати голову. | r
+vivi_e_lascia_vivere | vivi e lascia vivere | - | живи й дай жити іншим | Il mio motto è: vivi e lascia vivere. | Моє гасло: живи й дай жити іншим. | sc
+
+## phrasal2 | Корисні дієслова B2 | B2 | 2
+insistere | insistere | - | наполягати | È inutile insistere. | Марно наполягати. | stress3
+cedere | cedere | - | поступатися | Non voglio cedere. | Я не хочу поступатися. | stress3
+venirsi_incontro | venirsi incontro | - | іти назустріч одне одному | I due hanno deciso di venirsi incontro. | Вони вирішили піти назустріч одне одному. | r
+rivelarsi | rivelarsi | - | виявитися | Può rivelarsi un errore. | Це може виявитися помилкою. | -
+ponderare | ponderare | - | зважувати, обдумувати | Bisogna ponderare ogni scelta. | Треба зважувати кожен вибір. | r
+revocare | revocare | - | відкликати, скасовувати | Hanno deciso di revocare la multa. | Вирішили скасувати штраф. | -
+gestire | gestire | - | керувати, давати раду | So gestire lo stress. | Я вмію давати раду стресу. | gi
+
+## hedging | Обережні формулювання | B2 | 2
+puo_darsi | può darsi | - | можливо, може бути | Può darsi che piova. | Можливо, піде дощ. | accento
+a_quanto_sembra | a quanto sembra | - | схоже | A quanto sembra non viene nessuno. | Схоже, ніхто не прийде. | qu
+in_un_certo_senso | in un certo senso | - | певною мірою | In un certo senso hai ragione. | Певною мірою ти маєш рацію. | ci
+per_cosi_dire | per così dire | - | так би мовити | È un artista, per così dire. | Він, так би мовити, художник. | r
+presumibilmente | presumibilmente | - | імовірно | È presumibilmente un errore. | Це, імовірно, помилка. | s_z
+per_quanto_ne_so | per quanto ne so | - | наскільки я знаю | Per quanto ne so, è sposato. | Наскільки я знаю, він одружений. | qu
+in_determinate_circostanze | in determinate circostanze | - | за певних обставин | Succede solo in determinate circostanze. | Це буває лише за певних обставин. | z
+
+## negotiation | Переговори | B2 | 2
+negoziare | negoziare | - | вести переговори | Con mio figlio devo negoziare tutto. | Із сином мені треба домовлятися про все. | z
+fare_un_offerta | fare un'offerta | - | зробити пропозицію | Vorrei fare un'offerta. | Я хотів би зробити пропозицію. | doppie
+concessione | la concessione | le concessioni | поступка | È la mia ultima concessione. | Це моя остання поступка. | doppie
+intesa | l'intesa | le intese | згода, порозуміння | Abbiamo raggiunto un'intesa. | Ми дійшли згоди. | s_z
+condizione | la condizione | le condizioni | умова; стан | Accetto, ma con una condizione. | Я згоден, але за однієї умови. | z
+margine_di_trattativa | il margine di trattativa | i margini di trattativa | простір для переговорів | C'è un margine di trattativa? | Є простір для переговорів? | doppie
+venire_a_patti | venire a patti | - | домовлятися, іти на компроміс | Dobbiamo venire a patti. | Нам треба домовитися. | doppie
+
+## relationships | Стосунки | B2 | 2
+relazione | la relazione | le relazioni | стосунки; доповідь | È una relazione seria. | Це серйозні стосунки. | z
+relazione_a_distanza | la relazione a distanza | le relazioni a distanza | стосунки на відстані | Una relazione a distanza è difficile. | Стосунки на відстані — це важко. | z
+separazione | la separazione | le separazioni | розставання | La separazione è stata dolorosa. | Розставання було болісним. | z
+convivenza | la convivenza | le convivenze | спільне життя | La convivenza funziona bene. | Спільне життя складається добре. | z
+comprensione | la comprensione | - | розуміння | Grazie per la comprensione. | Дякую за розуміння. | -
+allontanarsi | allontanarsi | - | віддалятися | Non allontanarti troppo! | Не відходь далеко! | doppie
+suoceri | i suoceri | - | батьки чоловіка чи дружини | I suoceri arrivano domani. Aiuto! | Завтра приїжджають свекри. Рятуйте! | stress3
+
+## politics | Політика і новини | B2 | 2
+governo | il governo | i governi | уряд | Il governo è caduto di nuovo. | Уряд знову впав. | r
+opposizione | l'opposizione | le opposizioni | опозиція | L'opposizione protesta. | Опозиція протестує. | z
+deputato | il deputato | i deputati | депутат | Il deputato dorme in aula. | Депутат спить у залі засідань. | -
+maggioranza | la maggioranza | le maggioranze | більшість | La maggioranza ha votato sì. | Більшість проголосувала «за». | cia
+disegno_di_legge | il disegno di legge | i disegni di legge | законопроєкт | Il disegno di legge è pronto. | Законопроєкт готовий. | gn
+sindaco | il sindaco | i sindaci | мер | Il sindaco ha ballato in piazza. | Мер танцював на площі. | stress3
+democrazia | la democrazia | le democrazie | демократія | La democrazia è fragile. | Демократія крихка. | accento_i
+
+## law2 | Закон і суд | B2 | 2
+giustizia | la giustizia | - | справедливість, правосуддя | Voglio giustizia! | Я хочу справедливості! | cia
+giudice | il giudice | i giudici | суддя (у суді) | Il giudice ha riso. | Суддя засміявся. | stress3
+pubblico_ministero | il pubblico ministero | i pubblici ministeri | прокурор | Il pubblico ministero ha una domanda. | Прокурор має запитання. | doppie
+sentenza | la sentenza | le sentenze | вирок, рішення суду | La sentenza arriva domani. | Вирок буде завтра. | z
+causa_civile | la causa civile | le cause civili | цивільний позов | È una causa civile. | Це цивільна справа. | ci
+testimoniare | testimoniare | - | свідчити | Deve testimoniare in tribunale. | Він має свідчити в суді. | r
+colpevole | colpevole | - | винний | Il gatto è colpevole. | Кіт винен. | stress3
+
+## economy | Економіка і фінанси | B2 | 2
+economia | l'economia | le economie | економіка | L'economia cresce poco. | Економіка росте повільно. | accento_i
+disoccupazione | la disoccupazione | - | безробіття | La disoccupazione è in calo. | Безробіття знижується. | z
+imposta | l'imposta | le imposte | податок | È una nuova imposta. | Це новий податок. | art_l
+congiuntura | la congiuntura | le congiunture | економічна кон'юнктура | La congiuntura è favorevole. | Кон'юнктура сприятлива. | cia
+bilancio_dello_stato | il bilancio dello Stato | - | державний бюджет | Il bilancio dello Stato è in deficit. | Державний бюджет у дефіциті. | cia
+interessi | gli interessi | - | відсотки (банківські) | Gli interessi sono alti. | Відсотки високі. | doppie
+crescita | la crescita | le crescite | зростання | La crescita è lenta. | Зростання повільне. | stress3
+
+## abroad2 | Життя за кордоном | B2 | 2
+emigrare | emigrare | - | емігрувати | Molti hanno dovuto emigrare. | Багато хто мусив емігрувати. | -
+nostalgia_di_casa | la nostalgia di casa | - | туга за домом | Ho nostalgia di casa. | Я сумую за домом. | accento_i
+shock_culturale | lo shock culturale | - | культурний шок | Il caffè a un euro: che shock culturale! | Кава за євро: оце культурний шок! | art_lo
+adattarsi | adattarsi | - | пристосовуватися | È difficile adattarsi al clima. | Важко пристосуватися до клімату. | doppie
+passaporto_italiano | il passaporto italiano | i passaporti italiani | італійський паспорт | Finalmente ho il passaporto italiano! | Нарешті я маю італійський паспорт! | doppie
+visto_di_lavoro | il visto di lavoro | i visti di lavoro | робоча віза | Il visto di lavoro è pronto. | Робоча віза готова. | r
+abitanti_del_posto | gli abitanti del posto | - | місцеві мешканці | Chiedi agli abitanti del posto. | Спитай місцевих. | -
+
+## writing | Письмо і стиль | B2 | 2
+formulare | formulare | - | формулювати | Non so come formulare la domanda. | Не знаю, як сформулювати запитання. | r
+prima_stesura | la prima stesura | le prime stesure | перша чернетка | È solo la prima stesura. | Це лише перша чернетка. | s_z
+rielaborare | rielaborare | - | переробляти | Devo rielaborare il testo. | Мені треба переробити текст. | r
+traccia_del_testo | la traccia del testo | le tracce del testo | план тексту | Prima scrivi la traccia del testo. | Спершу напиши план тексту. | cia
+modo_di_esprimersi | il modo di esprimersi | - | манера висловлюватися | Ha un modo di esprimersi elegante. | У нього елегантна манера висловлюватися. | r
+virgolette | le virgolette | - | лапки | Mancano le virgolette. | Бракує лапок. | doppie
+punteggiatura | la punteggiatura | - | пунктуація | La punteggiatura salva la vita. | Пунктуація рятує життя. | cia
+
+## presentation | Презентація | B2 | 2
+proiettare_le_diapositive | proiettare le diapositive | - | показувати слайди | Non riesco a proiettare le diapositive. | Мені не вдається показати слайди. | doppie
+diapositiva | la diapositiva | le diapositive | слайд | Passiamo alla prossima diapositiva. | Перейдімо до наступного слайда. | s_z
+presenti | i presenti | - | присутні | Saluto tutti i presenti. | Вітаю всіх присутніх. | s_z
+per_concludere | per concludere | - | на завершення | Per concludere, una battuta. | На завершення — жарт. | r
+illustrare | illustrare | - | пояснювати наочно, ілюструвати | Vorrei illustrare il progetto. | Я хотів би показати проєкт. | doppie
+proiettore | il proiettore | i proiettori | проєктор | Il proiettore non si accende. | Проєктор не вмикається. | doppie
+dispensa_stampata | la dispensa stampata | le dispense stampate | роздатковий матеріал | Ecco la dispensa stampata. | Ось роздатковий матеріал. | -
+
+## it_devops | IT: випуск і підтримка | B2 | 2
+rilasciare | rilasciare | - | випускати (версію) | Vogliamo rilasciare oggi. | Ми хочемо випустити сьогодні. | sc
+manutenzione | la manutenzione | le manutenzioni | технічне обслуговування | Il sito è in manutenzione. | Сайт на обслуговуванні. | z
+monitoraggio | il monitoraggio | i monitoraggi | моніторинг | Il monitoraggio è attivo. | Моніторинг увімкнено. | cia
+interruzione_del_servizio | l'interruzione del servizio | le interruzioni del servizio | перерва в роботі сервісу | L'interruzione del servizio è finita. | Перерва в роботі закінчилася. | z
+di_turno | di turno | - | на чергуванні | Chi è di turno stanotte? | Хто чергує сьогодні вночі? | r
+automazione | l'automazione | le automazioni | автоматизація | L'automazione ci fa dormire. | Автоматизація дає нам поспати. | z
+in_produzione | in produzione | - | у продакшні | Non provare niente in produzione! | Не експериментуй у продакшні! | z
+
+## it_arch | IT: архітектура | B2 | 2
+architettura_software | l'architettura software | - | архітектура ПЗ | L'architettura software è complessa. | Архітектура ПЗ складна. | ch
+microservizio | il microservizio | i microservizi | мікросервіс | Ogni microservizio fa una cosa sola. | Кожен мікросервіс робить лише одне. | z
+monolite | il monolite | i monoliti | моноліт | Il vecchio monolite funziona ancora. | Старий моноліт іще працює. | stress3
+dipendere | dipendere | - | залежати | Non deve dipendere dalla rete. | Він не має залежати від мережі. | stress3
+disaccoppiare | disaccoppiare | - | роз'єднувати (модулі) | Meglio disaccoppiare i moduli. | Краще роз'єднати модулі. | doppie
+strato | lo strato | gli strati | шар | È uno strato in più. | Це зайвий шар. | art_lo
+bilanciamento_del_carico | il bilanciamento del carico | - | балансування навантаження | Il bilanciamento del carico aiuta. | Балансування навантаження допомагає. | cia
+
+## ai_agents | ШІ: агенти й інструменти | B2 | 2
+agente_ia | l'agente IA | gli agenti IA | ШІ-агент | L'agente IA prenota il volo. | ШІ-агент бронює рейс. | gi
+chiamata_a_uno_strumento | la chiamata a uno strumento | le chiamate a uno strumento | виклик інструмента | È una chiamata a uno strumento. | Це виклик інструмента. | ch
+svolgere | svolgere | - | виконувати (завдання) | Deve svolgere tre compiti. | Він має виконати три завдання. | stress3
+passaggio_intermedio | il passaggio intermedio | i passaggi intermedi | проміжний крок | Mostra ogni passaggio intermedio. | Покажи кожен проміжний крок. | cia
+agire_da_solo | agire da solo | - | діяти самостійно | Può agire da solo. | Він може діяти самостійно. | gi
+autorizzazione | l'autorizzazione | le autorizzazioni | дозвіл | Chiede l'autorizzazione. | Він просить дозволу. | z
+lista_delle_attivita | la lista delle attività | le liste delle attività | список завдань | La lista delle attività è lunga. | Список завдань довгий. | doppie
+
+## ai_ethics | ШІ: безпека й етика | B2 | 2
+etica | l'etica | - | етика | L'etica non è un optional. | Етика — не додаткова опція. | stress3
+responsabile | responsabile | - | відповідальний | Chi è responsabile? | Хто відповідальний? | stress3
+trasparenza | la trasparenza | - | прозорість | Chiediamo più trasparenza. | Ми вимагаємо більшої прозорості. | z
+discriminazione | la discriminazione | le discriminazioni | дискримінація | È una forma di discriminazione. | Це форма дискримінації. | z
+abuso | l'abuso | gli abusi | зловживання | È un abuso di potere. | Це зловживання владою. | s_z
+rendere_conto | rendere conto | - | звітувати, відповідати | A chi deve rendere conto? | Перед ким він має звітувати? | r
+regolamentazione | la regolamentazione | le regolamentazioni | регулювання | Serve una regolamentazione chiara. | Потрібне чітке регулювання. | z
+
+## docs_spec | Документація: специфікація | B2 | 2
+specifica | la specifica | le specifiche | специфікація | La specifica è di cento pagine. | Специфікація на сто сторінок. | stress3
+esigenza | l'esigenza | le esigenze | потреба, вимога | Capisco la tua esigenza. | Я розумію твою потребу. | z
+vincolante | vincolante | - | обов'язковий (юридично) | L'accordo è vincolante. | Угода обов'язкова до виконання. | -
+criterio_di_accettazione | il criterio di accettazione | i criteri di accettazione | критерій приймання | Manca il criterio di accettazione. | Бракує критерію приймання. | z
+caso_d_uso | il caso d'uso | i casi d'uso | сценарій використання | Descrivi il caso d'uso. | Опиши сценарій використання. | s_z
+formato_dei_dati | il formato dei dati | i formati dei dati | формат даних | Il formato dei dati è cambiato. | Формат даних змінився. | -
+univoco | univoco | - | однозначний, унікальний | Il codice è univoco. | Код унікальний. | stress3

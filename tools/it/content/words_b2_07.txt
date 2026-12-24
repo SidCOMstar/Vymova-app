@@ -1,0 +1,145 @@
+# B2 частина 7. Формат як у words_0_a1_1.txt.
+
+## idioms7 | Ідіоми 7 | B2 | 7
+vivere_alla_grande | vivere alla grande | - | жити на широку ногу | Gli piace vivere alla grande. | Він любить жити на широку ногу. | doppie
+cercare_un_ago_nel_pagliaio | cercare un ago nel pagliaio | - | шукати голку в сіні | È come cercare un ago nel pagliaio. | Це як шукати голку в сіні. | gli
+a_occhi_chiusi | a occhi chiusi | - | із заплющеними очима, легко | Lo so fare a occhi chiusi. | Я вмію робити це із заплющеними очима. | ch
+mettere_il_becco | mettere il becco | - | встрявати | Non mettere il becco nei miei affari! | Не встрявай у мої справи! | doppie
+pesce_d_aprile | il pesce d'aprile | i pesci d'aprile | першоквітневий жарт | Era solo un pesce d'aprile! | Це був лише першоквітневий жарт! | sc
+a_quattr_occhi | a quattr'occhi | - | віч-на-віч | Vorrei parlarti a quattr'occhi. | Я хотів би поговорити з тобою віч-на-віч. | qu
+stare_sulle_spine | stare sulle spine | - | сидіти як на голках | Non mi fare stare sulle spine! | Не змушуй мене сидіти як на голках! | doppie
+
+## participles | Герундій і дієприкметник | B2 | 7
+appena_tornato | appena tornato | - | щойно повернувшись | Appena tornato, ho dormito. | Щойно повернувшись, я ліг спати. | doppie
+per_essere_precisi | per essere precisi | - | точніше кажучи | È tardi, per essere precisi le due. | Пізно, точніше кажучи друга. | doppie
+a_parte_questo | a parte questo | - | окрім того | A parte questo, tutto bene. | Окрім того, все добре. | qu
+in_fondo | in fondo | - | по суті; у кінці | In fondo è una brava persona. | По суті він добра людина. | -
+a_rigor_di_logica | a rigor di logica | - | строго кажучи, за логікою | A rigor di logica hai torto. | Строго кажучи, ти не маєш рації. | gi
+ridendo | ridendo | - | сміючись | È uscito ridendo. | Він вийшов, сміючись. | -
+appena_dipinto | appena dipinto | - | щойно пофарбований | Attento, è appena dipinto! | Обережно, щойно пофарбовано! | doppie
+
+## mental_health | Психічне здоров'я | B2 | 7
+depressione | la depressione | le depressioni | депресія | La depressione si può curare. | Депресію можна лікувати. | doppie
+disturbo_d_ansia | il disturbo d'ansia | i disturbi d'ansia | тривожний розлад | Soffre di un disturbo d'ansia. | Він страждає на тривожний розлад. | r
+seduta_di_terapia | la seduta di terapia | le sedute di terapia | сеанс терапії | Ho una seduta di terapia alle tre. | О третій у мене сеанс терапії. | -
+gruppo_di_auto_aiuto | il gruppo di auto-aiuto | i gruppi di auto-aiuto | група взаємодопомоги | Il gruppo di auto-aiuto si vede il giovedì. | Група взаємодопомоги збирається в четвер. | doppie
+attacco_di_panico | l'attacco di panico | gli attacchi di panico | панічна атака | È stato un attacco di panico. | Це була панічна атака. | doppie
+resilienza | la resilienza | - | психологічна стійкість | La resilienza si impara. | Стійкості можна навчитися. | z
+pregiudizio_sociale | il pregiudizio sociale | i pregiudizi sociali | суспільне тавро | C'è ancora un forte pregiudizio sociale. | Досі є сильне суспільне тавро. | cia
+
+## influencers | Блогери і соцмережі | B2 | 7
+influencer | l'influencer | gli influencer | інфлюенсер | L'influencer fotografa la pasta fredda. | Інфлюенсер фотографує холодну пасту. | ci
+sponsorizzazione | la sponsorizzazione | le sponsorizzazioni | спонсорство | È una sponsorizzazione. | Це спонсорство. | z
+sponsorizzato | sponsorizzato | - | спонсорований | Il post è sponsorizzato. | Допис спонсорований. | z_dz
+numero_di_seguaci | il numero di seguaci | - | кількість підписників | Il numero di seguaci è salito. | Кількість підписників зросла. | gu
+segnalare_la_pubblicita | segnalare la pubblicità | - | позначати рекламу | È obbligatorio segnalare la pubblicità. | Рекламу треба позначати. | gn
+contenuti | i contenuti | - | контент | Crea contenuti ogni giorno. | Він щодня створює контент. | -
+fascia_d_eta | la fascia d'età | le fasce d'età | вікова група | La fascia d'età è molto larga. | Вікова група дуже широка. | sc
+
+## tourism | Туризм | B2 | 7
+turismo_di_massa | il turismo di massa | - | масовий туризм | Venezia soffre per il turismo di massa. | Венеція потерпає від масового туризму. | doppie
+sovraffollato | sovraffollato | - | переповнений людьми | Il centro è sovraffollato. | Центр переповнений. | doppie
+tassa_di_soggiorno | la tassa di soggiorno | le tasse di soggiorno | туристичний збір | La tassa di soggiorno è di due euro. | Туристичний збір — два євро. | cia
+turista_giornaliero | il turista giornaliero | i turisti giornalieri | одноденний турист | Il turista giornaliero porta il panino da casa. | Одноденний турист привозить бутерброд із дому. | cia
+tour_operator | il tour operator | i tour operator | туроператор | Il tour operator organizza tutto. | Туроператор усе організовує. | -
+bassa_stagione | la bassa stagione | - | низький сезон | Viaggio in bassa stagione. | Я подорожую в низький сезон. | cia
+ponte_festivo | il ponte festivo | i ponti festivi | довгі вихідні | Partiamo per il ponte festivo. | Ми їдемо на довгі вихідні. | -
+
+## agriculture | Сільське господарство | B2 | 7
+viticoltore | il viticoltore | i viticoltori | виноградар | Il viticoltore si alza alle quattro. | Виноградар устає о четвертій. | r
+concime | il concime | i concimi | добриво | Il concime puzza. | Добриво смердить. | ci
+allevamento | l'allevamento | gli allevamenti | тваринництво, ферма | È un allevamento di mucche. | Це ферма корів. | doppie
+coltivazione | la coltivazione | le coltivazioni | вирощування | La coltivazione del riso richiede acqua. | Вирощування рису потребує води. | z
+agricoltura_biologica | l'agricoltura biologica | - | органічне землеробство | L'agricoltura biologica cresce. | Органічне землеробство розвивається. | gi
+sementi | le sementi | - | посівний матеріал | Compriamo le sementi in autunno. | Ми купуємо насіння восени. | -
+mietitura | la mietitura | le mietiture | жнива | La mietitura comincia a giugno. | Жнива починаються в червні. | r
+
+## graphic_design | Графічний дизайн | B2 | 7
+sfumatura | la sfumatura | le sfumature | відтінок | Manca una sfumatura di blu. | Бракує відтінку синього. | -
+modello_grafico | il modello grafico | i modelli grafici | шаблон | Usa questo modello grafico. | Використай цей шаблон. | doppie
+logo | il logo | i loghi | логотип | Il logo sembra una patata. | Логотип схожий на картоплину. | -
+tipografia | la tipografia | le tipografie | типографіка; друкарня | La tipografia è elegante. | Типографіка елегантна. | accento_i
+spazio_bianco | lo spazio bianco | gli spazi bianchi | вільний простір | Lascia un po' di spazio bianco. | Залиш трохи вільного простору. | art_lo
+griglia_di_layout | la griglia di layout | le griglie di layout | модульна сітка | Attiva la griglia di layout. | Увімкни модульну сітку. | gli
+tavolozza | la tavolozza | le tavolozze | палітра | La tavolozza ha cinque colori. | У палітрі п'ять кольорів. | z
+
+## football_fan | Вболівальник | B2 | 7
+maglia_della_squadra | la maglia della squadra | le maglie della squadra | футболка команди | Dorme con la maglia della squadra. | Він спить у футболці команди. | gli
+curva | la curva | le curve | фанатська трибуна; поворот | La curva canta per novanta minuti. | Фанатська трибуна співає всі дев'яносто хвилин. | -
+campionato | il campionato | i campionati | чемпіонат | Il campionato comincia ad agosto. | Чемпіонат починається в серпні. | -
+retrocessione | la retrocessione | le retrocessioni | виліт з ліги | La squadra rischia la retrocessione. | Команді загрожує виліт. | doppie
+abbonamento_allo_stadio | l'abbonamento allo stadio | gli abbonamenti allo stadio | сезонний абонемент | Il nonno ha l'abbonamento allo stadio. | У дідуся сезонний абонемент. | doppie
+trasferta | la trasferta | le trasferte | гостьовий матч, виїзд | Domenica giochiamo in trasferta. | У неділю граємо на виїзді. | -
+capolista | la capolista | le capolista | лідер таблиці | Abbiamo battuto la capolista! | Ми обіграли лідера таблиці! | -
+
+## consumer_rights | Права покупця | B2 | 7
+diritto_di_reso | il diritto di reso | i diritti di reso | право на повернення | Hai il diritto di reso. | Ти маєш право на повернення. | doppie
+associazione_dei_consumatori | l'associazione dei consumatori | le associazioni dei consumatori | спілка споживачів | Scrivi all'associazione dei consumatori. | Напиши до спілки споживачів. | cia
+merce_difettosa | la merce difettosa | - | бракований товар | Restituisco la merce difettosa. | Я повертаю бракований товар. | doppie
+clausole_in_piccolo | le clausole in piccolo | - | дрібний шрифт у договорі | Leggi le clausole in piccolo! | Читай дрібний шрифт! | doppie
+rinnovo_automatico | il rinnovo automatico | i rinnovi automatici | автоматичне продовження | Attento al rinnovo automatico! | Стережися автоматичного продовження! | doppie
+prova_d_acquisto | la prova d'acquisto | le prove d'acquisto | доказ покупки | Conserva la prova d'acquisto. | Зберігай доказ покупки. | qu
+tutela_del_consumatore | la tutela del consumatore | - | захист прав споживачів | È una legge per la tutela del consumatore. | Це закон про захист прав споживачів. | -
+
+## genetics | Генетика | B2 | 7
+gene | il gene | i geni | ген | Hanno scoperto un nuovo gene. | Відкрили новий ген. | gi
+malattia_ereditaria | la malattia ereditaria | le malattie ereditarie | спадкова хвороба | È una malattia ereditaria. | Це спадкова хвороба. | accento_i
+dna | il DNA | - | ДНК | Il DNA non mente. | ДНК не бреше. | -
+ereditare | ereditare | - | успадкувати | Spero di ereditare i suoi capelli. | Сподіваюся успадкувати його волосся. | -
+mutazione | la mutazione | le mutazioni | мутація | È una mutazione rara. | Це рідкісна мутація. | z
+cromosoma | il cromosoma | i cromosomi | хромосома | Studiano un cromosoma. | Вивчають одну хромосому. | s_z
+ingegneria_genetica | l'ingegneria genetica | - | генна інженерія | L'ingegneria genetica fa discutere. | Генна інженерія викликає суперечки. | accento_i
+
+## inflation | Інфляція і ціни | B2 | 7
+inflazione | l'inflazione | - | інфляція | L'inflazione è al tre per cento. | Інфляція — три відсотки. | z
+rincaro | il rincaro | i rincari | подорожчання | C'è stato un rincaro del pane. | Хліб подорожчав. | r
+potere_d_acquisto | il potere d'acquisto | - | купівельна спроможність | Il potere d'acquisto cala. | Купівельна спроможність падає. | qu
+aumento_dei_prezzi | l'aumento dei prezzi | gli aumenti dei prezzi | зростання цін | L'aumento dei prezzi è evidente. | Зростання цін очевидне. | z
+tasso_d_interesse | il tasso d'interesse | i tassi d'interesse | відсоткова ставка | Il tasso d'interesse è salito. | Відсоткова ставка зросла. | doppie
+costo_della_vita | il costo della vita | - | вартість життя | A Milano il costo della vita è alto. | У Мілані висока вартість життя. | doppie
+arrivare_a_fine_mese | arrivare a fine mese | - | дотягнути до кінця місяця | È difficile arrivare a fine mese. | Важко дотягнути до кінця місяця. | doppie
+
+## office_politics | Офісні інтриги | B2 | 7
+intrigo | l'intrigo | gli intrighi | інтрига | È un intrigo da film. | Це інтрига, як у кіно. | art_l
+chiacchiere_di_corridoio | le chiacchiere di corridoio | - | офісні плітки | Non credo alle chiacchiere di corridoio. | Я не вірю офісним пліткам. | ch
+raccomandazione | la raccomandazione | le raccomandazioni | протекція; рекомендація | Ha avuto il posto con una raccomandazione. | Він отримав місце за протекцією. | z
+capro_espiatorio | il capro espiatorio | i capri espiatori | цап-відбувайло | Non sono il vostro capro espiatorio! | Я вам не цап-відбувайло! | -
+lotta_di_potere | la lotta di potere | le lotte di potere | боротьба за владу | È una lotta di potere. | Це боротьба за владу. | doppie
+ruffiano | il ruffiano | i ruffiani | підлабузник | Porta il caffè al capo, che ruffiano! | Носить начальникові каву, от підлабузник! | doppie
+favoritismo | il favoritismo | i favoritismi | кумівство, фаворитизм | Qui c'è troppo favoritismo. | Тут забагато кумівства. | r
+
+## it_accessibility | Доступність застосунків | B2 | 7
+lettura_ad_alta_voce | la lettura ad alta voce | - | озвучування тексту | Attiva la lettura ad alta voce. | Увімкни озвучування тексту. | doppie
+comandi_da_tastiera | i comandi da tastiera | - | керування з клавіатури | L'app supporta i comandi da tastiera. | Застосунок підтримує керування з клавіатури. | r
+senza_barriere | senza barriere | - | безбар'єрний | È un sito senza barriere. | Це безбар'єрний сайт. | z
+contrasto_cromatico | il contrasto cromatico | i contrasti cromatici | колірний контраст | Il contrasto cromatico è sufficiente. | Колірний контраст достатній. | r
+descrizione_dell_immagine | la descrizione dell'immagine | le descrizioni dell'immagine | опис зображення | Manca la descrizione dell'immagine. | Бракує опису зображення. | z
+sottotitolazione | la sottotitolazione | - | субтитрування | La sottotitolazione è automatica. | Субтитрування автоматичне. | z
+ingrandimento | l'ingrandimento | gli ingrandimenti | збільшення | Imposta l'ingrandimento. | Налаштуй збільшення. | art_l
+
+## it_pipeline | Конвеєр збірки | B2 | 7
+pipeline | la pipeline | le pipeline | конвеєр збірки | La pipeline è verde! | Конвеєр зелений! | stress3
+compilazione | la compilazione | le compilazioni | збірка, компіляція | La compilazione dura dieci minuti. | Збірка триває десять хвилин. | z
+pacchetto_finale | il pacchetto finale | i pacchetti finali | артефакт збірки | Scarica il pacchetto finale. | Завантаж готовий пакет. | ch
+fase_di_compilazione | la fase di compilazione | le fasi di compilazione | етап збірки | È l'ultima fase di compilazione. | Це останній етап збірки. | z
+non_riuscito | non riuscito | - | невдалий | Tentativo non riuscito. | Невдала спроба. | sc
+coda_di_attesa | la coda di attesa | le code di attesa | черга (завдань) | È nella coda di attesa. | Це в черзі. | doppie
+cache | la cache | le cache | кеш | Svuota la cache. | Очисти кеш. | ch
+
+## ai_speech | Розпізнавання мови | B2 | 7
+trascrizione | la trascrizione | le trascrizioni | транскрипція, розшифровка | La trascrizione è quasi perfetta. | Розшифровка майже ідеальна. | z
+dialetto | il dialetto | i dialetti | діалект | Il modello non capisce il dialetto. | Модель не розуміє діалекту. | doppie
+riconoscere_la_voce | riconoscere la voce | - | розпізнати голос | Sa riconoscere la voce del padrone. | Він уміє розпізнати голос господаря. | sc
+parole_sbagliate | le parole sbagliate | - | помилкові слова | Conta le parole sbagliate. | Порахуй помилкові слова. | gli
+dettatura | la dettatura | le dettature | диктування | La dettatura è comoda. | Диктувати зручно. | doppie
+registrazione_vocale | la registrazione vocale | le registrazioni vocali | аудіозапис голосу | Ascolta la registrazione vocale. | Послухай запис голосу. | z
+rumore_di_fondo | il rumore di fondo | i rumori di fondo | фоновий шум | C'è troppo rumore di fondo. | Забагато фонового шуму. | -
+
+## docs_onboarding | Інструкція для новачка | B2 | 7
+credenziali_di_accesso | le credenziali di accesso | - | дані доступу | Ecco le tue credenziali di accesso. | Ось твої дані доступу. | z
+lista_di_controllo | la lista di controllo | le liste di controllo | контрольний список | Segui la lista di controllo. | Іди за контрольним списком. | doppie
+tutor | il tutor | i tutor | наставник | Il tuo tutor è Paolo. | Твій наставник — Паоло. | r
+breve_guida | la breve guida | le brevi guide | коротка інструкція | C'è una breve guida. | Є коротка інструкція. | gu
+kit_di_benvenuto | il kit di benvenuto | i kit di benvenuto | вітальний набір | Nel kit di benvenuto c'è una tazza. | У вітальному наборі є чашка. | -
+primo_giorno_di_lavoro | il primo giorno di lavoro | - | перший робочий день | Il primo giorno di lavoro non trovavo il bagno. | Першого робочого дня я не міг знайти туалет. | cia
+inserimento | l'inserimento | gli inserimenti | адаптація на роботі | L'inserimento dura una settimana. | Адаптація триває тиждень. | art_l

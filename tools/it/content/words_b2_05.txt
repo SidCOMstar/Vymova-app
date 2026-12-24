@@ -1,0 +1,145 @@
+# B2 частина 5. Формат як у words_0_a1_1.txt.
+
+## idioms5 | Ідіоми 5 | B2 | 5
+togliere_le_castagne_dal_fuoco | togliere le castagne dal fuoco | - | розв'язати за когось складну справу | Devo sempre togliere le castagne dal fuoco io! | Завжди я маю за всіх розгрібати! | gli
+rimandare_alle_calende_greche | rimandare alle calende greche | - | відкладати до нескінченності | Non puoi rimandare alle calende greche. | Не можна відкладати до нескінченності. | ch
+darsi_la_zappa_sui_piedi | darsi la zappa sui piedi | - | нашкодити самому собі | È come darsi la zappa sui piedi. | Це як нашкодити самому собі. | z
+giocare_a_carte_scoperte | giocare a carte scoperte | - | грати відкритими картами | Preferisco giocare a carte scoperte. | Я волію грати відкритими картами. | cia
+far_perdere_le_staffe | far perdere le staffe | - | вивести з себе | Mi vuoi far perdere le staffe? | Хочеш вивести мене з себе? | doppie
+prendere_fischi_per_fiaschi | prendere fischi per fiaschi | - | переплутати все на світі | Non prendere fischi per fiaschi! | Не плутай усе на світі! | ch
+portare_acqua_al_mare | portare acqua al mare | - | носити дрова в ліс | È come portare acqua al mare. | Це як носити дрова в ліс. | qu
+
+## inversion | Слова для наголосу | B2 | 5
+mai_prima_d_ora | mai prima d'ora | - | ніколи раніше | Mai prima d'ora ho visto tanta neve. | Ніколи раніше я не бачив стільки снігу. | r
+non_appena | non appena | - | щойно, як тільки | Non appena arrivo, ti chiamo. | Щойно приїду, подзвоню тобі. | doppie
+solo_allora | solo allora | - | лише тоді | Solo allora ho capito tutto. | Лише тоді я все зрозумів. | doppie
+non_solo | non solo | - | не лише | Non solo canta, ma balla anche. | Він не лише співає, а й танцює. | -
+ne | né | - | ні (… ні) | Non mangio né carne né pesce. | Я не їм ні м'яса, ні риби. | accento
+benche | benché | - | хоча | Esco benché sia tardi. | Я виходжу, хоча вже пізно. | accento
+tutt_altro | tutt'altro | - | аж ніяк, зовсім навпаки | Noioso? Tutt'altro! | Нудно? Аж ніяк! | doppie
+
+## justice | Правосуддя | B2 | 5
+ricorso | il ricorso | i ricorsi | апеляція, оскарження | Ha presentato ricorso. | Він подав апеляцію. | -
+imputato | l'imputato | gli imputati | обвинувачений | L'imputato si dichiara innocente. | Обвинувачений заявляє, що невинний. | art_l
+pena | la pena | le pene | покарання | La pena è severa. | Покарання суворе. | -
+condizionale | la condizionale | - | умовний строк | Ha avuto due anni con la condizionale. | Він отримав два роки умовно. | z
+assoluzione | l'assoluzione | le assoluzioni | виправдання | La difesa chiede l'assoluzione. | Захист просить виправдання. | z
+giuria | la giuria | le giurie | присяжні; журі | La giuria discute da ore. | Присяжні радяться вже кілька годин. | accento_i
+presunzione_d_innocenza | la presunzione d'innocenza | - | презумпція невинуватості | Vale la presunzione d'innocenza. | Діє презумпція невинуватості. | z
+
+## journalism | Журналістика | B2 | 5
+inchiesta | l'inchiesta | le inchieste | розслідування | L'inchiesta è durata un anno. | Розслідування тривало рік. | ch
+editoriale | l'editoriale | gli editoriali | редакційна стаття | Leggi l'editoriale di oggi. | Прочитай сьогоднішню редакційну статтю. | art_l
+liberta_di_stampa | la libertà di stampa | - | свобода преси | La libertà di stampa è sacra. | Свобода преси священна. | accento
+informatore | l'informatore | gli informatori | інформатор | L'informatore vuole restare anonimo. | Інформатор хоче лишитися анонімним. | art_l
+scandalo | lo scandalo | gli scandali | скандал | È scoppiato uno scandalo. | Вибухнув скандал. | art_lo
+tutela_delle_fonti | la tutela delle fonti | - | захист джерел | La tutela delle fonti è un dovere. | Захист джерел — це обов'язок. | doppie
+andare_in_stampa | andare in stampa | - | іти до друку | Il giornale deve andare in stampa. | Газета має йти до друку. | r
+
+## real_estate | Нерухомість | B2 | 5
+casa_di_proprieta | la casa di proprietà | le case di proprietà | власне житло | Sogno una casa di proprietà. | Я мрію про власне житло. | s_z
+agente_immobiliare | l'agente immobiliare | gli agenti immobiliari | рієлтор | L'agente immobiliare dice sempre «luminoso». | Рієлтор завжди каже «світла». | doppie
+provvigione | la provvigione | le provvigioni | комісія | La provvigione è del tre per cento. | Комісія — три відсотки. | cia
+terreno_edificabile | il terreno edificabile | i terreni edificabili | ділянка під забудову | Vendono un terreno edificabile. | Продають ділянку під забудову. | doppie
+ipoteca | l'ipoteca | le ipoteche | іпотека, застава | C'è un'ipoteca sulla casa. | Будинок під заставою. | art_l
+catasto | il catasto | - | земельний кадастр | Devo andare al catasto. | Мені треба в кадастр. | -
+planimetria | la planimetria | le planimetrie | план приміщення | Ecco la planimetria della casa. | Ось план будинку. | accento_i
+
+## temperament | Темперамент | B2 | 5
+irascibile | irascibile | - | запальний | Mio zio è irascibile. | Мій дядько запальний. | stress3
+impulsivo | impulsivo | - | імпульсивний | Sei troppo impulsivo. | Ти занадто імпульсивний. | -
+introverso | introverso | - | інтровертний | Sono introverso, ma parlo con i gatti. | Я інтроверт, але розмовляю з котами. | r
+estroverso | estroverso | - | екстравертний | È un tipo estroverso. | Він екстраверт. | -
+lunatico | lunatico | - | примхливий, мінливий | Il capo è lunatico. | У начальника мінливий настрій. | stress3
+prudente | prudente | - | обачний | Sii prudente! | Будь обачний! | -
+esplosivo | esplosivo | - | вибуховий | Ha un carattere esplosivo. | У нього вибуховий характер. | s_z
+
+## healthcare | Медична система | B2 | 5
+tessera_sanitaria | la tessera sanitaria | le tessere sanitarie | картка медичного страхування | Mi dia la tessera sanitaria. | Дайте мені медичну картку. | doppie
+medico_di_base | il medico di base | i medici di base | сімейний лікар | Il mio medico di base è in ferie. | Мій сімейний лікар у відпустці. | s_z
+ticket_sanitario | il ticket sanitario | i ticket sanitari | доплата за медпослугу | Bisogna pagare il ticket sanitario. | Треба доплатити за медпослугу. | -
+servizio_sanitario | il servizio sanitario | i servizi sanitari | система охорони здоров'я | Il servizio sanitario è pubblico. | Система охорони здоров'я державна. | z
+guardia_medica | la guardia medica | le guardie mediche | черговий лікар | Di notte chiama la guardia medica. | Уночі телефонуй черговому лікареві. | gu
+assistenza_domiciliare | l'assistenza domiciliare | - | догляд удома | La nonna ha l'assistenza domiciliare. | Бабуся має догляд удома. | z
+a_pagamento | a pagamento | - | платний | È una visita a pagamento. | Це платний прийом. | -
+
+## climate | Клімат | B2 | 5
+riscaldamento_globale | il riscaldamento globale | - | глобальне потепління | Il riscaldamento globale accelera. | Глобальне потепління прискорюється. | r
+effetto_serra | l'effetto serra | - | парниковий ефект | L'effetto serra è reale. | Парниковий ефект реальний. | doppie
+livello_del_mare | il livello del mare | - | рівень моря | Il livello del mare sale. | Рівень моря піднімається. | doppie
+obiettivo_climatico | l'obiettivo climatico | gli obiettivi climatici | кліматична мета | L'obiettivo climatico è ambizioso. | Кліматична мета амбітна. | doppie
+adattamento | l'adattamento | gli adattamenti | адаптація | L'adattamento richiede tempo. | Адаптація потребує часу. | doppie
+punto_di_non_ritorno | il punto di non ritorno | i punti di non ritorno | точка неповернення | Siamo vicini al punto di non ritorno. | Ми близько до точки неповернення. | -
+nubifragio | il nubifragio | i nubifragi | злива | Il nubifragio ha allagato la piazza. | Злива затопила площу. | cia
+
+## travel_trouble | Проблеми в подорожі | B2 | 5
+cancellazione_del_volo | la cancellazione del volo | le cancellazioni dei voli | скасування рейсу | Dopo la cancellazione del volo abbiamo dormito qui. | Після скасування рейсу ми ночували тут. | z
+smarrimento_dei_bagagli | lo smarrimento dei bagagli | - | втрата багажу | Devo denunciare lo smarrimento dei bagagli. | Мені треба заявити про втрату багажу. | art_lo
+cambiare_la_prenotazione | cambiare la prenotazione | - | змінити бронювання | È possibile cambiare la prenotazione? | Чи можна змінити бронювання? | z
+assicurazione_di_viaggio | l'assicurazione di viaggio | le assicurazioni di viaggio | туристичне страхування | Hai l'assicurazione di viaggio? | У тебе є туристичне страхування? | cia
+alloggio_provvisorio | l'alloggio provvisorio | gli alloggi provvisori | тимчасове житло | Ci hanno dato un alloggio provvisorio. | Нам дали тимчасове житло. | cia
+avviso_ai_viaggiatori | l'avviso ai viaggiatori | gli avvisi ai viaggiatori | попередження для мандрівників | Leggi l'avviso ai viaggiatori. | Прочитай попередження для мандрівників. | cia
+ambasciata | l'ambasciata | le ambasciate | посольство | Chiama l'ambasciata! | Телефонуй до посольства! | sc
+
+## workplace | Права працівника | B2 | 5
+rappresentante_sindacale | il rappresentante sindacale | i rappresentanti sindacali | представник профспілки | Parla con il rappresentante sindacale. | Поговори з представником профспілки. | doppie
+contratto_collettivo | il contratto collettivo | i contratti collettivi | колективний договір | C'è un nuovo contratto collettivo. | Є новий колективний договір. | doppie
+ferie_pagate | le ferie pagate | - | оплачувана відпустка | Ho quattro settimane di ferie pagate. | У мене чотири тижні оплачуваної відпустки. | r
+sindacato | il sindacato | i sindacati | профспілка | Il sindacato chiede un aumento. | Профспілка вимагає підвищення. | -
+salario_minimo | il salario minimo | - | мінімальна зарплата | Il salario minimo non basta. | Мінімальної зарплати не вистачає. | r
+lettera_di_richiamo | la lettera di richiamo | le lettere di richiamo | письмова догана | Ho ricevuto una lettera di richiamo. | Я отримав письмову догану. | ch
+licenziamento | il licenziamento | i licenziamenti | звільнення (з ініціативи фірми) | Il licenziamento era ingiusto. | Звільнення було несправедливим. | z
+
+## gastronomy | Гастрономія | B2 | 5
+specialita | la specialità | le specialità | фірмова страва | È la specialità della casa. | Це фірмова страва. | accento
+aroma | l'aroma | gli aromi | аромат | Che aroma di caffè! | Який аромат кави! | art_l
+palato | il palato | i palati | піднебіння, смак | Ha un palato fine. | У нього тонкий смак. | -
+arte_culinaria | l'arte culinaria | - | кулінарне мистецтво | L'arte culinaria è una cosa seria. | Кулінарне мистецтво — справа серйозна. | art_l
+chef_stellato | lo chef stellato | gli chef stellati | шеф із зіркою Мішлен | Lo chef stellato mangia panini. | Шеф із зіркою Мішлен їсть бутерброди. | art_lo
+degustazione | la degustazione | le degustazioni | дегустація | La degustazione comincia alle sette. | Дегустація починається о сьомій. | z
+preparazione | la preparazione | le preparazioni | приготування | La preparazione richiede due ore. | Приготування займає дві години. | z
+
+## debate2 | Дебати | B2 | 5
+tesi | la tesi | le tesi | теза; дипломна робота | La tua tesi è interessante. | Твоя теза цікава. | s_z
+confutare | confutare | - | спростувати | Non puoi confutare i fatti. | Ти не можеш спростувати факти. | -
+controparte | la controparte | le controparti | протилежна сторона | La controparte non risponde. | Протилежна сторона не відповідає. | r
+moderare_il_dibattito | moderare il dibattito | - | вести дебати | Chi deve moderare il dibattito? | Хто має вести дебати? | doppie
+tempo_di_parola | il tempo di parola | - | час на виступ | Il tempo di parola è finito. | Час на виступ закінчився. | r
+intervento_finale | l'intervento finale | gli interventi finali | заключне слово | Il suo intervento finale è stato brillante. | Його заключне слово було блискучим. | art_l
+fondato | fondato | - | обґрунтований | È un dubbio fondato. | Це обґрунтований сумнів. | -
+
+## it_api | API | B2 | 5
+endpoint | l'endpoint | gli endpoint | ендпоінт | L'endpoint non risponde. | Ендпоінт не відповідає. | art_l
+codice_di_stato | il codice di stato | i codici di stato | код стану | Il codice di stato è duecento. | Код стану — двісті. | ci
+limite_di_richieste | il limite di richieste | i limiti di richieste | обмеження запитів | Hai superato il limite di richieste. | Ти перевищив ліміт запитів. | ch
+chiave_api | la chiave API | le chiavi API | ключ API | Non pubblicare la chiave API! | Не публікуй ключ API! | ch
+token_di_accesso | il token di accesso | i token di accesso | токен доступу | Il token di accesso è scaduto. | Токен доступу прострочений. | doppie
+corpo_della_richiesta | il corpo della richiesta | i corpi delle richieste | тіло запиту | Il corpo della richiesta è vuoto. | Тіло запиту порожнє. | ch
+paginazione | la paginazione | le paginazioni | посторінкова видача | La paginazione è attiva. | Посторінкова видача ввімкнена. | z
+
+## it_logs | Логи і моніторинг | B2 | 5
+tenere_sotto_controllo | tenere sotto controllo | - | стежити, контролювати | Devi tenere sotto controllo il server. | Треба стежити за сервером. | doppie
+voce_del_registro | la voce del registro | le voci del registro | запис у журналі | È l'ultima voce del registro. | Це останній запис у журналі. | ci
+avvertimento | l'avvertimento | gli avvertimenti | попередження | È solo un avvertimento. | Це лише попередження. | doppie
+avviso_di_guasto | l'avviso di guasto | gli avvisi di guasto | сповіщення про збій | È arrivato un avviso di guasto. | Прийшло сповіщення про збій. | gu
+tasso_di_errore | il tasso di errore | i tassi di errore | частка помилок | Il tasso di errore è dell'uno per cento. | Частка помилок — один відсоток. | doppie
+data_e_l_ora | la data e l'ora | - | дата й час | Scrivi la data e l'ora. | Запиши дату й час. | -
+rotazione_dei_log | la rotazione dei log | - | ротація логів | La rotazione dei log è settimanale. | Ротація логів щотижнева. | z
+
+## ai_rag | ШІ шукає у документах | B2 | 5
+rappresentazione_vettoriale | la rappresentazione vettoriale | le rappresentazioni vettoriali | ембединг, векторне подання | Ogni parola ha una rappresentazione vettoriale. | Кожне слово має векторне подання. | z
+vettore | il vettore | i vettori | вектор | Il vettore ha mille numeri. | Вектор має тисячу чисел. | doppie
+database_vettoriale | il database vettoriale | i database vettoriali | векторна база даних | Il database vettoriale è veloce. | Векторна база даних швидка. | doppie
+somiglianza | la somiglianza | le somiglianze | схожість | C'è una certa somiglianza. | Є певна схожість. | gli
+base_di_conoscenza | la base di conoscenza | le basi di conoscenza | база знань | Aggiorna la base di conoscenza. | Онови базу знань. | sc
+brano_di_testo | il brano di testo | i brani di testo | фрагмент тексту | Trova il brano di testo giusto. | Знайди потрібний фрагмент тексту. | r
+riferimento | il riferimento | i riferimenti | посилання (на джерело) | Manca il riferimento. | Бракує посилання. | -
+
+## docs_policy | Політики і правила | B2 | 5
+linee_guida | le linee guida | - | настанови | Segui le linee guida. | Дотримуйся настанов. | gu
+codice_di_condotta | il codice di condotta | i codici di condotta | кодекс поведінки | C'è un codice di condotta. | Є кодекс поведінки. | doppie
+periodo_di_conservazione | il periodo di conservazione | i periodi di conservazione | строк зберігання | Il periodo di conservazione è di un anno. | Строк зберігання — рік. | z
+obbligo | l'obbligo | gli obblighi | зобов'язання, обов'язок | Non c'è nessun obbligo. | Немає жодного зобов'язання. | stress3
+ambito_di_applicazione | l'ambito di applicazione | gli ambiti di applicazione | сфера дії | L'ambito di applicazione è chiaro. | Сфера дії зрозуміла. | z
+violazione | la violazione | le violazioni | порушення | È una violazione grave. | Це серйозне порушення. | z
+periodo_transitorio | il periodo transitorio | i periodi transitori | перехідний період | Il periodo transitorio finisce a maggio. | Перехідний період закінчується в травні. | r

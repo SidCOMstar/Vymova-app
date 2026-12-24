@@ -1,0 +1,145 @@
+# B2 частина 18. Формат як у words_0_a1_1.txt.
+
+## idioms16 | Ідіоми 16 | B2 | 18
+tirare_le_cuoia | tirare le cuoia | - | врізати дуба (розм.) | La mia vecchia Fiat sta per tirare le cuoia. | Мій старий «Фіат» от-от вріже дуба. | -
+rendere_l_anima_a_dio | rendere l'anima a Dio | - | віддати Богові душу | Il frigorifero ha deciso di rendere l'anima a Dio. | Холодильник вирішив віддати Богові душу. | r
+appendere_le_scarpe_al_chiodo | appendere le scarpe al chiodo | - | покинути спорт, заняття | A quarant'anni vuole appendere le scarpe al chiodo. | У сорок він хоче покинути спорт. | ch
+passare_al_setaccio | passare al setaccio | - | ретельно перевірити | Devono passare al setaccio ogni documento. | Вони мають ретельно перевірити кожен документ. | cia
+andare_in_fumo | andare in fumo | - | піти димом (про плани) | I nostri progetti rischiano di andare in fumo. | Наші плани можуть піти димом. | -
+storcere_il_naso | storcere il naso | - | кривитися, вередувати | Non storcere il naso, assaggia! | Не кривися, скуштуй! | ci
+far_perdere_la_pazienza | far perdere la pazienza | - | вивести з терпіння | Riesce a far perdere la pazienza a tutti. | Він уміє вивести з терпіння всіх. | z
+
+## money_idioms | Ідіоми про гроші | B2 | 18
+nuotare_nell_oro | nuotare nell'oro | - | купатися в грошах | Lui sembra nuotare nell'oro. | Він, здається, купається в грошах. | doppie
+essere_al_verde | essere al verde | - | сидіти без грошей | A fine mese è normale essere al verde. | Наприкінці місяця сидіти без грошей — нормально. | doppie
+buttare_i_soldi_dalla_finestra | buttare i soldi dalla finestra | - | викидати гроші на вітер | Smetti di buttare i soldi dalla finestra! | Годі викидати гроші на вітер! | doppie
+contare_ogni_centesimo | contare ogni centesimo | - | рахувати кожну копійку | Devo contare ogni centesimo. | Мушу рахувати кожну копійку. | gn
+costare_un_occhio_della_testa | costare un occhio della testa | - | коштувати шалених грошей | La festa può costare un occhio della testa. | Свято може коштувати шалених грошей. | ch
+per_quattro_soldi | per quattro soldi | - | за безцінь | L'ho comprato per quattro soldi. | Я купив це за безцінь. | qu
+valere_una_fortuna | valere una fortuna | - | коштувати цілий статок | Il quadro deve valere una fortuna. | Картина, певно, коштує цілий статок. | r
+
+## money_people | Багаті й ощадливі | B2 | 18
+spilorcio | lo spilorcio | gli spilorci | скнара | Lo spilorcio festeggia con un caffè in due. | Скнара святкує однією кавою на двох. | art_lo
+tirchio | il tirchio | i tirchi | жмикрут | È un tirchio simpatico. | Він симпатичний жмикрут. | ch
+benestante | benestante | - | заможний | Viene da una famiglia benestante. | Він із заможної родини. | -
+milionario | il milionario | i milionari | мільйонер | Il milionario gira in Panda. | Мільйонер їздить на «Панді». | r
+avaro | avaro | - | скупий | È avaro anche di sorrisi. | Він скупий навіть на усмішки. | -
+spendaccione | lo spendaccione | gli spendaccioni | марнотратник | Mio zio è uno spendaccione. | Мій дядько — марнотратник. | art_lo
+a_caccia_di_sconti | a caccia di sconti | - | на полюванні за знижками | La nonna è sempre a caccia di sconti. | Бабуся завжди полює на знижки. | cia
+
+## cause_linkers | Причина і наслідок | B2 | 18
+per_questo | per questo | - | тому, через це | Piove, per questo resto qui. | Іде дощ, тому я лишаюся тут. | qu
+a_causa_di | a causa di | - | через, внаслідок | Siamo in ritardo a causa di uno sciopero. | Ми запізнюємося через страйк. | s_z
+in_seguito_a | in seguito a | - | унаслідок, після | La strada è chiusa in seguito a un incidente. | Дорогу перекрито внаслідок аварії. | gu
+ragion_per_cui | ragion per cui | - | через що, тому | Ho fame, ragion per cui cucino. | Я голодний, тому готую. | cia
+ne_consegue_che | ne consegue che | - | з цього випливає, що | Ne consegue che abbiamo ragione noi. | З цього випливає, що ми маємо рацію. | ch
+per_tale_motivo | per tale motivo | - | з цієї причини | Per tale motivo l'ufficio è chiuso. | З цієї причини офіс зачинено. | -
+grazie_a | grazie a | - | завдяки | Ce l'ho fatta grazie a te. | Я впорався завдяки тобі. | z
+
+## heating | Опалення | B2 | 18
+riscaldamento_a_pavimento | il riscaldamento a pavimento | - | тепла підлога | Il gatto adora il riscaldamento a pavimento. | Кіт обожнює теплу підлогу. | -
+termosifone | il termosifone | i termosifoni | радіатор | Il termosifone è freddo. | Радіатор холодний. | r
+caldaia_a_gas | la caldaia a gas | le caldaie a gas | газовий котел | La caldaia a gas è rotta. | Газовий котел зламаний. | -
+stufa_a_pellet | la stufa a pellet | le stufe a pellet | пелетна піч | La stufa a pellet scalda bene. | Пелетна піч добре гріє. | doppie
+teleriscaldamento | il teleriscaldamento | - | централізоване опалення | A Torino c'è il teleriscaldamento. | У Турині є централізоване опалення. | -
+valvola_termostatica | la valvola termostatica | le valvole termostatiche | термостатичний клапан | Gira la valvola termostatica. | Поверни термостатичний клапан. | r
+stagione_fredda | la stagione fredda | le stagioni fredde | холодна пора | Arriva la stagione fredda. | Наближається холодна пора. | cia
+
+## smart_home | Розумний дім | B2 | 18
+termostato_intelligente | il termostato intelligente | i termostati intelligenti | розумний термостат | Il termostato intelligente litiga con mio padre. | Розумний термостат свариться з моїм батьком. | doppie
+presa_intelligente | la presa intelligente | le prese intelligenti | розумна розетка | La presa intelligente si spegne da sola. | Розумна розетка вимикається сама. | doppie
+sensore_di_movimento | il sensore di movimento | i sensori di movimento | датчик руху | Il gatto attiva il sensore di movimento. | Кіт вмикає датчик руху. | r
+domotica | la domotica | - | автоматизація дому | La domotica è comoda. | Автоматизація дому зручна. | stress3
+controllo_a_distanza | il controllo a distanza | - | дистанційне керування | Il controllo a distanza non risponde. | Дистанційне керування не відповідає. | z
+lampadina_intelligente | la lampadina intelligente | le lampadine intelligenti | розумна лампочка | La lampadina intelligente cambia colore. | Розумна лампочка змінює колір. | doppie
+videocitofono | il videocitofono | i videocitofoni | дзвінок з камерою, відеодомофон | Dal videocitofono vedo la suocera. | У відеодомофон я бачу тещу. | stress3
+
+## gardening2 | Сад і город | B2 | 18
+aiuola_rialzata | l'aiuola rialzata | le aiuole rialzate | піднята грядка | Costruisco un'aiuola rialzata. | Я роблю підняту грядку. | z
+strappare_le_erbacce | strappare le erbacce | - | полоти бур'яни | Odio strappare le erbacce. | Я ненавиджу полоти бур'яни. | doppie
+annaffiatoio | l'annaffiatoio | gli annaffiatoi | лійка | Riempi l'annaffiatoio. | Наповни лійку. | doppie
+tosaerba | il tosaerba | i tosaerba | газонокосарка | Il vicino accende il tosaerba all'alba. | Сусід вмикає газонокосарку на світанку. | s_z
+semina | la semina | le semine | посів | La semina è in primavera. | Посів навесні. | stress3
+potatura | la potatura | le potature | обрізка (дерев) | La potatura si fa in inverno. | Обрізку роблять узимку. | r
+siepe | la siepe | le siepi | живопліт | La siepe è troppo alta. | Живопліт зависокий. | -
+
+## allotment | Город за містом | B2 | 18
+orto_urbano | l'orto urbano | gli orti urbani | міський город | Abbiamo un orto urbano. | У нас є міський город. | art_l
+zona_degli_orti | la zona degli orti | le zone degli orti | дачний масив, місцевість з городами | La zona degli orti è vicino al fiume. | Городи розташовані біля річки. | gli
+casetta_degli_attrezzi | la casetta degli attrezzi | le casette degli attrezzi | садовий будиночок для інструментів | Nella casetta degli attrezzi vive un riccio. | У садовому будиночку живе їжак. | gli
+associazione_degli_ortisti | l'associazione degli ortisti | le associazioni degli ortisti | садове товариство | Il nonno guida l'associazione degli ortisti. | Дідусь очолює садове товариство. | gli
+orticello | l'orticello | gli orticelli | маленький город | Il nonno vive nel suo orticello. | Дідусь живе на своєму городику. | doppie
+appezzamento | l'appezzamento | gli appezzamenti | ділянка землі | L'appezzamento è piccolo. | Ділянка маленька. | z
+coltivare_verdure | coltivare verdure | - | вирощувати овочі | Mi rilassa coltivare verdure. | Мене розслабляє вирощувати овочі. | r
+
+## allergies2 | Алергія й астма | B2 | 18
+polline_nell_aria | il polline nell'aria | - | пилок у повітрі | C'è molto polline nell'aria. | У повітрі багато пилку. | doppie
+asma | l'asma | - | астма | Da bambino avevo l'asma. | У дитинстві я мав астму. | art_l
+inalatore | l'inalatore | gli inalatori | інгалятор | Porto sempre l'inalatore. | Я завжди ношу інгалятор. | art_l
+allergia_alla_polvere | l'allergia alla polvere | le allergie alla polvere | алергія на пил | Ho l'allergia alla polvere: non posso pulire! | У мене алергія на пил: я не можу прибирати! | accento_i
+desensibilizzazione | la desensibilizzazione | le desensibilizzazioni | десенсибілізація | La desensibilizzazione dura tre anni. | Десенсибілізація триває три роки. | z
+antistaminico | l'antistaminico | gli antistaminici | антигістамінний засіб | Prendo un antistaminico. | Я приймаю антигістамінний засіб. | stress3
+orticaria | l'orticaria | - | кропив'янка | Le fragole mi danno l'orticaria. | Від полуниць у мене кропив'янка. | art_l
+
+## idioms17 | Ідіоми 17 | B2 | 18
+levare_le_tende | levare le tende | - | знятися з місця | È tardi, è ora di levare le tende. | Пізно, час збиратися. | r
+dalla_padella_alla_brace | dalla padella alla brace | - | з вогню та в полум'я | Siamo caduti dalla padella alla brace. | Ми потрапили з вогню та в полум'я. | doppie
+nascondere_la_testa_sotto_la_sabbia | nascondere la testa sotto la sabbia | - | ховати голову в пісок | Non puoi nascondere la testa sotto la sabbia. | Не можна ховати голову в пісок. | doppie
+legarsela_al_dito | legarsela al dito | - | запам'ятати образу | Mia zia sa legarsela al dito. | Моя тітка вміє пам'ятати образи. | -
+fare_di_una_mosca_un_elefante | fare di una mosca un elefante | - | робити з мухи слона | Non fare di una mosca un elefante. | Не роби з мухи слона. | r
+fare_due_piu_due | fare due più due | - | здогадатися, скласти докупи | Era facile fare due più due. | Легко було здогадатися. | -
+trovare_un_muro | trovare un muro | - | наштовхнутися на опір | Ho paura di trovare un muro. | Я боюся наштовхнутися на опір. | r
+
+## neighbourhood | Наш район | B2 | 18
+rione | il rione | i rioni | район, квартал | È il rione più vecchio di Roma. | Це найстаріший район Рима. | -
+bar_all_angolo | il bar all'angolo | i bar all'angolo | бар на розі | Al bar all'angolo sanno tutto. | У барі на розі знають усе. | doppie
+negozio_notturno | il negozio notturno | i negozi notturni | нічна крамничка | Il negozio notturno vende solo patatine. | Нічна крамничка продає лише чипси. | z
+riqualificazione | la riqualificazione | le riqualificazioni | оновлення району | La riqualificazione ha alzato gli affitti. | Оновлення району підняло оренду. | qu
+zona_residenziale | la zona residenziale | le zone residenziali | житловий район | È una zona residenziale tranquilla. | Це тихий житловий район. | z
+circolo_di_quartiere | il circolo di quartiere | i circoli di quartiere | районний клуб | Il circolo di quartiere organizza la tombola. | Районний клуб влаштовує лото. | qu
+festa_di_strada | la festa di strada | le feste di strada | вуличне свято | Alla festa di strada ballano anche i nonni. | На вуличному святі танцюють і дідусі. | -
+
+## online_learning | Онлайн-навчання | B2 | 18
+studiare_per_conto_proprio | studiare per conto proprio | - | навчатися самостійно | Preferisce studiare per conto proprio. | Він воліє навчатися самостійно. | r
+videolezione | la videolezione | le videolezioni | навчальне відео | Guardo la videolezione a letto. | Я дивлюся навчальне відео в ліжку. | z
+progressi_nello_studio | i progressi nello studio | - | прогрес у навчанні | Si vedono i progressi nello studio. | Прогрес у навчанні помітний. | doppie
+autodisciplina | l'autodisciplina | - | самодисципліна | Mi manca l'autodisciplina. | Мені бракує самодисципліни. | sc
+forum_di_discussione | il forum di discussione | i forum di discussione | форум для обговорень | Scrivi nel forum di discussione. | Напиши на форумі. | doppie
+percorso_di_studio | il percorso di studio | i percorsi di studio | навчальна траєкторія | Scegli il tuo percorso di studio. | Вибери свою навчальну траєкторію. | -
+test_finale | il test finale | i test finali | підсумковий тест | Il test finale è facile. | Підсумковий тест легкий. | -
+
+## it_ops2 | Планові роботи | B2 | 18
+lavori_di_manutenzione | i lavori di manutenzione | - | технічні роботи | Stanotte ci sono lavori di manutenzione. | Цієї ночі технічні роботи. | z
+spegnimento_programmato | lo spegnimento programmato | gli spegnimenti programmati | планове вимкнення | È uno spegnimento programmato. | Це планове вимкнення. | art_lo
+calendario_degli_interventi | il calendario degli interventi | - | графік обслуговування | Controlla il calendario degli interventi. | Перевір графік обслуговування. | gli
+gestione_delle_correzioni | la gestione delle correzioni | - | керування оновленнями | La gestione delle correzioni è centrale. | Керування оновленнями централізоване. | z
+pianificazione_delle_risorse | la pianificazione delle risorse | - | планування ресурсів | Serve la pianificazione delle risorse. | Потрібне планування ресурсів. | z
+procedura_operativa | la procedura operativa | le procedure operative | робоча процедура | Segui la procedura operativa. | Дотримуйся робочої процедури. | ci
+assistenza_ai_server | l'assistenza ai server | - | обслуговування серверів | Si occupa dell'assistenza ai server. | Він займається обслуговуванням серверів. | z
+
+## ai_eval2 | Оцінювання ШІ 2 | B2 | 18
+criterio_di_valutazione | il criterio di valutazione | i criteri di valutazione | критерій оцінювання | È un criterio di valutazione. | Це критерій оцінювання. | z
+graduatoria_dei_modelli | la graduatoria dei modelli | le graduatorie dei modelli | рейтинг моделей | È primo nella graduatoria dei modelli. | Він перший у рейтингу моделей. | doppie
+modello_giudice | il modello giudice | i modelli giudice | модель-оцінювач | Il modello giudice è severo. | Модель-оцінювач сувора. | cia
+concordanza | la concordanza | le concordanze | узгодженість | La concordanza tra i giudici è alta. | Узгодженість між суддями висока. | z
+controllo_a_campione | il controllo a campione | i controlli a campione | вибіркова перевірка | Facciamo un controllo a campione. | Ми робимо вибіркову перевірку. | doppie
+risposta_di_riferimento | la risposta di riferimento | le risposte di riferimento | еталонна відповідь | Confronta con la risposta di riferimento. | Порівняй з еталонною відповіддю. | -
+analisi_degli_errori | l'analisi degli errori | - | аналіз помилок | L'analisi degli errori è noiosa ma utile. | Аналіз помилок нудний, але корисний. | gli
+
+## ai_internals | Як влаштований ШІ | B2 | 18
+neurone | il neurone | i neuroni | нейрон | Un neurone da solo non basta. | Одного нейрона не досить. | -
+meccanismo_di_attenzione | il meccanismo di attenzione | i meccanismi di attenzione | механізм уваги | Il meccanismo di attenzione pesa ogni parola. | Механізм уваги зважує кожне слово. | z
+transformer | il transformer | i transformer | трансформер (архітектура) | Il transformer è del duemiladiciassette. | Трансформер з'явився дві тисячі сімнадцятого. | -
+funzione_di_attivazione | la funzione di attivazione | le funzioni di attivazione | функція активації | Scegli la funzione di attivazione. | Вибери функцію активації. | z
+probabilita | la probabilità | le probabilità | імовірність | Calcola la probabilità della parola. | Обчисли ймовірність слова. | accento
+strato_del_modello | lo strato del modello | gli strati del modello | шар моделі | È l'ultimo strato del modello. | Це останній шар моделі. | art_lo
+gradiente | il gradiente | i gradienti | градієнт | Il gradiente è quasi zero. | Градієнт майже нульовий. | -
+
+## docs_governance | Керування відкритим проєктом | B2 | 18
+comitato_direttivo | il comitato direttivo | i comitati direttivi | керівний комітет | Decide il comitato direttivo. | Вирішує керівний комітет. | doppie
+statuto | lo statuto | gli statuti | статут | Lo statuto è di due pagine. | Статут на дві сторінки. | art_lo
+sviluppatore_principale | lo sviluppatore principale | gli sviluppatori principali | основний розробник | Lo sviluppatore principale vive a Trieste. | Основний розробник живе в Трієсті. | art_lo
+votazione | la votazione | le votazioni | голосування | La votazione è aperta. | Голосування відкрите. | z
+consenso_generale | il consenso generale | - | консенсус | C'è consenso generale: pausa caffè. | Є консенсус: перерва на каву. | gi
+fondazione | la fondazione | le fondazioni | фонд, фундація | La fondazione paga i server. | Фонд платить за сервери. | z
+diritto_di_veto | il diritto di veto | i diritti di veto | право вето | Il capo ha il diritto di veto. | Керівник має право вето. | doppie
