@@ -10,6 +10,7 @@ library;
 import 'de/de_reading.dart';
 import 'edition.dart';
 import 'es/es_reading.dart';
+import 'it/it_reading.dart';
 import 'us_english.dart';
 
 /// Одне речення тексту з перекладом.
@@ -66,7 +67,9 @@ List<ReadText> get readTexts => isDe
     ? deReadTexts
     : isEs
     ? esReadTexts
-    : isFr || isIt
+    : isIt
+    ? itReadTexts
+    : isFr
     ? const []
     : _enReadTexts;
 

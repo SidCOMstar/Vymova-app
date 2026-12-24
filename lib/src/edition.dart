@@ -101,11 +101,11 @@ String fileKey(String word) {
 }
 
 /// Ключ слова, у якому видно й наголос: papa → papa, papá → papa1. Потрібен
-/// тренажеру звуків і словничку читання Vymova ES, де є обидва слова.
+/// тренажеру звуків і словничку читання Vymova ES та IT, де є обидва слова.
 String accentKey(String word) => fileKey(
-  isEs
+  isEs || isIt
       ? word.toLowerCase().replaceAllMapped(
-          RegExp('[áéíóú]'),
+          RegExp('[áéíóúàèìòù]'),
           (m) => '${foldAccents(m[0]!)}1',
         )
       : word,
