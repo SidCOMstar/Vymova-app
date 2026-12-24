@@ -206,8 +206,8 @@ class PronunciationChecker {
     String target,
     String other,
   ) async {
-    // У Vymova FR і IT тренажера звуків ще нема.
-    if (isFr || isIt || !await warmUp()) return null;
+    // У Vymova FR тренажера звуків ще нема.
+    if (isFr || !await warmUp()) return null;
     final recognizer = _recognizer!;
     final address = recognizer.ptr.address;
     final config = recognizer.config;

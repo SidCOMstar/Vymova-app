@@ -196,14 +196,21 @@ enum PairHeard { target, other, unclear }
 /// схожим (≥ 0,75) і помітно ближчим за суперника.
 PairHeard classifyPair(String heard, String target, String other) {
   // У Vymova ES порівнюємо звуки з наголосом: vaca = «baca», але papa ≠ papá.
+  // У Vymova IT важить ще й подвоєння: pala ≠ palla.
   final h = isEs
       ? splitWords(heard).map(esPairSound).toList()
+      : isIt
+      ? itWords(heard).map(itPairSound).toList()
       : splitWords(heard);
   final t = isEs
       ? esPairSound(target)
+      : isIt
+      ? itPairSound(target)
       : target.toLowerCase().replaceAll('ß', 'ss');
   final o = isEs
       ? esPairSound(other)
+      : isIt
+      ? itPairSound(other)
       : other.toLowerCase().replaceAll('ß', 'ss');
   if (h.contains(t)) return PairHeard.target;
   if (h.contains(o)) return PairHeard.other;

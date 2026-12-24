@@ -1,0 +1,199 @@
+# Словничок читання Vymova IT: форми слів із текстів, яких нема серед слів застосунку.
+# слово | переклад (так, як слово вжито в текстах)
+il | (артикль чоловічого роду)
+lo | (артикль чоловічого роду); його, це
+la | (артикль жіночого роду); її, вас (ввічливо)
+i | (артикль чоловічого роду, множина)
+gli | (артикль чоловічого роду, множина)
+le | (артикль жіночого роду, множина); вам (ввічливо)
+un | (неозначений артикль чоловічого роду); один
+una | (неозначений артикль жіночого роду); одна
+a | до, у, на, о (годині)
+al | до, на (a + il); al mese = на місяць
+alla | до, на (a + la); alla settimana = на тиждень
+alle | о (годині) (a + le)
+di | з; також родовий відмінок
+del | (di + il) — родовий відмінок
+dei | (di + i) — родовий відмінок; кілька
+da | з, від; da casa = з дому; da solo = сам
+dal | з, від (da + il)
+dalla | з, від (da + la)
+dalle | з, від (da + le)
+in | у, в, на
+nel | у, в (in + il)
+nei | у, в (in + i)
+nella | у, в (in + la)
+su | на
+con | з (разом)
+per | для, щоб; per favore = будь ласка
+entro | до (певного терміну), протягом
+senza | без
+dopo | потім, після
+e | і, й, та
+ed | і (перед голосною)
+o | або, чи
+eppure | і все ж
+poiché | оскільки
+prima | спершу; prima di = перед тим як
+non | не
+niente | нічого
+sono | (я) є; (вони) є
+è | (він, вона, це) є
+c'è | є, існує
+ci | нам; там (c'è = є)
+sarà | буде
+siete | (ви) є
+siamo | (ми) є
+siano | (щоб вони) були
+ho | (я) маю
+hai | (ти) маєш
+ha | (він, вона) має
+mio | мій
+tuo | твій
+tua | твоя
+suo | ваш (ввічливо); його, її
+sua | ваша (ввічливо); його, її
+sue | ваші (ввічливо); його, її
+suoi | ваші (ввічливо); його, її
+nostro | наш
+nostra | наша
+questo | цей, це
+queste | ці
+altre | інші
+tutti | усі
+ogni | кожен, кожна
+pochi | небагато, кілька
+nessun | жоден, ніякий
+nessuna | жодна, ніяка
+qualcuno | хтось
+qualsiasi | будь-який
+stesso | сам; oggi stesso = сьогодні ж
+proprio | свій, власний
+po | un po' = трохи
+si | себе, -ся
+apri | відкрий (aprire)
+tocca | торкнися (toccare)
+cerca | шукай; (він) шукає (cercare)
+scrivi | напиши (scrivere)
+abito | (я) живу, мешкаю (abitare)
+faccio | (я) роблю (fare)
+facciamo | (ми) робимо (fare)
+fai | зроби; (ти) робиш (fare)
+far | робити, змушувати (fare)
+finisce | закінчується (finire)
+benvenuto | ласкаво просимо
+scegli | обери (scegliere)
+crea | створи (creare)
+deve | (він, вона) повинен, має (dovere)
+premi | натисни (premere)
+venga | прийдіть (venire, ввічливо)
+porti | візьміть, принесіть (portare, ввічливо)
+sanitaria | медична; tessera sanitaria = медична картка
+studio | кабінет (лікаря)
+può | (він, ви) може, можете (potere)
+vuoi | (ти) хочеш (volere)
+vogliamo | (ми) хочемо (volere)
+chiami | зателефонуйте (chiamare, ввічливо)
+rende | робить (яким) (rendere)
+salva | збережи (salvare)
+salvo | (я) зберігаю (salvare)
+dura | триває (durare)
+circa | приблизно, близько
+riavvia | si riavvia = перезапускається (riavviare)
+fine | кінець
+affittasi | здається (в оренду)
+luminoso | світлий
+bologna | Болонья (місто)
+torino | Турин (місто)
+marco | Марко (ім'я)
+ottocento | вісімсот
+luce | світло; електрика
+ammessi | дозволені
+libero | вільний
+fortuna | удача; per fortuna = на щастя
+rotto | зламаний; si è rotto = зламався
+disco | диск
+li | їх
+metto | (я) кладу (mettere)
+iscrizione | запис, реєстрація (на курс)
+comincia | починається (cominciare)
+settembre | вересень
+compri | купіть (comprare, ввічливо)
+preoccupi | non si preoccupi = не хвилюйтеся
+descritto | описав (descrivere → ha descritto)
+spiega | поясни (spiegare)
+cosa | річ; що; che cosa = що
+cose | речі
+successo | сталося (succedere → è successo)
+indica | вкажи (indicare)
+operativo | sistema operativo = операційна система
+aiuta | допомагає (aiutare)
+solito | di solito = зазвичай
+rispondiamo | (ми) відповідаємо (rispondere)
+vive | (він, вона) живе (vivere)
+serve | потрібно, потрібен (servire)
+servirà | знадобиться (servire)
+procedura | процедура
+vigile | муніципальний поліцейський
+intelligenza | інтелект, розум
+artificiale | штучний
+impara | (він, вона) навчається (imparare)
+moltissimi | дуже багато
+ripetono | si ripetono = повторюються (ripetere)
+sbagliati | неправильні, хибні
+sbaglia | помиляється (sbagliare)
+programmatori | програмісти
+controllano | (вони) перевіряють (controllare)
+controlla | перевіряй (controllare)
+controlleranno | (вони) перевірятимуть (controllare)
+controllo | перевірка
+attenzione | увага
+cerchiamo | (ми) шукаємо (cercare)
+voglia | бажання, охота
+offriamo | (ми) пропонуємо (offrire)
+italiano | італійська мова
+perfetto | ідеальний
+mandaci | надішли нам (mandare + ci)
+raccogliamo | (ми) збираємо (raccogliere)
+indispensabili | необхідні
+registrazioni | записи (звуку)
+vocali | голосові
+lasciano | (вони) залишають (lasciare)
+condividiamo | (ми) ділимося, передаємо (condividere)
+informazione | інформація
+cambiano | (вони) змінюються (cambiare)
+avviseremo | (ми) попередимо (avvisare)
+anticipo | in anticipo = заздалегідь
+servizio | сервіс, служба
+rimasto | лишився; è rimasto fermo = не працював
+fermo | нерухомий, зупинений
+pubblicata | опублікована
+rilevato | виявив (rilevare → ha rilevato)
+guasto | збій, поломка
+tornati | повернулися (tornare → siamo tornati)
+poi | потім; d'ora in poi = відтепер
+chiediamo | (ми) просимо (chiedere)
+coinvolti | залучені, ті, кого зачепило
+gente | люди
+lavora | (він, вона) працює (lavorare)
+sostenitori | прихильники
+sottolineano | (вони) підкреслюють (sottolineare)
+libertà | свобода
+critici | критики
+temono | (вони) бояться (temere)
+perda | (щоб він, вона) втратив (perdere)
+separare | відокремлювати
+vita | життя
+preferiscono | (вони) віддають перевагу (preferire)
+misto | змішаний
+regole | правила
+curato | è curato da = ним опікується (curare)
+rispetta | дотримується, поважає (rispettare)
+guardano | (вони) дивляться (guardare)
+scoprono | si scoprono = виявляються (scoprire)
+leggi | прочитай (leggere)
+grati | вдячні
+traduzioni | переклади
+lista | список
+email | електронна пошта
+favore | послуга; per favore = будь ласка

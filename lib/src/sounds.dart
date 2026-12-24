@@ -8,6 +8,7 @@ library;
 import 'de/de_sounds.dart';
 import 'edition.dart';
 import 'es/es_sounds.dart';
+import 'it/it_sounds.dart';
 
 /// Пара слів: [a] має перший звук контрасту, [b] другий.
 class MinPair {
@@ -57,12 +58,14 @@ class SoundContrast {
 String minPairAsset(String word) =>
     'assets/audio/m_${isEnglish ? word.toLowerCase() : accentKey(word)}.ogg';
 
-/// Звуки тренажера поточного видання (у Vymova FR і IT тренажера ще нема).
+/// Звуки тренажера поточного видання (у Vymova FR тренажера ще нема).
 List<SoundContrast> get soundContrasts => isDe
     ? deSoundContrasts
     : isEs
     ? esSoundContrasts
-    : isFr || isIt
+    : isIt
+    ? itSoundContrasts
+    : isFr
     ? const []
     : _enSoundContrasts;
 
@@ -353,7 +356,9 @@ Map<String, String> get minPairIpa => isDe
     ? deMinPairIpa
     : isEs
     ? esMinPairIpa
-    : isFr || isIt
+    : isIt
+    ? itMinPairIpa
+    : isFr
     ? const {}
     : _enMinPairIpa;
 

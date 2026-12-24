@@ -43,6 +43,17 @@ def key(text: str) -> str:
     return re.sub(r'(.)\1+', r'\1', ''.join(out))
 
 
+def pair_key(text: str) -> str:
+    """Для слів тренажера важать і подвоєння, і наголос, як itPairSound."""
+    w = re.sub('[^a-zàáèéìíòóùúа-яєіїґ]', '', text.lower())
+    end = "'" if re.search('[àèéìòù]$', w) else ''
+    w = ''.join(CYR.get(c, c) for c in w.replace('дз', 'z').replace('дж', 'J'))
+    w = re.sub('gg(?=[ei])', 'Jgi', re.sub('cc(?=[ei])', 'Cci', w)).replace('cii', 'ci').replace('gii', 'gi')
+    for a, b in RULES:
+        w = re.sub(a, b, w)
+    return w + end
+
+
 def recognizer(folder: Path):
     import sherpa_onnx as so
     f = {k: str(folder / f'{k}.int8.onnx') for k in ('encoder', 'decoder', 'joiner')}
@@ -55,15 +66,17 @@ def work(a):
     first, second = (recognizer(folder / m) for m in MODELS)
     bad = []
     for name, text, _ in part:
+        k = pair_key if name[0] == 'm' else key
         y, rate = sf.read(audio / name, dtype='float32')
         y = np.concatenate([np.zeros(rate, 'f'), y, np.zeros(rate, 'f')])
         heard = []
-        for r in (first, second):
+        # Пари звуків мусить розрізняти саме модель застосунку.
+        for r in (first,) if name[0] == 'm' else (first, second):
             s = r.create_stream()
             s.accept_waveform(rate, y)
             r.decode_stream(s)
             heard.append(s.result.text)
-            if key(heard[-1]) == key(text):
+            if k(heard[-1]) == k(text):
                 break
         else:
             bad.append((name, text, *heard))

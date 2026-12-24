@@ -29,8 +29,8 @@ OUT = {'en': 'lib/src/en_grammar.dart',
 def file_key(text: str, lang: str) -> str:
     """Як accentKey у lib/src/edition.dart."""
     w = text.lower()
-    if lang == 'es':
-        w = re.sub('[áéíóú]', lambda m: 'aeiou'['áéíóú'.index(m[0])] + '1', w)
+    if lang in ('es', 'it'):
+        w = re.sub('[áéíóúàèìòù]', lambda m: 'aeiouaeiou'['áéíóúàèìòù'.index(m[0])] + '1', w)
     for a, b in (('ä', 'ae'), ('ö', 'oe'), ('ü', 'ue'), ('ß', 'ss')):
         w = w.replace(a, b)
     if lang == 'es':
