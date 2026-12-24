@@ -57,7 +57,7 @@ le saut à l'élastique | - | банджі-джампінг | Le saut à l'élas
 ## dating | Побачення | B2 | 8
 l'appli de rencontre | f | застосунок для знайомств | Ils se sont connus sur une appli de rencontre. | Вони познайомилися в застосунку для знайомств. | e_caduc
 le premier rendez-vous | - | перше побачення | Le premier rendez-vous était parfait. | Перше побачення було ідеальним. | er
-draguer | - | загравати, чіплятися | Il drague toutes les filles. | Він заграє з усіма дівчатами. | r
+draguer | - | загравати, чіплятися | Il drague ma sœur. | Він заграє з моєю сестрою. | r
 le coup de foudre | - | кохання з першого погляду | C'était un vrai coup de foudre. | Це було справжнє кохання з першого погляду. | ou
 poser un lapin | - | не прийти на побачення | Elle m'a posé un lapin. | Вона не прийшла на побачення. | in
 tomber amoureux | +tomber amoureuse | закохатися | Je suis tombé amoureux d'elle. | Я в неї закохався. | eu

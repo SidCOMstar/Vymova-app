@@ -69,7 +69,7 @@ le biberon | - | пляшечка | Le biberon est trop chaud. | Пляшечк�
 la tétine | - | соска-пустушка | Où est la tétine ? | Де соска? | e_acute
 la poussette | - | дитячий візок | La poussette ne passe pas. | Візок не проходить. | ss
 allaiter | - | годувати груддю | Elle allaite son fils. | Вона годує сина груддю. | er
-faire son rot | - | відригнути (про немовля) | Le bébé doit faire son rot. | Малюк має відригнути. | e_grave
+le hochet | - | брязкальце | Il joue avec son hochet. | Він грається брязкальцем. | ch
 la berceuse | - | колискова | Chante-lui une berceuse. | Заспівай йому колискову. | eu
 
 ## astronomy | Астрономія | B2 | 12

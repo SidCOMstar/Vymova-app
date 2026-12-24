@@ -4,9 +4,9 @@
 casser sa pipe | - | врізати дуба | Le vieux a cassé sa pipe. | Старий урізав дуба. | er
 passer l'arme à gauche | - | віддати кінці | Il a failli passer l'arme à gauche. | Він мало не віддав кінці. | au
 raccrocher les gants | - | покинути заняття | Le boxeur va raccrocher les gants. | Боксер завершує кар'єру. | final
-passer au peigne fin | - | ретельно перевірити | On a passé au peigne fin la maison. | Ми ретельно обшукали будинок. | gn
+passer au peigne fin | - | ретельно перевірити | La maison a été passée au peigne fin. | Будинок ретельно обшукали. | gn
 péter les plombs | - | зірватися (розм.) | Je vais péter les plombs ! | Я зараз зірвуся! | on
-faire la moue | - | кривитися, надути губи | Elle fait la moue. | Вона кривиться. | ou
+faire la grimace | - | кривитися | Il fait la grimace devant sa soupe. | Він кривиться над супом. | ss
 casser les pieds | - | діставати, набридати | Tu me casses les pieds ! | Ти мене дістав! | ss
 
 ## money_idioms | Ідіоми про гроші | B2 | 18

@@ -82,7 +82,7 @@ la carte de séjour | - | посвідка на проживання | Ma carte 
 les gens du coin | m | місцеві | Demande aux gens du coin. | Спитай у місцевих. | oin
 
 ## writing | Письмо і стиль | B2 | 2
-le ton du texte | - | тон тексту | J'aime le ton du texte. | Мені подобається тон тексту. | e_caduc
+le ton du texte | - | тон тексту | Change un peu le ton du texte. | Трохи зміни тон тексту. | on
 le premier jet | - | перша чернетка | Ce n'est qu'un premier jet. | Це лише перша чернетка. | er
 remanier | - | переробляти (текст) | Je dois remanier ce texte. | Я маю переробити цей текст. | r
 le plan détaillé | - | докладний план | Écris d'abord un plan détaillé. | Спершу напиши докладний план. | ill
@@ -101,7 +101,7 @@ le polycopié | - | роздатковий матеріал | Le polycopié est 
 
 ## it_devops | IT: випуск і підтримка | B2 | 2
 mettre en production | - | випускати в продакшн | On va mettre en production ce soir. | Сьогодні ввечері випускаємо в продакшн. | an
-la maintenance | - | обслуговування | Le site est en maintenance. | Сайт на обслуговуванні. | c_s
+la maintenance | - | обслуговування | Le serveur passe en maintenance. | Сервер переходить на обслуговування. | c_s
 la supervision | - | моніторинг, нагляд | La supervision détecte les pannes. | Моніторинг виявляє збої. | s_z
 le temps d'arrêt | - | час простою | Le temps d'arrêt était court. | Час простою був коротким. | e_grave
 l'astreinte | f | чергування | Je suis d'astreinte ce week-end. | На цих вихідних я чергую. | in

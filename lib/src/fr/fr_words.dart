@@ -4063,7 +4063,7 @@ const frGroups = <WordGroup>[
   ]),
   WordGroup('feelings2', 'Почуття і стосунки', level: 'B2', [
     Word('jaloux', 'jaloux', '/ʒalu/', 'ревнивий, заздрісний', 'Mon frère est jaloux de moi.', 'Мій брат мені заздрить.', tip: _ou, feminine: 'jalouse'),
-    Word('manque', 'le manque', '/lə mɑ̃k/', 'туга, брак', 'Je ressens un grand manque.', 'Я відчуваю велику тугу.', tip: _eCaduc),
+    Word('manque', 'le manque', '/lə mɑ̃k/', 'туга, брак', 'Son départ laisse un grand manque.', 'Його від\'їзд лишає велику порожнечу.', tip: _eCaduc),
     Word('affection', 'l\'affection', '/lafɛksjɔ̃/', 'прихильність, ніжність', 'Elle a beaucoup d\'affection pour lui.', 'Вона має до нього велику ніжність.', tip: _tion, gender: 'f'),
     Word('amoureux', 'amoureux', '/amuʁø/', 'закоханий', 'Il est amoureux de sa voisine.', 'Він закоханий у свою сусідку.', tip: _eu, feminine: 'amoureuse'),
     Word('fidelite', 'la fidélité', '/la fidelite/', 'вірність', 'La fidélité compte beaucoup pour moi.', 'Вірність для мене багато важить.', tip: _eAcute),
@@ -4251,7 +4251,7 @@ const frGroups = <WordGroup>[
     Word('gens_du_coin', 'les gens du coin', '/le ʒɑ̃ dy kwɛ̃/', 'місцеві', 'Demande aux gens du coin.', 'Спитай у місцевих.', tip: _oin, gender: 'm'),
   ]),
   WordGroup('writing', 'Письмо і стиль', level: 'B2', part: 2, [
-    Word('ton_du_texte', 'le ton du texte', '/lə tɔ̃ dy tɛkst/', 'тон тексту', 'J\'aime le ton du texte.', 'Мені подобається тон тексту.', tip: _eCaduc),
+    Word('ton_du_texte', 'le ton du texte', '/lə tɔ̃ dy tɛkst/', 'тон тексту', 'Change un peu le ton du texte.', 'Трохи зміни тон тексту.', tip: _on),
     Word('premier_jet', 'le premier jet', '/lə pʁəmje ʒɛ/', 'перша чернетка', 'Ce n\'est qu\'un premier jet.', 'Це лише перша чернетка.', tip: _er),
     Word('remanier', 'remanier', '/ʁəmanje/', 'переробляти (текст)', 'Je dois remanier ce texte.', 'Я маю переробити цей текст.', tip: _r),
     Word('plan_detaille', 'le plan détaillé', '/lə plɑ̃ detaje/', 'докладний план', 'Écris d\'abord un plan détaillé.', 'Спершу напиши докладний план.', tip: _ill),
@@ -4270,7 +4270,7 @@ const frGroups = <WordGroup>[
   ]),
   WordGroup('it_devops', 'IT: випуск і підтримка', level: 'B2', part: 2, [
     Word('mettre_en_production', 'mettre en production', '/mɛtʁ ɑ̃ pʁɔdyksjɔ̃/', 'випускати в продакшн', 'On va mettre en production ce soir.', 'Сьогодні ввечері випускаємо в продакшн.', tip: _an),
-    Word('maintenance', 'la maintenance', '/la mɛ̃tnɑ̃s/', 'обслуговування', 'Le site est en maintenance.', 'Сайт на обслуговуванні.', tip: _cS),
+    Word('maintenance', 'la maintenance', '/la mɛ̃tnɑ̃s/', 'обслуговування', 'Le serveur passe en maintenance.', 'Сервер переходить на обслуговування.', tip: _cS),
     Word('supervision', 'la supervision', '/la sypɛʁvizjɔ̃/', 'моніторинг, нагляд', 'La supervision détecte les pannes.', 'Моніторинг виявляє збої.', tip: _sZ),
     Word('temps_d_arret', 'le temps d\'arrêt', '/lə tɑ̃ daʁɛ/', 'час простою', 'Le temps d\'arrêt était court.', 'Час простою був коротким.', tip: _eGrave),
     Word('astreinte', 'l\'astreinte', '/lastʁɛ̃t/', 'чергування', 'Je suis d\'astreinte ce week-end.', 'На цих вихідних я чергую.', tip: _in, gender: 'f'),
@@ -5090,7 +5090,7 @@ const frGroups = <WordGroup>[
   WordGroup('dating', 'Побачення', level: 'B2', part: 8, [
     Word('appli_de_rencontre', 'l\'appli de rencontre', '/lapli də ʁɑ̃kɔ̃tʁ/', 'застосунок для знайомств', 'Ils se sont connus sur une appli de rencontre.', 'Вони познайомилися в застосунку для знайомств.', tip: _eCaduc, gender: 'f'),
     Word('premier_rendez_vous', 'le premier rendez-vous', '/lə pʁəmje ʁɑ̃devu/', 'перше побачення', 'Le premier rendez-vous était parfait.', 'Перше побачення було ідеальним.', tip: _er),
-    Word('draguer', 'draguer', '/dʁaɡe/', 'загравати, чіплятися', 'Il drague toutes les filles.', 'Він заграє з усіма дівчатами.', tip: _r),
+    Word('draguer', 'draguer', '/dʁaɡe/', 'загравати, чіплятися', 'Il drague ma sœur.', 'Він заграє з моєю сестрою.', tip: _r),
     Word('coup_de_foudre', 'le coup de foudre', '/lə ku də fudʁ/', 'кохання з першого погляду', 'C\'était un vrai coup de foudre.', 'Це було справжнє кохання з першого погляду.', tip: _ou),
     Word('poser_un_lapin', 'poser un lapin', '/poze œ̃ lapɛ̃/', 'не прийти на побачення', 'Elle m\'a posé un lapin.', 'Вона не прийшла на побачення.', tip: _in),
     Word('tomber_amoureux', 'tomber amoureux', '/tɔ̃be amuʁø/', 'закохатися', 'Je suis tombé amoureux d\'elle.', 'Я в неї закохався.', tip: _eu, feminine: 'tomber amoureuse'),
@@ -5277,7 +5277,7 @@ const frGroups = <WordGroup>[
     Word('mise_en_veille', 'la mise en veille', '/la miz ɑ̃ vɛj/', 'режим очікування', 'La mise en veille consomme aussi.', 'Режим очікування теж споживає енергію.', tip: _ill),
   ]),
   WordGroup('photography2', 'Фотографія', level: 'B2', part: 9, [
-    Word('exposition_longue', 'l\'exposition longue', '/lɛkspozisjɔ̃ lɔ̃ɡ/', 'довга експозиція', 'Une exposition longue rend l\'eau lisse.', 'Довга експозиція робить воду гладкою.', tip: _sZ, gender: 'f'),
+    Word('exposition_longue', 'l\'exposition longue', '/lɛkspozisjɔ̃ lɔ̃ɡ/', 'довга експозиція', 'Essaie une exposition longue la nuit.', 'Спробуй довгу експозицію вночі.', tip: _sZ, gender: 'f'),
     Word('diaphragme', 'le diaphragme', '/lə djafʁaɡm/', 'діафрагма', 'Ouvre le diaphragme.', 'Відкрий діафрагму.', tip: _ph),
     Word('distance_focale', 'la distance focale', '/la distɑ̃s fɔkal/', 'фокусна відстань', 'Quelle est la distance focale ?', 'Яка фокусна відстань?', tip: _an),
     Word('trepied', 'le trépied', '/lə tʁepje/', 'штатив', 'La nuit, il faut un trépied.', 'Уночі потрібен штатив.', tip: _final),
@@ -5335,7 +5335,7 @@ const frGroups = <WordGroup>[
     Word('pour_rien_au_monde', 'pour rien au monde', '/puʁ ʁjɛ̃n o mɔ̃d/', 'ні за що у світі', 'Je ne partirais pour rien au monde.', 'Я б ні за що у світі не поїхав.', tip: _au),
     Word('sous_aucun_pretexte', 'sous aucun prétexte', '/suz okœ̃ pʁetɛkst/', 'за жодних обставин', 'Ne sors sous aucun prétexte.', 'Не виходь за жодних обставин.', tip: _ou),
     Word('pas_le_moins_du_monde', 'pas le moins du monde', '/pa lə mwɛ̃ dy mɔ̃d/', 'анітрохи', 'Ça ne me gêne pas le moins du monde.', 'Це мене анітрохи не турбує.', tip: _oin),
-    Word('nulle_part', 'nulle part', '/nyl paʁ/', 'ніде', 'Je ne le trouve nulle part.', 'Я його ніде не знаходжу.', tip: _u),
+    Word('nulle_part', 'nulle part', '/nyl paʁ/', 'ніде, нікуди', 'Ce soir, on ne va nulle part.', 'Сьогодні ввечері ми нікуди не йдемо.', tip: _u),
     Word('meme_pas', 'même pas', '/mɛm pa/', 'навіть не', 'Il n\'a même pas dit bonjour.', 'Він навіть не привітався.', tip: _final),
     Word('pas_du_tout', 'pas du tout', '/pa dy tu/', 'зовсім ні', 'Je ne suis pas du tout d\'accord.', 'Я зовсім не згоден.', tip: _ou),
   ]),
@@ -5558,7 +5558,7 @@ const frGroups = <WordGroup>[
   WordGroup('accents', 'Акценти й діалекти', level: 'B2', part: 11, [
     Word('accent_tonique', 'l\'accent tonique', '/laksɑ̃ tɔnik/', 'наголос', 'L\'accent tonique est à la fin.', 'Наголос — у кінці.', tip: _qu, gender: 'm'),
     Word('intonation', 'l\'intonation', '/lɛ̃tɔnasjɔ̃/', 'інтонація', 'Ton intonation monte trop.', 'Твоя інтонація надто підіймається.', tip: _tion, gender: 'f'),
-    Word('ton_de_la_voix', 'le ton de la voix', '/lə tɔ̃ də la vwa/', 'тон голосу', 'J\'aime le ton de sa voix.', 'Мені подобається тон його голосу.', tip: _oi),
+    Word('ton_de_la_voix', 'le ton de la voix', '/lə tɔ̃ də la vwa/', 'тон голосу', 'Le ton de sa voix a changé.', 'Тон його голосу змінився.', tip: _oi),
     Word('bafouiller', 'bafouiller', '/bafuje/', 'затинатися, белькотіти', 'Quand il est stressé, il bafouille.', 'Коли він нервує, він затинається.', tip: _ill),
     Word('articuler', 'articuler', '/aʁtikyle/', 'говорити чітко', 'Il faut articuler davantage.', 'Треба говорити чіткіше.', tip: _u),
     Word('francais_standard', 'le français standard', '/lə fʁɑ̃sɛ stɑ̃daʁ/', 'літературна французька', 'On apprend le français standard.', 'Ми вчимо літературну французьку.', tip: _cCed),
@@ -5678,7 +5678,7 @@ const frGroups = <WordGroup>[
     Word('tetine', 'la tétine', '/la tetin/', 'соска-пустушка', 'Où est la tétine ?', 'Де соска?', tip: _eAcute),
     Word('poussette', 'la poussette', '/la pusɛt/', 'дитячий візок', 'La poussette ne passe pas.', 'Візок не проходить.', tip: _ss),
     Word('allaiter', 'allaiter', '/alɛte/', 'годувати груддю', 'Elle allaite son fils.', 'Вона годує сина груддю.', tip: _er),
-    Word('faire_son_rot', 'faire son rot', '/fɛʁ sɔ̃ ʁo/', 'відригнути (про немовля)', 'Le bébé doit faire son rot.', 'Малюк має відригнути.', tip: _eGrave),
+    Word('hochet', 'le hochet', '/lə oʃɛ/', 'брязкальце', 'Il joue avec son hochet.', 'Він грається брязкальцем.', tip: _ch),
     Word('berceuse', 'la berceuse', '/la bɛʁsøz/', 'колискова', 'Chante-lui une berceuse.', 'Заспівай йому колискову.', tip: _eu),
   ]),
   WordGroup('astronomy', 'Астрономія', level: 'B2', part: 12, [
@@ -5793,7 +5793,7 @@ const frGroups = <WordGroup>[
     Word('libre_echange', 'le libre-échange', '/lə libʁeʃɑ̃ʒ/', 'вільна торгівля', 'Il est pour le libre-échange.', 'Він за вільну торгівлю.', tip: _ch),
     Word('accord_commercial', 'l\'accord commercial', '/lakɔʁ kɔmɛʁsjal/', 'торговельна угода', 'Ils signent un accord commercial.', 'Вони підписують торговельну угоду.', tip: _finalPron, gender: 'm'),
     Word('exportation', 'l\'exportation', '/lɛkspɔʁtasjɔ̃/', 'експорт', 'L\'exportation de blé augmente.', 'Експорт пшениці зростає.', tip: _on, gender: 'f'),
-    Word('importation', 'l\'importation', '/lɛ̃pɔʁtasjɔ̃/', 'імпорт', 'L\'importation est taxée.', 'Імпорт оподатковується.', tip: _in, gender: 'f'),
+    Word('importation', 'l\'importation', '/lɛ̃pɔʁtasjɔ̃/', 'імпорт', 'L\'importation coûte cher.', 'Імпорт коштує дорого.', tip: _in, gender: 'f'),
     Word('chaine_d_approvisionnement', 'la chaîne d\'approvisionnement', '/la ʃɛn dapʁɔvizjɔnmɑ̃/', 'ланцюг постачання', 'La chaîne d\'approvisionnement est coupée.', 'Ланцюг постачання перервано.', tip: _final),
     Word('embargo', 'l\'embargo', '/lɑ̃baʁɡo/', 'ембарго', 'L\'embargo dure depuis un an.', 'Ембарго триває вже рік.', tip: _an, gender: 'm'),
     Word('droits_de_douane', 'les droits de douane', '/le dʁwa də dwan/', 'мито', 'Les droits de douane sont élevés.', 'Мито високе.', tip: _oi, gender: 'm'),
@@ -5809,7 +5809,7 @@ const frGroups = <WordGroup>[
   ]),
   WordGroup('milestones', 'Важливі події', level: 'B2', part: 13, [
     Word('remise_des_diplomes', 'la remise des diplômes', '/la ʁəmiz de diplom/', 'вручення дипломів', 'La remise des diplômes est en juin.', 'Вручення дипломів у червні.', tip: _sZ),
-    Word('majorite_legale', 'la majorité légale', '/la maʒɔʁite leɡal/', 'повноліття', 'La majorité légale est à dix-huit ans.', 'Повноліття — у вісімнадцять років.', tip: _j),
+    Word('majorite_legale', 'la majorité légale', '/la maʒɔʁite leɡal/', 'повноліття', 'C\'est l\'âge de la majorité légale.', 'Це вік повноліття.', tip: _j),
     Word('premier_appartement', 'le premier appartement', '/lə pʁəmjɛʁ apaʁtəmɑ̃/', 'перша квартира', 'C\'est mon premier appartement.', 'Це моя перша квартира.', tip: _r),
     Word('feter_ses_trente_ans', 'fêter ses trente ans', '/fɛte se tʁɑ̃t ɑ̃/', 'святкувати тридцятиріччя', 'Elle va fêter ses trente ans.', 'Вона святкуватиме тридцятиріччя.', tip: _er),
     Word('quitter_le_nid', 'quitter le nid', '/kite lə ni/', 'вилетіти з гнізда', 'Mon fils va quitter le nid.', 'Мій син покидає батьківський дім.', tip: _qu),
@@ -6269,7 +6269,7 @@ const frGroups = <WordGroup>[
   WordGroup('auctions', 'Аукціони', level: 'B2', part: 16, [
     Word('vente_aux_encheres', 'la vente aux enchères', '/la vɑ̃t oz ɑ̃ʃɛʁ/', 'аукціон', 'La vente aux enchères commence.', 'Аукціон починається.', tip: _ch),
     Word('enchere', 'l\'enchère', '/lɑ̃ʃɛʁ/', 'ставка', 'L\'enchère monte à mille euros.', 'Ставка зростає до тисячі євро.', tip: _an, gender: 'f'),
-    Word('adjuge', 'adjugé', '/adʒyʒe/', 'продано! (на аукціоні)', 'Une fois, deux fois, adjugé !', 'Раз, два, продано!', tip: _j),
+    Word('plus_offrant', 'le plus offrant', '/lə plyz ɔfʁɑ̃/', 'той, хто дасть найбільше', 'On vend le tableau au plus offrant.', 'Картину продають тому, хто дасть найбільше.', tip: _an),
     Word('commissaire_priseur', 'le commissaire-priseur', '/lə kɔmisɛʁpʁizœʁ/', 'аукціоніст', 'Le commissaire-priseur lève son marteau.', 'Аукціоніст підіймає молоток.', tip: _oeu),
     Word('valeur_estimee', 'la valeur estimée', '/la valœʁ ɛstime/', 'оціночна вартість', 'La valeur estimée est de cent euros.', 'Оціночна вартість — сто євро.', tip: _eAcute),
     Word('prix_de_depart', 'le prix de départ', '/lə pʁi də depaʁ/', 'стартова ціна', 'Le prix de départ est bas.', 'Стартова ціна низька.', tip: _eCaduc),
@@ -6477,9 +6477,9 @@ const frGroups = <WordGroup>[
     Word('casser_sa_pipe', 'casser sa pipe', '/kase sa pip/', 'врізати дуба', 'Le vieux a cassé sa pipe.', 'Старий урізав дуба.', tip: _er),
     Word('passer_l_arme_a_gauche', 'passer l\'arme à gauche', '/pase laʁm a ɡoʃ/', 'віддати кінці', 'Il a failli passer l\'arme à gauche.', 'Він мало не віддав кінці.', tip: _au),
     Word('raccrocher_les_gants', 'raccrocher les gants', '/ʁakʁɔʃe le ɡɑ̃/', 'покинути заняття', 'Le boxeur va raccrocher les gants.', 'Боксер завершує кар\'єру.', tip: _final),
-    Word('passer_au_peigne_fin', 'passer au peigne fin', '/pase o pɛɲ fɛ̃/', 'ретельно перевірити', 'On a passé au peigne fin la maison.', 'Ми ретельно обшукали будинок.', tip: _gn),
+    Word('passer_au_peigne_fin', 'passer au peigne fin', '/pase o pɛɲ fɛ̃/', 'ретельно перевірити', 'La maison a été passée au peigne fin.', 'Будинок ретельно обшукали.', tip: _gn),
     Word('peter_les_plombs', 'péter les plombs', '/pete le plɔ̃/', 'зірватися (розм.)', 'Je vais péter les plombs !', 'Я зараз зірвуся!', tip: _on),
-    Word('faire_la_moue', 'faire la moue', '/fɛʁ la mu/', 'кривитися, надути губи', 'Elle fait la moue.', 'Вона кривиться.', tip: _ou),
+    Word('faire_la_grimace', 'faire la grimace', '/fɛʁ la ɡʁimas/', 'кривитися', 'Il fait la grimace devant sa soupe.', 'Він кривиться над супом.', tip: _ss),
     Word('casser_les_pieds', 'casser les pieds', '/kase le pje/', 'діставати, набридати', 'Tu me casses les pieds !', 'Ти мене дістав!', tip: _ss),
   ]),
   WordGroup('money_idioms', 'Ідіоми про гроші', level: 'B2', part: 18, [

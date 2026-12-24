@@ -40,7 +40,7 @@ le minage | - | майнінг | Le minage consomme trop d'électricité. | Ма
 le libre-échange | - | вільна торгівля | Il est pour le libre-échange. | Він за вільну торгівлю. | ch
 l'accord commercial | m | торговельна угода | Ils signent un accord commercial. | Вони підписують торговельну угоду. | final_pron
 l'exportation | f | експорт | L'exportation de blé augmente. | Експорт пшениці зростає. | on
-l'importation | f | імпорт | L'importation est taxée. | Імпорт оподатковується. | in
+l'importation | f | імпорт | L'importation coûte cher. | Імпорт коштує дорого. | in
 la chaîne d'approvisionnement | - | ланцюг постачання | La chaîne d'approvisionnement est coupée. | Ланцюг постачання перервано. | final
 l'embargo | m | ембарго | L'embargo dure depuis un an. | Ембарго триває вже рік. | an
 les droits de douane | m | мито | Les droits de douane sont élevés. | Мито високе. | oi
@@ -56,7 +56,7 @@ la tombe | - | могила | Elle met des fleurs sur la tombe. | Вона кл�
 
 ## milestones | Важливі події | B2 | 13
 la remise des diplômes | - | вручення дипломів | La remise des diplômes est en juin. | Вручення дипломів у червні. | s_z
-la majorité légale | - | повноліття | La majorité légale est à dix-huit ans. | Повноліття — у вісімнадцять років. | j
+la majorité légale | - | повноліття | C'est l'âge de la majorité légale. | Це вік повноліття. | j
 le premier appartement | - | перша квартира | C'est mon premier appartement. | Це моя перша квартира. | r
 fêter ses trente ans | - | святкувати тридцятиріччя | Elle va fêter ses trente ans. | Вона святкуватиме тридцятиріччя. | er
 quitter le nid | - | вилетіти з гнізда | Mon fils va quitter le nid. | Мій син покидає батьківський дім. | qu

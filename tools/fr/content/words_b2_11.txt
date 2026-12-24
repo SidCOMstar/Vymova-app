@@ -93,7 +93,7 @@ l'échange linguistique | m | мовний обмін | Je cherche un échange l
 ## accents | Акценти й діалекти | B2 | 11
 l'accent tonique | m | наголос | L'accent tonique est à la fin. | Наголос — у кінці. | qu
 l'intonation | f | інтонація | Ton intonation monte trop. | Твоя інтонація надто підіймається. | tion
-le ton de la voix | - | тон голосу | J'aime le ton de sa voix. | Мені подобається тон його голосу. | oi
+le ton de la voix | - | тон голосу | Le ton de sa voix a changé. | Тон його голосу змінився. | oi
 bafouiller | - | затинатися, белькотіти | Quand il est stressé, il bafouille. | Коли він нервує, він затинається. | ill
 articuler | - | говорити чітко | Il faut articuler davantage. | Треба говорити чіткіше. | u
 le français standard | - | літературна французька | On apprend le français standard. | Ми вчимо літературну французьку. | c_ced

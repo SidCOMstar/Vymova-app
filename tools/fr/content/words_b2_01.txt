@@ -38,7 +38,7 @@ le contre-argument | - | контраргумент | Ton contre-argument est fa
 
 ## feelings2 | Почуття і стосунки | B2 | 1
 jaloux | +jalouse | ревнивий, заздрісний | Mon frère est jaloux de moi. | Мій брат мені заздрить. | ou
-le manque | - | туга, брак | Je ressens un grand manque. | Я відчуваю велику тугу. | e_caduc
+le manque | - | туга, брак | Son départ laisse un grand manque. | Його від'їзд лишає велику порожнечу. | e_caduc
 l'affection | f | прихильність, ніжність | Elle a beaucoup d'affection pour lui. | Вона має до нього велику ніжність. | tion
 amoureux | +amoureuse | закоханий | Il est amoureux de sa voisine. | Він закоханий у свою сусідку. | eu
 la fidélité | - | вірність | La fidélité compte beaucoup pour moi. | Вірність для мене багато важить. | e_acute

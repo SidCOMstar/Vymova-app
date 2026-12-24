@@ -84,7 +84,7 @@ la gravure | - | гравюра | Cette gravure est ancienne. | Ця гравю�
 ## auctions | Аукціони | B2 | 16
 la vente aux enchères | - | аукціон | La vente aux enchères commence. | Аукціон починається. | ch
 l'enchère | f | ставка | L'enchère monte à mille euros. | Ставка зростає до тисячі євро. | an
-adjugé | - | продано! (на аукціоні) | Une fois, deux fois, adjugé ! | Раз, два, продано! | j
+le plus offrant | - | той, хто дасть найбільше | On vend le tableau au plus offrant. | Картину продають тому, хто дасть найбільше. | an
 le commissaire-priseur | - | аукціоніст | Le commissaire-priseur lève son marteau. | Аукціоніст підіймає молоток. | oeu
 la valeur estimée | - | оціночна вартість | La valeur estimée est de cent euros. | Оціночна вартість — сто євро. | e_acute
 le prix de départ | - | стартова ціна | Le prix de départ est bas. | Стартова ціна низька. | e_caduc

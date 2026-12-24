@@ -100,7 +100,7 @@ le toit solaire | - | сонячний дах | Notre toit solaire produit assez
 la mise en veille | - | режим очікування | La mise en veille consomme aussi. | Режим очікування теж споживає енергію. | ill
 
 ## photography2 | Фотографія | B2 | 9
-l'exposition longue | f | довга експозиція | Une exposition longue rend l'eau lisse. | Довга експозиція робить воду гладкою. | s_z
+l'exposition longue | f | довга експозиція | Essaie une exposition longue la nuit. | Спробуй довгу експозицію вночі. | s_z
 le diaphragme | - | діафрагма | Ouvre le diaphragme. | Відкрий діафрагму. | ph
 la distance focale | - | фокусна відстань | Quelle est la distance focale ? | Яка фокусна відстань? | an
 le trépied | - | штатив | La nuit, il faut un trépied. | Уночі потрібен штатив. | final
