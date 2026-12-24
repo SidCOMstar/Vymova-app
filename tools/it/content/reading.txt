@@ -1,0 +1,160 @@
+# Тексти для читання Vymova IT. Власні тексти, не скопійовані.
+# ## id | рівень | заголовок | заголовок українською | що це за текст
+# - речення | переклад            (id речень: <id>_1, <id>_2, …)
+# ? питання | варіант ; варіант ; варіант | номер правильного (з 0)
+
+## ir1_wifi | A1 | Connettersi al Wi-Fi | Підключитися до Wi-Fi | Інструкція в телефоні
+- Apri le impostazioni del telefono. | Відкрий налаштування телефону.
+- Tocca la parola Wi-Fi. | Торкнися слова Wi-Fi.
+- Cerca la tua rete nella lista. | Знайди свою мережу у списку.
+- Scrivi la password. | Напиши пароль.
+- La password è sotto il router. | Пароль під роутером.
+- Adesso hai internet. | Тепер у тебе є інтернет.
+? Dov'è la password? | Sotto il router ; Sul tavolo ; Nella lista | 0
+? Che cosa apri per prima cosa? | Le impostazioni ; La porta ; Il router | 0
+
+## ir1_vicino | A1 | Un messaggio del vicino | Повідомлення від сусіда | Записка в під'їзді
+- Ciao, sono Marco e abito al secondo piano. | Привіт, я Марко, живу на третьому поверсі.
+- Sabato è il mio compleanno. | У суботу мій день народження.
+- Faccio una piccola festa a casa. | Я влаштовую вдома невелику вечірку.
+- Ci sarà un po' di rumore. | Буде трохи шумно.
+- La festa finisce alle undici. | Вечірка закінчиться об одинадцятій.
+- Siete tutti invitati! | Запрошую вас усіх!
+? Quando è la festa? | Sabato ; Lunedì ; Venerdì | 0
+? A che ora finisce? | Alle undici ; Alle dieci ; Alle due | 0
+
+## ir1_app | A1 | Aprire l'app | Запустити застосунок | Перший екран застосунку
+- Benvenuto nell'app! | Ласкаво просимо до застосунку!
+- Scegli la tua lingua. | Обери свою мову.
+- Crea un account con la tua email. | Створи акаунт зі своєю поштою.
+- La password deve avere otto lettere o più. | Пароль має містити вісім літер або більше.
+- Poi premi il pulsante verde. | Потім натисни зелену кнопку.
+? Quante lettere deve avere la password? | Otto o più ; Quattro ; Due | 0
+? Di che colore è il pulsante? | Verde ; Rosso ; Blu | 0
+
+## ir1_medico | A1 | Appuntamento dal medico | Запис до лікаря | SMS від поліклініки
+- Il suo appuntamento è martedì alle nove. | Ваш прийом у вівторок о дев'ятій.
+- Per favore, venga dieci minuti prima. | Будь ласка, прийдіть на десять хвилин раніше.
+- Porti la tessera sanitaria. | Візьміть медичну картку.
+- Lo studio è al primo piano. | Кабінет на другому поверсі.
+- Non può venire? Chiami questo numero. | Не можете прийти? Зателефонуйте на цей номер.
+? Che cosa bisogna portare? | La tessera sanitaria ; Una foto ; I soldi | 0
+? Quando è l'appuntamento? | Martedì alle nove ; Giovedì alle nove ; Martedì alle dieci | 0
+
+## ir2_aggiornare | A2 | Installare un aggiornamento | Встановити оновлення | Повідомлення на ноутбуці
+- C'è un nuovo aggiornamento per il tuo computer. | Є нове оновлення для твого комп'ютера.
+- Rende il sistema più veloce e più sicuro. | Воно робить систему швидшою й безпечнішою.
+- Prima salva tutti i file aperti. | Спершу збережи всі відкриті файли.
+- L'installazione dura circa venti minuti. | Встановлення триває хвилин двадцять.
+- In questo tempo non spegnere il computer. | У цей час не вимикай комп'ютер.
+- Alla fine il computer si riavvia da solo. | Наприкінці комп'ютер сам перезапуститься.
+? Che cosa fai prima dell'aggiornamento? | Salvare i file ; Spegnere il computer ; Cambiare la password | 0
+? Quanto dura l'installazione? | Circa venti minuti ; Due ore ; Cinque minuti | 0
+
+## ir2_casa | A2 | Affittasi appartamento | Здається квартира | Оголошення
+- Affittasi appartamento luminoso nel centro di Bologna. | Здається світла квартира в центрі Болоньї.
+- Ha due camere, un balcone e una cucina nuova. | У ній дві спальні, балкон і нова кухня.
+- L'affitto è di ottocento euro al mese. | Оренда коштує вісімсот євро на місяць.
+- L'acqua è compresa, la luce no. | Вода включена, а світло — ні.
+- Purtroppo gli animali non sono ammessi. | На жаль, тварини не дозволені.
+- L'appartamento è libero dal primo marzo. | Квартира вільна з першого березня.
+? Che cosa non è ammesso? | Gli animali ; I bambini ; Le biciclette | 0
+? Che cosa è compreso nel prezzo? | L'acqua ; La luce ; Internet | 0
+
+## ir2_copia | A2 | Perché fare una copia? | Навіщо резервна копія? | Порада в блозі
+- Ieri si è rotto il mio portatile. | Учора зламався мій ноутбук.
+- Per fortuna avevo una copia di sicurezza. | На щастя, у мене була резервна копія.
+- Ogni settimana salvo le foto su un disco esterno. | Щотижня я зберігаю фото на зовнішньому диску.
+- I documenti importanti li metto anche nel cloud. | Важливі документи я ще кладу в хмару.
+- Così non ho perso niente. | Тож я нічого не втратив.
+- Fai una copia oggi stesso! | Зроби копію сьогодні ж!
+? Quando salva le foto? | Ogni settimana ; Ogni anno ; Mai | 0
+? Che cosa è successo ieri? | Si è rotto il portatile ; Ha perso le foto ; Ha comprato un telefono | 0
+
+## ir2_corso | A2 | Il corso di italiano | Курс італійської | Лист від мовної школи
+- Grazie mille per la sua iscrizione. | Щиро дякуємо за ваш запис.
+- Il corso comincia il dieci settembre. | Курс починається десятого вересня.
+- La lezione è due volte alla settimana, di sera. | Заняття двічі на тиждень, увечері.
+- Compri il libro prima del primo giorno. | Купіть підручник до першого дня.
+- Il primo giorno facciamo un breve test. | Першого дня ми робимо короткий тест.
+- Non si preoccupi, è molto facile. | Не хвилюйтеся, він дуже легкий.
+? Quante volte alla settimana c'è lezione? | Due ; Una ; Cinque | 0
+? Che cosa si fa il primo giorno? | Un breve test ; Una festa ; Un viaggio | 0
+
+## ir3_errore | B1 | Segnalare un errore | Як повідомити про помилку | Правила проєкту
+- Prima di segnalare un errore, cerca nella lista dei problemi. | Перш ніж повідомити про помилку, пошукай у списку проблем.
+- Forse qualcuno l'ha già descritto. | Можливо, хтось уже її описав.
+- Spiega che cosa hai fatto e che cosa è successo dopo. | Поясни, що ти зробив і що сталося потім.
+- Indica anche la versione e il sistema operativo. | Вкажи також версію й операційну систему.
+- Una schermata aiuta molto. | Знімок екрана дуже допомагає.
+- Di solito rispondiamo entro tre giorni. | Зазвичай ми відповідаємо за три дні.
+? Che cosa bisogna fare prima? | Cercare nella lista ; Cancellare l'app ; Scrivere al direttore | 0
+? Quando rispondono di solito? | Entro tre giorni ; Entro un mese ; Subito | 0
+
+## ir3_residenza | B1 | Chiedere la residenza | Реєстрація місця проживання | Інформація на сайті міста
+- Chi vive in Italia deve chiedere la residenza nel proprio comune. | Хто живе в Італії, має зареєструвати місце проживання у своєму муніципалітеті.
+- Per questo serve un appuntamento in municipio. | Для цього потрібен запис до мерії.
+- Porti il passaporto e il contratto di affitto. | Візьміть паспорт і договір оренди.
+- La procedura è gratuita e dura pochi minuti. | Процедура безкоштовна і триває кілька хвилин.
+- Poi un vigile può venire a casa a controllare. | Потім додому може прийти з перевіркою муніципальний поліцейський.
+- Il certificato le servirà per il medico e per la scuola. | Довідка знадобиться вам для лікаря і для школи.
+? Quanto costa la procedura? | Niente ; Dieci euro ; Cento euro | 0
+? Che cosa bisogna portare? | Il passaporto e il contratto ; Due foto ; La patente | 0
+
+## ir3_ia | B1 | Come impara una macchina? | Як навчається машина? | Стаття для початківців
+- L'intelligenza artificiale impara da moltissimi esempi. | Штучний інтелект навчається на величезній кількості прикладів.
+- Cerca nei dati le cose che si ripetono. | Він шукає в даних те, що повторюється.
+- Se i dati sono sbagliati, anche le risposte lo sono. | Якщо дані хибні, то й відповіді такі самі.
+- Perciò i programmatori li controllano con attenzione. | Тому програмісти уважно їх перевіряють.
+- Eppure il programma a volte sbaglia. | І все одно програма інколи помиляється.
+- Controlla sempre le risposte importanti. | Завжди перевіряй важливі відповіді.
+? Da che cosa impara l'intelligenza artificiale? | Da molti esempi ; Da un solo libro ; Dalla televisione | 0
+? Che cosa bisogna fare sempre? | Controllare le risposte ; Spegnere il programma ; Usare meno dati | 0
+
+## ir3_lavoro | B1 | Cerchiamo un programmatore | Шукаємо програміста | Оголошення про роботу
+- Siamo una piccola squadra di Torino e vogliamo crescere. | Ми невелика команда з Турина і хочемо рости.
+- Cerchiamo una persona con voglia di imparare. | Ми шукаємо людину, яка хоче вчитися.
+- Non serve molta esperienza. | Великий досвід не потрібен.
+- Offriamo un orario flessibile e due giorni di lavoro da casa alla settimana. | Ми пропонуємо гнучкий графік і два дні роботи з дому на тиждень.
+- L'italiano non deve essere perfetto. | Італійська не мусить бути ідеальною.
+- Mandaci il curriculum entro la fine del mese. | Надішли нам резюме до кінця місяця.
+? Quanti giorni si lavora da casa? | Due alla settimana ; Cinque alla settimana ; Nessuno | 0
+? Che cosa bisogna mandare? | Il curriculum ; Una foto ; Il passaporto | 0
+
+## ir4_privacy | B2 | Informativa sulla privacy | Політика конфіденційності | Уривок з умов застосунку
+- Raccogliamo solo i dati indispensabili per far funzionare l'app. | Ми збираємо лише дані, без яких застосунок не працюватиме.
+- Le sue registrazioni vocali non lasciano mai il telefono. | Ваші голосові записи ніколи не залишають телефону.
+- Non condividiamo nessuna informazione con altre aziende. | Ми не передаємо жодної інформації іншим компаніям.
+- Può cancellare i suoi dati in qualsiasi momento dalle impostazioni. | Ви можете будь-коли видалити свої дані в налаштуваннях.
+- Se queste condizioni cambiano, la avviseremo in anticipo. | Якщо ці умови зміняться, ми попередимо вас заздалегідь.
+? Dove restano le registrazioni? | Nel telefono ; Nel cloud ; In un'altra azienda | 0
+? Con chi condividono le informazioni? | Con nessuno ; Con altre aziende ; Con la polizia | 0
+
+## ir4_guasto | B2 | Rapporto su un'interruzione del servizio | Звіт про збій | Звіт команди після аварії
+- Lunedì il nostro servizio è rimasto fermo per circa due ore. | У понеділок наш сервіс не працював близько двох годин.
+- La causa è stata una modifica pubblicata senza nessun controllo. | Причиною була зміна, яку опублікували без жодної перевірки.
+- Il sistema ha rilevato subito il guasto, ma l'avviso è arrivato troppo tardi. | Система одразу виявила збій, але сповіщення прийшло надто пізно.
+- Siamo già tornati alla versione precedente. | Ми вже повернулися до попередньої версії.
+- D'ora in poi due persone controlleranno ogni modifica. | Відтепер кожну зміну перевірятимуть двоє людей.
+- Chiediamo scusa a tutti i clienti coinvolti. | Просимо вибачення у всіх клієнтів, яких це зачепило.
+? Qual è stata la causa? | Una modifica senza controllo ; Un incendio ; Un attacco | 0
+? Che cosa cambia d'ora in poi? | Controllano due persone ; Non ci saranno avvisi ; Ci saranno meno clienti | 0
+
+## ir4_telelavoro | B2 | Lavoro da casa: sì o no? | Віддалена робота: так чи ні? | Колонка в журналі
+- Dopo la pandemia molta gente lavora da casa almeno un giorno alla settimana. | Після пандемії багато людей працює з дому щонайменше день на тиждень.
+- I sostenitori sottolineano il risparmio di tempo e la libertà. | Прихильники підкреслюють економію часу і свободу.
+- I critici, invece, temono che la squadra perda il contatto. | Критики ж бояться, що команда втратить зв'язок.
+- Inoltre è più difficile separare il lavoro dalla vita privata. | Крім того, важче відокремити роботу від особистого життя.
+- Per questo molte aziende preferiscono un modello misto. | Тому багато компаній воліють змішану модель.
+- La cosa più importante è che le regole siano chiare. | Найважливіше, щоб правила були зрозумілі.
+? Che cosa sottolineano i sostenitori? | Il risparmio di tempo ; Le riunioni ; L'ufficio grande | 0
+? Che cosa preferiscono molte aziende? | Un modello misto ; Solo l'ufficio ; Lavorare meno | 0
+
+## ir4_codice | B2 | Perché il codice aperto? | Навіщо відкритий код? | Вступ до документації
+- Questo progetto è a codice aperto ed è curato da una comunità di volontari. | Цей проєкт має відкритий код, і ним опікується спільнота волонтерів.
+- Chiunque può leggere, modificare e condividere il codice, se rispetta la licenza. | Будь-хто може читати, змінювати й поширювати код, якщо дотримується ліцензії.
+- Poiché lo guardano molti occhi, gli errori si scoprono prima. | Оскільки на нього дивиться багато очей, помилки знаходять швидше.
+- Se vuoi collaborare, leggi prima la nostra guida. | Якщо хочеш долучитися, спершу прочитай наш посібник.
+- Siamo grati anche per le traduzioni e per i miglioramenti del manuale. | Ми вдячні й за переклади та покращення посібника.
+? Chi cura il progetto? | Una comunità di volontari ; Una banca ; Il governo | 0
+? Che cosa bisogna leggere prima? | La guida ; Il giornale ; Il contratto | 0
