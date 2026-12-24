@@ -13,7 +13,7 @@ void main() {
       expect(ids.add(c.id), isTrue, reason: c.id);
       expect(
         c.pairs.length,
-        inInclusiveRange(isDe || isEs ? 4 : 5, 8),
+        inInclusiveRange(isDe || isEs || isIt ? 4 : 5, 8),
         reason: c.id,
       );
       final words = <String>{};
@@ -27,6 +27,8 @@ void main() {
                     ? r'^[A-Za-zäöüÄÖÜß]+$'
                     : isEs
                     ? r'^[A-Za-záéíóúñ]+$'
+                    : isIt
+                    ? r'^[A-Za-zàèéìòù]+$'
                     : r'^[a-z]+$',
               ),
             ),
@@ -52,7 +54,7 @@ void main() {
         1,
       );
     }
-  }, skip: isFr || isIt ? 'у Vymova FR і IT тренажера ще нема' : null);
+  }, skip: isFr ? 'у Vymova FR тренажера ще нема' : null);
 
   test('classifyPair', () {
     expect(classifyPair('ship', 'ship', 'sheep'), PairHeard.target);

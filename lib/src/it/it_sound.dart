@@ -54,16 +54,33 @@ final _rules = <(RegExp, String)>[
   (RegExp('h'), ''),
 ];
 
+/// Довгі «чч» і «ддж»: у звичайному ключі вони зливаються з короткими.
+final _longRules = <(RegExp, String)>[
+  (RegExp('cci(?=[aou])|cc(?=[ei])'), 'CC'),
+  (RegExp('ggi(?=[aou])|gg(?=[ei])'), 'JJ'),
+];
+
 /// Звуковий ключ слова [word] (малі літери, без апострофів).
-String itSound(String word) {
+String itSound(String word) =>
+    _soundKey(word).replaceAllMapped(RegExp(r'(.)\1+'), (m) => m[1]!);
+
+/// Ключ для тренажера звуків: тут важать подвоєння (pala ≠ palla) і наголос
+/// на останньому складі (papa ≠ papà), яких [itSound] навмисно не бачить.
+String itPairSound(String word) {
+  final w = word.toLowerCase();
+  final stressed = RegExp(r'[àèéìòù]$').hasMatch(w);
+  return _soundKey(w, long: true) + (stressed ? "'" : '');
+}
+
+String _soundKey(String word, {bool long = false}) {
   final known = _irregular[word];
   if (known != null) return known;
   var w = word.replaceAll('дз', 'z').replaceAll('дж', 'J');
   w = w.split('').map((c) => _cyrillic[c] ?? c).join();
-  for (final (from, to) in _rules) {
+  for (final (from, to) in [if (long) ..._longRules, ..._rules]) {
     w = w.replaceAll(from, to);
   }
-  return w.replaceAllMapped(RegExp(r'(.)\1+'), (m) => m[1]!);
+  return w;
 }
 
 /// Слова італійського тексту малими літерами. Апостроф не розділяє слово

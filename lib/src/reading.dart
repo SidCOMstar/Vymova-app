@@ -7,6 +7,7 @@ library;
 import 'de/de_reading.dart';
 import 'edition.dart';
 import 'es/es_reading.dart';
+import 'it/it_reading.dart';
 import 'us_english.dart';
 import 'words.dart';
 
@@ -52,7 +53,7 @@ class ReadEntry {
 }
 
 /// Ім’я файлу озвучки для слова словничка.
-String glossAsset(String en) => isDe || isEs
+String glossAsset(String en) => isDe || isEs || isIt
     ? 'assets/audio/g_${accentKey(en)}.ogg'
     : 'assets/audio/g_${en.toLowerCase().replaceAll(RegExp('[^a-z0-9-]'), '_')}.ogg';
 
@@ -67,8 +68,9 @@ class ReadToken {
   String get key => normalizeWord(text);
 }
 
-/// Літери слова: у Vymova DE також умлаути й ß, у Vymova ES — á, ñ тощо.
-const _letters = 'A-Za-zÄÖÜäöüßÁÉÍÓÚÑáéíóúñ';
+/// Літери слова: у Vymova DE також умлаути й ß, у Vymova ES — á, ñ,
+/// у Vymova IT — à, è, ò тощо.
+const _letters = 'A-Za-zÄÖÜäöüßÁÉÍÓÚÑáéíóúñÀÈÌÒÙàèìòù';
 
 String normalizeWord(String raw) => raw
     .replaceAll('’', "'")
@@ -95,6 +97,7 @@ List<ReadToken> tokenize(String sentence) {
 List<String> wordVariants(String w) {
   if (isDe) return _deVariants(w);
   if (isEs) return _esVariants(w);
+  if (isIt) return _itVariants(w);
   final v = <String>[];
   void add(String s) {
     if (s.length >= 2 && !v.contains(s)) v.add(s);
@@ -183,6 +186,36 @@ List<String> _esVariants(String w) {
   return [w, ...v];
 }
 
+/// Італійські форми: l'acqua → acqua, giorni → giorno, chiavi → chiave,
+/// amiche → amica, nuova → nuovo. Форми дієслів записано у словничку читання.
+List<String> _itVariants(String w) {
+  final bare = w.replaceFirst(RegExp("^[a-z]+'(?=.)"), '');
+  final v = <String>[w, if (bare != w) bare];
+  const rules = [
+    ('chi', 'co'),
+    ('ghi', 'go'),
+    ('che', 'ca'),
+    ('ghe', 'ga'),
+    ('i', 'o'),
+    ('i', 'e'),
+    ('i', 'io'),
+    ('i', 'a'),
+    ('e', 'a'),
+    ('e', 'o'),
+    ('a', 'o'),
+  ];
+  for (final (suf, rep) in rules) {
+    if (!bare.endsWith(suf) || bare.length - suf.length < 2) continue;
+    final base = bare.substring(0, bare.length - suf.length) + rep;
+    if (!v.contains(base)) v.add(base);
+  }
+  return v;
+}
+
+/// Слово з words.dart без артикля: «il gatto», «l'acqua» → «gatto», «acqua».
+String _bareIt(String s) =>
+    s.toLowerCase().replaceFirst(RegExp("^(il|lo|la|i|gli|le) |^l'"), '');
+
 /// Слово з words.dart без артикля: «el gato» → «gato».
 String _bareEs(String s) =>
     s.toLowerCase().replaceFirst(RegExp(r'^(el|la|los|las) '), '');
@@ -196,7 +229,9 @@ List<Gloss> get readingGlossary => isDe
     ? deReadingGlossary
     : isEs
     ? esReadingGlossary
-    : isFr || isIt
+    : isIt
+    ? itReadingGlossary
+    : isFr
     ? const []
     : _enReadingGlossary;
 
@@ -212,6 +247,8 @@ final Map<String, Word> _wordByEn = () {
         map.putIfAbsent(_bareDe(w.en), () => w);
         final pl = w.plural;
         if (pl != null && pl != '-') map.putIfAbsent(_bareDe(pl), () => w);
+      } else if (isIt) {
+        map.putIfAbsent(_bareIt(w.en), () => w);
       } else if (isEs) {
         map.putIfAbsent(_bareEs(w.en), () => w);
       } else {
