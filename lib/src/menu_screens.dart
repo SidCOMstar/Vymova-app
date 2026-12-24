@@ -984,7 +984,7 @@ const _rewardsUk = {
   ),
 };
 
-const appVersion = '0.73.0';
+const appVersion = '0.74.0';
 
 List<Word> get allWords => [for (final g in groups) ...g.words];
 
@@ -1038,17 +1038,19 @@ class ProfileScreen extends StatelessWidget {
               '${progress.lettersDone.length} з ${letters.length}',
             ),
           ),
-          ListTile(
-            leading: const Icon(Icons.construction_outlined),
-            title: const Text('Скоро'),
-            subtitle: Text(
-              isFr || isEs || isIt
-                  ? 'Ще будуть: $newEditionPlans.'
-                  : isDe
-                  ? 'Тест рівня, вибір професії-нагороди, нові рівні A1–B2.'
-                  : 'Тест рівня, вибір професії-нагороди і британська/американська вимова.',
+          // У новому виданні, де вже все є, рядка «Скоро» нема.
+          if (!(isFr || isEs || isIt) || newEditionPlans.isNotEmpty)
+            ListTile(
+              leading: const Icon(Icons.construction_outlined),
+              title: const Text('Скоро'),
+              subtitle: Text(
+                isFr || isEs || isIt
+                    ? 'Ще будуть: $newEditionPlans.'
+                    : isDe
+                    ? 'Тест рівня, вибір професії-нагороди, нові рівні A1–B2.'
+                    : 'Тест рівня, вибір професії-нагороди і британська/американська вимова.',
+              ),
             ),
-          ),
         ],
       ),
     );
