@@ -37,6 +37,14 @@ String esSound(String word) {
   return w.replaceAll('G', 'g').replaceAll('ss', 's').replaceAll('nn', 'n');
 }
 
+/// Ключ слова для тренажера звуків: як [esSound], але видно й наголос на
+/// останньому складі: hablo ≠ habló.
+String esPairSound(String word) {
+  final w = word.toLowerCase();
+  final last = RegExp(r'[áéíóú][ns]?$').hasMatch(w);
+  return esSound(w) + (last ? "'" : '');
+}
+
 /// Скорочення, якими розпізнавач записує цілі слова: сказано «profesor»,
 /// а написано «Prof.».
 const _short = {
