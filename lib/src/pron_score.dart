@@ -5,9 +5,11 @@
 /// розпізнавач часто додає хвостики («dog» → «doggy», «fast» → «faster»).
 library;
 
+import 'de/de_sound.dart';
 import 'edition.dart';
 import 'es/es_sound.dart';
 import 'fr/fr_sound.dart';
+import 'homophones.dart';
 import 'it/it_sound.dart';
 
 enum PronVerdict { good, close, bad }
@@ -58,6 +60,28 @@ List<String> _splitLatin(String text) => text
     .where((w) => w.isNotEmpty)
     .toList();
 
+/// Слово → номери груп слів, що звучать так само (англійська). Груп буває
+/// дві: read читають і як red, і як reed.
+final Map<String, Set<int>> _homophones = () {
+  final map = <String, Set<int>>{};
+  final all = [...homophones, if (!isUsa) ...britishHomophones];
+  for (var i = 0; i < all.length; i++) {
+    for (final w in all[i].split(' ')) {
+      (map[w] ??= {}).add(i);
+    }
+  }
+  return map;
+}();
+
+/// Чи звучать два різні слова однаково: sea і see, mehr і Meer.
+bool sameSound(String a, String b) {
+  if (a == b) return true;
+  if (isDe) return deSound(a) == deSound(b);
+  if (!isEnglish) return false;
+  final other = _homophones[b];
+  return other != null && (_homophones[a]?.any(other.contains) ?? false);
+}
+
 int _levenshtein(String a, String b) {
   var prev = List<int>.generate(b.length + 1, (i) => i);
   for (var i = 1; i <= a.length; i++) {
@@ -78,6 +102,7 @@ int _levenshtein(String a, String b) {
 /// Схожість одного слова [target] з почутим словом [heard], 0–1.
 double wordSimilarity(String target, String heard) {
   if (target == heard) return 1;
+  if (!_bySound && sameSound(target, heard)) return 1;
   if (target.isEmpty || heard.isEmpty) return 0;
   final base =
       1 -
@@ -214,6 +239,10 @@ PairHeard classifyPair(String heard, String target, String other) {
       : other.toLowerCase().replaceAll('ß', 'ss');
   if (h.contains(t)) return PairHeard.target;
   if (h.contains(o)) return PairHeard.other;
+  if (!_bySound && !sameSound(t, o)) {
+    if (h.any((w) => sameSound(t, w))) return PairHeard.target;
+    if (h.any((w) => sameSound(o, w))) return PairHeard.other;
+  }
   var st = 0.0;
   var so = 0.0;
   for (final w in h) {

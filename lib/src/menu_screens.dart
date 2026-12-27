@@ -7,6 +7,7 @@ import 'audio.dart';
 import 'backup.dart';
 import 'lesson.dart' show requiredRepeats;
 import 'letters.dart';
+import 'mic_test_screen.dart';
 import 'progress.dart';
 import 'phrases.dart' show allTalks;
 import 'reading_texts.dart' show readTexts;
@@ -984,7 +985,7 @@ const _rewardsUk = {
   ),
 };
 
-const appVersion = '0.79.0';
+const appVersion = '0.80.0';
 
 List<Word> get allWords => [for (final g in groups) ...g.words];
 
@@ -1273,6 +1274,31 @@ class _SettingsScreenState extends State<SettingsScreen> {
       appBar: AppBar(title: const Text('Налаштування')),
       body: ListView(
         children: [
+          const ListTile(
+            leading: Icon(Icons.dark_mode_outlined),
+            title: Text('Вигляд'),
+          ),
+          Padding(
+            padding: const EdgeInsets.fromLTRB(16, 0, 16, 12),
+            child: SegmentedButton<ThemeMode>(
+              showSelectedIcon: false,
+              segments: const [
+                ButtonSegment(value: ThemeMode.light, label: Text('Світлий')),
+                ButtonSegment(value: ThemeMode.dark, label: Text('Темний')),
+                ButtonSegment(
+                  value: ThemeMode.system,
+                  label: Text('Як у телефоні'),
+                ),
+              ],
+              selected: {activeLook(p)},
+              onSelectionChanged: (v) async {
+                await p.setLook(v.first.name);
+                lookNotifier.value = v.first;
+                setState(() {});
+              },
+            ),
+          ),
+          const Divider(),
           SwitchListTile(
             title: const Text('Автозапис після еталону'),
             subtitle: const Text('Запис вмикається сам через 1 секунду'),
@@ -1323,30 +1349,25 @@ class _SettingsScreenState extends State<SettingsScreen> {
               setState(() {});
             },
           ),
-          const Divider(),
-          const ListTile(
-            leading: Icon(Icons.dark_mode_outlined),
-            title: Text('Вигляд'),
-          ),
-          Padding(
-            padding: const EdgeInsets.fromLTRB(16, 0, 16, 12),
-            child: SegmentedButton<ThemeMode>(
-              showSelectedIcon: false,
-              segments: const [
-                ButtonSegment(value: ThemeMode.light, label: Text('Світлий')),
-                ButtonSegment(value: ThemeMode.dark, label: Text('Темний')),
-                ButtonSegment(
-                  value: ThemeMode.system,
-                  label: Text('Як у телефоні'),
-                ),
-              ],
-              selected: {activeLook(p)},
-              onSelectionChanged: (v) async {
-                await p.setLook(v.first.name);
-                lookNotifier.value = v.first;
-                setState(() {});
-              },
+          ListTile(
+            leading: const Icon(Icons.mic_none),
+            title: const Text('Перевірка мікрофона'),
+            subtitle: Text(
+              p.mic == null
+                  ? 'Десять секунд, щоб застосунок краще чув твій голос'
+                  : 'Пройдено. Повтори, якщо змінилися телефон чи кімната',
             ),
+            trailing: const Icon(Icons.chevron_right),
+            onTap: () async {
+              await Navigator.push(
+                context,
+                MaterialPageRoute<void>(
+                  builder: (_) =>
+                      MicTestScreen(audio: widget.audio, progress: p),
+                ),
+              );
+              if (mounted) setState(() {});
+            },
           ),
           const Divider(),
           ListTile(

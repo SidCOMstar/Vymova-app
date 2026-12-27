@@ -12,6 +12,7 @@ Future<void> main() async {
   await audio.init();
   final progress = await Progress.load();
   themeNotifier.value = activeTheme(progress);
+  audio.mic = progress.mic;
   lookNotifier.value = activeLook(progress);
   runApp(RepeatApp(audio: audio, progress: progress));
 }

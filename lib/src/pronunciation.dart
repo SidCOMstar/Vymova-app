@@ -1,6 +1,7 @@
 import 'dart:ffi';
 import 'dart:io';
 import 'dart:isolate';
+import 'dart:math';
 import 'dart:typed_data';
 
 import 'package:ffi/ffi.dart';
@@ -258,6 +259,34 @@ class LoadedAudio {
   final String info;
 }
 
+/// Підсилення тихого запису. Гучність міряємо за вікнами по 20 мс і беремо
+/// ту, яку перевищує лише десята частина з них: один клац чи стук більше не
+/// заважає підсилити тихий голос.
+double recordingGain(Float32List s, int rate) {
+  final size = max(1, rate ~/ 50);
+  final peaks = <double>[];
+  for (var i = 0; i + size <= s.length; i += size) {
+    var p = 0.0;
+    for (var j = i; j < i + size; j++) {
+      final a = s[j].abs();
+      if (a > p) p = a;
+    }
+    peaks.add(p);
+  }
+  if (peaks.isEmpty) return 1;
+  peaks.sort();
+  final level = peaks[((peaks.length - 1) * 0.9).floor()];
+  return (0.35 / max(level, 1e-4)).clamp(1.0, 30.0);
+}
+
+/// Підсилений клац не вилітає за межі: усе вище 0,8 плавно стискається.
+double softLimit(double v) {
+  final a = v.abs();
+  if (a <= 0.8) return v;
+  final t = exp(-2 * (a - 0.8) / 0.2);
+  return v.sign * (0.8 + 0.2 * (1 - t) / (1 + t));
+}
+
 /// Читає wav і підсилює тихий запис до однакової гучності. null, якщо
 /// запис порожній. Частоту беремо з файлу: деякі телефони (Samsung)
 /// можуть записати не 16 кГц, а розпізнавач сам перетворить частоту.
@@ -271,14 +300,14 @@ LoadedAudio? loadSamples(String wavPath) {
     final a = v.abs();
     if (a > peak) peak = a;
   }
-  final gain = peak > 0.01 && peak < 0.5 ? 0.5 / peak : 1.0;
+  final gain = recordingGain(s, rate);
   // Тиша на краях (0,25 с і 0,5 с) допомагає з короткими словами.
   // Модель Vymova IT без секунди тиші з обох боків губить окремі слова.
   final pre = isIt ? rate : rate ~/ 4;
   final post = isIt ? rate : pre * 2;
   final out = Float32List(pre + s.length + post);
   for (var i = 0; i < s.length; i++) {
-    out[pre + i] = s[i] * gain;
+    out[pre + i] = softLimit(s[i] * gain);
   }
   final info =
       '$rate Гц, ${(s.length / rate).toStringAsFixed(1)} с, '

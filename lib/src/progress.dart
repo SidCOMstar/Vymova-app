@@ -3,6 +3,7 @@ import 'dart:convert';
 import 'package:shared_preferences/shared_preferences.dart';
 
 import 'backup.dart';
+import 'mic_levels.dart';
 
 /// Прогрес зберігається лише на телефоні.
 /// Для кожного слова: коли вивчене і на якому кроці повторення воно зараз.
@@ -165,6 +166,21 @@ class Progress {
   bool get checkPronunciation => _prefs.getBool('check_pronunciation') ?? true;
   Future<void> setCheckPronunciation(bool value) =>
       _prefs.setBool('check_pronunciation', value);
+
+  /// Перевірка мікрофона. Стосується цього телефона, тому у файл прогресу
+  /// не потрапляє.
+  MicLevels? get mic {
+    final noise = _prefs.getInt('mic_noise');
+    final voice = _prefs.getInt('mic_voice');
+    return noise == null || voice == null
+        ? null
+        : MicLevels(noise: noise, voice: voice);
+  }
+
+  Future<void> setMic(MicLevels mic) async {
+    await _prefs.setInt('mic_noise', mic.noise);
+    await _prefs.setInt('mic_voice', mic.voice);
+  }
 
   // ---------- Статистика ----------
 
