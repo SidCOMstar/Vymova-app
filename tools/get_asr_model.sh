@@ -1,8 +1,8 @@
 #!/usr/bin/env bash
 # Завантажує моделі розпізнавання мовлення. Моделі не зберігаються в git:
 # їх бере CI перед збіркою.
-#   assets/asr/    — Zipformer small, англійська, int8, ~28 МБ
-#                    (Apache-2.0, k2-fsa/icefall) — для Vymova і Vymova USA;
+#   assets/asr/    — Kroko (Banafo), англійська потокова, ~71 МБ
+#                    (CC-BY-SA, у форматі sherpa-onnx) — для Vymova і Vymova USA;
 #   assets/asr_de/ — NeMo FastConformer, німецька, int8, ~136 МБ
 #                    (CC-BY-4.0, NVIDIA stt_de_fastconformer_hybrid_large_pc,
 #                    у форматі sherpa-onnx) — для Vymova DE;
@@ -21,17 +21,16 @@ work=build/asr-download
 check() { echo "$1  $2" | sha256sum -c -; }
 mkdir -p "$work" assets/asr assets/asr_de assets/asr_fr assets/asr_es assets/asr_it
 
-if [ -f assets/asr/encoder.int8.onnx ]; then
+if [ -f assets/asr/encoder.onnx ]; then
   echo "Англійська модель уже є"
 else
-  name=sherpa-onnx-zipformer-small-en-2023-06-26
+  # Стара модель (до 0.82.0) не має потрапити у збірку.
+  rm -f assets/asr/*.int8.onnx
+  name=sherpa-onnx-streaming-zipformer-en-kroko-2025-08-06
   curl -fsSL -o "$work/en.tar.bz2" "$base/$name.tar.bz2"
-  check c8bff1091c26c49731cddbcd60ef18061142ea11523df1b73bf1b14451b9c15e "$work/en.tar.bz2"
+  check c8676e5ff9ac2a85296e53ee0fd4d5fb1db6770e7a7647166eeafe349ade6834 "$work/en.tar.bz2"
   tar xjf "$work/en.tar.bz2" -C "$work"
-  for part in encoder decoder joiner; do
-    cp "$work/$name/$part-epoch-99-avg-1.int8.onnx" "assets/asr/$part.int8.onnx"
-  done
-  cp "$work/$name/tokens.txt" assets/asr/
+  cp "$work/$name"/{encoder,decoder,joiner}.onnx "$work/$name/tokens.txt" assets/asr/
 fi
 
 if [ -f assets/asr_de/encoder.int8.onnx ]; then

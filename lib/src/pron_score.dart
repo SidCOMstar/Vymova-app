@@ -183,13 +183,37 @@ PronResult scorePronunciation(String target, String heard) {
   return PronResult(heard: heard.trim(), score: score);
 }
 
-/// Розбиває [text] на токени моделі (BPE, великі літери, «▁» на початку
-/// слова) жадібним пошуком найдовшого токена. Для підказки розпізнавачу.
-/// null, якщо якесь слово не вдалося розбити.
-String? toHotword(String text, Set<String> tokens) {
+/// Підказка для моделі Kroko: кожен з [texts] малими літерами і з великої
+/// (модель сама пише речення з великої літери). null, якщо не вдалося.
+String? toHotwords(List<String> texts, Set<String> tokens) {
+  final out = <String>{};
+  for (final text in texts) {
+    final words = splitWords(text);
+    if (words.isEmpty) return null;
+    final first = words.first;
+    final variants = [
+      words,
+      ['${first[0].toUpperCase()}${first.substring(1)}', ...words.skip(1)],
+    ];
+    var found = false;
+    for (final v in variants) {
+      final t = _toTokens(v, tokens);
+      if (t == null) continue;
+      found = true;
+      // У реченні сильна підказка ховає помилки в окремих словах.
+      out.add(words.length > 1 ? '$t :1.5' : t);
+    }
+    if (!found) return null;
+  }
+  return out.isEmpty ? null : out.join('/');
+}
+
+/// Розбиває [words] на токени моделі (BPE, «▁» на початку слова) жадібним
+/// пошуком найдовшого токена. null, якщо якесь слово не вдалося розбити.
+String? _toTokens(List<String> words, Set<String> tokens) {
   final out = <String>[];
-  for (final w in splitWords(text)) {
-    final word = '▁${w.toUpperCase()}';
+  for (final w in words) {
+    final word = '▁${w == 'i' ? 'I' : w}';
     var i = 0;
     while (i < word.length) {
       var j = word.length;
@@ -201,7 +225,7 @@ String? toHotword(String text, Set<String> tokens) {
       i = j;
     }
   }
-  return out.isEmpty ? null : out.join(' ');
+  return out.join(' ');
 }
 
 /// Найкраще з двох проходів: без підказки і з підказкою очікуваного тексту.

@@ -986,7 +986,7 @@ const _rewardsUk = {
   ),
 };
 
-const appVersion = '0.81.0';
+const appVersion = '0.82.0';
 
 List<Word> get allWords => [for (final g in groups) ...g.words];
 
@@ -1963,8 +1963,10 @@ const _credits = isDe
     ? 'Еталонні голоси: Supertonic (OpenRAIL), '
           'розпізнавання мовлення: NVIDIA NeMo (CC-BY-4.0).'
     : isUsa
-    ? 'Еталонні голоси: Kokoro (американська вимова).'
-    : 'Еталонні голоси: Kokoro (британська вимова).';
+    ? 'Еталонні голоси: Kokoro (американська вимова), '
+          'розпізнавання мовлення: Kroko ASR (CC-BY-SA).'
+    : 'Еталонні голоси: Kokoro (британська вимова), '
+          'розпізнавання мовлення: Kroko ASR (CC-BY-SA).';
 
 void showAbout(BuildContext context) {
   showDialog<void>(

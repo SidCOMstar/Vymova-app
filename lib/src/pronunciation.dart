@@ -4,7 +4,6 @@ import 'dart:isolate';
 import 'dart:math';
 import 'dart:typed_data';
 
-import 'package:ffi/ffi.dart';
 import 'package:flutter/services.dart';
 import 'package:path_provider/path_provider.dart';
 import 'package:sherpa_onnx/sherpa_onnx.dart' as so;
@@ -12,12 +11,13 @@ import 'package:sherpa_onnx/sherpa_onnx.dart' as so;
 import 'edition.dart';
 import 'pron_score.dart';
 
-/// Офлайн-перевірка вимови: розпізнавач мовлення sherpa-onnx з моделлю
-/// Zipformer small (англійська, ~28 МБ), яка лежить в assets/asr.
+/// Офлайн-перевірка вимови: розпізнавач мовлення sherpa-onnx.
+/// У Vymova UK і USA — англійська Kroko (~71 МБ) в assets/asr: потокова
+/// модель (OnlineRecognizer) з підказками (hotwords).
 /// У Vymova DE — німецька NeMo FastConformer (~136 МБ) в assets/asr_de;
-/// підказки (hotwords) вона не підтримує, тож там лише перший прохід.
-/// У Vymova FR — французька Kroko (~68 МБ) в assets/asr_fr: потокова
-/// модель (OnlineRecognizer), теж без підказок.
+/// підказок вона не підтримує, тож там лише перший прохід.
+/// У Vymova FR — французька Kroko (~68 МБ) в assets/asr_fr, теж потокова,
+/// але без підказок.
 /// У Vymova ES — іспанська NeMo FastConformer (~136 МБ) в assets/asr_es,
 /// працює так само, як німецька.
 ///
@@ -33,7 +33,7 @@ class PronunciationChecker {
   /// Моделі NVIDIA NeMo: інший тип, без підказок.
   static const _isNemo = isDe || isEs || isIt;
 
-  static const _suffix = isFr ? '.onnx' : '.int8.onnx';
+  static const _suffix = !_isNemo ? '.onnx' : '.int8.onnx';
   static const _files = [
     'encoder$_suffix',
     'decoder$_suffix',
@@ -53,7 +53,8 @@ class PronunciationChecker {
 
   so.OfflineRecognizer? _recognizer;
 
-  /// Потоковий розпізнавач Vymova FR (решта видань має [_recognizer]).
+  /// Потоковий розпізнавач Kroko: Vymova UK, USA і FR (решта видань має
+  /// [_recognizer]).
   so.OnlineRecognizer? _online;
   Set<String> _tokens = const {};
   Future<bool>? _loading;
@@ -71,6 +72,12 @@ class PronunciationChecker {
         '${(await getApplicationSupportDirectory()).path}/asr',
       );
       await dir.create(recursive: true);
+      // Файли попередньої моделі (до 0.82.0) після оновлення зайві.
+      await for (final f in dir.list()) {
+        if (f is File && !_files.contains(f.uri.pathSegments.last)) {
+          await f.delete();
+        }
+      }
       final paths = <String, String>{
         for (final f in _files) f: await _copyAsset('$_assetDir/$f', dir),
       };
@@ -78,7 +85,7 @@ class PronunciationChecker {
           .map((l) => l.split(' ').first)
           .where((t) => t.isNotEmpty)
           .toSet();
-      if (isFr) {
+      if (!_isNemo) {
         _online = await _createOnline(paths);
         return true;
       }
@@ -90,13 +97,12 @@ class PronunciationChecker {
             joiner: paths['joiner$_suffix']!,
           ),
           tokens: paths['tokens.txt']!,
-          modelType: _isNemo ? 'nemo_transducer' : '',
+          modelType: 'nemo_transducer',
           numThreads: 2,
           debug: false,
         ),
         // Модель Vymova IT перевірено саме з greedy_search.
         decodingMethod: isIt ? 'greedy_search' : 'modified_beam_search',
-        hotwordsScore: 4,
       );
       _recognizer = await so.OfflineRecognizer.createAsync(config);
       return true;
@@ -127,23 +133,57 @@ class PronunciationChecker {
     );
   }
 
-  /// Перевірка у Vymova FR: один прохід потоковою моделлю.
-  Future<PronResult?> _checkOnline(String wavPath, String target) async {
+  /// Слухає запис моделлю Kroko. З [hotwords] чекає цей текст.
+  Future<(String, String)> _hearOnline(String wavPath, {String hotwords = ''}) {
     final address = _online!.ptr.address;
     final config = _online!.config;
+    return Isolate.run(() {
+      so.initBindings();
+      final r = so.OnlineRecognizer.fromPtr(
+        ptr: Pointer.fromAddress(address),
+        config: config,
+      );
+      final audio = loadSamples(wavPath);
+      if (audio == null) return ('', 'Порожній запис');
+      return (decodeOnline(r, audio, hotwords: hotwords), audio.info);
+    });
+  }
+
+  /// Перевірка у Vymova UK, USA і FR. Підказка (лише англійська) потрібна,
+  /// коли без неї слово не впізнано.
+  Future<PronResult?> _checkOnline(String wavPath, String target) async {
     try {
-      final (plain, info) = await Isolate.run(() {
-        so.initBindings();
-        final r = so.OnlineRecognizer.fromPtr(
-          ptr: Pointer.fromAddress(address),
-          config: config,
-        );
-        final audio = loadSamples(wavPath);
-        if (audio == null) return ('', 'Порожній запис');
-        return (decodeOnline(r, audio), audio.info);
-      });
+      final (plain, info) = await _hearOnline(wavPath);
       lastInfo = '$info. Почуто: «$plain»';
-      return scorePronunciation(target, plain);
+      final p = scorePronunciation(target, plain);
+      final hotwords = isEnglish ? toHotwords([target], _tokens) : null;
+      if (p.verdict == PronVerdict.good || hotwords == null) return p;
+      final (hinted, _) = await _hearOnline(wavPath, hotwords: hotwords);
+      lastInfo += ', з підказкою: «$hinted»';
+      return combineResults(p, scorePronunciation(target, hinted));
+    } catch (_) {
+      return null;
+    }
+  }
+
+  /// Пара звуків у Vymova UK і USA.
+  Future<PairResult?> _checkPairOnline(
+    String wavPath,
+    String target,
+    String other,
+  ) async {
+    try {
+      final (plain, info) = await _hearOnline(wavPath);
+      lastInfo = '$info. Почуто: «$plain»';
+      final v = classifyPair(plain, target, other);
+      final hotwords = toHotwords([target, other], _tokens);
+      if (v != PairHeard.unclear || hotwords == null) {
+        return PairResult(plain.trim(), v);
+      }
+      final (hinted, _) = await _hearOnline(wavPath, hotwords: hotwords);
+      lastInfo += ', з вибором із двох: «$hinted»';
+      final hv = classifyPair(hinted, target, other);
+      return PairResult(plain.trim(), hv, withHint: hv != PairHeard.unclear);
     } catch (_) {
       return null;
     }
@@ -162,38 +202,32 @@ class PronunciationChecker {
     return file.path;
   }
 
+  /// Слухає запис моделлю NeMo. Розпізнавання займає частку секунди, але
+  /// робимо його не в головному потоці, щоб інтерфейс не підвисав.
+  Future<String> _hearOffline(String wavPath) async {
+    final address = _recognizer!.ptr.address;
+    final config = _recognizer!.config;
+    final (plain, info) = await Isolate.run(() {
+      so.initBindings();
+      final r = so.OfflineRecognizer.fromPtr(
+        ptr: Pointer.fromAddress(address),
+        config: config,
+      );
+      final audio = loadSamples(wavPath);
+      if (audio == null) return ('', 'Порожній запис');
+      return (decodeSamples(r, audio), audio.info);
+    });
+    lastInfo = '$info. Почуто: «$plain»';
+    return plain;
+  }
+
   /// Розпізнає запис [wavPath] і порівнює з [target].
   /// Повертає null, якщо перевірка недоступна.
   Future<PronResult?> check(String wavPath, String target) async {
     if (!await warmUp()) return null;
-    if (isFr) return _checkOnline(wavPath, target);
-    final recognizer = _recognizer!;
-    final address = recognizer.ptr.address;
-    final config = recognizer.config;
-    final hotword = _isNemo ? null : toHotword(target, _tokens);
+    if (!_isNemo) return _checkOnline(wavPath, target);
     try {
-      // Розпізнавання займає частку секунди, але робимо його не в
-      // головному потоці, щоб інтерфейс не підвисав.
-      final (plain, hinted, info) = await Isolate.run(() {
-        so.initBindings();
-        final r = so.OfflineRecognizer.fromPtr(
-          ptr: Pointer.fromAddress(address),
-          config: config,
-        );
-        final audio = loadSamples(wavPath);
-        if (audio == null) return ('', null, 'Порожній запис');
-        final plain = decodeSamples(r, audio);
-        final hinted = hotword == null
-            ? null
-            : decodeSamples(r, audio, hotword: hotword);
-        return (plain, hinted, audio.info);
-      });
-      lastInfo =
-          '$info. Почуто: «$plain»'
-          '${hinted == null ? '' : ', з підказкою: «$hinted»'}';
-      final p = scorePronunciation(target, plain);
-      if (p.verdict == PronVerdict.good || hinted == null) return p;
-      return combineResults(p, scorePronunciation(target, hinted));
+      return scorePronunciation(target, await _hearOffline(wavPath));
     } catch (_) {
       return null;
     }
@@ -201,7 +235,8 @@ class PronunciationChecker {
 
   /// Тренажер звуків: чи почув розпізнавач [target], чи його пару
   /// [other]. Спершу слухає без підказки; якщо не почув жодного з двох,
-  /// то вдруге обирає між ними двома (підказка однакова для обох).
+  /// то (англійська) вдруге обирає між ними двома: підказка однакова для
+  /// обох.
   Future<PairResult?> checkPair(
     String wavPath,
     String target,
@@ -209,39 +244,10 @@ class PronunciationChecker {
   ) async {
     // У Vymova FR тренажера звуків ще нема.
     if (isFr || !await warmUp()) return null;
-    final recognizer = _recognizer!;
-    final address = recognizer.ptr.address;
-    final config = recognizer.config;
-    // Моделі NeMo підказок не підтримують: лише звичайне розпізнавання.
-    final ht = _isNemo ? null : toHotword(target, _tokens);
-    final ho = _isNemo ? null : toHotword(other, _tokens);
-    final hotwords = ht == null || ho == null ? null : '$ht/$ho';
+    if (!_isNemo) return _checkPairOnline(wavPath, target, other);
     try {
-      final (plain, hinted, info) = await Isolate.run(() {
-        so.initBindings();
-        final r = so.OfflineRecognizer.fromPtr(
-          ptr: Pointer.fromAddress(address),
-          config: config,
-        );
-        final audio = loadSamples(wavPath);
-        if (audio == null) return ('', null, 'Порожній запис');
-        final plain = decodeSamples(r, audio);
-        final hinted =
-            hotwords == null ||
-                classifyPair(plain, target, other) != PairHeard.unclear
-            ? null
-            : decodeSamples(r, audio, hotword: hotwords);
-        return (plain, hinted, audio.info);
-      });
-      lastInfo =
-          '$info. Почуто: «$plain»'
-          '${hinted == null ? '' : ', з вибором із двох: «$hinted»'}';
-      final v = classifyPair(plain, target, other);
-      if (v != PairHeard.unclear || hinted == null) {
-        return PairResult(plain.trim(), v);
-      }
-      final hv = classifyPair(hinted, target, other);
-      return PairResult(plain.trim(), hv, withHint: hv != PairHeard.unclear);
+      final plain = await _hearOffline(wavPath);
+      return PairResult(plain.trim(), classifyPair(plain, target, other));
     } catch (_) {
       return null;
     }
@@ -315,37 +321,9 @@ LoadedAudio? loadSamples(String wavPath) {
   return LoadedAudio(out, rate, info);
 }
 
-typedef _WithHotwordsNative = Pointer<Void> Function(
-  Pointer<Void>,
-  Pointer<Utf8>,
-);
-typedef _WithHotwords = Pointer<Void> Function(Pointer<Void>, Pointer<Utf8>);
-
-_WithHotwords? _withHotwords;
-
-/// Потік з підказкою: у Dart-обгортці sherpa-onnx цієї функції нема,
-/// тому кличемо її з бібліотеки напряму.
-so.OfflineStream _streamWithHotwords(so.OfflineRecognizer r, String hotword) {
-  _withHotwords ??= DynamicLibrary.open('libsherpa-onnx-c-api.so')
-      .lookupFunction<_WithHotwordsNative, _WithHotwords>(
-        'SherpaOnnxCreateOfflineStreamWithHotwords',
-      );
-  final text = hotword.toNativeUtf8();
-  final p = _withHotwords!(Pointer.fromAddress(r.ptr.address), text);
-  calloc.free(text);
-  if (p == nullptr) throw Exception('Failed to create stream');
-  return so.OfflineStream(ptr: Pointer.fromAddress(p.address));
-}
-
-/// Розпізнає [audio]. З [hotword] розпізнавач чекає цей текст.
-String decodeSamples(
-  so.OfflineRecognizer r,
-  LoadedAudio audio, {
-  String? hotword,
-}) {
-  final stream = hotword == null
-      ? r.createStream()
-      : _streamWithHotwords(r, hotword);
+/// Розпізнає [audio] моделлю NeMo.
+String decodeSamples(so.OfflineRecognizer r, LoadedAudio audio) {
+  final stream = r.createStream();
   stream.acceptWaveform(samples: audio.samples, sampleRate: audio.sampleRate);
   r.decode(stream);
   final text = r.getResult(stream).text;
@@ -353,7 +331,7 @@ String decodeSamples(
   return text;
 }
 
-/// Налаштування потокової моделі Vymova FR.
+/// Налаштування моделі Kroko (Vymova UK, USA і FR).
 so.OnlineRecognizerConfig onlineConfig({
   required String encoder,
   required String decoder,
@@ -371,12 +349,19 @@ so.OnlineRecognizerConfig onlineConfig({
     debug: false,
   ),
   enableEndpoint: false,
+  // Підказки працюють лише з цим способом. Французьку перевірено без них.
+  decodingMethod: isEnglish ? 'modified_beam_search' : 'greedy_search',
+  hotwordsScore: 3,
 );
 
 /// Розпізнає [audio] потоковою моделлю: увесь запис одразу і секунда тиші,
-/// щоб модель дослухала останній звук.
-String decodeOnline(so.OnlineRecognizer r, LoadedAudio audio) {
-  final stream = r.createStream();
+/// щоб модель дослухала останній звук. З [hotwords] чекає цей текст.
+String decodeOnline(
+  so.OnlineRecognizer r,
+  LoadedAudio audio, {
+  String hotwords = '',
+}) {
+  final stream = r.createStream(hotwords: hotwords);
   stream.acceptWaveform(samples: audio.samples, sampleRate: audio.sampleRate);
   stream.acceptWaveform(
     samples: Float32List(audio.sampleRate),
