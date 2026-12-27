@@ -1,3 +1,4 @@
+import 'dart:async';
 import 'dart:math';
 
 import 'package:material_ui/material_ui.dart';
@@ -27,6 +28,8 @@ Future<bool> runGuide(
   List<GuideStep> steps,
 ) async {
   if (progress.guideDone.contains(section.name)) return false;
+  await _screenArrived(context);
+  if (!context.mounted) return false;
   final shown = [
     for (final s in steps)
       if (s.target == null || s.target!.currentContext != null) s,
@@ -39,6 +42,20 @@ Future<bool> runGuide(
         : [section.name],
   );
   return end == _GuideEnd.finished;
+}
+
+/// Чекає, поки екран перестане виїжджати збоку: доти кнопки ще не на місці.
+Future<void> _screenArrived(BuildContext context) async {
+  final animation = ModalRoute.of(context)?.animation;
+  if (animation == null || !animation.isAnimating) return;
+  final done = Completer<void>();
+  void listen(AnimationStatus status) {
+    if (!status.isAnimating && !done.isCompleted) done.complete();
+  }
+
+  animation.addStatusListener(listen);
+  await done.future;
+  animation.removeStatusListener(listen);
 }
 
 /// Хто вже вчився, того після оновлення спершу питаємо, чи потрібні підказки.
@@ -140,18 +157,27 @@ class _GuideViewState extends State<_GuideView> {
       await Scrollable.ensureVisible(c, alignment: 0.3);
       await WidgetsBinding.instance.endOfFrame;
     }
-    _measure();
+    // Кнопка може ще рухатися (меню виїжджає, повільний телефон): йдемо за
+    // нею, доки вона не простоїть на місці кілька кадрів.
+    final index = _index;
+    var still = 0;
+    for (var i = 0; i < 90 && still < 5; i++) {
+      if (!mounted || index != _index) return;
+      final before = _hole;
+      _measure();
+      still = before == _hole ? still + 1 : 0;
+      await WidgetsBinding.instance.endOfFrame;
+    }
   }
 
   void _measure() {
     if (!mounted) return;
     final c = widget.steps[_index].target?.currentContext;
     final box = c?.findRenderObject();
-    setState(() {
-      _hole = box is RenderBox && box.hasSize
-          ? (box.localToGlobal(Offset.zero) & box.size).inflate(6)
-          : null;
-    });
+    final hole = box is RenderBox && box.hasSize
+        ? (box.localToGlobal(Offset.zero) & box.size).inflate(6)
+        : null;
+    if (hole != _hole) setState(() => _hole = hole);
   }
 
   void _next() {

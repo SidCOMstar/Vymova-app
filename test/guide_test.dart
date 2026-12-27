@@ -141,4 +141,51 @@ void main() {
     await tester.pumpWidget(const SizedBox());
     await tester.pump(const Duration(seconds: 3));
   });
+
+  // Екран ще виїжджає збоку, коли починаються підказки: рамка має стати
+  // там, де кнопка зупиниться.
+  for (final (name, screen) in <(String, Widget Function(FakeAudio, Progress))>[
+    ('lesson', _lesson),
+    ('settings', (a, p) => SettingsScreen(audio: a, progress: p)),
+  ]) {
+    testWidgets('the frame is around its target after sliding in: $name', (
+      tester,
+    ) async {
+      tester.view.physicalSize = const Size(411, 891);
+      tester.view.devicePixelRatio = 1;
+      addTearDown(tester.view.reset);
+      SharedPreferences.setMockInitialValues({});
+      final p = await Progress.load();
+      final audio = FakeAudio();
+      await tester.pumpWidget(
+        MaterialApp(
+          theme: ThemeData(platform: TargetPlatform.android),
+          home: Builder(
+            builder: (context) => TextButton(
+              onPressed: () => Navigator.of(
+                context,
+              ).push(MaterialPageRoute<void>(builder: (_) => screen(audio, p))),
+              child: const Text('Відкрити'),
+            ),
+          ),
+        ),
+      );
+      await tester.tap(find.text('Відкрити'));
+      for (var i = 0; i < 120; i++) {
+        await tester.pump(const Duration(milliseconds: 16));
+      }
+      final frames = <Rect>[
+        for (final e in find.byType(CustomPaint).evaluate())
+          if ((e.widget as CustomPaint).painter case final painter?
+              when painter.runtimeType.toString() == '_Spotlight')
+            (painter as dynamic).hole as Rect,
+      ];
+      expect(frames, hasLength(1));
+      // Обидві перші підказки підсвічують рядок на всю ширину екрана.
+      expect(frames.single.center.dx, closeTo(411 / 2, 1));
+      expect(frames.single.width, lessThanOrEqualTo(411 + 12));
+      await tester.pumpWidget(const SizedBox());
+      await tester.pump(const Duration(seconds: 3));
+    });
+  }
 }
