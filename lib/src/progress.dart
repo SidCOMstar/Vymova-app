@@ -167,6 +167,22 @@ class Progress {
   Future<void> setCheckPronunciation(bool value) =>
       _prefs.setBool('check_pronunciation', value);
 
+  /// Розділи знайомства із застосунком (guide.dart), які вже показано.
+  /// У файл прогресу не потрапляють.
+  Set<String> get guideDone =>
+      (_prefs.getStringList('guide_done') ?? const []).toSet();
+  Future<void> markGuideDone(Iterable<String> ids) =>
+      _prefs.setStringList('guide_done', {...guideDone, ...ids}.toList());
+
+  /// Показати всі підказки знову. Запитання про них не повторюємо.
+  Future<void> resetGuide() => _prefs.setStringList('guide_done', ['asked']);
+
+  /// Чи людина вже щось учила (не перший запуск).
+  bool get hasStudied =>
+      lettersDone.isNotEmpty ||
+      activeDays.isNotEmpty ||
+      _prefs.getKeys().any((k) => k.startsWith('step_'));
+
   /// Перевірка мікрофона. Стосується цього телефона, тому у файл прогресу
   /// не потрапляє.
   MicLevels? get mic {

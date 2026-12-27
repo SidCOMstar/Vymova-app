@@ -18,7 +18,9 @@ import 'package:repeat/src/talk_screen.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
 Future<Progress> _progress() async {
-  SharedPreferences.setMockInitialValues({});
+  SharedPreferences.setMockInitialValues({
+    'guide_done': ['asked', 'home', 'menu', 'lesson', 'settings'],
+  });
   return Progress.load();
 }
 
