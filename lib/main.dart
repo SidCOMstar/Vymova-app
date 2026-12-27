@@ -12,6 +12,7 @@ Future<void> main() async {
   await audio.init();
   final progress = await Progress.load();
   themeNotifier.value = activeTheme(progress);
+  lookNotifier.value = activeLook(progress);
   runApp(RepeatApp(audio: audio, progress: progress));
 }
 
@@ -47,8 +48,16 @@ class _RepeatAppState extends State<RepeatApp> {
     // Колір і значок залежать від рівня: змінюються без перезапуску.
     return ValueListenableBuilder<LevelTheme>(
       valueListenable: themeNotifier,
-      builder: (context, t, home) =>
-          MaterialApp(title: appName, theme: buildTheme(t), home: home),
+      builder: (context, t, home) => ValueListenableBuilder<ThemeMode>(
+        valueListenable: lookNotifier,
+        builder: (context, look, _) => MaterialApp(
+          title: appName,
+          theme: buildTheme(t),
+          darkTheme: buildTheme(t, Brightness.dark),
+          themeMode: look,
+          home: home,
+        ),
+      ),
       child: HomeScreen(audio: widget.audio, progress: widget.progress),
     );
   }

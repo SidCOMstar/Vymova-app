@@ -984,7 +984,7 @@ const _rewardsUk = {
   ),
 };
 
-const appVersion = '0.78.1';
+const appVersion = '0.79.0';
 
 List<Word> get allWords => [for (final g in groups) ...g.words];
 
@@ -1252,6 +1252,7 @@ class _SettingsScreenState extends State<SettingsScreen> {
       if (ok != true) return;
       await widget.progress.importData(backup.data);
       themeNotifier.value = activeTheme(widget.progress);
+      lookNotifier.value = activeLook(widget.progress);
       if (mounted) setState(() {});
       _say('Прогрес відновлено.');
     } on BackupException catch (e) {
@@ -1321,6 +1322,31 @@ class _SettingsScreenState extends State<SettingsScreen> {
               await p.setCheckPronunciation(v);
               setState(() {});
             },
+          ),
+          const Divider(),
+          const ListTile(
+            leading: Icon(Icons.dark_mode_outlined),
+            title: Text('Вигляд'),
+          ),
+          Padding(
+            padding: const EdgeInsets.fromLTRB(16, 0, 16, 12),
+            child: SegmentedButton<ThemeMode>(
+              showSelectedIcon: false,
+              segments: const [
+                ButtonSegment(value: ThemeMode.light, label: Text('Світлий')),
+                ButtonSegment(value: ThemeMode.dark, label: Text('Темний')),
+                ButtonSegment(
+                  value: ThemeMode.system,
+                  label: Text('Як у телефоні'),
+                ),
+              ],
+              selected: {activeLook(p)},
+              onSelectionChanged: (v) async {
+                await p.setLook(v.first.name);
+                lookNotifier.value = v.first;
+                setState(() {});
+              },
+            ),
           ),
           const Divider(),
           ListTile(

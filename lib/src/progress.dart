@@ -279,7 +279,7 @@ class Progress {
     'themes_unlocked',
   };
   static const _boolKeys = {'auto_record', 'check_pronunciation'};
-  static const _textKeys = {'start_level', 'theme'};
+  static const _textKeys = {'start_level', 'theme', 'look'};
   static const _dayMapKeys = {'study_secs', 'study_words'};
 
   /// Значення з файлу, якщо воно справді може бути в прогресі, інакше null.
@@ -360,4 +360,8 @@ class Progress {
   String? get chosenTheme => _prefs.getString('theme');
   Future<void> setChosenTheme(String? id) =>
       id == null ? _prefs.remove('theme') : _prefs.setString('theme', id);
+
+  /// Вигляд: 'system' (як у телефоні), 'light' або 'dark'.
+  String get look => _prefs.getString('look') ?? 'system';
+  Future<void> setLook(String value) => _prefs.setString('look', value);
 }

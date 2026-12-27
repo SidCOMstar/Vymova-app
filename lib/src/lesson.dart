@@ -6,6 +6,7 @@ import 'audio.dart';
 import 'edition.dart';
 import 'pron_score.dart';
 import 'progress.dart';
+import 'themes.dart';
 import 'words.dart';
 import 'study_time.dart';
 import 'voice_take.dart';
@@ -359,7 +360,9 @@ class _LessonScreenState extends State<LessonScreen>
                                       word.en,
                                       textAlign: TextAlign.center,
                                       style: theme.textTheme.displayMedium
-                                          ?.copyWith(color: genderColor(word)),
+                                          ?.copyWith(
+                                            color: genderColor(context, word),
+                                          ),
                                     ),
                                     if (word.gender != null ||
                                         word.plural != null ||
@@ -557,12 +560,8 @@ class HeardLine extends StatelessWidget {
       );
     }
     final (icon, color, label) = switch (r.verdict) {
-      PronVerdict.good => (
-        Icons.check_circle,
-        Colors.green.shade700,
-        'Зрозуміло',
-      ),
-      PronVerdict.close => (Icons.help, Colors.orange.shade800, 'Майже'),
+      PronVerdict.good => (Icons.check_circle, goodColor(context), 'Зрозуміло'),
+      PronVerdict.close => (Icons.help, almostColor(context), 'Майже'),
       PronVerdict.bad => (Icons.cancel, theme.colorScheme.error, 'Не схоже'),
     };
     final heard = r.heard.toLowerCase();
@@ -593,12 +592,15 @@ class HeardLine extends StatelessWidget {
 /// червоний, das — зелений. У Vymova FR, ES і IT: чоловічий — синій,
 /// жіночий — червоний.
 /// Так рід запам'ятовується разом зі словом.
-Color? genderColor(Word w) => switch (w.gender) {
-  'm' => const Color(0xFF1E5BB8),
-  'f' => const Color(0xFFC62828),
-  'n' => const Color(0xFF2E7D32),
-  _ => null,
-};
+Color? genderColor(BuildContext context, Word w) {
+  final dark = Theme.of(context).brightness == Brightness.dark;
+  return switch (w.gender) {
+    'm' => dark ? const Color(0xFF9CC2FF) : const Color(0xFF1E5BB8),
+    'f' => dark ? const Color(0xFFFF9E94) : const Color(0xFFC62828),
+    'n' => dark ? const Color(0xFF8FD694) : const Color(0xFF2E7D32),
+    _ => null,
+  };
+}
 
 String? genderName(Word w) => switch (w.gender) {
   'm' =>

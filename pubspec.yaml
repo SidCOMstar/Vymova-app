@@ -1,7 +1,7 @@
 name: repeat
 description: "Vymova — offline English learning with pronunciation practice."
 publish_to: 'none'
-version: 0.78.1+95
+version: 0.79.0+96
 
 environment:
   sdk: ^3.14.3
@@ -41,6 +41,19 @@ flutter:
     - path: assets/audio_it/
       flavors: [it]
     - assets/images/
+    # Силуети визначних місць: у кожному виданні лише своя країна.
+    - path: assets/landmarks/uk/
+      flavors: [uk]
+    - path: assets/landmarks/usa/
+      flavors: [usa]
+    - path: assets/landmarks/de/
+      flavors: [de]
+    - path: assets/landmarks/fr/
+      flavors: [fr]
+    - path: assets/landmarks/es/
+      flavors: [es]
+    - path: assets/landmarks/it/
+      flavors: [it]
     - path: assets/asr/
       flavors: [uk, usa]
     - path: assets/asr_de/

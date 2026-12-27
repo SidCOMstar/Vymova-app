@@ -1,10 +1,12 @@
 import 'dart:async';
+import 'dart:math';
 
 import 'package:material_ui/material_ui.dart';
 
 import 'audio.dart';
 import 'lesson.dart';
 import 'level_test.dart';
+import 'landmark.dart';
 import 'letters.dart';
 import 'grammar_screen.dart';
 import 'letters_screen.dart';
@@ -180,186 +182,221 @@ class _HomeScreenState extends State<HomeScreen> {
         ],
       ),
       drawer: _Menu(progress: p, audio: widget.audio, open: _push),
-      body: SafeArea(
-        child: Padding(
-          padding: const EdgeInsets.fromLTRB(16, 12, 16, 12),
-          child: Column(
-            crossAxisAlignment: CrossAxisAlignment.stretch,
-            children: [
-              // Прогрес рівня
-              _Block(
-                child: Column(
-                  crossAxisAlignment: CrossAxisAlignment.start,
-                  children: [
-                    Text(
-                      '${level.title} · вивчено $learned/${ids.length}',
-                      style: theme.textTheme.titleMedium,
-                    ),
-                    const SizedBox(height: 8),
-                    LinearProgressIndicator(
-                      value: learned / ids.length,
-                      minHeight: 8,
-                    ),
-                    const SizedBox(height: 6),
-                    if (testLevel != null)
-                      InkWell(
-                        onTap: () => _push(
-                          LevelTestScreen(
-                            level: testLevel,
-                            audio: widget.audio,
-                            progress: p,
-                          ),
-                        ),
-                        child: Text(
-                          '${testLevel.title} вивчено! Пройди тест вимови →',
-                          style: theme.textTheme.bodySmall?.copyWith(
-                            color: theme.colorScheme.primary,
-                            fontWeight: FontWeight.bold,
-                          ),
-                        ),
-                      )
-                    else
-                      Text(
-                        due.isEmpty
-                            ? 'Прогрес рівня · сьогодні повторювати нічого'
-                            : 'Прогрес рівня · на повторення чекає ${due.length}',
-                        style: theme.textTheme.bodySmall,
-                      ),
-                  ],
-                ),
-              ),
-              const SizedBox(height: 12),
-              Text(
-                'Що вивчаємо',
-                style: theme.textTheme.titleSmall?.copyWith(
-                  color: theme.colorScheme.primary,
-                ),
-              ),
-              const SizedBox(height: 8),
-              Expanded(
-                child: Row(
-                  crossAxisAlignment: CrossAxisAlignment.stretch,
-                  children: [
-                    Expanded(
-                      child: _InfoCard(
-                        icon: Icons.menu_book_outlined,
-                        title: 'Слова',
-                        value: planTitle,
-                        detail: '$planLearned з ${planWords.length} вивчено',
-                        progress: planWords.isEmpty
-                            ? 0
-                            : planLearned / planWords.length,
-                        onTap: () => _push(
-                          SelectScreen(audio: widget.audio, progress: p),
-                        ),
-                      ),
-                    ),
-                    const SizedBox(width: 12),
-                    Expanded(
-                      child: lettersDone.length == letters.length
-                          ? _PictureCard(
-                              group: _pictureGroup,
-                              onTap: () => _push(
-                                SelectScreen(audio: widget.audio, progress: p),
-                              ),
-                            )
-                          : _InfoCard(
-                              icon: Icons.abc,
-                              title: 'Букви',
-                              value: lettersDone.length == letters.length
-                                  ? 'Усі пройдено'
-                                  : 'Далі: ${nextLetter.char}',
-                              detail:
-                                  'Необов\'язково · ${lettersDone.length}/${letters.length}',
-                              progress: lettersDone.length / letters.length,
-                              onTap: () => _push(
-                                LettersScreen(audio: widget.audio, progress: p),
-                              ),
-                            ),
-                    ),
-                  ],
-                ),
-              ),
-              const SizedBox(height: 12),
-              SizedBox(
-                height: 48,
-                child: OutlinedButton(
-                  onPressed: () =>
-                      _push(SelectScreen(audio: widget.audio, progress: p)),
-                  child: const Row(
+      body: LandmarkBackground(
+        levelId: themeNotifier.value.levelId,
+        // Внизу кнопки: силует стоїть одразу над ними.
+        bottom: 232,
+        child: SafeArea(
+          child: Padding(
+            padding: const EdgeInsets.fromLTRB(16, 12, 16, 12),
+            child: Column(
+              crossAxisAlignment: CrossAxisAlignment.stretch,
+              children: [
+                // Прогрес рівня
+                _Block(
+                  child: Column(
+                    crossAxisAlignment: CrossAxisAlignment.start,
                     children: [
-                      Expanded(child: Text('Вибір слів, груп слів та рівня')),
-                      Icon(Icons.unfold_more),
+                      Text(
+                        '${level.title} · вивчено $learned/${ids.length}',
+                        style: theme.textTheme.titleMedium,
+                      ),
+                      const SizedBox(height: 8),
+                      LinearProgressIndicator(
+                        value: learned / ids.length,
+                        minHeight: 8,
+                      ),
+                      const SizedBox(height: 6),
+                      if (testLevel != null)
+                        InkWell(
+                          onTap: () => _push(
+                            LevelTestScreen(
+                              level: testLevel,
+                              audio: widget.audio,
+                              progress: p,
+                            ),
+                          ),
+                          child: Text(
+                            '${testLevel.title} вивчено! Пройди тест вимови →',
+                            style: theme.textTheme.bodySmall?.copyWith(
+                              color: theme.colorScheme.primary,
+                              fontWeight: FontWeight.bold,
+                            ),
+                          ),
+                        )
+                      else
+                        Text(
+                          due.isEmpty
+                              ? 'Прогрес рівня · сьогодні повторювати нічого'
+                              : 'Прогрес рівня · на повторення чекає ${due.length}',
+                          style: theme.textTheme.bodySmall,
+                        ),
                     ],
                   ),
                 ),
-              ),
-              const SizedBox(height: 12),
-              SizedBox(
-                height: 60,
-                child: FilledButton.icon(
-                  onPressed: _start,
-                  icon: const Icon(Icons.play_arrow, size: 32),
-                  label: Text(
-                    'Почати тренування',
-                    style: theme.textTheme.titleLarge?.copyWith(
-                      color: theme.colorScheme.onPrimary,
+                const SizedBox(height: 12),
+                // Над картками лишаємо місце для визначного місця.
+                Expanded(
+                  child: LayoutBuilder(
+                    builder: (context, box) => Column(
+                      mainAxisAlignment: MainAxisAlignment.end,
+                      crossAxisAlignment: CrossAxisAlignment.stretch,
+                      children: [
+                        Text(
+                          'Що вивчаємо',
+                          style: theme.textTheme.titleSmall?.copyWith(
+                            color: theme.colorScheme.primary,
+                          ),
+                        ),
+                        const SizedBox(height: 8),
+                        SizedBox(
+                          height: cardsHeight(box.maxHeight - 28),
+                          child: Row(
+                            crossAxisAlignment: CrossAxisAlignment.stretch,
+                            children: [
+                              Expanded(
+                                child: _InfoCard(
+                                  icon: Icons.menu_book_outlined,
+                                  title: 'Слова',
+                                  value: planTitle,
+                                  detail:
+                                      '$planLearned з ${planWords.length} вивчено',
+                                  progress: planWords.isEmpty
+                                      ? 0
+                                      : planLearned / planWords.length,
+                                  onTap: () => _push(
+                                    SelectScreen(
+                                      audio: widget.audio,
+                                      progress: p,
+                                    ),
+                                  ),
+                                ),
+                              ),
+                              const SizedBox(width: 12),
+                              Expanded(
+                                child: lettersDone.length == letters.length
+                                    ? _PictureCard(
+                                        group: _pictureGroup,
+                                        onTap: () => _push(
+                                          SelectScreen(
+                                            audio: widget.audio,
+                                            progress: p,
+                                          ),
+                                        ),
+                                      )
+                                    : _InfoCard(
+                                        icon: Icons.abc,
+                                        title: 'Букви',
+                                        value:
+                                            lettersDone.length == letters.length
+                                            ? 'Усі пройдено'
+                                            : 'Далі: ${nextLetter.char}',
+                                        detail:
+                                            'Необов\'язково · ${lettersDone.length}/${letters.length}',
+                                        progress:
+                                            lettersDone.length / letters.length,
+                                        onTap: () => _push(
+                                          LettersScreen(
+                                            audio: widget.audio,
+                                            progress: p,
+                                          ),
+                                        ),
+                                      ),
+                              ),
+                            ],
+                          ),
+                        ),
+                      ],
                     ),
                   ),
                 ),
-              ),
-              const SizedBox(height: 8),
-              SizedBox(
-                height: 48,
-                child: FilledButton.tonalIcon(
-                  onPressed: () =>
-                      _push(TalkListScreen(audio: widget.audio, progress: p)),
-                  icon: const Icon(Icons.forum_outlined),
-                  label: const Text('Речення та діалоги'),
+                const SizedBox(height: 12),
+                SizedBox(
+                  height: 48,
+                  child: OutlinedButton(
+                    onPressed: () =>
+                        _push(SelectScreen(audio: widget.audio, progress: p)),
+                    child: const Row(
+                      children: [
+                        Expanded(child: Text('Вибір слів, груп слів та рівня')),
+                        Icon(Icons.unfold_more),
+                      ],
+                    ),
+                  ),
                 ),
-              ),
-              const SizedBox(height: 8),
-              SizedBox(
-                height: 48,
-                child: OutlinedButton.icon(
-                  onPressed: () => _start(quiet: true),
-                  icon: const Icon(Icons.spellcheck),
-                  label: const Text('Перевірка граматики'),
-                ),
-              ),
-              const SizedBox(height: 12),
-              // Нагороди
-              Container(
-                decoration: BoxDecoration(
-                  color: brandLight(context),
-                  borderRadius: BorderRadius.circular(12),
-                ),
-                padding: const EdgeInsets.symmetric(horizontal: 12),
-                child: finishedGroups.isEmpty
-                    ? const SizedBox(
-                        height: 48,
-                        child: Align(
-                          alignment: Alignment.centerLeft,
-                          child: Text(
-                            'Нагороди: пройди першу групу',
-                            maxLines: 1,
-                            overflow: TextOverflow.ellipsis,
-                          ),
-                        ),
-                      )
-                    : _RewardCarousel(
-                        ids: [for (final g in finishedGroups) g.id],
-                        titles: {for (final g in finishedGroups) g.id: g.title},
-                        progress: p,
+                const SizedBox(height: 12),
+                SizedBox(
+                  height: 60,
+                  child: FilledButton.icon(
+                    onPressed: _start,
+                    icon: const Icon(Icons.play_arrow, size: 32),
+                    label: Text(
+                      'Почати тренування',
+                      style: theme.textTheme.titleLarge?.copyWith(
+                        color: theme.colorScheme.onPrimary,
                       ),
-              ),
-            ],
+                    ),
+                  ),
+                ),
+                const SizedBox(height: 8),
+                SizedBox(
+                  height: 48,
+                  child: FilledButton.tonalIcon(
+                    onPressed: () =>
+                        _push(TalkListScreen(audio: widget.audio, progress: p)),
+                    icon: const Icon(Icons.forum_outlined),
+                    label: const Text('Речення та діалоги'),
+                  ),
+                ),
+                const SizedBox(height: 8),
+                SizedBox(
+                  height: 48,
+                  child: OutlinedButton.icon(
+                    onPressed: () => _start(quiet: true),
+                    icon: const Icon(Icons.spellcheck),
+                    label: const Text('Перевірка граматики'),
+                  ),
+                ),
+                const SizedBox(height: 12),
+                // Нагороди
+                Container(
+                  decoration: BoxDecoration(
+                    color: brandLight(context),
+                    borderRadius: BorderRadius.circular(12),
+                  ),
+                  padding: const EdgeInsets.symmetric(horizontal: 12),
+                  child: finishedGroups.isEmpty
+                      ? const SizedBox(
+                          height: 48,
+                          child: Align(
+                            alignment: Alignment.centerLeft,
+                            child: Text(
+                              'Нагороди: пройди першу групу',
+                              maxLines: 1,
+                              overflow: TextOverflow.ellipsis,
+                            ),
+                          ),
+                        )
+                      : _RewardCarousel(
+                          ids: [for (final g in finishedGroups) g.id],
+                          titles: {
+                            for (final g in finishedGroups) g.id: g.title,
+                          },
+                          progress: p,
+                        ),
+                ),
+              ],
+            ),
           ),
         ),
       ),
     );
   }
 }
+
+/// Висота карток «Слова» і «Букви»: на малому екрані все вільне місце,
+/// на великому близько половини.
+double cardsHeight(double free) => max(0, min(free, max(150, free * 0.5)));
 
 /// Картинка до групи слів: своя або схожої групи (див. pictures.dart).
 /// Поки жодної картинки немає, показуємо значок нагороди групи.
@@ -447,7 +484,7 @@ class _InfoCard extends StatelessWidget {
     final theme = Theme.of(context);
     final scheme = theme.colorScheme;
     return Material(
-      color: scheme.surface,
+      color: cardColor(scheme),
       shape: RoundedRectangleBorder(
         side: BorderSide(color: scheme.outlineVariant),
         borderRadius: BorderRadius.circular(12),
@@ -647,7 +684,7 @@ class _Block extends StatelessWidget {
     final scheme = Theme.of(context).colorScheme;
     return Container(
       decoration: BoxDecoration(
-        color: scheme.surface,
+        color: cardColor(scheme),
         border: Border.all(color: scheme.primary, width: 1.5),
         borderRadius: BorderRadius.circular(12),
       ),

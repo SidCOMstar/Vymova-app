@@ -8,6 +8,7 @@ import 'pron_score.dart';
 import 'progress.dart';
 import 'reading.dart';
 import 'study_time.dart';
+import 'themes.dart';
 import 'voice_take.dart';
 import 'words.dart';
 
@@ -116,7 +117,7 @@ class _TextTile extends StatelessWidget {
       child: ListTile(
         leading: Icon(
           b == null ? Icons.article_outlined : Icons.check_circle,
-          color: b == null ? scheme.primary : Colors.green.shade700,
+          color: b == null ? scheme.primary : goodColor(context),
         ),
         title: Text(text.title),
         subtitle: Text('${text.titleUk}\n${text.kind}'),
@@ -510,7 +511,7 @@ class _QuizCard extends StatelessWidget {
     Color? color;
     IconData? icon;
     if (c != null && right) {
-      color = Colors.green.shade700;
+      color = goodColor(context);
       icon = Icons.check_circle;
     } else if (c == o) {
       color = Theme.of(context).colorScheme.error;
