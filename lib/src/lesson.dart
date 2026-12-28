@@ -4,8 +4,11 @@ import 'package:material_ui/material_ui.dart';
 
 import 'audio.dart';
 import 'edition.dart';
+import 'guide.dart';
+import 'mic_test_screen.dart';
 import 'pron_score.dart';
 import 'progress.dart';
+import 'themes.dart';
 import 'words.dart';
 import 'study_time.dart';
 import 'voice_take.dart';
@@ -56,6 +59,13 @@ class _LessonScreenState extends State<LessonScreen>
   late final _take = VoiceTake(widget.audio);
   final _taps = TapGuard();
 
+  // Що підсвічує знайомство з першим тренуванням.
+  final _cardKey = GlobalKey();
+  final _listenKey = GlobalKey();
+  final _speakKey = GlobalKey();
+  final _acceptKey = GlobalKey();
+  final _skipKey = GlobalKey();
+
   /// Підказка розпізнавача для останнього запису.
   PronResult? _result;
   bool _checking = false;
@@ -71,7 +81,78 @@ class _LessonScreenState extends State<LessonScreen>
   void initState() {
     super.initState();
     widget.audio.hidden.addListener(_onHidden);
-    WidgetsBinding.instance.addPostFrameCallback((_) => _start());
+    WidgetsBinding.instance.addPostFrameCallback((_) async {
+      await _guide();
+      if (mounted) await _start();
+    });
+  }
+
+  /// Перше тренування: пояснюємо кнопки і пропонуємо перевірити мікрофон.
+  Future<void> _guide() async {
+    final finished = await runGuide(
+      context,
+      widget.progress,
+      GuideSection.lesson,
+      [
+        GuideStep(
+          _cardKey,
+          'Слово',
+          'Як пишеться, як звучить і що означає. Тут з\'явиться і те, '
+              'що почув телефон.',
+        ),
+        GuideStep(
+          _listenKey,
+          'Еталон',
+          'Зразок вимови. Він звучить сам, а тут можна послухати ще раз.',
+        ),
+        GuideStep(
+          _speakKey,
+          'Говорити',
+          'Після еталона мікрофон вмикається сам. Скажи слово і '
+              'помовч: запис зупиниться, і ти почуєш себе та еталон.',
+        ),
+        GuideStep(
+          _acceptKey,
+          'Правильно',
+          'Звучить схоже? Торкнись. Після $requiredRepeats повторів '
+              'буде речення з цим словом.',
+        ),
+        GuideStep(
+          _skipKey,
+          'Не можу говорити',
+          'Пропускає слово. Воно не зарахується і повернеться пізніше.',
+        ),
+      ],
+    );
+    if (!finished || !mounted || widget.progress.mic != null) return;
+    final check = await showDialog<bool>(
+      context: context,
+      builder: (context) => AlertDialog(
+        title: const Text('Перевіримо мікрофон?'),
+        content: const Text(
+          'Десять секунд, щоб застосунок краще чув твій голос. Це можна '
+          'зробити й пізніше, у Налаштуваннях.',
+        ),
+        actions: [
+          TextButton(
+            onPressed: () => Navigator.pop(context, false),
+            child: const Text('Пізніше'),
+          ),
+          FilledButton(
+            onPressed: () => Navigator.pop(context, true),
+            child: const Text('Перевірити'),
+          ),
+        ],
+      ),
+    );
+    if (check != true || !mounted) return;
+    await Navigator.push(
+      context,
+      MaterialPageRoute<void>(
+        builder: (_) =>
+            MicTestScreen(audio: widget.audio, progress: widget.progress),
+      ),
+    );
   }
 
   /// Застосунок згорнули: вправу зупиняємо, після повернення
@@ -313,6 +394,7 @@ class _LessonScreenState extends State<LessonScreen>
         title: Text('${widget.title} ${_index + 1}/${_words.length}'),
         actions: [
           IconButton(
+            key: _skipKey,
             tooltip: 'Не можу зараз говорити',
             onPressed: _cantSpeakNow,
             icon: const Icon(Icons.skip_next),
@@ -333,6 +415,7 @@ class _LessonScreenState extends State<LessonScreen>
               const SizedBox(height: 16),
               // Картка слова (стопка карток, як на ескізі)
               Expanded(
+                key: _cardKey,
                 child: Stack(
                   children: [
                     Positioned.fill(
@@ -359,7 +442,9 @@ class _LessonScreenState extends State<LessonScreen>
                                       word.en,
                                       textAlign: TextAlign.center,
                                       style: theme.textTheme.displayMedium
-                                          ?.copyWith(color: genderColor(word)),
+                                          ?.copyWith(
+                                            color: genderColor(context, word),
+                                          ),
                                     ),
                                     if (word.gender != null ||
                                         word.plural != null ||
@@ -473,11 +558,13 @@ class _LessonScreenState extends State<LessonScreen>
                 mainAxisAlignment: MainAxisAlignment.spaceEvenly,
                 children: [
                   RoundButton(
+                    key: _listenKey,
                     icon: Icons.volume_up,
                     label: 'Еталон',
                     onPressed: canListen ? _reference : null,
                   ),
                   RoundButton(
+                    key: _speakKey,
                     icon: _phase == _Phase.idle ? Icons.mic : Icons.replay,
                     label: _phase == _Phase.idle ? 'Говорити' : 'Щераз',
                     onPressed: switch (_phase) {
@@ -487,6 +574,7 @@ class _LessonScreenState extends State<LessonScreen>
                     },
                   ),
                   RoundButton(
+                    key: _acceptKey,
                     icon: Icons.check,
                     label: 'Правильно',
                     big: true,
@@ -557,12 +645,8 @@ class HeardLine extends StatelessWidget {
       );
     }
     final (icon, color, label) = switch (r.verdict) {
-      PronVerdict.good => (
-        Icons.check_circle,
-        Colors.green.shade700,
-        'Зрозуміло',
-      ),
-      PronVerdict.close => (Icons.help, Colors.orange.shade800, 'Майже'),
+      PronVerdict.good => (Icons.check_circle, goodColor(context), 'Зрозуміло'),
+      PronVerdict.close => (Icons.help, almostColor(context), 'Майже'),
       PronVerdict.bad => (Icons.cancel, theme.colorScheme.error, 'Не схоже'),
     };
     final heard = r.heard.toLowerCase();
@@ -593,12 +677,15 @@ class HeardLine extends StatelessWidget {
 /// червоний, das — зелений. У Vymova FR, ES і IT: чоловічий — синій,
 /// жіночий — червоний.
 /// Так рід запам'ятовується разом зі словом.
-Color? genderColor(Word w) => switch (w.gender) {
-  'm' => const Color(0xFF1E5BB8),
-  'f' => const Color(0xFFC62828),
-  'n' => const Color(0xFF2E7D32),
-  _ => null,
-};
+Color? genderColor(BuildContext context, Word w) {
+  final dark = Theme.of(context).brightness == Brightness.dark;
+  return switch (w.gender) {
+    'm' => dark ? const Color(0xFF9CC2FF) : const Color(0xFF1E5BB8),
+    'f' => dark ? const Color(0xFFFF9E94) : const Color(0xFFC62828),
+    'n' => dark ? const Color(0xFF8FD694) : const Color(0xFF2E7D32),
+    _ => null,
+  };
+}
 
 String? genderName(Word w) => switch (w.gender) {
   'm' =>

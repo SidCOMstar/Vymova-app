@@ -9,6 +9,7 @@ import 'lesson.dart';
 import 'phrases.dart';
 import 'pron_score.dart';
 import 'progress.dart';
+import 'themes.dart';
 import 'words.dart';
 import 'study_time.dart';
 import 'voice_take.dart';
@@ -133,7 +134,7 @@ class _TalkTile extends StatelessWidget {
       ),
       isThreeLine: true,
       trailing: done
-          ? Icon(Icons.check_circle, color: Colors.green.shade700)
+          ? Icon(Icons.check_circle, color: goodColor(context))
           : const Icon(Icons.chevron_right),
       onTap: onTap,
     );

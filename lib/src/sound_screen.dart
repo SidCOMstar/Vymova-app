@@ -10,6 +10,7 @@ import 'progress.dart';
 import 'edition.dart';
 import 'sounds.dart';
 import 'study_time.dart';
+import 'themes.dart';
 import 'voice_take.dart';
 
 /// Порада, яка з'являється на екранах тренажера: оцінка вимови
@@ -22,9 +23,9 @@ const micTip = isDe || isEs || isIt
           'британські голосні він інколи чує інакше.';
 
 Color _scoreColor(BuildContext context, int s) => s >= 85
-    ? Colors.green.shade700
+    ? goodColor(context)
     : s >= 60
-    ? Colors.orange.shade800
+    ? almostColor(context)
     : Theme.of(context).colorScheme.error;
 
 /// Приклади для вступу: по парі з двох перших контрастів видання.
@@ -529,9 +530,15 @@ class _ListenDrillScreenState extends State<ListenDrillScreen>
     final picked = _picked;
     final right = picked == item.word;
     Widget option(String w, String uk) {
+      final dark = theme.brightness == Brightness.dark;
+      final onBg = dark ? Colors.white : Colors.black87;
       Color? bg;
-      if (picked != null && w == item.word) bg = Colors.green.shade100;
-      if (picked == w && !right) bg = Colors.red.shade100;
+      if (picked != null && w == item.word) {
+        bg = dark ? Colors.green.shade900 : Colors.green.shade100;
+      }
+      if (picked == w && !right) {
+        bg = dark ? Colors.red.shade900 : Colors.red.shade100;
+      }
       return Expanded(
         child: SizedBox(
           height: 120,
@@ -539,7 +546,7 @@ class _ListenDrillScreenState extends State<ListenDrillScreen>
             onPressed: () => _pick(w),
             style: OutlinedButton.styleFrom(
               backgroundColor: bg,
-              foregroundColor: bg == null ? null : Colors.black87,
+              foregroundColor: bg == null ? null : onBg,
             ),
             child: Column(
               mainAxisAlignment: MainAxisAlignment.center,
@@ -547,15 +554,13 @@ class _ListenDrillScreenState extends State<ListenDrillScreen>
                 Text(
                   w,
                   style: theme.textTheme.headlineMedium?.copyWith(
-                    color: bg == null ? null : Colors.black87,
+                    color: bg == null ? null : onBg,
                   ),
                 ),
                 Text(
                   minPairTranscription(w),
                   style: theme.textTheme.bodyLarge?.copyWith(
-                    color: bg == null
-                        ? theme.colorScheme.primary
-                        : Colors.black87,
+                    color: bg == null ? theme.colorScheme.primary : onBg,
                   ),
                 ),
                 Text(
@@ -563,7 +568,7 @@ class _ListenDrillScreenState extends State<ListenDrillScreen>
                   maxLines: 1,
                   overflow: TextOverflow.ellipsis,
                   style: theme.textTheme.bodySmall?.copyWith(
-                    color: bg == null ? null : Colors.black87,
+                    color: bg == null ? null : onBg,
                   ),
                 ),
               ],
@@ -590,7 +595,7 @@ class _ListenDrillScreenState extends State<ListenDrillScreen>
             color: picked == null
                 ? null
                 : right
-                ? Colors.green.shade700
+                ? goodColor(context)
                 : theme.colorScheme.error,
           ),
         ),
@@ -819,7 +824,7 @@ class _SayDrillScreenState extends State<SayDrillScreen>
     final (icon, color, text) = switch (r.verdict) {
       PairHeard.target => (
         Icons.check_circle,
-        r.withHint ? Colors.orange.shade800 : Colors.green.shade700,
+        r.withHint ? almostColor(context) : goodColor(context),
         r.withHint
             ? 'Майже: «${_item.word}» почуто, але не впевнено'
             : 'Почуто «${_item.word}». Чудово!',
@@ -833,7 +838,7 @@ class _SayDrillScreenState extends State<SayDrillScreen>
       ),
       PairHeard.unclear => (
         Icons.help,
-        Colors.orange.shade800,
+        almostColor(context),
         heard.isEmpty
             ? 'Нічого не почуто. Скажи голосніше або ближче'
             : 'Не розібрав: «$heard». Спробуй ще раз',

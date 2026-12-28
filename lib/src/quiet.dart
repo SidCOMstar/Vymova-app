@@ -6,6 +6,7 @@ import 'package:material_ui/material_ui.dart';
 
 import 'progress.dart';
 import 'study_time.dart';
+import 'themes.dart';
 import 'words.dart';
 
 enum _QuietStage { spell, order }
@@ -166,7 +167,7 @@ class _QuietLessonScreenState extends State<QuietLessonScreen>
                     i < answer.length &&
                         i < target.length &&
                         answer[i] == target[i]
-                    ? Colors.green.shade700
+                    ? goodColor(context)
                     : theme.colorScheme.error,
                 fontWeight: FontWeight.w600,
               ),
@@ -272,7 +273,7 @@ class _QuietLessonScreenState extends State<QuietLessonScreen>
           decoration: BoxDecoration(
             border: Border.all(
               color: switch (_orderOk) {
-                true => Colors.green.shade700,
+                true => goodColor(context),
                 false => theme.colorScheme.error,
                 null => theme.colorScheme.outline,
               },

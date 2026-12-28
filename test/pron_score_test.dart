@@ -42,11 +42,14 @@ void main() {
   });
 
   test('hotword tokens', () {
-    final tokens = {'▁DO', 'OR', '▁THE', '▁DOG', 'D', 'O', 'R', '▁'};
-    expect(toHotword('door', tokens), '▁DO OR');
-    expect(toHotword('The dog.', tokens), '▁THE ▁DOG');
-    expect(toHotword('x', tokens), isNull);
-  });
+    final tokens = {'▁do', '▁Do', 'or', '▁the', '▁dog', '▁I', '▁'};
+    expect(toHotwords(['door'], tokens), '▁do or/▁Do or');
+    // «The» великою літерою цими токенами не складеш: лишається одна.
+    expect(toHotwords(['The dog.'], tokens), '▁the ▁dog :1.5');
+    expect(toHotwords(['I do'], tokens), '▁I ▁do :1.5');
+    expect(toHotwords(['x'], tokens), isNull);
+    expect(toHotwords(['door', 'x'], tokens), isNull);
+  }, skip: isEnglish ? null : 'підказки лише в англійської моделі');
   test('hinted result is capped at close', () {
     const plain = PronResult(heard: 'do', score: 67);
     final r = combineResults(
@@ -60,23 +63,16 @@ void main() {
   });
 
   // Справжнє розпізнавання на ПК (лише коли є модель і тестові wav).
-  final model = File('assets/asr/encoder.int8.onnx');
+  final model = File('assets/asr/encoder.onnx');
   final wavDir = Platform.environment['REPEAT_WAVS'];
   test('recognizer on reference audio', () {
     so.initBindings();
-    final r = so.OfflineRecognizer(
-      so.OfflineRecognizerConfig(
-        model: so.OfflineModelConfig(
-          transducer: const so.OfflineTransducerModelConfig(
-            encoder: 'assets/asr/encoder.int8.onnx',
-            decoder: 'assets/asr/decoder.int8.onnx',
-            joiner: 'assets/asr/joiner.int8.onnx',
-          ),
-          tokens: 'assets/asr/tokens.txt',
-          debug: false,
-        ),
-        decodingMethod: 'modified_beam_search',
-        hotwordsScore: 4,
+    final r = so.OnlineRecognizer(
+      onlineConfig(
+        encoder: 'assets/asr/encoder.onnx',
+        decoder: 'assets/asr/decoder.onnx',
+        joiner: 'assets/asr/joiner.onnx',
+        tokens: 'assets/asr/tokens.txt',
       ),
     );
     final tokens = File('assets/asr/tokens.txt')
@@ -89,17 +85,17 @@ void main() {
       print(samples.info);
       final name = f.uri.pathSegments.last.replaceAll('.wav', '');
       final target = name == 's_dog' ? 'The dog reads a book.' : name;
-      final plain = decodeSamples(r, samples);
-      final hinted = decodeSamples(
+      final plain = decodeOnline(r, samples);
+      final hinted = decodeOnline(
         r,
         samples,
-        hotword: toHotword(target, tokens),
+        hotwords: toHotwords([target], tokens)!,
       );
       // Чуже слово з підказкою не має проходити.
-      final wrong = decodeSamples(
+      final wrong = decodeOnline(
         r,
         samples,
-        hotword: toHotword(name == 'green' ? 'milk' : 'green', tokens),
+        hotwords: toHotwords([name == 'green' ? 'milk' : 'green'], tokens)!,
       );
       final res = combineResults(
         scorePronunciation(target, plain),
@@ -116,7 +112,7 @@ void main() {
       );
     }
     r.free();
-  }, skip: !model.existsSync() || wavDir == null);
+  }, skip: !isEnglish || !model.existsSync() || wavDir == null);
 
   test('a short word that became another word is not good', () {
     for (final (said, heard) in [

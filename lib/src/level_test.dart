@@ -9,6 +9,7 @@ import 'menu_screens.dart' show groupFinished, planGroups;
 import 'phrases.dart';
 import 'pron_score.dart';
 import 'progress.dart';
+import 'themes.dart';
 import 'words.dart';
 import 'study_time.dart';
 import 'voice_take.dart';
@@ -161,7 +162,7 @@ class _LevelTestListScreenState extends State<LevelTestListScreen> {
                   leading: Icon(
                     passed ? Icons.verified : Icons.record_voice_over,
                     color: passed
-                        ? Colors.green.shade700
+                        ? goodColor(context)
                         : theme.colorScheme.primary,
                   ),
                   title: Text(l.title),
@@ -532,9 +533,9 @@ class _LevelTestScreenState extends State<LevelTestScreen>
     final passed = total >= passScore;
     final best = widget.progress.levelTestBest(widget.level.id) ?? total;
     Color colorOf(int s) => s >= 85
-        ? Colors.green.shade700
+        ? goodColor(context)
         : s >= 60
-        ? Colors.orange.shade800
+        ? almostColor(context)
         : theme.colorScheme.error;
     return Column(
       crossAxisAlignment: CrossAxisAlignment.stretch,

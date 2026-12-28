@@ -18,7 +18,9 @@ import 'package:repeat/src/talk_screen.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
 Future<Progress> _progress() async {
-  SharedPreferences.setMockInitialValues({});
+  SharedPreferences.setMockInitialValues({
+    'guide_done': ['asked', 'home', 'menu', 'lesson', 'settings'],
+  });
   return Progress.load();
 }
 
@@ -86,7 +88,8 @@ void main() {
       await show(StatsScreen(progress: p));
       expect(find.text('Сьогодні'), findsOneWidget);
       await show(SettingsScreen(progress: p, audio: audio));
-      expect(find.text('Колір і значок'), findsOneWidget);
+      expect(find.text('Вигляд'), findsOneWidget);
+      await tester.scrollUntilVisible(find.text('Колір і значок'), 100);
       await show(LettersScreen(audio: audio, progress: p));
       for (var i = 0; i < letters.length; i++) {
         await show(LetterScreen(index: i, audio: audio, progress: p));

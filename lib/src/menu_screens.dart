@@ -6,7 +6,9 @@ import 'package:material_ui/material_ui.dart';
 import 'audio.dart';
 import 'backup.dart';
 import 'lesson.dart' show requiredRepeats;
+import 'guide.dart';
 import 'letters.dart';
+import 'mic_test_screen.dart';
 import 'progress.dart';
 import 'phrases.dart' show allTalks;
 import 'reading_texts.dart' show readTexts;
@@ -984,7 +986,7 @@ const _rewardsUk = {
   ),
 };
 
-const appVersion = '0.78.1';
+const appVersion = '0.82.1';
 
 List<Word> get allWords => [for (final g in groups) ...g.words];
 
@@ -1204,6 +1206,58 @@ class SettingsScreen extends StatefulWidget {
 }
 
 class _SettingsScreenState extends State<SettingsScreen> {
+  final _lookKey = GlobalKey();
+  final _autoKey = GlobalKey();
+  final _checkKey = GlobalKey();
+  final _micKey = GlobalKey();
+  final _colorKey = GlobalKey();
+  final _backupKey = GlobalKey();
+
+  @override
+  void initState() {
+    super.initState();
+    WidgetsBinding.instance.addPostFrameCallback((_) {
+      if (mounted) _guide();
+    });
+  }
+
+  Future<void> _guide() =>
+      runGuide(context, widget.progress, GuideSection.settings, [
+        GuideStep(
+          _lookKey,
+          'Вигляд',
+          'Світлий, темний або такий самий, як у телефоні.',
+        ),
+        GuideStep(
+          _autoKey,
+          'Автозапис',
+          'Після еталона мікрофон вмикається сам. Вимкни, якщо хочеш '
+              'починати запис кнопкою.',
+        ),
+        GuideStep(
+          _checkKey,
+          'Перевірка вимови',
+          'Показує, яке слово почув телефон. Зараховуєш слово все одно '
+              'ти.',
+        ),
+        GuideStep(
+          _micKey,
+          'Перевірка мікрофона',
+          'Десять секунд, щоб застосунок краще чув саме твій голос.',
+        ),
+        GuideStep(
+          _colorKey,
+          'Колір і значок',
+          'З кожним рівнем відкривається новий колір і нове визначне '
+              'місце на головному екрані.',
+        ),
+        GuideStep(
+          _backupKey,
+          'Копія прогресу',
+          'Збережи прогрес у файл, щоб перенести його на інший телефон.',
+        ),
+      ]);
+
   void _say(String text) {
     if (!mounted) return;
     ScaffoldMessenger.of(context).showSnackBar(SnackBar(content: Text(text)));
@@ -1252,6 +1306,7 @@ class _SettingsScreenState extends State<SettingsScreen> {
       if (ok != true) return;
       await widget.progress.importData(backup.data);
       themeNotifier.value = activeTheme(widget.progress);
+      lookNotifier.value = activeLook(widget.progress);
       if (mounted) setState(() {});
       _say('Прогрес відновлено.');
     } on BackupException catch (e) {
@@ -1271,8 +1326,45 @@ class _SettingsScreenState extends State<SettingsScreen> {
     return Scaffold(
       appBar: AppBar(title: const Text('Налаштування')),
       body: ListView(
+        // Усі рядки одразу: підказки мають знайти й нижні.
+        scrollCacheExtent: const ScrollCacheExtent.pixels(5000),
         children: [
+          Column(
+            key: _lookKey,
+            crossAxisAlignment: CrossAxisAlignment.stretch,
+            children: [
+              ListTile(
+                leading: const Icon(Icons.dark_mode_outlined),
+                title: const Text('Вигляд'),
+              ),
+              Padding(
+                padding: const EdgeInsets.fromLTRB(16, 0, 16, 12),
+                child: SegmentedButton<ThemeMode>(
+                  showSelectedIcon: false,
+                  segments: const [
+                    ButtonSegment(
+                      value: ThemeMode.light,
+                      label: Text('Світлий'),
+                    ),
+                    ButtonSegment(value: ThemeMode.dark, label: Text('Темний')),
+                    ButtonSegment(
+                      value: ThemeMode.system,
+                      label: Text('Як у телефоні'),
+                    ),
+                  ],
+                  selected: {activeLook(p)},
+                  onSelectionChanged: (v) async {
+                    await p.setLook(v.first.name);
+                    lookNotifier.value = v.first;
+                    setState(() {});
+                  },
+                ),
+              ),
+            ],
+          ),
+          const Divider(),
           SwitchListTile(
+            key: _autoKey,
             title: const Text('Автозапис після еталону'),
             subtitle: const Text('Запис вмикається сам через 1 секунду'),
             value: p.autoRecord,
@@ -1282,6 +1374,7 @@ class _SettingsScreenState extends State<SettingsScreen> {
             },
           ),
           SwitchListTile(
+            key: _checkKey,
             title: const Text('Перевірка вимови'),
             subtitle: Text(
               isDe
@@ -1322,8 +1415,30 @@ class _SettingsScreenState extends State<SettingsScreen> {
               setState(() {});
             },
           ),
+          ListTile(
+            key: _micKey,
+            leading: const Icon(Icons.mic_none),
+            title: const Text('Перевірка мікрофона'),
+            subtitle: Text(
+              p.mic == null
+                  ? 'Десять секунд, щоб застосунок краще чув твій голос'
+                  : 'Пройдено. Повтори, якщо змінилися телефон чи кімната',
+            ),
+            trailing: const Icon(Icons.chevron_right),
+            onTap: () async {
+              await Navigator.push(
+                context,
+                MaterialPageRoute<void>(
+                  builder: (_) =>
+                      MicTestScreen(audio: widget.audio, progress: p),
+                ),
+              );
+              if (mounted) setState(() {});
+            },
+          ),
           const Divider(),
           ListTile(
+            key: _colorKey,
             leading: Icon(brandIcon(context)),
             title: const Text('Колір і значок'),
             subtitle: const Text(
@@ -1375,6 +1490,7 @@ class _SettingsScreenState extends State<SettingsScreen> {
           ),
           const Divider(),
           ListTile(
+            key: _backupKey,
             leading: const Icon(Icons.save_alt),
             title: const Text('Зберегти прогрес у файл'),
             subtitle: const Text(
@@ -1692,7 +1808,9 @@ class _WeekChart extends StatelessWidget {
 
 /// Як працює навчання: повтори, коли слово вивчене, як перейти на рівень.
 class RulesScreen extends StatelessWidget {
-  const RulesScreen({super.key});
+  const RulesScreen({super.key, required this.progress});
+
+  final Progress progress;
 
   @override
   Widget build(BuildContext context) {
@@ -1711,6 +1829,20 @@ class RulesScreen extends StatelessWidget {
       body: ListView(
         padding: const EdgeInsets.symmetric(vertical: 8),
         children: [
+          ListTile(
+            leading: Icon(
+              Icons.tips_and_updates_outlined,
+              color: theme.colorScheme.primary,
+            ),
+            title: const Text('Показати підказки знову'),
+            subtitle: const Text('Що за що відповідає на кожному екрані'),
+            trailing: const Icon(Icons.chevron_right),
+            onTap: () async {
+              await progress.resetGuide();
+              if (context.mounted) Navigator.pop(context);
+            },
+          ),
+          const Divider(),
           section(
             Icons.record_voice_over_outlined,
             'Одне тренування слова',
@@ -1831,8 +1963,10 @@ const _credits = isDe
     ? 'Еталонні голоси: Supertonic (OpenRAIL), '
           'розпізнавання мовлення: NVIDIA NeMo (CC-BY-4.0).'
     : isUsa
-    ? 'Еталонні голоси: Kokoro (американська вимова).'
-    : 'Еталонні голоси: Kokoro (британська вимова).';
+    ? 'Еталонні голоси: Kokoro (американська вимова), '
+          'розпізнавання мовлення: Kroko ASR (CC-BY-SA).'
+    : 'Еталонні голоси: Kokoro (британська вимова), '
+          'розпізнавання мовлення: Kroko ASR (CC-BY-SA).';
 
 void showAbout(BuildContext context) {
   showDialog<void>(

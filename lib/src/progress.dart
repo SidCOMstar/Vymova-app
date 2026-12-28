@@ -3,6 +3,7 @@ import 'dart:convert';
 import 'package:shared_preferences/shared_preferences.dart';
 
 import 'backup.dart';
+import 'mic_levels.dart';
 
 /// Прогрес зберігається лише на телефоні.
 /// Для кожного слова: коли вивчене і на якому кроці повторення воно зараз.
@@ -166,6 +167,37 @@ class Progress {
   Future<void> setCheckPronunciation(bool value) =>
       _prefs.setBool('check_pronunciation', value);
 
+  /// Розділи знайомства із застосунком (guide.dart), які вже показано.
+  /// У файл прогресу не потрапляють.
+  Set<String> get guideDone =>
+      (_prefs.getStringList('guide_done') ?? const []).toSet();
+  Future<void> markGuideDone(Iterable<String> ids) =>
+      _prefs.setStringList('guide_done', {...guideDone, ...ids}.toList());
+
+  /// Показати всі підказки знову. Запитання про них не повторюємо.
+  Future<void> resetGuide() => _prefs.setStringList('guide_done', ['asked']);
+
+  /// Чи людина вже щось учила (не перший запуск).
+  bool get hasStudied =>
+      lettersDone.isNotEmpty ||
+      activeDays.isNotEmpty ||
+      _prefs.getKeys().any((k) => k.startsWith('step_'));
+
+  /// Перевірка мікрофона. Стосується цього телефона, тому у файл прогресу
+  /// не потрапляє.
+  MicLevels? get mic {
+    final noise = _prefs.getInt('mic_noise');
+    final voice = _prefs.getInt('mic_voice');
+    return noise == null || voice == null
+        ? null
+        : MicLevels(noise: noise, voice: voice);
+  }
+
+  Future<void> setMic(MicLevels mic) async {
+    await _prefs.setInt('mic_noise', mic.noise);
+    await _prefs.setInt('mic_voice', mic.voice);
+  }
+
   // ---------- Статистика ----------
 
   /// Ключ дня: 2026-12-14.
@@ -279,7 +311,7 @@ class Progress {
     'themes_unlocked',
   };
   static const _boolKeys = {'auto_record', 'check_pronunciation'};
-  static const _textKeys = {'start_level', 'theme'};
+  static const _textKeys = {'start_level', 'theme', 'look'};
   static const _dayMapKeys = {'study_secs', 'study_words'};
 
   /// Значення з файлу, якщо воно справді може бути в прогресі, інакше null.
@@ -360,4 +392,8 @@ class Progress {
   String? get chosenTheme => _prefs.getString('theme');
   Future<void> setChosenTheme(String? id) =>
       id == null ? _prefs.remove('theme') : _prefs.setString('theme', id);
+
+  /// Вигляд: 'system' (як у телефоні), 'light' або 'dark'.
+  String get look => _prefs.getString('look') ?? 'system';
+  Future<void> setLook(String value) => _prefs.setString('look', value);
 }

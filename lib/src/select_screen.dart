@@ -5,6 +5,7 @@ import 'letters.dart';
 import 'letters_screen.dart';
 import 'menu_screens.dart' show currentLevel, groupFinished, planGroups;
 import 'progress.dart';
+import 'themes.dart';
 import 'words.dart';
 
 /// Меню вибору слів: пошук і галочки біля груп. Вибір зберігається одразу,
@@ -79,7 +80,7 @@ class _SelectScreenState extends State<SelectScreen> {
       key: PageStorageKey('part_${levelId}_$part'),
       initiallyExpanded: open,
       leading: learned == ids.length
-          ? Icon(Icons.check_circle, color: Colors.green.shade700)
+          ? Icon(Icons.check_circle, color: goodColor(context))
           : const Icon(Icons.layers_outlined),
       title: Text('Частина $part'),
       subtitle: Text('${gs.length} груп · вивчено $learned з ${ids.length}'),
