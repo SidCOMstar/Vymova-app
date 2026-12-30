@@ -1,4 +1,5 @@
 import 'dart:convert';
+import 'dart:math';
 
 import 'package:flutter/services.dart';
 import 'package:flutter_test/flutter_test.dart';
@@ -107,6 +108,24 @@ void main() {
     }
     expect(p.learnedCount(allWords.map((w) => w.id)), greaterThan(250));
   });
+
+  test('two years: reviews never push the new words out', () async {
+    final p = await _fresh();
+    var withNew = 0;
+    const days = 730;
+    for (var day = 1; day <= days; day++) {
+      final plan = await _study(p);
+      expect(plan.minutes, lessThanOrEqualTo(20), reason: 'day $day');
+      final fresh = _kinds(plan).contains(StepKind.learn);
+      if (fresh && day > days - 100) withNew++;
+      await _night(p);
+    }
+    final all = allWords;
+    final started = all.where((w) => p.isStarted(w.id)).length;
+    // Нове буває майже щодня і наприкінці другого року.
+    expect(started == all.length || withNew > 80, isTrue);
+    expect(started, greaterThan(min(2800, all.length - 1)));
+  }, timeout: const Timeout(Duration(minutes: 4)));
 
   test('a picked topic goes next and then lets the plan go on', () async {
     final p = await _fresh();

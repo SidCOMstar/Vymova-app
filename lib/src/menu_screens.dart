@@ -16,7 +16,7 @@ import 'search.dart';
 import 'sounds.dart' show soundContrasts;
 import 'themes.dart';
 import 'words.dart';
-import 'daily.dart' show recallBeforeNew;
+import 'daily.dart' show recallBeforeFewer, recallBeforeNew;
 import 'edition.dart';
 
 /// Нагорода-можливість за повністю вивчену групу.
@@ -987,7 +987,7 @@ const _rewardsUk = {
   ),
 };
 
-const appVersion = '0.83.0';
+const appVersion = '0.83.1';
 
 List<Word> get allWords => [for (final g in groups) ...g.words];
 
@@ -1850,8 +1850,9 @@ class RulesScreen extends StatelessWidget {
             'Щодня торкайся однієї кнопки. Спершу згадуєш старі слова, '
                 'потім береш нову тему, а наприкінці кажеш речення або '
                 'діалог. Якщо вийти посередині, заняття продовжиться з '
-                'того самого кроку. Коли старих слів багато (понад '
-                '$recallBeforeNew), нової теми цього дня нема.',
+                'того самого кроку. Коли старих слів понад '
+                '$recallBeforeFewer, нових цього дня менше, а понад '
+                '$recallBeforeNew — лише повторення.',
           ),
           section(
             Icons.record_voice_over_outlined,

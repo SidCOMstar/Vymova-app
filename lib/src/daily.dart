@@ -23,10 +23,15 @@ const newWordsChunk = 8;
 const maxLeftovers = 2;
 
 /// Скільки старих слів щонайбільше згадуємо за одне заняття.
-const maxRecall = 40;
+const maxRecall = 50;
 
-/// Коли старих слів назбиралося більше, нових цього дня не беремо.
-const recallBeforeNew = 30;
+/// Коли старих слів більше, нових беремо лише [fewNewWords], щоб заняття
+/// не ставало довшим, але щодня було щось нове.
+const recallBeforeFewer = 30;
+const fewNewWords = 4;
+
+/// А коли їх стільки (після довгої перерви), спершу лише згадуємо.
+const recallBeforeNew = 45;
 
 class DayStep {
   const DayStep(this.kind, {this.words = const [], this.group, this.talk});
@@ -168,8 +173,10 @@ DayPlan buildPlan(Progress p, {DateTime? on}) {
     fresh.addAll(_unstarted(p, group));
     // Обрана тема, яку вже вчили: просто повторюємо її всю.
     if (fresh.isEmpty) fresh = group.words;
-    if (fresh.length > maxNewWords) {
-      fresh = fresh.take(newWordsChunk).toList();
+    final busy = chosen == null && due.length > recallBeforeFewer;
+    // Одне зайве слово не лишаємо на інший день.
+    if (fresh.length > (busy ? fewNewWords + 1 : maxNewWords)) {
+      fresh = fresh.take(busy ? fewNewWords : newWordsChunk).toList();
     }
   }
 
