@@ -1824,7 +1824,8 @@ class RulesScreen extends StatelessWidget {
         child: Text(text, style: theme.textTheme.bodyMedium),
       ),
     );
-    final later = Progress.intervals.skip(Progress.daysToLearn - 1).join(', ');
+    final pauses = Progress.intervals.skip(Progress.daysToLearn - 1).toList();
+    final later = pauses.take(pauses.length - 1).join(', ');
     return Scaffold(
       appBar: AppBar(title: const Text('Як працює навчання')),
       body: ListView(
@@ -1911,7 +1912,8 @@ class RulesScreen extends StatelessWidget {
           section(
             Icons.schedule,
             'Далі все рідше',
-            'Вивчене слово повертається через $later днів. '
+            'Вивчене слово повертається через $later днів, '
+                'а потім раз на рік. Так на нові слова завжди лишається час. '
                 'Якщо пропустити повторення більше ніж на '
                 '${Progress.graceDays} дні, слово відступає на крок назад, '
                 'а далі ще на крок кожні ${Progress.forgetDays} днів. '
@@ -1926,8 +1928,8 @@ class RulesScreen extends StatelessWidget {
             Icons.flag_outlined,
             'Перехід на наступний рівень',
             'Рівень пройдено, коли вивчені всі слова всіх його груп. '
-                'Тоді «Далі за планом» веде до наступного рівня. Групи '
-                'будь-якого рівня можна обрати й раніше в меню вибору слів.',
+                'Тоді заняття саме бере слова наступного рівня. Групи '
+                'будь-якого рівня можна обрати й раніше кнопкою «Вибір теми».',
           ),
           section(
             Icons.emoji_events_outlined,
