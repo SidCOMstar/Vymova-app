@@ -62,10 +62,12 @@ class Progress {
 
   DateTime? dueDate(String wordId) => _date('due_$wordId');
 
-  /// Слово сьогодні чекає на повторення.
-  bool isDue(String wordId) {
+  /// Слово сьогодні (або на час [on]) чекає на повторення.
+  bool isDue(String wordId, [DateTime? on]) {
     final due = dueDate(wordId);
-    return due != null && isStarted(wordId) && !due.isAfter(DateTime.now());
+    return due != null &&
+        !due.isAfter(on ?? DateTime.now()) &&
+        isStarted(wordId);
   }
 
   /// Сьогодні слово вже пройдене, наступний раз пізніше.
@@ -156,6 +158,13 @@ class Progress {
       (_prefs.getStringList('selected_groups') ?? const []).toSet();
   Future<void> setSelectedGroups(Set<String> ids) =>
       _prefs.setStringList('selected_groups', ids.toList());
+
+  /// Розпочате «Заняття на сьогодні» (daily.dart). У файл прогресу не
+  /// потрапляє.
+  String? get dayPlan => _prefs.getString('day_plan');
+  Future<void> setDayPlan(String? json) => json == null
+      ? _prefs.remove('day_plan')
+      : _prefs.setString('day_plan', json);
 
   /// Автоматичний запис через секунду після еталону.
   bool get autoRecord => _prefs.getBool('auto_record') ?? true;
@@ -364,6 +373,8 @@ class Progress {
         if (value is int) key: value,
     });
     await _prefs.reload();
+    // Розпочате заняття належало попередньому прогресу.
+    await _prefs.remove('day_plan');
     for (final MapEntry(:key, :value) in data.entries) {
       switch (value) {
         case bool():

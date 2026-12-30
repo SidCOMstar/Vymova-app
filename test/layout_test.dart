@@ -19,7 +19,7 @@ import 'package:shared_preferences/shared_preferences.dart';
 
 Future<Progress> _progress() async {
   SharedPreferences.setMockInitialValues({
-    'guide_done': ['asked', 'home', 'menu', 'lesson', 'settings'],
+    'guide_done': ['asked', 'today', 'menu', 'lesson', 'settings'],
   });
   return Progress.load();
 }
@@ -38,8 +38,8 @@ void main() {
       }
 
       await show(HomeScreen(audio: audio, progress: p));
-      expect(find.text('Почати тренування'), findsOneWidget);
-      expect(find.text('Речення та діалоги'), findsOneWidget);
+      expect(find.text('Почати перше заняття'), findsOneWidget);
+      expect(find.text('Заняття на сьогодні'), findsOneWidget);
       await show(TalkListScreen(audio: audio, progress: p));
       await tester.tap(find.text('Діалоги'));
       await tester.pumpAndSettle();
@@ -94,12 +94,12 @@ void main() {
       for (var i = 0; i < letters.length; i++) {
         await show(LetterScreen(index: i, audio: audio, progress: p));
       }
-      // Після всіх букв на головній замість букв картинка групи.
-      for (final l in letters) {
-        await p.markLetterDone(l.char);
+      // Другий день: три кроки, і все одно все вміщається.
+      for (final w in groups.first.words) {
+        await p.markLearned(w.id);
       }
       await show(HomeScreen(audio: audio, progress: p));
-      expect(find.text('Тварини'), findsWidgets);
+      expect(find.textContaining('Нові слова: '), findsOneWidget);
     });
   }
 }
