@@ -35847,8 +35847,9 @@ const _enGroups = <WordGroup>[
       'steal the show',
       '/ˌstiːl ðə ˈʃəʊ/',
       'затьмарити всіх, стати зіркою',
-      'Our little dog will steal the show.Маленький песик затьмарив усіх.',
-      '_long',
+      'Our little dog will steal the show.',
+      'Наш маленький песик затьмарить усіх.',
+      tip: _long,
     ),
     Word(
       'for_the_time_being',

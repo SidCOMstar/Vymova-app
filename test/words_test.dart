@@ -139,4 +139,12 @@ void main() {
       expect(w.sentenceUk.trim(), isNotEmpty);
     }
   });
+
+  test('sentence and its translation are not mixed up', () {
+    final cyrillic = RegExp('[а-яіїєґ]', caseSensitive: false);
+    for (final w in words) {
+      expect(w.sentence, isNot(contains(cyrillic)), reason: w.id);
+      expect(w.sentenceUk, contains(cyrillic), reason: w.id);
+    }
+  });
 }
