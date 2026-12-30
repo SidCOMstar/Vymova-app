@@ -4,6 +4,7 @@ import 'package:material_ui/material_ui.dart';
 
 import 'audio.dart';
 import 'edition.dart';
+import 'group_picture.dart';
 import 'guide.dart';
 import 'mic_test_screen.dart';
 import 'pron_score.dart';
@@ -15,11 +16,21 @@ import 'voice_take.dart';
 
 const requiredRepeats = 3;
 
-enum _Stage { word, sentence }
+/// Що робимо зі словами уроку.
+enum LessonMode {
+  /// Нове слово: слухаєш і кажеш [requiredRepeats] рази.
+  learn,
+
+  /// Старе слово: бачиш переклад, згадуєш і кажеш один раз.
+  recall,
+
+  /// Речення зі словом, один раз. Слово тут не зараховується.
+  sentences,
+}
 
 enum _Phase { idle, reference, getReady, recording, playback, review }
 
-/// Урок: кожне слово треба вимовити 3 рази, потім сказати його в реченні.
+/// Урок: слова по черзі, як саме — каже [LessonMode].
 ///
 /// Цикл одного повтору: еталон → через 1 с сам вмикається запис →
 /// запис зупиняється після паузи в мовленні (або кнопкою «Готово») →
@@ -31,12 +42,23 @@ class LessonScreen extends StatefulWidget {
     required this.words,
     required this.audio,
     required this.progress,
+    this.mode = LessonMode.learn,
+    this.groupId,
+    this.onDone,
   });
 
   final String title;
   final List<Word> words;
   final AudioService audio;
   final Progress progress;
+  final LessonMode mode;
+
+  /// Тема, картинку якої показуємо над новим словом.
+  final String? groupId;
+
+  /// Урок є кроком заняття: замість вікна «Готово» кажемо, що далі.
+  /// Отримує слова, які лишилися без вимови.
+  final ValueChanged<List<Word>>? onDone;
 
   @override
   State<LessonScreen> createState() => _LessonScreenState();
@@ -49,9 +71,11 @@ class _LessonScreenState extends State<LessonScreen>
 
   late List<Word> _words = widget.words;
   int _index = 0;
-  _Stage _stage = _Stage.word;
   int _repeats = 0;
   _Phase _phase = _Phase.idle;
+
+  /// Згадування: слово вже показано (після запису або еталона).
+  bool _revealed = false;
   final List<Word> _skipped = [];
 
   /// Кожен новий цикл збільшує лічильник; старий цикл бачить це і зупиняється.
@@ -71,11 +95,13 @@ class _LessonScreenState extends State<LessonScreen>
   bool _checking = false;
 
   Word get _word => _words[_index];
-  String get _target => _stage == _Stage.sentence ? _word.sentence : _word.en;
+  bool get _isSentence => widget.mode == LessonMode.sentences;
+  bool get _isRecall => widget.mode == LessonMode.recall;
+  String get _target => _isSentence ? _word.sentence : _word.en;
 
   /// Вбудований запис Kokoro для поточного слова чи речення.
   String get _targetAsset =>
-      'assets/audio/${_stage == _Stage.sentence ? 's' : 'w'}_${_word.id}.ogg';
+      'assets/audio/${_isSentence ? 's' : 'w'}_${_word.id}.ogg';
 
   @override
   void initState() {
@@ -115,7 +141,7 @@ class _LessonScreenState extends State<LessonScreen>
           _acceptKey,
           'Правильно',
           'Звучить схоже? Торкнись. Після $requiredRepeats повторів '
-              'буде речення з цим словом.',
+              'буде наступне слово.',
         ),
         GuideStep(
           _skipKey,
@@ -167,34 +193,11 @@ class _LessonScreenState extends State<LessonScreen>
   /// Сьогодні слово вже пройдене, наступне повторення пізніше.
   bool _done(Word w) => widget.progress.isDoneForNow(w.id);
 
-  /// Якщо частину групи вже вивчено, питаємо: продовжити чи почати спочатку.
+  /// Слова, пройдені сьогодні раніше, пропускаємо: продовжуємо, де зупинилися.
   Future<void> _start() async {
-    final left = widget.words.where((w) => !_done(w)).toList();
-    final done = widget.words.length - left.length;
-    if (done > 0 && left.isNotEmpty) {
-      final again = await showDialog<bool>(
-        context: context,
-        barrierDismissible: false,
-        builder: (context) => AlertDialog(
-          title: const Text('Продовжимо?'),
-          content: Text(
-            'Сьогодні вже пройдено $done з ${widget.words.length} слів. '
-            'Лишилося ${left.length}.',
-          ),
-          actions: [
-            TextButton(
-              onPressed: () => Navigator.pop(context, true),
-              child: const Text('Почати з початку'),
-            ),
-            FilledButton(
-              onPressed: () => Navigator.pop(context, false),
-              child: const Text('Продовжити далі'),
-            ),
-          ],
-        ),
-      );
-      if (!mounted) return;
-      if (again == false) setState(() => _words = left);
+    if (!_isSentence) {
+      final left = widget.words.where((w) => !_done(w)).toList();
+      if (left.isNotEmpty) setState(() => _words = left);
     }
     await _runCycle();
   }
@@ -216,6 +219,11 @@ class _LessonScreenState extends State<LessonScreen>
     final cycle = _cycle;
     await widget.audio.deleteLast();
     _clearResult();
+    if (_isRecall) {
+      // Спершу згадати: мікрофон людина вмикає сама, коли готова.
+      _setPhase(_Phase.idle);
+      return;
+    }
     _setPhase(_Phase.reference);
     await widget.audio.speakReference(_target, asset: _targetAsset);
     if (!_alive(cycle)) return;
@@ -237,7 +245,7 @@ class _LessonScreenState extends State<LessonScreen>
     if (!_alive(cycle)) return;
     _clearResult();
     final path = await _take.record(
-      max: Duration(seconds: _stage == _Stage.sentence ? 8 : 4),
+      max: Duration(seconds: _isSentence ? 8 : 4),
       silentTicks: 12,
       onStarted: () => _setPhase(_Phase.recording),
     );
@@ -273,6 +281,7 @@ class _LessonScreenState extends State<LessonScreen>
   }
 
   Future<void> _playback(int cycle) async {
+    _revealed = true;
     _setPhase(_Phase.playback);
     await widget.audio.playMineThenReference(_target, asset: _targetAsset);
     if (!_alive(cycle)) return;
@@ -296,6 +305,12 @@ class _LessonScreenState extends State<LessonScreen>
     }
   }
 
+  /// Згадане слово сказати ще раз, без нового «згадай».
+  Future<void> _mainAgain() async {
+    await _cancelCycle();
+    await _record(_cycle);
+  }
+
   /// Еталон ще раз. Після нього вертаємося туди, де були: якщо запис уже
   /// є, його й далі можна зарахувати.
   Future<void> _reference() async {
@@ -303,6 +318,7 @@ class _LessonScreenState extends State<LessonScreen>
     if (back != _Phase.idle && back != _Phase.review) return;
     await _cancelCycle();
     final cycle = _cycle;
+    _revealed = true;
     _setPhase(_Phase.reference);
     await widget.audio.speakReference(_target, asset: _targetAsset);
     if (_alive(cycle)) _setPhase(back);
@@ -314,15 +330,12 @@ class _LessonScreenState extends State<LessonScreen>
     await _cancelCycle();
     await widget.audio.deleteLast();
     if (!mounted) return;
-    if (_stage == _Stage.word) {
-      setState(() {
-        _repeats++;
-        if (_repeats >= requiredRepeats) _stage = _Stage.sentence;
-      });
+    if (widget.mode == LessonMode.learn && _repeats + 1 < requiredRepeats) {
+      setState(() => _repeats++);
       unawaited(_runCycle());
       return;
     }
-    await widget.progress.markLearned(_word.id);
+    if (!_isSentence) await widget.progress.markLearned(_word.id);
     await _next();
   });
 
@@ -336,6 +349,11 @@ class _LessonScreenState extends State<LessonScreen>
     await widget.audio.deleteLast();
     if (!mounted) return;
     if (_index + 1 >= _words.length) {
+      final onDone = widget.onDone;
+      if (onDone != null) {
+        onDone(_skipped);
+        return;
+      }
       await showDialog<void>(
         context: context,
         builder: (context) => AlertDialog(
@@ -359,7 +377,7 @@ class _LessonScreenState extends State<LessonScreen>
     }
     setState(() {
       _index++;
-      _stage = _Stage.word;
+      _revealed = false;
       _repeats = 0;
     });
     unawaited(_runCycle());
@@ -379,7 +397,10 @@ class _LessonScreenState extends State<LessonScreen>
     _Phase.recording => 'Говори! Запис зупиниться сам після паузи',
     _Phase.playback => 'Твій запис, потім еталон',
     _Phase.review => 'Звучить як еталон?',
-    _Phase.idle => 'Натисни мікрофон і говори',
+    _Phase.idle =>
+      _isRecall && !_revealed
+          ? 'Не пам\'ятаєш? Торкнись «Еталон»'
+          : 'Натисни мікрофон і говори',
   };
 
   @override
@@ -387,11 +408,18 @@ class _LessonScreenState extends State<LessonScreen>
     final theme = Theme.of(context);
     final scheme = theme.colorScheme;
     final word = _word;
-    final isSentence = _stage == _Stage.sentence;
+    final isSentence = _isSentence;
+    final hidden = _isRecall && !_revealed;
+    final groupId = widget.groupId;
+    // Картинка лише там, де слову й підказці не стане тісно.
+    final roomy = MediaQuery.sizeOf(context).height >= 740;
     final canListen = _phase == _Phase.idle || _phase == _Phase.review;
     return Scaffold(
       appBar: AppBar(
-        title: Text('${widget.title} ${_index + 1}/${_words.length}'),
+        title: FittedBox(
+          fit: BoxFit.scaleDown,
+          child: Text('${widget.title} ${_index + 1}/${_words.length}'),
+        ),
         actions: [
           IconButton(
             key: _skipKey,
@@ -408,9 +436,7 @@ class _LessonScreenState extends State<LessonScreen>
             crossAxisAlignment: CrossAxisAlignment.stretch,
             children: [
               LinearProgressIndicator(
-                value:
-                    (_index + (isSentence ? 0.75 : _repeats / 4)) /
-                    _words.length,
+                value: (_index + _repeats / requiredRepeats) / _words.length,
               ),
               const SizedBox(height: 16),
               // Картка слова (стопка карток, як на ескізі)
@@ -437,7 +463,35 @@ class _LessonScreenState extends State<LessonScreen>
                                 mainAxisAlignment: MainAxisAlignment.center,
                                 crossAxisAlignment: CrossAxisAlignment.stretch,
                                 children: [
-                                  if (!isSentence) ...[
+                                  if (hidden) ...[
+                                    Text(
+                                      'Згадай і скажи $langInstr',
+                                      textAlign: TextAlign.center,
+                                      style: theme.textTheme.labelLarge,
+                                    ),
+                                    const SizedBox(height: 12),
+                                    Text(
+                                      word.uk,
+                                      textAlign: TextAlign.center,
+                                      style: theme.textTheme.displaySmall,
+                                    ),
+                                  ] else if (!isSentence) ...[
+                                    if (groupId != null && roomy) ...[
+                                      Center(
+                                        child: ClipRRect(
+                                          borderRadius: BorderRadius.circular(
+                                            16,
+                                          ),
+                                          child: SizedBox.square(
+                                            dimension: 130,
+                                            child: GroupPicture(
+                                              groupId: groupId,
+                                            ),
+                                          ),
+                                        ),
+                                      ),
+                                      const SizedBox(height: 12),
+                                    ],
                                     Text(
                                       word.en,
                                       textAlign: TextAlign.center,
@@ -476,7 +530,7 @@ class _LessonScreenState extends State<LessonScreen>
                                     ),
                                   ] else ...[
                                     Text(
-                                      'Тепер у реченні',
+                                      'Скажи речення',
                                       textAlign: TextAlign.center,
                                       style: theme.textTheme.labelLarge,
                                     ),
@@ -500,7 +554,14 @@ class _LessonScreenState extends State<LessonScreen>
                                       result: _result,
                                     ),
                                   ],
-                                  if (word.tip != null) ...[
+                                  if (_isRecall && !hidden) ...[
+                                    const SizedBox(height: 16),
+                                    DayDots(
+                                      word: word,
+                                      progress: widget.progress,
+                                    ),
+                                  ],
+                                  if (word.tip != null && !hidden) ...[
                                     const SizedBox(height: 16),
                                     Text(
                                       'Підказка: ${word.tip}',
@@ -519,7 +580,7 @@ class _LessonScreenState extends State<LessonScreen>
                 ),
               ),
               const SizedBox(height: 12),
-              if (!isSentence)
+              if (widget.mode == LessonMode.learn)
                 Text(
                   'Повтори: $_repeats з $requiredRepeats',
                   textAlign: TextAlign.center,
@@ -569,7 +630,7 @@ class _LessonScreenState extends State<LessonScreen>
                     label: _phase == _Phase.idle ? 'Говорити' : 'Щераз',
                     onPressed: switch (_phase) {
                       _Phase.idle => _mainButton,
-                      _Phase.review => _runCycle,
+                      _Phase.review => _isRecall ? _mainAgain : _runCycle,
                       _ => null,
                     },
                   ),
@@ -586,6 +647,42 @@ class _LessonScreenState extends State<LessonScreen>
           ),
         ),
       ),
+    );
+  }
+}
+
+/// Три кружечки: скільки різних днів слово вже вимовлено.
+class DayDots extends StatelessWidget {
+  const DayDots({super.key, required this.word, required this.progress});
+
+  final Word word;
+  final Progress progress;
+
+  @override
+  Widget build(BuildContext context) {
+    final color = goodColor(context);
+    // Сьогоднішній раз додаємо одразу: він зарахується кнопкою «Правильно».
+    final days =
+        progress.daysDone(word.id) + (progress.isDoneForNow(word.id) ? 0 : 1);
+    final text = days == Progress.daysToLearn
+        ? 'вивчене!'
+        : days > Progress.daysToLearn
+        ? 'вивчене, повторюємо'
+        : 'день $days з ${Progress.daysToLearn}';
+    return Wrap(
+      alignment: WrapAlignment.center,
+      crossAxisAlignment: WrapCrossAlignment.center,
+      spacing: 4,
+      children: [
+        for (var i = 0; i < Progress.daysToLearn; i++)
+          Icon(
+            i < days ? Icons.circle : Icons.circle_outlined,
+            size: 14,
+            color: color,
+          ),
+        const SizedBox(width: 2),
+        Text(text),
+      ],
     );
   }
 }

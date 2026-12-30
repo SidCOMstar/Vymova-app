@@ -148,7 +148,7 @@ class _SelectScreenState extends State<SelectScreen> {
                       },
                       title: const Text('Далі за планом'),
                       subtitle: Text(
-                        'Спершу повторення, потім наступна невивчена група'
+                        'Застосунок сам обирає тему на кожен день'
                         '${p.startLevel == null ? '' : ' (зараз ${currentLevel(p).title})'}',
                       ),
                     ),
@@ -166,6 +166,14 @@ class _SelectScreenState extends State<SelectScreen> {
                         await p.setStartLevel(null);
                         if (mounted) setState(() {});
                       },
+                    ),
+                  if (q.isEmpty && _selected.isNotEmpty)
+                    const ListTile(
+                      leading: Icon(Icons.info_outline),
+                      title: Text(
+                        'Обрана тема буде в наступному занятті. '
+                        'Потім план піде далі сам.',
+                      ),
                     ),
                   const Divider(height: 1),
                   if (q.isNotEmpty)
