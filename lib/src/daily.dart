@@ -33,6 +33,15 @@ const fewNewWords = 4;
 /// А коли їх стільки (після довгої перерви), спершу лише згадуємо.
 const recallBeforeNew = 45;
 
+/// Скільки нових слів узяти, коли чекає [due] старих, а в темі лишилося [left].
+int newWordsToday(int due, int left) {
+  if (due > recallBeforeNew) return 0;
+  final busy = due > recallBeforeFewer;
+  // Одне зайве слово не лишаємо на інший день.
+  if (left <= (busy ? fewNewWords + 1 : maxNewWords)) return left;
+  return busy ? fewNewWords : newWordsChunk;
+}
+
 class DayStep {
   const DayStep(this.kind, {this.words = const [], this.group, this.talk});
 
@@ -152,7 +161,7 @@ DayPlan buildPlan(Progress p, {DateTime? on}) {
   final WordGroup? group;
   if (chosen != null) {
     group = chosen;
-  } else if (due.length > recallBeforeNew) {
+  } else if (newWordsToday(due.length, maxNewWords) == 0) {
     group = null;
   } else {
     final open = planGroups(p).where((g) => _unstarted(p, g).isNotEmpty);
@@ -173,11 +182,9 @@ DayPlan buildPlan(Progress p, {DateTime? on}) {
     fresh.addAll(_unstarted(p, group));
     // Обрана тема, яку вже вчили: просто повторюємо її всю.
     if (fresh.isEmpty) fresh = group.words;
-    final busy = chosen == null && due.length > recallBeforeFewer;
-    // Одне зайве слово не лишаємо на інший день.
-    if (fresh.length > (busy ? fewNewWords + 1 : maxNewWords)) {
-      fresh = fresh.take(busy ? fewNewWords : newWordsChunk).toList();
-    }
+    // Обрану тему даємо, хоч би скільки старих слів чекало.
+    final n = newWordsToday(chosen == null ? due.length : 0, fresh.length);
+    fresh = fresh.take(n).toList();
   }
 
   final talk = _nextTalk(p, group);
@@ -204,19 +211,24 @@ List<Word> _unstarted(Progress p, WordGroup g) =>
 /// Спершу той, що пасує до сьогоднішньої теми.
 Talk? _nextTalk(Progress p, WordGroup? today) {
   final done = p.talksDone;
+  final byId = {for (final g in groups) g.id: g};
+  // Скільки слів теми вже знайомі: рахуємо раз на тему.
+  final known = <String, int>{};
+  int knownIn(WordGroup g) => known[g.id] ??= g.id == today?.id
+      ? g.words.length
+      : g.words.where((w) => p.isStarted(w.id)).length;
   final ready = <Talk>[];
   for (final t in _talks) {
     if (done.contains(t.id)) continue;
     var all = 0;
-    var known = 0;
-    for (final g in groups) {
-      if (!t.groups.contains(g.id)) continue;
+    var started = 0;
+    for (final id in t.groups) {
+      final g = byId[id];
+      if (g == null) continue;
       all += g.words.length;
-      known += g.id == today?.id
-          ? g.words.length
-          : g.words.where((w) => p.isStarted(w.id)).length;
+      started += knownIn(g);
     }
-    if (all > 0 && known * 2 >= all) ready.add(t);
+    if (all > 0 && started * 2 >= all) ready.add(t);
   }
   return ready.where((t) => t.groups.contains(today?.id)).firstOrNull ??
       ready.firstOrNull;

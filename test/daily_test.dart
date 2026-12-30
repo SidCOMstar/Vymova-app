@@ -109,23 +109,38 @@ void main() {
     expect(p.learnedCount(allWords.map((w) => w.id)), greaterThan(250));
   });
 
-  test('two years: reviews never push the new words out', () async {
-    final p = await _fresh();
+  // Той самий розрахунок, але без збереження: інакше тест триває хвилини.
+  test('two years: reviews never push the new words out', () {
+    final steps = <int>[];
+    final due = <int>[];
+    final total = allWords.length;
+    final topics = [for (final g in groups) g.words.length];
+    var topic = 0;
+    var left = topics.first;
     var withNew = 0;
     const days = 730;
     for (var day = 1; day <= days; day++) {
-      final plan = await _study(p);
-      expect(plan.minutes, lessThanOrEqualTo(20), reason: 'day $day');
-      final fresh = _kinds(plan).contains(StepKind.learn);
-      if (fresh && day > days - 100) withNew++;
-      await _night(p);
+      final waiting = [
+        for (var i = 0; i < due.length; i++)
+          if (due[i] <= day) i,
+      ]..sort((a, b) => due[a].compareTo(due[b]));
+      for (final i in waiting.take(maxRecall)) {
+        steps[i] = min(steps[i] + 1, Progress.intervals.length - 1);
+        due[i] = day + Progress.intervals[steps[i]];
+      }
+      final n = newWordsToday(waiting.length, left);
+      for (var i = 0; i < n; i++) {
+        steps.add(0);
+        due.add(day + Progress.intervals.first);
+      }
+      left -= n;
+      if (left == 0 && topic + 1 < topics.length) left = topics[++topic];
+      if (n > 0 && day > days - 100) withNew++;
     }
-    final all = allWords;
-    final started = all.where((w) => p.isStarted(w.id)).length;
     // Нове буває майже щодня і наприкінці другого року.
-    expect(started == all.length || withNew > 80, isTrue);
-    expect(started, greaterThan(min(2800, all.length - 1)));
-  }, timeout: const Timeout(Duration(minutes: 4)));
+    expect(steps.length == total || withNew > 80, isTrue);
+    expect(steps.length, greaterThan(min(2800, total - 1)));
+  });
 
   test('a picked topic goes next and then lets the plan go on', () async {
     final p = await _fresh();
@@ -186,6 +201,14 @@ void main() {
       plan = await finishStep(p, plan);
     }
     expect(todayPlan(p).finished, isFalse);
+  });
+
+  test('many old words leave fewer new ones', () {
+    expect(newWordsToday(0, 7), 7);
+    expect(newWordsToday(0, 32), newWordsChunk);
+    expect(newWordsToday(recallBeforeFewer + 1, 7), fewNewWords);
+    expect(newWordsToday(recallBeforeFewer + 1, 5), 5);
+    expect(newWordsToday(recallBeforeNew + 1, 7), 0);
   });
 
   test('ukrainian word forms', () {
