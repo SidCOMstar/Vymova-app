@@ -157,8 +157,11 @@ class TalkScreen extends StatefulWidget {
     required this.progress,
     this.swapped = false,
     this.hideText = false,
+    this.onDone,
   });
 
+  /// Діалог є кроком заняття: замість вікна «Готово» кажемо, що далі.
+  final VoidCallback? onDone;
   final Talk talk;
   final AudioService audio;
   final Progress progress;
@@ -365,6 +368,11 @@ class _TalkScreenState extends State<TalkScreen> with StudyTime<TalkScreen> {
     }
     await widget.progress.markTalkDone(widget.talk.id);
     if (!mounted) return;
+    final onDone = widget.onDone;
+    if (onDone != null) {
+      onDone();
+      return;
+    }
     final again = await showDialog<String>(
       context: context,
       builder: (context) => AlertDialog(

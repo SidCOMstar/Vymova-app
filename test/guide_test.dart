@@ -77,8 +77,8 @@ void main() {
       }
       final p = await _open(tester, {}, _home);
       expect(find.text(hello), findsOneWidget);
-      expect(await _walk(tester), 11);
-      expect(p.guideDone, {'asked', 'home'});
+      expect(await _walk(tester), 6);
+      expect(p.guideDone, {'asked', 'today'});
 
       await tester.tap(find.byIcon(Icons.menu));
       await _settle(tester);
@@ -95,13 +95,13 @@ void main() {
     addTearDown(tester.view.reset);
     var p = await _open(tester, {}, _home);
     await _tap(tester, 'Пропустити розділ');
-    expect(p.guideDone, {'asked', 'home'});
-    expect(find.text('Почати тренування'), findsOneWidget);
+    expect(p.guideDone, {'asked', 'today'});
+    expect(find.text('Почати перше заняття'), findsOneWidget);
 
     await tester.pumpWidget(const SizedBox());
     p = await _open(tester, {}, _home);
     await _tap(tester, 'Пропустити все');
-    expect(p.guideDone, {'asked', 'home', 'menu', 'lesson', 'settings'});
+    expect(p.guideDone, {'asked', 'today', 'menu', 'lesson', 'settings'});
     await tester.tap(find.byIcon(Icons.menu));
     await _settle(tester);
     expect(find.text('Пропустити все'), findsNothing);
@@ -123,7 +123,7 @@ void main() {
     await tester.pumpWidget(const SizedBox());
     await _open(tester, saved, _home);
     await _tap(tester, 'Показати');
-    expect(find.text(hello), findsOneWidget);
+    expect(find.text('Головний екран змінився'), findsOneWidget);
   });
 
   testWidgets('first lesson waits for the guide, then offers the mic check', (

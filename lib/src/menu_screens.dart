@@ -16,6 +16,7 @@ import 'search.dart';
 import 'sounds.dart' show soundContrasts;
 import 'themes.dart';
 import 'words.dart';
+import 'daily.dart' show recallBeforeNew;
 import 'edition.dart';
 
 /// Нагорода-можливість за повністю вивчену групу.
@@ -986,7 +987,7 @@ const _rewardsUk = {
   ),
 };
 
-const appVersion = '0.82.2';
+const appVersion = '0.83.0';
 
 List<Word> get allWords => [for (final g in groups) ...g.words];
 
@@ -1844,10 +1845,19 @@ class RulesScreen extends StatelessWidget {
           ),
           const Divider(),
           section(
+            Icons.today_outlined,
+            'Заняття на сьогодні',
+            'Щодня торкайся однієї кнопки. Спершу згадуєш старі слова, '
+                'потім береш нову тему, а наприкінці кажеш речення або '
+                'діалог. Якщо вийти посередині, заняття продовжиться з '
+                'того самого кроку. Коли старих слів багато (понад '
+                '$recallBeforeNew), нової теми цього дня нема.',
+          ),
+          section(
             Icons.record_voice_over_outlined,
-            'Одне тренування слова',
-            'Слухаєш еталон і повторюєш слово $requiredRepeats рази. '
-                'Потім кажеш його в реченні. Після кожного запису ти сам '
+            'Нове слово і старе слово',
+            'Нове слово слухаєш і повторюєш $requiredRepeats рази. Старе '
+                'згадуєш з перекладу і кажеш один раз. Після кожного запису ти сам '
                 'вирішуєш, чи звучить правильно: підказка розпізнавача '
                 'лише допомагає.',
           ),
@@ -1893,7 +1903,7 @@ class RulesScreen extends StatelessWidget {
             Icons.event_repeat,
             'Коли слово вивчене',
             'Слово треба вимовити ${Progress.daysToLearn} різні дні '
-                'поспіль. Перші дні воно з\'являється щодня в «Повторенні». '
+                'поспіль. Перші дні воно щодня є в занятті. '
                 'На ${Progress.daysToLearn}-й день слово вивчене ✓. Повтор '
                 'того самого дня не рахується.',
           ),
@@ -1934,9 +1944,9 @@ class RulesScreen extends StatelessWidget {
           ),
           section(
             Icons.spellcheck,
-            'Перевірка граматики',
+            'Без голосу',
             'Набираєш слова й складаєш речення без мікрофона. '
-                'Він допомагає запам\'ятати, але не зараховує слова.',
+                'Це допомагає запам\'ятати, але не зараховує слова.',
           ),
         ],
       ),
