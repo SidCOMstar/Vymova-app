@@ -16,6 +16,7 @@ import 'search.dart';
 import 'sounds.dart' show soundContrasts;
 import 'themes.dart';
 import 'words.dart';
+import 'daily.dart' show recallBeforeFewer, recallBeforeNew;
 import 'edition.dart';
 
 /// Нагорода-можливість за повністю вивчену групу.
@@ -986,7 +987,7 @@ const _rewardsUk = {
   ),
 };
 
-const appVersion = '0.82.2';
+const appVersion = '0.83.1';
 
 List<Word> get allWords => [for (final g in groups) ...g.words];
 
@@ -1823,7 +1824,8 @@ class RulesScreen extends StatelessWidget {
         child: Text(text, style: theme.textTheme.bodyMedium),
       ),
     );
-    final later = Progress.intervals.skip(Progress.daysToLearn - 1).join(', ');
+    final pauses = Progress.intervals.skip(Progress.daysToLearn - 1).toList();
+    final later = pauses.take(pauses.length - 1).join(', ');
     return Scaffold(
       appBar: AppBar(title: const Text('Як працює навчання')),
       body: ListView(
@@ -1844,10 +1846,20 @@ class RulesScreen extends StatelessWidget {
           ),
           const Divider(),
           section(
+            Icons.today_outlined,
+            'Заняття на сьогодні',
+            'Щодня торкайся однієї кнопки. Спершу згадуєш старі слова, '
+                'потім береш нову тему, а наприкінці кажеш речення або '
+                'діалог. Якщо вийти посередині, заняття продовжиться з '
+                'того самого кроку. Коли старих слів понад '
+                '$recallBeforeFewer, нових цього дня менше, а понад '
+                '$recallBeforeNew — лише повторення.',
+          ),
+          section(
             Icons.record_voice_over_outlined,
-            'Одне тренування слова',
-            'Слухаєш еталон і повторюєш слово $requiredRepeats рази. '
-                'Потім кажеш його в реченні. Після кожного запису ти сам '
+            'Нове слово і старе слово',
+            'Нове слово слухаєш і повторюєш $requiredRepeats рази. Старе '
+                'згадуєш з перекладу і кажеш один раз. Після кожного запису ти сам '
                 'вирішуєш, чи звучить правильно: підказка розпізнавача '
                 'лише допомагає.',
           ),
@@ -1893,14 +1905,15 @@ class RulesScreen extends StatelessWidget {
             Icons.event_repeat,
             'Коли слово вивчене',
             'Слово треба вимовити ${Progress.daysToLearn} різні дні '
-                'поспіль. Перші дні воно з\'являється щодня в «Повторенні». '
+                'поспіль. Перші дні воно щодня є в занятті. '
                 'На ${Progress.daysToLearn}-й день слово вивчене ✓. Повтор '
                 'того самого дня не рахується.',
           ),
           section(
             Icons.schedule,
             'Далі все рідше',
-            'Вивчене слово повертається через $later днів. '
+            'Вивчене слово повертається через $later днів, '
+                'а потім раз на рік. Так на нові слова завжди лишається час. '
                 'Якщо пропустити повторення більше ніж на '
                 '${Progress.graceDays} дні, слово відступає на крок назад, '
                 'а далі ще на крок кожні ${Progress.forgetDays} днів. '
@@ -1915,8 +1928,8 @@ class RulesScreen extends StatelessWidget {
             Icons.flag_outlined,
             'Перехід на наступний рівень',
             'Рівень пройдено, коли вивчені всі слова всіх його груп. '
-                'Тоді «Далі за планом» веде до наступного рівня. Групи '
-                'будь-якого рівня можна обрати й раніше в меню вибору слів.',
+                'Тоді заняття саме бере слова наступного рівня. Групи '
+                'будь-якого рівня можна обрати й раніше кнопкою «Вибір теми».',
           ),
           section(
             Icons.emoji_events_outlined,
@@ -1934,9 +1947,9 @@ class RulesScreen extends StatelessWidget {
           ),
           section(
             Icons.spellcheck,
-            'Перевірка граматики',
+            'Без голосу',
             'Набираєш слова й складаєш речення без мікрофона. '
-                'Він допомагає запам\'ятати, але не зараховує слова.',
+                'Це допомагає запам\'ятати, але не зараховує слова.',
           ),
         ],
       ),
